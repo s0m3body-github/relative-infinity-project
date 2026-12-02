@@ -1,0 +1,43 @@
+# Simulator core
+
+The core advances a finite state from given conditions. An experiment adds a preparation, physical controls, a detector reading and a criterion for comparison. The same scoring code compares Hajduch and the standard reference with the measurement. [Live example code](examples.py) · [Shared comparison code](comparison.py)
+
+## Run the examples
+
+Use Python 3.12 from the repository root. The examples use the standard library.
+
+```sh
+python3 -S -m simulator.examples exchange
+python3 -S -m simulator.examples raised-clock
+```
+
+The exchange starts with one excitation at A. After a quarter of a population oscillation cycle it gives `P(A) = 0.500000000` and `P(B) = 0.500000000` at display precision. The clock example gives the measured fractional shift in units of 10⁻¹⁷, both predictions, both signed residuals and their direct difference.
+
+```sh
+python3 -S -m simulator.examples two-photon-yield
+python3 -S -m simulator.examples two-photon-yield --preparation stage-survival
+```
+
+Both two-photon commands return status `1` for the open gap. The case uses the resonant row of the [swap calibration](../quantum/energy_exchange/detuning/results/chevron_transfer.csv) and [18 paired tomography block reductions](tomography_blocks.csv). The stage-survival trial estimates the preparation efficiency from the one-photon control and scores the separate two-photon readouts. [Published apparatus and measurements](https://doi.org/10.1038/s41467-024-50201-7)
+
+## What one update does
+
+Each configuration carries a complex amplitude represented by rational numbers. For a resonant exchange across one bond, the input is the population cycle count `u`, obtained from the number of cycles of a specified local reference and the exchange-to-reference frequency ratio. The update uses a rotation of angle πu.
+
+```text
+a′ = c a + i s b        b′ = c b + i s a        c² + s² = 1
+```
+
+The coefficients `c` and `s` approximate the cosine and sine of the angle and obey the stated identity exactly. The rational update therefore preserves total probability. The change in the receiver probability gives the signed excitation transfer. An angular error bound quantifies the difference from the intended rotation. A separate path propagator evolves several bonds together for a constant delivered Hamiltonian, with an explicit bound for its Taylor remainder. [Bond update](local.py) · [Path propagator](energy_path.py) · [Preparation and readout rules](protocols.py)
+
+## Standard predictions on the same inputs
+
+The table records the full research replay, including the case-specific models and calibrations used for gravity, atomic and circuit experiments. Every case identifies the measured record, the reference used, the direct model difference and the verdict for each prediction. The executable examples above reproduce two of those cases from their reduced inputs. [All 122 cases](measurement-results.md) · [Criteria and both preparation modes](measurement-results.csv) · [How the assumptions enter](../repo/publication/how-we-test.md)
+
+| Reference laws and models | Examples of the records compared |
+| --- | --- |
+| General relativity and gravitational optics | Optical and rocket clock shifts, solar eclipse deflection, gyroscope drift, and S2 stellar velocities |
+| Newtonian gravity, material dynamics and elastic tides | Forces between gold spheres, Hanford rotating-source forces, a moving pendulum's gravity gradient, and lunar tides and reflector ranges |
+| Quantum mechanics in an external gravitational field | Neutron transition frequencies, atom-interferometer phases, and differential free fall |
+| Atomic and molecular quantum models | Hydrogen collisions and photon polarization, radiative lifetimes, precision transition frequencies, and molecular-ion binding masses |
+| Circuit QED and coherent spin models | Cavity swaps and photon-number scaling, two-photon yield, driven spin phases, and molecular coherence readouts |
