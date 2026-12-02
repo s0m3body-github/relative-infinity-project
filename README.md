@@ -2,13 +2,13 @@
 
 *Finite models of physical change, tested against measurements.*
 
+The simulator compares Hajduch with general relativity, circuit QED and other standard references on **122 cases drawn from dozens of published studies and data releases**. Both predictions meet the measurement criterion in **71 cases**. The common predictions include the shift of a raised optical clock and the timing of a cavity swap. [Complete measurement table](simulator/measurement-results.md)
+
 **[All 122 measurement cases](simulator/measurement-results.md)** · **[Run the simulator examples](simulator/core.md)** · [Space, change and the speed limit](repo/publication/basics.md) · [How we test](repo/publication/how-we-test.md)
 
-Hajduch starts with events in space and treats time as a way to measure one physical change by counting another. It asks how far a finite local law, with the same speed limit for matter and light, can predict what we observe. The project compares those predictions with published measurements and the established rules for each apparatus. [Plain-language introduction](foundations/five_dimensional_model/Hajduch_in_Plain_Words.pdf)
+## Selected results
 
-## What the simulator has tested
-
-The 2 December 2026 replay covered **122 cases**. Both predictions passed in **71**, both had a gap in **43**, only the reference passed in **6**, and only Hajduch passed in **2**. Some cases reuse the same measurements to check a different assumption or readout. The verdict applies to the case's stated criterion. [Full table with reference models and measurement sources](simulator/measurement-results.md)
+The 2 December 2026 replay also records **43 shared gaps**, **6 cases where only the reference passes** and **2 where only Hajduch passes**. Some cases reuse the same measurements to check a different assumption or readout. The verdict applies to the case's stated criterion. Some cases reuse the same measurements to check a different assumption or readout. The verdict applies to the case's stated criterion. [Full table with reference models and measurement sources](simulator/measurement-results.md)
 
 | Measured record | Observation | Hajduch | Standard reference | Case verdict |
 | --- | ---: | ---: | --- | --- |
@@ -19,6 +19,10 @@ The 2 December 2026 replay covered **122 cases**. Both predictions passed in **7
 | Hydrogen elastic-to-excitation ratio at 100 eV and 60° | 14.8 ± 0.8 | 17.4576 | 15.0, published coupled-channel calculation | Only the reference passes the six-ratio case |
 
 Coverage includes relativistic clock shifts, light bending and orbits, weak gravity and material free fall, atomic spectra and collisions, and coherent exchanges and readouts in quantum systems. The case table gives the errors against data and the direct difference between predictions. In 48 cases the reported predictions coincide point by point. The agreement applies to the specified regimes and physical inputs. [Coverage by reference](simulator/core.md#standard-predictions-on-the-same-inputs) · [Results and criteria as CSV](simulator/measurement-results.csv)
+
+## What we want to calculate
+
+Given the state of a region and the influences that reach it, can we predict what a clock or detector there would record, even when we cannot go there to read it? General relativity already calculates local records along specified paths. Hajduch asks whether a finite local law can recover those records and show how much physical information the calculation needs to reach a stated accuracy. [Space, change and the speed limit](repo/publication/basics.md) · [Plain-language introduction](foundations/five_dimensional_model/Hajduch_in_Plain_Words.pdf)
 
 ## Test-driven research
 
