@@ -1,0 +1,51 @@
+{
+  "preparation": "ideal",
+  "cases": [
+    {
+      "case": "graphene-drive-conductance",
+      "criterion": "Predicted sheet conductance within the quoted 6 microsiemens of the independent Mak et al. plateau.",
+      "source": "https://doi.org/10.1103/PhysRevLett.101.196405",
+      "status": "PASS",
+      "metrics": {
+        "residual_microS": 1.1253714287289043
+      },
+      "standard": {
+        "theory": "Interband sheet conductance pi e\u00b2/(2h)",
+        "family": "Graphene electrodynamics",
+        "status": "PASS",
+        "metrics": {
+          "residual_microS": -0.14662985530132033
+        }
+      },
+      "comparison": {
+        "unit": "microsiemens",
+        "observed_rms": 61.0,
+        "hajduch_error_pct": 1.844871194637548,
+        "standard_error_pct": 0.2403768119693776,
+        "model_distance_pct": 2.0852480066069257,
+        "hajduch_rmse": 1.1253714287289043,
+        "standard_rmse": 0.14662985530132033,
+        "rmse_hajduch_minus_standard": 0.9787415734275839,
+        "max_abs_model_difference": 1.2720012840302246,
+        "points": [
+          {
+            "setting": "Substrate-corrected three-sample conductance plateau at 0.5\u20131.2 eV",
+            "observed": 61.0,
+            "observed_se": 6.0,
+            "hajduch": 62.125371428728904,
+            "standard": 60.85337014469868,
+            "hajduch_minus_observed": 1.1253714287289043,
+            "standard_minus_observed": -0.14662985530132033,
+            "hajduch_minus_standard": 1.2720012840302246
+          }
+        ]
+      },
+      "calibration_source": "https://doi.org/10.1126/science.1156965",
+      "calibrated_conductance_range_microS": [
+        59.378778136868505,
+        64.87618483878417
+      ],
+      "transfer_assumption": "A common approximately real conductivity across the visible and near-infrared preparations. This measures the optical material response."
+    }
+  ]
+}

@@ -32,9 +32,11 @@ The coefficients `c` and `s` approximate the cosine and sine of the angle and ob
 
 Run `python3 -S -m gravity.compact_binary.j0651.records` to print the journal and later J0651 forecasts, their timing covariances and the separate tidal and constant-period controls. The command exits with status 1 for the journal discrepancy. [Eclipse data and criteria](../gravity/compact_binary/j0651/README.md) · [Driven-clock calculation](../foundations/local_dynamics/contact_clock/recoil/driven/README.md)
 
+Run `python3 -S -m foundations.local_dynamics.contact_clock.recoil.driven.absorbing_drive.optics` to compare the conductance inferred from visible transmission with the independent infrared measurement and the interband reference. [Graphene calibration and clock forecast](../foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/README.md)
+
 ## Standard predictions on the same inputs
 
-The table records the full research replay, including the case-specific models and calibrations used for gravity, atomic and circuit experiments. Every case identifies the measured record, the reference used, the direct model difference and the verdict for each prediction. The optical-clock, two-photon and eclipse examples above reproduce their cases from the released inputs. [All 131 cases](measurement-results.md) · [Criteria and both preparation modes](measurement-results.csv) · [How the assumptions enter](../repo/publication/how-we-test.md)
+The table records the full research replay, including the case-specific models and calibrations used for gravity, atomic and circuit experiments. Every case identifies the measured record, the reference used, the direct model difference and the verdict for each prediction. The optical-clock, two-photon, eclipse and graphene examples above reproduce their cases from the released inputs. [All 132 cases](measurement-results.md) · [Criteria and both preparation modes](measurement-results.csv) · [How the assumptions enter](../repo/publication/how-we-test.md)
 
 | Reference laws and models | Examples of the records compared |
 | --- | --- |

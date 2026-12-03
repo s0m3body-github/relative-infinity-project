@@ -4,6 +4,8 @@ Send a flash from a freely falling clock to a mirror. Before the flash reaches t
 
 **In the weak-field calculation the flash returns earlier.** With packets absorbed by the masses, the change in proper return time is **−0.19641916 times $GE/c^5$**, where $E$ is the energy launched toward each mass. The drive loses energy, the packets carry momentum across the gap, and each mass moves when its packet arrives. Halfway to the ordinary reflection time, the positive-side mass carries 14.485% of its final impulse and the light still carries the other 85.515%. The earliest disturbance from the drive reaches the clock only after the flash has reflected. This is a calculation for a specified weak apparatus. For scale, $GE/c^5$ is about $2.76\times10^{-53}$ seconds per joule. [Preparation, equations and absolute units](derivation.md) · [Printable note](Hajduch_Driven_Echo.pdf)
 
+A follow-up specifies two graphene sheets and uses measured optical transmission to fix how much energy their passive ports can supply. With heat retained in each sheet and its frame, the calculation predicts a second pulse’s clock reading. The midpoint heat tests that material assumption directly. [Measured drive and frozen second-pulse forecast](absorbing_drive/README.md)
+
 | Preparation or law | Change in return time, in units of $GE/c^5$ | What is controlled |
 | --- | ---: | --- |
 | Drive off | 0 | Same initial source geometry, empty arm and clock |

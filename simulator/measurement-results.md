@@ -1,10 +1,10 @@
 # Simulator measurement results
 
-The 3 December 2026 replay covered **131 cases** on published measurements. Each case compares Hajduch and a standard reference on the same records with the same stated scoring rule. Some cases reuse a dataset to test a different assumption or readout.
+The 3 December 2026 replay covered **132 cases** on published measurements. Each case compares Hajduch and a standard reference on the same records with the same stated scoring rule. Some cases reuse a dataset to test a different assumption or readout.
 
 | Verdict against the case criterion | Cases |
 | --- | ---: |
-| Both pass | 77 |
+| Both pass | 78 |
 | Both have a gap | 46 |
 | Only the reference passes | 6 |
 | Only Hajduch passes | 2 |
@@ -20,6 +20,8 @@ The GW170817 case forecasts signed Hanford strain quadratures from Livingston an
 The March 2020 Virgo rotor passes the five-frequency phase test for both prompt laws with a shared timing allowance. Applying the stored return to the near-field force gives 40.02 µs against an inferred 5.42 ± 3.77 µs statistically and an additional ±16.8 µs timing allowance. At ETH both descriptions predict the signs of all 24 reversed-shaft phases, and only four fall within the specified per-setting allowances. [Virgo phase calculation](../gravity/rotating_source/virgo_phase/records.py) · [ETH data release](https://doi.org/10.3929/ethz-b-000618524)
 
 For J0651 the joint squared residual of eleven held-out journal eclipse times is 28.49 against a 95% threshold of 19.68. Eight further observations recovered from the next season give 9.96 against 15.51. The two comparisons share the same four early physical controls and the radiation strength is fixed. [Eclipse dates, mass and tide uncertainties, and signed predictions](../gravity/compact_binary/j0651/README.md)
+
+For the absorbing drive, a suspended-sheet transmission measurement predicts a conductance of 62.13 μS on other samples. The substrate-corrected plateau is 61 ± 6 μS. Both the transferred and interband predictions pass. The associated second-pulse clock reading is a separate mathematical forecast. [Optical controls and signed predictions](../foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/README.md)
 
 ## All case results
 
@@ -158,6 +160,7 @@ The three error columns show the RMS residual of each prediction and the RMS dif
 | `virgo-rotor-phase` · Predict the five higher-frequency near-rotor phases | 5 | Newtonian gravity | 21.59% | 21.59% | 0% | Pass / Pass | [Virgo rotor and photon phases](https://arxiv.org/abs/2011.03728) |
 | `rotating-bars-directional-phase` · Predict both senses of opposed shaft rotation | 24 | Newtonian gravity | 23.73% | 23.79% | 0.103% | Gap / Gap | [ETH Fig. 4 and sweeps](https://doi.org/10.3929/ethz-b-000618524) |
 | `j0651-eclipse-arrivals` · Four early eclipses set the clock for eleven later arrivals | 11 | General relativity | 71.74% | 71.74% | 6.58e-11% | **Gap** / **Gap** | [Hermes et al., Table 2](https://doi.org/10.1088/2041-8205/757/2/L21) |
+| `graphene-drive-conductance` · Transfer visible transmission to the independent infrared sheet-conductance plateau | 1 | Graphene electrodynamics | 1.84% | 0.240% | 2.09% | Pass / Pass | [Mak et al., three-sample conductance](https://doi.org/10.1103/PhysRevLett.101.196405) |
 
 ## Preparation sensitivity
 

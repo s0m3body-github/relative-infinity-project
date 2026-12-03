@@ -2,11 +2,15 @@
 
 *Finite models of physical change, tested against measurements.*
 
-The simulator compares Hajduch with general relativity, circuit QED and other standard references on **131 cases drawn from dozens of published studies and data releases**. Both predictions meet the measurement criterion in **77 cases**. The common predictions include the shift of a raised optical clock and the timing of a cavity swap. [Complete measurement table](simulator/measurement-results.md)
+The simulator compares Hajduch with general relativity, circuit QED and other standard references on **132 cases drawn from dozens of published studies and data releases**. Both predictions meet the measurement criterion in **78 cases**. The common predictions include the shift of a raised optical clock and the timing of a cavity swap. [Complete measurement table](simulator/measurement-results.md)
 
-**[All 131 measurement cases](simulator/measurement-results.md)** · **[Run the simulator examples](simulator/core.md)** · [Space, change and the speed limit](repo/publication/basics.md) · [How we test](repo/publication/how-we-test.md)
+**[All 132 measurement cases](simulator/measurement-results.md)** · **[Run the simulator examples](simulator/core.md)** · [Space, change and the speed limit](repo/publication/basics.md) · [How we test](repo/publication/how-we-test.md)
 
 ## Research update · 3 December 2026
+
+Two graphene sheets give the driven clock a material response calibrated from optical measurements. A later-peaking pulse sends the flash back **$0.173374\,GE/c^5$ earlier than with the drive off**, where $E$ reaches each outer mass. With the same sheets and energy, the flash returns **$0.0275334\,GE/c^5$ later than with the symmetric pulse**. The forecast assumes the sheets retain the absorbed energy and uses the weak field shared with linearized GR. [One-page note](foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/Hajduch_Calibrated_Drive.pdf) · [Frozen inputs, control calculation and prediction ranges](foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/README.md)
+
+The immediate experimental test is at the sheet. Halfway through illumination, the later pulse should have deposited **13.34%** of its final energy, compared with **50%** for the symmetric pulse. At its published strength the earlier storage rule would require **18.19 times** the maximum energy available from the passive optical port at that instant. An independent experiment checks the model’s conductance. The clock reading and whole-sheet energy retention await measurement. [Optical energy balance](foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/derivation.md#a-passive-drive-rules-out-the-old-rate-law) · [Independent conductance measurement](https://doi.org/10.1103/PhysRevLett.101.196405)
 
 A clock sends a flash to a mirror. While the flash is in flight, a drive sends equal light packets toward two masses. With the same empty-clock calibration, the same beams and the same leading impulses, the clock distinguishes two ways energy could move inside the drive. The predicted drive-on minus drive-off readings are **−0.196419** and **−0.197756** in units of $GE/c^5$, where $E$ is the energy launched per side. The first-order predictions remain separated after bounding recoil at $E/(mc^2)=10^{-9}$. Both assume the propagation law of linearized GR. [Two-page research note](foundations/local_dynamics/contact_clock/recoil/driven/Hajduch_Driven_Echo.pdf) · [Clock readings, assumptions and executable calculation](foundations/local_dynamics/contact_clock/recoil/driven/README.md)
 
@@ -24,6 +28,7 @@ The 3 December 2026 replay also records **46 shared gaps**, **6 cases where only
 
 | Measured record | Observation | Hajduch | Standard reference | Case verdict |
 | --- | ---: | ---: | --- | --- |
+| Graphene optical sheet conductance, μS | 61 ± 6 | 62.13, from suspended-sheet transmission | 60.85, interband sheet conductance | Both pass on the independent samples |
 | Three gravitational tugs per turn at Hanford’s fastest wheel setting, pN | 9.15 ± 0.24 | 8.975, two source bytes | 9.06 ± 0.09, published Newtonian multipoles | Both pass on all five three-tug amplitudes |
 | Optical clock lifted 33 cm, fractional shift in 10⁻¹⁷ | +4.1 ± 1.6 | +3.5983 | +3.5983, general relativity | Both pass |
 | Gravity Probe B joint north–south gyroscope drift, milliarcseconds per year | −6601.8 ± 18.3 | −6608.01 | −6606.1, mission GR prediction | Both pass |
@@ -45,6 +50,6 @@ We start with a physical record or a mathematical counterexample. We specify the
 
 The executable rule gives a derivation a precise starting point. Its state, inputs, update and readout can be written as equations, then checked for properties such as conservation and agreement with known limits. The experiments constrain where the rule works. Extending it to new conditions requires a derivation and further tests. The project still seeks one local law for how matter moves and how it produces gravity. [Test method and assumptions](repo/publication/how-we-test.md)
 
-The runnable examples show a finite exchange, an optical-clock match, an open cavity result and the two eclipse forecasts. They use the same updates and scoring code as the research replay. [Simulator core and examples](simulator/core.md)
+The runnable examples show a finite exchange, an optical-clock match, an open cavity result, the two eclipse forecasts and a graphene conductance measurement. They use the same updates and scoring code as the research replay. [Simulator core and examples](simulator/core.md)
 
 Original release material is under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). Cite the Relative Infinity Project study and release you use, along with the original measurement source credited in the case table.

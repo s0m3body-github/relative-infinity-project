@@ -21,23 +21,24 @@ R = Q(25, 24)  # sqrt(1+A*A)
 B = A + R
 
 
-def rational_terms(tau):
+def rational_terms(tau, separation=A, radius=R):
     """Parts for a unit emission at tau. The logs are common to every emission."""
+    arrival = separation + radius
     u = 2 - tau
     k = 3 - tau
-    v = u - B
+    v = u - arrival
     d = u - 1
-    e1 = 1 / R - A / R**2
-    e2 = -A / R**3
-    e1_prime = -1 / R**3 + 2 * A / R**4
-    e2_prime = 3 * A / R**5
-    b_prime = 1 / R
-    light = 4 * ((k - A) * (1 / R - 1) / A + A / R)
+    e1 = 1 / radius - separation / radius**2
+    e2 = -separation / radius**3
+    e1_prime = -1 / radius**3 + 2 * separation / radius**4
+    e2_prime = 3 * separation / radius**5
+    b_prime = 1 / radius
+    light = 4 * ((k - separation) * (1 / radius - 1) / separation + separation / radius)
     clock = -2 * (-d + e1 * v + e2 * v * v / 2)
     motion = -2 * (
         d
         + d * d / 2
-        + 2 * (u * (b_prime / B - 1) - (b_prime - 1))
+        + 2 * (u * (b_prime / arrival - 1) - (b_prime - 1))
         + e1_prime * v * v / 2
         - e1 * v * b_prime
         + e2_prime * v**3 / 6

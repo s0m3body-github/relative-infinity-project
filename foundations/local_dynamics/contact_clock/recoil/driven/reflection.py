@@ -25,20 +25,21 @@ def ledger(time):
     }
 
 
-def difference_rational(tau):
+def difference_rational(tau, separation=A, radius=R):
     """Clock and endpoint change for reflection minus absorption at leading recoil order."""
+    arrival = separation + radius
     u = 2 - tau
     d = u - 1
-    v = u - B
-    late = d - 2 * A
-    rb = 1 / R
-    clock = -(d + late - 2 * v / R)
+    v = u - arrival
+    late = d - 2 * separation
+    rb = 1 / radius
+    clock = -(d + late - 2 * v / radius)
     displacement = (
         -(d + late)
         - (d * d + late * late) / 2
-        + 2 * v * rb / R
-        + v * v * rb / R**2
-        - 4 * A * (rb / B - 1)
+        + 2 * v * rb / radius
+        + v * v * rb / radius**2
+        - 4 * separation * (rb / arrival - 1)
         + 4 * (rb - 1)
     )
     return clock - displacement
