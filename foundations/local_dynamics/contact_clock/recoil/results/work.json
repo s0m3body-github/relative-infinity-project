@@ -1,0 +1,248 @@
+{
+  "approximation": "Coefficients at zero source strength; clock and echo in empty light-length units.",
+  "release_test": {
+    "relative": {
+      "current_strength": "4",
+      "rest_vs_moving_weight": "17/8",
+      "comoving_weight": "1",
+      "empty_round_trip": "16",
+      "held_coefficient": [
+        "-16.909645111041",
+        "-16.909645111040"
+      ],
+      "released_coefficient": [
+        "-20.909645111041",
+        "-20.909645111040"
+      ],
+      "release_minus_held": "-4",
+      "impulses_at_reception": [
+        "1/2",
+        "-1/2"
+      ],
+      "force_bands_radius_3": [
+        "3/224",
+        "37/7168",
+        "13/1024"
+      ]
+    },
+    "external": {
+      "current_strength": "0",
+      "rest_vs_moving_weight": "17/8",
+      "comoving_weight": "289/64",
+      "empty_round_trip": "16",
+      "held_coefficient": [
+        "-76.357616204544",
+        "-76.357616204543"
+      ],
+      "released_coefficient": [
+        "-94.420116204544",
+        "-94.420116204543"
+      ],
+      "release_minus_held": "-289/16",
+      "impulses_at_reception": [
+        "289/128",
+        "-289/128"
+      ],
+      "force_bands_radius_3": [
+        "867/14336",
+        "10693/458752",
+        "3757/65536"
+      ]
+    }
+  },
+  "single_event": {
+    "source_weight": "8",
+    "bytes_hex": "f340ebad",
+    "probe_beta": [
+      "1/5",
+      "0",
+      "0"
+    ],
+    "exact_work": "6692599/6182352",
+    "decoded_work": "658337/608256",
+    "additive_error_bound": "607/608256",
+    "rank": 10,
+    "positive_scalar_gram_determinant": "-225/64",
+    "unresolved_direction_difference": "1/1188"
+  },
+  "finite_flight": {
+    "duration_over_clearance": "1",
+    "samples": 64,
+    "bytes": 320,
+    "mean_exact": [
+      "0.987575099300",
+      "0.987575099301"
+    ],
+    "mean_decoded": 0.9874323115806387,
+    "additive_error_bound": "21613657/4567597056",
+    "final_reading": {
+      "index": 106,
+      "bits": 7,
+      "decoded": "11147/11264",
+      "additive_error_bound": "22834237/4567597056",
+      "integrator_midpoints": 256,
+      "distinguishable_preparations": 65
+    },
+    "equal_initial_strength_counterexample": [
+      "16/7",
+      [
+        "0.799999999999",
+        "0.800000000001"
+      ]
+    ]
+  },
+  "differential_fall": {
+    "relative": {
+      "binding_coefficient": 0,
+      "prediction": 0.0,
+      "residual": 0.8,
+      "minus_reference": 0.0
+    },
+    "external": {
+      "binding_coefficient": 8,
+      "prediction": -35600.0,
+      "residual": -35599.2,
+      "minus_reference": -35600.0
+    }
+  },
+  "gyroscope": {
+    "case": "gpb-frame-dragging",
+    "criterion": "Within 1.96 reported standard errors of the corrected joint west\u2013east drift.",
+    "source": "https://doi.org/10.1103/PhysRevLett.106.221101",
+    "status": "PASS",
+    "metrics": {
+      "signed_residual": -2.01974757149096
+    },
+    "standard": {
+      "theory": "General relativity, published flight-orbit prediction",
+      "family": "General relativity",
+      "status": "PASS",
+      "metrics": {
+        "signed_residual": -2.0
+      }
+    },
+    "comparison": {
+      "unit": "mas per Julian year",
+      "observed_rms": 37.2,
+      "hajduch_error_pct": 5.42942895562086,
+      "standard_error_pct": 5.376344086021505,
+      "model_distance_pct": 0.053084869599355024,
+      "hajduch_rmse": 2.01974757149096,
+      "standard_rmse": 2.0,
+      "rmse_hajduch_minus_standard": 0.01974757149096007,
+      "max_abs_model_difference": 0.01974757149096007,
+      "points": [
+        {
+          "setting": "Corrected joint west\u2013east drift of the four gyroscopes",
+          "observed": -37.2,
+          "observed_se": 7.2,
+          "hajduch": -39.21974757149096,
+          "standard": -39.2,
+          "hajduch_minus_observed": -2.01974757149096,
+          "standard_minus_observed": -2.0,
+          "hajduch_minus_standard": -0.01974757149096007
+        }
+      ]
+    },
+    "current_coefficient": 4,
+    "arithmetic_width": 4.6698304248212296e-23,
+    "finite_radius_range_mas_year": [
+      -39.22142415450414,
+      -39.2163946921267
+    ],
+    "external_frame": {
+      "prediction": 0.0,
+      "residual": 37.2,
+      "minus_reference": 39.2
+    },
+    "common_campaign": "gpb-geodetic-drift"
+  },
+  "satellite_nodes": {
+    "case": "lares-combined-nodes",
+    "criterion": "Within 1.96 formal errors plus the authors\u2019 separate systematic budget in the 14-day nodal sum.",
+    "source": "https://www.nature.com/articles/s41586-026-10715-0/tables/2",
+    "status": "PASS",
+    "metrics": {
+      "signed_residual": 0.0007155198664006157
+    },
+    "standard": {
+      "theory": "Lense\u2013Thirring secular rate on the same two mean orbits",
+      "family": "General relativity",
+      "status": "PASS",
+      "metrics": {
+        "signed_residual": 0.0007155198664006157
+      }
+    },
+    "comparison": {
+      "unit": "mas per 14 days",
+      "observed_rms": 2.352,
+      "hajduch_error_pct": 0.030421763027237064,
+      "standard_error_pct": 0.030421763027237064,
+      "model_distance_pct": 0.0,
+      "hajduch_rmse": 0.0007155198664006157,
+      "standard_rmse": 0.0007155198664006157,
+      "rmse_hajduch_minus_standard": 0.0,
+      "max_abs_model_difference": 0.0,
+      "points": [
+        {
+          "setting": "LARES-2 plus LAGEOS, GEODYN II fitted spin arc over 14 days",
+          "observed": 2.352,
+          "observed_se": 0.0019,
+          "hajduch": 2.3527155198664005,
+          "standard": 2.3527155198664005,
+          "hajduch_minus_observed": 0.0007155198664006157,
+          "standard_minus_observed": 0.0007155198664006157,
+          "hajduch_minus_standard": 0.0
+        }
+      ]
+    },
+    "satellite_mas": {
+      "LARES-2": 1.177128062155879,
+      "LAGEOS": 1.1755874577105214
+    },
+    "arithmetic_width_mas": 1.0262266731517818e-23,
+    "systematic_budget_mas": 0.004705431039732801,
+    "orbit_fit": {
+      "normalized": 1.001,
+      "normalized_statistical_error": 0.001,
+      "normalized_systematic_budget": 0.002,
+      "fitted_k1_mas": -13.54,
+      "k1_formal_se_mas": 0.21
+    },
+    "model_normalized": {
+      "relative": 1.0,
+      "external": 0.0
+    },
+    "external_frame": {
+      "prediction": 0.0,
+      "residual": -2.352,
+      "minus_reference": -2.3527155198664005
+    }
+  },
+  "primary_ranging_control": [
+    {
+      "satellite": "lares2",
+      "sessions": 15,
+      "stations": 10,
+      "normal_points": 116,
+      "flight_seconds": [
+        0.0394789033691,
+        0.056431334031
+      ],
+      "sha256": "45766eef4d11d8a052f8a933658695cf95a72d9417c9d580147526c2c2954c22",
+      "source": "https://edc.dgfi.tum.de/pub/slr/data/npt_crd_v2/lares2/2024/lares2_20240701.np2"
+    },
+    {
+      "satellite": "lageos1",
+      "sessions": 24,
+      "stations": 12,
+      "normal_points": 145,
+      "flight_seconds": [
+        0.039322882384,
+        0.056865727701
+      ],
+      "sha256": "4d433a029e3f6382faddac763a9b2cc3aacfdd998a4c52c2f7d00c636816158a",
+      "source": "https://edc.dgfi.tum.de/pub/slr/data/npt_crd_v2/lageos1/2024/lageos1_20240701.np2"
+    }
+  ]
+}

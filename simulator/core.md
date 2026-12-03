@@ -30,13 +30,15 @@ a′ = c a + i s b        b′ = c b + i s a        c² + s² = 1
 
 The coefficients `c` and `s` approximate the cosine and sine of the angle and obey the stated identity exactly. The rational update therefore preserves total probability. The change in the receiver probability gives the signed excitation transfer. An angular error bound quantifies the difference from the intended rotation. A separate path propagator evolves several bonds together for a constant delivered Hamiltonian, with an explicit bound for its Taylor remainder. [Bond update](local.py) · [Path propagator](energy_path.py) · [Preparation and readout rules](protocols.py)
 
+Run `python3 -S -m gravity.compact_binary.j0651.records` to print the journal and later J0651 forecasts, their timing covariances and the separate tidal and constant-period controls. The command exits with status 1 for the journal discrepancy. [Eclipse data and criteria](../gravity/compact_binary/j0651/README.md) · [Driven-clock calculation](../foundations/local_dynamics/contact_clock/recoil/driven/README.md)
+
 ## Standard predictions on the same inputs
 
-The table records the full research replay, including the case-specific models and calibrations used for gravity, atomic and circuit experiments. Every case identifies the measured record, the reference used, the direct model difference and the verdict for each prediction. The executable examples above reproduce two of those cases from their reduced inputs. [All 124 cases](measurement-results.md) · [Criteria and both preparation modes](measurement-results.csv) · [How the assumptions enter](../repo/publication/how-we-test.md)
+The table records the full research replay, including the case-specific models and calibrations used for gravity, atomic and circuit experiments. Every case identifies the measured record, the reference used, the direct model difference and the verdict for each prediction. The optical-clock, two-photon and eclipse examples above reproduce their cases from the released inputs. [All 131 cases](measurement-results.md) · [Criteria and both preparation modes](measurement-results.csv) · [How the assumptions enter](../repo/publication/how-we-test.md)
 
 | Reference laws and models | Examples of the records compared |
 | --- | --- |
-| General relativity and gravitational optics | Optical and rocket clock shifts, solar eclipse deflection, gyroscope drift, S2 stellar velocities, the extra advance of Saturn’s perihelion and dated Cassini round-trip ranges |
+| General relativity and gravitational optics | Optical and rocket clock shifts, solar eclipse deflection, gyroscope drift, S2 stellar velocities, Saturn’s perihelion, Cassini round-trip ranges and the timing of the eclipsing binary J0651 |
 | Newtonian gravity, material dynamics and elastic tides | Forces between gold spheres, Hanford rotating-source forces, a moving pendulum's gravity gradient, and lunar tides and reflector ranges |
 | Quantum mechanics in an external gravitational field | Neutron transition frequencies, atom-interferometer phases, and differential free fall |
 | Atomic and molecular quantum models | Hydrogen collisions and photon polarization, radiative lifetimes, precision transition frequencies, and molecular-ion binding masses |

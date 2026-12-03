@@ -1,15 +1,25 @@
 # Simulator measurement results
 
-The 3 December 2026 replay covered **124 cases** on published measurements. Each case compares Hajduch and a standard reference on the same records with the same stated scoring rule. Some cases reuse a dataset to test a different assumption or readout.
+The 3 December 2026 replay covered **131 cases** on published measurements. Each case compares Hajduch and a standard reference on the same records with the same stated scoring rule. Some cases reuse a dataset to test a different assumption or readout.
 
 | Verdict against the case criterion | Cases |
 | --- | ---: |
-| Both pass | 72 |
-| Both have a gap | 44 |
+| Both pass | 77 |
+| Both have a gap | 46 |
 | Only the reference passes | 6 |
 | Only Hajduch passes | 2 |
 
 [Open the results CSV](measurement-results.csv) for each criterion, the specific reference, the errors in the observable’s units and both preparation modes. [Read how the tests work](../repo/publication/how-we-test.md).
+
+In the lunar case both leading predictions are zero. The measured Earth-minus-Moon ratio is (−0.8 ± 1.3) × 10⁻¹³. This explains the 100% relative error and the passing verdict. Five older cases also report the material transfer as an alternative with its signed residual. [Published lunar range fit](https://doi.org/10.1088/0264-9381/29/18/184004)
+
+The moving-source comparison now predicts the weak inertia of a closed material support and adds its two competing lunar predictions to the same lunar observation. The west–east gyro case uses another component of the earlier Gravity Probe B campaign. The two-satellite case scores the fitted 14-day orbital-plane rotation, with the formal error and the orbit team’s systematic budget entered separately. [Gravity Probe B drift](https://arxiv.org/abs/1105.3456) · [Fitted satellite arc and uncertainty](https://www.nature.com/articles/s41586-026-10715-0/tables/2)
+
+The GW170817 case forecasts signed Hanford strain quadratures from Livingston and Virgo. Frequency cancellation makes the pooled observed RMS small and the relative error large. The joint squared discrepancy of 0.615 is below 6.37, using the full donor and target covariance. Retaining three bands gives 1.33 against a 14.58 threshold, while zero response gives 67.05. [Published detector strain](https://dcc.ligo.org/LIGO-P1700349/public)
+
+The March 2020 Virgo rotor passes the five-frequency phase test for both prompt laws with a shared timing allowance. Applying the stored return to the near-field force gives 40.02 µs against an inferred 5.42 ± 3.77 µs statistically and an additional ±16.8 µs timing allowance. At ETH both descriptions predict the signs of all 24 reversed-shaft phases, and only four fall within the specified per-setting allowances. [Virgo phase calculation](../gravity/rotating_source/virgo_phase/records.py) · [ETH data release](https://doi.org/10.3929/ethz-b-000618524)
+
+For J0651 the joint squared residual of eleven held-out journal eclipse times is 28.49 against a 95% threshold of 19.68. Eight further observations recovered from the next season give 9.96 against 15.51. The two comparisons share the same four early physical controls and the radiation strength is fixed. [Eclipse dates, mass and tide uncertainties, and signed predictions](../gravity/compact_binary/j0651/README.md)
 
 ## All case results
 
@@ -141,6 +151,13 @@ The three error columns show the RMS residual of each prediction and the RMS dif
 | `hanford-gravity-light` · Eight optical-minus-gravity differences from the Y and X mirrors at swapped frequencies. | 8 | Laboratory source gravity | 93.4% | 100% | 6.87% | Pass / Pass | [Source](<https://arxiv.org/abs/2609.01917>) |
 | `saturn-linear-tide` · Two supplementary Saturn perihelion estimates with one linear force coefficient set from Mars. EPM estimated errors and INPOP postfit compatibility ranges are distinct. | 2 | Planetary ephemerides | 131% | 100% | 126% | Pass / Pass | [Source](<https://arxiv.org/abs/1306.5534>), [Source](<https://arxiv.org/abs/1108.5546>) |
 | `cassini-echo-tide` · 86 held-out Cassini round-trip range reductions at 84 distinct station/time tags, with Saturn orbit and radio delay calibrated before 2011. The extra tide uses Mars. | 86 | Planetary ephemerides | 39.3% | 38.8% | 1.26% | **Gap** / **Gap** | [Source](<https://ssd.jpl.nasa.gov/dat/planets/cassini_range_avg.txt>) |
+| `earth-moon-differential-fall` · Earth minus Moon, lunar laser range fit | 1 | General relativity | 100% | 100% | 0% | Pass / Pass | [Williams et al.](https://doi.org/10.1088/0264-9381/29/18/184004) |
+| `gpb-frame-dragging` · Four gyroscopes, pooled corrected west–east drift | 1 | General relativity | 5.43% | 5.38% | 0.0531% | Pass / Pass | [Everitt et al.](https://arxiv.org/abs/1105.3456) |
+| `lares-combined-nodes` · Spin-dependent 14-day nodal sum fitted to laser ranges | 1 | General relativity | 0.0304% | 0.0304% | 0% | Pass / Pass | [Ciufolini et al., Extended Data Table 2](https://www.nature.com/articles/s41586-026-10715-0/tables/2) |
+| `gw170817-hanford-quadratures` · Signed Hanford quadratures from two other instruments | 2 | General relativity | 1030% | 1030% | 0.0000200% | Pass / Pass | [Published cleaned strain](https://dcc.ligo.org/LIGO-P1700349/public) |
+| `virgo-rotor-phase` · Predict the five higher-frequency near-rotor phases | 5 | Newtonian gravity | 21.59% | 21.59% | 0% | Pass / Pass | [Virgo rotor and photon phases](https://arxiv.org/abs/2011.03728) |
+| `rotating-bars-directional-phase` · Predict both senses of opposed shaft rotation | 24 | Newtonian gravity | 23.73% | 23.79% | 0.103% | Gap / Gap | [ETH Fig. 4 and sweeps](https://doi.org/10.3929/ethz-b-000618524) |
+| `j0651-eclipse-arrivals` · Four early eclipses set the clock for eleven later arrivals | 11 | General relativity | 71.74% | 71.74% | 6.58e-11% | **Gap** / **Gap** | [Hermes et al., Table 2](https://doi.org/10.1088/2041-8205/757/2/L21) |
 
 ## Preparation sensitivity
 
