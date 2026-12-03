@@ -1,11 +1,11 @@
 # Simulator measurement results
 
-The 3 December 2026 replay covered **132 cases** on published measurements. Each case compares Hajduch and a standard reference on the same records with the same stated scoring rule. Some cases reuse a dataset to test a different assumption or readout.
+The 3 December 2026 replay covered **134 cases** on published measurements. Each case compares Hajduch and a standard reference on the same records with the same stated scoring rule. Some cases reuse a dataset to test a different assumption or readout.
 
 | Verdict against the case criterion | Cases |
 | --- | ---: |
 | Both pass | 78 |
-| Both have a gap | 46 |
+| Both have a gap | 48 |
 | Only the reference passes | 6 |
 | Only Hajduch passes | 2 |
 
@@ -22,6 +22,8 @@ The March 2020 Virgo rotor passes the five-frequency phase test for both prompt 
 For J0651 the joint squared residual of eleven held-out journal eclipse times is 28.49 against a 95% threshold of 19.68. Eight further observations recovered from the next season give 9.96 against 15.51. The two comparisons share the same four early physical controls and the radiation strength is fixed. [Eclipse dates, mass and tide uncertainties, and signed predictions](../gravity/compact_binary/j0651/README.md)
 
 For the absorbing drive, a suspended-sheet transmission measurement predicts a conductance of 62.13 μS on other samples. The substrate-corrected plateau is 61 ± 6 μS. Both the transferred and interband predictions pass. The associated second-pulse clock reading is a separate mathematical forecast. [Optical controls and signed predictions](../foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/README.md)
+
+The two photothermal cases record shared gaps by their stated criteria. For the coating, both unit-conversion calculations exceed the reported heat yield by 10.4 percentage points. For the pulse pair, the instantaneous and published fitted curves give 0.11% and 20.10% against a measured 18.44%. The fitted curve is 0.169 percentage points above the range of plotted ratios used for scoring. The paper supplies no pointwise error bars from which to assign significance. [Both records, signed residuals and calibrations](../foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/photothermal/README.md)
 
 ## All case results
 
@@ -161,6 +163,8 @@ The three error columns show the RMS residual of each prediction and the RMS dif
 | `rotating-bars-directional-phase` · Predict both senses of opposed shaft rotation | 24 | Newtonian gravity | 23.73% | 23.79% | 0.103% | Gap / Gap | [ETH Fig. 4 and sweeps](https://doi.org/10.3929/ethz-b-000618524) |
 | `j0651-eclipse-arrivals` · Four early eclipses set the clock for eleven later arrivals | 11 | General relativity | 71.74% | 71.74% | 6.58e-11% | **Gap** / **Gap** | [Hermes et al., Table 2](https://doi.org/10.1088/2041-8205/757/2/L21) |
 | `graphene-drive-conductance` · Transfer visible transmission to the independent infrared sheet-conductance plateau | 1 | Graphene electrodynamics | 1.84% | 0.240% | 2.09% | Pass / Pass | [Mak et al., three-sample conductance](https://doi.org/10.1103/PhysRevLett.101.196405) |
+| `graphene-photothermal-yield` · Unit thermal conversion on coated paper | 1 | Photothermal energy balance | 11.61% | 11.61% | 0.00% | Gap / Gap | [Gu and Zhong](https://doi.org/10.1038/s41377-023-01167-6) |
+| `graphene-pulse-pair-emission` · Broadband emission contrast at two pulse separations | 1 | Graphene hot-carrier emission | 99.41% | 9.00% | 108.41% | Gap / Gap | [Lui et al., Fig. 3](https://doi.org/10.1103/PhysRevLett.105.127404) |
 
 ## Preparation sensitivity
 

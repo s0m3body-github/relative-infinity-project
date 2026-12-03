@@ -34,9 +34,11 @@ Run `python3 -S -m gravity.compact_binary.j0651.records` to print the journal an
 
 Run `python3 -S -m foundations.local_dynamics.contact_clock.recoil.driven.absorbing_drive.optics` to compare the conductance inferred from visible transmission with the independent infrared measurement and the interband reference. [Graphene calibration and clock forecast](../foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/README.md)
 
+The coating calculation and the pulse-pair calculation print their observed quantities, signed residuals and calibration assumptions. Both measurements keep their scoring gaps. The heat protocol gives the local gate times and accepts independently calibrated apparatus records. [Run both measurement comparisons](../foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/photothermal/README.md#reproduction) · [Whole-assembly heat protocol](../foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/heat.md)
+
 ## Standard predictions on the same inputs
 
-The table records the full research replay, including the case-specific models and calibrations used for gravity, atomic and circuit experiments. Every case identifies the measured record, the reference used, the direct model difference and the verdict for each prediction. The optical-clock, two-photon, eclipse and graphene examples above reproduce their cases from the released inputs. [All 132 cases](measurement-results.md) · [Criteria and both preparation modes](measurement-results.csv) · [How the assumptions enter](../repo/publication/how-we-test.md)
+The table records the full research replay, including the case-specific models and calibrations used for gravity, atomic and circuit experiments. Every case identifies the measured record, the reference used, the direct model difference and the verdict for each prediction. The optical-clock, two-photon, eclipse and graphene examples above reproduce their cases from the released inputs. [All 134 cases](measurement-results.md) · [Criteria and both preparation modes](measurement-results.csv) · [How the assumptions enter](../repo/publication/how-we-test.md)
 
 | Reference laws and models | Examples of the records compared |
 | --- | --- |
