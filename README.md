@@ -2,16 +2,23 @@
 
 *Finite models of physical change, tested against measurements.*
 
-The simulator compares Hajduch with general relativity, circuit QED and other standard references on **122 cases drawn from dozens of published studies and data releases**. Both predictions meet the measurement criterion in **71 cases**. The common predictions include the shift of a raised optical clock and the timing of a cavity swap. [Complete measurement table](simulator/measurement-results.md)
+The simulator compares Hajduch with general relativity, circuit QED and other standard references on **124 cases drawn from dozens of published studies and data releases**. Both predictions meet the measurement criterion in **72 cases**. The common predictions include the shift of a raised optical clock and the timing of a cavity swap. [Complete measurement table](simulator/measurement-results.md)
 
-**[All 122 measurement cases](simulator/measurement-results.md)** · **[Run the simulator examples](simulator/core.md)** · [Space, change and the speed limit](repo/publication/basics.md) · [How we test](repo/publication/how-we-test.md)
+**[All 124 measurement cases](simulator/measurement-results.md)** · **[Run the simulator examples](simulator/core.md)** · [Space, change and the speed limit](repo/publication/basics.md) · [How we test](repo/publication/how-we-test.md)
+
+## Research update · 3 December 2026
+
+A clock on one falling body sends light to a second body and times its return. In a specified weak field, one local law gives both bodies’ recoil and the clock reading. We can bound how much the result changes as we divide space more finely. A separate test with an added mass rules out one proposed nonlinear gravity law. [One clock, two falling bodies — results and runnable calculations](repo/publication/2026-12-03-clock-and-gravity.md)
+
+The two new measurement cases ask whether an extra pull inferred from Mars helps predict Saturn’s motion. Both models pass the perihelion test. On later Cassini radio ranges their median errors are **60.84 m** with the extra pull and **58.01 m** with zero extra pull. Both miss the project’s **30 m** target. [Saturn, Cassini and the signed measurements](repo/publication/2026-12-03-clock-and-gravity.md#saturn-and-cassini)
 
 ## Selected results
 
-The 2 December 2026 replay also records **43 shared gaps**, **6 cases where only the reference passes** and **2 where only Hajduch passes**. Some cases reuse the same measurements to check a different assumption or readout. The verdict applies to the case's stated criterion. Some cases reuse the same measurements to check a different assumption or readout. The verdict applies to the case's stated criterion. [Full table with reference models and measurement sources](simulator/measurement-results.md)
+The 3 December 2026 replay also records **44 shared gaps**, **6 cases where only the reference passes** and **2 where only Hajduch passes**. Some cases reuse the same measurements to check a different assumption or readout. The verdict applies to the case's stated criterion. [Full table with reference models and measurement sources](simulator/measurement-results.md)
 
 | Measured record | Observation | Hajduch | Standard reference | Case verdict |
 | --- | ---: | ---: | --- | --- |
+| Three gravitational tugs per turn at Hanford’s fastest wheel setting, pN | 9.15 ± 0.24 | 8.975, two source bytes | 9.06 ± 0.09, published Newtonian multipoles | Both pass on all five three-tug amplitudes |
 | Optical clock lifted 33 cm, fractional shift in 10⁻¹⁷ | +4.1 ± 1.6 | +3.5983 | +3.5983, general relativity | Both pass |
 | Gravity Probe B joint north–south gyroscope drift, milliarcseconds per year | −6601.8 ± 18.3 | −6608.01 | −6606.1, mission GR prediction | Both pass |
 | Cavity swap time at photon occupation 2, ns | 17.8092 | 17.0079 | 17.0079, circuit QED | Both pass the timing test across all 14 higher occupations |

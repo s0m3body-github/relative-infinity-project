@@ -1,11 +1,11 @@
 # Simulator measurement results
 
-The 2 December 2026 replay covered **122 cases** on published measurements. Each case compares Hajduch and a standard reference on the same records with the same stated scoring rule. Some cases reuse a dataset to test a different assumption or readout.
+The 3 December 2026 replay covered **124 cases** on published measurements. Each case compares Hajduch and a standard reference on the same records with the same stated scoring rule. Some cases reuse a dataset to test a different assumption or readout.
 
 | Verdict against the case criterion | Cases |
 | --- | ---: |
-| Both pass | 71 |
-| Both have a gap | 43 |
+| Both pass | 72 |
+| Both have a gap | 44 |
 | Only the reference passes | 6 |
 | Only Hajduch passes | 2 |
 
@@ -136,9 +136,11 @@ The three error columns show the RMS residual of each prediction and the RMS dif
 | `hydrogen-exchange-lifetime` · Three hydrogen 2p lifetimes using the collision target's dipole. | 3 | Atomic radiation | 1.51% | 1.51% | 0.00019% | Pass / Pass | [Source](<https://doi.org/10.1103/PhysRev.148.1>), [Source](<https://doi.org/10.1103/PhysRev.175.44>), [Source](<https://scholarworks.montana.edu/bitstreams/1688fed3-372b-4ed8-b97f-9037237da4dd/download#page=140>) |
 | `deuterium-impact-photon-stokes` · 27 reduced linear and circular Stokes components at nine angles in the 2004 experiment. | 27 | Electron–atom coincidences | 43.9% | 45% | 6.92% | **Gap** / **Gap** | [Source](<https://doi.org/10.1088/0953-4075/37/9/010>) |
 | `hydrogen-impact-photon-correlation` · 24 linear correlations from the corrected figure for the 1981 experiment. | 24 | Electron–atom coincidences | 8.88% | 9.5% | 2.37% | **Gap** / **Gap** | [Source](<https://doi.org/10.1088/0953-4075/39/20/C01>) |
-| `hanford-rotor-2f` · Measured second-harmonic force amplitudes from the rotating Hanford gravity calibrator. | 4 | Laboratory source gravity | 6.71% | 6.93% | 0.499% | Pass / Pass | [Source](<https://doi.org/10.1103/PhysRevD.104.082006>) |
-| `hanford-rotor-3f` · Measured third-harmonic force amplitudes from the rotating Hanford gravity calibrator. | 5 | Laboratory source gravity | 1.46% | 1.52% | 0.911% | Pass / Pass | [Source](<https://doi.org/10.1103/PhysRevD.104.082006>) |
-| `hanford-gravity-light` · Arm response differences for eight swapped-frequency pairs of gravity and radiation-pressure drives. | 8 | Laboratory source gravity | 93.4% | 100% | 6.87% | Pass / Pass | [Source](<https://arxiv.org/abs/2609.01917>) |
+| `hanford-rotor-2f` · Four twice-per-turn force peaks forecast from two survey-derived source bytes. | 4 | Laboratory source gravity | 6.66% | 6.93% | 0.63% | Pass / Pass | [Source](<https://doi.org/10.1103/PhysRevD.104.082006>) |
+| `hanford-rotor-3f` · Five three-times-per-turn force peaks forecast from the same two survey-derived source bytes. | 5 | Laboratory source gravity | 1.46% | 1.52% | 0.941% | Pass / Pass | [Source](<https://doi.org/10.1103/PhysRevD.104.082006>) |
+| `hanford-gravity-light` · Eight optical-minus-gravity differences from the Y and X mirrors at swapped frequencies. | 8 | Laboratory source gravity | 93.4% | 100% | 6.87% | Pass / Pass | [Source](<https://arxiv.org/abs/2609.01917>) |
+| `saturn-linear-tide` · Two supplementary Saturn perihelion estimates with one linear force coefficient set from Mars. EPM estimated errors and INPOP postfit compatibility ranges are distinct. | 2 | Planetary ephemerides | 131% | 100% | 126% | Pass / Pass | [Source](<https://arxiv.org/abs/1306.5534>), [Source](<https://arxiv.org/abs/1108.5546>) |
+| `cassini-echo-tide` · 86 held-out Cassini round-trip range reductions at 84 distinct station/time tags, with Saturn orbit and radio delay calibrated before 2011. The extra tide uses Mars. | 86 | Planetary ephemerides | 39.3% | 38.8% | 1.26% | **Gap** / **Gap** | [Source](<https://ssd.jpl.nasa.gov/dat/planets/cassini_range_avg.txt>) |
 
 ## Preparation sensitivity
 
