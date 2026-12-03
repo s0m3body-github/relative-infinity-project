@@ -1,11 +1,11 @@
 # Simulator measurement results
 
-The 3 December 2026 replay covered **134 cases** on published measurements. Each case compares Hajduch and a standard reference on the same records with the same stated scoring rule. Some cases reuse a dataset to test a different assumption or readout.
+The 3 December 2026 replay covered **135 cases** on published measurements. Each case compares Hajduch and a standard reference on the same records with the same stated scoring rule. Some cases reuse a dataset to test a different assumption or readout.
 
 | Verdict against the case criterion | Cases |
 | --- | ---: |
 | Both pass | 78 |
-| Both have a gap | 48 |
+| Both have a gap | 49 |
 | Only the reference passes | 6 |
 | Only Hajduch passes | 2 |
 
@@ -24,6 +24,8 @@ For J0651 the joint squared residual of eleven held-out journal eclipse times is
 For the absorbing drive, a suspended-sheet transmission measurement predicts a conductance of 62.13 μS on other samples. The substrate-corrected plateau is 61 ± 6 μS. Both the transferred and interband predictions pass. The associated second-pulse clock reading is a separate mathematical forecast. [Optical controls and signed predictions](../foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/README.md)
 
 The two photothermal cases record shared gaps by their stated criteria. For the coating, both unit-conversion calculations exceed the reported heat yield by 10.4 percentage points. For the pulse pair, the instantaneous and published fitted curves give 0.11% and 20.10% against a measured 18.44%. The fitted curve is 0.169 percentage points above the range of plotted ratios used for scoring. The paper supplies no pointwise error bars from which to assign significance. [Both records, signed residuals and calibrations](../foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/photothermal/README.md)
+
+West et al. recorded a second calorimeter’s temperature rise, normalized to power supplied to the primary calorimeter. At 32 s the laser trace was 1.295 times its 28 s value. Subtracting the matched electrical-heater run gave 1.011 relative to the 28 s difference. The one-second update and continuous cooling model both reproduce the 32 s reading. Both miss the 8 s and 20 s readings with a two-pixel allowance per plotted marker. The paper gives no pointwise experimental errors. [Measured trace and joint comparison](../foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/guard/README.md#a-published-test-of-the-second-calorimeter)
 
 ## All case results
 
@@ -165,6 +167,7 @@ The three error columns show the RMS residual of each prediction and the RMS dif
 | `graphene-drive-conductance` · Transfer visible transmission to the independent infrared sheet-conductance plateau | 1 | Graphene electrodynamics | 1.84% | 0.240% | 2.09% | Pass / Pass | [Mak et al., three-sample conductance](https://doi.org/10.1103/PhysRevLett.101.196405) |
 | `graphene-photothermal-yield` · Unit thermal conversion on coated paper | 1 | Photothermal energy balance | 11.61% | 11.61% | 0.00% | Gap / Gap | [Gu and Zhong](https://doi.org/10.1038/s41377-023-01167-6) |
 | `graphene-pulse-pair-emission` · Broadband emission contrast at two pulse separations | 1 | Graphene hot-carrier emission | 99.41% | 9.00% | 108.41% | Gap / Gap | [Lui et al., Fig. 3](https://doi.org/10.1103/PhysRevLett.105.127404) |
+| `laser-calorimeter-guard` · Timed laser-minus-heater signal in the external collector | 6 | Laser calorimetry | 7.60% | 7.62% | 0.0763% | Gap / Gap | [West et al., Fig. 9](https://doi.org/10.6028/jres.076A.002) |
 
 ## Preparation sensitivity
 

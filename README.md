@@ -2,11 +2,15 @@
 
 *Finite models of physical change, tested against measurements.*
 
-The simulator compares Hajduch with general relativity, circuit QED and other standard references on **134 cases drawn from dozens of published studies and data releases**. Both predictions meet the measurement criterion in **78 cases**. The common predictions include the shift of a raised optical clock and the timing of a cavity swap. [Complete measurement table](simulator/measurement-results.md)
+The simulator compares Hajduch with general relativity, circuit QED and other standard references on **135 cases drawn from dozens of published studies and data releases**. Both predictions meet the measurement criterion in **78 cases**. The common predictions include the shift of a raised optical clock and the timing of a cavity swap. [Complete measurement table](simulator/measurement-results.md)
 
-**[All 134 measurement cases](simulator/measurement-results.md)** · **[Run the simulator examples](simulator/core.md)** · [Space, change and the speed limit](repo/publication/basics.md) · [How we test](repo/publication/how-we-test.md)
+**[All 135 measurement cases](simulator/measurement-results.md)** · **[Run the simulator examples](simulator/core.md)** · [Space, change and the speed limit](repo/publication/basics.md) · [How we test](repo/publication/how-we-test.md)
 
 ## Research update · 3 December 2026
+
+**One external detector can test whether energy escaped the graphene sheet and frame by 12.509 ps.** A detector can collect just part of what leaves if its early signal exceeds the combined allowances for prompt scatter, later light and energy returning to the assembly. In a synthetic calibration for the later pulse, a lower reading bound above **0.41749 fJ** establishes a shortfall exceeding one percentage point of the full optical deposit. At **0.60 fJ** the assembly could hold at most **11.65%** of that deposit. Complete retention predicts at least **13.03%** across the stated timing uncertainty. The whole-assembly measurements at 12.509 ps and through 65.323 ps remain open. [Energy balance and worked example](foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/guard/README.md)
+
+West and colleagues tested a second calorimeter with separate laser and electrical heating runs. At 32 s, two seconds after shutoff, the raw laser signal was **1.295** times its 28 s value. After subtracting the heater response the ratio was **1.011**. Both cooling calculations agree at 32 s and miss the 8 s and 20 s readings under the stated figure-reading allowance. This gives the graphene experiment a control to measure independently on its own collector. [Measured trace and predictions](foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/guard/README.md#a-published-test-of-the-second-calorimeter) · [West et al., Fig. 9](https://doi.org/10.6028/jres.076A.002)
 
 **Graphene’s visible emission depends on pulse history.** Lui and colleagues measured **18.44%** more emitted energy near 100 fs separation than near 275 fs. At the characterized pulse width, the instantaneous power law gives **0.11%**, with a **1.63%** upper bound over exponents 2 to 3. The authors’ fitted electron–phonon curve gives **20.10%**. The trace has no published pointwise errors. [Measured and calculated curves](foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/photothermal/README.md#can-an-instantaneous-rule-predict-the-second-pulse)
 
@@ -28,7 +32,7 @@ The Saturn and Cassini cases ask whether an extra pull inferred from Mars helps 
 
 ## Selected results
 
-The 3 December 2026 replay also records **48 shared gaps**, **6 cases where only the reference passes** and **2 where only Hajduch passes**. Some cases reuse the same measurements to check a different assumption or readout. The verdict applies to the case's stated criterion. [Full table with reference models and measurement sources](simulator/measurement-results.md)
+The 3 December 2026 replay also records **49 shared gaps**, **6 cases where only the reference passes** and **2 where only Hajduch passes**. Some cases reuse the same measurements to check a different assumption or readout. The verdict applies to the case's stated criterion. [Full table with reference models and measurement sources](simulator/measurement-results.md)
 
 | Measured record | Observation | Hajduch | Standard reference | Case verdict |
 | --- | ---: | ---: | --- | --- |
