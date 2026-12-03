@@ -27,6 +27,20 @@ An earlier proposal applied the sine and hyperbolic sine directly to the geometr
 
 A different question is how much information a clock needs when the tide is already specified. Let the first return occur within a time $T$ and let the constant directional tide $k$ satisfy $|k|T^2\leq 1/4$. Eight bits suffice to predict the ratio of the second return time to twice the first within **0.001**. Seven bits cannot meet that tolerance across the full range. A changing tide can produce the same two returns. [Finite clock calculation](../../foundations/local_dynamics/free_clock/radar.py)
 
+## A shorter rule for one clock
+
+The ordinary signed-angle Regge calculation does give a clock reading when mass is added. Keep the four angular sectors, their boundary rods and the proper-time rule for matter fixed. At each time subdivision, calibrate the empty clock to $\sqrt{33/4}$, then add the mass. Once that preparation is specified, one quadratic approximates the time-refined count across the full mass range. In units set by the boundary length $L$, let $\mu=Gm/(c^2L)$ and $t=25\mu$. For $0\leq t\leq 1$ the rule is
+
+$$
+\tau_{\rm short}(t)=\sqrt{33/4}+\frac{t(4-5t)}{400}.
+$$
+
+At half load the model clock gains time, and at full load it loses time. At full load the shortcut gives **2.86978132**, and the time-refined calculation gives **2.86966894**. The coefficients were rounded from three model calculations. An interval calculation then checked 65 mass values and bounded the curvature between each neighbouring pair. It guarantees an **absolute error of 0.000174** across the whole interval. A straight line must give the average of its endpoint values at half load. The model departs far enough from that average that every straight line has worst-case error of at least **0.0015767**. [Study and clock readout](../../foundations/local_dynamics/free_clock/blocking/README.md) · [Error proof](../../foundations/local_dynamics/free_clock/blocking/bounds.md#empty-calibration-and-a-finite-rule-for-every-mass) · [Certificate values](../../foundations/local_dynamics/free_clock/blocking/results/proof.json)
+
+The calculation also shows which details still matter. At full load the 16-cell clock gains time and the 32-cell clock loses time relative to the empty clock. On four cells, distorting the outer ring while preserving its mean squared rod length and empty calibration changes the loaded count by **0.00441236**. The shortcut describes the regular boundary as it is subdivided in time. It is a model result within discrete GR. [Finite clock readings](../../foundations/local_dynamics/free_clock/blocking/results/readings.json) · [Shape control](../../foundations/local_dynamics/free_clock/blocking/results/shape.json)
+
+![The full-load clock changes sign as time subdivisions get finer. Across the mass interval, the quadratic tracks the refined model reading.](../../foundations/local_dynamics/free_clock/blocking/results/clock.png)
+
 ## Saturn and Cassini
 
 At LIGO Hanford a wheel tugged a suspended mirror twice and three times per turn. Two one-byte numbers derived from the wheel survey give peak forces of **19.043 and 8.975 piconewtons**. The four measured two-tug amplitudes and five three-tug amplitudes all fall within two quoted measurement errors of those predictions. The wheel’s absolute phase was unavailable. [Hanford forces and signed residuals](../../gravity/rotating_source/results/signed.csv) · [Experiment and metrology](https://arxiv.org/abs/2107.00141)
@@ -47,6 +61,13 @@ From the repository root, the mass-added clock uses the Python standard library.
 
 ```sh
 python3 -S -m foundations.local_dynamics.free_clock.action
+```
+
+For the signed-angle reference, the first command gives the clock interval at full load. The second reproduces the error certificate.
+
+```sh
+python3 -S -m foundations.local_dynamics.free_clock.blocking.readout 0.04
+python3 -S -m foundations.local_dynamics.free_clock.blocking.proof --jobs 4
 ```
 
 In a Python environment with the [weak-field dependencies](../../gravity/vacuum_wave/requirements.txt), these commands calculate the two recoils, echo times and refinement bounds.

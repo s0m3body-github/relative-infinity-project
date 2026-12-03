@@ -10,6 +10,8 @@ The simulator compares Hajduch with general relativity, circuit QED and other st
 
 A clock on one falling body sends light to a second body and times its return. In a specified weak field, one local law gives both bodies’ recoil and the clock reading. We can bound how much the result changes as we divide space more finely. A separate test with an added mass rules out one proposed nonlinear gravity law. [One clock, two falling bodies — results and runnable calculations](repo/publication/2026-12-03-clock-and-gravity.md)
 
+Fix the rods around the clock in four regular angular sectors and calibrate it when empty. In the signed-angle Regge formulation of discrete GR, a quadratic in the added mass then gives the time-refined reading to within **0.000174** clock units across the tested range. Any straight line misses by at least **0.0015767** somewhere in that range. [A shorter rule for one clock](repo/publication/2026-12-03-clock-and-gravity.md#a-shorter-rule-for-one-clock) · [Formula, assumptions and code](foundations/local_dynamics/free_clock/blocking/README.md)
+
 The two new measurement cases ask whether an extra pull inferred from Mars helps predict Saturn’s motion. Both models pass the perihelion test. On later Cassini radio ranges their median errors are **60.84 m** with the extra pull and **58.01 m** with zero extra pull. Both miss the project’s **30 m** target. [Saturn, Cassini and the signed measurements](repo/publication/2026-12-03-clock-and-gravity.md#saturn-and-cassini)
 
 ## Selected results
