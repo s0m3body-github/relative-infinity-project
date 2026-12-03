@@ -2,13 +2,17 @@
 
 ## Space gives events a place
 
-Stand in a lab and locate two mirrors. Three spatial directions are enough to describe their positions. A ruler measures their separation. A light pulse that leaves one mirror and returns to it gives another record of that separation once the clock and the light path are calibrated. These records give a physical meaning to the coordinates used in the calculation.
+Lay a short ruler beside two marks at rest on a lab bench. Its graduations give their separation in the bench’s rest frame. For two distant mirrors, a spatial length requires a choice of simultaneous events on the mirrors’ paths and a spatial path joining those events.
+
+One mirror can also carry a clock. Send a flash from that mirror, reflect it at the far mirror and read the same clock when the flash returns. Half the elapsed proper time multiplied by the vacuum speed of light, $c\,\Delta\tau/2$, defines the clock’s **radar distance** to the reflection event. For mirrors at rest in a flat, inertial lab this agrees with the straight ruler length. With relative motion, acceleration or a changing gravitational field the two procedures can give different answers. [Perlick’s radar construction](https://arxiv.org/abs/0708.0170)
+
+LIGO compares light returning along two arms. The photodetector records interference determined by the phase difference where the beams recombine. For a weak plane gravitational wave, initially stationary, freely falling mirrors can keep fixed positions in transverse-traceless coordinates. In a local frame attached to the detector, nearby free mirrors have tidal relative acceleration. Both descriptions predict the same phase difference. [LIGO’s description of the measurement](https://ligo.org/gravitational-wave-science/) · [Rakhmanov’s calculation in both frames](https://arxiv.org/abs/gr-qc/0406009)
 
 ## A clock counts one change so we can measure another
 
 Start a process and a reference clock at the same event. When the process ends, read the clock. If it counted 100 cycles, the process took 100 reference cycles. Calibrate that reference in seconds and you can report a duration or a rate. Two clocks that travel different paths can meet again and show different totals. Each total is a physical record carried by its clock.
 
-The two events and the count between them suffice to express the comparison. Hajduch takes this as a starting point for physical laws. In this proposal, time has no independent existence as a dimension that advances the universe. We still measure duration because a calibrated clock gives us a repeatable way to compare one process with another. The proposal describes local change using three spatial dimensions, a computational dimension for distinguishable internal changes, and gravitational potential. [Plain-language introduction](../../foundations/five_dimensional_model/Hajduch_in_Plain_Words.pdf)
+General relativity predicts what an ideal clock records from the proper time along its path, whether anyone watches or reads it later. Hajduch proposes that duration emerges from comparisons of local changes and that physical laws can dispense with an independent time dimension. Counting cycles motivates this proposal. Its physical test requires a law specifying how the clock ticks and how two clocks exchange signals. The proposed ingredients are three spatial dimensions, a computational capacity for distinguishable internal changes, and gravitational potential, defined relative to a reference in the stationary examples. [Plain-language introduction](../../foundations/five_dimensional_model/Hajduch_in_Plain_Words.pdf)
 
 ## The same speed limit applies to light
 
@@ -28,4 +32,4 @@ A finite calculation specifies the observable, the allowed measurement, and the 
 
 The physically necessary information can change with the measurement. Once an emitted dipole photon's polarization is known in a selected scattering bin, three bytes suffice to preserve each ideal binary analyzer probability to within 0.00340. Predicting that polarization from the incoming particles requires a collision calculation.
 
-The intervals and cells in the current calculations have specified numerical resolutions. Establishing a physical cell size would require a separate physical law or measurement. The question of how one local law could govern both matter and its gravitational field remains open. [How we test a rule](how-we-test.md)
+Finite elements already let us approximate continuum equations on a mesh. A bound on one clock reading tells us how coarse a calculation can be for that instrument. A physical size for an elementary cell or a common law for matter and gravity would require independent evidence. [The geometry and assumptions of the clock calculation](how-we-test.md#what-the-regge-clock-assumes)

@@ -27,11 +27,13 @@ The 3 December 2026 replay also records **44 shared gaps**, **6 cases where only
 | 2021 neutron Ramsey transition, Hz | 972.81 ± 0.12 | 972.328 | 972.340, quantum mechanics in a Newtonian field | Both have a gap |
 | Hydrogen elastic-to-excitation ratio at 100 eV and 60° | 14.8 ± 0.8 | 17.4576 | 15.0, published coupled-channel calculation | Only the reference passes the six-ratio case |
 
-Coverage includes relativistic clock shifts, light bending and orbits, weak gravity and material free fall, atomic spectra and collisions, and coherent exchanges and readouts in quantum systems. The case table gives the errors against data and the direct difference between predictions. In 48 cases the reported predictions coincide point by point. The agreement applies to the specified regimes and physical inputs. [Coverage by reference](simulator/core.md#standard-predictions-on-the-same-inputs) · [Results and criteria as CSV](simulator/measurement-results.csv)
+Coverage includes relativistic clock shifts, light bending and orbits, weak gravity and material free fall, atomic spectra and collisions, and coherent exchanges and readouts in quantum systems. The case table gives the errors against data and the direct difference between predictions. In 48 cases the reported predictions coincide point by point. A measurement that matches a shared prediction checks both models together. Distinguishing their mechanisms requires a difference the instrument can resolve given the preparation uncertainties. [Coverage by reference](simulator/core.md#standard-predictions-on-the-same-inputs) · [Results and criteria as CSV](simulator/measurement-results.csv)
 
 ## What we want to calculate
 
 Given the state of a region and the influences that reach it, can we predict what a clock or detector there would record, even when we cannot go there to read it? General relativity already calculates local records along specified paths. Hajduch asks whether a finite local law can recover those records and show how much physical information the calculation needs to reach a stated accuracy. [Space, change and the speed limit](repo/publication/basics.md) · [Plain-language introduction](foundations/five_dimensional_model/Hajduch_in_Plain_Words.pdf)
+
+In GR, a clock can send a flash to a mirror and record its return. The elapsed time belongs to that one clock. Its radar distance and a spatial length on a chosen slice are two different procedures. For the mass-loaded clock we assume discrete GR and proper-time matter, then prove how much of the interior geometry the calculation can omit. A common origin for gravity and ticking in Hajduch’s proposed exchanges is still an open question. [Ruler length, radar distance and LIGO’s phase signal](repo/publication/basics.md#space-gives-events-a-place) · [Mathematical assumptions and a change of apparatus](repo/publication/how-we-test.md#what-the-regge-clock-assumes)
 
 ## Test-driven research
 
