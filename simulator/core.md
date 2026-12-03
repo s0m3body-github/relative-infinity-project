@@ -38,9 +38,11 @@ The coating calculation and the pulse-pair calculation print their observed quan
 
 Run `python3 -S -m foundations.local_dynamics.contact_clock.recoil.driven.absorbing_drive.guard.west` for the six West et al. readings scored after one gain calibration. The JSON includes the two early misses in each cooling calculation. The detector protocol also has a runnable synthetic example for an interrupted graphene pulse. [Calorimeter data and example commands](../foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/guard/README.md#reproduce-the-result)
 
+The early-plasma example calculates polarized scattering on 14 directions and prints the exact shear coefficient as a fraction. The polarization and FIRAS examples score the measured spectra using the frozen transfer calculations. The DESI example shows how the galaxy ruler was calibrated. [Run the collision and both microwave comparisons](../cosmology/expansion_rate/acoustic/recombination/README.md#reproduction) · [Run the DESI distance test](../cosmology/expansion_rate/acoustic/README.md#data-and-reproduction)
+
 ## Standard predictions on the same inputs
 
-The table records the full research replay, including the case-specific models and calibrations used for gravity, atomic and circuit experiments. Every case identifies the measured record, the reference used, the direct model difference and the verdict for each prediction. The optical-clock, two-photon, eclipse and graphene examples above reproduce their cases from the released inputs. [All 135 cases](measurement-results.md) · [Criteria and both preparation modes](measurement-results.csv) · [How the assumptions enter](../repo/publication/how-we-test.md)
+The table records the full research replay, including the case-specific models and calibrations used for gravity, atomic and circuit experiments. Every case identifies the measured record, the reference used, the direct model difference and the verdict for each prediction. The optical-clock, two-photon, eclipse and graphene examples above reproduce their cases from the released inputs. [All 138 cases](measurement-results.md) · [Criteria and both preparation modes](measurement-results.csv) · [How the assumptions enter](../repo/publication/how-we-test.md)
 
 | Reference laws and models | Examples of the records compared |
 | --- | --- |

@@ -1,13 +1,13 @@
 # Simulator measurement results
 
-The 3 December 2026 replay covered **135 cases** on published measurements. Each case compares Hajduch and a standard reference on the same records with the same stated scoring rule. Some cases reuse a dataset to test a different assumption or readout.
+The 3 December 2026 replay covered **138 cases** on published measurements. Each case compares Hajduch and a standard reference on the same records with the same stated scoring rule. Some cases reuse a dataset to test a different assumption or readout.
 
 | Verdict against the case criterion | Cases |
 | --- | ---: |
 | Both pass | 78 |
 | Both have a gap | 49 |
-| Only the reference passes | 6 |
-| Only Hajduch passes | 2 |
+| Only the reference passes | 8 |
+| Only Hajduch passes | 3 |
 
 [Open the results CSV](measurement-results.csv) for each criterion, the specific reference, the errors in the observable’s units and both preparation modes. [Read how the tests work](../repo/publication/how-we-test.md).
 
@@ -28,6 +28,10 @@ The two photothermal cases record shared gaps by their stated criteria. For the 
 West et al. recorded a second calorimeter’s temperature rise, normalized to power supplied to the primary calorimeter. At 32 s the laser trace was 1.295 times its 28 s value. Subtracting the matched electrical-heater run gave 1.011 relative to the 28 s difference. The one-second update and continuous cooling model both reproduce the 32 s reading. Both miss the 8 s and 20 s readings with a two-pixel allowance per plotted marker. The paper gives no pointwise experimental errors. [Measured trace and joint comparison](../foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/guard/README.md#a-published-test-of-the-second-calorimeter)
 
 ## All case results
+
+The DESI case uses 13 distances in units of the early acoustic ruler. With that ruler and the microwave matter fraction fixed by external calibration, replacing the microwave rate with the local-network rate gives χ² = 58.41. The microwave reference gives 20.56 on the same data. The joint 95% threshold is 22.36. [Observations and the conditional Hajduch trial](../cosmology/expansion_rate/acoustic/README.md)
+
+In the polarization case the paired standard uses the same late rate and matter density. The WMAP-calibrated standard passes on the same 50 bands, and nonlinear shifts of the external parameters materially improve the common-input control. The FIRAS case separately rejects the all-photon-heating branch of the mass trial. Its percentage errors use a nearly zero, negative central observation. The signed y values and systematic-inclusive upper limit determine its interpretation. [Polarization controls](../cosmology/expansion_rate/acoustic/recombination/README.md) · [Microwave energy](../cosmology/expansion_rate/acoustic/recombination/energy.md)
 
 The three error columns show the RMS residual of each prediction and the RMS difference between the predictions, each divided by the RMS measured value and expressed as a percent. A zero in the difference column means the reported predictions coincide point by point. A dash marks an unavailable aggregate, for example when a prediction is unresolved or the observation is an interval. The Pass or Gap verdict comes from the stated criterion for that measurement.
 
@@ -168,6 +172,9 @@ The three error columns show the RMS residual of each prediction and the RMS dif
 | `graphene-photothermal-yield` · Unit thermal conversion on coated paper | 1 | Photothermal energy balance | 11.61% | 11.61% | 0.00% | Gap / Gap | [Gu and Zhong](https://doi.org/10.1038/s41377-023-01167-6) |
 | `graphene-pulse-pair-emission` · Broadband emission contrast at two pulse separations | 1 | Graphene hot-carrier emission | 99.41% | 9.00% | 108.41% | Gap / Gap | [Lui et al., Fig. 3](https://doi.org/10.1103/PhysRevLett.105.127404) |
 | `laser-calorimeter-guard` · Timed laser-minus-heater signal in the external collector | 6 | Laser calorimetry | 7.60% | 7.62% | 0.0763% | Gap / Gap | [West et al., Fig. 9](https://doi.org/10.6028/jres.076A.002) |
+| `desi-acoustic-ruler` · Galaxy and Lyman-α distances in units of the drag horizon | 13 | Flat ΛCDM | 7.65% | 1.93% | 8.69% | Gap / Pass | [DESI DR2](https://doi.org/10.1103/tr6y-kpc6) |
+| `spt-electron-scale` · EE damping tail with one low-band calibration | 50 | Ordinary electron at the same late inputs | 2.82% | 23.32% | 24.72% | Pass / Gap | [SPT-3G D1](https://doi.org/10.1103/7wt3-9v2y) |
+| `firas-electron-energy` · All electron rest-energy release to a thermal y distortion at z = 50 | 1 | Thermal Compton scattering | 10965.26% | 277.00% | 10688.26% | Gap / Pass | [Fixsen et al.](https://doi.org/10.1086/178173) |
 
 ## Preparation sensitivity
 

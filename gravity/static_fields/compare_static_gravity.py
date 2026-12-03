@@ -13,6 +13,19 @@ def root_bounds(value, scale):
     return lower, upper
 
 
+def cube_root_bounds(a, scale):
+    # Integer bisection halves a finite bracket, including exact endpoint roots.
+    n = a * scale**3
+    lo, hi = 0, (a + 1) * scale
+    while hi - lo > 1:
+        mid = (lo + hi) // 2
+        if mid**3 <= n:
+            lo = mid
+        else:
+            hi = mid
+    return Fraction(lo, scale), Fraction(lo if lo**3 == n else hi, scale)
+
+
 def compare(inner, outer, cells=4096):
     """Bound fractional differences for this uniform mesh and every refinement."""
     a, b = rational(inner), rational(outer)

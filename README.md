@@ -2,11 +2,17 @@
 
 *Finite models of physical change, tested against measurements.*
 
-The simulator compares Hajduch with general relativity, circuit QED and other standard references on **135 cases drawn from dozens of published studies and data releases**. Both predictions meet the measurement criterion in **78 cases**. The common predictions include the shift of a raised optical clock and the timing of a cavity swap. [Complete measurement table](simulator/measurement-results.md)
+The simulator compares Hajduch with general relativity, circuit QED and other standard references on **138 cases drawn from dozens of published studies and data releases**. Both predictions meet the measurement criterion in **78 cases**. The common predictions include the shift of a raised optical clock and the timing of a cavity swap. [Complete measurement table](simulator/measurement-results.md)
 
-**[All 135 measurement cases](simulator/measurement-results.md)** · **[Run the simulator examples](simulator/core.md)** · [Space, change and the speed limit](repo/publication/basics.md) · [How we test](repo/publication/how-we-test.md)
+**[All 138 measurement cases](simulator/measurement-results.md)** · **[Run the simulator examples](simulator/core.md)** · [Space, change and the speed limit](repo/publication/basics.md) · [How we test](repo/publication/how-we-test.md)
 
 ## Research update · 3 December 2026
+
+**Fourteen photon directions reproduce the standard shear contribution to photon diffusion.** In the tightly coupled plasma, polarized Thomson scattering on these directions gives exactly **16/15** and transfers the lost photon momentum to matter. The same photon pressure and baryon loading set the sound speed. The full microwave spectrum uses HyRec for recombination and CLASS for radiation transport and lensing. [Exact collision calculation and its angular limit](cosmology/expansion_rate/acoustic/recombination/collision.md)
+
+With the high local expansion rate, fitting the DESI galaxy ruler requires an early electron mass **4.98% higher** (±1.13 percentage points). At last scattering the trial gives **135.53 Mpc** of comoving sound travel and a **6.73 Mpc** photon diffusion length. Twelve South Pole Telescope polarization bands set one gain. On 50 withheld bands the trial gives **χ² = 47.68**, and standard physics calibrated with WMAP gives **44.91**, against the same 67.50 cutoff. The broader microwave-plus-DESI fit allowing curvature gives a smaller mass increase, **1.89% ± 1.02 percentage points**. [Bands, calibrations and conventional alternatives](cosmology/expansion_rate/acoustic/recombination/README.md) · [SPT data release](https://lambda.gsfc.nasa.gov/product/spt/spt3g_d1_bandp_liklyhood_info.html)
+
+Restoring the electron’s present mass at the assumed redshift of 50 releases **22.32 ± 5.08 keV per nucleon**. COBE/FIRAS excludes converting all of it promptly into a thermal microwave distortion. A recent reanalysis allows **4.87%** at the central calibration, or **8.4%** with the stated joint error allowance. What supplied and recovered the rest energy remains open. [Energy account and 43-frequency reconstruction](cosmology/expansion_rate/acoustic/recombination/energy.md) · [FIRAS reanalysis](https://arxiv.org/abs/2512.03038)
 
 **One external detector can test whether energy escaped the graphene sheet and frame by 12.509 ps.** A detector can collect just part of what leaves if its early signal exceeds the combined allowances for prompt scatter, later light and energy returning to the assembly. In a synthetic calibration for the later pulse, a lower reading bound above **0.41749 fJ** establishes a shortfall exceeding one percentage point of the full optical deposit. At **0.60 fJ** the assembly could hold at most **11.65%** of that deposit. Complete retention predicts at least **13.03%** across the stated timing uncertainty. The whole-assembly measurements at 12.509 ps and through 65.323 ps remain open. [Energy balance and worked example](foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/guard/README.md)
 
@@ -32,7 +38,7 @@ The Saturn and Cassini cases ask whether an extra pull inferred from Mars helps 
 
 ## Selected results
 
-The 3 December 2026 replay also records **49 shared gaps**, **6 cases where only the reference passes** and **2 where only Hajduch passes**. Some cases reuse the same measurements to check a different assumption or readout. The verdict applies to the case's stated criterion. [Full table with reference models and measurement sources](simulator/measurement-results.md)
+The 3 December 2026 replay also records **49 shared gaps**, **8 cases where only the reference passes** and **3 where only Hajduch passes**. Some cases reuse the same measurements to check a different assumption or readout. The verdict applies to the case's stated criterion. [Full table with reference models and measurement sources](simulator/measurement-results.md)
 
 | Measured record | Observation | Hajduch | Standard reference | Case verdict |
 | --- | ---: | ---: | --- | --- |
