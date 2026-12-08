@@ -4,13 +4,11 @@ Can a finite rule for the exchange between neighbouring regions predict what a c
 
 ## Current research
 
-**A revised hydrogen atom recovers the third-shell measurements at 54.4 eV.** An incoming electron can leave hydrogen in several excited states. Replacing three orbital shapes using isolated-atom physics brings all 17 angular readings and all three integrated readings inside the experimental two-bar bands on the primary 34-orbital target. The same atom also recovers all six earlier elastic-to-excited ratios at their original three-error criterion. At 19.6 eV it misses two forward angles, and a common change in absolute calibration cannot fix both. [Measurements, signed errors and runnable replay](quantum/electron_current/collision_light/response/spectral_target/README.md)
-
-**A separate 100° measurement identifies where the collision law still fails.** For summed 2s and 2p excitation, every tested reciprocal strength from −1 to +1 gives at most **0.005012 Bohr²/sr** on this target. The experimental interval begins at **0.00542**. The published optical prediction of **0.00553** lies inside. This is a limit on the tested material interaction and a quantitative target for its successor. [Measurement and continuous-strength bound](quantum/electron_current/collision_light/response/spectral_target/README.md#the-100-limit)
+**Hydrogen scattering · Work in progress, 8 December 2026.** A collision rule chosen using Williams’s measurements now covers the 120° ratio of 2s to 2p excitation on four representations of the atom. It also covers both 100° readings and the 140° ratio. For each of 13 other readings, every mixture of the 33 tested collisions still misses on at least one target if earlier successes are kept. The rule is frozen for an independent test against 13 Michigan measurements at 30 eV. [Research note and scoring commitment](repo/publication/2026-12-08-hydrogen-mixture.md)
 
 ## Explore the project
 
-- [Replay the hydrogen detector scores](quantum/electron_current/collision_light/response/spectral_target/README.md#reproduce-the-detector-scores)
+- [Hydrogen’s third-shell measurements, the earlier 100° bound and the detector replay](quantum/electron_current/collision_light/response/spectral_target/README.md)
 - [Run the clock, gravity and quantum examples](simulator/core.md)
 - [Explore the acoustic distance and microwave measurements](cosmology/expansion_rate/acoustic/recombination/README.md)
 - [Read the 3 December baseline of 138 measured comparisons](simulator/measurement-results.md). It retains the predictions and discrepancies of that revision, including the earlier hydrogen model.
