@@ -4,7 +4,7 @@ Can a finite rule for the exchange between neighbouring regions predict what a c
 
 ## Current research
 
-**Hydrogen scattering · Work in progress, 8 December 2026.** A collision rule chosen using Williams’s measurements now covers the 120° ratio of 2s to 2p excitation on four representations of the atom. It also covers both 100° readings and the 140° ratio. For each of 13 other readings, every mixture of the 33 tested collisions still misses on at least one target if earlier successes are kept. The rule is frozen for an independent test against 13 Michigan measurements at 30 eV. [Research note and scoring commitment](repo/publication/2026-12-08-hydrogen-mixture.md)
+**Hydrogen scattering · 9 December 2026.** We tested the 7:1 collision rule chosen on Williams’s data against Michigan’s published 30 eV measurements. The rule and its predecessor cover exactly the same angles, 12 of 13 with 34 orbitals and 10 of 13 with 36. Each standard curve covers 12. At 36° both atomic models predict more excitation than even the widest reading of the plotted bar allows. [Thirteen angles in Michigan](repo/publication/2026-12-09-michigan-hydrogen.md)
 
 ## Explore the project
 
