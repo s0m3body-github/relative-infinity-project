@@ -4,7 +4,7 @@ Can a finite rule for the exchange between neighbouring regions predict what a c
 
 ## Current research
 
-**Hydrogen scattering · 9 December 2026.** We tested the 7:1 collision rule chosen on Williams’s data against Michigan’s published 30 eV measurements. The rule and its predecessor cover exactly the same angles, 12 of 13 with 34 orbitals and 10 of 13 with 36. Each standard curve covers 12. At 36° both atomic models predict more excitation than even the widest reading of the plotted bar allows. [Thirteen angles in Michigan](repo/publication/2026-12-09-michigan-hydrogen.md)
+**Hydrogen scattering · 10 December 2026.** At 140°, Williams measured roughly twice as much 2s as 2p excitation. One fitted interaction now recovers both absolute yields on four representations of hydrogen and retains all 28 readings at 50 eV under the study’s two-bar criterion. When we withheld every reading at 140°, all 59 candidates that passed the other comparisons favored 2p. [The angle we left out](repo/publication/2026-12-10-hydrogen-at-140.md)
 
 ## Explore the project
 
