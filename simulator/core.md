@@ -42,7 +42,7 @@ The early-plasma example calculates polarized scattering on 14 directions and pr
 
 ## Standard predictions on the same inputs
 
-The table records the full research replay, including the case-specific models and calibrations used for gravity, atomic and circuit experiments. Every case identifies the measured record, the reference used, the direct model difference and the verdict for each prediction. The optical-clock, two-photon, eclipse and graphene examples above reproduce their cases from the released inputs. [All 138 cases](measurement-results.md) · [Criteria and both preparation modes](measurement-results.csv) · [How the assumptions enter](../repo/publication/how-we-test.md)
+The table records the full research replay, including the case-specific models and calibrations used for gravity, atomic and circuit experiments. Every case identifies the measured record, the reference used, the direct model difference and the verdict for each prediction. The optical-clock, two-photon, eclipse and graphene examples above reproduce their cases from the released inputs. [All 261 cases](measurement-results.md) · [Criteria and both preparation modes](measurement-results.csv) · [How the assumptions enter](../repo/publication/how-we-test.md)
 
 | Reference laws and models | Examples of the records compared |
 | --- | --- |

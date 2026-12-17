@@ -1,5 +1,13 @@
 # Space, change, and the speed limit
 
+## Hajduch’s five proposed dimensions
+
+![Three spatial directions locate an event. Computational capacity limits local change. Gravitational potential is measured from a reference.](figures/dimensions.svg)
+
+Imagine a small region containing a clock. **Three spatial coordinates** locate it and its neighbours. The **computational** dimension describes the proposed capacity for physical change in that region. The fifth is **gravitational potential**, measured relative to a chosen reference in the stationary examples. The curve shows how a value varies with position. Its vertical axis measures potential, so there is no need to imagine a sheet pulled down by another gravitational field.
+
+To turn the proposal into a prediction we must specify the initial state, what crosses each boundary, how the clock advances and how a signal reaches the receiver. The last two quantities in the diagram are hypotheses about local physics. A clock comparison alone cannot establish that they are independent dimensions. [See how one orbit supplies two measurements](../../gravity/orbits/s2_redshift/README.md)
+
 ## Space gives events a place
 
 Lay a short ruler beside two marks at rest on a lab bench. Its graduations give their separation in the bench’s rest frame. For two distant mirrors, a spatial length requires a choice of simultaneous events on the mirrors’ paths and a spatial path joining those events.

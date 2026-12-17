@@ -1,16 +1,46 @@
 # Relative Infinity Project
 
-Can a finite rule for the exchange between neighbouring regions predict what a clock or detector records? Hajduch’s proposal seeks a common physical account of matter and gravity. The project tests candidate rules against published measurements, using the same inputs and acceptance criterion for the candidate and the standard reference. [Introduction](repo/publication/basics.md) · [How measurements are scored](repo/publication/how-we-test.md)
+**Can one model of what happens predict what different instruments record?**
 
-## Current research
+A telescope tracks the star S2 across the sky. A spectrograph records the shifting colours of its light. If we fit the orbit using only early observations, can we predict both sets of later measurements?
 
-**Hydrogen scattering · 10 December 2026.** At 140°, Williams measured roughly twice as much 2s as 2p excitation. One fitted interaction now recovers both absolute yields on four representations of hydrogen and retains all 28 readings at 50 eV under the study’s two-bar criterion. When we withheld every reading at 140°, all 59 candidates that passed the other comparisons favored 2p. [The angle we left out](repo/publication/2026-12-10-hydrogen-at-140.md)
+[![Schematic of the same S2 orbit predicting five pairs of sky coordinates and nineteen velocities inferred from spectra](repo/publication/figures/orbit.svg)](gravity/orbits/s2_redshift/README.md)
 
-## Explore the project
+[**Follow the S2 experiment**](gravity/orbits/s2_redshift/README.md) · [The idea in plain language (PDF)](foundations/five_dimensional_model/Hajduch_in_Plain_Words.pdf) · [All 261 comparisons](simulator/measurement-results.md)
 
-- [Hydrogen’s third-shell measurements, the earlier 100° bound and the detector replay](quantum/electron_current/collision_light/response/spectral_target/README.md)
-- [Run the clock, gravity and quantum examples](simulator/core.md)
-- [Explore the acoustic distance and microwave measurements](cosmology/expansion_rate/acoustic/recombination/README.md)
-- [Read the 3 December baseline of 138 measured comparisons](simulator/measurement-results.md). It retains the predictions and discrepancies of that revision, including the earlier hydrogen model.
+## The hypothesis
 
-Original release material is under the [Apache License 2.0](LICENSE). Cite the study revision and the original measurement source credited for each case.
+Hajduch proposes that each region of space has a limited capacity for physical change and exchanges energy with its neighbours. We split each prediction into two parts.
+
+1. **The objective model** describes how matter and light evolve, whether anyone observes them or not. It supplies one physical history.
+2. **The observation model** follows the signals to each instrument and predicts its readings. The instrument settings can change. The physical history stays fixed.
+
+We call a limit a **relative infinity** when we can show that adding more detail changes the prediction by less than a specified measurement tolerance. [Explore the five proposed dimensions and the role of precision](repo/publication/basics.md)
+
+Our first milestone is to match the experimental results explained by general and special relativity using one consistent set of physical rules. **That milestone remains open.** Different studies still rely on different assumptions.
+
+## Three tests of the idea
+
+| Experiment | What the comparison tells us |
+| --- | --- |
+| [S2 near the Galactic centre](gravity/orbits/s2_redshift/README.md) | Three versions of the orbit model pass the joint test. Removing clock effects still fits the later positions but misses the spectra. Restoring one flagged position makes all three complete versions miss. |
+| [Three clock estimates for PSR J1757−1854](relativity/README.md) | Changing the timing analysis shifts the inferred delay by about 8 microseconds. Both models reproduce the estimates conditionally. Both miss a separate check within observing visits. |
+| [Hydrogen at a withheld angle](repo/publication/2026-12-10-hydrogen-at-140.md) | At 140°, the measured excitation ratio was **2.17 ± 0.25**. All 59 candidates that passed training predicted **0.104–0.581**. The published reference gave **2.10**. |
+
+These are retrospective tests on published observations. The [14 December register](simulator/measurement-results.md) includes **33 cases where only the standard reference passes**. Several cases share data, and the candidates include competing rules. [How we score a test](repo/publication/how-we-test.md)
+
+## Try a measurement
+
+Raise an optical clock by 33 centimetres. How much faster does it tick? From the repository root with Python 3.12, run
+
+```sh
+python3 -S -m simulator.examples raised-clock
+```
+
+The output shows the [measured shift](https://doi.org/10.1126/science.1192720), both predictions and their signed errors. Both pass using the same Earth model. [Run more examples](simulator/core.md#run-the-examples)
+
+## Check our work
+
+We welcome independent fits, especially of the S2 spectra. [Report a discrepancy](https://github.com/s0m3body-github/relative-infinity-project/issues/new) with the revision, input data, command and result. If you changed a calibration, include the original result alongside the new one.
+
+[Research notes and next steps](repo/publication/README.md) · [17 December 2026 release](CHANGELOG.md) · [Citation](CITATION.cff) · [Apache 2.0 for original project material](LICENSE)

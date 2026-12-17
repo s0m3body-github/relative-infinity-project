@@ -1,0 +1,31 @@
+# Research notes and next steps
+
+[The question behind the project](../../README.md) · [Five proposed dimensions](basics.md) · [How measurements are scored](how-we-test.md) · [Version history](../../CHANGELOG.md)
+
+## Where the evidence leads
+
+Our first milestone is a single physical model that matches the experiments explained by general and special relativity. A separate fit for every instrument would leave the central question unanswered. The next steps are to
+
+1. **Connect stationary and moving sources.** Derive the clock rate around a central mass and the orbital evolution of a moving pair from the same local exchanges. State which inputs come from measurements before computing either result.
+2. **Test one history across instruments.** For S2, independently repeat the early fit and inspect the signed position and velocity errors. For PSR J1757−1854, check the timing estimates against arrival records resolved in both time and frequency. Determine the allowed receiver drift independently of the orbital fit.
+3. **Account for each difference from the reference.** Start with [cases where only the reference passes](../../simulator/measurement-results.md). Identify the assumption behind each miss and test any change on the original measurements and previously passing cases. The register also covers physics beyond relativity.
+
+If an observation is disputed, look for independent evidence about the instrument or reduction. Where incompatible intervals for the same quantity remain undecidable, retain both originals, document the uncertainty and test the interval spanning them. Estimates conditional on different physical assumptions need separate comparisons.
+
+## Research notebook
+
+| December 2026 | Question |
+| --- | --- |
+| 17 | [Why does one pulsar give three clock estimates?](../../relativity/README.md) |
+| 16 | [Can one orbit predict the position and spectrum of S2?](../../gravity/orbits/s2_redshift/README.md) |
+| 14 | [What passed across 261 measured comparisons?](../../simulator/measurement-results.md) |
+| 10 | [What happened when we left out the 140° hydrogen measurement?](2026-12-10-hydrogen-at-140.md) |
+| 9 | [What transferred to thirteen angles in Michigan?](2026-12-09-michigan-hydrogen.md) |
+| 8 | [Which choices did we freeze before testing the hydrogen mixture?](2026-12-08-hydrogen-mixture.md) |
+| 3 | [Can the rule for one clock also explain two falling bodies?](2026-12-03-clock-and-gravity.md) |
+
+## Independent checks
+
+The [simulator guide](../../simulator/core.md) includes a clock comparison and a two-photon result that both calculations miss. The [release notes](../../CHANGELOG.md) list the inputs and commands for each example. To report a replication or discrepancy, [open an issue](https://github.com/s0m3body-github/relative-infinity-project/issues/new) with the revision, data source, fitting choices, command and signed result.
+
+[Hydrogen excitation and detector response](../../quantum/electron_current/collision_light/response/spectral_target/README.md) · [Cosmic distances and the microwave background](../../cosmology/expansion_rate/acoustic/recombination/README.md)
