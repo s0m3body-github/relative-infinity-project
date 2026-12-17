@@ -1,0 +1,30 @@
+name: Publish the 17 December 2026 edition
+
+on:
+  push:
+    tags: ['v2026.12.17']
+
+permissions: {}
+
+jobs:
+  publish:
+    if: github.repository == 's0m3body-github/relative-infinity-project' && github.event.created
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    steps:
+      - name: Publish notes for the existing tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag \
+            --title "One orbit, two observations · 17 December 2026" --notes-file - <<'NOTES'
+          Can the same physical history predict what two different instruments record?
+
+          - [Refit the orbit of S2](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.17/gravity/orbits/s2_redshift/README.md) from published observations and test later positions and spectra.
+          - [Compare three pulsar clock estimates](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.17/relativity/README.md), including the check that both models miss.
+          - [Inspect 261 measured comparisons](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.17/simulator/measurement-results.md) and see where only the standard reference passes.
+
+          [Run the examples](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.17/CHANGELOG.md) · [Research roadmap](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.17/repo/publication/README.md)
+          NOTES
