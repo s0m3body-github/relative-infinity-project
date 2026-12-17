@@ -2,13 +2,15 @@ name: Publish the 17 December 2026 edition
 
 on:
   push:
-    tags: ['v2026.12.17']
+    branches: [main]
+    paths: ['.github/workflows/release-2026-12-17.yml']
 
 permissions: {}
 
 jobs:
   publish:
-    if: github.repository == 's0m3body-github/relative-infinity-project' && github.event.created
+    # Only the handoff from the existing release commit can publish this edition.
+    if: github.repository == 's0m3body-github/relative-infinity-project' && github.event.before == '8c2a5b3e508bffbb53a0cf5cef578ac7e4b35beb'
     runs-on: ubuntu-latest
     timeout-minutes: 3
     permissions:
@@ -18,7 +20,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag \
+          if gh release view v2026.12.17 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            exit 0
+          fi
+          gh release create v2026.12.17 --repo "$GITHUB_REPOSITORY" --verify-tag \
             --title "One orbit, two observations · 17 December 2026" --notes-file - <<'NOTES'
           Can the same physical history predict what two different instruments record?
 
