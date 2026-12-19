@@ -1,5 +1,25 @@
 # Release notes
 
+## 19 December 2026 · v2026.12.19
+
+**Hajduch’s universe · Where does the minus sign come from?** The [illustrated article](quantum/energy_exchange/excitation_time/README.md) follows a pulse through cold rubidium and compares a transmitted reading with the reading across all exits. The [research note](quantum/energy_exchange/excitation_time/Hajduch-forward-change.pdf) includes a worked interference example, seven pulse settings and two readouts of one nominal pulse.
+
+The forward calculation and the published theory both miss the same 27 ns setting. The [input audit](quantum/energy_exchange/excitation_time/methods.md#data-audit) retains the difference between the reported 36 ns ratio and a direct integration of digitized samples. The [caesium comparison](quantum/energy_exchange/caesium_return/README.md) gives a separate bound on the ideal reversal sequence. The 14 December register remains at 261 cases. Neither experiment establishes a universal limit on local change.
+
+### Reproduce this edition
+
+Run from the root of a clean checkout with Python 3.12. Install NumPy and SciPy for rubidium, S2 and the numerical examples. The caesium comparison uses the standard library.
+
+```sh
+python3 -m pip install numpy scipy
+python3 -m quantum.energy_exchange.excitation_time.replay
+python3 -S -m quantum.energy_exchange.caesium_return.paths
+python3 -m unittest quantum.energy_exchange.excitation_time.test_study quantum.energy_exchange.excitation_time.test_meter quantum.energy_exchange.excitation_time.test_replay quantum.energy_exchange.caesium_return.test_paths
+python3 -m unittest discover -s simulator -t .
+```
+
+The [source and inputs](quantum/energy_exchange/excitation_time/methods.md#reproduction) rebuild the optical results under `build/excitation-time/`. The examples from 17 December remain available below. Cite the [edition](CITATION.cff) and the original measurements credited in each study.
+
 ## 17 December 2026 · v2026.12.17
 
 **One physical history, two kinds of observation.** This edition adds an [introduction to the hypothesis](repo/publication/basics.md), the [S2 orbit experiment](gravity/orbits/s2_redshift/README.md), a [conditional pulsar comparison](relativity/README.md) and a [research roadmap](repo/publication/README.md).

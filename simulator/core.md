@@ -20,6 +20,17 @@ python3 -S -m simulator.examples two-photon-yield --preparation stage-survival
 
 Both two-photon commands return status `1` for the open gap. The case uses the resonant row of the [swap calibration](../quantum/energy_exchange/detuning/results/chevron_transfer.csv) and [18 paired tomography block reductions](tomography_blocks.csv). The stage-survival trial estimates the preparation efficiency from the one-photon control and scores the separate two-photon readouts. [Published apparatus and measurements](https://doi.org/10.1038/s41467-024-50201-7)
 
+## Run the optical studies
+
+The [rubidium calculation](../quantum/energy_exchange/excitation_time/methods.md) requires NumPy and SciPy. It regenerates the seven ratios, two independent implementations of the weak readout and a phase plot. The [caesium path count](../quantum/energy_exchange/caesium_return/README.md) requires only the standard library. Run each command from the repository root.
+
+```sh
+python3 -m quantum.energy_exchange.excitation_time.replay
+python3 -S -m quantum.energy_exchange.caesium_return.paths
+```
+
+These commands have their own experimental inputs and return success when the calculation completes. The results include experimental discrepancies.
+
 ## What one update does
 
 Each configuration carries a complex amplitude represented by rational numbers. For a resonant exchange across one bond, the input is the population cycle count `u`, obtained from the number of cycles of a specified local reference and the exchange-to-reference frequency ratio. The update uses a rotation of angle πu.

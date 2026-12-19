@@ -9,6 +9,12 @@ An experimental record gives the simulator a concrete job. The case specifies wh
 
 The executable description gives a derivation a precise starting point. It supplies the state variables, the update, the quantities it conserves, and the record the apparatus reads. These can be written as equations and checked against independent limits and counterexamples. A measured match constrains the rule under the stated assumptions. Deriving its domain and extending it to a new observable are further tests. [Simulator core and result table](../../simulator/core.md#standard-predictions-on-the-same-inputs)
 
+## A replay can succeed with an experimental discrepancy
+
+The [rubidium calculation](../../quantum/energy_exchange/excitation_time/methods.md) compares seven signed ratios using the experimenters’ integration windows. It uses observation minus prediction in units of the reported statistical error. The 252 phase samples also shown are drawn from the same measurements. The [caesium study](../../quantum/energy_exchange/caesium_return/README.md) uses prediction minus observation when comparing probability curves. In both studies the threshold of two errors applies separately to each reading.
+
+The software checks that a new run reproduces the saved values, including the disagreements. A green software check says nothing by itself about agreement with nature. These follow-ups leave the [dated register](../../simulator/measurement-results.md) unchanged.
+
 ## What goes into a prediction
 
 For a distance or phase comparison, specify which bodies are supported or released, the reference frame for any simultaneous positions, the signal path, and the events at which one instrument is read. Changing coordinates must preserve that reading. Changing a physical preparation can change it.

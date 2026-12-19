@@ -22,6 +22,12 @@ Start a process and a reference clock at the same event. When the process ends, 
 
 General relativity predicts what an ideal clock records from the proper time along its path, whether anyone watches or reads it later. Hajduch proposes that duration emerges from comparisons of local changes and that physical laws can dispense with an independent time dimension. Counting cycles motivates this proposal. Its physical test requires a law specifying how the clock ticks and how two clocks exchange signals. The proposed ingredients are three spatial dimensions, a computational capacity for distinguishable internal changes, and gravitational potential, defined relative to a reference in the stationary examples. [Plain-language introduction](../../foundations/five_dimensional_model/Hajduch_in_Plain_Words.pdf)
 
+## A reading in seconds can have a sign
+
+Consider a light pulse crossing cold atoms. The atoms can store an excitation and emit light into the same beam as the incident wave. A second beam probes the cloud. The detector records a phase, and the experimenters sort those records according to whether the pulse got through. Interference can give the selected response a negative sign. A clock counting completed cycles continues to advance.
+
+In the [worked example](../../quantum/energy_exchange/excitation_time/README.md), the same simulated 36 ns pulse gives +20.18 ns across all exits and −16.92 ns for transmission. These are weak-meter estimates. The measured observable is a ratio. [Follow the calculation from the local state to both readings](../../quantum/energy_exchange/excitation_time/methods.md)
+
 ## The same speed limit applies to light
 
 In the relativistic description the project aims to recover, a local inertial observer uses calibrated rulers and clocks to determine how far an influence can travel during a given interval. The local light cone is the boundary of that reach. It tells us which events can influence each other. Light in vacuum travels on the boundary at speed $c$, which is 299,792,458 metres per second. The same causal limit applies to matter, light, and every other signal.

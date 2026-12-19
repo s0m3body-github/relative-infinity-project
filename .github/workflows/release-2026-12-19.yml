@@ -1,0 +1,49 @@
+name: Publish the 19 December 2026 edition
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-2026-12-19.yml']
+
+permissions: {}
+
+jobs:
+  publish:
+    if: github.repository == 's0m3body-github/relative-infinity-project' && github.event.before == 'e0be23131b4dba5a2f870e679912b77a2caee719'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Verify the tag and attach the study from the published commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag=v2026.12.19
+          api="repos/$GITHUB_REPOSITORY"
+          test "$(gh api "$api/git/ref/tags/$tag" --jq .object.sha)" = "$GITHUB_SHA"
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            exit 0
+          fi
+          path=quantum/energy_exchange/excitation_time
+          for name in Hajduch-forward-change.pdf results.json; do
+            gh api -H 'Accept: application/vnd.github.raw+json' "$api/contents/$path/$name?ref=$GITHUB_SHA" > "$name"
+            test -s "$name"
+          done
+          gh release create "$tag" Hajduch-forward-change.pdf results.json \
+            --repo "$GITHUB_REPOSITORY" --verify-tag --latest \
+            --title "Hajduch’s universe · Where does the minus sign come from?" --notes-file - <<'NOTES'
+          If a clock counts physical changes, how can an experiment measure a negative time?
+
+          [![A pulse of light and a weak probe pass through cold rubidium](https://raw.githubusercontent.com/s0m3body-github/relative-infinity-project/v2026.12.19/quantum/energy_exchange/excitation_time/rubidium.png)](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.19/quantum/energy_exchange/excitation_time/README.md)
+
+          - [Follow the light through the cloud](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.19/quantum/energy_exchange/excitation_time/README.md) and see how a signed measurement can arise from forward exchanges.
+          - [Reproduce seven comparisons](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.19/quantum/energy_exchange/excitation_time/methods.md). Our model and the published calculation both miss the same 27 ns setting.
+          - [Count the paths in a caesium return](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.19/quantum/energy_exchange/caesium_return/README.md) and test the ideal pulse sequence at site +5.
+
+          The optical model assumes standard quantum interference. The proposed limit on local change remains an open hypothesis. These follow-ups leave the dated 261-case register unchanged.
+
+          [Source, tests and reproduction commands](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.19/CHANGELOG.md)
+          NOTES

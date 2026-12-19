@@ -2,6 +2,12 @@
 
 [The question behind the project](../../README.md) · [Five proposed dimensions](basics.md) · [How measurements are scored](how-we-test.md) · [Version history](../../CHANGELOG.md)
 
+## From an atom to a detector
+
+The [rubidium experiment](../../quantum/energy_exchange/excitation_time/README.md) gives a negative reading when the signal is transmitted. The [calculation](../../quantum/energy_exchange/excitation_time/methods.md) follows each exchange forward and applies two readouts to one nominal pulse. Both the model and the published prediction miss the same 27 ns case. For the 36 ns pulse, the first open question is why integrating points read from the plotted trace gives a different result from the reported integral.
+
+The [caesium return](../../quantum/energy_exchange/caesium_return/README.md) asks how much a phase left by earlier interactions can change the final position. A bound on two routes exposes a limit of the ideal sequence. To go further, we need to account for the actual pulses and position measurement while preserving the spin readings that already agree.
+
 ## Where the evidence leads
 
 Our first milestone is a single physical model that matches the experiments explained by general and special relativity. A separate fit for every instrument would leave the central question unanswered. The next steps are to
@@ -16,6 +22,8 @@ If an observation is disputed, look for independent evidence about the instrumen
 
 | December 2026 | Question |
 | --- | --- |
+| 19 | [How far can phase alone move a returning caesium atom?](../../quantum/energy_exchange/caesium_return/README.md) |
+| 18 | [How can a weak measurement give a negative time?](../../quantum/energy_exchange/excitation_time/README.md) |
 | 17 | [Why does one pulsar give three clock estimates?](../../relativity/README.md) |
 | 16 | [Can one orbit predict the position and spectrum of S2?](../../gravity/orbits/s2_redshift/README.md) |
 | 14 | [What passed across 261 measured comparisons?](../../simulator/measurement-results.md) |
