@@ -38,7 +38,7 @@ A limit on local change is still too broad a proposal for a single decisive test
 
 ## 5. Who did the work and who checked it?
 
-Hajduch proposed the physical picture and set the research priorities. AI assistance has been substantial, including literature searches, mathematical development, programming, experiment design, analysis, writing and illustration. We cannot reliably assign a percentage to those contributions. Our automated checks can detect a changed result, including a failure that disappears unexpectedly. Repeating a calculation inside the same project does not establish that its assumptions are correct.
+Martin Hajduch founded the Relative Infinity Project, proposed its physical picture and set the research priorities. AI assistance has been substantial, including literature searches, mathematical development, programming, experiment design, analysis, writing and illustration. We cannot reliably assign a percentage to those contributions. Our automated checks can detect a changed result, including a failure that disappears unexpectedly. Repeating a calculation inside the same project does not establish that its assumptions are correct.
 
 The [second calculation](README.md) reproduces the original counts, the S2 scores and all six trapped-ion fits. It also checks the selector result with new random directions. These are internal checks. [Responsibilities and remaining checks](contributions.md)
 

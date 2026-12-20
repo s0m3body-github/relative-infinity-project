@@ -1,5 +1,7 @@
 # Relative Infinity Project · Hajduch’s theory
 
+**Martin Hajduch** · Founder of the Relative Infinity Project and originator of the physical proposal
+
 **Could a limit on how fast a region of space can change explain how clocks tick, how matter moves and what a detector sees?** Hajduch proposes that matter and light follow one physical history. Each observer encounters a different part of it through signals, instruments and local clocks.
 
 Our first goal is to reproduce the measurements explained by general and special relativity using one consistent set of rules. **That goal remains open.** Our studies test competing versions. We have yet to demonstrate a robust advantage over the best applicable conventional calculation or obtain independent validation of a unified model.
