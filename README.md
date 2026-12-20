@@ -1,12 +1,16 @@
 # Relative Infinity Project · Hajduch’s theory
 
-**Can one model of what happens predict what different instruments record?**
+## Hajduch’s universe — Particle Love
 
-A telescope tracks the star S2 across the sky. A spectrograph records the shifting colours of its light. If we fit the orbit using only early observations, can we predict both sets of later measurements?
+*How much independence can two particles retain and still behave as one?*
 
-[![Schematic of the same S2 orbit predicting five pairs of sky coordinates and nineteen velocities inferred from spectra](repo/publication/figures/orbit.svg)](gravity/orbits/s2_redshift/README.md)
+[![Two dancers in separate pools of light reach towards each other across a starry space](quantum/particle_love/dancers.png)](quantum/particle_love/README.md)
 
-[**Follow the S2 experiment**](gravity/orbits/s2_redshift/README.md) · [A negative time reading](quantum/energy_exchange/excitation_time/README.md) · [The idea in plain language (PDF)](foundations/five_dimensional_model/Hajduch_in_Plain_Words.pdf) · [All 261 comparisons](simulator/measurement-results.md)
+Two dancers know the same two songs. They leave for separate rooms. If one chooses the music at the last possible moment, how does the other know which song to play?
+
+We replayed over two million simulated particle pairs, switching which detector made the choice. **At least one answer changed in 28.56% of pairs.** The average correlations agreed within simulation uncertainty. A comparison with trapped ions shows how much the model depends on sharing the choice. How the detectors could share it remains open.
+
+[**Read Particle Love**](quantum/particle_love/README.md) · [Illustrated PDF](quantum/particle_love/Hajduch-Particle-Love.pdf) · [Reproduce the results](quantum/particle_love/methods.md#reproduction)
 
 ## The hypothesis
 
@@ -18,6 +22,14 @@ Hajduch proposes that each region of space has a limited capacity for physical c
 We call a limit a **relative infinity** when we can show that adding more detail changes the prediction by less than a specified measurement tolerance. [Explore the five proposed dimensions and the role of precision](repo/publication/basics.md)
 
 Our first milestone is to match the experimental results explained by general and special relativity using one consistent set of physical rules. **That milestone remains open.** Different studies still rely on different assumptions.
+
+## Can one model of what happens predict what different instruments record?
+
+A telescope tracks the star S2 across the sky. A spectrograph records the shifting colours of its light. If we fit the orbit using only early observations, can we predict both sets of later measurements?
+
+[![Schematic of the same S2 orbit predicting five pairs of sky coordinates and nineteen velocities inferred from spectra](repo/publication/figures/orbit.svg)](gravity/orbits/s2_redshift/README.md)
+
+[**Follow the S2 experiment**](gravity/orbits/s2_redshift/README.md) · [The idea in plain language (PDF)](foundations/five_dimensional_model/Hajduch_in_Plain_Words.pdf) · [All 261 comparisons](simulator/measurement-results.md)
 
 ## If a clock counts changes, how can a measurement give a negative time?
 
@@ -56,4 +68,4 @@ The output shows the [measured shift](https://doi.org/10.1126/science.1192720), 
 
 We welcome independent fits of the S2 spectra and independent reductions of the [36 ns rubidium trace](quantum/energy_exchange/excitation_time/methods.md#data-audit). [Report a discrepancy](https://github.com/s0m3body-github/relative-infinity-project/issues/new) with the revision, input data, command and result. If you changed a calibration, include the original result alongside the new one.
 
-[Research notes and next steps](repo/publication/README.md) · [19 December 2026 release](CHANGELOG.md) · [Citation](CITATION.cff) · [Apache 2.0 for original project material](LICENSE)
+[Research notes and next steps](repo/publication/README.md) · [20 December 2026 release](CHANGELOG.md) · [Citation](CITATION.cff) · [Apache 2.0 for original project material](LICENSE)

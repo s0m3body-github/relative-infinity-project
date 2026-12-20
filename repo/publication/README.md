@@ -2,6 +2,10 @@
 
 [The question behind the project](../../README.md) · [Five proposed dimensions](basics.md) · [How measurements are scored](how-we-test.md) · [Version history](../../CHANGELOG.md)
 
+## What survives separation?
+
+[Particle Love](../../quantum/particle_love/README.md) separates shared preparation from sharing a choice made at measurement. The [paired replay](../../quantum/particle_love/methods.md#the-paired-replay) shows where individual detector records can differ even when correlations agree. The open problem for Hajduch’s theory is to supply a physical rule for both records under spacelike separation, with the local outcome frequencies independent of the distant setting. A one-bit simulation alone cannot do that.
+
 ## From an atom to a detector
 
 The [rubidium experiment](../../quantum/energy_exchange/excitation_time/README.md) gives a negative reading when the signal is transmitted. The [calculation](../../quantum/energy_exchange/excitation_time/methods.md) follows each exchange forward and applies two readouts to one nominal pulse. Both the model and the published prediction miss the same 27 ns case. For the 36 ns pulse, the first open question is why integrating points read from the plotted trace gives a different result from the reported integral.

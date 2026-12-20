@@ -1,5 +1,20 @@
 # Release notes
 
+## 20 December 2026 · v2026.12.20
+
+**Hajduch’s universe — Particle Love** asks how much independence two particles can retain and still behave as one. In the [illustrated article](quantum/particle_love/README.md) and [three-page PDF](quantum/particle_love/Hajduch-Particle-Love.pdf), two detectors take turns choosing from the same two directions. Replaying a simulated pair can change both answers while preserving their product.
+
+The [study](quantum/particle_love/methods.md) includes 33 plotted ion readings, six fits, two incompatible contrast requirements, the independent local controls and 2,097,152 paired replays. The conventional quantum correlation is recovered by construction when the choice is always shared. The physical mechanism remains open. This comparison leaves the dated 261-case register unchanged.
+
+With Python 3.12 and NumPy, run these commands from the project root.
+
+```sh
+python3 -m unittest quantum.particle_love.test_model
+python3 -m quantum.particle_love.replay
+```
+
+The replay checks [the saved results and signed residuals](quantum/particle_love/results.json) against an analytic angular calculation and a seeded simulation. [Experimental input](quantum/particle_love/tan-figure3.csv) · [Figure sources and data conventions](quantum/particle_love/methods.md) · [How to cite this edition](CITATION.cff)
+
 ## 19 December 2026 · v2026.12.19
 
 **Hajduch’s universe · Where does the minus sign come from?** The [illustrated article](quantum/energy_exchange/excitation_time/README.md) follows a pulse through cold rubidium and compares a transmitted reading with the reading across all exits. The [research note](quantum/energy_exchange/excitation_time/Hajduch-forward-change.pdf) includes a worked interference example, seven pulse settings and two readouts of one nominal pulse.
