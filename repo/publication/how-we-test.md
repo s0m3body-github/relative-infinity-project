@@ -1,5 +1,7 @@
 # How we test a physical rule
 
+Read [the evidence audit](evidence/README.md) alongside the table. It lists every original reference-only case, identifies later attempts, explains the incompatible hydrogen intervals and checks both preparations. [How to register a future prediction](evidence/prediction.md) · [What the authors checked](evidence/contributions.md)
+
 An experimental record gives the simulator a concrete job. The case specifies what the apparatus prepares, what it measures, how precisely it measures it, and which inputs come from separate controls. The current suite uses published observations retrospectively. Where a fit reserves measurements for scoring, the records were already public and the reserved portion stays out of that calibration.
 
 1. Define the observable, the preparation, and the criterion before scoring a candidate update. A mathematical counterexample can test a proposed rule before an experiment is available.

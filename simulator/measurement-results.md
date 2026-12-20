@@ -1,5 +1,7 @@
 # What passed the measurement tests?
 
+[Follow the 33 original reference-only cases](../repo/publication/evidence/README.md) · [Reproduce the counts](../repo/publication/evidence/README.md#reproduce-the-review) · [Clock and shadow follow-up](../gravity/orbits/clock_case/README.md)
+
 **261 cases · 14 December 2026** · [All scores, criteria and sources in CSV](measurement-results.csv) · [How to read a verdict](../repo/publication/how-we-test.md) · [3 December baseline of 138 cases](https://github.com/s0m3body-github/relative-infinity-project/blob/6e74b99ac2a8da34b962898fad5fc4958aeb7148/simulator/measurement-results.md)
 
 Each row compares a candidate rule with the standard reference for that experiment. The immediate priority is the **33 cases where only the reference passes**. Some studies reuse observations or test competing versions of a law. The counts describe the register. They cannot establish an overall success rate for one theory.

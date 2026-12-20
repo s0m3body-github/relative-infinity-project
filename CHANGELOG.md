@@ -1,5 +1,22 @@
 # Release notes
 
+## 20 December 2026 · v2026.12.20.1
+
+**Hajduch’s universe — The clock and the shadow** tests six local clock rules and two spatial responses in a [retrospective study](gravity/orbits/clock_case/README.md). We give a [bound for all nonnegative partitions of the load](gravity/orbits/clock_case/math.md) and an example where two laws give the same light paths but different material motion.
+
+The edition includes 48 stellar fits, a separate critical-ray calculation, both stellar priors and 22 other reductions of one image. It also checks 813 reduced range measurements against archived forecasts and bounds the residuals after any quadratic station drift. Allowing for printed precision changes the interpretation of four Keck comparisons.
+
+The [review](repo/publication/evidence/questions.md) links [all 33 original reference-only cases](repo/publication/evidence/README.md) to their status, discloses [contributions and AI use](repo/publication/evidence/contributions.md), and proposes [a future outside test](repo/publication/evidence/prediction.md). The 14 December measurements and verdicts are unchanged. The new checks reuse published observations. There is no claim of external replication or completed GR/SR parity.
+
+From the repository root with Python 3.12, NumPy and SciPy, run
+
+~~~sh
+python3 repo/publication/evidence/check.py
+python3 -m unittest gravity.orbits.clock_case.test_case
+python3 -m gravity.orbits.clock_case.replay
+python3 -m gravity.orbits.clock_case.replay --refit one harmonic
+~~~
+
 ## 20 December 2026 · v2026.12.20
 
 **Hajduch’s universe — Particle Love** asks how much independence two particles can retain and still behave as one. In the [illustrated article](quantum/particle_love/README.md) and [three-page PDF](quantum/particle_love/Hajduch-Particle-Love.pdf), two detectors take turns choosing from the same two directions. Replaying a simulated pair can change both answers while preserving their product.

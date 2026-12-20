@@ -1,5 +1,7 @@
 # Hajduch’s universe — Particle Love
 
+[Follow-up checks](../../repo/publication/evidence/README.md#two-checks-on-the-highlighted-studies) · A second implementation repeats the comparison with 4,194,304 new simulated pairs and refits the six ion comparisons.
+
 *How much independence can two particles retain and still behave as one?*
 
 [![Two dancers in separate pools of light, one in orange and one in turquoise, reaching across a starry space](dancers.png)](Hajduch-Particle-Love.pdf)

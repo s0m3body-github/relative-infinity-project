@@ -2,6 +2,8 @@
 
 **S2 near Sagittarius A\* · 16 December 2026**
 
+[20 December follow-up](../clock_case/README.md) · Twelve clocks and rulers reproduce the sensitivity to the flagged epoch. Comparing them with Mercury and the shadow shows what the stellar scores alone cannot decide.
+
 Where will S2 appear in the sky, and how far will the lines in its spectrum shift? The star came close to the black hole at the centre of our galaxy in 2018. We used the earlier observations to predict both readings through the encounter.
 
 ![Schematic of the two measurements made on one orbit](../../../repo/publication/figures/orbit.svg)

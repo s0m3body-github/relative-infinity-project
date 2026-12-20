@@ -1,5 +1,21 @@
 # Relative Infinity Project · Hajduch’s theory
 
+**Could a limit on how fast a region of space can change explain how clocks tick, how matter moves and what a detector sees?** Hajduch proposes that matter and light follow one physical history. Each observer encounters a different part of it through signals, instruments and local clocks.
+
+Our first goal is to reproduce the measurements explained by general and special relativity using one consistent set of rules. **That goal remains open.** Our studies test competing versions. We have yet to demonstrate a robust advantage over the best applicable conventional calculation or obtain independent validation of a unified model.
+
+[**Five questions for the project**](repo/publication/evidence/questions.md) · [Audit of the 261 comparisons](repo/publication/evidence/README.md) · [Who did the work and how AI was used](repo/publication/evidence/contributions.md)
+
+## The clock and the shadow
+
+Imagine watching a star circle a black hole. Its colour shifts, its path bends and a ring of light surrounds the dark centre. How much of that picture follows from a rule about clocks?
+
+[![Two choices of spatial scale give different predictions for the shadow of Sagittarius A*](gravity/orbits/clock_case/shadow.svg)](gravity/orbits/clock_case/README.md)
+
+We tested six clocks with two rules for measuring distance. **Two combinations predict exactly the same light paths but different planetary motion.** Mercury separates them. For a family of clocks, one spatial rule also puts the predicted shadow outside one published 68% interval. A different stellar calibration changes that comparison.
+
+[**Read the study**](gravity/orbits/clock_case/README.md) · [Derive the bound](gravity/orbits/clock_case/math.md) · [Reproduce the results](gravity/orbits/clock_case/README.md#reproduction) · [What would an unseen measurement decide?](repo/publication/evidence/prediction.md)
+
 ## Hajduch’s universe — Particle Love
 
 *How much independence can two particles retain and still behave as one?*
@@ -8,7 +24,7 @@
 
 Two dancers know the same two songs. They leave for separate rooms. If one chooses the music at the last possible moment, how does the other know which song to play?
 
-We replayed over two million simulated particle pairs, switching which detector made the choice. **At least one answer changed in 28.56% of pairs.** The average correlations agreed within simulation uncertainty. A comparison with trapped ions shows how much the model depends on sharing the choice. How the detectors could share it remains open.
+We replayed over two million simulated particle pairs, switching which detector made the choice. **At least one answer changed in 28.56% of pairs.** The average correlations agreed within simulation uncertainty. The shared choice comes from a [known simulation protocol](https://arxiv.org/abs/quant-ph/0507120). A comparison with trapped ions asks what happens when we share it less often. How spacelike separated detectors could share it physically remains open.
 
 [**Read Particle Love**](quantum/particle_love/README.md) · [Illustrated PDF](quantum/particle_love/Hajduch-Particle-Love.pdf) · [Reproduce the results](quantum/particle_love/methods.md#reproduction)
 
@@ -21,7 +37,7 @@ Hajduch proposes that each region of space has a limited capacity for physical c
 
 We call a limit a **relative infinity** when we can show that adding more detail changes the prediction by less than a specified measurement tolerance. [Explore the five proposed dimensions and the role of precision](repo/publication/basics.md)
 
-Our first milestone is to match the experimental results explained by general and special relativity using one consistent set of physical rules. **That milestone remains open.** Different studies still rely on different assumptions.
+One important limit follows immediately. If every local process slows by exactly the same factor, the ratio of two local clock rates stays the same. We need a physical law that tells us which comparison can reveal the proposed limit.
 
 ## Can one model of what happens predict what different instruments record?
 
@@ -52,7 +68,7 @@ The simulation and published quantum calculation each agree with six of seven me
 | [Three clock estimates for PSR J1757−1854](relativity/README.md) | Changing the timing analysis shifts the inferred delay by about 8 microseconds. Both models reproduce the estimates conditionally. Both miss a separate check within observing visits. |
 | [Hydrogen at a withheld angle](repo/publication/2026-12-10-hydrogen-at-140.md) | At 140°, the measured excitation ratio was **2.17 ± 0.25**. All 59 candidates that passed training predicted **0.104–0.581**. The published reference gave **2.10**. |
 
-These are retrospective tests on published observations. The [14 December register](simulator/measurement-results.md) includes **33 cases where only the standard reference passes**. Several cases share data, and the candidates include competing rules. [How we score a test](repo/publication/how-we-test.md)
+These are retrospective tests on published observations. The [14 December register](simulator/measurement-results.md) includes **33 cases where only the reference passes**. In the [follow-up record](repo/publication/evidence/README.md), 27 point to 22 later passing cases already in the table. One has incompatible measurements and five remain open as whole cases. Several cases share data. Of 132 joint passes, 39 have identical recorded predictions. [How we score a test](repo/publication/how-we-test.md)
 
 ## Try a measurement
 
@@ -66,6 +82,13 @@ The output shows the [measured shift](https://doi.org/10.1126/science.1192720), 
 
 ## Check our work
 
+With Python 3.12 and NumPy, the first command verifies the case counts and follow-up links. With SciPy installed, the second checks the tracking observations, critical rays and saved stellar scores.
+
+~~~sh
+python3 repo/publication/evidence/check.py register followups
+python3 -m gravity.orbits.clock_case.replay
+~~~
+
 We welcome independent fits of the S2 spectra and independent reductions of the [36 ns rubidium trace](quantum/energy_exchange/excitation_time/methods.md#data-audit). [Report a discrepancy](https://github.com/s0m3body-github/relative-infinity-project/issues/new) with the revision, input data, command and result. If you changed a calibration, include the original result alongside the new one.
 
-[Research notes and next steps](repo/publication/README.md) · [20 December 2026 release](CHANGELOG.md) · [Citation](CITATION.cff) · [Apache 2.0 for original project material](LICENSE)
+[Research notes and next steps](repo/publication/README.md) · [Release history](CHANGELOG.md) · [Cite this edition](CITATION.cff) · [Apache 2.0 for original project material](LICENSE)

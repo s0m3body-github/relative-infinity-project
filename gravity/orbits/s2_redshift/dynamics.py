@@ -12,6 +12,8 @@ C = fit.LIGHT
 
 def local(law, u):
     """Clock f, ruler h, -d log f/du and d log h/du at u=GM/(r c²)."""
+    if callable(law):
+        return law(u)
     if law == "alternating":
         # Isotropic exterior chart of the alternating areal rings (0 <= u < 2).
         # Use the available fraction for the clock and its derivative.

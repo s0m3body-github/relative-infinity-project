@@ -2,6 +2,12 @@
 
 [The question behind the project](../../README.md) · [Five proposed dimensions](basics.md) · [How measurements are scored](how-we-test.md) · [Version history](../../CHANGELOG.md)
 
+## What follows from a rule about clocks?
+
+[The clock and the shadow](../../gravity/orbits/clock_case/README.md) takes six clocks and two spatial rules from Mercury to S2 and the Galactic Centre image. A whole family of clocks has a common lower bound on shadow size if lengths change reciprocally with clock rates. Changing the ruler can erase the discrepancy. Two different clocks can even give the same paths for light. The next physical problem is to derive a spatial response from local exchanges of energy and momentum.
+
+The [five questions](evidence/questions.md) connect the [audit of the measurement table](evidence/README.md), [contributions and AI statement](evidence/contributions.md) and [proposed external test](evidence/prediction.md). Four remaining gaps involve the acoustic ruler, energy release, molecular lines and clock drift. The next cross-check should fix one expansion and electron-mass history, its energy recipient and its force law, then carry them across all four observations. A dataset used to calibrate a branch cannot also be its independent test.
+
 ## What survives separation?
 
 [Particle Love](../../quantum/particle_love/README.md) separates shared preparation from sharing a choice made at measurement. The [paired replay](../../quantum/particle_love/methods.md#the-paired-replay) shows where individual detector records can differ even when correlations agree. The open problem for Hajduch’s theory is to supply a physical rule for both records under spacelike separation, with the local outcome frequencies independent of the distant setting. A one-bit simulation alone cannot do that.
