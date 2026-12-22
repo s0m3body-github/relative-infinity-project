@@ -28,7 +28,7 @@ $$
 K(v)=2\kappa\,[\coth(2\kappa v)-J(v-12)-J(v+12)] .
 $$
 
-It decreases strictly since $\cos a>0$ makes $J$ increasing. In particular $G_z(v)=(v-z)g(v)$ on $v>\max(0,z)$ has strictly decreasing log derivative $1/(v-z)+K(v)$. It vanishes at the left endpoint and decays at infinity, so it has a unique peak.
+It decreases strictly since $\cos a>0$ makes $J$ increasing. In particular $G_z(v)=(v-z)g(v)$ on $v>\max(0,z)$ has strictly decreasing log derivative $1/(v-z)+K(v)$. The function $G_z$ vanishes at the left endpoint and decays at infinity, so it has a unique peak.
 
 For fixed $q>1$, let $p=z+q(r-z)$. The derivative of $W(r)-W(p)$ with respect to $r$ is
 
@@ -93,15 +93,13 @@ For $u>0$ we have $\coth u<1/u+u/3$. Multiply through by $u\sinh u$ and differen
 
 $$
 A''(z)>
-\frac1{y^2}\left(\frac1{2x}-\frac{\ell}{6}\right)
->\frac1{6\cdot23\cdot25^2}.
+\frac1{y^2}\left(\frac1{2x}-\frac{\ell}{6}\right) >\frac1{6\cdot23\cdot25^2}.
 $$
 
 Integrating twice supplies the explicit excess
 
 $$
-\frac{A(s)+A(-s)}{A(0)}
->2+\frac{s^2}{6\cdot23\cdot25^2\cdot32},
+\frac{A(s)+A(-s)}{A(0)} >2+\frac{s^2}{6\cdot23\cdot25^2\cdot32},
 $$
 
 using $A(0)<32$. This deliberately conservative gap settles the sign under the stated assumptions. It gives little precision on the size of the excess.
