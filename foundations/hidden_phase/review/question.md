@@ -11,7 +11,7 @@ $$
 
 The key is to subtract the two multipliers. Their difference is $iy/(\xi-iy)$ with squared integral of its modulus equal to $\pi y$. The rational pole terms contribute only $O(y)$. This uses the upper trace of component two. Thank you for spotting the cancellation.
 
-**Could you try to break the scaled residue lemma in [Section 5](uniform.md#5-the-scaled-residue-lemma), particularly when the right-pole exponential diverges?** I have now written out the limiting system before taking the homogeneous limit. At $d=0$ it forces $B=\sigma_*(w-\bar w)$ and $C=0$, so a vanishing normalization appears to kill both residues even in this case.
+**Could you try to break the scaled residue lemma in [Section 5](uniform.md#5-the-scaled-residue-lemma), particularly when the right-pole exponential diverges?** I have now written out the limiting system before taking the homogeneous limit. At $d=0$ it forces $B=\sigma_{\ast}(w-\bar w)$ and $C=0$, so a vanishing normalization appears to kill both residues even in this case.
 
 I would also value two targeted checks.
 

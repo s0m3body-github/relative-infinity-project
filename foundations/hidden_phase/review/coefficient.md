@@ -16,14 +16,14 @@ $$
 0.04t\le X\le0.11t,\qquad t+|X|+12\le T .
 $$
 
-Write $N^*(I,T)$ for the minimum label count. Two preparations are incompatible if their records differ by more than $2\epsilon$ somewhere. Pairwise compatibility suffices for a whole label, by using the midpoint of each coordinate range.
+Write $N^{\ast}(I,T)$ for the minimum label count. Two preparations are incompatible if their records differ by more than $2\epsilon$ somewhere. Pairwise compatibility suffices for a whole label, by using the midpoint of each coordinate range.
 
-**First, an elementary bound.** Under the individual scattering assumptions in the paper, the lower limit of $N^*(I,T)/T$ is at least $|V|/(0.67\cdot1.11)$. This uses the original spectral box. The two orientations and the timing proof are given below.
+**First, an elementary bound.** Under the individual scattering assumptions in the paper, the lower limit of $N^{\ast}(I,T)/T$ is at least $|V|/(0.67\cdot1.11)$. This uses the original spectral box. The two orientations and the timing proof are given below.
 
 **Second, a sharper lower bound.** With the [speed certificate](speed.md) the branch is one-to-one. The individual asymptotics imply
 
 $$
-\liminf_{T\to\infty}\frac{N^*(I,T)}{T}\ \ge\
+\liminf_{T\to\infty}\frac{N^{\ast}(I,T)}{T}\ \ge\
 \mathcal C,\qquad
 \mathcal C=\int_V\frac{db}{(1+b)D_\epsilon(W_b)} .
 $$
@@ -32,7 +32,7 @@ The same integral restricted to a compact set of speeds gives the exact limit th
 
 **Third, the proposed full equality.** If the [uniform aperture proof](uniform.md) survives review, the same formula holds with a limit and equality for the entire interval. This last assertion is submitted for specialist scrutiny. The first two do not require that proof.
 
-The [rational enclosure](speed.md) is $0.038776385\le\mathcal C\le0.039235489$ in labels per unit deadline. It bounds a mathematical integral. It supplies no forecast for the error at a particular finite deadline. The fixed-length cost is $\lceil\log_2N^*\rceil$. Improving a label coefficient leaves the logarithmic order in bits unchanged wherever the matching upper bound holds.
+The [rational enclosure](speed.md) is $0.038776385\le\mathcal C\le0.039235489$ in labels per unit deadline. It bounds a mathematical integral. It supplies no forecast for the error at a particular finite deadline. The fixed-length cost is $\lceil\log_2N^{\ast}\rceil$. Improving a label coefficient leaves the logarithmic order in bits unchanged wherever the matching upper bound holds.
 
 ## 2. Let the larger reading choose the edge
 
@@ -105,14 +105,14 @@ $$
 
 For the upper bound follow nearly maximizing queries along subsequences. Bounded times give zero in the limit. At diverging times both readings vanish unless some centre stays within bounded distance of a pulse on a subsequence. In that case $X=b_n t+O(1)$ since the two shifts are bounded and the relative displacement stays bounded. Reporting forces $t/T_n\le 1/(1+b)+o(1)$. The profile and shift differences vanish by continuity. Monotonicity of $H_b$ gives the bound.
 
-For the converse choose a maximizing $x\ge0$ for the limiting displacement and take the slower centre. Start at $t_*=(T_n-12-C_*)/(1+b_n)$ with $C_*>\sup|s|+x$. Apply the floor formula of Section 2 with $p=s(b_n)$ and $r_0=x$. This loses less than 300 units. The site lies in the cone eventually and $t+X+12\le T_n$. The second signed distance tends to $x+l/(1+b)$. This yields the limit. If instead $T_n(b'_n-b_n)\to\infty$, the same argument with $x=0$ gives lower limit at least $W_b(0)>2\epsilon$, even if the speeds do not converge to each other.
+For the converse choose a maximizing $x\ge0$ for the limiting displacement and take the slower centre. Start at $t_{\ast}=(T_n-12-C_{\ast})/(1+b_n)$ with $C_{\ast}>\sup|s|+x$. Apply the floor formula of Section 2 with $p=s(b_n)$ and $r_0=x$. This loses less than 300 units. The site lies in the cone eventually and $t+X+12\le T_n$. The second signed distance tends to $x+l/(1+b)$. This yields the limit. If instead $T_n(b'_n-b_n)\to\infty$, the same argument with $x=0$ gives lower limit at least $W_b(0)>2\epsilon$, even if the speeds do not converge to each other.
 
 **Counting.** Extend $D_b$ continuously and positively through the gaps of $K_0$ by linear interpolation. Change coordinates using $z'(b)=1/[(1+b)D_b]$. For any $0<\delta<1$ and all sufficiently large $T$, pairs at $z$-distance at most $(1-\delta)/T$ are compatible. All pairs at distance at least $(1+\delta)/T$ are incompatible. Otherwise compactness gives a contradicting sequence by the preceding limits and the mean value theorem.
 
 Each label therefore fits in an interval of length at most $(1+\delta)/T$, even for nonmeasurable classes. Conversely keep only bins of width $(1-\delta)/T$ meeting $z(K_0)$. Their union lies in a shrinking neighbourhood of that compact set, whose length tends to $|z(K_0)|$. The diameter lemma gives valid decoders. Letting $\delta$ decrease to zero proves
 
 $$
-\lim_{T\to\infty}N^*(K_0,T)/T=|z(K_0)|=\int_{K_0}\frac{db}{(1+b)D_b}.
+\lim_{T\to\infty}N^{\ast}(K_0,T)/T=|z(K_0)|=\int_{K_0}\frac{db}{(1+b)D_b}.
 $$
 
 ## 5. How much follows from individual convergence?
@@ -131,9 +131,9 @@ $$
 
 For every fixed $d>0$ the minimum of $H_b(d)$ on $V$ is positive. Hence $p_j\to s$ uniformly on $K_0$, proving continuity of $s$ there. After the common onset at level $j$ the true-shift approximation costs at most $2\eta_j$ uniformly. Section 4 now applies.
 
-Restricting the preparation family can only reduce the label count. The integrand is bounded, so letting $\sigma\downarrow0$ proves the full lower bound $\liminf N^*(I,T)/T\ge\mathcal C$. A small exceptional set could still carry an expensive finite-time transient. This selection argument by itself gives no matching full upper bound.
+Restricting the preparation family can only reduce the label count. The integrand is bounded, so letting $\sigma\downarrow0$ proves the full lower bound $\liminf N^{\ast}(I,T)/T\ge\mathcal C$. A small exceptional set could still carry an expensive finite-time transient. This selection argument by itself gives no matching full upper bound.
 
-**What would settle equality?** The [uniform limit proposed for review](uniform.md) gives a continuous shift and a common vanishing aperture error directly on $V$. If valid, Section 4 applies with $K_0=V$. This would give $N^*(I,T)=\mathcal C T+o(T)$ for this array, and $B^*(I,T)=\log_2 T+O(1)$. This statement concerns the preparation message under the prescribed observation and reporting model.
+**What would settle equality?** The [uniform limit proposed for review](uniform.md) gives a continuous shift and a common vanishing aperture error directly on $V$. If valid, Section 4 applies with $K_0=V$. This would give $N^{\ast}(I,T)=\mathcal C T+o(T)$ for this array, and $B^{\ast}(I,T)=\log_2 T+O(1)$. This statement concerns the preparation message under the prescribed observation and reporting model.
 
 ## 6. Computing the resolution without a spatial search
 

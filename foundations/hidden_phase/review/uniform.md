@@ -76,7 +76,7 @@ $$
 m_{n,\pm}=\sigma_n e+P_n+p_{n,\pm}.
 $$
 
-Here $\sigma_n\in[0,1]$ scales the entire row, $P_n$ sums the scaled principal parts, and the residues and Hardy terms are bounded in their scalar and $H^2_\pm$ norms. Section 6 first enforces this by division. Extract limits of $\sigma_n$, poles and residues. Thus $P_n$ converges strongly in $L^2$. The Hardy terms have weak limits in their own spaces. Interior evaluations converge locally uniformly by the Cauchy kernels. Denote the limiting meromorphic row by $m$ and the limiting constant by $\sigma_*e$.
+Here $\sigma_n\in[0,1]$ scales the entire row, $P_n$ sums the scaled principal parts, and the residues and Hardy terms are bounded in their scalar and $H^2_\pm$ norms. Section 6 first enforces this by division. Extract limits of $\sigma_n$, poles and residues. Thus $P_n$ converges strongly in $L^2$. The Hardy terms have weak limits in their own spaces. Interior evaluations converge locally uniformly by the Cauchy kernels. Denote the limiting meromorphic row by $m$ and the limiting constant by $\sigma_{\ast}e$.
 
 With Fourier kernel $e^{-i\xi k}$ the upper Hardy space has positive frequencies and the lower one negative. On compact intervals where $\phi_n'$ stays positive, a bounded $H^2_+$ sequence multiplied by $e^{it_n\phi_n}$ tends weakly to zero locally. Indeed project a smooth test function times $e^{-it_n\phi_n}$ onto positive frequencies. For $k>0$ the absolute phase derivative is at least $c(t_n+k)$. Two integrations by parts give $O((t_n+k)^{-2})$. The projection tends to zero in $L^2$. Reverse signs for the lower space. Uniformly convergent continuous amplitudes follow by approximation. Constants and converging rational terms use ordinary nonstationary phase.
 
@@ -100,7 +100,7 @@ The exterior logarithm is real, bounded and in $L^1\cap L^2$. Its Cauchy integra
 
 ## 5. The scaled residue lemma
 
-**Lemma.** For any convergent subsequence of the normalized data in Section 4, $\sigma_*=0$ forces the limiting row and every limiting residue to vanish. This includes divergent right-pole amplitudes.
+**Lemma.** For any convergent subsequence of the normalized data in Section 4, $\sigma_{\ast}=0$ forces the limiting row and every limiting residue to vanish. This includes divergent right-pole amplitudes.
 
 The product $mG^{-1}$ has only its constant and principal parts. Indeed subtract those on both sides. For a pole in a half-plane the remaining term involves the difference quotient of a bounded analytic multiplier at the pole. This is locally bounded there and decays as $O(1/z)$. Terms with poles outside the half-plane are already Hardy functions. The two Hardy remainders have identical traces by Section 4, hence zero by orthogonality.
 
@@ -112,21 +112,21 @@ $$
 d=\lim (1+|q_{R,n}|)^{-1},\qquad p=\lim q_{R,n}/(1+|q_{R,n}|).
 $$
 
-Then $d+|p|=1$. Put $q=p/\Delta(w)^2$ and write $mG^{-1}=(\sigma_*+B/(z-w),C/(z-\bar w))$. The upper residue of $m_1$ is $B\Delta(w)$ and the regular value of $m_2$ there is $C/[(w-\bar w)\Delta(w)]$. The reflected identity for $\Delta$ gives the lower equation. Thus
+Then $d+|p|=1$. Put $q=p/\Delta(w)^2$ and write $mG^{-1}=(\sigma_{\ast}+B/(z-w),C/(z-\bar w))$. The upper residue of $m_1$ is $B\Delta(w)$ and the regular value of $m_2$ there is $C/[(w-\bar w)\Delta(w)]$. The reflected identity for $\Delta$ gives the lower equation. Thus
 
 $$
 d B=wq\frac{C}{w-\bar w},\qquad
-d C=-\bar q\left(\sigma_*+\frac{B}{\bar w-w}\right).
+d C=-\bar q\left(\sigma_{\ast}+\frac{B}{\bar w-w}\right).
 $$
 
 Put $R_q=|q|^2/[4(\mathrm{Im}\ w)^2]$. The determinant $D=d^2+wR_q$ has real part bounded below by a positive constant times $d^2+|p|^2\ge1/2$. This uses pole separation, $\mathrm{Re}\ w>0$ with a common margin and the common upper bound on $|\Delta|$. Explicitly
 
 $$
-B=\frac{\sigma_* w(w-\bar w)R_q}{D},\qquad
-C=-\frac{\sigma_* d\bar q}{D}.
+B=\frac{\sigma_{\ast} w(w-\bar w)R_q}{D},\qquad
+C=-\frac{\sigma_{\ast} d\bar q}{D}.
 $$
 
-When $d=0$ these give $B=\sigma_*(w-\bar w)$ and $C=0$. In particular every homogeneous limit is zero. In general the analytic continuation of the limiting first component to zero equals $\sigma_*\Delta(0)(d^2+\bar wR_q)/D$. Section 7 justifies evaluating the original sequence there.
+When $d=0$ these give $B=\sigma_{\ast}(w-\bar w)$ and $C=0$. In particular every homogeneous limit is zero. In general the analytic continuation of the limiting first component to zero equals $\sigma_{\ast}\Delta(0)(d^2+\bar wR_q)/D$. Section 7 justifies evaluating the original sequence there.
 
 ## 6. A uniform bound excludes concentration
 
@@ -143,21 +143,21 @@ $$
 p_{n,+}=p_{n,-}J_n+(\sigma_ne+P_n)(J_n-I).
 $$
 
-Use the bounds on $J_n,J_n-I$ and the separated rational terms. Apply Sections 4–5 with $\sigma_*=0$. All normalized residues tend to zero and the two Hardy rows tend weakly to zero on the extracted subsequence. Hence $P_n\to0$ strongly in $L^2$, and the second term on the right is $o_{L^2}(1)$.
+Use the bounds on $J_n,J_n-I$ and the separated rational terms. Apply Sections 4–5 with $\sigma_{\ast}=0$. All normalized residues tend to zero and the two Hardy rows tend weakly to zero on the extracted subsequence. Hence $P_n\to0$ strongly in $L^2$, and the second term on the right is $o_{L^2}(1)$.
 
 **A weight independent of time.** On a fixed annulus take $H=\mathrm{diag}(1,|\xi|)$. For $\xi>0$ the product $J_n H$ is Hermitian with determinant $\xi$ and first diagonal entry $A_n>0$. For $\xi<0$ the off-diagonal entries of its Hermitian part cancel, leaving $\mathrm{diag}(A_n,|\xi|)$. Choose the annulus so that outside it $\Vert J_n-I\Vert<1/2$ uniformly. On two adjacent compact transition bands interpolate smoothly by convex combinations from $H$ to $I$, using $I$ all the way to zero and infinity. Call this single smooth weight $K$. The bounds in Section 3 and the annular determinants give
 
 $$
-(J_n K+KJ_n^*)/2\ \ge\ c I
+(J_n K+KJ_n^{\ast})/2\ \ge\ c I
 $$
 
 for a common $c>0$. The oscillating factors have modulus one, so this also holds at the moving stationary points.
 
-For the orthogonal Hardy projections $\Pi_\pm$, the operator $\Pi_+K\Pi_-=\Pi_+[K,\Pi_-]$ is compact. In Fourier coordinates its squared kernel integral is bounded by a constant times $\int |k|\ |\widehat{K-I}(k)|^2\,dk$, finite because $K-I$ is smooth with compact support. Apply it componentwise to the lower row, with the real diagonal weight. Weak convergence and compactness make the cross term vanish. Thus
+For the orthogonal Hardy projections $\Pi_\pm$, the operator $\Pi_+K\Pi_-=\Pi_+[K,\Pi_-]$ is compact. In Fourier coordinates its squared kernel integral is bounded by a constant times $\int |k|\ |\widehat{K-I}(k)|^2\ dk$, finite because $K-I$ is smooth with compact support. Apply it componentwise to the lower row, with the real diagonal weight. Weak convergence and compactness make the cross term vanish. Thus
 
 $$
 c\Vert p_{n,-}\Vert_2^2
-\le\mathrm{Re}\int p_{n,+}Kp_{n,-}^*\,d\xi+o(1)=o(1).
+\le\mathrm{Re}\int p_{n,+}Kp_{n,-}^{\ast}\ d\xi+o(1)=o(1).
 $$
 
 This contradicts $\sigma_n+\Vert p_{n,-}\Vert_2+\sum_j|\mathrm{residue}_{n,j}|=1$. Both unscaled Hardy rows and all residues are therefore uniformly bounded. We may repeat Sections 4–5 on arbitrary sequences with $\sigma_n=1$.
@@ -177,7 +177,7 @@ The upper trace in the second identity matters. Let $p_1$ be the first analytic 
 
 $$
 p_1(iy)=\frac{1}{2\pi i}
-   \int_{\mathbb R}\frac{\xi}{\xi-iy}\, r(\xi)e^{it\phi(\xi)} b_+(\xi)\ d\xi .
+   \int_{\mathbb R}\frac{\xi}{\xi-iy}\  r(\xi)e^{it\phi(\xi)} b_+(\xi)\ d\xi .
 $$
 
 Here $r b_+\in L^1$ by Cauchy–Schwarz. The multiplier has modulus at most one. On $|\xi|<\delta$ the absolute integral before the factor $1/(2\pi)$ is at most $\sqrt{2\delta}\Vert r\Vert_\infty\Vert b_+\Vert_2$. Dominated convergence at each fixed preparation, time and ray identifies $p_1(0)$ with the same integral with multiplier one, using the given continuous limit. We have taken the limit from the upper half-plane.
@@ -200,17 +200,17 @@ Write $\Delta_{\theta,\nu}$ for Section 4’s factor at the actual parameters. B
 $$
 c_{\mathrm{eff}}(\theta,\nu)=c_R(\theta)/\Delta_{\theta,\nu}(w)^2,\qquad
 s(\theta,\nu)=\frac{1}{2\kappa}
-\log\frac{|w|\,|c_{\mathrm{eff}}(\theta,\nu)|^2}{4(\mathrm{Im}\ w)^2}.
+\log\frac{|w|\ |c_{\mathrm{eff}}(\theta,\nu)|^2}{4(\mathrm{Im}\ w)^2}.
 $$
 
-Section 2 and the compact spectral box make $s$ bounded and continuous. Define $L_\theta(y)=2a-4f_\theta(y)$ and $u_*=\exp[-2\kappa(x-bt-s(\theta,\nu))]$. With the actual finite factors, the quotient in Section 5 is
+Section 2 and the compact spectral box make $s$ bounded and continuous. Define $L_\theta(y)=2a-4f_\theta(y)$ and $u_{\ast}=\exp[-2\kappa(x-bt-s(\theta,\nu))]$. With the actual finite factors, the quotient in Section 5 is
 
 $$
-\frac{1+e^{-ia}u_*}{1+e^{ia}u_*}
+\frac{1+e^{-ia}u_{\ast}}{1+e^{ia}u_{\ast}}
 =\exp[-iL_\theta(x-bt-s(\theta,\nu))/2].
 $$
 
-Indeed $u_*=|w||q_R/\Delta(w)^2|^2/[4(\mathrm{Im}\ w)^2]$. Divide numerator and denominator by $(1+|q_R|)^2$ to see the same continuous limit even at $d=0$. On any sequence of late times, phases and rays, the original entry and the following model have equal subsequential limits by Sections 4–7. A sequence of discrepancies bounded away from zero is therefore impossible. Uniformly,
+Indeed $u_{\ast}=|w||q_R/\Delta(w)^2|^2/[4(\mathrm{Im}\ w)^2]$. Divide numerator and denominator by $(1+|q_R|)^2$ to see the same continuous limit even at $d=0$. On any sequence of late times, phases and rays, the original entry and the following model have equal subsequential limits by Sections 4–7. A sequence of discrepancies bounded away from zero is therefore impossible. Uniformly,
 
 $$
 m_1(t,x;0)=
