@@ -4,7 +4,7 @@
 
 **[The missing pole factor](norming.md)** · [Download the illustrated addendum](Hidden-Phase-Addendum.pdf) · [Read the coefficient proof](coefficient.md)
 
-**[What changes when the receiver starts a few units ahead?](dilation.md)** Under the uniform scattering assumptions, a receiver starting at the origin needs between **1.93 and 2.10 times** as many preparation labels asymptotically as a pulse-centred receiver at the same exact interior speed. This concerns continuous histories. Both costs grow as the double logarithm of the deadline in bits. [Check the inequalities](dilation.py) · [Inspect all 132 disks](data/dilation.json)
+**[What changes when the receiver starts a few units ahead?](dilation.md)** Under the uniform scattering assumptions, a receiver starting at the origin needs **more than twice as many preparation labels** asymptotically as a pulse-centred receiver at the same exact interior speed. The [strict convexity argument](curvature.md) bounds the ratio above by 2.0922 in combination with the disk enclosures. This concerns continuous histories. Both costs grow as the double logarithm of the deadline in bits. [Inspect all 132 disks](data/dilation.json) · [Check the 1,855 numerical comparisons](data/curvature.json)
 
 **After the addendum.** The [zero-offset receiver argument](matched.md) gives a conditional lower bound of 36.9898% on the limiting matched reading throughout the phase interval. It uses exact speed. The [complex phase note](complex.md) compares four predictions with archived signals. Both arguments require independent review.
 
@@ -49,6 +49,7 @@ python3 speed.py
 python3 visibility.py
 python3 band.py
 python3 dilation.py
+python3 curvature.py
 python3 jump.py
 python3 norming.py --archive
 python3 linear/verify_bits.py

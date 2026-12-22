@@ -2,6 +2,8 @@
 
 *Conditional result for independent review · [Rational verifier](dilation.py) · [Bounds for every disk](data/dilation.json) · [Numerical probes](data/dilation-probes.json)*
 
+**Update.** The [strict convexity argument](curvature.md) sharpens the ratio below to **greater than 2.0000012 and at most 2.0922**, subject to the same scattering assumptions. The two independent enclosures are retained here for comparison.
+
 Take two identical receivers moving at the same exact speed inside the outgoing velocity range. Start one at the origin. Shift the other so that it eventually tracks the centre of its matched pulse. **The first needs between 1.93 and 2.10 times as many preparation labels in the long-time limit.** The shift changes which pairs can share a label. For the aligned receiver, departures at equal speed differences to the left and right give the same limiting history. At the origin, even rescaling one of the speed differences cannot hide the direction.
 
 This comparison assumes the [spectral certificate](../certificate.md), [strictly monotone speed](speed.md) and [uniform aperture limit](uniform.md), including the continuous displacement with the [corrected normalization](norming.md). The last analytical step remains under review. The calculation bounds constants in a mathematical model. It gives no onset time or experimental error estimate.
@@ -49,7 +51,7 @@ $$
 On either side of $b_0$ alone the minimum label count divided by $\ln T$ tends to $A_z$.
 
 * **Upper bound.** Take $1<q<q_z$. Group mismatches from $C/T$ to a fixed small $\delta$ in intervals with endpoint ratio $q$. All ideal histories in each interval differ by at most $H_z(q)<\eta$. Choose the common late-time approximation error smaller than half the slack. On the preceding bounded time interval use finite-time continuity at $b_0$ and shrink $\delta$. Mismatches below $C/T$ cost boundedly many labels, by subdividing $[0,C]$ in the scaled speed difference and using the bounded profile derivative and $t\le T$. For mismatches at least $\delta$ the signal eventually vanishes uniformly, so finite-time continuity and compactness give another bounded cost. The main count is $\ln T/\ln q+O(1)$.
-* **Lower bound.** Take $q>q_z$ and choose a witnessing $x_*=r-z>0$ on the outward side with contrast strictly above $\eta$. It works against **every** larger ratio since the second reading can only fall. Pack mismatches at geometric ratio $q$ from $C/T$ to $\delta$. For any pair use $t=x_*/m$, where $m$ is the smaller mismatch. Choose $\delta$ small enough to ensure late times and a sufficiently accurate approximation, and $C$ large enough to meet the deadline. The packing has $\ln T/\ln q+O(1)$ members.
+* **Lower bound.** Take $q>q_z$ and choose a witnessing $x_0=r-z>0$ on the outward side with contrast strictly above $\eta$. It works against **every** larger ratio since the second reading can only fall. Pack mismatches at geometric ratio $q$ from $C/T$ to $\delta$. For any pair use $t=x_0/m$, where $m$ is the smaller mismatch. Choose $\delta$ small enough to ensure late times and a sufficiently accurate approximation, and $C$ large enough to meet the deadline. The packing has $\ln T/\ln q+O(1)$ members.
 
 Take the large-deadline limit before closing the ratio slack. Both arguments allow any fixed finite list of additional witness positions by adjusting $C$ and $\delta$.
 
@@ -77,7 +79,7 @@ $$
 \frac{s+r_1-D}{r_1-s}<\lambda<\frac{s+r_2+D}{r_2-s}.
 $$
 
-The left endpoint exceeds the right by the sign of $2s(2u+D)-24D$. Hence one of these two times separates every opposite-sign pair with the certified slack, even when the ratio is extreme. Use $t=x_i/m_+$, where $m_+$ denotes the faster preparation's mismatch. Both times are available under the same choice of cutoffs as in Section 2. The two one-sided packings can be combined, and the separate upper covers give the reverse bound. Therefore
+After cross multiplication the left endpoint exceeds the right because the numerator of the difference is $2s(2u+D)-24D>0$. Hence one of these two times separates every opposite-sign pair with the certified slack, even when the ratio is extreme. Use $t=x_i/m_+$, where $m_+$ denotes the faster preparation's mismatch. Both times are available under the same choice of cutoffs as in Section 2. The two one-sided packings can be combined, and the separate upper covers give the reverse bound. Therefore
 
 $$
 \boxed{\displaystyle\lim_{T\to\infty}\frac{N_0(T)}{\ln T}=A_s+A_{-s}.}
@@ -135,6 +137,6 @@ The lower bound uses $\mathrm{arctanh}(v)\le v/(1-v^2)$ at $v=B/(2L)$. For the s
 
 In this directory run **python3 speed.py** and **python3 dilation.py** with the parent verifier present. The latter uses the stored speed table, rechecks the supplied visibility cells and prints the two envelopes. The [integer table](data/dilation.json) stores bounds scaled by $10^8$. Its sample estimates are ordinary floating-point numbers. The [probe function](dilation_probe.py) uses SciPy and NumPy on the [initial forecasts](data/outgoing.json).
 
-At phase index 14 the numerical estimates are **30.8031** aligned and **61.8663** from the origin. The [265 interior probes](data/dilation-probes.json) suggest a ratio slightly above two. The certified enclosure straddles two. The probes alone cannot settle that inequality.
+At phase index 14 the numerical estimates are **30.8031** aligned and **61.8663** from the origin. The [265 interior probes](data/dilation-probes.json) suggest a ratio slightly above two. The separate enclosures in this note straddle two. The probes alone cannot settle that inequality.
 
 The [frozen field comparison](prospective.md) uses five observation times and finite panels. Its moving receiver starts at the origin. It cannot measure the two continuous-history limits above. A counting correction to its prose follows directly from the stated phase sets. The geometric panel contains 19 preparations, seven of which are shared with the uniform 33. Those are index 14 and both signs of offsets 1, 1/4 and 1/16. The solver already uses all 45 distinct preparations. The archived protocol and runs remain unchanged.
