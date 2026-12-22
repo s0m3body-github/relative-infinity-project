@@ -1,5 +1,13 @@
 # Release notes
 
+## 22 December 2026 · v2026.12.22
+
+**Hajduch’s universe — Hidden Phase** asks how much a predictor must remember about three pulses that give identical initial readings in every intensity window. The [illustrated paper](foundations/hidden_phase/Hidden-Phase.pdf) compares two field equations at a tolerance of one percentage point.
+
+Four bits suffice for all time under the linear law on the interval studied. Under the massive Thirring equation a growing range of accessible windows requires an unbounded message. On suitable smaller intervals the cost in bits grows as log₂ T up to a bounded term. A matching upper bound over the full interval remains open.
+
+The [mathematical draft](foundations/hidden_phase/paper.md) uses a scattering theorem and a [computer-assisted certificate](foundations/hidden_phase/Contour-Certificate.pdf). The [reproduction guide](foundations/hidden_phase/README.md#reproduction) covers all 1,659 contour nodes, the endpoint bounds, the linear label counts and both mathematical figures. The 261 measured comparisons retain their original verdicts.
+
 ## 20 December 2026 · v2026.12.20.1
 
 **Hajduch’s universe — The clock and the shadow** tests six local clock rules and two spatial responses in a [retrospective study](gravity/orbits/clock_case/README.md). We give a [bound for all nonnegative partitions of the load](gravity/orbits/clock_case/math.md) and an example where two laws give the same light paths but different material motion.

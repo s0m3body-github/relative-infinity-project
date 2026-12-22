@@ -2,6 +2,10 @@
 
 [The question behind the project](../../README.md) · [Five proposed dimensions](basics.md) · [How measurements are scored](how-we-test.md) · [Version history](../../CHANGELOG.md)
 
+## How much of the past must a predictor remember?
+
+In [Hidden Phase](../../foundations/hidden_phase/README.md), the first brightness measurement cannot reveal the phase of three separated pulses. Later, a small change in speed can put one pulse inside a detector and another far outside it. The [illustrated paper](../../foundations/hidden_phase/Hidden-Phase.pdf) explains how the cost of predicting the readings depends on where the observer can look. The [certificate and verifier](../../foundations/hidden_phase/README.md#reproduction) let readers check the arithmetic.
+
 ## What follows from a rule about clocks?
 
 [The clock and the shadow](../../gravity/orbits/clock_case/README.md) takes six clocks and two spatial rules from Mercury to S2 and the Galactic Centre image. A whole family of clocks has a common lower bound on shadow size if lengths change reciprocally with clock rates. Changing the ruler can erase the discrepancy. Two different clocks can even give the same paths for light. The next physical problem is to derive a spatial response from local exchanges of energy and momentum.
