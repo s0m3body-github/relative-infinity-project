@@ -39,13 +39,13 @@ Translate the second log coordinate by $-(h_1+l)/2$. The remaining cross conditi
 
 Cover two copies of $[0,R]$. A label may cover intervals of lengths at most $U,V$ on the respective copies. If it uses both, **every** pair of points on opposite copies must have distance at most $h$. Call this a shared label. Let $P$ denote the optimal long-run length covered on each copy per label. Separate coverage gives $P_0=UV/(U+V)$.
 
-* If $h\ge V$, then $P=V$. Identical length-$V$ blocks work and the second copy alone forces this bound.
+* If $h\ge V$, then $P=V$. Identical blocks of length $V$ work and the second copy alone forces this bound.
 * If $2h\le V$, then $P=P_0$. A shared label's two lengths sum to at most $2h$. Dividing the individual lengths by their respective capacities and adding therefore gives at most one, just as for separate labels. Covering both copies costs at least $R/U+R/V$ labels.
 * For $V/2<h<V$, set $\rho=V/(U+V)$ and, for $k\ge1$, let $n=\lfloor k\rho\rfloor$ and $m=k-1-n$. Then
 
 $$
 \boxed{P=\max\left(P_0,\ \sup_{k\ge1}
-\frac{\min\{h+(nU+mV)/2,\ (m+1)V,\ (n+1)U\}}{k}\right).}
+\frac{\min(h+(nU+mV)/2,\ (m+1)V,\ (n+1)U)}{k}\right).}
 $$
 
 The leading count per unit length is $1/P$. In a repeating block, $n$ and $m$ count separate labels on the two copies and one further label is shared.
@@ -65,7 +65,7 @@ Both right sides are nondecreasing in each argument. Using these upper endpoints
 Immediately after an update for a shared label the endpoint difference belongs to $[h-V,U-h]$. The initial difference zero also belongs. Consider any block of $n,m$ separate labels followed by a shared label. The increase in the **mean** of the endpoints is bounded by
 
 $$
-C_{nm}=\min\{h+(nU+mV)/2,\ (m+1)V,\ (n+1)U\}.
+C_{nm}=\min(h+(nU+mV)/2,\ (m+1)V,\ (n+1)U).
 $$
 
 For the first bound add the two cross constraints. For the second, both new endpoints are bounded using the old second endpoint plus $mV$, with additional advances $h,V$. The old first endpoint was at least the old second plus $h-V$. The third bound follows by interchange. After the last shared label the difference is bounded, so any final separate labels can increase the common covered length by at most their count times $P_0$ plus a bounded constant. This follows by weighting the two endpoint bounds by $\rho,1-\rho$.
@@ -95,12 +95,12 @@ If $U\ge2h$ this fails for $D\le-2h$, and if $U<2h$ then $D>-U$ excludes that ra
 Let $f$ be the fractional part of $k\rho$. The gain in progress for block size $k$ over separate coverage is
 
 $$
-\frac1k\min\left\{
+\frac1k\min\left[
 \frac{2h-V-(U-V)f}{2},\ Vf,\ U(1-f)
-\right\}.
+\right].
 $$
 
-It is at most $(2h-V)\rho/k$, by intersecting the first two bounds. This gives a stopping test. For rational $\rho$, the first denominator-length period suffices since the numerators repeat. For irrational $\rho$, arbitrarily small positive fractional parts imply a gain whenever $2h>V$. For rational $\rho=p/q$ in lowest terms a gain in the intermediate regime requires and suffices that $2h>V+(U-V)/q$. In either case the progress itself is continuous in the widths. One can maximize over all $n,m$ at fixed $k$ and include the separate option, then use the uniform tail bound. At the two regime boundaries the adjacent formulas agree.
+It is at most $(2h-V)\rho/k$, by intersecting the first two bounds. This gives a stopping test. For rational $\rho$, the first denominator-length period suffices since the numerators repeat. For irrational $\rho$, arbitrarily small positive fractional parts imply a gain whenever $2h>V$. For rational $\rho=p/q$ in lowest terms a gain in the intermediate regime occurs exactly when $2h>V+(U-V)/q$. In either case the progress itself is continuous in the widths. One can maximize over all $n,m$ at fixed $k$ and include the separate option, then use the uniform tail bound. At the two regime boundaries the adjacent formulas agree.
 
 **A failed shortcut.** My first calculation allowed equal numbers of separate labels on the two sides. The integer tests rejected this restriction. For $U=20,V=13,h=7$, separate coverage achieves $260/33$. The best equal block achieves only $47/6$. A block with 5 and 7 separate labels and one shared label reaches $205/26$. The exact optimum is $221/28$ with 11 and 16 separate labels and one shared label. The [regression](strip.py) retains the counterexample.
 
