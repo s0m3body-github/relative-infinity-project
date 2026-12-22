@@ -6,6 +6,8 @@
 
 **[Open review and supporting data](review/README.md)** · [Why the history bound improves](review/history.md) · [Submit a correction or independent check](https://github.com/s0m3body-github/relative-infinity-project/issues/new?template=hidden-phase.md)
 
+**[Correction to the norming constant](review/norming.md)** · The current paper and addendum use the corrected solitary-wave displacement. The original prediction remains in the [numerical comparison](review/data/norming.json).
+
 **New addendum for review** · [The cost of resolving a moving pulse](review/Hidden-Phase-Addendum.pdf) · [Question for the reviewer](review/question.md) · [Reproduce the bounds](review/README.md#reproduce-the-checks)
 
 The current 13-page draft includes the time-adjusted proof in Section 9. The [original 12-page release](https://github.com/s0m3body-github/relative-infinity-project/releases/tag/v2026.12.22) remains available for comparison.

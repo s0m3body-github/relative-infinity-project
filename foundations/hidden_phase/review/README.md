@@ -2,13 +2,15 @@
 
 [Current paper (PDF)](../Hidden-Phase.pdf) · [Read online](../paper.md) · [Original release](https://github.com/s0m3body-github/relative-infinity-project/releases/tag/v2026.12.22) · [Open a review issue](https://github.com/s0m3body-github/relative-infinity-project/issues/new?template=hidden-phase.md) · [Read existing reviews](https://github.com/s0m3body-github/relative-infinity-project/issues?q=is%3Aissue%20%22Hidden%20Phase%22)
 
-**[A question for the independent reviewer](question.md)** · [Download the illustrated addendum](Hidden-Phase-Addendum.pdf) · [Read the coefficient proof](coefficient.md)
+**[The missing pole factor](norming.md)** · [Download the illustrated addendum](Hidden-Phase-Addendum.pdf) · [Read the coefficient proof](coefficient.md)
 
 The reviewer’s choice of either edge works at a separation of 0.68. A centred comparison reduces it to 0.67, improving the original lower coefficient by **71.64 times** for the full reading history. The [earlier derivation](history.md) remains available. The improvement concerns labels. The bit growth order is unchanged.
 
 The [new speed check](speed.md) encloses the velocity integral between **0.038776385 and 0.039235489**. Under the individual scattering assumptions this integral bounds the full-interval label count per unit deadline from below in the limit. The [proposed uniformity proof](uniform.md) would turn that bound into an equality. The analytic passage to the measured charge is the priority for independent review.
 
 **Revised Part III** incorporates the reviewer’s [first-column cancellation](uniform.md#7-the-first-column-cancellation-at-zero). It separates [the scaled residue lemma](uniform.md#5-the-scaled-residue-lemma) from the norm estimate. The full equality remains a claim for independent review.
+
+**Normalization correction.** On a pulse prescribed at 3.75, the earlier conversion returned 4.0723258073. The corrected formula recovers 3.75. The [derivation](norming.md) separates the direct upper residue from the parameter in the matrix. [Nine translated and stationary controls](data/norming.json) preserve both predictions. The displacement changes. The coefficient integral is unaffected.
 
 ## What should a reviewer try first?
 
@@ -38,6 +40,7 @@ python3 resolution.py
 python3 speed.py
 python3 band.py
 python3 jump.py
+python3 norming.py --archive
 python3 linear/verify_bits.py
 python3 linear/budget.py
 python3 check.py
@@ -51,9 +54,13 @@ The optional numerical replay uses NumPy and SciPy.
 
 ~~~sh
 python3 replay.py
+python3 norming.py --all-levels
+python3 column.py
 ~~~
 
-It computes the sampled spectral branch from the initial profile and refits the temporal predictions from the archived field samples. The other scripts check arithmetic, recorded observations and detector decisions. They do not prove the scattering theorem or rerun the long nonlinear field simulations.
+For the fixed-step direct scattering test alone, **python3 norming.py --method rk4** needs only the standard library. The adaptive comparison and the independent analytic column probes use SciPy. The archived results are floating-point diagnostics.
+
+The original replay computes the sampled spectral branch from the initial profile and refits the temporal predictions from the archived field samples. The other scripts check arithmetic, recorded observations and detector decisions. They do not prove the scattering theorem or rerun the long nonlinear field simulations.
 
 ## How to contribute
 

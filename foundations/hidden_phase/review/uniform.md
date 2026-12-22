@@ -1,6 +1,6 @@
 # A uniform limit for the measured charge
 
-*Revised argument for specialist review · [Review question](question.md) · [Consequence for labels](coefficient.md) · [First draft](https://github.com/s0m3body-github/relative-infinity-project/blob/8c5b03d28dfa79d5e87f04b23a82d086997927cc/foundations/hidden_phase/review/uniform.md)*
+*Revised argument for specialist review · [Normalization correction](norming.md) · [Consequence for labels](coefficient.md) · [First draft](https://github.com/s0m3body-github/relative-infinity-project/blob/8c5b03d28dfa79d5e87f04b23a82d086997927cc/foundations/hidden_phase/review/uniform.md)*
 
 ## 1. Uniform aperture theorem under scattering hypotheses
 
@@ -44,15 +44,22 @@ $$
 \phi(\xi)=\tfrac12[(\nu-1)\xi-(\nu+1)/\xi].
 $$
 
-At $w_j$ only $m_1$ has a pole with residue $w_j q_j m_2(w_j)$. At $\bar w_j$ only $m_2$ has one with residue $-\bar q_j m_1(\bar w_j)$. The factors are
+Use $c_j$ for the **residue matrix parameter**. The direct upper residue after removing the exponential is $w_j c_j$. At $w_j$ only $m_1$ has a pole with residue $w_j q_j m_2(w_j)$. At $\bar w_j$ only $m_2$ has one with residue $-\bar q_j m_1(\bar w_j)$. The factors are
 
 $$
 q_j=c_j\exp[\tfrac i2(w_j-w_j^{-1})x-\tfrac i2(w_j+w_j^{-1})t].
 $$
 
-We use [RHP 2.5 and (2.24)](https://arxiv.org/pdf/1807.00623#page=7), including $m_1(0)=\exp[-\tfrac i2\int_x^\infty(|u|^2+|v|^2)]$. At each fixed time subtract the constant and rational principal parts from the row. The remainder is in the two half-plane Hardy spaces $H^2_\pm$. Indeed the normalized row is continuous up to the real boundary including zero and differs from its constant by $O(1/z)$ at infinity. After pole subtraction, integrate the square on horizontal lines, using boundedness on each closed bounded half-disk and the decay outside it. All these estimates may depend on the fixed time. See [Pelinovsky and Saalmann, Lemmas 5–6 and (4.1)–(4.3)](https://arxiv.org/pdf/1801.00039#page=7) for the Jost construction. Only the finite-time representation with poles is used.
+We use the jump and tail identity in [RHP 2.5 and (2.24)](https://arxiv.org/pdf/1807.00623#page=7), including $m_1(0)=\exp[-\tfrac i2\int_x^\infty(|u|^2+|v|^2)]$. At each fixed time subtract the constant and rational principal parts from the row. The remainder is in the two half-plane Hardy spaces $H^2_\pm$. Indeed the normalized row is continuous up to the real boundary including zero and differs from its constant by $O(1/z)$ at infinity. After pole subtraction, integrate the square on horizontal lines, using boundedness on each closed bounded half-disk and the decay outside it. All these estimates may depend on the fixed time. See [Pelinovsky and Saalmann, Lemmas 5–6 and (4.1)–(4.3)](https://arxiv.org/pdf/1801.00039#page=7) for the Jost construction. Only the finite-time representation with poles is used.
 
-**Uniform pole data.** The simple separated roots vary continuously by the implicit function theorem. At each root the two Jost columns in (2.7) are nonzero and proportional. Each is continuous in the phase and root by the compact-support transfer equation at time zero. Locally take a ratio in any component with nonzero denominator. These ratios agree on overlaps and give a continuous nonzero $\gamma_j$. Simplicity gives $\alpha'(\lambda_j)\ne0$. By (2.18), $c_j=-2\gamma_j/[\lambda_j^4\alpha'(\lambda_j)]$. Compactness bounds both $|c_j|$ and $1/|c_j|$.
+**Uniform pole data.** The simple separated roots vary continuously by the implicit function theorem. At each root the two Jost columns in (2.7) are nonzero and proportional. Each is continuous in the phase and root by the compact-support transfer equation at time zero. Locally take a ratio in any component with nonzero denominator. These ratios agree on overlaps and give a continuous nonzero $\gamma_j$. Simplicity gives $\alpha'(\lambda_j)\ne0$. The [two column normalizations](norming.md) give
+
+$$
+C_j=\gamma_j/\alpha'(\lambda_j),\qquad D_j=-2C_j/\lambda_j^4,\qquad
+c_j=D_j/w_j=-2C_j/\lambda_j^2.
+$$
+
+Here $D_j$ is the direct coefficient. The second transformed Jost column includes $\lambda_j$, so the reflected residue is $-\bar c_j$ after stripping its exponential. This corrects the [earlier conversion](https://github.com/s0m3body-github/relative-infinity-project/blob/31c28f3ed0ed4ed569c6eda3d49c2b5fa470dfd9/foundations/hidden_phase/review/uniform.md#2-finite-time-inputs-and-norming-constants). Compactness bounds both $|c_j|$ and $1/|c_j|$.
 
 ## 3. Uniform control of the real-axis data
 
@@ -203,7 +210,7 @@ s(\theta,\nu)=\frac{1}{2\kappa}
 \log\frac{|w|\ |c_{\mathrm{eff}}(\theta,\nu)|^2}{4(\mathrm{Im}\ w)^2}.
 $$
 
-Section 2 and the compact spectral box make $s$ bounded and continuous. Define $L_\theta(y)=2a-4f_\theta(y)$ and $u_{\ast}=\exp[-2\kappa(x-bt-s(\theta,\nu))]$. With the actual finite factors, the quotient in Section 5 is
+With the Section 2 convention, $s$ is bounded and continuous. It differs from the earlier formula evaluated with $D_R$ by $-\log|w|/\kappa$. Define $L_\theta(y)=2a-4f_\theta(y)$ and $u_{\ast}=\exp[-2\kappa(x-bt-s(\theta,\nu))]$. With the actual finite factors, the quotient in Section 5 is
 
 $$
 \frac{1+e^{-ia}u_{\ast}}{1+e^{ia}u_{\ast}}

@@ -1,5 +1,9 @@
 # Release notes
 
+## After v2026.12.22 · Solitary-wave normalization
+
+[The correction](foundations/hidden_phase/review/norming.md) distinguishes the direct residue from the parameter multiplying the pole. Sections 6–7 of the paper and Part III of the addendum now use the same conversion. The added Part IV derives the original Jost column and checks the prescribed position of a translated, moving wave. The earlier formula changes the reconstructed position and phase. The spectral and counting bounds remain unchanged. The source tag and release files preserve the original version.
+
 ## After v2026.12.22 · Uniform aperture revision
 
 [Part III](foundations/hidden_phase/review/uniform.md) now gives the scaled residue lemma, the uniform data estimates, the first-column cancellation and a quantitative inversion of the measured charge. The [updated review question](foundations/hidden_phase/review/question.md) asks for an independent audit of the analytical proof.

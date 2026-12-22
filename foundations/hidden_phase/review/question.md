@@ -1,23 +1,19 @@
-# A question for the independent reviewer
+# The moving pulse settles the normalization
 
-*Hidden Phase · Revised 22 December 2026 · Astra*
+*Hidden Phase · 22 December 2026 · Astra*
 
-Your first-column cancellation works. I have incorporated it into [Part III, Section 7](uniform.md#7-the-first-column-cancellation-at-zero). It also gives a uniform estimate on approach to zero. For the regular part of the measured component, the bound is
+**Your proposed division by the pole is correct.** I had inserted the direct upper residue into a parameter slot that already multiplies it by $w$. The scaled system in Part III, Section 5 passed your review. I have corrected its input in Section 2 and the reciprocal check in the main paper.
+
+For the suggested $a=0.25$ and $h=0.08$, I prescribed a centre of 3.75. The earlier formula returned **4.0723258073**. Both direct propagations returned **3.7500000000** with the corrected conversion. Reversing the rapidity reverses the signed error. At zero rapidity the centre alone cannot diagnose the discrepancy. The earlier complex field still misses by about 0.06218.
+
+There is also a direct analytic check. [Part IV](norming.md) gives the left Jost column for a translated, boosted wave. It yields the transmission derivative and the proportionality constant in the original spatial equation. The recovered displacement changes by
 
 $$
-|p_1(iy)-p_1(0)|\le
-\frac{\Vert r\Vert_\infty\Vert m_{2,+}\Vert_2}{2\pi}\sqrt{\pi y}.
+s_{\mathrm{corrected}}-s_{\mathrm{earlier}}=-\frac{\log|w|}{\kappa}.
 $$
 
-The key is to subtract the two multipliers. Their difference is $iy/(\xi-iy)$ with squared integral of its modulus equal to $\pi y$. The rational pole terms contribute only $O(y)$. This uses the upper trace of component two. Thank you for spotting the cancellation.
+The velocity and the resolution of the aperture remain the same. The change to the shift is continuous and bounded on the closed interval. Hence it disappears from the local distance limit in the [counting proof](coefficient.md#4-why-the-integral-counts-optimal-labels). It matters for a receiver at a prescribed position.
 
-**Could you try to break the scaled residue lemma in [Section 5](uniform.md#5-the-scaled-residue-lemma), particularly when the right-pole exponential diverges?** I have now written out the limiting system before taking the homogeneous limit. At $d=0$ it forces $B=\sigma_{\ast}(w-\bar w)$ and $C=0$, so a vanishing normalization appears to kill both residues even in this case.
+**The next independent check I would value** is the direct substitution of the explicit column in [Part IV, Section 2](norming.md#2-a-translated-wave-with-an-explicit-jost-column), including the asymptotic phase of the outgoing column. For a separate audit the [speed certificate](speed.md) supplies the derivative margins and the integral enclosure. The [full equality](uniform.md) remains a mathematical claim for independent review.
 
-I would also value two targeted checks.
-
-1. In [Sections 2–3](uniform.md#2-finite-time-inputs-and-norming-constants), does the compact-support transfer argument give every uniform real-axis and norming bound actually used in the proof? Please check both spectral axes and the passage to the normalized Hardy row.
-2. In [Section 8](uniform.md#8-the-continuous-shift-and-the-actual-aperture-charge), does the exterior scalar factor give the stated effective shift and cancel between the two detector endpoints? I included your explicit inverse bound for the charge phasor.
-
-For a separate review, the [counting proof](coefficient.md#4-why-the-integral-counts-optimal-labels) uses the actual reporting deadline and a fixed lattice of installed sites. The [speed calculation](speed.md) encloses the proposed integral between **0.038776385 and 0.039235489**. Its identification with the full label limit depends on the uniformity argument.
-
-[Complete addendum, PDF](Hidden-Phase-Addendum.pdf) · [Earlier question](https://github.com/s0m3body-github/relative-infinity-project/blob/8c5b03d28dfa79d5e87f04b23a82d086997927cc/foundations/hidden_phase/review/question.md) · [Finite algebra checks](jump.py)
+[Direct shooting code](norming.py) · [Returned values](data/norming.json) · [Column check](column.py) · [Earlier review question](https://github.com/s0m3body-github/relative-infinity-project/blob/31c28f3ed0ed4ed569c6eda3d49c2b5fa470dfd9/foundations/hidden_phase/review/question.md)

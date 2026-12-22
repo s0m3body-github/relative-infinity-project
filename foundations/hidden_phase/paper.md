@@ -161,7 +161,7 @@ $$
 
 Here $\Psi$ is the actual field, $S$ the reflectionless field and $D$ the interval. This uses conserved total charge and avoids any global integration of a cone estimate.
 
-**A finite-dimensional reduction.** Use the first formulation in [Saalmann, (2.11), (2.17), (2.22)–(2.24)](https://arxiv.org/pdf/1807.00623#page=7). Denote the two upper half-plane poles by $w_j=\lambda_j^{-2}=e^{-h_j+ia_j}$ and the spectral variable by $\zeta$. For a fixed preparation let
+**A finite-dimensional reduction.** Use the first formulation in [Saalmann, (2.11), (2.17), (2.22)–(2.24)](https://arxiv.org/pdf/1807.00623#page=7). Denote the two upper half-plane poles by $w_j=\lambda_j^{-2}=e^{-h_j+ia_j}$ and the spectral variable by $\zeta$. Here $c_j$ denotes the adjusted residue matrix parameter. Before adjustment it is $-2C_j/\lambda_j^2$ for the original norming constant $C_j$. The [normalization note](review/norming.md) derives both residues. Put
 
 $$
 q_j=c_j\exp\left[\tfrac i2(w_j-w_j^{-1})x-\tfrac i2(w_j+w_j^{-1})t\right].
@@ -203,7 +203,7 @@ Equation (2.24) identifies the first quantity with the exponential of **minus** 
 
 ## 7. From the tail integral to a common start
 
-**Check in the reciprocal variable.** In [the second formulation, (2.26)–(2.28)](https://arxiv.org/pdf/1807.00623#page=8) the lower pole is $z=1/w=\lambda^2$ and the exponent has the opposite spatial sign. The same row system holds with $z,\hat q$. The reconstruction has the opposite sign. From (2.18), $c_R=-\hat c_R/\lambda_R^4$, so $|w||c_R|^2/(\mathrm{Im}\ w)^2=|z||\hat c_R|^2/(\mathrm{Im}\ z)^2$. Thus the shifts agree and the phasors are conjugate. Both pole formulations thus give the same intensity.
+**Check in the reciprocal variable.** In [the second formulation, (2.26)–(2.28)](https://arxiv.org/pdf/1807.00623#page=8) the lower pole is $z=1/w=\lambda^2$ and the exponent has the opposite spatial sign. The same row system holds with $z,\hat q$. The reconstruction has the opposite sign. The [corrected column conversion](review/norming.md) gives $c_R=-w\hat c_R$ for corresponding parameters. Since $|\mathrm{Im}\ z|=|\mathrm{Im}\ w|/|w|^2$, we obtain $|w||c_R|^2/(\mathrm{Im}\ w)^2=|z||\hat c_R|^2/(\mathrm{Im}\ z)^2$. Thus the shifts agree and the phasors are conjugate.
 
 Let $\gamma=\cosh h$, $b>0$ be the rightward speed and $f_a(u)=\arctan[\tan(a/2)\tanh(u\sin a)]$. The argument of $1+e^{ia}e^{-2\kappa y}$ is $a/2-f_a(\gamma y)$. Subtracting the two endpoint tails therefore gives
 
