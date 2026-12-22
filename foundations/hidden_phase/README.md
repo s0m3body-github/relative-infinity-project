@@ -4,6 +4,10 @@
 
 [Illustrated paper](Hidden-Phase.pdf) · [Read the mathematics](paper.md) · [Contour certificate](Contour-Certificate.pdf) · [Run the verifier](#reproduction)
 
+**[Open review and supporting data](review/README.md)** · [Why the history bound improves](review/history.md) · [Submit a correction or independent check](https://github.com/s0m3body-github/relative-infinity-project/issues/new?template=hidden-phase.md)
+
+The current 13-page draft includes the time-adjusted proof in Section 9. The [original 12-page release](https://github.com/s0m3body-github/relative-infinity-project/releases/tag/v2026.12.22) remains available for comparison.
+
 **How many bits must a predictor remember about something the detector cannot see?**
 
 Imagine three separated pulses. Turn the outer two by the same phase. You could put a brightness meter anywhere, make it as wide or narrow as you like and read it at the initial instant. Every preparation would give exactly the same answer.

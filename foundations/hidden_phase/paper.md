@@ -8,16 +8,16 @@ Three wave packets have exactly the same initial brightness profile in every run
 
 **Four bits suffice forever** for the linear law on the interval studied here. For the nonlinear law, even a row of fixed-width windows eventually requires more than any fixed number of bits. The difference comes from how far two outgoing pulses can separate.
 
-**Mathematical research draft** · Computer-assisted proof and reproducible certificate
+**Mathematical research draft** · Revised after release · Stronger bound in Section 9
 
 ## 1. One message for the future
 
-Let $\Psi=(u,v)$ be a field on the real line. Use laboratory time, characteristic speed one and total charge $Q=\int_{\mathbb R} (|u|^2+|v|^2)\,dx$. At preparation the encoder sees the entire input. It sends a single label. The decoder knows the field equation, apparatus and clock. Given a label and a permitted query, it must predict the reading without updates to absolute error $\epsilon=0.01$ in fractions of $Q$.
+Let $\Psi=(u,v)$ be a field on the real line. Use laboratory time, characteristic speed one and total charge $Q=\int_{\mathbb R} (|u|^2+|v|^2)\ dx$. At preparation the encoder sees the entire input. It sends a single label. The decoder knows the field equation, apparatus and clock. Given a label and a permitted query, it must predict the reading without updates to absolute error $\epsilon=0.01$ in fractions of $Q$.
 
 The spatial instruments record
 
 $$
-Y(t,X)=Q^{-1}\int_{X-12}^{X+12} (|u(x,t)|^2+|v(x,t)|^2)\,dx,
+Y(t,X)=Q^{-1}\int_{X-12}^{X+12} (|u(x,t)|^2+|v(x,t)|^2)\ dx,
 \qquad t+|X|+12\le T .
 $$
 
@@ -53,14 +53,14 @@ Denote the velocity by $b$ to distinguish it from the field $v$. Fix $a=\pi/6$, 
 
 $$
 \gamma=(1-b^2)^{-1/2},\quad s=\gamma b,\quad \xi=\gamma(x-bt),\quad
-f(\xi)=\arctan\!\left[\tan(a/2)\tanh(\sin a\,\xi)\right].
+f(\xi)=\arctan\left[\tan(a/2)\tanh(\sin a\ \xi)\right].
 $$
 
-Take $A=\sqrt{2 f'(\xi)}$ and $\psi=\cos a\,(sx-\gamma t)$. The exact wave is
+Take $A=\sqrt{2 f'(\xi)}$ and $\psi=\cos a\ (sx-\gamma t)$. The exact wave is
 
 $$
-u=\sqrt{\gamma+s}\,A e^{i(\psi+f)},\qquad
-v=\sqrt{\gamma-s}\,A e^{i(\psi-f)} .
+u=\sqrt{\gamma+s}\ A e^{i(\psi+f)},\qquad
+v=\sqrt{\gamma-s}\ A e^{i(\psi-f)} .
 $$
 
 For verification, $f'=\cos(2f)-\cos a$, $A'/A=-\sin(2f)$ and $(\gamma+s)(\gamma-s)=1$. Substitution gives $i(\partial_t+\partial_x)u/u=(\gamma-s)(e^{-2if}-2f')$, which equals $v/u-|v|^2$. The second equation follows with $s$ and $f$ reversed in this last expression. The density is $4\gamma f'(\xi)$, so the charge is $4a$ at every speed.
@@ -78,7 +78,7 @@ This formula is even in $d$. It uses one simultaneous lab-time slice. The moving
 ### Two uniform estimates
 
 * If $|d|\le6$, the window contains the six units on either side of the wave centre. If $|d|\ge18$, it misses that inner interval apart from a possible endpoint. The mass fraction outside it is at most $4\tan(a/2)e^{-6}/a<0.006$, using $1-\tanh z\le2e^{-2z}$. The near and far readings therefore differ by more than 0.988, well over $2\epsilon$.
-* Uniformly over $b,d$, one may use $|\partial_b W|_{d\ \text{fixed}}\le1$, $|\partial_d W|\le1$ and $|d\,\partial_d W|\le10$. Indeed $f'(z)\le0.135\,\mathrm{sech}^2(z/2)$ and $|zf'(z)|<0.2$ since $\mathrm{sech}^2(z/2)\le4e^{-|z|}$. In the first derivative use $\gamma'/\gamma=b/(1-b^2)\le2/3$. In the last use $\gamma d=\gamma(d\pm R)\mp\gamma R$ at the two endpoints, $\gamma<1.16$ and $a>0.5$.
+* Uniformly over $b,d$, one may use $|\partial_b W|_{d\ \text{fixed}}\le1$, $|\partial_d W|\le1$ and $|d\ \partial_d W|\le10$. Indeed $f'(z)\le0.135\ \mathrm{sech}^2(z/2)$ and $|zf'(z)|<0.2$ since $\mathrm{sech}^2(z/2)\le4e^{-|z|}$. In the first derivative use $\gamma'/\gamma=b/(1-b^2)\le2/3$. In the last use $\gamma d=\gamma(d\pm R)\mp\gamma R$ at the two endpoints, $\gamma<1.16$ and $a>0.5$.
 
 These deliberately loose constants suffice for all three proofs.
 
@@ -95,7 +95,7 @@ These deliberately loose constants suffice for all three proofs.
 For a lower bound let $\tau=(T-18)/(1+b_1)$ for $T>18$. All moving-window samples through $\tau$ are admissible. Choose
 
 $$
-r_j=6\,4^j/\tau,\qquad j=0,1,\ldots,\quad r_j\le1/4 .
+r_j=6\cdot 4^j/\tau,\qquad j=0,1,\ldots,\quad r_j\le1/4 .
 $$
 
 At the allowed time $t_j=6/r_j$, wave $j$ is six units from the moving window centre. Every faster member of this list is at least 24 units away. Each pair is incompatible. The list has $\Theta(\log T)$ members. Hence **$B^*=\log_2\log T+O(1)$**.
@@ -115,19 +115,19 @@ At each deadline only finitely many sites contribute. A permanently bounded arra
 Take $g(x)=\exp[-1/(1-(x/4)^2)]$ on $|x|<4$ and zero elsewhere. In both equations set the same two initial components
 
 $$
-u(x,0)=v(x,0)=K\{g(x)+e^{i\theta}[g(x-12)+g(x+12)]/2\},
+u(x,0)=v(x,0)=K\lbrace g(x)+e^{i\theta}[g(x-12)+g(x+12)]/2\rbrace,
 $$
 
 where $K^2\int g^2=0.8$. Thus $Q=2.4$. The supports are disjoint, so $|u|^2+|v|^2$ agrees pointwise for all phases. A measurement that recombines distant coherent modes could distinguish phases already at preparation.
 
 ### Exact cost for a stronger linear receiver
 
-Remove the cubic terms in Section 2. In Fourier space the generator has Hermitian symbol with diagonal $k,-k$ and off-diagonal entries 1. Evolution is unitary. After normalizing charge, write the field as $C_t+e^{i\theta}O_t$ where $C_t\perp O_t$, $\|C_t\|^2=2/3$ and $\|O_t\|^2=1/3$. For $0\le P\le1$ let the reading be its quadratic form. Orthogonality gives $|\langle C_t,PO_t\rangle|\le\|C_t\|\|O_t\|/2$ by inserting $(2P-1)/2$. For any two phases a projection onto an equal superposition of the two unit modes, with suitable phase, attains the largest difference. The class contains every such projector in advance. Hence
+Remove the cubic terms in Section 2. In Fourier space the generator has Hermitian symbol with diagonal $k,-k$ and off-diagonal entries 1. Evolution is unitary. After normalizing charge, write the field as $C_t+e^{i\theta}O_t$ where $C_t\perp O_t$, $\Vert C_t\Vert ^2=2/3$ and $\Vert O_t\Vert ^2=1/3$. For $0\le P\le1$ let the reading be its quadratic form. Orthogonality gives $|\langle C_t,PO_t\rangle|\le\Vert C_t\Vert \Vert O_t\Vert /2$ by inserting $(2P-1)/2$. For any two phases a projection onto an equal superposition of the two unit modes, with suitable phase, attains the largest difference. The class contains every such projector in advance. Hence
 
 $$
 d(\theta,\phi)=\frac{2\sqrt2}{3}\left|\sin\frac{\theta-\phi}{2}\right|,
 \qquad
-\delta=2\arcsin\!\left(\frac{2\epsilon}{2\sqrt2/3}\right).
+\delta=2\arcsin\left(\frac{2\epsilon}{2\sqrt2/3}\right).
 $$
 
 A compatible class has pairwise circular distances at most $\delta$. Fix a member and unwrap the others into $[-\delta,\delta]$ about it. Since $2\delta<\pi$, distances in that chart are ordinary distances. The class lies in an arc of length $\delta$, even if it is disconnected. Conversely such an arc works by the diameter lemma. Covering by arcs gives **exactly 149 labels on the circle and 10 on $I$**, the ceilings of $2\pi/\delta$ and $(\pi/8)/\delta$. The [rational check](precision.py) compares the squared diameters of equal arcs just above and below each threshold. Spatial windows inherit both upper bounds.
@@ -155,8 +155,8 @@ This argument starts entirely from the initial field. The next step is to show t
 Apply [Saalmann’s Theorem 1.2](https://arxiv.org/pdf/1807.00623#page=3) for each phase. The compact smooth data have the weighted regularity required in the theorem. The [root count](certificate.md) supplies $G_2$ with distinct velocities. For each fixed phase the theorem gives a reflectionless two-soliton field with these poles and nonzero adjusted norming constants. The componentwise field error is $O_\theta(t^{-1/2})$ uniformly in any fixed closed interior cone, for example $-0.2\le x/t\le0.2$. All apertures used below lie inside this enlarged cone eventually. For the charge on any fixed-length aperture use
 
 $$
-\left|\|\Psi\|_{L^2(D)}^2-\|S\|_{L^2(D)}^2\right|
-\le\|\Psi-S\|_{L^2(D)}(2\sqrt{2.4}+\|\Psi-S\|_{L^2(D)}).
+\left|\Vert \Psi\Vert _{L^2(D)}^2-\Vert S\Vert _{L^2(D)}^2\right|
+\le\Vert \Psi-S\Vert _{L^2(D)}(2\sqrt{2.4}+\Vert \Psi-S\Vert _{L^2(D)}).
 $$
 
 Here $\Psi$ is the actual field, $S$ the reflectionless field and $D$ the interval. This uses conserved total charge and avoids any global integration of a cone estimate.
@@ -186,29 +186,29 @@ $$
 Divide both right-pole equations, including their left sides, by $1+|q_R|$. All coefficients and right sides are bounded. Set $q_L=0$ temporarily. Then $A_L=B_L=0$. Ordering the left equations first gives a block triangular system. The determinant of the scaled right block, with $w=w_R$, $q=q_R$, is
 
 $$
-\frac{1+wr}{(1+|q|)^2},\qquad r=\frac{|q|^2}{4(\operatorname{Im}w)^2}.
+\frac{1+wr}{(1+|q|)^2},\qquad r=\frac{|q|^2}{4(\mathrm{Im}\ w)^2}.
 $$
 
-Its modulus is at least $\frac12\min(1,\operatorname{Re}w/[4(\operatorname{Im}w)^2])>0$ because $a<0.30$. The adjugate formula now bounds the inverse independently of $|q_R|$. Restoring $q_L$ changes the bounded system and its right side by $O_\theta(|q_L|)$. For late times the inverse perturbation series converges uniformly in $x\ge-12$. The coefficients, hence $M_{11}(0)$, differ from the one-pole answer by $O_\theta(e^{-ct})$ there for some $c>0$. This proof only inverts a four-by-four scalar system.
+Its modulus is at least $\frac12\min(1,\mathrm{Re}\ w/[4(\mathrm{Im}\ w)^2])>0$ because $a<0.30$. The adjugate formula now bounds the inverse independently of $|q_R|$. Restoring $q_L$ changes the bounded system and its right side by $O_\theta(|q_L|)$. For late times the inverse perturbation series converges uniformly in $x\ge-12$. The coefficients, hence $M_{11}(0)$, differ from the one-pole answer by $O_\theta(e^{-ct})$ there for some $c>0$. This proof only inverts a four-by-four scalar system.
 
 Solving the one-pole equations gives
 
 $$
 M_{11}^{R}(0)=\frac{1+\bar w r}{1+w r},\qquad
 |w|r=e^{-2\kappa(x-bt-s)},\qquad
-s=\frac{1}{2\kappa}\log\frac{|w||c_R|^2}{4(\operatorname{Im}w)^2}.
+s=\frac{1}{2\kappa}\log\frac{|w||c_R|^2}{4(\mathrm{Im}\ w)^2}.
 $$
 
 Equation (2.24) identifies the first quantity with the exponential of **minus** half the imaginary unit times the charge to the right of $x$. To fix the $4\pi$ ambiguity, take the ratio of the two tail phasors. It lies uniformly near one on the connected half-line and tends to one as $x\to+\infty$, where both tails vanish. Its small continuous argument therefore yields the actual tail difference. Equivalently, continuously increase the aperture from zero width to 24 within the enlarged cone.
 
 ## 7. From the tail integral to a common start
 
-**Check in the reciprocal variable.** In [the second formulation, (2.26)–(2.28)](https://arxiv.org/pdf/1807.00623#page=8) the lower pole is $z=1/w=\lambda^2$ and the exponent has the opposite spatial sign. The same row system holds with $z,\hat q$. The reconstruction has the opposite sign. From (2.18), $c_R=-\hat c_R/\lambda_R^4$, so $|w||c_R|^2/(\operatorname{Im}w)^2=|z||\hat c_R|^2/(\operatorname{Im}z)^2$. Thus the shifts agree and the phasors are conjugate. Both pole formulations thus give the same intensity.
+**Check in the reciprocal variable.** In [the second formulation, (2.26)–(2.28)](https://arxiv.org/pdf/1807.00623#page=8) the lower pole is $z=1/w=\lambda^2$ and the exponent has the opposite spatial sign. The same row system holds with $z,\hat q$. The reconstruction has the opposite sign. From (2.18), $c_R=-\hat c_R/\lambda_R^4$, so $|w||c_R|^2/(\mathrm{Im}\ w)^2=|z||\hat c_R|^2/(\mathrm{Im}\ z)^2$. Thus the shifts agree and the phasors are conjugate. Both pole formulations thus give the same intensity.
 
 Let $\gamma=\cosh h$, $b>0$ be the rightward speed and $f_a(u)=\arctan[\tan(a/2)\tanh(u\sin a)]$. The argument of $1+e^{ia}e^{-2\kappa y}$ is $a/2-f_a(\gamma y)$. Subtracting the two endpoint tails therefore gives
 
 $$
-W_\theta(d)=\frac4{2.4}\{f_a(\gamma(d+12))-f_a(\gamma(d-12))\},
+W_\theta(d)=\frac4{2.4}\lbrace f_a(\gamma(d+12))-f_a(\gamma(d-12))\rbrace,
 $$
 
 $$
@@ -227,15 +227,15 @@ $$
 (8/2.4)\arctan[\tan(0.095)\tanh(6\sin 0.19)]>0.2574 .
 $$
 
-At $|d|\ge42$ the window is beyond distance 30. Bounding the hyperbolic tangent tail gives at most $(16/2.4)\tan(0.15)e^{-60\sin 0.19}<0.000013$. The [portable replay](replay.json) checks both inequalities by rational Taylor bounds. They suffice even with two errors of $\eta=0.005$. On the enclosed parameter ranges $W_\theta$ varies continuously in sup norm. It has uniformly bounded $\partial_d W_\theta$ and $d\,\partial_dW_\theta$ by the explicit exponential tails.
+At $|d|\ge42$ the window is beyond distance 30. Bounding the hyperbolic tangent tail gives at most $(16/2.4)\tan(0.15)e^{-60\sin 0.19}<0.000013$. The [portable replay](replay.json) checks both inequalities by rational Taylor bounds. They suffice even with two errors of $\eta=0.005$. On the enclosed parameter ranges $W_\theta$ varies continuously in sup norm. It has uniformly bounded $\partial_d W_\theta$ and $d\ \partial_dW_\theta$ by the explicit exponential tails.
 
 The finite-time fields vary continuously with the phase. For example along each characteristic the cubic term only rotates that component. Growth of its modulus is bounded by the other modulus, giving an exponential sup bound on each finite time interval. On the resulting bounded ball the local terms are Lipschitz, so the characteristic integral equations and Grönwall give uniform continuous dependence for bounded times. Fixed-width integrals inherit this property.
 
 Allow all $0\le X\le0.11t$ for this step, including the origin. For each positive integer $n$ and rational $p$ let
 
 $$
-F_{n,p}=\{\theta\in I:\ |Y_\theta(t,X)-W_\theta(X-b(\theta)t-p)|\le\eta
-\text{ for every such }X,\ t\ge n\}.
+F_{n,p}=\lbrace \theta\in I:\ |Y_\theta(t,X)-W_\theta(X-b(\theta)t-p)|\le\eta
+\text{ for every such }X,\ t\ge n\rbrace.
 $$
 
 These sets are closed by continuity at each fixed query. They cover $I$ by individual convergence and uniform approximation of a single finite shift by a rational. In every open subinterval, apply Baire category to a nondegenerate closed interval inside it. One of the closed sets contains an interval. Hence the union of their relative interiors is open and dense in $I$. This gives neither a full-measure statement nor a known onset time. Choose a compact neighbourhood $J$ in one such interior. The speed image $b(J)$ is an interval of positive length by analyticity and the separated endpoint boxes.
@@ -252,7 +252,7 @@ For the upper bound cover early histories by finitely many sets of diameter $\le
 
 **Centre.** Since $b$ is bounded below by a positive constant and $p$ is fixed, the trial profiles eventually vanish uniformly at the origin to any chosen accuracy. A finite cover of the earlier histories then suffices for all time. The nondecreasing integer label count eventually stabilizes.
 
-**One moving window.** Choose any $b_0$ in the interior of $b(J)$ and prescribe $X(t)=b_0t+p$ once. After a fixed start it is in the cone. Earlier queries are again covered by finite-time continuity. Let $r=b-b_0$. The late comparison profile is $W_\theta(-rt)$. Partition first by shape. Use one bin for $|r|\le(\epsilon-\eta)/(2LT)$ and, on each side, bins of constant width in $\log|r|$ chosen so that the displacement contribution is at most $\epsilon-\eta$. This uses the bound on $|d\,\partial_d W|$. Thus $O(\log T)$ labels suffice.
+**One moving window.** Choose any $b_0$ in the interior of $b(J)$ and prescribe $X(t)=b_0t+p$ once. After a fixed start it is in the cone. Earlier queries are again covered by finite-time continuity. Let $r=b-b_0$. The late comparison profile is $W_\theta(-rt)$. Partition first by shape. Use one bin for $|r|\le(\epsilon-\eta)/(2LT)$ and, on each side, bins of constant width in $\log|r|$ chosen so that the displacement contribution is at most $\epsilon-\eta$. This uses the bound on $|d\ \partial_d W|$. Thus $O(\log T)$ labels suffice.
 
 For a matching lower bound use observation times $t_j=8^j$ and choose $r_j=6/t_j$ for all sufficiently large $j$ with $(1+b_0)t_j+|p|+12\le T$. At $t_j$ that trial centre is six away and all earlier indexed, faster centres are at least 48 away. There are $\Theta(\log T)$ pairwise incompatible preparations. Hence $B^*=\log_2\log T+O(1)$. A schedule $4^j$ works as well by retaining even indices. The receiver speed and offset here depend on the existence interval. This does not assign that rate to index 14.
 
@@ -276,7 +276,43 @@ $$
 \ \ge\ \frac{\tanh(0.076)-\tanh(0.073)}{48(1.11)}>0 .
 $$
 
-This coefficient is for access to all permitted times. A fixed geometric schedule has the corresponding loss by its maximum time ratio. The same lower bound applies when more sites or more preparations are added. This argument supplies no onset, and no global upper estimate.
+This proof uses only one snapshot at $t=(T-12)/1.11$ for each deadline. A fixed geometric schedule incurs the corresponding loss by its maximum time ratio. The lower bound persists when adding sites or preparations.
+
+### Full histories give a larger coefficient
+
+A reviewer suggested moving the observation time back until a pulse is nine units ahead of an installed site. This gives a factor of eight. Placing it at the **aperture edge** gives a factor of 24. Both refinements require access to the full history. The same two records in any comparison are always read at the same site and time.
+
+Write $u,p$ for the velocity and trial offset of a preparation. Fix $m$ and $\delta>0$. Repeat the lattice argument above with spacing $(D+\delta)/t$ in $U_m(t)$. Order any two selected trial centres by their positions at $t$, with left one $ut+p$ and gap $G\ge D+\delta$. The order of their velocities need not agree.
+
+Choose the site $X=12\lfloor(ut+p-r)/12\rfloor$. At time $t-\tau$, where $\tau=(ut+p-r-X)/u$, the left centre is exactly $r$ units ahead of $X$. Since $u>0.04$, we have $0\le\tau<300$. For the right offset $p'$ and $P=\max_{i\le m}|p_i|$, the earlier gap satisfies
+
+$$
+G(1-\tau/t)+(p'-p)\tau/t
+\ \ge\ (D+\delta)(1-300/t)-600P/t\ \ge\ D
+$$
+
+for all sufficiently large $t$. The strict speed margins and bounded offsets put $X$ in the permitted cone at this earlier time, beyond all selected onsets. Its report arrives by $1.11(t-\tau)+12\le T$.
+
+### Why two units suffice
+
+For $r=9$ and $D=6$ the near profile exceeds $0.2395$ and the far one is below $0.123$. For the first estimate add the contributions from lengths 3 and 21 on opposite sides of the pulse. For the second, the nearest endpoint is at least 3 away. The next estimates use the same argument with a different choice of site.
+
+For $r=12$ and $D=2$ the near profile exceeds $0.158$. Use $a=0.19$ and $\gamma=1$ in the contribution from distance 0 to 24. For distances at least 14 the far profile is at most
+
+$$
+\frac53 \tan(a/2)\ [1-\tanh(2\sin a)] < 0.119 .
+$$
+
+Indeed arctangent is 1-Lipschitz. The product increases with $a$ since its logarithmic derivative is $1/\sin a-2\cos a\ [1+\tanh(2\sin a)]\ge 1/a-2(1+2a)>0$ up to $0.30$. Substitute that endpoint. Even after two errors of $0.005$, the gap exceeds $0.029>2\epsilon$. The [rational check](review/contrast.py) verifies both pairs of constants.
+
+Thus distinct lattice points require distinct labels, even if a phase admits several trial shifts. First let $T$ tend to infinity at fixed $m,\delta$, then let $m$ grow and finally decrease $\delta$ to zero. The count is at least $t|U_m(t)|/(2+\delta)$, giving
+
+$$
+\liminf_{T\to\infty}\frac{N^*_{\mathrm{array}}(I,T)}{T}
+\ \ge\ \frac{|V|}{2(1.11)} .
+$$
+
+This improves the lower coefficient for labels. The bit growth order is unchanged. The full-interval upper bound remains open.
 
 ### The prescribed phase-14 receiver
 
@@ -309,7 +345,7 @@ Thus the new preparation is incompatible with all preceding ones at this one sch
 **An upper bound after an arbitrarily small exclusion.** For any $\delta>0$ take $K$ to be the union of the first $m$ closed good sets, with $m$ large enough that both $|I\setminus K|<\delta$ and $|V\setminus b(K)|<\delta$. This follows by continuity from below in the two finite intervals. Choose $\delta$ smaller than both interval lengths. The same compact $K$ works for all three instruments. Each constituent has a common onset and trial shift, so finite addition gives the array and central upper bounds from Section 8. The array lower bound follows from Section 9 with positive speed measure. For the moving upper bound on one constituent, write $y=d-p_i-(b-v)t$. The derivative for a fixed shape in log relative speed is bounded by
 
 $$
-|(b-v)t\,W_\theta'(y)|\le \sup_z|zW_\theta'(z)|+|d-p_i|L .
+|(b-v)t\ W_\theta'(y)|\le \sup_z|zW_\theta'(z)|+|d-p_i|L .
 $$
 
 The two-sided log bins and small innermost bin therefore work for every fixed offset. The density argument on the finite collection gives the reverse bound for almost every $v\in b(K)$, for every fixed $d$. Thus on the **same arbitrarily large compact subfamily** the central, moving and array costs are eventually constant, $\log_2\log T+O(1)$ and $\log_2 T+O(1)$ respectively, with the stated speed qualification. No uniformity as $\delta\downarrow0$ has been proved.
@@ -332,4 +368,4 @@ A uniform late-time bound over the full interval would enable a global matching 
 
 The [audit guide](README.md) lists the standalone integer replay, the independent crossing directions, the two-cosine check and the rational tests. The program checks arithmetic consequences of the stated estimates. It leaves the analytical estimates and the underlying inverse-scattering theorem open to mathematical review. No experiment or outside peer review is claimed.
 
-**Martin Hajduch** founded the Relative Infinity Project, originated the physical proposal and directs the research questions. The Relative Infinity Project provides the software. A collaborating reviewer contributed the phase factorization, the local uniformity argument, the alternative pole reduction, the endpoint simplification and the sharp linear covering argument. OpenAI Codex assisted extensively with mathematics, software, analysis, writing and layout. The cinematic scenes are AI-generated illustrations. The two vector figures come from the stated formulas and enclosures.
+**Martin Hajduch** founded the Relative Infinity Project, originated the physical proposal and directs the research questions. The Relative Infinity Project provides the software. A collaborating reviewer contributed the phase factorization, local uniformity argument, alternative pole reduction, endpoint simplification, sharp linear covering argument and time adjustment in Section 9. OpenAI Codex assisted extensively with mathematics, software, analysis, writing and layout. The cinematic scenes are AI-generated illustrations. The two vector figures come from the stated formulas and enclosures.

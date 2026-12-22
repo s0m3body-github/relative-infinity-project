@@ -1,5 +1,9 @@
 # Release notes
 
+## After v2026.12.22 · Open review
+
+The [review folder](foundations/hidden_phase/review/README.md) includes the original 217,809 contour cells, the full-circle label witnesses, finite detector records, negative results and reproducible checks. The [revised Section 9](foundations/hidden_phase/review/history.md) retains the single-snapshot argument and improves the lower coefficient for full histories by a factor of 24. The whole-interval upper bound remains open. The revised Markdown uses GitHub-compatible real and imaginary parts. The original source tag and release downloads remain unchanged.
+
 ## 22 December 2026 · v2026.12.22
 
 **Hajduch’s universe — Hidden Phase** asks how much a predictor must remember about three pulses that give identical initial readings in every intensity window. The [illustrated paper](foundations/hidden_phase/Hidden-Phase.pdf) compares two field equations at a tolerance of one percentage point.

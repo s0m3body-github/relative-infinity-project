@@ -9,7 +9,7 @@ On $13\pi/16\le\theta\le15\pi/16$ the calculation below gives **two simple zeros
 Use the real line, unit characteristic speed and the laboratory clock. The project law is $i(u_t+u_x)=v-|v|^2u$ and $i(v_t-v_x)=u-|u|^2v$. Both components initially equal
 
 $$
-K\{g(x)+e^{i\theta}[g(x-12)+g(x+12)]/2\},\qquad
+K\lbrace g(x)+e^{i\theta}[g(x-12)+g(x+12)]/2\rbrace,\qquad
 g(x)=\exp[-1/(1-(x/4)^2)]\quad (|x|<4),
 $$
 
@@ -40,13 +40,13 @@ This function is entire in $z$ and affine in $y$. For real $y$, $F(\bar z,y)=\ov
 
 Consider $0\le a\le\pi$ with $|h|\ge2.2$, or the entire edge $a=\pi$. On the tails, $|r|\ge\sinh(1.1)>1.33$ and $|c/r|\le\coth(1.1)<1.26$. On the edge the corresponding bounds are 1 and 1.
 
-On each bump use $R=\exp(J\chi)$ with $J_{21}=1$, $J_{12}=-1$, zero diagonal, and $\chi=-i\,\mathrm{atanh}(f/r)/2$. Conjugate the rotation by the bump's phase matrix. This change of basis is the identity at every support endpoint. The diagonal entries of $R^{-1}LR$ are $\pm d_f$, where
+On each bump use $R=\exp(J\chi)$ with $J_{21}=1$, $J_{12}=-1$, zero diagonal, and $\chi=-i\ \mathrm{atanh}(f/r)/2$. Conjugate the rotation by the bump's phase matrix. This change of basis is the identity at every support endpoint. The diagonal entries of $R^{-1}LR$ are $\pm d_f$, where
 
 $$
-d_f=c\,r\sqrt{1-(f/r)^2}.
+d_f=c\ r\sqrt{1-(f/r)^2}.
 $$
 
-Use the branch continuous from $f=0$. The square root times $r$ has nonnegative real part and imaginary part of the same sign as $\operatorname{Im}r$ (square it and use continuity, including the axes). The imaginary parts of $c$ and $r$ have opposite signs or vanish and their real parts are nonnegative. Hence $\operatorname{Re}d_f\ge0$.
+Use the branch continuous from $f=0$. The square root times $r$ has nonnegative real part and imaginary part of the same sign as $\mathrm{Im}\ r$ (square it and use continuity, including the axes). The imaginary parts of $c$ and $r$ have opposite signs or vanish and their real parts are nonnegative. Hence $\mathrm{Re}\ d_f\ge0$.
 
 Divide the rotated solution by $\exp(\int d_f)$. The diagonal propagator with rates $0,-2d_f$ is contractive, and the extra coupling $-J\chi'$ up to phase conjugation is off diagonal. Only even orders of the ordered integral expansion can contribute to entry 11. The peak bounds from Section 3 and monotonicity on each half-bump give
 
@@ -65,11 +65,11 @@ $$
 The last bound follows by rationalization and the lower bound on the real part of the principal square root. On $a=\pi$ use $(\Lambda,|\Psi|)<(1.061,0.65)$ componentwise. On the tails use $(0.78,0.82)$. The real part obeys
 
 $$
-\operatorname{Re}F\ge e^{\operatorname{Re}\Psi}
+\mathrm{Re}\ F\ge e^{\mathrm{Re}\ \Psi}
 \left[1-\left(\cosh\Lambda-1+|\Psi|^2/2\right)\right] .
 $$
 
-The parenthesis is below 0.829 on the edge and 0.657 on the tails by the rational checks. Thus $\operatorname{Re}F>0$ throughout. As $|h|\to\infty$, $w\to0$, $\Psi=-0.6c/r+o(1)$ and the limiting factors are nonzero. This also covers the limit at $\lambda=0$.
+The parenthesis is below 0.829 on the edge and 0.657 on the tails by the rational checks. Thus $\mathrm{Re}\ F>0$ throughout. As $|h|\to\infty$, $w\to0$, $\Psi=-0.6c/r+o(1)$ and the limiting factors are nonzero. This also covers the limit at $\lambda=0$.
 
 ## 3. Bounds at the computed nodes
 
@@ -82,7 +82,7 @@ g'=-us^2g/2,\quad g''=(3u^4-1)s^4g/8,\quad
 g'''=ug(-2s^6+14s^5-21s^4+6s^3)/16 .
 $$
 
-For $s\ge1$ the last absolute value is bounded by $(3s^4+4s^5+s^6)g/8$. Using $\max s^j e^{-s}=(j/e)^j$, support length eight and $\|g\|_2\ge2e^{-4/3}$ gives second and third derivative norm ratios below 7 and 160. Integration by parts bounds the first ratio by $\sqrt7$. Hence $\|(g^2)'''\|_1/\int g^2<432$. On a Simpson panel $[-l,l]$ the error on $(x-u)_+^2/2$ for $0\le u\le l$ is $-u(l-u)^2/6$, with the same absolute bound by reflection. Taylor's integral remainder gives relative error at most $432(2/81)512^{-3}$, below $10^{-7}$ even with absolute bump error $10^{-16}$ and $\int g^2>0.27$. The two integer comparisons in normalization enclose $K$ within $2\,10^{-7}$ of 1.22588185. Consequently $K<1.25$, $f<0.5$, $|f'|<0.34$ and $|f''|<1.5$. Outer peaks are below 0.25.
+For $s\ge1$ the last absolute value is bounded by $(3s^4+4s^5+s^6)g/8$. Using $\max s^j e^{-s}=(j/e)^j$, support length eight and $\Vert g\Vert _2\ge2e^{-4/3}$ gives second and third derivative norm ratios below 7 and 160. Integration by parts bounds the first ratio by $\sqrt7$. Hence $\Vert (g^2)'''\Vert _1/\int g^2<432$. On a Simpson panel $[-l,l]$ the error on $(x-u)_+^2/2$ for $0\le u\le l$ is $-u(l-u)^2/6$, with the same absolute bound by reflection. Taylor's integral remainder gives relative error at most $432(2/81)512^{-3}$, below $10^{-7}$ even with absolute bump error $10^{-16}$ and $\int g^2>0.27$. The two integer comparisons in normalization enclose $K$ within $2\cdot 10^{-7}$ of 1.22588185. Consequently $K<1.25$, $f<0.5$, $|f'|<0.34$ and $|f''|<1.5$. Outer peaks are below 0.25.
 
 **Elementary functions.** Each scaled complex product or integer division loses less than $2/S$ in absolute value. For argument modulus at most 1.1, the degree-32 Horner exponential has error below $e^{1.1}(1.1^{33}/33!+8/S)<10^{-20}$. The factorial weights in Horner propagate each local rounding through at most the sum of the exponential series. The half-angle arguments are exact. For bumps discard $s>50$, otherwise reduce by 64. For the gap reduce $-4\sin z$ by 32. The exact reduced values being squared have modulus at most one. A squaring multiplies the preceding error by at most three plus $2/S$ in absolute rounding. This gives bump error below $10^{-16}$ and gap error below $10^{-14}$ including argument rounding. The two half-angle exponentials give errors below $10^{-18}$ in $c$ and $\sin z$ by their sum, difference and product.
 
@@ -93,7 +93,7 @@ For $s\ge1$ the last absolute value is bounded by $(3s^4+4s^5+s^6)g/8$. Using $\
 | $a=0$, $\lvert h\rvert\le2.2$ | 6 | 0.7 | 3 | 0 | 40 |
 | Small rectangles, $a\le0.30$, $\lvert h\rvert\le0.105$ | 1 | 0.5 | 2 | 0.004 | 0.5 |
 
-Here $M\le|\sin z|+|c|/2$ when taken as the actual supremum of the generator, and the two derivative bounds use $|c|$ times the bounds for $f',f''$. The axis is skew-Hermitian. On the small boxes $\operatorname{Re}\sin z\ge0$ and $\mu\le|\operatorname{Im}c|/2\le0.004$. A length $l$ exact propagator has norm at most $e^{\mu l}$.
+Here $M\le|\sin z|+|c|/2$ when taken as the actual supremum of the generator, and the two derivative bounds use $|c|$ times the bounds for $f',f''$. The axis is skew-Hermitian. On the small boxes $\mathrm{Re}\ \sin z\ge0$ and $\mu\le|\mathrm{Im}\ c|/2\le0.004$. A length $l$ exact propagator has norm at most $e^{\mu l}$.
 
 The local ordered-integral defect is bounded by
 
@@ -103,14 +103,14 @@ $$
 
 The first integral uses midpoint cancellation. In the double integral the sum of distances from the two times to the midpoint integrates to $\ell^3/4$ on the ordered triangle. The remaining orders are bounded by the exponential tail.
 
-Uncertainty in $K$ changes $P$ by at most $\ell (1+\ell M)|c|e^{-1}2\,10^{-7}$. Reserve another $10^{-13}$ per step for elementary and product rounding. Apart from $K$, the error of $\ell cf$ is below $10^{-17}$, that of the scaled diagonal below $10^{-18}$. Both have modulus below 0.024, so each entry of $P$ has error below $10^{-15}$. A two-by-two product adds less than $8/S$ in norm.
+Uncertainty in $K$ changes $P$ by at most $\ell (1+\ell M)|c|e^{-1}2\cdot 10^{-7}$. Reserve another $10^{-13}$ per step for elementary and product rounding. Apart from $K$, the error of $\ell cf$ is below $10^{-17}$, that of the scaled diagonal below $10^{-18}$. Both have modulus below 0.024, so each entry of $P$ has error below $10^{-15}$. A two-by-two product adds less than $8/S$ in norm.
 
 For each half-packet prefix of length at most four, the product estimate below with 32 replaced by 4 gives a defect below **0.00245 on the axis** and **0.000033 on the rectangles**. The exact prefix has inverse norm at most 1 on the axis by unitarity, and at most $e^4$ on the rectangles. With exact inverse bound $B$ and prefix defect $e_p$, the computed inverse norm is at most $B/(1-Be_p)<120$. Induct from the identity. At each step absorb the multiplication residual times the previous computed inverse into the new factor at cost below $8(120)/S$. This fits the rounding reserve and closes the prefix estimate. The transpose reuses these same factor bounds.
 
-Consequently the extra step defect fits inside $3\,10^{-7}\ell$. Telescoping the product, or expanding in the perturbed factors, bounds the entry error by
+Consequently the extra step defect fits inside $3\cdot 10^{-7}\ell$. Telescoping the product, or expanding in the perturbed factors, bounds the entry error by
 
 $$
-e^{32\mu}\{\exp[32(C/256^2+3\,10^{-7})]-1\}+10^{-10}.
+e^{32\mu}\lbrace \exp[32(C/256^2+3\cdot 10^{-7})]-1\rbrace+10^{-10}.
 $$
 
 Only 24 units use midpoint steps. The extra eight in this bound are slack. The last additive term covers the two gaps and final assembly. Each full packet norm is below two, the gap norm at most $1+10^{-14}$ and the final expression has fewer than 100 scalar products of factors bounded by these norms. Replacing the two gaps in the transfer costs below $10^{-12}$, and the remaining fixed-point products and transpose assembly cost below $10^{-18}$. Equivalently compare with the symmetric exact products of the computed half-matrices before the last integer floors. Apply the transfer norm bound to the physically phase-conjugated product at each $y$, so no separate coefficient conditioning is needed.
@@ -120,7 +120,7 @@ Only 24 units use midpoint steps. The extra eight in this bound are slack. The l
 Two differentiations of the ordered propagator in $z$ give
 
 $$
-|F_{zz}|\le e^{32\mu}\{(32|\cos z|+2.7|r|)^2+32|\sin z|+1.35|c|\}.
+|F_{zz}|\le e^{32\mu}\lbrace (32|\cos z|+2.7|r|)^2+32|\sin z|+1.35|c|\rbrace.
 $$
 
 Two differentiated insertions contribute the squared term and a single second derivative gives the rest. Interpolation over length $l$ adds at most $l^2\sup |F_{zz}|/8$. For $(|\cos z|,|\sin z|,|r|,|c|)$ use $(4.57,4.46,1.34,1.67)$ on the axis and $(1.006,0.33,0.16,1.002)$ on the rectangles. [Rational checks](precision.json) give these outward bounds.
@@ -132,7 +132,7 @@ Two differentiated insertions contribute the squared term and a single second de
 
 Using coarser curvature bounds of 25,000 and 1,600 gives 0.06974 and 0.000489 instead. Both pairs fit the reserves.
 
-**Two cosines per edge.** Nested square roots enclose the endpoint cosines. At both ends of each directed segment evaluate the two extreme $y$ values of its entire interval. One signed coordinate among $\pm\operatorname{Re}F,\pm\operatorname{Im}F$ exceeds the reserve at all four corners. Bilinear interpolation is a convex combination and the dependence on $y$ is exactly affine. Thus the whole patch avoids zero throughout the homotopy. The global axis runs downwards. Its endpoints retain positive real part, so a chord in that half-plane replaces the three analytically bounded sides.
+**Two cosines per edge.** Nested square roots enclose the endpoint cosines. At both ends of each directed segment evaluate the two extreme $y$ values of its entire interval. One signed coordinate among $\pm\mathrm{Re}\ F,\pm\mathrm{Im}\ F$ exceeds the reserve at all four corners. Bilinear interpolation is a convex combination and the dependence on $y$ is exactly affine. Thus the whole patch avoids zero throughout the homotopy. The global axis runs downwards. Its endpoints retain positive real part, so a chord in that half-plane replaces the three analytically bounded sides.
 
 | Region in $(a,h)$ | Interval in $y$ | Minimum signed margin rounded down | Winding |
 |---|---|---:|---:|

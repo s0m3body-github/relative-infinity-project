@@ -16,6 +16,8 @@ Three pulses can look identical to every initial brightness meter. How much does
 
 [Read the illustrated paper](foundations/hidden_phase/Hidden-Phase.pdf) · [Check the proof and run the code](foundations/hidden_phase/README.md) · [Contour certificate](foundations/hidden_phase/Contour-Certificate.pdf)
 
+**[Open mathematical review](foundations/hidden_phase/review/README.md)** · The revised Section 9 uses the observation history to distinguish closer pulses. Inspect the original contour cells, replay the detector comparisons or [open a review issue](https://github.com/s0m3body-github/relative-infinity-project/issues/new?template=hidden-phase.md).
+
 This is a computer-assisted mathematical result for specified fields and observers. The measurement register and its open discrepancies are unchanged.
 
 ## The clock and the shadow
