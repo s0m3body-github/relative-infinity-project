@@ -23,7 +23,7 @@ $$
 
 Here $t\ge0$. The deadline allows the ends of the window to report to its centre and the centre to relay to the origin at speed one. All windows use simultaneous laboratory samples. We idealize synchronization, processing and bandwidth. Every query is chosen independently of the unknown preparation.
 
-Write $N^*(T)$ for the least possible number of labels and $B^*(T)=\lceil\log_2N^*(T)\rceil$ for fixed-length bits. The decoder may output any prediction vector. At each finite horizon the observable pseudometric on preparations is the supremum of the reading differences over the admitted queries.
+Write $N^{\ast}(T)$ for the least possible number of labels and $B^{\ast}(T)=\lceil\log_2N^{\ast}(T)\rceil$ for fixed-length bits. The decoder may output any prediction vector. At each finite horizon the observable pseudometric on preparations is the supremum of the reading differences over the admitted queries.
 
 **Diameter lemma.** A set can share a label exactly when each coordinate has range at most $2\epsilon$. Necessity is the triangle inequality. Sufficiency follows by taking the midpoint of the supremum and infimum separately at each coordinate. Thus a pairwise incompatible set proves a lower bound. A cover by compatible sets proves an upper bound by resolving overlaps consistently. No probability distribution is assumed.
 
@@ -65,7 +65,7 @@ $$
 
 For verification, $f'=\cos(2f)-\cos a$, $A'/A=-\sin(2f)$ and $(\gamma+s)(\gamma-s)=1$. Substitution gives $i(\partial_t+\partial_x)u/u=(\gamma-s)(e^{-2if}-2f')$, which equals $v/u-|v|^2$. The second equation follows with $s$ and $f$ reversed in this last expression. The density is $4\gamma f'(\xi)$, so the charge is $4a$ at every speed.
 
-For a radius-$R$ window whose centre is $d$ away from the wave centre, with sign, the exact recorded fraction is
+For a window of radius $R$ with signed displacement $d$ from the wave centre, the exact recorded fraction is
 
 $$
 W(b,d)=\frac{f(\gamma(d+R))-f(\gamma(d-R))}{a},\qquad R=12.
@@ -86,7 +86,7 @@ These deliberately loose constants suffice for all three proofs.
 
 ![](aperture.svg)
 
-*Figure 1. Two alternative solutions at $t=192$. The selected detector integrates $[36,60]$. The curves are exact densities for speeds 1/4 and 1/2.*
+**Figure 1.** Two alternative solutions at $t=192$. The selected detector integrates over $[36,60]$. The curves are exact densities for speeds 1/4 and 1/2.
 
 **Fixed window.** The history is $W(b,bt)$. Its speed derivative is bounded by $1+10/b_0=41$, uniformly in time. Partition the speed interval into bins of width at most $2\epsilon/41$. The diameter criterion supplies a finite code for every deadline. Since the minimum is a bounded nondecreasing integer, it is eventually constant.
 
@@ -98,13 +98,13 @@ $$
 r_j=6\cdot 4^j/\tau,\qquad j=0,1,\ldots,\quad r_j\le1/4 .
 $$
 
-At the allowed time $t_j=6/r_j$, wave $j$ is six units from the moving window centre. Every faster member of this list is at least 24 units away. Each pair is incompatible. The list has $\Theta(\log T)$ members. Hence **$B^*=\log_2\log T+O(1)$**.
+At the allowed time $t_j=6/r_j$, wave $j$ is six units from the moving window centre. Every faster member of this list is at least 24 units away. Each pair is incompatible. The list has $\Theta(\log T)$ members. Hence **$B^{\ast}=\log_2\log T+O(1)$**.
 
 Even the fixed schedule $t_j=4^j$ suffices. Use $r_j=6/4^j$ for $j\ge3$ through the last admissible report. At $t_j$ every faster member is at least 24 units away. This gives the same order with logarithmically many samples. A single terminal reading has bounded cost.
 
 **Distributed array.** The array has centres $12j$ for integer $j$. For any fixed window and time the speed derivative is at most $1+T$. Speed bins of width $2\epsilon/(1+T)$ suffice for the entire array, giving $O(T)$ labels.
 
-At the same time $\tau$ as above choose speeds $b_j=b_0+24j/\tau\le b_1$. For any pair take the array centre nearest the slower wave. It lies within six units of that wave and at least 18 from the other. The report arrives by $T$ because $|x|\le b_1\tau+6$. The array contains all these windows in advance. There are $\Theta(T)$ incompatible preparations, so **$B^*=\log_2 T+O(1)$**.
+At the same time $\tau$ as above choose speeds $b_j=b_0+24j/\tau\le b_1$. For any pair take the array centre nearest the slower wave. It lies within six units of that wave and at least 18 from the other. The report arrives by $T$ because $|x|\le b_1\tau+6$. The array contains all these windows in advance. There are $\Theta(T)$ incompatible preparations, so **$B^{\ast}=\log_2 T+O(1)$**.
 
 At each deadline only finitely many sites contribute. A permanently bounded array eventually sees all the waves leave and has a finite ceiling.
 
@@ -248,13 +248,13 @@ These sets are closed by continuity at each fixed query. They cover $I$ by indiv
 
 **Array.** At $t=(T-12)/1.11$, choose speeds spaced by $48/t$ in $b(J)$. The installed site nearest the slower trial centre $bt+p$ is within six units of it and at least 42 from the faster centre. The selection only witnesses a difference between two pre-existing record vectors. The strict uniform speed margin keeps this site inside the cone at late times. Near minus far minus $2\eta$ exceeds $2\epsilon$. This packs $\Omega(T)$ labels, even at one snapshot. On a fixed geometric schedule use the last admissible time, still of order $T$.
 
-For the upper bound cover early histories by finitely many sets of diameter $\le2\epsilon$ by finite-time continuity and compactness. Also partition by profile shape in sup norm at diameter $\epsilon-\eta$, using finitely many sets. Intersect with speed bins of width $(\epsilon-\eta)/(LT)$ where $L>0$ bounds $|\partial_dW|$. Late differences are at most $2(\epsilon-\eta)+2\eta$. The number of labels is $O(T)$. Thus $B^*=\log_2T+O(1)$.
+For the upper bound cover early histories by finitely many sets of diameter $\le2\epsilon$ by finite-time continuity and compactness. Also partition by profile shape in sup norm at diameter $\epsilon-\eta$, using finitely many sets. Intersect with speed bins of width $(\epsilon-\eta)/(LT)$ where $L>0$ bounds $|\partial_dW|$. Late differences are at most $2(\epsilon-\eta)+2\eta$. The number of labels is $O(T)$. Thus $B^{\ast}=\log_2T+O(1)$.
 
 **Centre.** Since $b$ is bounded below by a positive constant and $p$ is fixed, the trial profiles eventually vanish uniformly at the origin to any chosen accuracy. A finite cover of the earlier histories then suffices for all time. The nondecreasing integer label count eventually stabilizes.
 
 **One moving window.** Choose any $b_0$ in the interior of $b(J)$ and prescribe $X(t)=b_0t+p$ once. After a fixed start it is in the cone. Earlier queries are again covered by finite-time continuity. Let $r=b-b_0$. The late comparison profile is $W_\theta(-rt)$. Partition first by shape. Use one bin for $|r|\le(\epsilon-\eta)/(2LT)$ and, on each side, bins of constant width in $\log|r|$ chosen so that the displacement contribution is at most $\epsilon-\eta$. This uses the bound on $|d\ \partial_d W|$. Thus $O(\log T)$ labels suffice.
 
-For a matching lower bound use observation times $t_j=8^j$ and choose $r_j=6/t_j$ for all sufficiently large $j$ with $(1+b_0)t_j+|p|+12\le T$. At $t_j$ that trial centre is six away and all earlier indexed, faster centres are at least 48 away. There are $\Theta(\log T)$ pairwise incompatible preparations. Hence $B^*=\log_2\log T+O(1)$. A schedule $4^j$ works as well by retaining even indices. The receiver speed and offset here depend on the existence interval. This does not assign that rate to index 14.
+For a matching lower bound use observation times $t_j=8^j$ and choose $r_j=6/t_j$ for all sufficiently large $j$ with $(1+b_0)t_j+|p|+12\le T$. At $t_j$ that trial centre is six away and all earlier indexed, faster centres are at least 48 away. There are $\Theta(\log T)$ pairwise incompatible preparations. Hence $B^{\ast}=\log_2\log T+O(1)$. A schedule $4^j$ works as well by retaining even indices. The receiver speed and offset here depend on the existence interval. This does not assign that rate to index 14.
 
 ## 9. A lower coefficient on the entire phase interval
 
@@ -271,7 +271,7 @@ A lattice of spacing $48/t$ with a suitably chosen origin hits $U_m(t)$ in at le
 Take the lower limit in $T$ first, then increase $m$. Countable continuity of length from below yields
 
 $$
-\liminf_{T\to\infty}\frac{N^*_{\mathrm{array}}(I,T)}{T}
+\liminf_{T\to\infty}\frac{N^{\ast}_{\mathrm{array}}(I,T)}{T}
 \ \ge\ \frac{|V|}{48(1.11)}
 \ \ge\ \frac{\tanh(0.076)-\tanh(0.073)}{48(1.11)}>0 .
 $$
@@ -308,7 +308,7 @@ Indeed arctangent is 1-Lipschitz. The product increases with $a$ since its logar
 Thus distinct lattice points require distinct labels, even if a phase admits several trial shifts. First let $T$ tend to infinity at fixed $m,\delta$, then let $m$ grow and finally decrease $\delta$ to zero. The count is at least $t|U_m(t)|/(2+\delta)$, giving
 
 $$
-\liminf_{T\to\infty}\frac{N^*_{\mathrm{array}}(I,T)}{T}
+\liminf_{T\to\infty}\frac{N^{\ast}_{\mathrm{array}}(I,T)}{T}
 \ \ge\ \frac{|V|}{2(1.11)} .
 $$
 
@@ -318,11 +318,11 @@ This improves the lower coefficient for labels. The bit growth order is unchange
 
 ### The prescribed phase-14 receiver
 
-Let $\theta_*=14\pi/16$ and prescribe $X(t)=b(\theta_*)t+d$ with **exact** speed. If $m=W_{\theta_*}(d-s_{\theta_*})>2\epsilon$, the matched reading tends to $m$. Every preparation with a different speed gives a limiting reading of zero. Choose $\delta>0$ with $m-3\delta>2\epsilon$.
+Let $\theta_{\ast}=14\pi/16$ and prescribe $X(t)=b(\theta_{\ast})t+d$ with **exact** speed. If $m=W_{\theta_{\ast}}(d-s_{\theta_{\ast}})>2\epsilon$, the matched reading tends to $m$. Every preparation with a different speed gives a limiting reading of zero. Choose $\delta>0$ with $m-3\delta>2\epsilon$.
 
-Given finitely many already selected unmatched phases, take a late observation time when all their readings are below $\delta$ and the matched reading exceeds $m-\delta$. By continuity at this finite time, choose another unmatched phase within $\delta$ in reading of the matched one. Arbitrarily close unmatched phases exist by analyticity and nonconstancy. This adds one incompatible preparation while preserving all previous pair witnesses. Each finite stage has a finite reporting deadline. By monotonicity $B^*(T)\to\infty$. Any unbounded schedule suffices. No rate follows.
+Given finitely many already selected unmatched phases, take a late observation time when all their readings are below $\delta$ and the matched reading exceeds $m-\delta$. By continuity at this finite time, choose another unmatched phase within $\delta$ in reading of the matched one. Arbitrarily close unmatched phases exist by analyticity and nonconstancy. This adds one incompatible preparation while preserving all previous pair witnesses. Each finite stage has a finite reporting deadline. By monotonicity $B^{\ast}(T)\to\infty$. Any unbounded schedule suffices. No rate follows.
 
-Choosing $d=s_{\theta_*}$ guarantees visibility existentially. Even an integer offset within six of that shift works. Neither statement verifies the zero-offset instrument in the numerical protocol. The exact matched speed also differs conceptually from a rounded forecast. A fixed speed error eventually moves the target out of a bounded window. A dense open set of good phases cannot by itself decide a specified phase.
+Choosing $d=s_{\theta_{\ast}}$ guarantees visibility existentially. Even an integer offset within six of that shift works. Neither statement verifies the zero-offset instrument in the numerical protocol. The exact matched speed also differs conceptually from a rounded forecast. A fixed speed error eventually moves the target out of a bounded window. A dense open set of good phases cannot by itself decide a specified phase.
 
 ## 10. When the matched wave misses the window
 
@@ -342,7 +342,7 @@ $$
 (t_j/t_k)(A+3)-A\ \ge\ 15A+48 .
 $$
 
-Thus the new preparation is incompatible with all preceding ones at this one scheduled query. The window is eventually in the cone and the report arrives by $(1+v)t_j+|d|+12$. The packing has $\log_{16}T-O_{v,d}(1)$ members. In particular $B^*\ge\log_2\log T-O_{v,d}(1)$. This uses the receiver's actual speed. It need not be the speed of a particular nominated initial phase.
+Thus the new preparation is incompatible with all preceding ones at this one scheduled query. The window is eventually in the cone and the report arrives by $(1+v)t_j+|d|+12$. The packing has $\log_{16}T-O_{v,d}(1)$ members. In particular $B^{\ast}\ge\log_2\log T-O_{v,d}(1)$. This uses the receiver's actual speed. It need not be the speed of a particular nominated initial phase.
 
 **An upper bound after an arbitrarily small exclusion.** For any $\delta>0$ take $K$ to be the union of the first $m$ closed good sets, with $m$ large enough that both $|I\setminus K|<\delta$ and $|V\setminus b(K)|<\delta$. This follows by continuity from below in the two finite intervals. Choose $\delta$ smaller than both interval lengths. The same compact $K$ works for all three instruments. Each constituent has a common onset and trial shift, so finite addition gives the array and central upper bounds from Section 8. The array lower bound follows from Section 9 with positive speed measure. For the moving upper bound on one constituent, write $y=d-p_i-(b-v)t$. The derivative for a fixed shape in log relative speed is bounded by
 
