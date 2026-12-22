@@ -2,6 +2,8 @@
 
 [Review index](README.md) · [Current proof](../paper.md) · [Propose a proof or counterexample](https://github.com/s0m3body-github/relative-infinity-project/issues/new?template=hidden-phase.md)
 
+**New proposal for review.** The [uniform aperture argument](uniform.md) approaches this via the scattering matrix at zero. The [review question](question.md) identifies the steps to check. A uniform vanishing error with a continuous shift would give the [full coefficient](coefficient.md). The following fixed-error target remains sufficient for the growth order alone.
+
 ## One sufficient target for a specialist
 
 For every initial phase in the closed interval, ask whether the right-cone aperture record is within 0.005 of a translated profile after **one common time**, with a common finite bound on the absolute shifts. Only that fixed tolerance is required. Neither a sharp rate nor a continuous choice of offsets is necessary for this argument.

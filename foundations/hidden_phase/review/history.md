@@ -1,5 +1,7 @@
 # Why a history can distinguish closer pulses
 
+**Follow-up.** The [oriented comparison](coefficient.md) now gives separation 0.67. This earlier note keeps the successive bounds and their assumptions for comparison.
+
 [Revised Section 9](../paper.md#9-a-lower-coefficient-on-the-entire-phase-interval) · [Check the inequalities](contrast.py) · [Original Section 9](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.22/foundations/hidden_phase/paper.md#9-a-lower-coefficient-on-the-entire-phase-interval)
 
 **The proposed factor of eight works.** A reviewer suggested choosing an earlier time when one pulse centre is nine units ahead of an installed site. Taking that idea to the aperture edge gives a factor of **24** over the original lower coefficient. We have three sufficient separations. None is claimed optimal.

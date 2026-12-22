@@ -18,6 +18,8 @@ Three pulses can look identical to every initial brightness meter. How much does
 
 **[Open mathematical review](foundations/hidden_phase/review/README.md)** · The revised Section 9 uses the observation history to distinguish closer pulses. Inspect the original contour cells, replay the detector comparisons or [open a review issue](https://github.com/s0m3body-github/relative-infinity-project/issues/new?template=hidden-phase.md).
 
+[**New addendum**](foundations/hidden_phase/review/Hidden-Phase-Addendum.pdf) · [Question for the independent reviewer](foundations/hidden_phase/review/question.md) · [How the receiver sets the cost](foundations/hidden_phase/review/coefficient.md)
+
 This is a computer-assisted mathematical result for specified fields and observers. The measurement register and its open discrepancies are unchanged.
 
 ## The clock and the shadow

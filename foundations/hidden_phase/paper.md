@@ -314,6 +314,8 @@ $$
 
 This improves the lower coefficient for labels. The bit growth order is unchanged. The full-interval upper bound remains open.
 
+**Subsequent addendum for review.** The [two orientations of the aperture](review/coefficient.md) reduce the separation to 0.67. A [spectral derivative check](review/speed.md) and a [proposed uniform limit](review/uniform.md) address the full coefficient separately. The printed paper retains the argument above.
+
 ### The prescribed phase-14 receiver
 
 Let $\theta_*=14\pi/16$ and prescribe $X(t)=b(\theta_*)t+d$ with **exact** speed. If $m=W_{\theta_*}(d-s_{\theta_*})>2\epsilon$, the matched reading tends to $m$. Every preparation with a different speed gives a limiting reading of zero. Choose $\delta>0$ with $m-3\delta>2\epsilon$.

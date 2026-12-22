@@ -2,7 +2,11 @@
 
 [Current paper (PDF)](../Hidden-Phase.pdf) · [Read online](../paper.md) · [Original release](https://github.com/s0m3body-github/relative-infinity-project/releases/tag/v2026.12.22) · [Open a review issue](https://github.com/s0m3body-github/relative-infinity-project/issues/new?template=hidden-phase.md) · [Read existing reviews](https://github.com/s0m3body-github/relative-infinity-project/issues?q=is%3Aissue%20%22Hidden%20Phase%22)
 
-**The time adjustment works.** The original proof samples the array at a common late time and uses a separation of 48. A reviewer’s suggestion reduces this to six by choosing a slightly earlier reading for each pair. A further improvement puts the nearer centre on the window edge. A separation of two then suffices. The resulting lower coefficient for labels is 24 times the one in the original release. The bit growth order is the same. [Proof and assumptions](history.md)
+**[A question for the independent reviewer](question.md)** · [Download the illustrated addendum](Hidden-Phase-Addendum.pdf) · [Read the coefficient proof](coefficient.md)
+
+The reviewer’s choice of either edge works at a separation of 0.68. A centred comparison reduces it to 0.67, improving the original lower coefficient by **71.64 times** for the full reading history. The [earlier derivation](history.md) remains available. The improvement concerns labels. The bit growth order is unchanged.
+
+The [new speed check](speed.md) encloses the velocity integral between **0.038776385 and 0.039235489**. Under the individual scattering assumptions this integral bounds the full-interval label count per unit deadline from below in the limit. The [proposed uniformity proof](uniform.md) would turn that bound into an equality. The analytic passage to the measured charge is the priority for independent review.
 
 ## What should a reviewer try first?
 
@@ -11,6 +15,8 @@
 | Does the initial spectral count cover the entire phase interval? | [Contour proof](../certificate.md) · [1,659 endpoint rows](../endpoints.csv) · [217,809 original cells, CSV.gz](data/cells.csv.gz) · [Exact minima](data/cells.json) |
 | Does the two-pole reduction really give the measured charge? | [Section 6](../paper.md#6-from-two-poles-to-one-measured-pulse) · [Section 7](../paper.md#7-from-the-tail-integral-to-a-common-start) · [Saalmann’s theorem](https://arxiv.org/pdf/1807.00623#page=3) |
 | What does the revised coefficient assume? | [Snapshot and full-history comparison](history.md) · [Rational inequalities](contrast.py) |
+| Is each speed counted once, and how large is the integral? | [Derivative proof](speed.md) · [2,112 integer evaluations](data/speed.json) · [Resolution bounds](band.py) |
+| Is the proposed equality justified? | [Exact counting argument](coefficient.md) · [Uniform limit for integrated charge](uniform.md) · [Specific questions](question.md) |
 | Does a fading linear signal ever cost another bit? | [Four-time calculation and error model](linear/README.md) |
 | What did the extra window, nine packets and twelve frozen cases show? | [Results and controls](experiments.md) · [Held-out frequency test](experiments.md#does-a-second-frequency-resolve-1511) |
 | Is there a matching upper bound on the full phase interval? | [Open questions and next test](next.md) |
@@ -25,10 +31,17 @@ python3 ../endpoints.py --check ../endpoints.csv
 python3 ../precision.py
 python3 cells.py --check data/cells.csv.gz
 python3 contrast.py
+python3 edges.py
+python3 resolution.py
+python3 speed.py
+python3 band.py
+python3 jump.py
 python3 linear/verify_bits.py
 python3 linear/budget.py
 python3 check.py
 ~~~
+
+For the new addendum, **speed.py** is the long check. Use **python3 speed.py --quick** to trust the transfer table and verify the enclosures only. **band.py** checks rational bounds on the integral. **resolution.py** supplies a floating-point comparison on a sampled branch. **jump.py** tests algebraic identities, including adverse examples for an unweighted estimate. The limiting argument in Part III requires mathematical review.
 
 Use Python 3.10 or later. To inspect the uncompressed original table, run `python3 cells.py --write cells.csv`. The table includes the closing chord. The most constrained entry is j13, edge 68, from (0.245, 0.073) to (0.244, 0.073), with cosine between −0.832 and −0.831. Subtracting the reserved 0.001 from the minimum projection on minus the real axis leaves **0.001609623598517337794125600**. The shorter endpoint proof recovers all four original minima exactly.
 

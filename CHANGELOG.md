@@ -1,5 +1,9 @@
 # Release notes
 
+## After v2026.12.22 · The cost of resolving a moving pulse
+
+The [addendum](foundations/hidden_phase/review/Hidden-Phase-Addendum.pdf) checks both aperture orientations, encloses the spectral derivative on 64 continuous intervals and bounds the proposed velocity integral. It separates the lower bound under individual asymptotics from a new proof of full equality submitted for [independent review](foundations/hidden_phase/review/question.md). The published tag and downloads remain unchanged.
+
 ## After v2026.12.22 · Open review
 
 The [review folder](foundations/hidden_phase/review/README.md) includes the original 217,809 contour cells, the full-circle label witnesses, finite detector records, negative results and reproducible checks. The [revised Section 9](foundations/hidden_phase/review/history.md) retains the single-snapshot argument and improves the lower coefficient for full histories by a factor of 24. The whole-interval upper bound remains open. The revised Markdown uses GitHub-compatible real and imaginary parts. The original source tag and release downloads remain unchanged.
