@@ -1,5 +1,9 @@
 # Release notes
 
+## After v2026.12.22 · Intermediate receiver positions
+
+The [two-interval covering argument](foundations/hidden_phase/review/offsets.md) allows both shared predictions and separate ones. The [one-unit example](foundations/hidden_phase/review/one-unit.md) separates pairwise compatibility from the leading information cost. Both are conditional mathematical results for independent review. The [new phase-pair protocol](foundations/hidden_phase/review/offset-field.md) tests the predicted aperture readings at twelve launch positions.
+
 ## After v2026.12.22 · Two starting positions at one speed
 
 The [moving receiver note](foundations/hidden_phase/review/dilation.md) derives two label-count limits under the uniform aperture assumptions. It gives [reproducible bounds](foundations/hidden_phase/review/data/dilation.json) on their ratio and identifies the two observation times that separate opposite velocity errors. The review index corrects the number of shared inputs in the finite experiment. Its runs and the release tag remain unchanged.

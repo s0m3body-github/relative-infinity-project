@@ -4,6 +4,12 @@
 
 **[The missing pole factor](norming.md)** · [Download the illustrated addendum](Hidden-Phase-Addendum.pdf) · [Read the coefficient proof](coefficient.md)
 
+**[When sharing a label stops saving information](offsets.md)** · A receiver one unit behind the matched pulse can give two opposite departures the same prediction. For the entire preparation interval, coding the two directions separately still achieves the optimal leading cost. The [unit-offset argument and witnesses](one-unit.md) cover every interior speed under the uniform aperture assumptions.
+
+[![Moving receiver cost by distance from alignment](receiver-offset.svg)](offsets.md)
+
+The [next field comparison](offset-field.md) tests twelve positions with 21 new inputs. The [pre-propagation forecasts](data/launch-forecast.json) retain the input choices, predicted contrasts, partitions and thresholds. The finite comparison is pending.
+
 **[What changes when the receiver starts a few units ahead?](dilation.md)** Under the uniform scattering assumptions, a receiver starting at the origin needs **more than twice as many preparation labels** asymptotically as a pulse-centred receiver at the same exact interior speed. The [strict convexity argument](curvature.md) bounds the ratio above by 2.0922 in combination with the disk enclosures. This concerns continuous histories. Both costs grow as the double logarithm of the deadline in bits. [Inspect all 132 disks](data/dilation.json) · [Check the 1,855 numerical comparisons](data/curvature.json)
 
 **After the addendum.** The [zero-offset receiver argument](matched.md) gives a conditional lower bound of 36.9898% on the limiting matched reading throughout the phase interval. It uses exact speed. The [complex phase note](complex.md) compares four predictions with archived signals. Both arguments require independent review.
@@ -50,6 +56,8 @@ python3 visibility.py
 python3 band.py
 python3 dilation.py
 python3 curvature.py
+python3 strip.py
+python3 one_unit.py
 python3 jump.py
 python3 norming.py --archive
 python3 linear/verify_bits.py
