@@ -4,6 +4,8 @@
 
 [Illustrated paper](Hidden-Phase.pdf) · [Read the mathematics](paper.md) · [Contour certificate](Contour-Certificate.pdf) · [Run the verifier](#reproduction)
 
+**New for review** · [Can the moving receiver miss its own pulse?](review/matched.md) · [The phase that intensity windows cannot see](review/complex.md) · [Long-time comparison protocol](review/prospective.md)
+
 **[Open review and supporting data](review/README.md)** · [Why the history bound improves](review/history.md) · [Submit a correction or independent check](https://github.com/s0m3body-github/relative-infinity-project/issues/new?template=hidden-phase.md)
 
 **[Correction to the norming constant](review/norming.md)** · The current paper and addendum use the corrected solitary-wave displacement. The original prediction remains in the [numerical comparison](review/data/norming.json).

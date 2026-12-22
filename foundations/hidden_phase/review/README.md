@@ -4,6 +4,10 @@
 
 **[The missing pole factor](norming.md)** · [Download the illustrated addendum](Hidden-Phase-Addendum.pdf) · [Read the coefficient proof](coefficient.md)
 
+**After the addendum.** The [zero-offset receiver argument](matched.md) gives a conditional lower bound of 36.9898% on the limiting matched reading throughout the phase interval. It uses exact speed. The [complex phase note](complex.md) compares four predictions with archived signals. Both arguments require independent review.
+
+The [267 initial predictions](data/outgoing.json) precede the [long field comparison](prospective.md). Its outcomes are pending. The [short Fourier checks](data/phase-controls.json) include exact solitary waves, reversibility and a separate two-component evolution.
+
 The reviewer’s choice of either edge works at a separation of 0.68. A centred comparison reduces it to 0.67, improving the original lower coefficient by **71.64 times** for the full reading history. The [earlier derivation](history.md) remains available. The improvement concerns labels. The bit growth order is unchanged.
 
 The [new speed check](speed.md) encloses the velocity integral between **0.038776385 and 0.039235489**. Under the individual scattering assumptions this integral bounds the full-interval label count per unit deadline from below in the limit. The [proposed uniformity proof](uniform.md) would turn that bound into an equality. The analytic passage to the measured charge is the priority for independent review.
@@ -38,6 +42,7 @@ python3 contrast.py
 python3 edges.py
 python3 resolution.py
 python3 speed.py
+python3 visibility.py
 python3 band.py
 python3 jump.py
 python3 norming.py --archive

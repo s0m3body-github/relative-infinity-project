@@ -1,5 +1,9 @@
 # Release notes
 
+## After v2026.12.22 · The receiver at zero offset
+
+The [new argument](foundations/hidden_phase/review/matched.md) bounds the displacement of the outgoing pulse using the central transfer and the conserved charge. The [phase prediction](foundations/hidden_phase/review/complex.md) retains a radiation factor that disappears from intensity comparisons. Both are research notes under review. The [long comparison](foundations/hidden_phase/review/prospective.md) has a frozen input table. Its outcomes are pending.
+
 ## After v2026.12.22 · Solitary-wave normalization
 
 [The correction](foundations/hidden_phase/review/norming.md) distinguishes the direct residue from the parameter multiplying the pole. Sections 6–7 of the paper and Part III of the addendum now use the same conversion. The added Part IV derives the original Jost column and checks the prescribed position of a translated, moving wave. The earlier formula changes the reconstructed position and phase. The spectral and counting bounds remain unchanged. The source tag and release files preserve the original version.
