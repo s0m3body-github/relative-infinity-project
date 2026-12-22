@@ -72,14 +72,56 @@ def check_pole(w,q,d):
         raise ArithmeticError("tail phase")
 
 
+def check_origin(w,r,row,y):
+    # r includes the oscillatory factor. Approach zero only from the upper half-plane.
+    u,v = row
+    a = 1+w*r.norm2()
+    top = u*a+v*r*w
+    bottom = u*r.bar()+v
+    jump = top-u
+    if jump != r*w*bottom or jump/w != r*bottom:
+        raise ArithmeticError("first column cancellation")
+    if (top-r*w*v)/a != u or (v+top*r.bar())/a != bottom:
+        raise ArithmeticError("exterior system")
+    den = Z(w,-y)
+    change = jump/den-r*bottom
+    if change != r*bottom*Z(0,y)/den:
+        raise ArithmeticError("vertical Cauchy difference")
+    if change.norm2() != r.norm2()*bottom.norm2()*y*y/(w*w+y*y):
+        raise ArithmeticError("weighted kernel")
+    return jump != r*w*v
+
+
+def check_dressing(w,p,d,delta):
+    # Directly reinsert the transformed residues in the original limiting equations.
+    q = p/(delta*delta)
+    z = w-w.bar()
+    lower = Z(1)/delta.bar()
+    radius = q.norm2()/(4*w[1]**2)
+    D = Z(d*d)+w*radius
+    if D[0]<=0:
+        raise ArithmeticError("scaled determinant")
+    a,b = w*z*radius/D,-q.bar()*d/D
+    if d*a*delta != w*p*(b/z)/delta:
+        raise ArithmeticError("upper dressing")
+    if d*b/lower != -p.bar()*(Z(1)-a/z)*lower:
+        raise ArithmeticError("lower dressing")
+    if not d and (b!=Z() or a!=z):
+        raise ArithmeticError("infinite residue")
+
+
 def main():
-    jumps=adverse=poles=0
+    jumps=adverse=poles=origin=wrong_side=dressed=0
     for w,r in product(map(Q,("-9","-1","-.1",".1","1","9","64")),
                        (Z(),Z("0.1","0.1"),Z(".24","-.2"),Z("1","2"),Z("9"))):
         if 1+w*r.norm2()<=0:
             continue
         adverse+=int(check_jump(w,r))
         jumps+=1
+        for row,y in product(((Z(1),Z()),(Z(1,-2),Z(3,5)),(Z(),Z(2))),
+                             map(Q,("1e-12",".001","1","100"))):
+            wrong_side+=int(check_origin(w,r,row,y))
+            origin+=1
     for w,q,d in product((Z(".94",".23"),Z("1.1",".25")),
                          (Z(),Z(1),Z(0,1),Z(".6","-.8"),Z(-4,3)),
                          map(Q,("0","1e-20",".2","1"))):
@@ -87,9 +129,13 @@ def main():
             continue
         check_pole(w,q,d)
         poles+=1
-    if not adverse:
+        for delta in (Z(1),Z(".5","-.2"),Z("2","1.1")):
+            check_dressing(w,q,d,delta)
+            dressed+=1
+    if not adverse or not wrong_side:
         raise ArithmeticError("missing adverse test")
     print("Factorizations",jumps,"unweighted failures",adverse,"scaled poles",poles)
+    print("First column",origin,"wrong-side failures",wrong_side,"dressed systems",dressed)
     print("Jump and residue algebra passed")
 
 

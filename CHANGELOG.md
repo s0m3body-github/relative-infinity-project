@@ -1,5 +1,9 @@
 # Release notes
 
+## After v2026.12.22 · Uniform aperture revision
+
+[Part III](foundations/hidden_phase/review/uniform.md) now gives the scaled residue lemma, the uniform data estimates, the first-column cancellation and a quantitative inversion of the measured charge. The [updated review question](foundations/hidden_phase/review/question.md) asks for an independent audit of the analytical proof.
+
 ## After v2026.12.22 · The cost of resolving a moving pulse
 
 The [addendum](foundations/hidden_phase/review/Hidden-Phase-Addendum.pdf) checks both aperture orientations, encloses the spectral derivative on 64 continuous intervals and bounds the proposed velocity integral. It separates the lower bound under individual asymptotics from a new proof of full equality submitted for [independent review](foundations/hidden_phase/review/question.md). The published tag and downloads remain unchanged.

@@ -1,65 +1,94 @@
 # A uniform limit for the measured charge
 
-*Proposed proof for independent review · [Question for the reviewer](question.md) · [Consequence for labels](coefficient.md)*
+*Revised argument for specialist review · [Review question](question.md) · [Consequence for labels](coefficient.md) · [First draft](https://github.com/s0m3body-github/relative-infinity-project/blob/8c5b03d28dfa79d5e87f04b23a82d086997927cc/foundations/hidden_phase/review/uniform.md)*
 
-## 1. What needs to converge
+## 1. Uniform aperture theorem under scattering hypotheses
 
-Predicting a fixed-width window requires the difference of two **tail charges**. This suggests working at one spectral point, zero. We can avoid estimates of the field at every point to a specified algebraic order. The following is a proposed additional argument, separate from the individual asymptotics used in [the paper](../paper.md).
+Consider the massive Thirring equation on the real line in laboratory coordinates with characteristic speed one,
 
-**Claim under the scattering inputs below.** For the compact interval $I$ and every installed array window, with the normalization of Section 7, there is a continuous finite shift $s_\theta$ such that
+$$
+i(u_t+u_x)=v-|v|^2u,\qquad i(v_t-v_x)=u-|u|^2v .
+$$
+
+At time zero both components equal $K[g(x)+e^{i\theta}(g(x-12)+g(x+12))/2]$, where $g(x)=\exp[-1/(1-(x/4)^2)]$ for $|x|<4$ and zero otherwise. Take $K>0$, $K^2\int g^2=0.8$ and $\theta\in I=[13\pi/16,15\pi/16]$. The supports are disjoint, and the conserved charge is 2.4. The window reading $Y_\theta(t,X)$ is the integral of $|u|^2+|v|^2$ from $X-12$ to $X+12$, divided by 2.4.
+
+The [spectral certificate](../certificate.md) supplies a pair of simple poles $w_R=e^{h+ia}$ and $w_L=e^{-h+ia}$ in the upper half-plane of the variable $\lambda^{-2}$, with $0.19<a<0.30$ and $0.045<h<0.105$. Here $h$ denotes the **positive magnitude** of the rapidity. The right mover has speed $b=\tanh h$. Write $\kappa=\cosh h\sin a$ and
+
+$$
+f_\theta(y)=\arctan[\tan(a/2)\tanh(\kappa y)],\qquad
+W_\theta(y)=\tfrac53[f_\theta(y+12)-f_\theta(y-12)] .
+$$
+
+**Claim.** Given the spectral certificate and the finite-time scattering identities in Section 2, there exists a bounded continuous shift $s_\theta$ on the whole closed phase interval for which
 
 $$
 \lim_{t\to\infty}\ \sup_{\theta\in I,\ 0.04t\le X\le0.11t}
  |Y_\theta(t,X)-W_\theta(X-b_\theta t-s_\theta)|=0 .
 $$
 
-We allow arbitrary real centres here. For the tail calculation let $x/t=v$ range over $[0.02,0.13]$. This contains both ends of all the windows for sufficiently large $t$. The narrower aperture problem requires no uniform approximation on the whole line.
+The supremum permits arbitrary real centres. For tail measurements at $x$ use the enlarged ray interval $\nu=x/t\in[0.02,0.13]$. It contains both endpoints of all these apertures eventually. The argument estimates the charge and makes no claim of a uniform pointwise field rate.
 
-**Inputs to audit.** Use the [spectral certificate](../certificate.md) and [Saalmann, Theorem 2.4 and equations (2.14)–(2.24)](https://arxiv.org/pdf/1807.00623#page=6) with the paper's field sign change. Write $w_j=\lambda_j^{-2}$ for the two upper poles, $c_j$ for their initial transformed constants and $r$ for the initial real-line reflection coefficient. The following are the precise requirements.
+**Plan.** Take any sequence of late times, phases and rays. Identify the possible weak limits of a suitably normalized scattering row. An invertible scaled residue system and a weighted positivity estimate rule out a divergent normalization. A first-column cancellation then controls the measured boundary value. No uniform version of a long-time soliton theorem is assumed.
 
-- Two simple separated poles stay away from the real axis. Their constants vary continuously and never vanish. The velocities have opposite signs bounded away from zero. Write $w=w_R=e^{|h|+ia}$ and $b=\tanh|h|$ for the right mover.
-- As $\theta$ varies, $r$ and $\xi r$ vary continuously in $L^2(\mathbb R)$ and in the space of continuous functions vanishing at infinity. Both vanish at zero. Also $r/\xi$ varies continuously in $L^2$ near zero. The function $A=1+\xi|r|^2$ is strictly positive.
-- At each fixed time and position take the normalized first row of the actual scattering solution. After subtracting its constant and all principal parts, its restrictions have Hardy $H^2$ boundary values in the two half-planes. Use its continuous limit at zero and the tail identity (2.24). No bound on those Hardy norms uniform in time is assumed.
+## 2. Finite-time inputs and norming constants
 
-For the last input, boundedness on compact parts of the closed half-planes after removing poles and $O(1/z)$ decay at infinity suffice, with constants allowed to depend on the solution at that time. Integrate the square along horizontal lines. These are the normalized Jost conditions used here. See [Pelinovsky and Saalmann, Sections 2 and 4](https://arxiv.org/pdf/1801.00039#page=10) for the construction and [RHP 2.5 with poles](https://arxiv.org/pdf/1807.00623#page=7). The soliton-free inverse theorem alone would not justify a two-pole claim.
-
-## 2. The real-axis data and the weak limit
-
-Here is a direct tail check for the second input in this particular family. Put $R=\max(|\lambda|,|\lambda|^{-1})$. On either spectral axis, for large $R$, the diagonalization of [certificate §2](../certificate.md#2-closing-the-contour-and-excluding-the-tails) has purely imaginary diagonal rates $\pm d_f$, with $|d_f|$ comparable to $R^2$. The inserted off-diagonal amplitude $\chi'$ and its first spatial derivative are $O(R^{-1})$, and $d_f'=O(1)$. These follow from the displayed square root and inverse hyperbolic tangent there, with smooth compact bumps. Constant unitary phase changes preserve the bounds.
-
-In the interaction representation the odd terms of order three and higher sum to $O(R^{-3})$ by the ordered exponential series. In the first term integrate $\chi'\exp(\pm2\int^x d_f)$ by parts, dividing by $\pm2d_f$. Endpoint terms vanish. This gives the same order. Gaps contribute phases only. Diagonal corrections start at second order. Thus the original off-diagonal transition is $O(R^{-3})$ and the transmission stays bounded away from zero in both tails. By (2.14), $r(\xi)=O(|\xi|)$ at zero and $O(|\xi|^{-2})$ at infinity, since $\xi=\lambda^{-2}$. These bounds are uniform. On finite annuli use continuous dependence of the spatial transfer and absence of resonances. This proves the claimed continuity by truncation, including the weighted norm at zero. Positivity follows from (2.16) and has a uniform margin by compactness.
-
-**Boundary convention.** Write $m$ for the first row and $e=(1,0)$. On the real line the upper and lower traces satisfy $m_+=m_-J$, where
+Use $(u,-v)$ in [Saalmann, equations (2.5)–(2.24)](https://arxiv.org/pdf/1807.00623#page=4). The spectral variable below is $z=\lambda^{-2}$ with real boundary coordinate $\xi$. Write $m=(m_1,m_2)$ for the first row of the normalized meromorphic matrix at $(t,x)$. Its constant at infinity is $e=(1,0)$. For the initial reflection coefficient $r$ the boundary convention is
 
 $$
-J=\begin{pmatrix} A&u\\ l&1\end{pmatrix},\qquad
-u=\bar r e^{-it\phi},\quad l=\xi r e^{it\phi},\quad
-\phi=\tfrac12[(v-1)\xi-(v+1)/\xi].
+m_+=m_-J,\quad J=\begin{pmatrix} A&u_0\\ l_0&1\end{pmatrix},
+\quad A=1+\xi|r|^2,\quad
+u_0=\bar r e^{-it\phi},\quad l_0=\xi r e^{it\phi},
 $$
 
-Take an arbitrary sequence $t_n\to\infty$ with phases and rays converging after extraction. For either normalization used below write
-
 $$
-m_{n,\pm}=\lambda_n e+P_n+p_{n,\pm}.
+\phi(\xi)=\tfrac12[(\nu-1)\xi-(\nu+1)/\xi].
 $$
 
-Here $\lambda_n$ is a real scaling factor in $[0,1]$ unrelated to the spectral parameter, $P_n$ is the sum of principal parts with bounded coefficients, and $p_{n,\pm}$ are bounded in $H^2_\pm$. We will first guarantee these bounds by division, then remove the division. Extract limits of $\lambda_n$, poles and residues. Thus $P_n$ converges strongly in $L^2$. The Hardy terms have weak limits in their own spaces. Point evaluations of the analytic Hardy terms converge locally uniformly off the line by their Cauchy kernels. Denote the resulting meromorphic row by $m$ and the limiting constant by $\lambda_*e$.
-
-## 3. Which part of the jump survives?
-
-Use Fourier kernel $e^{-i\xi k}$. The upper Hardy space has positive frequencies and the lower one negative. On a compact interval away from zero and the two stationary points, a bounded sequence from $H^2_+$ multiplied by $e^{it_n\phi_n}$ tends weakly to zero locally if $\phi_n'$ stays positive there. For $H^2_-$ use a negative phase derivative instead.
-
-Indeed, test against a smooth compactly supported function. The opposite-frequency projection of the oscillating test amplitude tends to zero in $L^2$. Two integrations by parts on that half of frequency space bound the Fourier transform by $C(t_n+|k|)^{-2}$, since the phase derivatives are uniformly controlled on the support. Duality gives the assertion. Fixed bounded continuous amplitudes follow by approximation on the support. The same holds for uniformly convergent amplitudes. Constant and converging rational terms vanish in the oscillating products by the ordinary nonstationary phase argument.
-
-Write $U(q),L(q)$ for unit upper and lower triangular matrices with off-diagonal entry $q$. The identities to check are
+At $w_j$ only $m_1$ has a pole with residue $w_j q_j m_2(w_j)$. At $\bar w_j$ only $m_2$ has one with residue $-\bar q_j m_1(\bar w_j)$. The factors are
 
 $$
-J=U(u)L(l)=L(l/A)\ \mathrm{diag}(A,A^{-1})\ U(u/A).
+q_j=c_j\exp[\tfrac i2(w_j-w_j^{-1})x-\tfrac i2(w_j+w_j^{-1})t].
 $$
 
-For the limiting ray set $\xi_0=\sqrt{(1+v)/(1-v)}$. On $0<|\xi|<\xi_0$ the derivative is positive. Pass to the weak limit in $m_-U(u)=m_+L(-l)$. On $|\xi|>\xi_0$ the derivative is negative. Use $m_-L(l/A)\ \mathrm{diag}(A,A^{-1})=m_+U(-u/A)$. All nonoscillating coefficients converge locally uniformly. Thus the limiting jump is the identity inside and the displayed diagonal outside. The excluded three points have zero measure. Possible concentration of norm is addressed in Section 5.
+We use [RHP 2.5 and (2.24)](https://arxiv.org/pdf/1807.00623#page=7), including $m_1(0)=\exp[-\tfrac i2\int_x^\infty(|u|^2+|v|^2)]$. At each fixed time subtract the constant and rational principal parts from the row. The remainder is in the two half-plane Hardy spaces $H^2_\pm$. Indeed the normalized row is continuous up to the real boundary including zero and differs from its constant by $O(1/z)$ at infinity. After pole subtraction, integrate the square on horizontal lines, using boundedness on each closed bounded half-disk and the decay outside it. All these estimates may depend on the fixed time. See [Pelinovsky and Saalmann, Lemmas 5–6 and (4.1)–(4.3)](https://arxiv.org/pdf/1801.00039#page=7) for the Jost construction. Only the finite-time representation with poles is used.
 
-**Scalar factor.** With the limiting data define
+**Uniform pole data.** The simple separated roots vary continuously by the implicit function theorem. At each root the two Jost columns in (2.7) are nonzero and proportional. Each is continuous in the phase and root by the compact-support transfer equation at time zero. Locally take a ratio in any component with nonzero denominator. These ratios agree on overlaps and give a continuous nonzero $\gamma_j$. Simplicity gives $\alpha'(\lambda_j)\ne0$. By (2.18), $c_j=-2\gamma_j/[\lambda_j^4\alpha'(\lambda_j)]$. Compactness bounds both $|c_j|$ and $1/|c_j|$.
+
+## 3. Uniform control of the real-axis data
+
+Here is a direct check for the stated compact input. Let $R=\max(|\lambda|,|\lambda|^{-1})$ and use a real or imaginary $\lambda$. On each bump remove its constant phase by diagonal unitary conjugation. In [the certificate’s variable](../certificate.md#2-closing-the-contour-and-excluding-the-tails) $\lambda=-e^{-i\zeta/2}$ put $r_0=\sin(\zeta/2)$ and $c_0=\cos(\zeta/2)$. These are distinct from the reflection and norming coefficients. For large $R$ both moduli are comparable to $R$. Write $F$ for the smooth nonnegative bump amplitude in either component. The generator is
+
+$$
+c_0\begin{pmatrix}r_0&-iF\\-iF&-r_0\end{pmatrix}.
+$$
+
+With $J_0$ the real skew matrix having lower left entry 1, use the basis $\exp(J_0\chi)$, where $\chi=-\tfrac i2\mathrm{atanh}(F/r_0)$. It is the identity at both ends. Direct conjugation gives diagonal rates $\pm d_F$, with $d_F=c_0r_0\sqrt{1-F^2/r_0^2}$, and the added coupling $-J_0\chi'$. On the two axes the rates are imaginary for sufficiently large $R$. Uniformly on the bumps, $|d_F|$ is comparable to $R^2$, $d_F'=O(1)$ and $|\chi'|+|\chi''|=O(R^{-1})$.
+
+After extracting the diagonal evolution, odd ordered terms of degree at least three sum to $O(R^{-3})$ by the exponential series with integrated coupling $O(R^{-1})$. The first term integrates $\chi'\exp(\pm2\int^x d_F)$. Divide by $\pm2d_F$ and integrate by parts. The boundary terms vanish and the derivative of the quotient is $O(R^{-3})$ on the fixed support. Diagonal corrections start at second order. Gaps contribute phases only. Multiplying the three transfers leaves the off-diagonal coefficient $O(R^{-3})$ and transmission of modulus $1+O(R^{-2})$.
+
+By (2.14), $r(\xi)=\lambda\beta(\lambda)/\alpha(\lambda)$ with $\xi=\lambda^{-2}$. Consequently $r(\xi)=O(|\xi|)$ at zero and $O(|\xi|^{-2})$ at infinity, uniformly. On finite annuli use continuous dependence of the initial transfer and absence of resonances. Thus $r,\xi r$ vary continuously in $L^2$ and in supremum norm, and both vanish at zero and infinity. Equation (2.16) and compactness give $\inf_{\theta,\xi} A>0$. In particular $J$ is bounded, $J-I$ is uniformly bounded in $L^2$, and the jump tends uniformly to the identity at either end. No estimate for a reciprocal reflection coefficient is needed.
+
+## 4. Weak limits and the exterior diagonal jump
+
+Take $t_n\to\infty$ with phases and rays converging after extraction. For bounded normalizations write
+
+$$
+m_{n,\pm}=\sigma_n e+P_n+p_{n,\pm}.
+$$
+
+Here $\sigma_n\in[0,1]$ scales the entire row, $P_n$ sums the scaled principal parts, and the residues and Hardy terms are bounded in their scalar and $H^2_\pm$ norms. Section 6 first enforces this by division. Extract limits of $\sigma_n$, poles and residues. Thus $P_n$ converges strongly in $L^2$. The Hardy terms have weak limits in their own spaces. Interior evaluations converge locally uniformly by the Cauchy kernels. Denote the limiting meromorphic row by $m$ and the limiting constant by $\sigma_*e$.
+
+With Fourier kernel $e^{-i\xi k}$ the upper Hardy space has positive frequencies and the lower one negative. On compact intervals where $\phi_n'$ stays positive, a bounded $H^2_+$ sequence multiplied by $e^{it_n\phi_n}$ tends weakly to zero locally. Indeed project a smooth test function times $e^{-it_n\phi_n}$ onto positive frequencies. For $k>0$ the absolute phase derivative is at least $c(t_n+k)$. Two integrations by parts give $O((t_n+k)^{-2})$. The projection tends to zero in $L^2$. Reverse signs for the lower space. Uniformly convergent continuous amplitudes follow by approximation. Constants and converging rational terms use ordinary nonstationary phase.
+
+Write $U(q),L(q)$ for unit upper and lower triangular matrices with off-diagonal entry $q$. Then
+
+$$
+J=U(u_0)L(l_0)=L(l_0/A)\ \mathrm{diag}(A,A^{-1})\ U(u_0/A).
+$$
+
+For the limiting ray set $\xi_0=\sqrt{(1+\nu)/(1-\nu)}$. On $0<|\xi|<\xi_0$ the derivative is positive. Pass to the weak limit in $m_-U(u_0)=m_+L(-l_0)$. On $|\xi|>\xi_0$ it is negative. Use $m_-L(l_0/A)\ \mathrm{diag}(A,A^{-1})=m_+U(-u_0/A)$. Test away from the three excluded points before taking the limit. The resulting jump is the identity inside and diagonal outside, almost everywhere.
+
+With the limiting data define
 
 $$
 \Delta(z)=\exp\left[\frac1{2\pi i}
@@ -67,91 +96,134 @@ $$
 \qquad G=\mathrm{diag}(\Delta,\Delta^{-1}).
 $$
 
-The logarithm restricted to the exterior is real, bounded and in $L^1\cap L^2$. The real part of its Cauchy integral is bounded by half the supremum via the Poisson kernel. Thus $G,G^{-1}$ are bounded, and $G-I,G^{-1}-I$ are in the two Hardy spaces by the $L^2$ Cauchy estimate and the exponential difference formula. The boundary ratio of $\Delta$ is $A$ outside and one inside. Also $\Delta(\bar z)=1/\overline{\Delta(z)}$. The values at zero and at the moving poles depend continuously on the phase and the ray by dominated convergence. In particular $|\Delta(0)|=1$.
+The exterior logarithm is real, bounded and in $L^1\cap L^2$. Its Cauchy integral has real part bounded by half the supremum by the Poisson formula. Hence $G,G^{-1}$ are bounded. Subtracting the identity gives Hardy functions by the $L^2$ Cauchy estimate and the exponential difference formula. The boundary ratio of $\Delta$ is $A$ outside and one inside, with $\Delta(\bar z)=1/\overline{\Delta(z)}$.
 
-## 4. The retained residue may be arbitrarily large
+## 5. The scaled residue lemma
 
-By the jump just derived, $mG^{-1}$ has only its constant and its principal parts. To see this, subtract them on both sides. The analytic remainders belong to the two Hardy spaces. For a pole in a half-plane, the subtracted term involves the difference quotient of a bounded analytic multiplier at that pole, which is bounded locally and decays as $O(1/z)$. The two remaining traces coincide, so their common $L^2$ function has both frequency signs and is zero.
+**Lemma.** For any convergent subsequence of the normalized data in Section 4, $\sigma_*=0$ forces the limiting row and every limiting residue to vanish. This includes divergent right-pole amplitudes.
 
-In the original variables define the right-pole factor $q_n$ as in [paper §6](../paper.md#6-from-two-poles-to-one-measured-pulse). Its modulus is $|c_{R,n}|\exp[-\kappa_n(x_n-b_nt_n)]$. The left factor tends uniformly to zero in the enlarged positive cone. For each upper pole only component one has a residue, and its equation uses the value of the regular second component there. At each conjugate pole the roles reverse. Evaluations of these regular components converge by the off-axis convergence in Section 2, including at the varying poles. Both left residues therefore vanish.
+The product $mG^{-1}$ has only its constant and principal parts. Indeed subtract those on both sides. For a pole in a half-plane the remaining term involves the difference quotient of a bounded analytic multiplier at the pole. This is locally bounded there and decays as $O(1/z)$. Terms with poles outside the half-plane are already Hardy functions. The two Hardy remainders have identical traces by Section 4, hence zero by orthogonality.
 
-For the right pole pass to a subsequence on which
+The absolute factors are $|q_j|=|c_j|\exp[-\kappa(x-b_jt)]$ with $b_R=b$ and $b_L=-b$. The left factor tends uniformly to zero in the enlarged positive cone. Each residue uses only the other component, regular at that pole. Its value converges at the moving pole by the off-axis Hardy convergence and separation of the other poles. Consequently both left residues vanish.
+
+For $w=w_R$, divide the right equations by $1+|q_{R,n}|$ **before** passing to the limit. Extract
 
 $$
-d=\lim (1+|q_n|)^{-1},\qquad
-p=\lim q_n/(1+|q_n|)
+d=\lim (1+|q_{R,n}|)^{-1},\qquad p=\lim q_{R,n}/(1+|q_{R,n}|).
 $$
 
-exist. Here $d+|p|=1$. Divide the two original residue equations by $1+|q_n|$ before taking limits. Write $q=p/\Delta(w)^2$. The first component of $mG^{-1}$ has residue $B$ at $w$, the second has residue $C$ at $\bar w$. Equations (2.22) give exactly
+Then $d+|p|=1$. Put $q=p/\Delta(w)^2$ and write $mG^{-1}=(\sigma_*+B/(z-w),C/(z-\bar w))$. The upper residue of $m_1$ is $B\Delta(w)$ and the regular value of $m_2$ there is $C/[(w-\bar w)\Delta(w)]$. The reflected identity for $\Delta$ gives the lower equation. Thus
 
 $$
 d B=wq\frac{C}{w-\bar w},\qquad
-d C=-\bar q\left(\lambda_*+\frac{B}{\bar w-w}\right).
+d C=-\bar q\left(\sigma_*+\frac{B}{\bar w-w}\right).
 $$
 
-One power of $\Delta(w)^{-1}$ comes from the residue and one from the regular component. The reflection identity for $\Delta$ gives the conjugate coefficient. The determinant is
+Put $R_q=|q|^2/[4(\mathrm{Im}\ w)^2]$. The determinant $D=d^2+wR_q$ has real part bounded below by a positive constant times $d^2+|p|^2\ge1/2$. This uses pole separation, $\mathrm{Re}\ w>0$ with a common margin and the common upper bound on $|\Delta|$. Explicitly
 
 $$
-d^2+wR,\qquad R=\frac{|q|^2}{4(\mathrm{Im}\ w)^2}.
+B=\frac{\sigma_* w(w-\bar w)R_q}{D},\qquad
+C=-\frac{\sigma_* d\bar q}{D}.
 $$
 
-Its real part is positive even at $d=0$ since $\mathrm{Re}\ w>0$. Hence a zero normalization forces a zero limit. For general normalization the meromorphic answer continued to zero has first component
+When $d=0$ these give $B=\sigma_*(w-\bar w)$ and $C=0$. In particular every homogeneous limit is zero. In general the analytic continuation of the limiting first component to zero equals $\sigma_*\Delta(0)(d^2+\bar wR_q)/D$. Section 7 justifies evaluating the original sequence there.
+
+## 6. A uniform bound excludes concentration
+
+We now prove boundedness of the lower Hardy norms and residues for all sufficiently late rays in the enlarged cone and all phases. If it failed we could find $t_n\to\infty$ along which
 
 $$
-m_1(0)=\lambda_*\Delta(0)\frac{d^2+\bar wR}{d^2+wR}.
+L_n=1+\Vert p^{\mathrm{orig}}_{n,-}\Vert_2+
+       \sum_j|\mathrm{residue}^{\mathrm{orig}}_{n,j}|\to\infty .
 $$
 
-This formula for the limiting row still needs a justification at the boundary point zero for the original sequence. The [exact algebra tests](jump.py) include $d=0$.
-
-## 5. Excluding concentration and evaluating at zero
-
-Suppose along a subsequence that one plus the lower Hardy norm plus the sum of the residue moduli tends to infinity. Divide the entire row by this number. The upper Hardy norm is now bounded as well, by the jump equation, uniform $L^\infty$ bounds on $J$, uniform $L^2$ bounds on $J-I$ and pole separation. The limiting normalization is zero. Sections 3–4 imply all normalized residues tend to zero and the two Hardy rows tend weakly to zero. Consequently
+Include all upper and lower residues. Set $\sigma_n=1/L_n$ and divide the whole row. The lower norm and residues are now bounded. The upper norm is also bounded since
 
 $$
-p_{n,+}=p_{n,-}J_n+o_{L^2}(1).
+p_{n,+}=p_{n,-}J_n+(\sigma_ne+P_n)(J_n-I).
 $$
 
-Use a smooth real diagonal weight $K$ equal to $\mathrm{diag}(1,|\xi|)$ on a fixed closed annulus and the identity near zero and infinity. The Hermitian part of $J_n\ \mathrm{diag}(1,|\xi|)$ has positive first diagonal entry $A_n$ and determinant $\xi$ for $\xi>0$, or $|\xi|A_n$ for $\xi<0$. Choose the annulus so that $J_n$ is uniformly close to the identity outside it. Interpolate by convex combinations in fixed transition bands there. Compactness and the positive lower bound on $A_n$ give $\mathrm{Re}(J_n K)\ge cI$ in the Hermitian sense for some common $c>0$.
+Use the bounds on $J_n,J_n-I$ and the separated rational terms. Apply Sections 4–5 with $\sigma_*=0$. All normalized residues tend to zero and the two Hardy rows tend weakly to zero on the extracted subsequence. Hence $P_n\to0$ strongly in $L^2$, and the second term on the right is $o_{L^2}(1)$.
 
-Now the map from positive to negative frequencies given by multiplication by $K-I$ followed by projection is compact. In Fourier variables its squared kernel integral is bounded by a constant times $\int |k|\ |\widehat{K-I}(k)|^2\,dk$, finite by smooth compact support. Orthogonality handles the identity term. Thus
+**A weight independent of time.** On a fixed annulus take $H=\mathrm{diag}(1,|\xi|)$. For $\xi>0$ the product $J_n H$ is Hermitian with determinant $\xi$ and first diagonal entry $A_n>0$. For $\xi<0$ the off-diagonal entries of its Hermitian part cancel, leaving $\mathrm{diag}(A_n,|\xi|)$. Choose the annulus so that outside it $\Vert J_n-I\Vert<1/2$ uniformly. On two adjacent compact transition bands interpolate smoothly by convex combinations from $H$ to $I$, using $I$ all the way to zero and infinity. Call this single smooth weight $K$. The bounds in Section 3 and the annular determinants give
+
+$$
+(J_n K+KJ_n^*)/2\ \ge\ c I
+$$
+
+for a common $c>0$. The oscillating factors have modulus one, so this also holds at the moving stationary points.
+
+For the orthogonal Hardy projections $\Pi_\pm$, the operator $\Pi_+K\Pi_-=\Pi_+[K,\Pi_-]$ is compact. In Fourier coordinates its squared kernel integral is bounded by a constant times $\int |k|\ |\widehat{K-I}(k)|^2\,dk$, finite because $K-I$ is smooth with compact support. Apply it componentwise to the lower row, with the real diagonal weight. Weak convergence and compactness make the cross term vanish. Thus
 
 $$
 c\Vert p_{n,-}\Vert_2^2
 \le\mathrm{Re}\int p_{n,+}Kp_{n,-}^*\,d\xi+o(1)=o(1).
 $$
 
-This contradicts the normalization. No mass can hide at the stationary points. Return to the unscaled rows and repeat the extraction with $\lambda_*=1$.
+This contradicts $\sigma_n+\Vert p_{n,-}\Vert_2+\sum_j|\mathrm{residue}_{n,j}|=1$. Both unscaled Hardy rows and all residues are therefore uniformly bounded. We may repeat Sections 4–5 on arbitrary sequences with $\sigma_n=1$.
 
-**At zero.** Write $g_n=m_{n,-}(J_n-I)=p_{n,+}-p_{n,-}$. The analytic remainder is its Cauchy transform. In $|\xi|<\rho$ the integral of $|g_n/\xi|$ is uniformly small as $\rho\downarrow0$. Apply Cauchy–Schwarz to the bounded local row norm and $\Vert(J_n-I)/\xi\Vert_2$ on this interval, using Section 2. The same bound holds with denominator $\xi-i y$ for $y>0$. Off that interval the Cauchy kernels at $iy$ converge in $L^2$ to the kernel at zero. Thus first approximate zero by $iy$ uniformly, then use interior convergence and let $y\downarrow0$. The rational terms converge directly. This proves the asserted boundary limit.
+## 7. The first-column cancellation at zero
 
-## 6. From a tail phase to a detector reading
+This step uses the independent reviewer’s observation. A boundary value is generally uncontrolled by weak Hardy convergence. The particular jump for the measured component removes the singular kernel.
 
-Put $\Delta_{\theta,v}$ for the scalar factor of Section 3 with initial phase $\theta$ and instantaneous ray $v$. Define
-
-$$
-c_{\mathrm{eff}}(\theta,v)=c_R(\theta)/\Delta_{\theta,v}(w)^2,\qquad
-s(\theta,v)=\frac{1}{2\kappa}
-\log\frac{|w|\,|c_{\mathrm{eff}}(\theta,v)|^2}{4(\mathrm{Im}\ w)^2}.
-$$
-
-It is a bounded continuous shift. With $f_\theta(y)=\arctan[\tan(a/2)\tanh(\kappa y)]$ define the model tail $L_\theta(y)=2a-4f_\theta(y)$. The rational quotient of Section 4 is the continuous extension to both endpoints of the phase of a single pulse. Indeed for finite $q_n$ put
+Use the unscaled rows and suppress $n$ temporarily. Write $a_\pm=m_{1,\pm}$ and $b_\pm=m_{2,\pm}$. Since the second component has no constant at infinity, Section 6 and pole separation give $\Vert b_+\Vert_2\le C$ uniformly. Multiplying out the jump gives
 
 $$
-u=e^{-2\kappa(x-bt-s(\theta,v))}.
-\qquad
-\frac{1+e^{-ia}u}{1+e^{ia}u}
-=\exp[-iL_\theta(x-bt-s(\theta,v))/2] .
+b_+=b_-+\bar r e^{-it\phi}a_-,\qquad
+a_+-a_-=\xi r e^{it\phi} b_+ .
 $$
 
-On every sequence the actual first entry at zero and the expression below have a common subsequential limit by Sections 2–5. A sequence with discrepancies bounded below would contradict this. Consequently, uniformly for the enlarged cone and phase interval,
+The upper trace in the second identity matters. Let $p_1$ be the first analytic remainder after subtracting the constant and all rational principal parts. Its jump is $a_+-a_-$, so the Cauchy representation for $y>0$ is
 
 $$
-M_{11}(t,x;0)=
-\Delta_{\theta,v}(0)\exp[-iL_\theta(x-bt-s(\theta,v))/2]+o(1).
+p_1(iy)=\frac{1}{2\pi i}
+   \int_{\mathbb R}\frac{\xi}{\xi-iy}\, r(\xi)e^{it\phi(\xi)} b_+(\xi)\ d\xi .
 $$
 
-We may freeze the shift at $s_\theta=s(\theta,b_\theta)$. For bounded $|x-bt|$, $v-b$ tends to zero uniformly. Outside a large fixed band, both translated tails approach the same respective endpoint uniformly by bounded shifts and the common exponential decay. Take the band large first.
+Here $r b_+\in L^1$ by Cauchy–Schwarz. The multiplier has modulus at most one. On $|\xi|<\delta$ the absolute integral before the factor $1/(2\pi)$ is at most $\sqrt{2\delta}\Vert r\Vert_\infty\Vert b_+\Vert_2$. Dominated convergence at each fixed preparation, time and ray identifies $p_1(0)$ with the same integral with multiplier one, using the given continuous limit. We have taken the limit from the upper half-plane.
 
-For $x=X\pm12$ the two values of $\Delta_{\theta,v}(0)$ differ by $o(1)$ by uniform continuity. Their ratio tends to one. By (2.24), the ratio of the two measured tail phases is the exponential of $-i/2$ times the **actual aperture charge**. The model ratio gives the same expression with the model charge. There is no branch ambiguity here. Both charges belong to $[0,2.4]$, since the model carries $4a<1.2$ and the field conserves 2.4. The exponential on that interval has a uniformly continuous inverse. Dividing by 2.4 proves the proposed uniform aperture limit.
+**A uniform modulus.** Subtract the two integrals and use $\xi/(\xi-iy)-1=iy/(\xi-iy)$. Since $\int_{\mathbb R}y^2/(\xi^2+y^2)\ d\xi=\pi y$, this gives
 
-**Scope for review.** This reasoning concerns integrated intensity. It supplies no quantitative onset or uniform pointwise field rate. Its use of the finite-time scattering normalization, weak limiting jump and weighted norm comparison needs an independent audit. The [lower coefficient](coefficient.md) also has a route using only the original individual asymptotics.
+$$
+|p_1(iy)-p_1(0)|
+\le \frac{\Vert r\Vert_\infty\Vert b_+\Vert_2}{2\pi}\sqrt{\pi y}.
+$$
+
+The rational terms cost $O(y)$ uniformly for small $y$ by Section 6 and pole separation. For fixed small $y$ the extracted sequence converges at $iy$. Its limiting first component from Section 5 extends continuously across zero because the scalar jump is supported away from zero. The uniform modulus now permits $y\downarrow0$, proving convergence at zero. No norm of $r/\xi$ is required.
+
+The [rational checks](jump.py) include 360 first-column cases and 114 systems with transformed residues. Replacing the upper trace by the lower one fails in 184 cases. The tests verify finite algebra only.
+
+## 8. The continuous shift and the actual aperture charge
+
+Write $\Delta_{\theta,\nu}$ for Section 4’s factor at the actual parameters. By Section 3, $\log A$ is uniformly bounded and has an integrable common majorant in the exterior. The two integration endpoints vary continuously with $\nu$ and stay away from zero. The kernels at zero and the moving poles are bounded on this region by separation. Dominated convergence therefore gives joint continuity of these factor values. Their moduli are bounded above and away from zero, and $|\Delta_{\theta,\nu}(0)|=1$. Set
+
+$$
+c_{\mathrm{eff}}(\theta,\nu)=c_R(\theta)/\Delta_{\theta,\nu}(w)^2,\qquad
+s(\theta,\nu)=\frac{1}{2\kappa}
+\log\frac{|w|\,|c_{\mathrm{eff}}(\theta,\nu)|^2}{4(\mathrm{Im}\ w)^2}.
+$$
+
+Section 2 and the compact spectral box make $s$ bounded and continuous. Define $L_\theta(y)=2a-4f_\theta(y)$ and $u_*=\exp[-2\kappa(x-bt-s(\theta,\nu))]$. With the actual finite factors, the quotient in Section 5 is
+
+$$
+\frac{1+e^{-ia}u_*}{1+e^{ia}u_*}
+=\exp[-iL_\theta(x-bt-s(\theta,\nu))/2].
+$$
+
+Indeed $u_*=|w||q_R/\Delta(w)^2|^2/[4(\mathrm{Im}\ w)^2]$. Divide numerator and denominator by $(1+|q_R|)^2$ to see the same continuous limit even at $d=0$. On any sequence of late times, phases and rays, the original entry and the following model have equal subsequential limits by Sections 4–7. A sequence of discrepancies bounded away from zero is therefore impossible. Uniformly,
+
+$$
+m_1(t,x;0)=
+\Delta_{\theta,\nu}(0)\exp[-iL_\theta(x-bt-s(\theta,\nu))/2]+o(1).
+$$
+
+Freeze the shift at $s_\theta=s(\theta,b_\theta)$. For bounded $|x-bt|$, $\nu-b$ tends to zero uniformly. Outside a large fixed band both translated tails approach the same respective endpoint uniformly by bounded shifts and common exponential decay. Take the band large first.
+
+At $X-12$ and $X+12$ the rays differ by $24/t$, so uniform continuity makes the ratio of the two scalar factors tend to one. The measured phasor ratio equals $e^{-iQ/2}$ by (2.24), where $Q$ is the aperture charge. The model ratio has charge $2.4W_\theta(X-bt-s_\theta)$. Both charges lie in $[0,2.4]$, since the model carries $4a<1.2$. For any two values there,
+
+$$
+|Q_1-Q_2|\le\frac{1.2}{\sin(0.6)}
+   |e^{-iQ_1/2}-e^{-iQ_2/2}|.
+$$
+
+This follows from the chord length $2\sin(|Q_1-Q_2|/4)$ and concavity on $[0,0.6]$. Dividing by 2.4 proves the uniform claim. It gives the missing hypothesis of the [coefficient theorem](coefficient.md) without a quantitative onset time. Independent review of the scattering conventions and the proof is still sought.
