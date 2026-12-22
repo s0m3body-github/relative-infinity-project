@@ -4,17 +4,21 @@
 
 **[The missing pole factor](norming.md)** · [Download the illustrated addendum](Hidden-Phase-Addendum.pdf) · [Read the coefficient proof](coefficient.md)
 
+**[Four crossings the pulse forecast missed](returns.md)** · Three of the four missed distinctions persisted on every grid. One changed with refinement. A fifth pair outside the planned comparison explains why one receiver needs 16 labels instead of 15. The [replay](returns.py) includes the original reflection failures and the [boundary controls](data/boundary.json).
+
+[![Aperture cuts near the four unexpected peaks](crossings.svg)](returns.md)
+
 **[When sharing a label stops saving information](offsets.md)** · A receiver one unit behind the matched pulse can give two opposite departures the same prediction. For the entire preparation interval, coding the two directions separately still achieves the optimal leading cost. The [unit-offset argument and witnesses](one-unit.md) cover every interior speed under the uniform aperture assumptions.
 
 [![Moving receiver cost by distance from alignment](receiver-offset.svg)](offsets.md)
 
-The [next field comparison](offset-field.md) tests twelve positions with 21 new inputs. The [pre-propagation forecasts](data/launch-forecast.json) retain the input choices, predicted contrasts, partitions and thresholds. The finite comparison is pending.
+The [field comparison](offset-field.md) tested twelve positions with 21 new inputs. Compare the [forecasts](data/launch-forecast.json) with the [recorded contrasts](data/launch-score.json) and [full pair audit](data/all-pairs.json).
 
 **[What changes when the receiver starts a few units ahead?](dilation.md)** Under the uniform scattering assumptions, a receiver starting at the origin needs **more than twice as many preparation labels** asymptotically as a pulse-centred receiver at the same exact interior speed. The [strict convexity argument](curvature.md) bounds the ratio above by 2.0922 in combination with the disk enclosures. This concerns continuous histories. Both costs grow as the double logarithm of the deadline in bits. [Inspect all 132 disks](data/dilation.json) · [Check the 1,855 numerical comparisons](data/curvature.json)
 
 **After the addendum.** The [zero-offset receiver argument](matched.md) gives a conditional lower bound of 36.9898% on the limiting matched reading throughout the phase interval. It uses exact speed. The [complex phase note](complex.md) compares four predictions with archived signals. Both arguments require independent review.
 
-The [267 initial predictions](data/outgoing.json) precede the [long field comparison](prospective.md). Its outcomes are pending. The [short Fourier checks](data/phase-controls.json) include exact solitary waves, reversibility and a separate two-component evolution.
+The [267 initial predictions](data/outgoing.json) preceded the [long field comparison](prospective.md). At 6400 the corrected profile improved the complex field error on all 45 tested inputs against each alternative. [Five-deadline results](data/panel-score.json) · [Exact counts](data/panel-counts.json) · [Short Fourier checks](data/phase-controls.json)
 
 **Counting correction.** The geometric set specified in the frozen protocol contains 19 inputs. Seven also occur in the uniform set of 33, giving 45 distinct preparations. The archived text says five shared inputs. The code already followed the stated phase formula.
 
