@@ -4,9 +4,13 @@
 
 **[The missing pole factor](norming.md)** · [Download the illustrated addendum](Hidden-Phase-Addendum.pdf) · [Read the coefficient proof](coefficient.md)
 
+**[What changes when the receiver starts a few units ahead?](dilation.md)** Under the uniform scattering assumptions, a receiver starting at the origin needs between **1.93 and 2.10 times** as many preparation labels asymptotically as a pulse-centred receiver at the same exact interior speed. This concerns continuous histories. Both costs grow as the double logarithm of the deadline in bits. [Check the inequalities](dilation.py) · [Inspect all 132 disks](data/dilation.json)
+
 **After the addendum.** The [zero-offset receiver argument](matched.md) gives a conditional lower bound of 36.9898% on the limiting matched reading throughout the phase interval. It uses exact speed. The [complex phase note](complex.md) compares four predictions with archived signals. Both arguments require independent review.
 
 The [267 initial predictions](data/outgoing.json) precede the [long field comparison](prospective.md). Its outcomes are pending. The [short Fourier checks](data/phase-controls.json) include exact solitary waves, reversibility and a separate two-component evolution.
+
+**Counting correction.** The geometric set specified in the frozen protocol contains 19 inputs. Seven also occur in the uniform set of 33, giving 45 distinct preparations. The archived text says five shared inputs. The code already followed the stated phase formula.
 
 The reviewer’s choice of either edge works at a separation of 0.68. A centred comparison reduces it to 0.67, improving the original lower coefficient by **71.64 times** for the full reading history. The [earlier derivation](history.md) remains available. The improvement concerns labels. The bit growth order is unchanged.
 
@@ -44,6 +48,7 @@ python3 resolution.py
 python3 speed.py
 python3 visibility.py
 python3 band.py
+python3 dilation.py
 python3 jump.py
 python3 norming.py --archive
 python3 linear/verify_bits.py

@@ -1,5 +1,9 @@
 # Release notes
 
+## After v2026.12.22 · Two starting positions at one speed
+
+The [moving receiver note](foundations/hidden_phase/review/dilation.md) derives two label-count limits under the uniform aperture assumptions. It gives [reproducible bounds](foundations/hidden_phase/review/data/dilation.json) on their ratio and identifies the two observation times that separate opposite velocity errors. The review index corrects the number of shared inputs in the finite experiment. Its runs and the release tag remain unchanged.
+
 ## After v2026.12.22 · The receiver at zero offset
 
 The [new argument](foundations/hidden_phase/review/matched.md) bounds the displacement of the outgoing pulse using the central transfer and the conserved charge. The [phase prediction](foundations/hidden_phase/review/complex.md) retains a radiation factor that disappears from intensity comparisons. Both are research notes under review. The [long comparison](foundations/hidden_phase/review/prospective.md) has a frozen input table. Its outcomes are pending.
