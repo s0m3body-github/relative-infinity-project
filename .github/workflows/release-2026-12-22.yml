@@ -1,0 +1,76 @@
+name: Publish Hidden Phase
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-2026-12-22.yml']
+
+permissions: {}
+
+jobs:
+  publish:
+    if: github.repository == 's0m3body-github/relative-infinity-project' && github.event.before == 'b59e5d8ca8900200d05a821ef9b81de42c84b2f1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    env:
+      TAG: v2026.12.22
+      REVISION: b59e5d8ca8900200d05a821ef9b81de42c84b2f1
+      ARTICLE: dc1ce25f13598123fe74e903cf3247dd1711797a
+    steps:
+      - name: Package the exact article tree from the tested tag
+        run: |
+          set -euo pipefail
+          git init -q source
+          git -C source fetch --quiet --depth=1 --no-tags "https://github.com/$GITHUB_REPOSITORY.git" "refs/tags/$TAG:refs/tags/$TAG"
+          test "$(git -C source rev-parse "refs/tags/$TAG")" = "$REVISION"
+          test "$(git -C source rev-parse "$REVISION:foundations/hidden_phase")" = "$ARTICLE"
+          git -C source archive --format=zip --prefix=Hidden-Phase/ "$ARTICLE" > Hidden-Phase.zip
+          unzip -q Hidden-Phase.zip
+          cp Hidden-Phase/Hidden-Phase.pdf Hidden-Phase/Contour-Certificate.pdf .
+          mkdir art
+          cp Hidden-Phase/cover.png art/Hidden-Phase.png
+          cp Hidden-Phase/orange.png art/Initial-Packets.png
+          cp Hidden-Phase/blue.png art/Receiver-Array.png
+          cp Hidden-Phase/artwork.md art/
+          zip -q -j Hidden-Phase-Graphics.zip art/*
+          unzip -tq Hidden-Phase-Graphics.zip
+      - name: Prepare the illustrated release
+        run: |
+          cat > notes.md <<'NOTES'
+          [![Hidden Phase · Orange and blue pulses on a dark optical rail](https://raw.githubusercontent.com/s0m3body-github/relative-infinity-project/v2026.12.22/foundations/hidden_phase/cover.png)](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.22/foundations/hidden_phase/README.md)
+
+          **How much must a predictor remember about something a detector cannot see?**
+
+          Place three separate pulses on a line and change the phase of the outer two together. Every initial brightness measurement through a spatial window stays the same. The predictor receives one message before the pulses move. Every future reading must be accurate to within one percentage point.
+
+          For the phase interval in this paper, **four bits suffice forever** under linear Dirac evolution. Under the massive Thirring equation, the hidden phase changes the speed of an outgoing pulse. With more time, an observer can collect reports from more distant windows. Eventually the array requires **more than any fixed number of bits**.
+
+          On suitable smaller intervals the cost grows as log₂ T up to a bounded term. On the full interval the lower bound holds and a matching upper bound remains open.
+
+          [Read the paper](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.22/Hidden-Phase.pdf) · [Inspect the contour certificate](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.22/Contour-Certificate.pdf) · [Run the verifier](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.22/foundations/hidden_phase/README.md#reproduction)
+
+          Download **Hidden-Phase.zip** for the paper, certificate, contour data, figures and standalone Python code. The verifier regenerates all 1,659 nodes. **Hidden-Phase-Graphics.zip** contains the three illustrations and art notes.
+
+          This is a computer-assisted mathematical research draft for specified field equations and observers. It relies on the scattering theorem cited in the paper. All 261 experimental comparisons retain their original verdicts.
+
+          **Martin Hajduch** founded the Relative Infinity Project and originated its physical proposal. The project provides the software. [Reviewer contributions and AI assistance](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.22/foundations/hidden_phase/README.md#scope-and-credit)
+          NOTES
+      - name: Publish and attach the paper, certificate, code and illustrations
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          title="Hajduch’s universe — Hidden Phase"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$TAG" --jq .object.sha)" = "$REVISION"
+          if ! gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json tagName > /dev/null; then
+            gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag \
+              --title "$title" --notes-file notes.md
+          fi
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json assets > attached.json
+          for name in Hidden-Phase.pdf Contour-Certificate.pdf Hidden-Phase.zip Hidden-Phase-Graphics.zip; do
+            if ! jq -e --arg name "$name" '.assets[] | select(.name == $name)' attached.json >/dev/null; then
+              gh release upload "$TAG" "$name" --repo "$GITHUB_REPOSITORY"
+            fi
+          done
