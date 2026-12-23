@@ -1,0 +1,71 @@
+name: Publish One energy account preview
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-2026-12-23-preview.yml']
+
+permissions: {}
+
+jobs:
+  publish:
+    if: github.repository == 's0m3body-github/relative-infinity-project' && github.event.before == '5ffb83d3e358aff26a586aa0ffd85a336ed05348'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    env:
+      TAG: v2026.12.23-preview.1
+      REVISION: 5ffb83d3e358aff26a586aa0ffd85a336ed05348
+      ASSET: Hajduch-world-replay-preview.zip
+      SHA256: 49bae1f1ab207d6772abcf21be2ba62cf8a453be1199744d314b5c204ff331d1
+    steps:
+      - name: Verify the standalone ZIP from the tested tag
+        run: |
+          set -euo pipefail
+          git init -q source
+          git -C source fetch --quiet --depth=1 --no-tags "https://github.com/$GITHUB_REPOSITORY.git" "refs/tags/$TAG:refs/tags/$TAG"
+          test "$(git -C source rev-parse "refs/tags/$TAG")" = "$REVISION"
+          git -C source show "$REVISION:synthesis/consolidation/world/$ASSET" > "$ASSET"
+          printf '%s  %s\n' "$SHA256" "$ASSET" | sha256sum --check -
+      - name: Prepare the evidence and tooling notes
+        run: |
+          cat > notes.md <<'NOTES'
+          **Can we predict an orbital clock without choosing how long each star stores a signal?**
+
+          For a steady circular orbit, all normalized mixtures of delayed signals give the same amplitude when the signal rotates with the source. In four eccentric binaries the predicted values can move, but the timing decisions survive under the [stated limits on delay and calibration](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.23-preview.1/synthesis/consolidation/world/MODEL.md#what-a-memory-can-change).
+
+          [**Download the Python replay**](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.23-preview.1/Hajduch-world-replay-preview.zip) · [Read the evidence](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.23-preview.1/synthesis/consolidation/world/README.md) · [Inspect the model](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.23-preview.1/simulator/world.py)
+
+          Extract the ZIP and run these commands from its root with Python 3.12. The replay uses only the standard library.
+
+          ```sh
+          python3 -S -m unittest simulator.test_world
+          python3 -S -m simulator.replay_world
+          ```
+
+          The replay computes **ten readings** for a raised clock, light near Sagittarius A* and five binary systems. Try comparing the three mass choices for the same J0651 eclipse clock. The central masses miss, masses selected using the timing data pass, and a broader example loses its earlier agreement.
+
+          The [signed comparison archive](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.23-preview.1/synthesis/consolidation/world/scores.json) covers a larger selection in both preparations. It records 49 direct whole-case successes and 19 component decisions. Replacements for 13 earlier failures reuse those direct cases. The J0651 agreement remains conditional. The [checkout audit](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.23-preview.1/synthesis/consolidation/world/check_scores.py) checks this evidence against the historical register. The wider comparison uses archived instrument and trajectory calculations.
+
+          This evidence and tooling preview leaves all 261 historical verdicts in each preparation intact. The common physical origin of the assumed laws remains open. [Hidden Phase](https://github.com/s0m3body-github/relative-infinity-project/releases/tag/v2026.12.22) remains the stable edition.
+
+          **Martin Hajduch** founded the Relative Infinity Project and originated its physical proposal. The project provides the software. OpenAI Codex assisted with the derivations, code, calculations, checks and writing. [Contributions and review](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.23-preview.1/repo/publication/evidence/contributions.md)
+
+          ZIP SHA-256 `49bae1f1ab207d6772abcf21be2ba62cf8a453be1199744d314b5c204ff331d1`
+          NOTES
+      - name: Publish the prerelease with the verified download
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          title="Hajduch’s universe — One energy account (research preview)"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$TAG" --jq .object.sha)" = "$REVISION"
+          if ! gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json tagName > /dev/null; then
+            gh release create "$TAG" "$ASSET" --repo "$GITHUB_REPOSITORY" --verify-tag \
+              --prerelease --latest=false --title "$title" --notes-file notes.md
+          fi
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG" |
+            jq -e --arg name "$ASSET" --arg digest "sha256:$SHA256" '
+              .prerelease and (.draft | not) and (.assets | length == 1) and
+              (.assets[0] | .name == $name and .state == "uploaded" and .digest == $digest)'
