@@ -8,6 +8,14 @@ Our first goal is to reproduce the measurements explained by general and special
 
 [**Five questions for the project**](repo/publication/evidence/questions.md) · [Audit of the 261 comparisons](repo/publication/evidence/README.md) · [Who did the work and how AI was used](repo/publication/evidence/contributions.md)
 
+## One energy account · Research preview
+
+Can we remove a star’s internal delay model and still predict its orbital clock? For a steady circular signal the delay distribution drops out. For four eccentric binaries the predicted numbers can move while the timing decisions stay the same under the stated bounds.
+
+[**Run ten readings**](synthesis/consolidation/world/README.md) · [Download the standalone Python replay](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.23-preview.1/Hajduch-world-replay-preview.zip) · [Inspect the assumptions](synthesis/consolidation/world/MODEL.md)
+
+The preview revisits the selected relativity comparisons and preserves the 261-case register. It includes a timing-selected agreement for J0651, the central mass miss and an earlier success lost under the simpler rule. [Hidden Phase](https://github.com/s0m3body-github/relative-infinity-project/releases/tag/v2026.12.22) remains the latest stable edition.
+
 ## Hidden Phase
 
 [![Orange and blue pulses on a dark optical rail](foundations/hidden_phase/cover.png)](foundations/hidden_phase/README.md)

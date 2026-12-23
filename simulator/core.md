@@ -2,6 +2,10 @@
 
 The core advances a finite state from given conditions. An experiment adds a preparation, physical controls, a detector reading and a criterion for comparison. The same scoring code compares Hajduch and the standard reference with the measurement. [Live example code](examples.py) · [Shared comparison code](comparison.py)
 
+## Replay a clock, a light ray and binary orbits
+
+The [One energy account preview](../synthesis/consolidation/world/README.md) separates the [physical equations](world.py) from the [supplied inputs](world_inputs.json) and the [readout](replay_world.py). Run `python3 -S -m simulator.replay_world` from the repository root for ten signed readings. The wider comparison includes archived reductions. The historical register retains its original scores.
+
 ## Run the examples
 
 Use Python 3.12 from the repository root. The examples use the standard library.

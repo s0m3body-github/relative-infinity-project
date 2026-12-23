@@ -2,6 +2,10 @@
 
 [The question behind the project](../../README.md) · [Five proposed dimensions](basics.md) · [How measurements are scored](how-we-test.md) · [Version history](../../CHANGELOG.md)
 
+## Which details of a star can a clock resolve?
+
+The [One energy account preview](../../synthesis/consolidation/world/README.md) tests when the storage fraction and the distribution of stellar return times drop out of a timing decision. A steady circular signal hides details that a pulse could reveal. The [replay](../../simulator/replay_world.py) separates mass choices from observations and preserves an earlier J0651 success lost under the simpler rule.
+
 ## How much of the past must a predictor remember?
 
 In [Hidden Phase](../../foundations/hidden_phase/README.md), the first brightness measurement cannot reveal the phase of three separated pulses. Later, a small change in speed can put one pulse inside a detector and another far outside it. The [illustrated paper](../../foundations/hidden_phase/Hidden-Phase.pdf) explains how the cost of predicting the readings depends on where the observer can look. The [certificate and verifier](../../foundations/hidden_phase/README.md#reproduction) let readers check the arithmetic.

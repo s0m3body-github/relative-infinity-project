@@ -1,5 +1,9 @@
 # Release notes
 
+## v2026.12.23-preview.1 · One energy account
+
+The [evidence and tooling preview](synthesis/consolidation/world/README.md) shares an energy calculation across clock, ray and orbital readings. It adds a standard-library replay, eight tests, signed comparisons and a check against both preparations of the historical register. The archive distinguishes the ten recalculated readings from the broader recorded results. The 261 original verdicts per preparation are unchanged.
+
 ## After v2026.12.22 · Four unexpected aperture crossings
 
 The [first field returns](foundations/hidden_phase/review/returns.md) compare 45 compact preparations over five deadlines and 21 new preparations at twelve receiver positions. The archives include all four missed opposite-side decisions, the additional same-side discrepancy and the failed reflection checks. [Replay the stored data](foundations/hidden_phase/review/returns.py) · [Inspect the boundary experiment](foundations/hidden_phase/review/data/padding.json)
