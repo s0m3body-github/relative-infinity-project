@@ -1,5 +1,7 @@
 # Study and publication catalogue
 
+**24 December 2026 · [How Extended Clocks Measure Spacetime](../../cosmology/emergent/extended-clocks/README.md)** · [Paper](../../cosmology/emergent/extended-clocks/How-Extended-Clocks-Measure-Spacetime.pdf) · [Evidence and reproduction](../../cosmology/emergent/extended-clocks/record.md) · [Downloads](https://github.com/s0m3body-github/relative-infinity-project/releases/tag/v2026.12.24)
+
 [19 December GitHub release](../continuity/github-20261219.md) · [Rubidium, forward change and a negative weak reading](../../quantum/energy_exchange/excitation_time/README.md) · [Caesium trajectory constraint and detector study](../../gravity/material_universality/exchange_clock/capacity/progression/transport/README.md)
 
 [Five hydrogen spin measurements, the Williams 100° counterexample and the independent solver checks](../../quantum/electron_current/collision_light/response/distorted_return/README.md)

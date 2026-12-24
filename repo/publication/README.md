@@ -2,6 +2,10 @@
 
 [The question behind the project](../../README.md) · [Five proposed dimensions](basics.md) · [How measurements are scored](how-we-test.md) · [Version history](../../CHANGELOG.md)
 
+## Why should different clocks agree?
+
+The [Extended Clocks article](../../cosmology/emergent/extended-clocks/README.md) follows a discrepancy that survived a sixty-fourfold slowdown. [Build two clocks](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.24/Build-a-Clock.html), [check the prediction ledger](../../cosmology/emergent/extended-clocks/record.md) or [review the proof](../../cosmology/emergent/clock_review.md). The publication concerns one-dimensional mathematical physics. The laboratory and astronomical register is unchanged.
+
 ## Which details of a star can a clock resolve?
 
 The [One energy account preview](../../synthesis/consolidation/world/README.md) tests when the storage fraction and the distribution of stellar return times drop out of a timing decision. A steady circular signal hides details that a pulse could reveal. The [replay](../../simulator/replay_world.py) separates mass choices from observations and preserves an earlier J0651 success lost under the simpler rule.

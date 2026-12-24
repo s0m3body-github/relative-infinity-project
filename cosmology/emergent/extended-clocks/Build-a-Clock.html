@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Build your own clock · Relative Infinity</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142a40;background:#eff3f6;font:16px/1.48 system-ui,sans-serif}
+main{width:min(1120px,94%);margin:28px auto}a{color:#075ca0}
+header{background:#071526;color:white;padding:25px 32px;border-radius:20px}
+h1{font-size:clamp(31px,5vw,52px);line-height:1.04;letter-spacing:-.04em;margin:14px 0}
+h2{font-size:19px;margin:0 0 10px}p{margin:9px 0}header p{max-width:780px;color:#dce7f1}
+header div{font-weight:700;font-size:12px;letter-spacing:.18em;color:#ffaf58}
+section,details{background:white;border:1px solid #d6e0e8;border-radius:16px;padding:21px}
+.grid{display:grid;grid-template-columns:310px minmax(0,1fr);gap:14px;margin:14px 0}
+label{display:flex;justify-content:space-between;font-weight:650;font-size:15px;align-items:center}
+output,b,td{font-variant-numeric:tabular-nums}output{font-weight:500}
+input{width:100%;margin:7px 0 19px;height:20px;accent-color:#345877}
+#a{accent-color:#b44905}#b{accent-color:#0062bd}
+.a{color:#a34206}.b{color:#005aab}
+button{color:#062d58;background:#e1edf9;border:1px solid transparent;cursor:pointer;border-radius:9px;width:100%;margin-top:7px;padding:11px 6px;font:inherit;font-weight:680}
+button:hover{border-color:#005aab}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #bc510e;outline-offset:3px}
+#find{color:white;background:#075d9d}#find:hover{background:#003e75}#motion[aria-pressed=true]{background:#10263d;color:white}
+.note,small,footer,figcaption{color:#465c71;font-size:14px}
+svg{display:block;width:100%;height:auto}figure{margin:0}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.metric{padding:15px 16px;border-radius:12px;background:#eff5fa;font-size:14px}
+.metric b{display:block;font-size:clamp(21px,2.4vw,27px);line-height:1.45;overflow-wrap:anywhere}
+#aside{background:#fff1df;border-left:4px solid #dd670d;color:#6b3705;padding:12px 16px;font-size:15px;margin-top:12px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:right;border-bottom:1px solid #dde4e8;padding:5px 0}th:first-child{text-align:left}
+summary{font-weight:670;cursor:pointer}footer{margin:20px auto}
+@media(max-width:750px){main{margin:12px auto}.grid{grid-template-columns:1fr}section,header,details{padding:16px}.controls{display:grid;grid-template-columns:1fr 1fr;gap:9px}.controls output{display:block}label{display:block}input{margin:7px 0 1px}.note{font-size:13px}.metric{padding:11px}.actions{display:grid;grid-template-columns:1fr 1fr;gap:7px}.actions button{font-size:14px}#motion{grid-column:span 2;margin-top:0}table{font-size:13px}figure svg{min-height:145px}.metric b{font-size:18px}}
+@media(max-width:390px){.metrics{grid-template-columns:1fr}table{font-size:12px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div>RELATIVE INFINITY &nbsp; / &nbsp; THE CLOCK EXPERIMENT</div>
+<h1>Build your own clock</h1>
+<p>Choose two waves. Match their first response to a changing field. Then compare what the same pair does in a force gradient.</p>
+</header>
+<noscript>This offline exhibit needs JavaScript. The numerical tables are also in the paper.</noscript>
+<div class="grid">
+<section>
+<h2>Set the experiment</h2>
+<div class="controls">
+<div><label for="a" class="a">Angle A <output id="oa" for="a"></output></label>
+<input id="a" type="range" min="0.4" max="1.38" value="0.6" step=".001"></div>
+<div><label for="b" class="b">Angle B <output id="ob" for="b"></output></label>
+<input id="b" type="range" min=".25" max="1.55" value=".85" step="any"></div>
+<div><label for="L">Length L <output id="oL" for="L"></output></label>
+<input id="L" type="range" min="16" max="256" value="64" step="1"></div>
+<div><label for="nu">Frequency ν <output id="onu" for="nu"></output></label>
+<input id="nu" type="range" min="0" max=".06" value=".01" step=".0005"></div>
+</div>
+<div class="actions">
+<button type="button" id="ordinary">Choose ordinary clocks</button>
+<button type="button" id="find">Find a matching clock</button>
+<button type="button" id="motion" aria-pressed="false">Compare their motion</button>
+</div>
+<p class="note">Angles are in radians. Change A and match again to find its partner. The blue slider uses the full computed angle even when the displayed value is rounded.</p>
+<p class="note">Two separate weak probes use the same length L. One varies the tick rate. The other applies a force. All units belong to the model.</p>
+</section>
+<section>
+<h2 id="view">Where the waves live</h2>
+<figure>
+<svg viewBox="0 0 700 216" role="img" aria-labelledby="pTitle pDesc">
+<title id="pTitle">Two stationary solitary waves</title>
+<desc id="pDesc">Solid amber is the first clock. Dashed blue is the second. Both have their centre at zero.</desc>
+<g id="axes" fill="#435b71" font-size="16"></g>
+<path id="pa" fill="none" stroke="#ba4b06" stroke-width="4"/>
+<path id="pb" fill="none" stroke="#0062bd" stroke-width="4" stroke-dasharray="9 5"/>
+</svg>
+<figcaption id="caption"></figcaption>
+</figure>
+<div class="metrics" aria-live="polite">
+<div class="metric" id="tick">Clock difference ΔK<b id="dk"></b><span id="rate"></span></div>
+<div class="metric" id="move">Leading force difference<b id="dr"></b><span id="full"></span></div>
+</div>
+<table>
+<thead><tr><th>Quantity</th><th class="a">A · solid</th><th class="b">B · dashed</th></tr></thead>
+<tbody id="data"></tbody>
+</table>
+<div id="aside" role="status"></div>
+</section>
+</div>
+<details>
+<summary>What is calculated here?</summary>
+<p>This page evaluates analytical functions for bare, centred waves in one dimension. It uses no stored simulation output. The stationary charge density is 4 sin² a / [cosh(2x sin a) + cos a]. Each wave has energy E = 4 sin a and angular frequency ω = cos a. The phase at the centre supplies the clock.</p>
+<p>For a weak standing perturbation of log mass proportional to cos(νt) cos(x/L), the leading rate difference per unit amplitude at the crest is ΔK (ν² − 1/L²), second clock minus first. Here B = (π²/3 − a²)/(8 sin² a) and K = −B − a/(2 sin 2a). A match cancels this term. The fourth and higher orders are omitted. High frequencies, small angles near a spectral threshold and strong drives require an actual dynamical calculation.</p>
+<p>For the force comparison, weight the scalar source j = 2 Re(u* v) by the even part of an exponential gradient, cosh(x/L). Divide its integral by the isolated inertia E. Write z = 1/(2L sin a). The exact normalized overlap for z &lt; 1 is R = πz cos(az) / sin(πz). Its leading pair difference is ΔB/L². The full value includes all spatial orders in this linear force measurement. This is a prediction for the translation mode. It is not a recorded trajectory.</p>
+<p>Numerical matching brackets the maximum of K and bisects the other side. Rounding and the final digit of the match are limited by browser precision. For the article’s second matched angle, selecting “Find a matching clock” recomputes the root instead of using the rounded simulation input.</p>
+</details>
+<footer>Martin Hajduch · Relative Infinity Project · Built with OpenAI Codex · <a href="https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.24/cosmology/emergent/extended-clocks/README.md">Read the article and check the evidence</a></footer>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const {PI,sin,cos,cosh,abs}=Math;
+const B=a=>(PI*PI/3-a*a)/(8*sin(a)**2);
+const K=a=>-B(a)-a/(2*sin(2*a));
+const R=(a,l)=>{const z=1/(2*l*sin(a));return PI*z*cos(a*z)/sin(PI*z)};
+const compact=v=>v===0?"0":v.toExponential(4).replace("e-","e−").replace(/^-/,"−");
+function partner(a){
+  let lo=.25,hi=1.55;
+  for(let i=0;i<80;i++){
+    const p=(2*lo+hi)/3,q=(lo+2*hi)/3;
+    if(K(p)<K(q)) lo=p; else hi=q;
+  }
+  const peak=(lo+hi)/2, rising=a>peak;
+  lo=rising ? .25 : peak; hi=rising?peak:1.55;
+  if((K(lo)-K(a))*(K(hi)-K(a))>0)return null;
+  for(let i=0;i<65;i++){
+    const m=(lo+hi)/2;
+    if((K(m)<K(a))===rising)lo=m;else hi=m;
+  }
+  return (lo+hi)/2;
+}
+let force=false;
+function plot(a,b){
+  const f=(t,x)=>{
+    const s=sin(t),c=cos(t),z=cosh(2*s*x);
+    return force?s*(1+c*z)/(z+c)**2:4*s*s/(z+c);
+  };
+  const top=Math.max(f(a,0),f(b,0))*1.12;
+  const X=x=>365+38*x,Y=y=>177-164*y/top;
+  let axes="";
+  for(let i=0;i<=2;i++){
+    const y=top*i/2;
+    axes+='<path d="M58 '+Y(y)+' H675" stroke="#d4dee8"/><text x="50" text-anchor="end" y="'+(Y(y)+5)+'">'+y.toFixed(2)+'</text>';
+  }
+  for(const x of [-8,-4,0,4,8])axes+='<text x="'+X(x)+'" y="201" text-anchor="middle">'+x+'</text>';
+  $("axes").innerHTML=axes+'<text x="687" y="179">x</text>';
+  for(const [id,t] of [["pa",a],["pb",b]]){
+    const points=[];
+    for(let i=0;i<=480;i++){const x=i/30-8;points.push(X(x).toFixed(2)+","+Y(f(t,x)).toFixed(2))}
+    $(id).setAttribute("d","M"+points.join(" L"));
+  }
+  $("view").textContent=force?"What the force samples":"Where the waves live";
+  $("pTitle").textContent=$("view").textContent;
+  $("caption").textContent=force?"Scalar source per unit energy j/E. A broader source gives more weight to a gradient away from the centre.":"Exact charge density |u|² + |v|² across position x. The waves are shown together for comparison.";
+  $("motion").textContent=force?"Show wave profiles":"Compare their motion";
+  $("motion").setAttribute("aria-pressed",String(force));
+  $("move").style.background=force?"#ffecd9":"#eff5fa";
+}
+function render(){
+  const [a,b,l,v]=["a","b","L","nu"].map(id=>Number($(id).value));
+  const diff=K(b)-K(a),matched=abs(diff)<1e-12,leading=(B(b)-B(a))/(l*l);
+  $("oa").value=a.toFixed(3);
+  $("ob").value=b.toFixed(11);
+  $("oL").value=l.toFixed(0);
+  $("onu").value=v.toFixed(4);
+  plot(a,b);
+  $("dk").textContent=matched?"≈ 0":diff.toFixed(7);
+  $("rate").textContent="Leading rate / amplitude   "+(matched?"≈ 0":compact(diff*(v*v-1/(l*l))));
+  $("dr").textContent=compact(leading);
+  $("full").textContent="Full ΔR   "+compact(R(b,l)-R(a,l));
+  $("data").innerHTML=[["Frequency ω",cos],["Tick response K",K],["Force coefficient B",B],["Full force ratio R",t=>R(t,l)]].map(([label,g])=>"<tr><th>"+label+"</th><td>"+g(a).toFixed(7)+"</td><td>"+g(b).toFixed(7)+"</td></tr>").join("");
+  const message=abs(a-b)<1e-10?"These two clocks are identical. Find a matching clock to change the second one.":matched?"The leading clock difference cancels to numerical precision. The two force coefficients still differ. Higher clock terms can survive.":abs(v-1/l)<1e-12?"The drive is on the null line. The selected background cancels the leading difference even for an unmatched pair.":"These clocks respond differently. Find a match and watch the leading rate term disappear.";
+  $("aside").textContent=force?"The sign is B minus A. Compare the leading estimate with the full overlap, then change L. At large L both force ratios approach one. "+(matched?"The tick responses remain matched.":""):message;
+}
+for(const id of ["a","b","L","nu"])$(id).addEventListener("input",render);
+$("ordinary").onclick=()=>{ $("a").value=.6;$("b").value=.85;$("L").value=64;$("nu").value=.01;force=false;render() };
+$("find").onclick=()=>{const p=partner(+$("a").value);if(p===null){$("aside").textContent="The partner is outside this slider’s limits. Move A closer to 1.";return} $("b").value=p;force=false;render()};
+$("motion").onclick=()=>{force=!force;render()};
+render();
+</script>
+</body>
+</html>

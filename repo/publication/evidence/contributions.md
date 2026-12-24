@@ -1,5 +1,13 @@
 # Contributions and checks
 
+## How Extended Clocks Measure Spacetime
+
+Martin Hajduch brought the physical questions, creative direction, analytical proposals and challenges to successive interpretations. He chose the focus of the article and the cover. OpenAI Codex, called Astra in the research conversation, worked through derivations, developed solvers, tested forecasts, found counterexamples, checked the literature and prepared the publication with him. The ideas developed through that exchange. The project makes no attempt to assign a percentage to each contributor.
+
+The cover is AI-generated artwork. The six [scientific illustrations](../../../cosmology/emergent/extended-clocks/figures.py) use equations and archived data. The [prediction record](../../../cosmology/emergent/extended-clocks/record.md) includes failed AI-assisted conjectures and the original numerical controls. Independent specialist review remains open.
+
+## Across the project
+
 **Martin Hajduch** founded the Relative Infinity Project, originated the physical proposal and directs the research questions. Those include separating physical evolution from observation, interpreting clocks as comparisons of local change and treating limited local capacity as a hypothesis. The [Relative Infinity Project](../../../CITATION.cff) also receives collective credit for this software edition. Citation of the software does not confer authorship of the underlying measurements or algorithms.
 
 **AI assistance was extensive.** OpenAI Codex assisted with literature searches, mathematics, alternative hypotheses, experiment design, implementation, automated runs, analysis, technical editing and preparation of this edition. The project also uses AI-generated illustrations. The numerical figure for the [clock study](../../../gravity/orbits/clock_case/README.md) represents stated formulas and published intervals. Narrative illustrations are explanatory. No reliable percentage of the intellectual work can be assigned from the record.

@@ -1,5 +1,9 @@
 # Emergent Cosmology
 
+**[How Extended Clocks Measure Spacetime](extended-clocks/README.md)** · [Illustrated PDF](extended-clocks/How-Extended-Clocks-Measure-Spacetime.pdf) · [Build a clock](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.24/Build-a-Clock.html) · [Forecasts and reproduction](extended-clocks/record.md)
+
+The first article studies a prescribed field and the structure of the instrument. The later studies below investigate reciprocal dynamics and binding.
+
 24 December 2026 · [Equations and observer protocol](protocol.md) · [Finite-state result](finite.md) · [Long histories and separated profiles](history.md) · [Scheduled runs](runs.md)
 
 **Can the same local exchanges bind matter and change what that matter measures as distance?** In a first one-dimensional test, recurring patterns become narrower, a signal arrives redshifted, and a round trip takes progressively more material ticks. The early distance increase accelerates. The effect depends on the initial background, its acceleration reverses, and two clocks drift relative to one another. We have no prediction yet of a sustained cosmological expansion rate.

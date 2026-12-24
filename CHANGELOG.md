@@ -1,5 +1,11 @@
 # Release notes
 
+## v2026.12.24 · How Extended Clocks Measure Spacetime
+
+An [illustrated article](cosmology/emergent/extended-clocks/README.md) follows two calibrated wave clocks from a failed slowdown forecast to a relation between the energy derivative of a spatial moment and the leading clock response. The [mathematical manuscript](cosmology/emergent/extended_clocks.md) gives the assumptions, the matched-pair theorem and the limits of the linear-response construction.
+
+[Release downloads](https://github.com/s0m3body-github/relative-infinity-project/releases/tag/v2026.12.24) include the 13-page paper, an offline interactive exhibit, six scientific figures, the selected cover, a Python verifier and eight original numerical reports. The [research record](cosmology/emergent/extended-clocks/record.md) separates earlier observations, predictions, failures and contributions. The 261 historical comparisons in each preparation retain their original verdicts.
+
 ## v2026.12.23-preview.1 · One energy account
 
 The [evidence and tooling preview](synthesis/consolidation/world/README.md) shares an energy calculation across clock, ray and orbital readings. It adds a standard-library replay, eight tests, signed comparisons and a check against both preparations of the historical register. The archive distinguishes the ten recalculated readings from the broader recorded results. The 261 original verdicts per preparation are unchanged.

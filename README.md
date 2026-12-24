@@ -8,13 +8,27 @@ Our first goal is to reproduce the measurements explained by general and special
 
 [**Five questions for the project**](repo/publication/evidence/questions.md) · [Audit of the 261 comparisons](repo/publication/evidence/README.md) · [Who did the work and how AI was used](repo/publication/evidence/contributions.md)
 
+## How Extended Clocks Measure Spacetime
+
+*Why different clocks can agree about time and disagree about motion.*
+
+[![Shared Geometry. Two clocks, amber and blue, share a curved sheet of light.](cosmology/emergent/extended-clocks/cover.png)](cosmology/emergent/extended-clocks/README.md)
+
+Why should two different objects agree about the passage of time? We built clocks out of waves, calibrated them together and changed their surroundings. When they drifted apart, we slowed the change down sixty-four times. The disagreement survived.
+
+The shape of each wave let us predict how its ticking would respond. We chose two clocks whose leading disagreement vanished. **The difference in their predicted response to a weak force grew by about 61%.** One spatial moment explains both readings in this one-dimensional model.
+
+[**Read the illustrated article**](cosmology/emergent/extended-clocks/README.md) · [13-page PDF](cosmology/emergent/extended-clocks/How-Extended-Clocks-Measure-Spacetime.pdf) · [Build your own clock offline](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.24/Build-a-Clock.html) · [Forecasts, misses and code](cosmology/emergent/extended-clocks/record.md) · [Release and downloads](https://github.com/s0m3body-github/relative-infinity-project/releases/tag/v2026.12.24)
+
+Martin Hajduch and OpenAI Codex developed the investigation in dialogue. [How we worked together](cosmology/emergent/extended-clocks/README.md#how-we-worked-with-ai) · [Independent mathematical review](cosmology/emergent/clock_review.md)
+
 ## One energy account · Research preview
 
 Can we remove a star’s internal delay model and still predict its orbital clock? For a steady circular signal the delay distribution drops out. For four eccentric binaries the predicted numbers can move while the timing decisions stay the same under the stated bounds.
 
 [**Run ten readings**](synthesis/consolidation/world/README.md) · [Download the standalone Python replay](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.23-preview.1/Hajduch-world-replay-preview.zip) · [Inspect the assumptions](synthesis/consolidation/world/MODEL.md)
 
-The preview revisits the selected relativity comparisons and preserves the 261-case register. It includes a timing-selected agreement for J0651, the central mass miss and an earlier success lost under the simpler rule. [Hidden Phase](https://github.com/s0m3body-github/relative-infinity-project/releases/tag/v2026.12.22) remains the latest stable edition.
+The preview revisits the selected relativity comparisons and preserves the 261-case register. It includes a timing-selected agreement for J0651, the central mass miss and an earlier success lost under the simpler rule.
 
 ## Hidden Phase
 
