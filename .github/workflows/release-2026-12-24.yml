@@ -86,3 +86,23 @@ jobs:
             digest="sha256:$(sha256sum "$name" | cut -d' ' -f1)"
             jq -e --arg name "$name" --arg digest "$digest" '.assets[] | select(.name == $name and .state == "uploaded" and .digest == $digest) | .name' published.json
           done
+
+  link-illustrated-edition:
+    if: github.repository == 's0m3body-github/relative-infinity-project' && github.event.before == '6ca01563d0e80276de84a4d5333f4618286d5539'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    steps:
+      - name: Point the release to GitHub's rendered equations without changing the source tag or downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          endpoint="repos/$GITHUB_REPOSITORY/releases/496694854"
+          gh api "$endpoint" > release.json
+          from='/blob/v2026.12.24/cosmology/emergent/extended-clocks/README.md'
+          to='/blob/6ca01563d0e80276de84a4d5333f4618286d5539/cosmology/emergent/extended-clocks/README.md'
+          jq -e --arg from "$from" '.tag_name=="v2026.12.24" and (.body | split($from) | length==4)' release.json
+          jq --arg from "$from" --arg to "$to" '{body:(.body | split($from) | join($to))}' release.json > links.json
+          gh api --method PATCH "$endpoint" --input links.json --jq .html_url
