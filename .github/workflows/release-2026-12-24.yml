@@ -1,0 +1,88 @@
+name: Publish Extended Clocks
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-2026-12-24.yml']
+
+permissions: {}
+
+jobs:
+  publish:
+    if: github.repository == 's0m3body-github/relative-infinity-project' && github.event.before == 'a14245214ea902ef0c1e330ac873db9f09930732'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    env:
+      TAG: v2026.12.24
+      REVISION: a14245214ea902ef0c1e330ac873db9f09930732
+      ARTICLE: d6de934c99c84782ff65b2ac2ce0f7d43f5062db
+    steps:
+      - name: Fetch the exact tested source and verify the tag
+        run: |
+          set -euo pipefail
+          git init -q source
+          git -C source fetch --quiet --depth=1 --no-tags "https://github.com/$GITHUB_REPOSITORY.git" "refs/tags/$TAG:refs/tags/$TAG"
+          test "$(git -C source rev-parse "refs/tags/$TAG")" = "$REVISION"
+      - name: Package the paper, offline exhibit, original reports and artwork
+        run: |
+          set -euo pipefail
+          test "$(git -C source rev-parse "$REVISION:cosmology/emergent/extended-clocks")" = "$ARTICLE"
+          git -C source archive --format=tar --prefix=Extended-Clocks/ "$ARTICLE" | tar -xf -
+          git -C source show "$REVISION:LICENSE" > Extended-Clocks/LICENSE
+          mkdir Extended-Clocks/reports
+          for name in clock_directions_results clock_path_order_results moment_response_results moment_tangent_results scale_complete scale_complete_check slow_history_results spatial_history_results; do
+            git -C source show "$REVISION:cosmology/emergent/$name.json" > "Extended-Clocks/reports/$name.json"
+          done
+          test "$(git -C source rev-parse "$REVISION:cosmology/emergent/extended-clocks/readings.json")" = "$(git hash-object Extended-Clocks/readings.json)"
+          (cd Extended-Clocks && jq -r '.sha256 | to_entries[] | "\(.value)  reports/\(.key)"' readings.json | sha256sum --check -)
+          cp Extended-Clocks/How-Extended-Clocks-Measure-Spacetime.pdf Extended-Clocks/Build-a-Clock.html .
+          zip -q -r Extended-Clocks.zip Extended-Clocks
+          zip -q -j Extended-Clocks-Graphics.zip Extended-Clocks/cover.png Extended-Clocks/*.svg Extended-Clocks/LICENSE
+          unzip -tq Extended-Clocks.zip
+          unzip -tq Extended-Clocks-Graphics.zip
+      - name: Prepare the illustrated release
+        run: |
+          cat > notes.md <<'END_NOTES'
+          [![Shared Geometry · Two clocks on a curved sheet of light](https://raw.githubusercontent.com/s0m3body-github/relative-infinity-project/v2026.12.24/cosmology/emergent/extended-clocks/cover.png)](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.24/cosmology/emergent/extended-clocks/README.md)
+
+          *Why different clocks can agree about time and disagree about motion.*
+
+          **Why should different physical objects agree about the passage of time?**
+
+          We made two clocks out of waves, calibrated them together and changed their surroundings. When they drifted apart, we slowed the change down sixty-four times. The disagreement survived. Its largest excursion even changed sign.
+
+          That failure made us look across the width of a clock. From the shape of a stationary wave we could predict the first change in its ticking. We chose two very different clocks whose leading disagreement vanished. **The difference in their predicted response to a weak force grew by about 61%.**
+
+          Both effects involve one spatial moment of the wave. The article follows the discovery from the first missed prediction to the calculation that explains both readings.
+
+          [**Read the illustrated article**](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.24/cosmology/emergent/extended-clocks/README.md) · [13-page paper](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.24/How-Extended-Clocks-Measure-Spacetime.pdf) · [Prediction ledger and prior work](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.24/cosmology/emergent/extended-clocks/record.md)
+
+          ### Try the experiment
+
+          [Save Build a Clock](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.24/Build-a-Clock.html) and open it in a browser. Choose ordinary clocks, find a matching clock and compare their motion. The exhibit uses the analytical formulas and works offline.
+
+          [Download the reader’s kit](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.24/Extended-Clocks.zip) for the paper, interactive exhibit, six scientific figures, eight original numerical reports and a standard-library Python verifier. [Cover and figures](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.24/Extended-Clocks-Graphics.zip) are also available separately.
+
+          ### About this work
+
+          Martin Hajduch founded Relative Infinity and directed this investigation. He and OpenAI Codex developed the questions, calculations and tests through an extended dialogue. [How we worked together](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.24/cosmology/emergent/extended-clocks/README.md#how-we-worked-with-ai)
+
+          This is a mathematical study of classical waves in a one-dimensional model. The project’s 261 historical comparisons in each preparation are unchanged. Independent review is welcome. [Check the proof](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.24/cosmology/emergent/clock_review.md) · [Report a finding](https://github.com/s0m3body-github/relative-infinity-project/issues/new?template=extended-clocks.md)
+          END_NOTES
+      - name: Publish the verified edition with four downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$TAG" --jq .object.sha)" = "$REVISION"
+          files=(How-Extended-Clocks-Measure-Spacetime.pdf Build-a-Clock.html Extended-Clocks.zip Extended-Clocks-Graphics.zip)
+          gh release create "$TAG" "${files[@]}" --repo "$GITHUB_REPOSITORY" --verify-tag --latest \
+            --title "How Extended Clocks Measure Spacetime" --notes-file notes.md
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG" > published.json
+          jq -e '(.prerelease | not) and (.draft | not) and (.assets | length == 4)' published.json
+          for name in "${files[@]}"; do
+            digest="sha256:$(sha256sum "$name" | cut -d' ' -f1)"
+            jq -e --arg name "$name" --arg digest "$digest" '.assets[] | select(.name == $name and .state == "uploaded" and .digest == $digest) | .name' published.json
+          done
