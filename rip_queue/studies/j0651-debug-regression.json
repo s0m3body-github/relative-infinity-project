@@ -1,0 +1,43 @@
+{
+  "title": "J0651 · guard against regressions in the full simulator",
+  "stages": [
+    {
+      "name": "tests",
+      "recipe": "simulator-tests",
+      "grid": {}
+    },
+    {
+      "name": "measurements",
+      "recipe": "measurement-replay",
+      "grid": {
+        "case": [
+          "all"
+        ],
+        "preparation": [
+          "ideal",
+          "stage-survival"
+        ]
+      }
+    },
+    {
+      "name": "parity",
+      "recipe": "parity-register",
+      "grid": {
+        "preparation": [
+          "ideal",
+          "stage-survival"
+        ]
+      }
+    },
+    {
+      "name": "score",
+      "recipe": "j0651-debug-regression-score",
+      "grid": {},
+      "after": [
+        "tests",
+        "measurements",
+        "parity"
+      ]
+    }
+  ]
+}

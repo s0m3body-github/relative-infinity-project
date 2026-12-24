@@ -139,3 +139,19 @@ def score(p):
                            published_mrad=p.qm.tolist(), exchange_mrad=selected.tolist(),
                            published_z=((p.phase-p.qm)/p.sem).tolist(),
                            exchange_z=((p.phase-selected)/p.sem).tolist()))
+
+
+def main():
+    import unittest
+    from rip_queue.science import evidence, verdict
+    from . import test_study
+    suite = unittest.defaultTestLoader.loadTestsFromModule(test_study)
+    if not unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful():
+        raise RuntimeError("excitation study checks failed")
+    results = {label: score(p) for label, p in panels().items()}
+    evidence("excitation", results)
+    verdict("diagnostic")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,25 @@
+{
+  "title": "Check transverse modes and signed transport",
+  "description": "Use the same diagonal drive, transverse confinement, preparation and signed current for each comparison.",
+  "memory_class": "light",
+  "parameters": {
+    "kind": {
+      "type": "choice",
+      "choices": [
+        "light",
+        "deep",
+        "spectral"
+      ],
+      "default": "light"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check transverse modes and signed transport",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.transverse.pilot",
+      "args": [
+        "{kind}"
+      ]
+    }
+  ]
+}

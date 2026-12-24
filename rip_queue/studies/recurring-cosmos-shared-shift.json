@@ -1,0 +1,35 @@
+{
+  "title": "Calibrated response from the spatial moments of two clocks sharing a field",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "recurring-cosmos-shared-shift-run",
+      "grid": {
+        "part": [
+          "AB_1",
+          "AB_2",
+          "AB_4",
+          "AB_8",
+          "AB_16",
+          "AB_32",
+          "AB_64",
+          "AC_1",
+          "AC_2",
+          "AC_4",
+          "AC_8",
+          "AC_16",
+          "AC_32",
+          "AC_64"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "recurring-cosmos-shared-shift-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

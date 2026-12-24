@@ -1,0 +1,64 @@
+{
+  "title": "Recover possible launch times from six height labels and test the withheld phases",
+  "description": "Recover possible launch times from six height labels and test the withheld phases",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "labels",
+        "release_0",
+        "release_300",
+        "release_500",
+        "release_1000",
+        "release_1500",
+        "release_2000",
+        "release_2500",
+        "release_3000",
+        "release_3500",
+        "release_4000",
+        "ramp_0",
+        "ramp_300",
+        "ramp_500",
+        "ramp_1000",
+        "ramp_1500",
+        "ramp_2000",
+        "ramp_2500",
+        "ramp_3000",
+        "ramp_3500",
+        "ramp_4000",
+        "blue_0",
+        "blue_300",
+        "blue_500",
+        "blue_1000",
+        "blue_1500",
+        "blue_2000",
+        "blue_2500",
+        "blue_3000",
+        "blue_3500",
+        "blue_4000",
+        "nominal_0",
+        "nominal_300",
+        "nominal_500",
+        "nominal_1000",
+        "nominal_1500",
+        "nominal_2000",
+        "nominal_2500",
+        "nominal_3000",
+        "nominal_3500",
+        "nominal_4000"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Recover possible launch times from six height labels and test the withheld phases",
+      "module": "synthesis.consolidation.world.reaction.source.laboratory.response.crossing.launch",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

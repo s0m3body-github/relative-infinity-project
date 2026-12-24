@@ -1,0 +1,74 @@
+{
+  "title": "One image for power and closure",
+  "description": "Choose nonnegative angular patterns on April 6. Keep the four April 7 tables, original dipole and circular controls paired.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "harmonic",
+        "exp",
+        "gr",
+        "alternating"
+      ],
+      "default": "harmonic"
+    },
+    "case": {
+      "type": "choice",
+      "choices": [
+        "primary",
+        "correlated",
+        "flagged",
+        "frame-0",
+        "frame-1",
+        "frame-2",
+        "frame-3",
+        "frame-4",
+        "frame-5",
+        "frame-6",
+        "frame-7"
+      ],
+      "default": "primary"
+    },
+    "n": {
+      "type": "choice",
+      "choices": [
+        112,
+        224
+      ],
+      "default": 112
+    },
+    "offset": {
+      "type": "choice",
+      "choices": [
+        -34,
+        0,
+        34
+      ],
+      "default": -34
+    },
+    "screen": {
+      "type": "choice",
+      "choices": [
+        85,
+        100,
+        115
+      ],
+      "default": 85
+    }
+  },
+  "steps": [
+    {
+      "name": "One image for power and closure",
+      "module": "synthesis.relativity.transfer.modes",
+      "args": [
+        "forecast",
+        "{law}",
+        "{case}",
+        "{n}",
+        "{offset}",
+        "{screen}"
+      ]
+    }
+  ]
+}

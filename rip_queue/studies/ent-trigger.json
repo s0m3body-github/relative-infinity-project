@@ -1,0 +1,45 @@
+{
+  "title": "Hajduch · Full three-qubit drive with common phase reversals and clock refinement",
+  "stages": [
+    {
+      "name": "records",
+      "recipe": "ent-trigger",
+      "grid": {
+        "n": [
+          "8",
+          "16",
+          "24",
+          "32",
+          "48",
+          "64"
+        ],
+        "phase": [
+          "fixed",
+          "0",
+          "4",
+          "1",
+          "5",
+          "2",
+          "6",
+          "3",
+          "7"
+        ],
+        "mhz": [
+          "4",
+          "4.1"
+        ],
+        "dt": [
+          "5",
+          "2.5"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "ent-trigger-score",
+      "after": [
+        "records"
+      ]
+    }
+  ]
+}

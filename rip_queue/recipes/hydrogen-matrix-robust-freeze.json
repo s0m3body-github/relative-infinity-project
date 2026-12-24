@@ -1,0 +1,23 @@
+{
+  "title": "Freeze joint atomic-target coefficients",
+  "description": "Nominate each family using the complete shared-parameter search.",
+  "memory_class": "light",
+  "parameters": {
+    "action": {
+      "type": "choice",
+      "choices": [
+        "freeze"
+      ],
+      "default": "freeze"
+    }
+  },
+  "steps": [
+    {
+      "name": "Freeze joint atomic-target coefficients",
+      "module": "rip_queue.matrix_cross_target",
+      "args": [
+        "{action}"
+      ]
+    }
+  ]
+}

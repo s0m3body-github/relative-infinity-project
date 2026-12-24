@@ -1,0 +1,51 @@
+{
+  "title": "new Thirring speed and finite intensity forecasts before propagation",
+  "description": "new Thirring speed and finite intensity forecasts before propagation",
+  "memory_class": "light",
+  "parameters": {
+    "phase": {
+      "type": "choice",
+      "choices": [
+        "97",
+        "99",
+        "101",
+        "103",
+        "105",
+        "107",
+        "109",
+        "111",
+        "113",
+        "115",
+        "117",
+        "119",
+        "121",
+        "123",
+        "125",
+        "127",
+        "36",
+        "76",
+        "92",
+        "157"
+      ],
+      "default": "97"
+    },
+    "scan": {
+      "type": "choice",
+      "choices": [
+        "16",
+        "32"
+      ],
+      "default": "16"
+    }
+  },
+  "steps": [
+    {
+      "name": "new Thirring speed and finite intensity forecasts before propagation",
+      "module": "synthesis.consolidation.returns.pattern.growth_forecast",
+      "args": [
+        "{phase}",
+        "{scan}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Trace six inputs and four Bell outcomes with equal total directional error",
+  "description": "Trace six inputs and four Bell outcomes with equal total directional error",
+  "memory_class": "light",
+  "parameters": {
+    "source": {
+      "type": "choice",
+      "choices": [
+        "optical",
+        "aligned",
+        "herald00",
+        "herald01",
+        "herald10",
+        "herald11"
+      ],
+      "default": "optical"
+    },
+    "timing": {
+      "type": "choice",
+      "choices": [
+        "average",
+        "budget",
+        "early",
+        "late",
+        "absolute"
+      ],
+      "default": "average"
+    },
+    "bar": {
+      "type": "choice",
+      "choices": [
+        "accepted",
+        "rounded",
+        "measured",
+        "low",
+        "high"
+      ],
+      "default": "accepted"
+    }
+  },
+  "steps": [
+    {
+      "name": "Trace six inputs and four Bell outcomes with equal total directional error",
+      "module": "foundations.local_dynamics.entanglement.transfer.cost.direction",
+      "args": [
+        "{source}",
+        "{timing}",
+        "{bar}"
+      ]
+    }
+  ]
+}

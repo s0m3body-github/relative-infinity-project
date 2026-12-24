@@ -1,0 +1,36 @@
+{
+  "title": "J0651 · can spin work hide the timing difference?",
+  "description": "Check the timing ranges at fixed velocities and different radii",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "archive",
+        "checks",
+        "221240",
+        "221241",
+        "221242",
+        "221243",
+        "221244",
+        "221245",
+        "221246",
+        "221247",
+        "221248",
+        "221249",
+        "221250",
+        "221251"
+      ],
+      "default": "archive"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check the timing ranges at fixed velocities and different radii",
+      "module": "synthesis.relativity.individual.spin.gap",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

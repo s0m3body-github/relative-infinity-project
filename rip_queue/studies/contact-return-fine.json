@@ -1,0 +1,41 @@
+{
+  "title": "Hajduch · Recovery resolution and walls",
+  "stages": [
+    {
+      "name": "transfer",
+      "recipe": "contact-return-fine",
+      "grid": {
+        "drive": [
+          "2.5",
+          "10"
+        ],
+        "level": [
+          "fine",
+          "wide"
+        ],
+        "pause": [
+          "0.1",
+          "0.25",
+          "0.5",
+          "1"
+        ],
+        "arm": [
+          "store",
+          "flip",
+          "bare",
+          "noise0",
+          "noise2",
+          "noise4",
+          "noise6"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "contact-return-fine-score",
+      "after": [
+        "transfer"
+      ]
+    }
+  ]
+}

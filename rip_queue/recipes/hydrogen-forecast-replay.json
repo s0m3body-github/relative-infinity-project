@@ -1,0 +1,30 @@
+{
+  "title": "Replay all twenty-eight absolute 50 eV measurements through the blind forecast detector",
+  "description": "Verify both angular endpoints at every angle against the archived signed detector on the same target.",
+  "memory_class": "light",
+  "parameters": {
+    "atom": {
+      "type": "choice",
+      "choices": [
+        "34",
+        "36"
+      ],
+      "default": "34"
+    }
+  },
+  "steps": [
+    {
+      "name": "Replay all twenty-eight absolute 50 eV measurements through the blind forecast detector",
+      "module": "rip_queue.encounter_forecast",
+      "args": [
+        "replay",
+        "{atom}",
+        "50"
+      ]
+    }
+  ],
+  "datasets": [
+    "hydrogen-validation",
+    "williams-inputs"
+  ]
+}

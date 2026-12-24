@@ -1,0 +1,24 @@
+{
+  "title": "Transfer two measured links to the Delft receiver and compare the correction records",
+  "description": "Transfer two measured links to the Delft receiver and compare the correction records",
+  "memory_class": "light",
+  "parameters": {
+    "protocol": {
+      "type": "choice",
+      "choices": [
+        "delft"
+      ],
+      "default": "delft"
+    }
+  },
+  "steps": [
+    {
+      "name": "Transfer two measured links to the Delft receiver and compare the correction records",
+      "module": "foundations.local_dynamics.entanglement.transfer.batch",
+      "args": [
+        "archive",
+        "{protocol}"
+      ]
+    }
+  ]
+}

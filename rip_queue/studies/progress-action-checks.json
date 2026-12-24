@@ -1,0 +1,47 @@
+{
+  "title": "Hajduch · simulator and parity controls for the material action",
+  "stages": [
+    {
+      "name": "tests",
+      "recipe": "progress-action-tests",
+      "grid": {
+        "group": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15"
+        ]
+      }
+    },
+    {
+      "name": "register",
+      "recipe": "progress-action-register",
+      "grid": {
+        "preparation": [
+          "ideal",
+          "stage-survival"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "progress-action-score",
+      "after": [
+        "tests",
+        "register"
+      ]
+    }
+  ]
+}

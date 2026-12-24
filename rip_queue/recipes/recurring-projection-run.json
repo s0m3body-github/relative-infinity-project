@@ -1,0 +1,43 @@
+{
+  "title": "Project the field on preselected spectral paths and record a linear control",
+  "description": "Project the field on preselected spectral paths and record a linear control",
+  "memory_class": "light",
+  "parameters": {
+    "phase": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "16"
+      ],
+      "default": "0"
+    },
+    "law": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "linear"
+      ],
+      "default": "0"
+    },
+    "resolution": {
+      "type": "choice",
+      "choices": [
+        "16",
+        "32",
+        "64"
+      ],
+      "default": "16"
+    }
+  },
+  "steps": [
+    {
+      "name": "Project the field on preselected spectral paths and record a linear control",
+      "module": "synthesis.consolidation.returns.pattern.projection",
+      "args": [
+        "{phase}",
+        "{law}",
+        "{resolution}"
+      ]
+    }
+  ]
+}

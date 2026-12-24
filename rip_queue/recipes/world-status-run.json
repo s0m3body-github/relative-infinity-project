@@ -1,0 +1,11 @@
+{
+  "title": "Audit the relativity selection and its nominal predictions",
+  "description": "Check both preparations, the omitted free-fall references and the central clock predictions",
+  "memory_class": "light",
+  "parameters": {
+    "part": {"type": "choice", "choices": ["ideal", "stage-survival", "rates", "pulses", "tests"], "default": "tests"}
+  },
+  "steps": [
+    {"name": "Read the matched inputs", "module": "synthesis.consolidation.world.status", "args": ["{part}"]}
+  ]
+}

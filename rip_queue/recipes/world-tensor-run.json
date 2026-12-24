@@ -1,0 +1,47 @@
+{
+  "title": "Check quadrupole recoil from separate retarded density momentum and stress fields",
+  "description": "Check quadrupole recoil from separate retarded density momentum and stress fields",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "diagonal-16-0-2",
+        "diagonal-16-0-4",
+        "diagonal-32-0-2",
+        "diagonal-32-0-4",
+        "diagonal-32-16-2",
+        "diagonal-32-16-4",
+        "diagonal-64-0-2",
+        "diagonal-64-0-4",
+        "diagonal-64-16-2",
+        "diagonal-64-16-4",
+        "diagonal-64-32-2",
+        "diagonal-64-32-4",
+        "shear-16-0-2",
+        "shear-16-0-4",
+        "shear-32-0-2",
+        "shear-32-0-4",
+        "shear-32-16-2",
+        "shear-32-16-4",
+        "shear-64-0-2",
+        "shear-64-0-4",
+        "shear-64-16-2",
+        "shear-64-16-4",
+        "shear-64-32-2",
+        "shear-64-32-4"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check quadrupole recoil from separate retarded density momentum and stress fields",
+      "module": "synthesis.consolidation.world.reaction.source.verify_tensor",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

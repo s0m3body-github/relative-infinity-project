@@ -1,0 +1,10 @@
+{
+  "memory_class": "light",
+  "title":"Measurement replay",
+  "description":"Score a published measurement or the entire registered suite at its original calibration.",
+  "parameters":{
+    "preparation":{"type":"choice","choices":["ideal","stage-survival"],"default":"ideal","label":"Preparation"},
+    "case":{"type":"identifier","default":"hydrogen-ionization-spin","label":"Case identifier (or all)"}
+  },
+  "steps":[{"name":"Score registered observations","module":"rip_queue.science","args":["measure","{preparation}","{case}"]}]
+}

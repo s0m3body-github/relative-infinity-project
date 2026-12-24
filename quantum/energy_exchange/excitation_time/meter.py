@@ -103,3 +103,16 @@ def replay():
         if key == "g":
             chart = audit.trace_chart(p, model["trace"])
     return results, earlier_protocol(), chart
+
+
+def main():
+    from rip_queue.science import evidence, verdict
+    results, peak, chart = replay()
+    evidence("figure", dict(svg=chart))
+    evidence("excitation", results)
+    evidence("peak", peak)
+    verdict("diagnostic")
+
+
+if __name__ == "__main__":
+    main()

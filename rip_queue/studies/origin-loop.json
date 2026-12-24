@@ -1,0 +1,48 @@
+{
+  "title": "Hajduch · What would a local clock record on a second or third use?",
+  "stages": [
+    {
+      "name": "loop",
+      "recipe": "origin-loop",
+      "grid": {
+        "axis": [
+          "X",
+          "Y",
+          "Z"
+        ],
+        "order": [
+          "3",
+          "2",
+          "4",
+          "6",
+          "9"
+        ],
+        "coupling": [
+          "positive",
+          "negative",
+          "weak",
+          "silent"
+        ],
+        "bias": [
+          "half",
+          "biased"
+        ],
+        "memory": [
+          "strong",
+          "reverse"
+        ],
+        "seed": [
+          "0",
+          "1"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "origin-loop-score",
+      "after": [
+        "loop"
+      ]
+    }
+  ]
+}

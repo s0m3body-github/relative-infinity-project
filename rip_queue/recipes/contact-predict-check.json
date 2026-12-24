@@ -1,0 +1,58 @@
+{
+  "title": "Reserved readings under refinement",
+  "description": "Fixed apparatus, unchanged rail and same phase scale at every drive. Use the actual two-cycle image or six-cycle slope.",
+  "memory_class": "light",
+  "parameters": {
+    "drive": {
+      "type": "choice",
+      "choices": [
+        "5",
+        "forward",
+        "sliding",
+        "2.5",
+        "15"
+      ],
+      "default": "5"
+    },
+    "level": {
+      "type": "choice",
+      "choices": [
+        "half",
+        "large"
+      ],
+      "default": "half"
+    },
+    "pause": {
+      "type": "choice",
+      "choices": [
+        "observed"
+      ],
+      "default": "observed"
+    },
+    "arm": {
+      "type": "choice",
+      "choices": [
+        "store",
+        "noise0",
+        "noise2",
+        "noise4",
+        "noise6",
+        "bare"
+      ],
+      "default": "store"
+    }
+  },
+  "steps": [
+    {
+      "name": "Reserved readings under refinement",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.environment",
+      "args": [
+        "trial",
+        "{drive}",
+        "{level}",
+        "{pause}",
+        "{arm}"
+      ]
+    }
+  ]
+}

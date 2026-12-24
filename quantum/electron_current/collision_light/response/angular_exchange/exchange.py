@@ -137,6 +137,11 @@ def transform(run, angles, kind, prepared=None):
 def training(path, kind, ticks=TICKS):
     run = readout.archive(path)
     prepared = directions(path, kind, ticks)
+    return calibration_from_run(run, prepared)
+
+
+def calibration_from_run(run, prepared):
+    """Invert the same 25 measurements with directions supplied by this target."""
     rows = []
     for obs, mark in zip(
         mixture.measurements(),

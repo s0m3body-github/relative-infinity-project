@@ -1,0 +1,49 @@
+{
+  "title": "Cosmic joint detector and reference scores",
+  "description": "Join the named completed attempts and score all common controls on one frozen input set.",
+  "memory_class": "light",
+  "datasets": [],
+  "parameters": {
+    "scale": {
+      "type": "choice",
+      "choices": [
+        "high",
+        "red"
+      ],
+      "default": "high"
+    },
+    "exponent": {
+      "type": "integer",
+      "min": 29,
+      "max": 31,
+      "default": 30
+    },
+    "curvature": {
+      "type": "choice",
+      "choices": [
+        "1",
+        "16"
+      ],
+      "default": "16"
+    },
+    "level": {
+      "type": "integer",
+      "min": 1,
+      "max": 3,
+      "default": 2
+    }
+  },
+  "steps": [
+    {
+      "name": "Join signed forecasts and verify comparison controls",
+      "module": "rip_queue.parallel_reductions",
+      "args": [
+        "cosmic",
+        "{scale}",
+        "{exponent}",
+        "{curvature}",
+        "{level}"
+      ]
+    }
+  ]
+}

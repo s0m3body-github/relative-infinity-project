@@ -1,0 +1,65 @@
+{
+  "title": "J1757 histories with the six-year spin calibration",
+  "description": "Hold the archived F0 and F1 fixed for the orbit and pulse projection. Rank on six-year timing residuals and test the frozen histories.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "stress",
+        "bare",
+        "unloaded"
+      ],
+      "default": "stress"
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "uniform",
+        "smooth",
+        "peaked",
+        "sine"
+      ],
+      "default": "uniform"
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        100,
+        105,
+        110,
+        115,
+        120,
+        125,
+        130,
+        135,
+        140
+      ],
+      "default": 100
+    },
+    "solution": {
+      "type": "choice",
+      "choices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "default": 1
+    }
+  },
+  "steps": [
+    {
+      "name": "J1757 histories with the six-year spin calibration",
+      "module": "synthesis.relativity.action.early_selection",
+      "args": [
+        "trial",
+        "{law}",
+        "{shape}",
+        "{radius}",
+        "{solution}",
+        "archive-spin"
+      ]
+    }
+  ]
+}

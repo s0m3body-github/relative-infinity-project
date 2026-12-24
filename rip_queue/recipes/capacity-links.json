@@ -1,0 +1,58 @@
+{
+  "title": "Local transport on crossing light rays",
+  "description": "Compare bounded neighbor messages to two-channel flux conservation. Sweep link spacing, precision, receiver aperture and two opposing pulses.",
+  "memory_class": "light",
+  "parameters": {
+    "n": {
+      "type": "choice",
+      "choices": [
+        32,
+        64,
+        128,
+        256
+      ],
+      "default": 32
+    },
+    "layout": {
+      "type": "choice",
+      "choices": [
+        "matched",
+        "free",
+        "wide"
+      ],
+      "default": "matched"
+    },
+    "offset": {
+      "type": "choice",
+      "choices": [
+        0,
+        2,
+        5,
+        8
+      ],
+      "default": 0
+    },
+    "shard": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Local transport on crossing light rays",
+      "module": "gravity.material_universality.exchange_clock.capacity.links",
+      "args": [
+        "{n}",
+        "{layout}",
+        "{offset}",
+        "{shard}"
+      ]
+    }
+  ]
+}

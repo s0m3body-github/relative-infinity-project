@@ -1,0 +1,25 @@
+{
+  "title": "Score 64 independent calibrations of each frozen electron history",
+  "description": "Require all indexed draws and both resolutions on each external scale.",
+  "memory_class": "compact",
+  "steps": [
+    {
+      "name": "Score 64 independent calibrations of each frozen electron history",
+      "module": "rip_queue.cosmic_preparations",
+      "args": [
+        "mass",
+        "{scale}"
+      ]
+    }
+  ],
+  "parameters": {
+    "scale": {
+      "type": "choice",
+      "choices": [
+        "red",
+        "high"
+      ],
+      "default": "red"
+    }
+  }
+}

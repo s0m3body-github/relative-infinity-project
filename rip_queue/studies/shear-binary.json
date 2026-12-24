@@ -1,0 +1,38 @@
+{
+  "title": "Hajduch · Can one angular stiffness also predict the observed orbital decay?",
+  "stages": [
+    {
+      "name": "binary",
+      "recipe": "shear-pulsars",
+      "grid": {
+        "name": [
+          "early",
+          "late",
+          "plain",
+          "stiff",
+          "softer",
+          "stiffer",
+          "lower",
+          "upper",
+          "delayed"
+        ],
+        "axis": [
+          "count",
+          "areal"
+        ],
+        "layers": [
+          "1024",
+          "4096",
+          "16384"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "shear-binary-score",
+      "after": [
+        "binary"
+      ]
+    }
+  ]
+}

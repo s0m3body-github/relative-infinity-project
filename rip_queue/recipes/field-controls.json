@@ -1,0 +1,29 @@
+{
+  "title": "Replay a static field control",
+  "description": "Compare the solar clock record, tidal tensor and off-axis predictions against the frozen field study.",
+  "memory_class": "compact",
+  "parameters": {
+    "branch": {
+      "type": "choice",
+      "choices": [
+        "clocks",
+        "rays",
+        "joint",
+        "trace",
+        "limits",
+        "response",
+        "geometry"
+      ],
+      "default": "clocks"
+    }
+  },
+  "steps": [
+    {
+      "name": "Replay a static field control",
+      "module": "rip_queue.field_controls",
+      "args": [
+        "{branch}"
+      ]
+    }
+  ]
+}

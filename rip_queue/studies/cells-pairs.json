@@ -1,0 +1,43 @@
+{
+  "title": "Hajduch · Can a retained connection hide the other detector’s choice?",
+  "stages": [
+    {
+      "name": "probe",
+      "recipe": "cells-bond",
+      "grid": {
+        "angle": [
+          "parallel",
+          "eighth",
+          "diagonal",
+          "third",
+          "perpendicular",
+          "back",
+          "opposite"
+        ],
+        "mode": [
+          "past",
+          "half",
+          "near",
+          "full"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ]
+      }
+    },
+    {
+      "name": "readout",
+      "recipe": "cells-bond-review",
+      "after": [
+        "probe"
+      ]
+    }
+  ]
+}

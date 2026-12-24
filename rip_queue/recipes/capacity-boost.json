@@ -1,0 +1,41 @@
+{
+  "title": "Lorentz boosts, free fall and clock transfer with one update interval",
+  "description": "Compare four mixing schedules and four responses to gravity. Check the original lithium and rubidium experiments, a clock lift and eight neutron transitions.",
+  "memory_class": "light",
+  "parameters": {
+    "stages": {
+      "type": "choice",
+      "choices": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        12,
+        16,
+        24
+      ],
+      "default": 2
+    },
+    "profile": {
+      "type": "choice",
+      "choices": [
+        "equal",
+        "ramp",
+        "front",
+        "single"
+      ],
+      "default": "equal"
+    }
+  },
+  "steps": [
+    {
+      "name": "Lorentz boosts, free fall and clock transfer with one update interval",
+      "module": "gravity.material_universality.exchange_clock.capacity.boost",
+      "args": [
+        "{stages}",
+        "{profile}"
+      ]
+    }
+  ]
+}

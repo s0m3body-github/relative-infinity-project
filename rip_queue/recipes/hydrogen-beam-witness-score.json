@@ -1,0 +1,56 @@
+{
+  "title": "Score the frozen D1 beam fit",
+  "description": "Independently verify the checkpoint that simultaneously recovered the eight Williams readings and the 50 eV controls.",
+  "memory_class": "light",
+  "parameters": {
+    "action": {
+      "type": "choice",
+      "choices": [
+        "score"
+      ],
+      "default": "score"
+    },
+    "model": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "34",
+        "36",
+        "radial",
+        "angular"
+      ],
+      "default": "12"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "16.5",
+        "50",
+        "54",
+        "54.4",
+        "100"
+      ],
+      "default": "50"
+    },
+    "law": {
+      "type": "choice",
+      "choices": [
+        "constant",
+        "constant-transit-phase"
+      ],
+      "default": "constant"
+    }
+  },
+  "steps": [
+    {
+      "name": "Score the frozen D1 beam fit",
+      "module": "rip_queue.shape_beam_witness",
+      "args": [
+        "{action}",
+        "{law}",
+        "{model}",
+        "{energy}"
+      ]
+    }
+  ]
+}

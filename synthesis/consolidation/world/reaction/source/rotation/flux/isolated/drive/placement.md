@@ -1,0 +1,15 @@
+# A sign test using two new actuator profiles
+
+24 December 2026 · [Work coefficient](leading.md) · [Frozen coefficient values](leading_results.json) · [Drive protocol](smooth.md)
+
+## Prediction before the new drives
+
+Keep the original propagation, existing material operator, time coordinates and two drives. The external apparatus prescribes two additional ways of sampling the stress on its two shifted axes. The values on either side of the midpoint have equal weights. Use the unique Lagrange formula exact on polynomials through degree five or seven on six or eight consecutive sites, respectively. These signed weights place a small perturbation of stress. They are unsuitable as probabilities or positive mass allocations. Use the same amplitudes in the source and its adjoint return. This is a new applied source for the mathematical benchmark. No measurement law or binary prediction changes.
+
+The squared midpoint transfer equals one through order four in kh for either new pattern. This removes the A₄ contribution in the [expansion](leading.md). The gradient and dispersion terms remain. Their sum in the [earlier integration](leading_results.json) is negative for **each** of the two sphere widths and the two smooth pulse lengths. Predict a **negative** relative work difference (diagonal minus shear) at the finest common geometry clock and half-step settings n = 512 for both new placements. Retain all eight sign tests on each clock and every earlier sign change. Keep failures even when a value has not reached the leading regime. Also examine finer settings without changing that test. For both patterns the expected leading order at a fixed physical duration is still fourth. Keep the two positive and negative pulse combinations for torque. No sign requirement on their contrast is inferred from work alone.
+
+A second-order term is unavoidable with positive centred half-site averaging alone. An integer site is at least half a cell from the midpoint. With nonnegative unit-sum weights centred there the variance is at least 1/4. The squared Fourier magnitude starts at one minus this variance times the squared axial wave number. The nearest pair attains that lower bound. The signed controls test the cost of dropping positivity for an applied stress.
+
+## Controls
+
+Use the full three-dimensional Fourier transforms of the actual shifted profiles and the compact force polynomial. Apply the same isolated pulse as before. Check the original two- and four-site placements against every common archived input, including both profiles, widths, seven independently checked symmetry and force tests, all clocks and the single-tick drive. Retain the fixed cubic product in its laboratory orientation. Check the exact first two returns using the earlier rational method on common spheres. For the new placements compare the assembled force with a real-space staggered calculation on a compact domain. Keep the same 10⁻¹⁰ normalized threshold and record all changes. The coefficient uses no work from these new runs.

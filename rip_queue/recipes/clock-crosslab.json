@@ -1,0 +1,53 @@
+{
+  "title": "Transfer a calibrated causal phase response between interferometers",
+  "description": "Bound held measurements over all nonnegative mixtures of selected return modes. Compare nominal and widened numerical inputs.",
+  "memory_class": "light",
+  "parameters": {
+    "placement": {
+      "type": "choice",
+      "choices": [
+        "centre",
+        "left",
+        "right",
+        "above",
+        "below",
+        "ne",
+        "nw",
+        "se",
+        "sw"
+      ],
+      "default": "centre"
+    },
+    "family": {
+      "type": "choice",
+      "choices": [
+        "delays",
+        "relaxations",
+        "oscillators",
+        "all"
+      ],
+      "default": "delays"
+    },
+    "fold": {
+      "type": "choice",
+      "choices": [
+        "stanford",
+        "florence",
+        "wide",
+        "two-cloud"
+      ],
+      "default": "stanford"
+    }
+  },
+  "steps": [
+    {
+      "name": "Transfer a calibrated causal phase response between interferometers",
+      "module": "rip_queue.clock_crosslab",
+      "args": [
+        "{placement}",
+        "{family}",
+        "{fold}"
+      ]
+    }
+  ]
+}

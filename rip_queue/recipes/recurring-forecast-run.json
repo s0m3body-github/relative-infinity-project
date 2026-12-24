@@ -1,0 +1,46 @@
+{
+  "title": "Predict twelve fresh packet spectra before evolving the fields",
+  "description": "Predict twelve fresh packet spectra before evolving the fields",
+  "memory_class": "light",
+  "parameters": {
+    "separation": {
+      "type": "choice",
+      "choices": [
+        "11",
+        "15"
+      ],
+      "default": "11"
+    },
+    "phase": {
+      "type": "choice",
+      "choices": [
+        "3",
+        "11",
+        "19",
+        "27",
+        "0",
+        "16"
+      ],
+      "default": "3"
+    },
+    "scan": {
+      "type": "choice",
+      "choices": [
+        "16",
+        "32"
+      ],
+      "default": "16"
+    }
+  },
+  "steps": [
+    {
+      "name": "Predict twelve fresh packet spectra before evolving the fields",
+      "module": "synthesis.consolidation.returns.pattern.moving_zeros",
+      "args": [
+        "{separation}",
+        "{phase}",
+        "{scan}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Target response with electron exchange",
+  "description": "Compute all open singlet and triplet columns for two equal-size targets at 54.4 eV.",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "radial",
+        "angular"
+      ],
+      "default": "radial"
+    },
+    "block": {
+      "type": "integer",
+      "min": 0,
+      "max": 32,
+      "default": 0
+    }
+  },
+  "memory_class": "large",
+  "steps": [
+    {
+      "name": "Compute the frozen target sector and test flux balance",
+      "module": "rip_queue.target_response",
+      "args": [
+        "sector",
+        "{model}",
+        "{block}"
+      ]
+    }
+  ]
+}

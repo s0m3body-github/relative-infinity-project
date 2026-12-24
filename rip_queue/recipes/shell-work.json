@@ -1,0 +1,59 @@
+{
+  "title": "Direct nonlinear displacement at fixed particle count",
+  "description": "Direct nonlinear displacement at fixed particle count",
+  "memory_class": "light",
+  "parameters": {
+    "gas": {
+      "type": "choice",
+      "choices": [
+        "rep4",
+        "rep1",
+        "helium",
+        "rep2",
+        "rep8",
+        "rep16"
+      ],
+      "default": "rep4"
+    },
+    "offset": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "-1",
+        "1"
+      ],
+      "default": "0"
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "tilt",
+        "breathing",
+        "node",
+        "surface"
+      ],
+      "default": "tilt"
+    },
+    "step": {
+      "type": "choice",
+      "choices": [
+        "0.012",
+        "0.006",
+        "0.003"
+      ],
+      "default": "0.012"
+    }
+  },
+  "steps": [
+    {
+      "name": "Direct nonlinear displacement at fixed particle count",
+      "module": "synthesis.consolidation.dynamics.stability",
+      "args": [
+        "{gas}",
+        "{offset}",
+        "{shape}",
+        "{step}"
+      ]
+    }
+  ]
+}

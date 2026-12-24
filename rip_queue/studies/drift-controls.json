@@ -1,0 +1,47 @@
+{
+  "title": "Hajduch · Optical drift · measured and reversed controls",
+  "stages": [
+    {
+      "name": "transfer",
+      "recipe": "drift-controls",
+      "grid": {
+        "path": [
+          "forward",
+          "sliding",
+          "backward",
+          "pass20",
+          "turn20",
+          "fixed",
+          "fast2",
+          "fast5",
+          "fast12",
+          "fast30"
+        ],
+        "setting": [
+          "main"
+        ],
+        "part": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "drift-controls-score",
+      "after": [
+        "transfer"
+      ]
+    }
+  ]
+}

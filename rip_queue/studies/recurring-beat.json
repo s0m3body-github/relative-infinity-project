@@ -1,0 +1,28 @@
+{
+  "title": "Hajduch · two predicted rates on withheld central samples",
+  "stages": [
+    {
+      "name": "cases",
+      "recipe": "recurring-beat-run",
+      "grid": {
+        "case": [
+          "merged",
+          "linear",
+          "single"
+        ],
+        "mesh": [
+          "low",
+          "middle",
+          "high"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "recurring-beat-score",
+      "after": [
+        "cases"
+      ]
+    }
+  ]
+}

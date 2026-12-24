@@ -1,0 +1,61 @@
+{
+  "title": "Phase average sensitivity on measurements",
+  "description": "Fixed apparatus, unchanged rail and same phase scale at every drive. Use the actual two-cycle image or six-cycle slope.",
+  "memory_class": "light",
+  "parameters": {
+    "drive": {
+      "type": "choice",
+      "choices": [
+        "5",
+        "forward",
+        "sliding",
+        "2.5",
+        "10",
+        "15",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60"
+      ],
+      "default": "5"
+    },
+    "level": {
+      "type": "choice",
+      "choices": [
+        "nominal"
+      ],
+      "default": "nominal"
+    },
+    "pause": {
+      "type": "choice",
+      "choices": [
+        "observed"
+      ],
+      "default": "observed"
+    },
+    "arm": {
+      "type": "choice",
+      "choices": [
+        "noise1",
+        "noise3",
+        "noise5",
+        "noise7"
+      ],
+      "default": "noise1"
+    }
+  },
+  "steps": [
+    {
+      "name": "Phase average sensitivity on measurements",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.environment",
+      "args": [
+        "trial",
+        "{drive}",
+        "{level}",
+        "{pause}",
+        "{arm}"
+      ]
+    }
+  ]
+}

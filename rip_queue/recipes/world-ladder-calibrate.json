@@ -1,0 +1,26 @@
+{
+  "title": "Calibrate the resonant splitter and the full transfer first",
+  "description": "Propagate the waiting and transferred atoms through neighbouring recoil states",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "standard",
+        "short",
+        "long"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Calibrate the resonant splitter and the full transfer first",
+      "module": "synthesis.consolidation.world.reaction.source.laboratory.selection.camera.transfer.ladder",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

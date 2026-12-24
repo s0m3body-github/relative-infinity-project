@@ -1,0 +1,219 @@
+{
+  "preparation": "ideal",
+  "cases": [
+    {
+      "case": "virgo-rotor-phase",
+      "criterion": "Five held-out phases within the joint 95% region with shared timing allowance and linearly interpolated photon calibration.",
+      "source": "https://arxiv.org/abs/2011.03728",
+      "status": "PASS",
+      "metrics": {
+        "joint_nominal": 12.709300265329434,
+        "joint_profiled": 10.639954597046458,
+        "timing_shift_us": 5.423105536373258,
+        "threshold": 11.0704976935
+      },
+      "standard": {
+        "theory": "Newtonian rigid rotor and the photon-calibrated mirror on identical inputs",
+        "family": "Newtonian gravity",
+        "status": "PASS",
+        "metrics": {
+          "joint_nominal": 12.709300265329434,
+          "joint_profiled": 10.639954597046458,
+          "timing_shift_us": 5.423105536373258,
+          "threshold": 11.0704976935
+        }
+      },
+      "comparison": {
+        "unit": "mrad",
+        "observed_rms": 19.014019681224696,
+        "hajduch_error_pct": 21.589671620805486,
+        "standard_error_pct": 21.589671620805486,
+        "model_distance_pct": 0.0,
+        "hajduch_rmse": 4.105064411091738,
+        "standard_rmse": 4.105064411091738,
+        "rmse_hajduch_minus_standard": 0.0,
+        "max_abs_model_difference": 0.0,
+        "points": [
+          {
+            "setting": "67.007 Hz",
+            "observed": 21.0293,
+            "observed_se": 2.0628,
+            "hajduch": 18.60122502866667,
+            "standard": 18.60122502866667,
+            "hajduch_minus_observed": -2.4280749713333307,
+            "standard_minus_observed": -2.4280749713333307,
+            "hajduch_minus_standard": 0.0
+          },
+          {
+            "setting": "78.964 Hz",
+            "observed": 20.7098,
+            "observed_se": 1.3021,
+            "hajduch": 20.371835922000002,
+            "standard": 20.371835922000002,
+            "hajduch_minus_observed": -0.33796407799999884,
+            "standard_minus_observed": -0.33796407799999884,
+            "hajduch_minus_standard": 0.0
+          },
+          {
+            "setting": "90.935 Hz",
+            "observed": 17.0701,
+            "observed_se": 1.5851,
+            "hajduch": 21.135866191213083,
+            "standard": 21.135866191213083,
+            "hajduch_minus_observed": 4.065766191213083,
+            "standard_minus_observed": 4.065766191213083,
+            "hajduch_minus_standard": 0.0
+          },
+          {
+            "setting": "104.919 Hz",
+            "observed": 23.3282,
+            "observed_se": 2.4083,
+            "hajduch": 20.75701887594461,
+            "standard": 20.75701887594461,
+            "hajduch_minus_observed": -2.5711811240553892,
+            "standard_minus_observed": -2.5711811240553892,
+            "hajduch_minus_standard": 0.0
+          },
+          {
+            "setting": "119.769 Hz",
+            "observed": 10.0471,
+            "observed_se": 2.5177,
+            "hajduch": 17.470480242,
+            "standard": 17.470480242,
+            "hajduch_minus_observed": 7.423380242,
+            "standard_minus_observed": 7.423380242,
+            "hajduch_minus_standard": 0.0
+          }
+        ]
+      },
+      "stored": {
+        "predictions": [
+          10.052216238828054,
+          8.815862853071826,
+          6.56949242426005,
+          2.6741502694762005,
+          -4.346484501494579
+        ],
+        "predicted_lag_us": 40.02475335162239,
+        "metrics": {
+          "joint_nominal": 94.88315468498003,
+          "joint_profiled": 32.93836078659359,
+          "timing_shift_us": -16.8,
+          "threshold": 11.0704976935
+        }
+      },
+      "constant_phase_mrad": -5.739241677999997,
+      "split": {
+        "controls_Hz": [
+          30.044,
+          32.01,
+          32.986,
+          34.005,
+          36.024
+        ],
+        "targets_Hz": [
+          67.007,
+          78.964,
+          90.935,
+          104.919,
+          119.769
+        ]
+      },
+      "covariance_mrad2": [
+        [
+          5.9414729896526906,
+          1.3625449235159002,
+          1.0603464240608926,
+          1.0603464240608926,
+          1.0603464240608926
+        ],
+        [
+          1.3625449235159002,
+          3.377528054051129,
+          1.2190329546809795,
+          1.0603464240608926,
+          1.0603464240608926
+        ],
+        [
+          1.0603464240608926,
+          1.2190329546809795,
+          4.425537817448724,
+          1.0603464240608926,
+          1.0603464240608926
+        ],
+        [
+          1.0603464240608926,
+          1.0603464240608926,
+          1.0603464240608926,
+          7.958832143308683,
+          1.0603464240608926
+        ],
+        [
+          1.0603464240608926,
+          1.0603464240608926,
+          1.0603464240608926,
+          1.0603464240608926,
+          10.147845552574577
+        ]
+      ],
+      "inferred_lag_us": 5.4231055363732565,
+      "stat_sd_us": 3.7699147973782283,
+      "worst_correlation_sd_us": 14.067324274565589,
+      "timing_allowance_us": 16.8,
+      "curve_us_per_mrad_per_Hz2": 34.27820600730346,
+      "largest_optical_second_difference": 0.13640000000000002,
+      "printed_30_Hz_control": {
+        "constant_phase_mrad": -4.539861677999997,
+        "inferred_lag_us": 8.390990997414507,
+        "primary": {
+          "predictions": [
+            19.80060502866667,
+            21.571215922000004,
+            22.33524619121308,
+            21.956398875944608,
+            18.669860242000002
+          ],
+          "predicted_lag_us": 0.0,
+          "metrics": {
+            "joint_nominal": 14.554312923693947,
+            "joint_profiled": 9.600228076519981,
+            "timing_shift_us": 8.390990997414509,
+            "threshold": 11.0704976935
+          }
+        },
+        "stored": {
+          "predictions": [
+            11.251596238828055,
+            10.015242853071827,
+            7.7688724242600475,
+            3.8735302694761984,
+            -3.147104501494578
+          ],
+          "predicted_lag_us": 40.02475335162239,
+          "metrics": {
+            "joint_nominal": 80.01160162406006,
+            "joint_profiled": 25.083353192375977,
+            "timing_shift_us": -16.8,
+            "threshold": 11.0704976935
+          }
+        }
+      },
+      "near_far_control": {
+        "figure": {
+          "low_difference_mrad": 22.33345,
+          "height_mm": 6.4788457247529685,
+          "prediction_mrad": 38.63435,
+          "observed_mrad": 33.1242,
+          "residual_mrad": 5.510149999999996
+        },
+        "table": {
+          "low_difference_mrad": 20.825,
+          "height_mm": 6.04125033158695,
+          "prediction_mrad": 37.125,
+          "observed_mrad": 33.1,
+          "residual_mrad": 4.024999999999999
+        }
+      }
+    }
+  ]
+}

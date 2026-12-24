@@ -1,0 +1,34 @@
+{
+  "title": "Predict absolute 2s and 2p excitation before opening the measured counts",
+  "description": "Reconstruct all 113 partial waves and both directional encounters on every integer angle from 5 to 160 degrees at a single frozen energy.",
+  "memory_class": "heavy",
+  "parameters": {
+    "atom": {
+      "type": "choice",
+      "choices": [
+        "34",
+        "36"
+      ],
+      "default": "34"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "30",
+        "40"
+      ],
+      "default": "30"
+    }
+  },
+  "steps": [
+    {
+      "name": "Predict absolute 2s and 2p excitation before opening the measured counts",
+      "module": "rip_queue.encounter_forecast",
+      "args": [
+        "forecast",
+        "{atom}",
+        "{energy}"
+      ]
+    }
+  ]
+}

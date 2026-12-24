@@ -1,0 +1,10 @@
+{
+  "memory_class": "light",
+  "title": "Williams · detector with recomputed collision waves",
+  "description": "Carry twelve independently solved sectors through the same calibrated 100° detector and score every direct or archived choice.",
+  "datasets": ["williams-inputs", "williams-solver-results"],
+  "parameters": {
+    "basis": {"type":"choice","choices":["primary","control"],"default":"primary","label":"Target (primary 34, control 36)"}
+  },
+  "steps": [{"name":"Reconstruct both readings and the sectorwise range","module":"rip_queue.williams_reduction","args":["{basis}"]}]
+}

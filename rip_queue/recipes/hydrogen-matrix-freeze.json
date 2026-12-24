@@ -1,0 +1,50 @@
+{
+  "title": "Freeze collision parameters",
+  "description": "Keep exploratory angular scores distinct from predictions calibrated on the original 25 observations.",
+  "memory_class": "light",
+  "parameters": {
+    "action": {
+      "type": "choice",
+      "choices": [
+        "freeze"
+      ],
+      "default": "freeze"
+    },
+    "model": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "34",
+        "36",
+        "radial",
+        "angular"
+      ],
+      "default": "12"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "16.5",
+        "30",
+        "40",
+        "50",
+        "54",
+        "54.4",
+        "100",
+        "200"
+      ],
+      "default": "16.5"
+    }
+  },
+  "steps": [
+    {
+      "name": "Freeze collision parameters",
+      "module": "rip_queue.matrix_transfer",
+      "args": [
+        "{action}",
+        "{model}",
+        "{energy}"
+      ]
+    }
+  ]
+}

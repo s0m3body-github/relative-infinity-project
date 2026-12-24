@@ -1,0 +1,27 @@
+{
+  "title": "S2 · stellar and shadow tests",
+  "description": "Keep the primary comparison, every sensitivity and the two shadow priors separately visible. The omission is a negative control.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "exp",
+        "gr",
+        "harmonic",
+        "omitted"
+      ],
+      "default": "exp"
+    }
+  },
+  "steps": [
+    {
+      "name": "S2 · stellar and shadow tests",
+      "module": "synthesis.relativity.parity.orbits",
+      "args": [
+        "score",
+        "{law}"
+      ]
+    }
+  ]
+}

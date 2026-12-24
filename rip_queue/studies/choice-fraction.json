@@ -1,0 +1,47 @@
+{
+  "title": "Hajduch · Test partial coordination on held ion chains under three error models",
+  "stages": [
+    {
+      "name": "records",
+      "recipe": "choice-fraction",
+      "grid": {
+        "dimension": [
+          "3",
+          "2",
+          "4",
+          "8"
+        ],
+        "count": [
+          "2",
+          "3"
+        ],
+        "split": [
+          "short",
+          "full"
+        ],
+        "rho": [
+          "0",
+          "0.5",
+          "0.9"
+        ],
+        "block": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "choice-fraction-score",
+      "after": [
+        "records"
+      ]
+    }
+  ]
+}

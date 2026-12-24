@@ -1,0 +1,46 @@
+{
+  "title": "Direct replay of the four-target hydrogen interaction",
+  "description": "Solve S, P and D directly with the selected frozen coefficients, then score all measured rows with the archived higher waves.",
+  "memory_class": "heavy",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "34",
+        "36"
+      ],
+      "default": "12"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "16.5",
+        "30",
+        "50",
+        "54.4",
+        "100"
+      ],
+      "default": "54.4"
+    },
+    "witness": {
+      "type": "choice",
+      "choices": [
+        "joint-four",
+        "refined-absolute"
+      ],
+      "default": "joint-four"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check open channels, absolute yields and orbital ratios",
+      "module": "rip_queue.absolute_replay",
+      "args": [
+        "{model}",
+        "{energy}",
+        "{witness}"
+      ]
+    }
+  ]
+}

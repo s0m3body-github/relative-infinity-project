@@ -1,0 +1,38 @@
+{
+  "title": "Refit S2 for one clock and ruler with the same Mercury and shadow laws",
+  "description": "Refit S2 for one clock and ruler with the same Mercury and shadow laws",
+  "memory_class": "light",
+  "parameters": {
+    "clock": {
+      "type": "choice",
+      "choices": [
+        "one",
+        "limit",
+        "checks",
+        "two",
+        "unequal",
+        "four"
+      ],
+      "default": "one"
+    },
+    "ruler": {
+      "type": "choice",
+      "choices": [
+        "inverse",
+        "harmonic"
+      ],
+      "default": "inverse"
+    }
+  },
+  "steps": [
+    {
+      "name": "Refit S2 for one clock and ruler with the same Mercury and shadow laws",
+      "module": "repo.publication.run_clock",
+      "args": [
+        "fit",
+        "{clock}",
+        "{ruler}"
+      ]
+    }
+  ]
+}

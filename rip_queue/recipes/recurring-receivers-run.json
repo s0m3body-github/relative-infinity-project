@@ -1,0 +1,44 @@
+{
+  "title": "Measure both temporal frequencies on a moving array",
+  "description": "Measure both temporal frequencies on a moving array",
+  "memory_class": "light",
+  "parameters": {
+    "phase": {
+      "type": "choice",
+      "choices": [
+        "16",
+        "0"
+      ],
+      "default": "16"
+    },
+    "law": {
+      "type": "choice",
+      "choices": [
+        "1",
+        "0",
+        "linear"
+      ],
+      "default": "1"
+    },
+    "resolution": {
+      "type": "choice",
+      "choices": [
+        "16",
+        "32",
+        "64"
+      ],
+      "default": "16"
+    }
+  },
+  "steps": [
+    {
+      "name": "Measure both temporal frequencies on a moving array",
+      "module": "synthesis.consolidation.returns.pattern.receivers",
+      "args": [
+        "{phase}",
+        "{law}",
+        "{resolution}"
+      ]
+    }
+  ]
+}

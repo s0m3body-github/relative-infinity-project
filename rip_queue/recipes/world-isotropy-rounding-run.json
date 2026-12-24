@@ -1,0 +1,30 @@
+{
+  "title": "Replay the point diagnostic with separated modal and precision effects",
+  "description": "Replay the point diagnostic with separated modal and precision effects",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "extended",
+        "archive",
+        "matched",
+        "ordered",
+        "sum",
+        "frequency",
+        "weights"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Replay the point diagnostic with separated modal and precision effects",
+      "module": "synthesis.consolidation.world.reaction.source.isotropy.rounding",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

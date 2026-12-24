@@ -1,0 +1,53 @@
+{
+  "title": "J0651 · do the measured light curves allow every spin-up?",
+  "stages": [
+    {
+      "name": "controls",
+      "recipe": "j0651-inertia-fit-controls",
+      "grid": {}
+    },
+    {
+      "name": "trial",
+      "recipe": "j0651-inertia-fit-trial",
+      "grid": {
+        "setting": [
+          "nominal",
+          "sequence",
+          "inclusive",
+          "ensemble",
+          "fine"
+        ],
+        "radius": [
+          5,
+          7
+        ],
+        "shape": [
+          "roche",
+          "free_modulation"
+        ],
+        "goal": [
+          "shared",
+          "all",
+          "materials",
+          "prompt",
+          "delayed"
+        ],
+        "initial": [
+          "optical",
+          "interval"
+        ]
+      },
+      "after": [
+        "controls"
+      ]
+    },
+    {
+      "name": "score",
+      "recipe": "j0651-inertia-fit-score",
+      "grid": {},
+      "after": [
+        "trial"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Transfer one memory history through both receivers without retuning",
+  "description": "Transfer one memory history through both receivers without retuning",
+  "memory_class": "light",
+  "parameters": {},
+  "steps": [
+    {
+      "name": "Check all time-dependent channels and the original budget",
+      "module": "foundations.local_dynamics.cell_growth.check",
+      "args": [
+        "foundations.local_dynamics.entanglement.transfer.cost.test_device"
+      ]
+    },
+    {
+      "name": "Require both archives and the same calibrated memory curve for all contacts",
+      "module": "foundations.local_dynamics.entanglement.transfer.cost.joint",
+      "args": []
+    }
+  ]
+}

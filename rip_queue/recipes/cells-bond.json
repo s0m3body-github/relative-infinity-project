@@ -1,0 +1,55 @@
+{
+  "title": "Test whether a distant selection consumes observable local work",
+  "description": "Test whether a distant selection consumes observable local work",
+  "memory_class": "light",
+  "parameters": {
+    "angle": {
+      "type": "choice",
+      "choices": [
+        "parallel",
+        "eighth",
+        "diagonal",
+        "third",
+        "perpendicular",
+        "back",
+        "opposite"
+      ],
+      "default": "parallel"
+    },
+    "mode": {
+      "type": "choice",
+      "choices": [
+        "past",
+        "half",
+        "near",
+        "full"
+      ],
+      "default": "past"
+    },
+    "seed": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Test whether a distant selection consumes observable local work",
+      "module": "foundations.local_dynamics.cell_growth.bond",
+      "args": [
+        "{angle}",
+        "{mode}",
+        "{seed}"
+      ]
+    }
+  ]
+}

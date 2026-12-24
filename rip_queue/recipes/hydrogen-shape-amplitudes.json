@@ -1,0 +1,60 @@
+{
+  "title": "Test which outgoing waves can reproduce the Williams measurements",
+  "description": "Independent complex outgoing sources within selected partial waves and spins. Re-read all measurements and test compatibility with real symmetric interactions.",
+  "memory_class": "compact",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "angular",
+        "radial",
+        "34",
+        "36"
+      ],
+      "default": "12"
+    },
+    "mask": {
+      "type": "integer",
+      "min": 1,
+      "max": 7,
+      "default": 1
+    },
+    "spin": {
+      "type": "choice",
+      "choices": [
+        "both",
+        "singlet",
+        "triplet"
+      ],
+      "default": "both"
+    },
+    "panel": {
+      "type": "choice",
+      "choices": [
+        "eight",
+        "priority"
+      ],
+      "default": "eight"
+    },
+    "shard": {
+      "type": "integer",
+      "min": 0,
+      "max": 3,
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Test which outgoing waves can reproduce the Williams measurements",
+      "module": "rip_queue.shape_amplitudes",
+      "args": [
+        "{model}",
+        "{mask}",
+        "{spin}",
+        "{panel}",
+        "{shard}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Check which Delft errors can be fixed by changing stored phase alone",
+  "description": "Check which Delft errors can be fixed by changing stored phase alone",
+  "memory_class": "light",
+  "parameters": {},
+  "steps": [
+    {
+      "name": "Recover the original full circuit and ideal controls",
+      "module": "foundations.local_dynamics.cell_growth.check",
+      "args": [
+        "foundations.local_dynamics.entanglement.transfer.test_frames"
+      ]
+    },
+    {
+      "name": "Bound all conditional readings at fixed apparatus settings",
+      "module": "foundations.local_dynamics.entanglement.transfer.cost.readout",
+      "args": []
+    }
+  ]
+}

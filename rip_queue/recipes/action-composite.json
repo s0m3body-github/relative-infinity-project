@@ -1,0 +1,53 @@
+{
+  "title": "J1757 three clock estimates from a single orbit",
+  "description": "Transfer one precessing orbit through both historical estimation procedures on the published dates. Preserve repeated figure markers and distinct-marker controls.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "stress",
+        "bare",
+        "unloaded"
+      ],
+      "default": "stress"
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "uniform",
+        "smooth",
+        "peaked",
+        "sine"
+      ],
+      "default": "uniform"
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        100,
+        105,
+        110,
+        115,
+        120,
+        125,
+        130,
+        135,
+        140
+      ],
+      "default": 100
+    }
+  },
+  "steps": [
+    {
+      "name": "J1757 three clock estimates from a single orbit",
+      "module": "synthesis.relativity.action.composite",
+      "args": [
+        "trial",
+        "{law}",
+        "{shape}",
+        "{radius}"
+      ]
+    }
+  ]
+}

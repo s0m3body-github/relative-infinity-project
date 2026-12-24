@@ -1,0 +1,68 @@
+{
+  "title": "Solve a star with a fixed clock, tension and pressure law",
+  "description": "Solve a star with a fixed clock, tension and pressure law",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "once1",
+        "fixed1",
+        "limit",
+        "once2",
+        "every2",
+        "fixed2",
+        "once4",
+        "every4",
+        "fixed4",
+        "once8",
+        "every8",
+        "fixed8",
+        "once64",
+        "every64",
+        "fixed64"
+      ],
+      "default": "once1"
+    },
+    "gas": {
+      "type": "choice",
+      "choices": [
+        "middle",
+        "stiff",
+        "soft"
+      ],
+      "default": "middle"
+    },
+    "band": {
+      "type": "choice",
+      "choices": [
+        "dense",
+        "dilute",
+        "medium",
+        "light"
+      ],
+      "default": "dense"
+    },
+    "method": {
+      "type": "choice",
+      "choices": [
+        "radius",
+        "enthalpy"
+      ],
+      "default": "radius"
+    }
+  },
+  "steps": [
+    {
+      "name": "Solve a star with a fixed clock, tension and pressure law",
+      "module": "gravity.compact_binary.strong_fall.support.review",
+      "args": [
+        "fluid",
+        "{law}",
+        "{gas}",
+        "{band}",
+        "{method}"
+      ]
+    }
+  ]
+}

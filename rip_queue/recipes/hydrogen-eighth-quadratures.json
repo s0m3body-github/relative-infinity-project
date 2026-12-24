@@ -1,0 +1,43 @@
+{
+  "title": "Change the relative coherent phase of the two collision paths",
+  "description": "Hold 7:1 probabilities fixed, rotate the outgoing partial waves in eight different quadratures per branch, and record the numerator and denominator.",
+  "memory_class": "light",
+  "datasets": [
+    "hydrogen-validation",
+    "williams-inputs"
+  ],
+  "parameters": {
+    "atom": {
+      "type": "choice",
+      "choices": [
+        "34",
+        "36",
+        "radial",
+        "angular"
+      ],
+      "default": "34"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "16.5",
+        "50",
+        "54",
+        "54.4",
+        "100"
+      ],
+      "default": "16.5"
+    }
+  },
+  "steps": [
+    {
+      "name": "Change the relative coherent phase of the two collision paths",
+      "module": "rip_queue.encounter_middle",
+      "args": [
+        "{atom}",
+        "{energy}",
+        "coherent"
+      ]
+    }
+  ]
+}

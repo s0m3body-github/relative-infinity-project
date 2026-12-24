@@ -1,0 +1,25 @@
+{
+  "title": "Transfer lunar lag and friction from earlier to later nights",
+  "description": "Use the first half of original nights to choose among frozen early-fit offsets and reserve dates in every panel.",
+  "memory_class": "light",
+  "steps": [
+    {
+      "name": "Transfer lunar lag and friction from earlier to later nights",
+      "module": "rip_queue.lunar_chronology",
+      "args": [
+        "{model}"
+      ]
+    }
+  ],
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "figure",
+        "combined",
+        "combined_reversed"
+      ],
+      "default": "figure"
+    }
+  }
+}

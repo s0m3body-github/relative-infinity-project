@@ -1,0 +1,62 @@
+{
+  "title": "S2 · 21 alternative clocks and material trajectories",
+  "description": "Test the early orbit, 19 later spectra, later positions and all calibration alternatives under each new action. Compare two tolerances and the earlier product fits.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "quarter",
+        "negative-quarter",
+        "third",
+        "negative-third",
+        "half",
+        "negative-half",
+        "cubic",
+        "negative-cubic",
+        "speed",
+        "negative-speed",
+        "bounded",
+        "negative-bounded",
+        "echo",
+        "negative-echo",
+        "power",
+        "negative-power",
+        "ring",
+        "negative-ring",
+        "rotating",
+        "negative-rotating",
+        "negative-smooth"
+      ],
+      "default": "quarter"
+    },
+    "panel": {
+      "type": "choice",
+      "choices": [
+        "primary",
+        "correlated",
+        "flagged",
+        "frame-0",
+        "frame-1",
+        "frame-2",
+        "frame-3",
+        "frame-4",
+        "frame-5",
+        "frame-6",
+        "frame-7"
+      ],
+      "default": "primary"
+    }
+  },
+  "steps": [
+    {
+      "name": "S2 · 21 alternative clocks and material trajectories",
+      "module": "gravity.material_universality.exchange_clock.capacity.progression.matter.families.forecast",
+      "args": [
+        "orbit",
+        "{law}",
+        "{panel}"
+      ]
+    }
+  ]
+}

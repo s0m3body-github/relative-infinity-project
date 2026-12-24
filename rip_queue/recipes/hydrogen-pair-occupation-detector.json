@@ -1,0 +1,43 @@
+{
+  "title": "Test the full range of double-occupation costs against measured hydrogen",
+  "description": "Restore all unmodified partial waves and score the continuous nonnegative cost on each signed detector reading.",
+  "memory_class": "light",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "34",
+        "36",
+        "radial",
+        "angular"
+      ],
+      "default": "34"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "16.5",
+        "30",
+        "50",
+        "54",
+        "54.4",
+        "100"
+      ],
+      "default": "54.4"
+    }
+  },
+  "steps": [
+    {
+      "name": "Score orbital shape and signed observations",
+      "module": "rip_queue.pair_occupation_detector",
+      "args": [
+        "{model}",
+        "{energy}"
+      ]
+    }
+  ],
+  "datasets": [
+    "hydrogen-validation",
+    "williams-inputs"
+  ]
+}

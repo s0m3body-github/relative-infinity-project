@@ -1,0 +1,48 @@
+{
+  "title": "J0651 · localize velocity shifts and repeat the MMT error calibration",
+  "description": "Vary the clock, weights, velocity zero and phase with single-row and night deletions",
+  "memory_class": "light",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "common",
+        "zeros",
+        "phases",
+        "both"
+      ],
+      "default": "common"
+    },
+    "clock": {
+      "type": "choice",
+      "choices": [
+        "early",
+        "photo",
+        "catalogue"
+      ],
+      "default": "early"
+    },
+    "weight": {
+      "type": "choice",
+      "choices": [
+        "quoted",
+        "extra15",
+        "estimated",
+        "equal"
+      ],
+      "default": "quoted"
+    }
+  },
+  "steps": [
+    {
+      "name": "Vary the clock, weights, velocity zero and phase with single-row and night deletions",
+      "module": "synthesis.relativity.individual.spin.inertia.diagnostics.spectroscopy",
+      "args": [
+        "fits",
+        "{model}",
+        "{clock}",
+        "{weight}"
+      ]
+    }
+  ]
+}

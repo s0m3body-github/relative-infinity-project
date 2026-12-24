@@ -1,0 +1,26 @@
+{
+  "title": "Verify One energy account in the curated public tree and offline ZIP",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "world-publication-run",
+      "grid": {
+        "part": [
+          "tests",
+          "archive",
+          "register",
+          "audit",
+          "links",
+          "clocks"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "world-publication-score",
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

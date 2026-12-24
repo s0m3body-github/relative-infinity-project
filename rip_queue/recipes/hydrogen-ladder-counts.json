@@ -1,0 +1,39 @@
+{
+  "title": "Measure the backward yields and switch selected spin partial waves off",
+  "description": "One frozen physical interaction across successively larger target spaces with the measured rows and all J through 112.",
+  "memory_class": "light",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "34",
+        "g2",
+        "g4",
+        "g6",
+        "h2",
+        "h4",
+        "angular"
+      ],
+      "default": "34"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "54.4",
+        "50"
+      ],
+      "default": "54.4"
+    }
+  },
+  "steps": [
+    {
+      "name": "Measure the backward yields and switch selected spin partial waves off",
+      "module": "rip_queue.backward_ladder",
+      "args": [
+        "counts",
+        "{model}",
+        "{energy}"
+      ]
+    }
+  ]
+}

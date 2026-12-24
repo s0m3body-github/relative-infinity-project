@@ -1,0 +1,74 @@
+{
+  "title": "Sgr A* · April 6 observer calibration",
+  "description": "Keep the original image, orientation and power calibration. Measure all reserved April 7 products with one empirical covariance across all laws.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "harmonic",
+        "exp",
+        "gr",
+        "alternating"
+      ],
+      "default": "harmonic"
+    },
+    "case": {
+      "type": "choice",
+      "choices": [
+        "primary",
+        "correlated",
+        "flagged",
+        "frame-0",
+        "frame-1",
+        "frame-2",
+        "frame-3",
+        "frame-4",
+        "frame-5",
+        "frame-6",
+        "frame-7"
+      ],
+      "default": "primary"
+    },
+    "n": {
+      "type": "choice",
+      "choices": [
+        112,
+        224
+      ],
+      "default": 112
+    },
+    "offset": {
+      "type": "choice",
+      "choices": [
+        -34,
+        0,
+        34
+      ],
+      "default": -34
+    },
+    "screen": {
+      "type": "choice",
+      "choices": [
+        85,
+        100,
+        115
+      ],
+      "default": 85
+    }
+  },
+  "steps": [
+    {
+      "name": "Sgr A* · April 6 observer calibration",
+      "module": "synthesis.relativity.motion.radio",
+      "args": [
+        "forecast",
+        "{law}",
+        "{case}",
+        "{n}",
+        "{offset}",
+        "{screen}"
+      ]
+    }
+  ]
+}

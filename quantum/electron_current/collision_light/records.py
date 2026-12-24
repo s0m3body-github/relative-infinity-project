@@ -6,7 +6,7 @@ from functools import cache
 from .readout import DATA, archive, intensities
 from gravity.quantum_exchange.hydrogen_source import atom
 from quantum.electron_current.radiation import hydrogen, impact
-from simulator.comparison import Reading, Score, paired_report
+from simulator.evidence import Reading, Score, paired_report
 
 NOMINAL = DATA / "nominal.json"
 STOKES = "https://doi.org/10.1088/0953-4075/37/9/010"

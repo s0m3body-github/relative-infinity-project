@@ -1,0 +1,9 @@
+# Held-out pulse-duration comparison
+
+Use the first 400 available files in sorted filename order for each sequence, following the authors’ notebook. Keep the two optical reference counts at every duration. The measured transition fraction is (bright − signal)/(bright − dark). Sum counts before taking this ratio and retain values outside [0,1] in the measurement.
+
+Use 8 through 400 ns for Rabi calibration. Forecast each available exact double in the late half, giving 25 target durations from 416 to 800 ns. The other 25 late durations can check a continuous-time forecast separately. Compare the original resonant single-population doubling rule, a constant transition fraction of 0.5 and the early mean. Score RMS errors in transition fraction. Assess timing by subtracting the mean observed transition at the six lowest predicted settings from the mean at the six highest. Also compare absolute residuals with photon-count uncertainty. Each model orders its own settings before scoring.
+
+For the spin-1 comparison, use Eq. 80 of Hincks et al. with the experiment's 44 ns Ramsey pulses, the three equally weighted nitrogen projections and axial dephasing. Fit the full Ramsey scan and only the first half of the driven scan. Use the same calibration split for simpler physical restrictions. Keep a forecast from Ramsey alone to test how much drive calibration the early oscillations contribute. No fitted reference endpoints, late signal adjustment, or use of the paper's full-trace parameter estimates. The held-out split tests forecasts from this reanalysis of an already published experiment.
+
+Where the additional 83 Rabi acquisitions are used, apply predictions from the original calibration to their separately normalized counts. Keep both sets of results. Uncertainties should include the measured references, the first-duration readings and fitted parameters as appropriate. Record any assumptions about drift between scans or correlations between acquisitions.

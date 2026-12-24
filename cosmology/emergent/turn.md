@@ -1,0 +1,15 @@
+# Which physical event reverses a radar trend?
+
+Compare the [long records](history.md) with an instrument held fixed as the source population and periodic domain change. The primary preparation is unchanged. The clock uses the phase of the first pattern at x = 0. An ideal weak probe is returned after a path of 96 at unit speed. The turning mirror on the covering line is always 48 away. On a wider ring the mirror can be an ideal marker in empty space. There is no assumption of a second identical clock there. Keep the original integer launches and first two-cycle fractional decline below −10⁻⁷. Retain every distance up to time 384, including a decline at the very first comparison and no detected turn within the interval.
+
+For launch cycle N at time s with C(s) = N, D = [C(s+96)−N]/2 and
+
+    dD/dN = [C'(s+96)/C'(s) − 1]/2.
+
+A maximum of the scalar at launch is neither necessary nor sufficient. Compare the sampled maximum of D and first decline with the equality of endpoint rates and the centre times of the trips. The zero of the finite difference over two cycles can have an offset from the derivative zero. Predict D independently using the frozen local frequency (1+φ)cos(0.60) and repeat with the spatial mean replacing φ. Preserve the observed phase and the turns of both approximations. The homogeneous passive solution is a sinusoid at the input frequency or linear at zero frequency. Compare its maximum with the reciprocal histories.
+
+* Use periodic lengths 48, 96 and 192. Enlarge the domain with a single centred pair. Also exactly repeat the 48-unit preparation as a numerical control. The latter preserves all images and density. Compare the pair with only the first sector populated at fixed length. Evolve the same matter on an incident homogeneous field without reciprocal response as a control.
+* Vary the restoring frequency over 0, 0.75, 1, 1.25 and 1.5 times Ω₀ = π/192 while keeping the reciprocal source coefficient κ = 0.5 Ω₀² fixed. Vary initial field velocity over −0.03, 0 and +0.03 in units of Ω₀ at fixed displacement −0.1. No coefficient depends explicitly on time. Compare all three meshes. A changed frequency adds symmetric half kicks to the scalar velocity. A vanishing restoring term isolates source-driven evolution.
+* Record centre and mean field and velocity, clock, and the five contributions to the conserved Hamiltonian every four time units. At η = 0 use bare matter evaluated at m = g = 1, then interaction ∫ φ Σ B dx, then field kinetic, nearest-neighbour gradient and potential with common normalization 1/(2κ). Report change in their sum and exchange of matter including interaction. For passive transport κ = 0 there is no such closed-system energy. Flag missing primary replay, a charge discrepancy above 10⁻⁸, nonpositive mass or an unreadable clock. Compare the full baseline radar prefix against the archived history to 10⁻⁹ cycles. Keep loss of the secondary sector by preparation separate from clock failure.
+
+These are tests of a one-dimensional oscillator and its sources. They supply no measured cosmic acceleration or fit to a Hubble curve.

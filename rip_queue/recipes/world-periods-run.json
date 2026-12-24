@@ -1,0 +1,28 @@
+{
+  "title": "Trace both published Tu frequency contrasts to the periods symbols and timing bounds",
+  "description": "Trace both published Tu frequency contrasts to the periods symbols and timing bounds",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "previous",
+        "I",
+        "Iempty",
+        "IIempty",
+        "II"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Trace both published Tu frequency contrasts to the periods symbols and timing bounds",
+      "module": "synthesis.consolidation.world.reaction.source.laboratory.response.balance.tables",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

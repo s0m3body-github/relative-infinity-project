@@ -1,0 +1,36 @@
+{
+  "title": "Localize the trained channel field by total angular momentum or impact parameter",
+  "description": "Apply the trained unitary field on either side of four angular-momentum and three impact-parameter boundaries. Switch J=2, 3 and 4 individually on or off, then switch the three on together. Retain the original encounter.",
+  "memory_class": "light",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "radial",
+        "angular"
+      ],
+      "default": "radial"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "30",
+        "50",
+        "54",
+        "100"
+      ],
+      "default": "30"
+    }
+  },
+  "steps": [
+    {
+      "name": "Replay the zero-field detector and transfer trained channel phases",
+      "module": "rip_queue.matched_target_field",
+      "args": [
+        "{model}",
+        "{energy}",
+        "selective"
+      ]
+    }
+  ]
+}

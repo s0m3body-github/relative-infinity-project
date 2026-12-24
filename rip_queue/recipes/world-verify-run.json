@@ -1,0 +1,25 @@
+{
+  "title": "Verify the public verdicts, a shared mechanical load and the isolated export",
+  "description": "Verify the public verdicts, a shared mechanical load and the isolated export",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "preview",
+        "public",
+        "load"
+      ],
+      "default": "preview"
+    }
+  },
+  "steps": [
+    {
+      "name": "Verify the public verdicts, a shared mechanical load and the isolated export",
+      "module": "synthesis.consolidation.world.verify",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

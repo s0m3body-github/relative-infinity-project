@@ -1,0 +1,70 @@
+{
+  "title": "Compare infinite static subtractions on all three local wave operators",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "world-isotropy-static-run",
+      "grid": {
+        "part": [
+          "tests",
+          "old-64-16",
+          "full-64-16",
+          "mean-64-16",
+          "old-64-32",
+          "full-64-32",
+          "mean-64-32",
+          "old-512-16",
+          "full-512-16",
+          "mean-512-16",
+          "old-512-32",
+          "full-512-32",
+          "mean-512-32",
+          "old-32-16",
+          "full-32-16",
+          "mean-32-16",
+          "old-384-16",
+          "full-384-16",
+          "mean-384-16",
+          "old-384-32",
+          "full-384-32",
+          "mean-384-32",
+          "old-96-16",
+          "full-96-16",
+          "mean-96-16",
+          "old-96-32",
+          "full-96-32",
+          "mean-96-32",
+          "old-256-16",
+          "full-256-16",
+          "mean-256-16",
+          "old-256-32",
+          "full-256-32",
+          "mean-256-32",
+          "old-128-16",
+          "full-128-16",
+          "mean-128-16",
+          "old-128-32",
+          "full-128-32",
+          "mean-128-32",
+          "old-192-16",
+          "full-192-16",
+          "mean-192-16",
+          "old-192-32",
+          "full-192-32",
+          "mean-192-32",
+          "old-48-16",
+          "full-48-16",
+          "mean-48-16"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "world-isotropy-static-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Transfer the same spin and orbital phases across two atomic targets",
+  "description": "Test whether one phase response can explain the same backward readings while retaining every previous joint pass on each target.",
+  "memory_class": "light",
+  "parameters": {
+    "group": {"type": "choice", "choices": ["archived", "enlarged"], "default": "archived"}
+  },
+  "steps": [
+    {"name": "Verify a common phase witness or exclusion on both targets",
+     "module": "rip_queue.orbital_phases", "args": ["joint","{group}"]}
+  ]
+}

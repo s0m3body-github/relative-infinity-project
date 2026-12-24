@@ -1,0 +1,26 @@
+{
+  "title": "Check completeness and compare the matched cost alternatives",
+  "description": "Check completeness and compare the matched cost alternatives",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "retention",
+        "cadence",
+        "records"
+      ],
+      "default": "retention"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check completeness and compare the matched cost alternatives",
+      "module": "foundations.local_dynamics.entanglement.transfer.cost.batch",
+      "args": [
+        "reduce",
+        "{part}"
+      ]
+    }
+  ]
+}

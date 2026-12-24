@@ -1,0 +1,45 @@
+{
+  "title": "Hajduch · One detector calibration across four gates",
+  "stages": [
+    {
+      "name": "angular",
+      "recipe": "origin-angular",
+      "grid": {
+        "shape": [
+          "diffusion",
+          "archive",
+          "flat",
+          "perfect"
+        ],
+        "acceptance": [
+          "count",
+          "fixed"
+        ],
+        "memory": [
+          "redistribute",
+          "idle",
+          "published"
+        ],
+        "bar": [
+          "accepted",
+          "measured",
+          "low",
+          "high"
+        ],
+        "split": [
+          "detector",
+          "shared",
+          "prepared",
+          "paired"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "origin-angular-score",
+      "after": [
+        "angular"
+      ]
+    }
+  ]
+}

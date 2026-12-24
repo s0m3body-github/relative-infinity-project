@@ -1,0 +1,67 @@
+{
+  "title": "Sgr A* · Predict radio visibilities",
+  "description": "Use the same exterior for S2 and radio transfer. Keep the held date, the two frequency bands, paired pipeline checks and simulated alterations separate.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "exp",
+        "gr",
+        "reciprocal",
+        "flat",
+        "quadratic"
+      ],
+      "default": "exp"
+    },
+    "case": {
+      "type": "choice",
+      "choices": [
+        "primary",
+        "correlated",
+        "frame-0"
+      ],
+      "default": "primary"
+    },
+    "n": {
+      "type": "choice",
+      "choices": [
+        112,
+        224
+      ],
+      "default": 112
+    },
+    "offset": {
+      "type": "choice",
+      "choices": [
+        -34,
+        0,
+        34
+      ],
+      "default": -34
+    },
+    "screen": {
+      "type": "choice",
+      "choices": [
+        85,
+        100,
+        115
+      ],
+      "default": 85
+    }
+  },
+  "steps": [
+    {
+      "name": "Sgr A* · Predict radio visibilities",
+      "module": "gravity.orbits.s2_redshift.centre.transfer",
+      "args": [
+        "rays",
+        "{law}",
+        "{case}",
+        "{n}",
+        "{offset}",
+        "{screen}"
+      ]
+    }
+  ]
+}

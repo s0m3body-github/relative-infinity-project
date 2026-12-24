@@ -1,0 +1,46 @@
+{
+  "title": "Hajduch · Locked nine speeds and two transfers",
+  "stages": [
+    {
+      "name": "transfer",
+      "recipe": "contact-predict",
+      "grid": {
+        "drive": [
+          "5",
+          "forward",
+          "sliding",
+          "2.5",
+          "10",
+          "15",
+          "20",
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "level": [
+          "small",
+          "nominal"
+        ],
+        "pause": [
+          "observed"
+        ],
+        "arm": [
+          "store",
+          "noise0",
+          "noise2",
+          "noise4",
+          "noise6",
+          "bare"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "contact-predict-score",
+      "after": [
+        "transfer"
+      ]
+    }
+  ]
+}

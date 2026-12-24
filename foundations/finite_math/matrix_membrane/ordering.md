@@ -1,0 +1,39 @@
+# Which infinity can a finite spherical matrix replace?
+
+M-theory has eleven-dimensional supergravity as its proposed low-energy limit. The BFSS conjecture relates a light-front description in flat space to large-N matrix quantum mechanics. The BMN model describes a different, specified plane-wave background and admits spherical membrane configurations. Matrix coordinates can be diagonal in one configuration and genuinely noncommuting in another. This makes them a useful mathematical comparison for a proposal in which spatial structure and internal change share underlying variables. Eleven spacetime dimensions and the five Hajduch components have different definitions. Matching their numbers or names gives no correspondence between their observables. [Witten on the strong-coupling limit](https://arxiv.org/abs/hep-th/9503124) · [BFSS conjecture](https://arxiv.org/abs/hep-th/9610043) · [BMN plane wave](https://arxiv.org/abs/hep-th/0202021) · [Membrane derivation and spherical vacua](https://arxiv.org/abs/hep-th/0205185)
+
+## Movement of the whole and change inside it
+
+In the classical bosonic sector of the flat BFSS matrix model, write each transverse coordinate as Xᵢ=xᵢI+Yᵢ, with xᵢ=Tr(Xᵢ)/N and Tr(Yᵢ)=0. The xᵢ locate the center of mass. The Yᵢ describe internal degrees of freedom subject to matrix gauge symmetry. For positive constants μ and κ in a fixed normalization, take kinetic energy μΣTr(Ẋᵢ²)/2 and potential −κΣᵢⱼTr([Xᵢ,Xⱼ]²)/4. The kinetic cross term vanishes under the trace. The identity commutes with every matrix. The energy splits exactly into NμΣẋᵢ²/2 and the internal energy calculated using Y alone. The center moves uniformly at any chosen transverse velocity. These statements use the model's light-front time. [BFSS, §3](https://arxiv.org/html/hep-th/9610043)
+
+A two-by-two example gives a physical record inside an object at rest. Take Y₁=qσₓ and Y₂=qσ_z with all other internal coordinates zero. These matrices satisfy the constraint Σ[Yᵢ,Ẏᵢ]=0. Their kinetic and potential energies are 2μq̇² and 4κq⁴. Their equations close with μq̈=−4κq³. At release from q=1 and q̇=0, the basis-independent squared size S=ΣTr(Yᵢ²)/N=2q² has acceleration −16κ/μ. Adding a common center velocity leaves that internal acceleration identical. This illustrates the author's idea of different scopes with the same underlying coordinates. A fixed total energy restricts the possible preparations. An internal phase rate per unit of available capacity would require another physical relation. [Related membrane event calculation](dynamics.md#a-finite-event-and-a-sharp-resolution-test) · [Caesium site and spin observations](../../local_dynamics/motion_phase/README.md)
+
+## A finite certificate for one measurement class
+
+Take one irreducible spherical block with N = 2j+1 ≥ 2. At fixed radius R, put Xᵢ/R = nᵢ = Jᵢ/√(j(j+1)), using dimensionless spin generators. Then Σ nᵢ² = I. Specify the observable as the largest absolute eigenvalue of the Hermitian ordering difference A = −i[nₓ,nᵧ]. This number is invariant under simultaneous conjugation of the matrices. For commuting coordinates on an ordinary sphere it is zero. On the finite sphere its eigenvalues are m/[j(j+1)] for m = −j,…,+j, so
+
+    ||A|| = 1/(j+1) = 2/(N+1).
+
+For absolute error at most ε in radius-squared units, the smallest admissible size is max(2,ceil(2/ε)−1). N = 198 misses 0.01 and N = 199 attains it exactly. A percentage relative to the zero continuum value would be undefined. These arithmetic statements take finitely many integer operations on rational input. The choice to compare configurations at equal radius is a normalization of the benchmark. In the plane-wave vacuum the physical radius also depends on the model parameters and representation. This comparison does not hold all dimensional parameters fixed while changing N.
+
+The size depends on the protocol. For example, postulate a binary probe with effects (I±A)/2 and a state prepared relative to the same axes. This is a mathematical readout prescription. Against the commuting reference, which gives a fair outcome, the single-readout total variation distance is at most 1/(N+1). For m fresh trials for which that bound also holds conditional on each previous record, coupling the histories gives total variation at most m/(N+1). To guarantee at most δ on that protocol, N ≥ ceil(m/δ)−1 suffices. The spectral norm, the single-shot probability difference and the repeated-record bound answer different questions. No laboratory implementation of this membrane probe is assumed. [Project's observational criterion](../relative_infinity_research_notes.md#4-observational-equivalence-the-central-criterion)
+
+Changing the observable can completely change the answer. Multiply the commutator by √(j(j+1)). The resulting matrix is exactly n_z. Its normalized squared trace is exactly 1/3 at every N, which is also the uniform-sphere mean of z² on a unit sphere. This rescaling is how a nonzero area bracket can survive the limit. Replacing every small unscaled commutator by zero before evaluating the interaction would erase physics. A finite guarantee must follow the actual observable through the dynamics.
+
+## Repeating a finite probe
+
+For the specified fresh binary probes a sharp repeated-readout certificate is possible. Preparing the extremal eigenstate gives independent success probabilities 1/2 + 1/(N+1). Every smaller signed bias can be obtained by randomly flipping that bit. The flip probability can depend on earlier outcomes. Applying the same classical processing to fresh fair bits leaves the reference record fair. Total variation contracts under processing. Consequently the extremal independent preparation attains the worst-case distance for this class. For m trials its value is half the sum of absolute differences of the two binomial probability masses. These are rational numbers. The same flipping argument shows the distance is nonincreasing with N. Binary search up to the sufficient rank above terminates, and the preceding rank checks minimality.
+
+| Fresh readouts | Total variation at N = 199 | Smallest N for total variation ≤ 0.01 |
+| ---: | ---: | ---: |
+| 1 | 0.005000 | 99 |
+| 10 | 0.012365 | 247 |
+| 100 | 0.039928 | 796 |
+
+This certificate fixes the probe, preparation class and noiseless observation of the binary record. Collective measurements on retained quantum samples would define another protocol. Reproduce with `python3 -m foundations.finite_math.matrix_membrane.ordering`. [Exact integer calculation](ordering.py)
+
+## Which problems remain
+
+A large-N limit, ultraviolet divergences from short distances, infrared difficulties from long distances or low energies, and the precision of numerical integration are distinct. Finite N fixes the matrix rank. Its entries are still continuous quantum coordinates, with an infinite-dimensional state space in the usual quantization. Perturbative superstring field theory has formulations with ultraviolet-finite diagrams. That fact supplies neither a general infrared prescription for every observable nor a nonperturbative construction of every M-theory background. A bare numerical cutoff alone also supplies no error bound or proof of regulator independence. [Pius and Sen on perturbative ultraviolet behavior](https://arxiv.org/abs/1604.01783) · [A BFSS numerical study with separate continuum extrapolation and rank choices](https://arxiv.org/abs/1603.00538)
+
+Relative Infinity offers a question one can answer here: which finite resources guarantee a prediction at a chosen resolution? The calculation above answers it for one static shape and specified probes. Extending it to interacting quantum dynamics would require bounds for the matrix approximation, state truncation, evolution time and final observable, together with the numerical error of the finite computation. Neither this mathematical certificate nor the caesium experiments identify a matrix membrane in nature.

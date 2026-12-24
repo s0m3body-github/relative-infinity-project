@@ -1,0 +1,40 @@
+{
+  "title": "the inferred response zero with a fixed curved path",
+  "description": "the inferred response zero with a fixed curved path",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "192_0.24",
+        "192_0.16",
+        "192_0.12",
+        "192_0.08",
+        "192_0.06",
+        "192_0.04",
+        "192_0.03",
+        "192_0.02",
+        "192_0.01",
+        "384_0.24",
+        "384_0.16",
+        "384_0.12",
+        "384_0.08",
+        "384_0.06",
+        "384_0.04",
+        "384_0.03",
+        "384_0.02",
+        "384_0.01"
+      ],
+      "default": "192_0.24"
+    }
+  },
+  "steps": [
+    {
+      "name": "the inferred response zero with a fixed curved path",
+      "module": "cosmology.emergent.clock_branch",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

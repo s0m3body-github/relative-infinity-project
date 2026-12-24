@@ -1,0 +1,20 @@
+{
+  "title": "Trace the receiver discrepancy through each source without fitting",
+  "description": "Trace the receiver discrepancy through each source without fitting",
+  "memory_class": "light",
+  "parameters": {},
+  "steps": [
+    {
+      "name": "Check correlation signs, populations and both frozen source models",
+      "module": "foundations.local_dynamics.cell_growth.check",
+      "args": [
+        "foundations.local_dynamics.entanglement.transfer.cost.test_sources"
+      ]
+    },
+    {
+      "name": "Compare each link with the optical and filtered calibrations",
+      "module": "foundations.local_dynamics.entanglement.transfer.cost.sources",
+      "args": []
+    }
+  ]
+}

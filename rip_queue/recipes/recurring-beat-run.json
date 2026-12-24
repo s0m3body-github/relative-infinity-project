@@ -1,0 +1,35 @@
+{
+  "title": "two predicted rates on withheld central samples",
+  "description": "two predicted rates on withheld central samples",
+  "memory_class": "light",
+  "parameters": {
+    "case": {
+      "type": "choice",
+      "choices": [
+        "merged",
+        "linear",
+        "single"
+      ],
+      "default": "merged"
+    },
+    "mesh": {
+      "type": "choice",
+      "choices": [
+        "low",
+        "middle",
+        "high"
+      ],
+      "default": "low"
+    }
+  },
+  "steps": [
+    {
+      "name": "two predicted rates on withheld central samples",
+      "module": "synthesis.consolidation.returns.pattern.beat",
+      "args": [
+        "{case}",
+        "{mesh}"
+      ]
+    }
+  ]
+}

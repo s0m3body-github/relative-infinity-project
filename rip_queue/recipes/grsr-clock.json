@@ -1,0 +1,27 @@
+{
+  "title": "Laboratory clocks · one rate",
+  "description": "Apply the same motion rule to optical resonances and lifetimes. Carry the graph reading and shared laser calibration alternatives.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "proper",
+        "quadratic",
+        "absent",
+        "floor"
+      ],
+      "default": "proper"
+    }
+  },
+  "steps": [
+    {
+      "name": "Laboratory clocks · one rate",
+      "module": "synthesis.relativity.parity.clocks",
+      "args": [
+        "clock",
+        "{law}"
+      ]
+    }
+  ]
+}

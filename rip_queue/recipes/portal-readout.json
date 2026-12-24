@@ -1,0 +1,7 @@
+{
+  "title":"J1757 frequency channels in one MeerKAT recording",
+  "description":"Verify one portal ZIP. Compare reductions on identical channels at four assumed error correlations, withholding each contiguous quarter of the band.",
+  "memory_class":"compact",
+  "parameters":{"index":{"type":"integer","min":0,"max":34,"default":0}},
+  "steps":[{"name":"Audit receiver timing contrasts","module":"synthesis.relativity.action.portal_readout","args":["{index}"]}]
+}

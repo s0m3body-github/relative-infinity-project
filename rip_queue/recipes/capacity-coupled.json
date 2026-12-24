@@ -1,0 +1,62 @@
+{
+  "title": "Interchange tagged rays in transformed coordinates",
+  "description": "Combine paired increments with three choices of units. Charge each channel identifier, compare matched rotations and test both exits.",
+  "memory_class": "light",
+  "parameters": {
+    "n": {
+      "type": "choice",
+      "choices": [
+        64,
+        128,
+        256,
+        512
+      ],
+      "default": 64
+    },
+    "layout": {
+      "type": "choice",
+      "choices": [
+        "free",
+        "matched",
+        "wide"
+      ],
+      "default": "free"
+    },
+    "offset": {
+      "type": "choice",
+      "choices": [
+        5,
+        0,
+        2,
+        8
+      ],
+      "default": 5
+    },
+    "shard": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Interchange tagged rays in transformed coordinates",
+      "module": "gravity.material_universality.exchange_clock.capacity.coupled",
+      "args": [
+        "{n}",
+        "{layout}",
+        "{offset}",
+        "{shard}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can two clocks distinguish wave speeds?</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f3ef;color:#192f39;font:16px/1.5 system-ui,sans-serif;margin:0}main{max-width:980px;margin:auto;padding:34px 20px}
+h1,h2,p{margin:0 0 .7em}h1{font:normal clamp(30px,5vw,47px)/1.08 Georgia,serif;letter-spacing:-.03em}h2{font-size:20px;line-height:1.2}
+small,footer{font-size:13px;color:#425964}header{font-weight:700;font-size:12px;letter-spacing:.13em;color:#166356;margin-bottom:16px}
+section{padding:clamp(14px,3vw,26px);background:white;border:1px solid #d5ddde;border-radius:12px;margin:18px 0}
+label{font-size:14px;font-weight:650}select{font:inherit;font-weight:400;color:inherit;background:white;width:100%;margin-top:5px;border:1px solid #94a8af;border-radius:5px;padding:8px}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:14px}#summary{font-size:19px;font-weight:650;margin:20px 0 2px}
+#caption{font-size:15px;min-height:3em}#plot{padding:8px 0 0}.group{display:grid;grid-template-columns:130px 1fr;align-items:center;margin-bottom:12px;gap:12px}
+.bar{display:flex;overflow:hidden;border-radius:5px;height:40px}.bar span{color:white;display:grid;place-items:center;white-space:nowrap;font-weight:600}.fast{background:#006c67}.slow{background:#ab4a26}
+.key{display:inline-block;width:12px;height:12px;border-radius:2px;margin:0 3px 0 0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #dde4e3;padding:8px 3px}th:first-child,td:first-child{text-align:left}th{font-size:13px}
+footer{padding:0 4px}#offset:disabled{background:#eee}a{color:#006c67}
+@media(max-width:600px){.controls,.group{grid-template-columns:1fr;gap:5px}.group{margin-bottom:14px}main{padding:22px 10px}th,td{font-size:13px}}
+</style>
+<main>
+<header>RELATIVE INFINITY &nbsp; / &nbsp; SIMULATED PULSES &nbsp; / &nbsp; 15 DEC 2026</header>
+<h1>Can two clocks distinguish wave speeds?</h1>
+<p>Use the first clock to predict the second, without the source motion. Each of the 96 finest-grid records was generated at either <b>c</b> or <b>0.8c</b>. The smaller maximum prediction error wins. Try changing the time assigned to the second receiver.</p>
+<section>
+<div class="controls">
+<label>How to align the records<select id="method">
+<option value="synchronized">Assume the clocks agree</option>
+<option value="electric_timing">Calibrate with electric signals</option>
+<option value="free_timing">Fit a delay for each speed</option>
+<option value="reference_1_free_timing">Fit delays · continuum reference</option>
+<option value="reference_4_free_timing">Fit delays · reference sampled 4×</option>
+</select></label>
+<label>Shift both signals at the second site<select id="offset">
+<option value="">No shift</option><option value="early_">Earlier by 0.03125</option><option value="late_">Later by 0.03125</option>
+</select></label>
+</div>
+<div aria-live="polite"><div id="summary"></div><p id="caption"></p></div>
+<small><i class="key fast"></i> Selected c &nbsp; &nbsp; <i class="key slow"></i> Selected 0.8c</small>
+<div id="plot"></div>
+<small>Each bar shows 48 records with the same input speed. Counts include two time steps for each physical setup. The light travel time between the two radii is 0.12132 in simulation units. The slower wave takes 0.15165.</small>
+</section>
+<section>
+<h2>How much accuracy did the grid buy?</h2>
+<p>The original test requires every sensor to stay below 1% of its own continuum peak for the entire record. The two-clock comparison above is an additional analysis.</p>
+<table><thead><tr><th>Grid</th><th>All sensors below 1%</th><th>Worst error</th><th>Two synchronized clocks<br>select input speed</th></tr></thead><tbody id="grid"></tbody></table>
+<p style="margin:14px 0 0">Only the axial clock and transverse electric field exceeded the limit at 512³. They missed in 28 and 22 cases, with 13 in common. The original numerical target remains unmet.</p>
+</section>
+<footer>These are ideal dipole simulations with calibrated geometry and no detector noise. The electric correction assumes known light speed and a common timing offset for both local instruments. The experiment measures no physical gravity speed. <a href="https://scheduler.invalid/?study=19be398a316147d29aed81b20a602b9e#studies">View the study on Brain</a>.</footer>
+</main>
+<script>
+const data=__ROWS__;
+const el=id=>document.getElementById(id);
+const method=el('method'), offset=el('offset');
+const wins=(r,k)=>r[k][0]<r[k][1];
+function draw(){
+ const m=method.value, free=m.endsWith('free_timing');
+ offset.disabled=free;
+ if(free) offset.value='';
+ const key=offset.value+m, rows=data.filter(r=>r.n===512);
+ el('summary').textContent=rows.filter(r=>wins(r,key)).length+' of 96 records select the input speed';
+ const caption={
+  synchronized:offset.value?'This shift is close to the travel-time difference between the two speeds. Assuming perfect alignment makes the same speed win for every source.':'With known timing, the interval between arrivals separates the two speeds. Try moving the second site’s timestamps earlier or later.',
+  electric_timing:'The two electric traces estimate a common timing correction before either clock prediction is scored. This works for both injected shifts.',
+  free_timing:'Allowing each speed to fit its own delay removes much of the travel-time information. Small shape differences become sensitive to grid error.',
+  reference_1_free_timing:'Replacing the grid fields with continuum predictions for the same emitter histories removes much of the error. The original sampling times remain.',
+  reference_4_free_timing:'Sampling the continuum predictions four times more often resolves the remaining shape differences here. This does not change the production score.'
+ };
+ el('caption').textContent=caption[m];
+ el('plot').innerHTML=['1','0.8'].map(v=>{
+   const g=rows.filter(r=>r.speed===v), a=g.filter(r=>wins(r,key)===(v==='1')).length;
+   const segment=(n,cls)=>n?'<span class="'+cls+'" style="width:'+100*n/g.length+'%">'+n+'</span>':'';
+   return '<div class="group"><b>Input '+(v==='1'?'c':'0.8c')+'</b><div class="bar">'+segment(a,'fast')+segment(g.length-a,'slow')+'</div></div>';
+ }).join('');
+}
+el('grid').innerHTML=[64,128,256,512].map(n=>{
+ const g=data.filter(r=>r.n===n);
+ return '<tr><td>'+n+'³</td><td>'+g.filter(r=>r.max<.01).length+' / 96</td><td>'+(100*Math.max(...g.map(r=>r.max))).toFixed(2)+'%</td><td>'+g.filter(r=>wins(r,'synchronized')).length+' / 96</td></tr>';
+}).join('');
+method.onchange=offset.onchange=draw;
+draw();
+</script></html>

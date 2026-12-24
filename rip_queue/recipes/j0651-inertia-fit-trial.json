@@ -1,0 +1,67 @@
+{
+  "title": "J0651 · stellar inertia on the Gemini exposures",
+  "description": "Fit a single geometry and retain both signed timing predictions",
+  "memory_class": "light",
+  "parameters": {
+    "setting": {
+      "type": "choice",
+      "choices": [
+        "nominal",
+        "sequence",
+        "inclusive",
+        "ensemble",
+        "fine"
+      ],
+      "default": "nominal"
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        5,
+        7
+      ],
+      "default": 5
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "roche",
+        "free_modulation"
+      ],
+      "default": "roche"
+    },
+    "goal": {
+      "type": "choice",
+      "choices": [
+        "shared",
+        "all",
+        "materials",
+        "prompt",
+        "delayed"
+      ],
+      "default": "shared"
+    },
+    "initial": {
+      "type": "choice",
+      "choices": [
+        "optical",
+        "interval"
+      ],
+      "default": "optical"
+    }
+  },
+  "steps": [
+    {
+      "name": "Fit a single geometry and retain both signed timing predictions",
+      "module": "synthesis.relativity.individual.spin.inertia.survey",
+      "args": [
+        "trial",
+        "{setting}",
+        "{radius}",
+        "{shape}",
+        "{goal}",
+        "{initial}"
+      ]
+    }
+  ]
+}

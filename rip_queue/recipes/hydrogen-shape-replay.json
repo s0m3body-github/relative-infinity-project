@@ -1,0 +1,32 @@
+{
+  "title": "Reproduce the two-target satellite nomination before direct solution",
+  "description": "Williams joint calibration on 34 and 36 orbitals with the original bands and a frozen transfer to the detector archive.",
+  "memory_class": "compact",
+  "parameters": {
+    "action": {
+      "type": "choice",
+      "choices": [
+        "replay"
+      ],
+      "default": "replay"
+    },
+    "satellite": {
+      "type": "choice",
+      "choices": [
+        "d1",
+        "d2"
+      ],
+      "default": "d2"
+    }
+  },
+  "steps": [
+    {
+      "name": "Reproduce the two-target satellite nomination before direct solution",
+      "module": "rip_queue.shape_panel",
+      "args": [
+        "replay",
+        "{satellite}"
+      ]
+    }
+  ]
+}

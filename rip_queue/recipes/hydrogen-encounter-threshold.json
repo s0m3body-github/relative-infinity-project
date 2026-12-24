@@ -1,0 +1,7 @@
+{
+  "title":"Does slow-electron access to the excitation encounter also preserve the signed 16.5 eV controls?",
+  "description":"Combine the fixed Lyman-alpha time with three independent threshold shapes for each intermediate angular momentum. Four atomic radii, both spin rules and both 100 eV phase signs remain in the comparison.",
+  "memory_class":"compact",
+  "parameters":{"kind":{"type":"choice","choices":["competition","absorption","centrifugal"],"default":"competition"},"ell":{"type":"integer","min":0,"max":2,"default":1}},
+  "steps":[{"name":"Forecast all measured and reserved detector settings with one entrance rule","module":"rip_queue.encounter_threshold","args":["{kind}","{ell}"]}]
+}

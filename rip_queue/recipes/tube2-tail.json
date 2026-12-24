@@ -1,0 +1,44 @@
+{
+  "title": "Bound unresolved thermal populations with 144 modes",
+  "description": "Propagate a trapped transverse state, retain signed transport and combine detector counts before fitting.",
+  "memory_class": "light",
+  "parameters": {
+    "case": {
+      "type": "choice",
+      "choices": [
+        "15-main",
+        "forward-main",
+        "sliding-main",
+        "trace-main",
+        "weak-main",
+        "strong-main",
+        "15-fine",
+        "15-wide",
+        "15-weaktrap",
+        "15-projected",
+        "forward-projected",
+        "sliding-projected"
+      ],
+      "default": "15-main"
+    },
+    "twist": {
+      "type": "choice",
+      "choices": [
+        "-0.5",
+        "0.5"
+      ],
+      "default": "-0.5"
+    }
+  },
+  "steps": [
+    {
+      "name": "Bound unresolved thermal populations with 144 modes",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.transverse.cloud.tail",
+      "args": [
+        "run",
+        "{case}",
+        "{twist}"
+      ]
+    }
+  ]
+}

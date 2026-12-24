@@ -1,0 +1,81 @@
+{
+  "title": "Check selective atom loss against Stanford counts and contrast at five recoil orders",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "world-pulse-count-run",
+      "grid": {
+        "part": [
+          "tests",
+          "0.25-2-lo",
+          "0.25-2-hi",
+          "0.25-16-lo",
+          "0.25-16-hi",
+          "0.25-30-lo",
+          "0.25-30-hi",
+          "0.25-60-lo",
+          "0.25-60-hi",
+          "0.25-90-lo",
+          "0.25-90-hi",
+          "0.5-2-lo",
+          "0.5-2-hi",
+          "0.5-16-lo",
+          "0.5-16-hi",
+          "0.5-30-lo",
+          "0.5-30-hi",
+          "0.5-60-lo",
+          "0.5-60-hi",
+          "0.5-90-lo",
+          "0.5-90-hi",
+          "1-2-lo",
+          "1-2-hi",
+          "1-16-lo",
+          "1-16-hi",
+          "1-30-lo",
+          "1-30-hi",
+          "1-60-lo",
+          "1-60-hi",
+          "1-90-lo",
+          "1-90-hi",
+          "2-2-lo",
+          "2-2-hi",
+          "2-16-lo",
+          "2-16-hi",
+          "2-30-lo",
+          "2-30-hi",
+          "2-60-lo",
+          "2-60-hi",
+          "2-90-lo",
+          "2-90-hi",
+          "4-2-lo",
+          "4-2-hi",
+          "4-16-lo",
+          "4-16-hi",
+          "4-30-lo",
+          "4-30-hi",
+          "4-60-lo",
+          "4-60-hi",
+          "4-90-lo",
+          "4-90-hi",
+          "8-2-lo",
+          "8-2-hi",
+          "8-16-lo",
+          "8-16-hi",
+          "8-30-lo",
+          "8-30-hi",
+          "8-60-lo",
+          "8-60-hi",
+          "8-90-lo",
+          "8-90-hi"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "world-pulse-count-score",
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

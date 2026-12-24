@@ -1,0 +1,62 @@
+{
+  "title": "Read the detector for the direct witness",
+  "description": "Compare every signed angular observation with the independent fitted full solve.",
+  "memory_class": "light",
+  "parameters": {
+    "action": {
+      "type": "choice",
+      "choices": [
+        "score"
+      ],
+      "default": "score"
+    },
+    "source": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "joint",
+        "protected-12",
+        "protected-joint",
+        "bounded-12",
+        "bounded-joint",
+        "shape-joint",
+        "shape-d1",
+        "shape-d2",
+        "pole-joint"
+      ],
+      "default": "12"
+    },
+    "model": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "34",
+        "36",
+        "radial",
+        "angular"
+      ],
+      "default": "12"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "50",
+        "54.4",
+        "100"
+      ],
+      "default": "50"
+    }
+  },
+  "steps": [
+    {
+      "name": "Read the detector for the direct witness",
+      "module": "rip_queue.matrix_witness",
+      "args": [
+        "{action}",
+        "{source}",
+        "{model}",
+        "{energy}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Compare the same illumination distributions with the earlier exposures",
+  "description": "Compare the same illumination distributions with the earlier exposures",
+  "memory_class": "light",
+  "parameters": {
+    "series": {
+      "type": "choice",
+      "choices": [
+        "early",
+        "slopes",
+        "curve"
+      ],
+      "default": "early"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare the same illumination distributions with the earlier exposures",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.transverse.cloud.resolve.beam.series.review",
+      "args": [
+        "{series}"
+      ]
+    }
+  ]
+}

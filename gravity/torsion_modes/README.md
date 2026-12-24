@@ -1,0 +1,17 @@
+# Does the torsion-balance offset follow the torque or the measurement mode?
+
+NIST measured the attraction of source masses by letting a pendulum turn freely and by holding it in place with an electrostatic servo. The corrected free-minus-servo estimate of G is **+56.78 ± 29.42 ppm** for copper sources and **+149.68 ± 91.98 ppm** for sapphire. A common static gravitational torque supplies the same G in both modes after the published corrections. The residual tests the response of the complete instrument. The NIST team also reports a roughly 250 ppm shift from the corrected BIPM Mark II result after changes to the balance. [NIST measurement, Tables 2 and 15–19](https://doi.org/10.1088/1681-7575/ae570f) · [Mark II correction](https://doi.org/10.1103/PhysRevLett.113.039901)
+
+We calibrated two alternatives on copper and applied them to sapphire. Both source results were published together and were known before this calculation. The quoted uncertainty belongs to **prediction minus measurement** and includes the correlations among all four determinations.
+
+| Assumption | Predicted sapphire free minus servo | Prediction minus observed |
+| --- | ---: | ---: |
+| Unbiased response to a common static torque | 0.00 ppm | −149.68 ± 91.98 ppm |
+| Same additive torque in the source-position difference | +126.68 ppm | **−23.00 ± 103.48 ppm** |
+| Same multiplicative gain between modes | +56.78 ppm | **−92.90 ± 91.66 ppm** |
+
+For the additive model, the torque produced per unit G is proportional to source mass times the geometric factor Γ divided by the source radius. The ratio for copper over sapphire is **2.23088** from the listed masses and measured geometry, averaging the three copper angles. A given extra torque therefore looks like a larger change in G with sapphire. A torque constant throughout a source-position reversal cancels in that difference. The offset model concerns an extra contribution that survives the reversal. For a common fractional gain the copper ratio G_free/G_servo multiplies the sapphire servo reading. These alternatives differ by only 69.90 ppm on sapphire. Its existing uncertainty accommodates both, as well as a zero offset at the 95% level. [Transcribed inputs, gradients and covariance](comparison.py)
+
+The calculation uses the relative standard uncertainties and six correlation coefficients in Table 18 before the authors' added allowance for unexplained variation. Each reported ppm is relative to the same numerical G unit, 6.67430 × 10⁻¹¹ m³ kg⁻¹ s⁻². The torque conversion uses the nominal geometry. Taking any single copper orientation changes the additive forecast by less than 0.04 ppm. The raw torque differences in Table 15 have statistical errors only. The authors report about +1.8 ± 0.3 pN m for copper and +2.1 ± 0.3 pN m for sapphire. The formal total errors above govern the comparison. A third independently characterized torque amplitude, or an independently driven torque of known magnitude under both readouts, could separate a constant offset from a gain. Pressure, thermal torque and angle-readout corrections would have to travel with that measurement. [Experimental description and controls](https://www.nist.gov/publications/redetermination-gravitational-constant-bipm-torsion-balance-nist)
+
+Run `python3 -S -m gravity.torsion_modes.comparison` for the two calibrations, the three signed forecasts and their propagated uncertainties. This apparatus diagnostic uses one campaign and has no separate fundamental-gravity score in the simulator.

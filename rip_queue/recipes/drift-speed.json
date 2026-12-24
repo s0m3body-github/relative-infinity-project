@@ -1,0 +1,61 @@
+{
+  "title": "Short cycles · where does the image shift first change?",
+  "description": "Match four periods and six spatial resolutions to two direct integrations. Compare independent return periods, step sizes and a uniform energy offset.",
+  "memory_class": "light",
+  "parameters": {
+    "path": {
+      "type": "choice",
+      "choices": [
+        "fast2",
+        "fast5",
+        "fast12",
+        "fast30"
+      ],
+      "default": "fast2"
+    },
+    "sites": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "16",
+        "20",
+        "28",
+        "40",
+        "56"
+      ],
+      "default": "12"
+    },
+    "setting": {
+      "type": "choice",
+      "choices": [
+        "slice",
+        "double",
+        "4a",
+        "4b",
+        "4c",
+        "3a",
+        "3b",
+        "3c",
+        "6a",
+        "6b",
+        "6c",
+        "offseta",
+        "offsetb",
+        "offsetc"
+      ],
+      "default": "slice"
+    }
+  },
+  "steps": [
+    {
+      "name": "Short cycles · where does the image shift first change?",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.speed",
+      "args": [
+        "trial",
+        "{path}",
+        "{sites}",
+        "{setting}"
+      ]
+    }
+  ]
+}

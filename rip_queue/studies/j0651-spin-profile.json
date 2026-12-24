@@ -1,0 +1,42 @@
+{
+  "title": "J0651 · optical cost of exactly overlapping decay rates",
+  "stages": [
+    {
+      "name": "profiles",
+      "recipe": "j0651-spin-profile",
+      "grid": {
+        "setting": [
+          "nominal",
+          "sequence",
+          "inclusive",
+          "ensemble",
+          "fine"
+        ],
+        "radius": [
+          5,
+          7
+        ],
+        "shape": [
+          "roche",
+          "free_modulation"
+        ],
+        "goal": [
+          "shared",
+          "overlap",
+          "central"
+        ],
+        "initial": [
+          "optical",
+          "interval"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "j0651-spin-summary",
+      "after": [
+        "profiles"
+      ]
+    }
+  ]
+}

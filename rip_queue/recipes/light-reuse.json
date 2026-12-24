@@ -1,0 +1,34 @@
+{
+  "title": "Rebuild each nominal camera exposure without repeating dynamics",
+  "description": "Rebuild each nominal camera exposure without repeating dynamics",
+  "memory_class": "light",
+  "parameters": {
+    "drive": {
+      "type": "choice",
+      "choices": [
+        "2.5",
+        "5",
+        "15",
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "forward",
+        "sliding"
+      ],
+      "default": "2.5"
+    }
+  },
+  "steps": [
+    {
+      "name": "Rebuild each nominal camera exposure without repeating dynamics",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.transverse.cloud.resolve.beam.series.measurement",
+      "args": [
+        "archive",
+        "{drive}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "title": "J0651 · Hermes 2019 timing and revised optics",
+  "description": "Enclose the fastest decay over the full four-dimensional optical box",
+  "memory_class": "light",
+  "parameters": {
+    "calibration": {
+      "type": "choice",
+      "choices": [
+        "brown",
+        "spectra",
+        "light"
+      ],
+      "default": "brown"
+    },
+    "width": {
+      "type": "choice",
+      "choices": [
+        1,
+        2
+      ],
+      "default": 1
+    },
+    "tile": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Enclose the fastest decay over the full four-dimensional optical box",
+      "module": "synthesis.relativity.individual.spin.inertia.hermes",
+      "args": [
+        "trials",
+        "{calibration}",
+        "{width}",
+        "{tile}"
+      ]
+    }
+  ]
+}

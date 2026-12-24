@@ -1,0 +1,40 @@
+{
+  "title": "GR/SR parity · angular momentum from nested shells to binary clocks",
+  "stages": [
+    {
+      "name": "spin",
+      "recipe": "motion-spin",
+      "grid": {
+        "law": [
+          "stress",
+          "bare",
+          "unloaded"
+        ],
+        "shape": [
+          "uniform",
+          "smooth",
+          "peaked",
+          "sine"
+        ],
+        "radius": [
+          100,
+          105,
+          110,
+          115,
+          120,
+          125,
+          130,
+          135,
+          140
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "motion-spin-score",
+      "after": [
+        "spin"
+      ]
+    }
+  ]
+}

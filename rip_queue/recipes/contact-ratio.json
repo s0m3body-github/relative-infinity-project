@@ -1,0 +1,45 @@
+{
+  "title": "Calibrated spin competition",
+  "description": "Two separate neighbours, an overlap scan, a signed tagged contrast and withheld joint settings. Preserve shared calibration errors.",
+  "memory_class": "light",
+  "parameters": {
+    "corr": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "0.5",
+        "0.9"
+      ],
+      "default": "0"
+    },
+    "part": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Calibrated spin competition",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.competition",
+      "args": [
+        "trial",
+        "{corr}",
+        "{part}"
+      ]
+    }
+  ]
+}

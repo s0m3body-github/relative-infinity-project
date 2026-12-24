@@ -1,0 +1,29 @@
+{
+  "title": "J1537 decay with two Solar heights",
+  "stages": [
+    {
+      "name": "cells",
+      "recipe": "j1537-height",
+      "grid": {
+        "model": [
+          "PJM17_best",
+          "Piffl14",
+          "BT08",
+          "DB98Mod3"
+        ],
+        "scheme": [
+          "paired",
+          "nearby",
+          "gaussian"
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "j1537-height-score",
+      "after": [
+        "cells"
+      ]
+    }
+  ]
+}

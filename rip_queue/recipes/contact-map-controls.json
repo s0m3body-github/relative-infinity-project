@@ -1,0 +1,55 @@
+{
+  "title": "Reversals and uniform shift",
+  "description": "Match one complete occupied-state map, compare cut current, image and band populations before versus after the first rapid crossing.",
+  "memory_class": "light",
+  "parameters": {
+    "ms": {
+      "type": "choice",
+      "choices": [
+        "2.5",
+        "5"
+      ],
+      "default": "2.5"
+    },
+    "level": {
+      "type": "choice",
+      "choices": [
+        "coarse",
+        "short",
+        "middle",
+        "time",
+        "fine",
+        "tight",
+        "wide"
+      ],
+      "default": "coarse"
+    },
+    "arm": {
+      "type": "choice",
+      "choices": [
+        "bare",
+        "preShift",
+        "postShift",
+        "preMirror",
+        "postMirror",
+        "preBack",
+        "postBack",
+        "preLong",
+        "postLong"
+      ],
+      "default": "bare"
+    }
+  },
+  "steps": [
+    {
+      "name": "Reversals and uniform shift",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.compare",
+      "args": [
+        "trial",
+        "{ms}",
+        "{level}",
+        "{arm}"
+      ]
+    }
+  ]
+}

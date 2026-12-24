@@ -1,0 +1,25 @@
+{
+  "title": "Hidden Phase · Verified field histories",
+  "description": "Package recorded readings without any interpolation and test the lossless round trip",
+  "memory_class": "light",
+  "parameters": {
+    "series": {
+      "type": "choice",
+      "choices": [
+        "panel",
+        "launch",
+        "sensitive"
+      ],
+      "default": "panel"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check the roster, source hashes and archived values",
+      "module": "repo.publication.field_export",
+      "args": [
+        "{series}"
+      ]
+    }
+  ]
+}

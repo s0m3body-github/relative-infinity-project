@@ -19,7 +19,9 @@ class CollisionTests(TestCase):
         self.assertEqual(discrete - F(1, 7), F(4, 315))
 
     def test_external_calibration_and_conventional_control_share_the_fifty_bands(self):
-        report = records.report()
+        from simulator.evidence import evaluate
+
+        (report,) = evaluate(case="spt-electron-scale")
         self.assertEqual(
             (report["status"], report["standard"]["status"]), ("PASS", "GAP")
         )
@@ -29,7 +31,9 @@ class CollisionTests(TestCase):
         self.assertAlmostEqual(report["metrics"]["chi_squared"], 47.6815, places=3)
 
     def test_firas_frequency_covariance_and_transition_branch(self):
-        report = reservoir.report()
+        from simulator.evidence import evaluate
+
+        (report,) = evaluate(case="firas-electron-energy")
         self.assertEqual(
             (report["status"], report["standard"]["status"]), ("GAP", "PASS")
         )

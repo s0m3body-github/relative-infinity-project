@@ -1,0 +1,27 @@
+{
+  "title": "J0651 · Gemini instrument controls",
+  "stages": [
+    {
+      "name": "controls",
+      "recipe": "gemini-control",
+      "grid": {
+        "part": [
+          "archive",
+          "ref",
+          "star2",
+          "star3",
+          "star4",
+          "target",
+          "tests"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "gemini-control-score",
+      "after": [
+        "controls"
+      ]
+    }
+  ]
+}

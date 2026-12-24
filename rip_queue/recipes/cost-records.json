@@ -1,0 +1,58 @@
+{
+  "title": "Check the entire receiver record for changes with a fresh remote input",
+  "description": "Check the entire receiver record for changes with a fresh remote input",
+  "memory_class": "light",
+  "parameters": {
+    "axis": {
+      "type": "choice",
+      "choices": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "default": "X"
+    },
+    "alpha": {
+      "type": "choice",
+      "choices": [
+        "0.2",
+        "-0.2",
+        "0",
+        "0.05",
+        "-0.05"
+      ],
+      "default": "0.2"
+    },
+    "p": {
+      "type": "choice",
+      "choices": [
+        "0.5",
+        "0.25"
+      ],
+      "default": "0.5"
+    },
+    "seed": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check the entire receiver record for changes with a fresh remote input",
+      "module": "foundations.local_dynamics.entanglement.transfer.cost.batch",
+      "args": [
+        "records",
+        "{axis}",
+        "{alpha}",
+        "{p}",
+        "{seed}"
+      ]
+    }
+  ]
+}

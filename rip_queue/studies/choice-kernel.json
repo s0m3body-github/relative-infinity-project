@@ -1,0 +1,40 @@
+{
+  "title": "Hajduch · Project shared directions onto the Delft and NIST analyzers",
+  "stages": [
+    {
+      "name": "records",
+      "recipe": "choice-kernel",
+      "grid": {
+        "dimension": [
+          "3",
+          "2",
+          "4",
+          "5",
+          "8",
+          "16"
+        ],
+        "count": [
+          "2",
+          "3",
+          "4",
+          "8"
+        ],
+        "buckets": [
+          "0",
+          "2",
+          "4",
+          "16",
+          "64",
+          "256"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "choice-kernel-score",
+      "after": [
+        "records"
+      ]
+    }
+  ]
+}

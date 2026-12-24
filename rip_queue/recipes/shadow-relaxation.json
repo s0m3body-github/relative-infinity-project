@@ -1,0 +1,36 @@
+{
+  "title": "Can local balanced swaps prepare a compatible shadow?",
+  "description": "Transfer balanced, locally cooled rings from two initial preparations to the same Sgr A* and M87 image intervals.",
+  "memory_class": "light",
+  "steps": [
+    {
+      "name": "Evolve the conserved local exchange",
+      "module": "rip_queue.shadow_relaxation",
+      "args": [
+        "{sites}",
+        "{penalty}"
+      ]
+    }
+  ],
+  "parameters": {
+    "sites": {
+      "type": "choice",
+      "choices": [
+        "16",
+        "64",
+        "256"
+      ],
+      "default": "16"
+    },
+    "penalty": {
+      "type": "choice",
+      "choices": [
+        "1",
+        "1/8",
+        "1/16",
+        "0"
+      ],
+      "default": "1"
+    }
+  }
+}

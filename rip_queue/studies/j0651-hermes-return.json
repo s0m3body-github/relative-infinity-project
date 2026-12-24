@@ -1,0 +1,79 @@
+{
+  "title": "J0651 · complete the 2019 comparison with both printed units",
+  "stages": [
+    {
+      "name": "controls",
+      "recipe": "j0651-hermes-retain"
+    },
+    {
+      "name": "witness",
+      "recipe": "j0651-hermes-witness",
+      "grid": {
+        "calibration": [
+          "brown",
+          "spectra",
+          "light"
+        ],
+        "width": [
+          1,
+          2
+        ]
+      },
+      "after": [
+        "controls"
+      ]
+    },
+    {
+      "name": "trials",
+      "recipe": "j0651-hermes-trials",
+      "grid": {
+        "calibration": [
+          "brown",
+          "spectra",
+          "light"
+        ],
+        "width": [
+          1,
+          2
+        ],
+        "tile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "after": [
+        "controls"
+      ]
+    },
+    {
+      "name": "score",
+      "recipe": "j0651-hermes-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    },
+    {
+      "name": "examples",
+      "recipe": "j0651-hermes-examples",
+      "grid": {},
+      "after": [
+        "witness"
+      ]
+    }
+  ]
+}

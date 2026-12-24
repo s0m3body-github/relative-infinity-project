@@ -1,0 +1,46 @@
+{
+  "title": "J1757 distance, Galactic acceleration and receiver drift",
+  "stages": [
+    {
+      "name": "models",
+      "recipe": "action-distance-drift",
+      "grid": {
+        "law": [
+          "stress",
+          "bare",
+          "unloaded"
+        ],
+        "shape": [
+          "uniform",
+          "smooth",
+          "peaked",
+          "sine"
+        ],
+        "radius": [
+          100,
+          105,
+          110,
+          115,
+          120,
+          125,
+          130,
+          135,
+          140
+        ],
+        "solution": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "action-distance-drift-score",
+      "after": [
+        "models"
+      ]
+    }
+  ]
+}

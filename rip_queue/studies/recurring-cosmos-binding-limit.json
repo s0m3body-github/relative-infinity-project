@@ -1,0 +1,57 @@
+{
+  "title": "Resolve the predicted weak shared-clock sign on three ring lengths",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "recurring-cosmos-binding-limit-run",
+      "grid": {
+        "part": [
+          "256_0.001_fine",
+          "256_0.001_coarse",
+          "256_0.002_fine",
+          "256_0.002_coarse",
+          "256_0.004_fine",
+          "256_0.004_coarse",
+          "256_0.008_fine",
+          "256_0.008_coarse",
+          "256_0.016_fine",
+          "256_0.016_coarse",
+          "256_0_fine",
+          "256_0_coarse",
+          "384_0.001_fine",
+          "384_0.001_coarse",
+          "384_0.002_fine",
+          "384_0.002_coarse",
+          "384_0.004_fine",
+          "384_0.004_coarse",
+          "384_0.008_fine",
+          "384_0.008_coarse",
+          "384_0.016_fine",
+          "384_0.016_coarse",
+          "384_0_fine",
+          "384_0_coarse",
+          "128_0.001_fine",
+          "128_0.001_coarse",
+          "128_0.002_fine",
+          "128_0.002_coarse",
+          "128_0.004_fine",
+          "128_0.004_coarse",
+          "128_0.008_fine",
+          "128_0.008_coarse",
+          "128_0.016_fine",
+          "128_0.016_coarse",
+          "128_0_fine",
+          "128_0_coarse"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "recurring-cosmos-binding-limit-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

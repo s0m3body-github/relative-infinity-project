@@ -1,0 +1,13 @@
+{
+  "title": "Timed Bragg recoil and the nine Stanford runs",
+  "description": "Carry all 54 braking kicks into the splitter separation and compare resolved interferometer trajectories with the measured narrow and wide phases.",
+  "memory_class": "light",
+  "parameters": {
+    "clock": {"type": "choice", "choices": ["pre-brake","at-splitter","drift"], "default": "pre-brake"},
+    "kick_us": {"type": "integer", "min": 0, "max": 6000, "default": 0},
+    "resolution": {"type": "choice", "choices": ["coarse","fine"], "default": "fine"}
+  },
+  "steps": [
+    {"name": "Resolve both input and output ports and score the shared preparation", "module": "rip_queue.bragg_pulse", "args": ["{clock}","{kick_us}","{resolution}"]}
+  ]
+}

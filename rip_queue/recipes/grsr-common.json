@@ -1,0 +1,55 @@
+{
+  "title": "S2 · one exterior per calibration",
+  "description": "Use the same clock, ruler and stellar calibration in each spectrum and visibility forecast. Check the alternating contact exterior at three resolutions.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "harmonic",
+        "exp",
+        "gr",
+        "alternating"
+      ],
+      "default": "harmonic"
+    },
+    "case": {
+      "type": "choice",
+      "choices": [
+        "primary",
+        "correlated",
+        "flagged",
+        "frame-0",
+        "frame-1",
+        "frame-2",
+        "frame-3",
+        "frame-4",
+        "frame-5",
+        "frame-6",
+        "frame-7"
+      ],
+      "default": "primary"
+    },
+    "n": {
+      "type": "choice",
+      "choices": [
+        112,
+        224,
+        336
+      ],
+      "default": 112
+    }
+  },
+  "steps": [
+    {
+      "name": "S2 · one exterior per calibration",
+      "module": "synthesis.relativity.parity.cross",
+      "args": [
+        "read",
+        "{law}",
+        "{case}",
+        "{n}"
+      ]
+    }
+  ]
+}

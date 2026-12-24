@@ -1,0 +1,29 @@
+{
+  "title": "Hidden Phase · Independent Fourier controls",
+  "stages": [
+    {
+      "name": "calibrate",
+      "recipe": "recurring-phase-control-run",
+      "grid": {
+        "case": [
+          "0",
+          "1",
+          "2"
+        ],
+        "level": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "recurring-phase-control-score",
+      "after": [
+        "calibrate"
+      ]
+    }
+  ]
+}

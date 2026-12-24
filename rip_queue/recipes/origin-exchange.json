@@ -1,0 +1,76 @@
+{
+  "title": "Propagate a shared local phase store through both pulse conditions",
+  "parameters": {
+    "mode": {
+      "type": "choice",
+      "choices": [
+        "mixed",
+        "relax",
+        "rotate"
+      ],
+      "default": "mixed"
+    },
+    "resolution": {
+      "type": "choice",
+      "choices": [
+        "fine",
+        "middle",
+        "coarse"
+      ],
+      "default": "fine"
+    },
+    "timing": {
+      "type": "choice",
+      "choices": [
+        "single",
+        "double"
+      ],
+      "default": "single"
+    },
+    "sensor": {
+      "type": "choice",
+      "choices": [
+        "component",
+        "length",
+        "raw"
+      ],
+      "default": "component"
+    },
+    "split": {
+      "type": "choice",
+      "choices": [
+        "short",
+        "opposite",
+        "interleaved"
+      ],
+      "default": "short"
+    },
+    "errors": {
+      "type": "choice",
+      "choices": [
+        "common",
+        "partial",
+        "independent"
+      ],
+      "default": "common"
+    }
+  },
+  "steps": [
+    {
+      "name": "Calibrated transfer",
+      "module": "foundations.local_dynamics.entanglement.transfer.cost.local.tasks",
+      "args": [
+        "exchange",
+        "run",
+        "{mode}",
+        "{resolution}",
+        "{timing}",
+        "{sensor}",
+        "{split}",
+        "{errors}"
+      ]
+    }
+  ],
+  "description": "Propagate a shared local phase store through both pulse conditions",
+  "memory_class": "light"
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Score joint position and velocity residuals",
+  "description": "One S2 orbit with pre-2018 calibration, withheld spectra and astrometry. Nonlinear bootstrap, fixed clock and refitted omitted-clock control.",
+  "memory_class": "light",
+  "parameters": {
+    "case": {
+      "type": "choice",
+      "choices": [
+        "primary",
+        "correlated",
+        "flagged",
+        "frame-0",
+        "frame-1",
+        "frame-2",
+        "frame-3",
+        "frame-4",
+        "frame-5",
+        "frame-6",
+        "frame-7"
+      ],
+      "default": "primary"
+    }
+  },
+  "steps": [
+    {
+      "name": "Score joint position and velocity residuals",
+      "module": "gravity.orbits.s2_redshift.joint",
+      "args": [
+        "panel",
+        "{case}"
+      ]
+    }
+  ]
+}

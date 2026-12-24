@@ -1,0 +1,32 @@
+{
+  "title": "Transfer the smallest passing interaction cap",
+  "description": "Nominate by increasing physical operator norm and retain an explicit near miss if the bounded search yields no passing point.",
+  "memory_class": "light",
+  "parameters": {
+    "action": {
+      "type": "choice",
+      "choices": [
+        "freeze"
+      ],
+      "default": "freeze"
+    },
+    "source": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "joint"
+      ],
+      "default": "12"
+    }
+  },
+  "steps": [
+    {
+      "name": "Transfer the smallest passing interaction cap",
+      "module": "rip_queue.strength_transfer",
+      "args": [
+        "{action}",
+        "{source}"
+      ]
+    }
+  ]
+}

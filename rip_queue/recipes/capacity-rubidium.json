@@ -1,0 +1,30 @@
+{
+  "title": "A rubidium clock in orbit and in free fall",
+  "description": "Carry the kinetic curvature into GPS clock modulation, the 85/87 isotope fall and the two hyperfine states. Compare three assignments of work.",
+  "memory_class": "light",
+  "parameters": {
+    "stages": {
+      "type": "choice",
+      "choices": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        12,
+        16,
+        24
+      ],
+      "default": 2
+    }
+  },
+  "steps": [
+    {
+      "name": "A rubidium clock in orbit and in free fall",
+      "module": "gravity.material_universality.exchange_clock.capacity.rubidium",
+      "args": [
+        "{stages}"
+      ]
+    }
+  ]
+}

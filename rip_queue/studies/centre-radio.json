@@ -1,0 +1,905 @@
+{
+  "title": "Sgr A* · stellar orbit to radio baselines and false matches",
+  "stages": [
+    {
+      "name": "exp-primary",
+      "recipe": "centre-stellar",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "primary"
+        ]
+      }
+    },
+    {
+      "name": "light-exp-primary",
+      "recipe": "centre-rays",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "primary"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      },
+      "after": [
+        "exp-primary"
+      ]
+    },
+    {
+      "name": "read-exp-primary",
+      "recipe": "centre-transfer-panel",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "primary"
+        ]
+      },
+      "after": [
+        "light-exp-primary"
+      ]
+    },
+    {
+      "name": "exp-correlated",
+      "recipe": "centre-stellar",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "correlated"
+        ]
+      }
+    },
+    {
+      "name": "light-exp-correlated",
+      "recipe": "centre-rays",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "correlated"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      },
+      "after": [
+        "exp-correlated"
+      ]
+    },
+    {
+      "name": "read-exp-correlated",
+      "recipe": "centre-transfer-panel",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "correlated"
+        ]
+      },
+      "after": [
+        "light-exp-correlated"
+      ]
+    },
+    {
+      "name": "exp-frame-0",
+      "recipe": "centre-stellar",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "frame-0"
+        ]
+      }
+    },
+    {
+      "name": "light-exp-frame-0",
+      "recipe": "centre-rays",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "frame-0"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      },
+      "after": [
+        "exp-frame-0"
+      ]
+    },
+    {
+      "name": "read-exp-frame-0",
+      "recipe": "centre-transfer-panel",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "frame-0"
+        ]
+      },
+      "after": [
+        "light-exp-frame-0"
+      ]
+    },
+    {
+      "name": "gr-primary",
+      "recipe": "centre-stellar",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "primary"
+        ]
+      }
+    },
+    {
+      "name": "light-gr-primary",
+      "recipe": "centre-rays",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "primary"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      },
+      "after": [
+        "gr-primary"
+      ]
+    },
+    {
+      "name": "read-gr-primary",
+      "recipe": "centre-transfer-panel",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "primary"
+        ]
+      },
+      "after": [
+        "light-gr-primary"
+      ]
+    },
+    {
+      "name": "gr-correlated",
+      "recipe": "centre-stellar",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "correlated"
+        ]
+      }
+    },
+    {
+      "name": "light-gr-correlated",
+      "recipe": "centre-rays",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "correlated"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      },
+      "after": [
+        "gr-correlated"
+      ]
+    },
+    {
+      "name": "read-gr-correlated",
+      "recipe": "centre-transfer-panel",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "correlated"
+        ]
+      },
+      "after": [
+        "light-gr-correlated"
+      ]
+    },
+    {
+      "name": "gr-frame-0",
+      "recipe": "centre-stellar",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "frame-0"
+        ]
+      }
+    },
+    {
+      "name": "light-gr-frame-0",
+      "recipe": "centre-rays",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "frame-0"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      },
+      "after": [
+        "gr-frame-0"
+      ]
+    },
+    {
+      "name": "read-gr-frame-0",
+      "recipe": "centre-transfer-panel",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "frame-0"
+        ]
+      },
+      "after": [
+        "light-gr-frame-0"
+      ]
+    },
+    {
+      "name": "reciprocal-primary",
+      "recipe": "centre-stellar",
+      "grid": {
+        "law": [
+          "reciprocal"
+        ],
+        "case": [
+          "primary"
+        ]
+      }
+    },
+    {
+      "name": "light-reciprocal-primary",
+      "recipe": "centre-rays",
+      "grid": {
+        "law": [
+          "reciprocal"
+        ],
+        "case": [
+          "primary"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      },
+      "after": [
+        "reciprocal-primary"
+      ]
+    },
+    {
+      "name": "read-reciprocal-primary",
+      "recipe": "centre-transfer-panel",
+      "grid": {
+        "law": [
+          "reciprocal"
+        ],
+        "case": [
+          "primary"
+        ]
+      },
+      "after": [
+        "light-reciprocal-primary"
+      ]
+    },
+    {
+      "name": "reciprocal-correlated",
+      "recipe": "centre-stellar",
+      "grid": {
+        "law": [
+          "reciprocal"
+        ],
+        "case": [
+          "correlated"
+        ]
+      }
+    },
+    {
+      "name": "light-reciprocal-correlated",
+      "recipe": "centre-rays",
+      "grid": {
+        "law": [
+          "reciprocal"
+        ],
+        "case": [
+          "correlated"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      },
+      "after": [
+        "reciprocal-correlated"
+      ]
+    },
+    {
+      "name": "read-reciprocal-correlated",
+      "recipe": "centre-transfer-panel",
+      "grid": {
+        "law": [
+          "reciprocal"
+        ],
+        "case": [
+          "correlated"
+        ]
+      },
+      "after": [
+        "light-reciprocal-correlated"
+      ]
+    },
+    {
+      "name": "reciprocal-frame-0",
+      "recipe": "centre-stellar",
+      "grid": {
+        "law": [
+          "reciprocal"
+        ],
+        "case": [
+          "frame-0"
+        ]
+      }
+    },
+    {
+      "name": "light-reciprocal-frame-0",
+      "recipe": "centre-rays",
+      "grid": {
+        "law": [
+          "reciprocal"
+        ],
+        "case": [
+          "frame-0"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      },
+      "after": [
+        "reciprocal-frame-0"
+      ]
+    },
+    {
+      "name": "read-reciprocal-frame-0",
+      "recipe": "centre-transfer-panel",
+      "grid": {
+        "law": [
+          "reciprocal"
+        ],
+        "case": [
+          "frame-0"
+        ]
+      },
+      "after": [
+        "light-reciprocal-frame-0"
+      ]
+    },
+    {
+      "name": "flat-primary",
+      "recipe": "centre-stellar",
+      "grid": {
+        "law": [
+          "flat"
+        ],
+        "case": [
+          "primary"
+        ]
+      }
+    },
+    {
+      "name": "light-flat-primary",
+      "recipe": "centre-rays",
+      "grid": {
+        "law": [
+          "flat"
+        ],
+        "case": [
+          "primary"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      },
+      "after": [
+        "flat-primary"
+      ]
+    },
+    {
+      "name": "read-flat-primary",
+      "recipe": "centre-transfer-panel",
+      "grid": {
+        "law": [
+          "flat"
+        ],
+        "case": [
+          "primary"
+        ]
+      },
+      "after": [
+        "light-flat-primary"
+      ]
+    },
+    {
+      "name": "flat-correlated",
+      "recipe": "centre-stellar",
+      "grid": {
+        "law": [
+          "flat"
+        ],
+        "case": [
+          "correlated"
+        ]
+      }
+    },
+    {
+      "name": "light-flat-correlated",
+      "recipe": "centre-rays",
+      "grid": {
+        "law": [
+          "flat"
+        ],
+        "case": [
+          "correlated"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      },
+      "after": [
+        "flat-correlated"
+      ]
+    },
+    {
+      "name": "read-flat-correlated",
+      "recipe": "centre-transfer-panel",
+      "grid": {
+        "law": [
+          "flat"
+        ],
+        "case": [
+          "correlated"
+        ]
+      },
+      "after": [
+        "light-flat-correlated"
+      ]
+    },
+    {
+      "name": "flat-frame-0",
+      "recipe": "centre-stellar",
+      "grid": {
+        "law": [
+          "flat"
+        ],
+        "case": [
+          "frame-0"
+        ]
+      }
+    },
+    {
+      "name": "light-flat-frame-0",
+      "recipe": "centre-rays",
+      "grid": {
+        "law": [
+          "flat"
+        ],
+        "case": [
+          "frame-0"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      },
+      "after": [
+        "flat-frame-0"
+      ]
+    },
+    {
+      "name": "read-flat-frame-0",
+      "recipe": "centre-transfer-panel",
+      "grid": {
+        "law": [
+          "flat"
+        ],
+        "case": [
+          "frame-0"
+        ]
+      },
+      "after": [
+        "light-flat-frame-0"
+      ]
+    },
+    {
+      "name": "quadratic-primary",
+      "recipe": "centre-stellar",
+      "grid": {
+        "law": [
+          "quadratic"
+        ],
+        "case": [
+          "primary"
+        ]
+      }
+    },
+    {
+      "name": "light-quadratic-primary",
+      "recipe": "centre-rays",
+      "grid": {
+        "law": [
+          "quadratic"
+        ],
+        "case": [
+          "primary"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      },
+      "after": [
+        "quadratic-primary"
+      ]
+    },
+    {
+      "name": "read-quadratic-primary",
+      "recipe": "centre-transfer-panel",
+      "grid": {
+        "law": [
+          "quadratic"
+        ],
+        "case": [
+          "primary"
+        ]
+      },
+      "after": [
+        "light-quadratic-primary"
+      ]
+    },
+    {
+      "name": "quadratic-correlated",
+      "recipe": "centre-stellar",
+      "grid": {
+        "law": [
+          "quadratic"
+        ],
+        "case": [
+          "correlated"
+        ]
+      }
+    },
+    {
+      "name": "light-quadratic-correlated",
+      "recipe": "centre-rays",
+      "grid": {
+        "law": [
+          "quadratic"
+        ],
+        "case": [
+          "correlated"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      },
+      "after": [
+        "quadratic-correlated"
+      ]
+    },
+    {
+      "name": "read-quadratic-correlated",
+      "recipe": "centre-transfer-panel",
+      "grid": {
+        "law": [
+          "quadratic"
+        ],
+        "case": [
+          "correlated"
+        ]
+      },
+      "after": [
+        "light-quadratic-correlated"
+      ]
+    },
+    {
+      "name": "quadratic-frame-0",
+      "recipe": "centre-stellar",
+      "grid": {
+        "law": [
+          "quadratic"
+        ],
+        "case": [
+          "frame-0"
+        ]
+      }
+    },
+    {
+      "name": "light-quadratic-frame-0",
+      "recipe": "centre-rays",
+      "grid": {
+        "law": [
+          "quadratic"
+        ],
+        "case": [
+          "frame-0"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      },
+      "after": [
+        "quadratic-frame-0"
+      ]
+    },
+    {
+      "name": "read-quadratic-frame-0",
+      "recipe": "centre-transfer-panel",
+      "grid": {
+        "law": [
+          "quadratic"
+        ],
+        "case": [
+          "frame-0"
+        ]
+      },
+      "after": [
+        "light-quadratic-frame-0"
+      ]
+    },
+    {
+      "name": "sky",
+      "recipe": "centre-transfer-score",
+      "after": [
+        "read-exp-primary",
+        "read-exp-correlated",
+        "read-exp-frame-0",
+        "read-gr-primary",
+        "read-gr-correlated",
+        "read-gr-frame-0",
+        "read-reciprocal-primary",
+        "read-reciprocal-correlated",
+        "read-reciprocal-frame-0",
+        "read-flat-primary",
+        "read-flat-correlated",
+        "read-flat-frame-0",
+        "read-quadratic-primary",
+        "read-quadratic-correlated",
+        "read-quadratic-frame-0"
+      ]
+    },
+    {
+      "name": "substitutions",
+      "recipe": "centre-substitute",
+      "grid": {
+        "source": [
+          "exp",
+          "gr",
+          "reciprocal",
+          "flat",
+          "quadratic"
+        ],
+        "trial": [
+          "exp",
+          "gr",
+          "reciprocal",
+          "flat",
+          "quadratic"
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      },
+      "after": [
+        "exp-primary",
+        "gr-primary",
+        "reciprocal-primary",
+        "flat-primary",
+        "quadratic-primary"
+      ]
+    },
+    {
+      "name": "ambiguity",
+      "recipe": "centre-ambiguity",
+      "after": [
+        "substitutions"
+      ]
+    }
+  ]
+}

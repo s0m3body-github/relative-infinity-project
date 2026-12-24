@@ -1,0 +1,36 @@
+{
+  "title": "Compare Hann and uniform windows on the same recorded signals",
+  "description": "Compare Hann and uniform windows on the same recorded signals",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "1",
+        "0",
+        "0.5",
+        "linear"
+      ],
+      "default": "1"
+    },
+    "resolution": {
+      "type": "choice",
+      "choices": [
+        "16",
+        "32",
+        "64"
+      ],
+      "default": "16"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare Hann and uniform windows on the same recorded signals",
+      "module": "synthesis.consolidation.returns.pattern.weighting",
+      "args": [
+        "{law}",
+        "{resolution}"
+      ]
+    }
+  ]
+}

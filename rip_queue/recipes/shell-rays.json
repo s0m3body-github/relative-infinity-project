@@ -1,0 +1,67 @@
+{
+  "title": "Propagate paired ticks along perturbed paths by normal modes",
+  "description": "Propagate paired ticks along perturbed paths by normal modes",
+  "memory_class": "light",
+  "parameters": {
+    "gas": {
+      "type": "choice",
+      "choices": [
+        "rep4",
+        "rep1",
+        "helium",
+        "rep2",
+        "rep8",
+        "rep16"
+      ],
+      "default": "rep4"
+    },
+    "law": {
+      "type": "choice",
+      "choices": [
+        "boost",
+        "bare",
+        "extra"
+      ],
+      "default": "boost"
+    },
+    "direction": {
+      "type": "choice",
+      "choices": [
+        "out",
+        "in"
+      ],
+      "default": "out"
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "single",
+        "opposed"
+      ],
+      "default": "single"
+    },
+    "level": {
+      "type": "choice",
+      "choices": [
+        "200",
+        "400",
+        "800",
+        "1600"
+      ],
+      "default": "200"
+    }
+  },
+  "steps": [
+    {
+      "name": "Propagate paired ticks along perturbed paths by normal modes",
+      "module": "synthesis.consolidation.dynamics.ray",
+      "args": [
+        "{gas}",
+        "{law}",
+        "{direction}",
+        "{shape}",
+        "{level}"
+      ]
+    }
+  ]
+}

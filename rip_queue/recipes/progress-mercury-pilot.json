@@ -1,0 +1,30 @@
+{
+  "title": "Mercury · coarse action and radio calibration",
+  "description": "Check the material equations and the dated holdout with a coarse orbit step.",
+  "memory_class": "light",
+  "datasets": [
+    "lunar-kernels"
+  ],
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "add",
+        "gr",
+        "smooth"
+      ],
+      "default": "add"
+    }
+  },
+  "steps": [
+    {
+      "name": "Mercury · coarse action and radio calibration",
+      "module": "gravity.material_universality.exchange_clock.capacity.progression.matter.mercury",
+      "args": [
+        "{law}",
+        "central",
+        "coarse"
+      ]
+    }
+  ]
+}

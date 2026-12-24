@@ -1,0 +1,39 @@
+{
+  "title": "Which records preserve quantum interference?",
+  "description": "Train on the symmetric six-step walk. Predict spin tomography, another preparation and the inverse with reused or fresh records.",
+  "memory_class": "light",
+  "parameters": {
+    "kind": {
+      "type": "choice",
+      "choices": [
+        "direction",
+        "spin"
+      ],
+      "default": "direction"
+    },
+    "group": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Which records preserve quantum interference?",
+      "module": "gravity.material_universality.exchange_clock.capacity.register",
+      "args": [
+        "{kind}",
+        "{group}"
+      ]
+    }
+  ]
+}

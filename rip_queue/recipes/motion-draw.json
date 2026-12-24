@@ -1,0 +1,73 @@
+{
+  "title": "J0651 · correlated optical fits",
+  "description": "Refit K2 freely in 32 matched orbital-block resamples. Use one primary velocity perturbation per draw, with timing reserved.",
+  "memory_class": "light",
+  "parameters": {
+    "aperture": {
+      "type": "choice",
+      "choices": [
+        5,
+        7
+      ],
+      "default": 5
+    },
+    "quality": {
+      "type": "choice",
+      "choices": [
+        "cut",
+        "all"
+      ],
+      "default": "cut"
+    },
+    "mode": {
+      "type": "choice",
+      "choices": [
+        "roche",
+        "free"
+      ],
+      "default": "roche"
+    },
+    "fold": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "default": 0
+    },
+    "block": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "J0651 · correlated optical fits",
+      "module": "synthesis.relativity.motion.optics",
+      "args": [
+        "draw",
+        "{aperture}",
+        "{quality}",
+        "{mode}",
+        "{fold}",
+        "{block}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "J0651 · complete missing out-of-range optical controls",
+  "stages": [
+    {
+      "name": "controls",
+      "recipe": "j0651-inertia-fit-controls"
+    },
+    {
+      "name": "extra",
+      "recipe": "j0651-inertia-fit-trial",
+      "grid": {
+        "setting": [
+          "nominal",
+          "sequence",
+          "ensemble",
+          "fine"
+        ],
+        "radius": [
+          5,
+          7
+        ],
+        "shape": [
+          "free_modulation"
+        ],
+        "goal": [
+          "shared",
+          "all",
+          "materials",
+          "prompt",
+          "delayed"
+        ],
+        "initial": [
+          "optical",
+          "interval"
+        ]
+      },
+      "after": [
+        "controls"
+      ]
+    },
+    {
+      "name": "inclusive",
+      "recipe": "j0651-inertia-fit-trial",
+      "grid": {
+        "setting": [
+          "inclusive"
+        ],
+        "radius": [
+          5
+        ],
+        "shape": [
+          "free_modulation"
+        ],
+        "goal": [
+          "shared",
+          "all",
+          "materials",
+          "prompt",
+          "delayed"
+        ],
+        "initial": [
+          "optical",
+          "interval"
+        ]
+      },
+      "after": [
+        "controls"
+      ]
+    }
+  ]
+}

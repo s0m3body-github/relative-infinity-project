@@ -1,0 +1,12 @@
+{
+  "title": "Paired replication of sky, clock and free-fall windows",
+  "description": "Count agreement on both resolutions on 128 fresh draws and retain the four retrospective red-giant replays separately.",
+  "memory_class": "light",
+  "parameters": {
+    "scale": {"type": "choice", "choices": ["red", "high"], "default": "red"}
+  },
+  "steps": [
+    {"name": "Compare the three histories on the same fresh draws",
+     "module": "rip_queue.clock_transfer", "args": ["summarize", "{scale}"]}
+  ]
+}

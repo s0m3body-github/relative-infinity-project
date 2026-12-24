@@ -1,0 +1,58 @@
+{
+  "title": "Two-cycle pump curve",
+  "description": "Nakajima Fig. 4a · compare measured centre of mass after two cycles with the wave and finite local return models. Keep the same preparations, image, offsets and resolution controls.",
+  "memory_class": "light",
+  "parameters": {
+    "ms": {
+      "type": "choice",
+      "choices": [
+        "10",
+        "15",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60"
+      ],
+      "default": "10"
+    },
+    "model": {
+      "type": "choice",
+      "choices": [
+        "wave",
+        "refined",
+        "four",
+        "three",
+        "six",
+        "offset",
+        "time",
+        "space",
+        "fine",
+        "fineoffset"
+      ],
+      "default": "wave"
+    },
+    "sector": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Two-cycle pump curve",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.two",
+      "args": [
+        "trial",
+        "{ms}",
+        "{model}",
+        "{sector}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Transfer the same dwell to slower drives",
+  "description": "Match one complete occupied-state map, compare cut current, image and band populations before versus after the first rapid crossing.",
+  "memory_class": "light",
+  "parameters": {
+    "ms": {
+      "type": "choice",
+      "choices": [
+        "10",
+        "15"
+      ],
+      "default": "10"
+    },
+    "level": {
+      "type": "choice",
+      "choices": [
+        "coarse",
+        "short",
+        "middle",
+        "time",
+        "fine",
+        "tight",
+        "wide"
+      ],
+      "default": "coarse"
+    },
+    "arm": {
+      "type": "choice",
+      "choices": [
+        "pre",
+        "post",
+        "bare",
+        "preShift",
+        "postShift",
+        "preMirror",
+        "postMirror",
+        "preBack",
+        "postBack",
+        "preLong",
+        "postLong"
+      ],
+      "default": "pre"
+    }
+  },
+  "steps": [
+    {
+      "name": "Transfer the same dwell to slower drives",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.compare",
+      "args": [
+        "trial",
+        "{ms}",
+        "{level}",
+        "{arm}"
+      ]
+    }
+  ]
+}

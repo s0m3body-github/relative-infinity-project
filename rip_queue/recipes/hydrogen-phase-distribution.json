@@ -1,0 +1,12 @@
+{
+  "title": "Can a common spread in collision phase preserve the Williams counts?",
+  "description": "Bound the 70-degree counts over all phase distributions allowed by the 100-degree sum and orbital ratio and the 20-degree forward count.",
+  "memory_class": "light",
+  "parameters": {
+    "model": {"type": "choice", "choices": ["34", "36", "radial", "angular"], "default": "34"}
+  },
+  "steps": [
+    {"name": "Intersect measured bands with the physical disk of mean phases",
+     "module": "rip_queue.phase_distribution", "args": ["{model}"]}
+  ]
+}

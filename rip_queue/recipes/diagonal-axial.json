@@ -1,0 +1,61 @@
+{
+  "title": "Immobilized and width-averaged transverse state",
+  "description": "Use the same diagonal drive, transverse confinement, preparation and signed current for each comparison.",
+  "memory_class": "light",
+  "parameters": {
+    "drive": {
+      "type": "choice",
+      "choices": [
+        "5",
+        "2.5",
+        "15",
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "sliding",
+        "forward"
+      ],
+      "default": "5"
+    },
+    "level": {
+      "type": "choice",
+      "choices": [
+        "surface"
+      ],
+      "default": "surface"
+    },
+    "geometry": {
+      "type": "choice",
+      "choices": [
+        "bare",
+        "projected"
+      ],
+      "default": "bare"
+    },
+    "block": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Immobilized and width-averaged transverse state",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.transverse.study",
+      "args": [
+        "run",
+        "{drive}",
+        "{level}",
+        "{geometry}",
+        "{block}"
+      ]
+    }
+  ]
+}

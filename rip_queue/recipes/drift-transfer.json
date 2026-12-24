@@ -1,0 +1,47 @@
+{
+  "title": "Six-cycle camera regression",
+  "description": "Replay both independent 50 ms measurements with the finite cloud, same preparation, same instrument and no recalibration.",
+  "memory_class": "light",
+  "parameters": {
+    "path": {
+      "type": "choice",
+      "choices": [
+        "forward",
+        "sliding"
+      ],
+      "default": "forward"
+    },
+    "label": {
+      "type": "choice",
+      "choices": [
+        "small",
+        "nominal",
+        "half",
+        "wide",
+        "weak",
+        "large"
+      ],
+      "default": "small"
+    },
+    "solver": {
+      "type": "choice",
+      "choices": [
+        "local",
+        "wave"
+      ],
+      "default": "local"
+    }
+  },
+  "steps": [
+    {
+      "name": "Six-cycle camera regression",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.tube.transfer",
+      "args": [
+        "trial",
+        "{path}",
+        "{label}",
+        "{solver}"
+      ]
+    }
+  ]
+}

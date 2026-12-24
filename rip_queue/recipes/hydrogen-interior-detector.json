@@ -1,0 +1,47 @@
+{
+  "title": "Score coherent radial and directional collision changes",
+  "description": "Replay full orbitals, spins, elastic counts and held angular distributions for eighteen common-parameter families.",
+  "memory_class": "light",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "34",
+        "36",
+        "radial",
+        "angular"
+      ],
+      "default": "34"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "16.5",
+        "30",
+        "50",
+        "54",
+        "54.4",
+        "100",
+        "40",
+        "200"
+      ],
+      "default": "54.4"
+    }
+  },
+  "steps": [
+    {
+      "name": "Score orbital shape and signed observations",
+      "module": "rip_queue.interior_detector",
+      "args": [
+        "{model}",
+        "{energy}"
+      ]
+    }
+  ],
+  "datasets": [
+    "hydrogen-validation",
+    "williams-inputs",
+    "hydrogen-twelve"
+  ]
+}

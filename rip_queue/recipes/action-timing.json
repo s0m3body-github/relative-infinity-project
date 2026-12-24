@@ -1,0 +1,53 @@
+{
+  "title": "One orbit for clock delay and orbital deformation",
+  "description": "Compare five conservative laws on the joint timing contours, all calibration corners and stellar models. Retain the shape-free inversion, radiation sensitivity and iterative eclipse miss.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "stress",
+        "bare",
+        "unloaded"
+      ],
+      "default": "stress"
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "uniform",
+        "smooth",
+        "peaked",
+        "sine"
+      ],
+      "default": "uniform"
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        100,
+        105,
+        110,
+        115,
+        120,
+        125,
+        130,
+        135,
+        140
+      ],
+      "default": 100
+    }
+  },
+  "steps": [
+    {
+      "name": "One orbit for clock delay and orbital deformation",
+      "module": "synthesis.relativity.action.timing",
+      "args": [
+        "trial",
+        "{law}",
+        "{shape}",
+        "{radius}"
+      ]
+    }
+  ]
+}

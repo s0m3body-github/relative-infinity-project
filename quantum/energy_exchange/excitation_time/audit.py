@@ -24,7 +24,6 @@ def audit(p):
 def trace_chart(p, data):
     # Plot on a common scale. The phase traces share the measured baseline gain.
     out = ['<svg xmlns="http://www.w3.org/2000/svg" width="900" height="286" viewBox="0 0 900 286">',
-           '<rect width="900" height="286" fill="#ffffff"/>',
            '<g font-family="DejaVu Sans" font-size="16" fill="#334a5c">']
     def x(t):
         return 96+(t+265)*1.32

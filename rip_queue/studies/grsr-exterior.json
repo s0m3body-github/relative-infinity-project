@@ -1,0 +1,117 @@
+{
+  "title": "GR/SR parity · shell contacts, S2, Sgr A* and M87",
+  "stages": [
+    {
+      "name": "harmonic",
+      "recipe": "grsr-common",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "primary",
+          "correlated",
+          "flagged",
+          "frame-0",
+          "frame-1",
+          "frame-2",
+          "frame-3",
+          "frame-4",
+          "frame-5",
+          "frame-6",
+          "frame-7"
+        ],
+        "n": [
+          336
+        ]
+      }
+    },
+    {
+      "name": "exp",
+      "recipe": "grsr-common",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "primary",
+          "correlated",
+          "flagged",
+          "frame-0",
+          "frame-1",
+          "frame-2",
+          "frame-3",
+          "frame-4",
+          "frame-5",
+          "frame-6",
+          "frame-7"
+        ],
+        "n": [
+          336
+        ]
+      }
+    },
+    {
+      "name": "gr",
+      "recipe": "grsr-common",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "primary",
+          "correlated",
+          "flagged",
+          "frame-0",
+          "frame-1",
+          "frame-2",
+          "frame-3",
+          "frame-4",
+          "frame-5",
+          "frame-6",
+          "frame-7"
+        ],
+        "n": [
+          336
+        ]
+      }
+    },
+    {
+      "name": "alternating",
+      "recipe": "grsr-common",
+      "grid": {
+        "law": [
+          "alternating"
+        ],
+        "case": [
+          "primary",
+          "correlated",
+          "flagged",
+          "frame-0",
+          "frame-1",
+          "frame-2",
+          "frame-3",
+          "frame-4",
+          "frame-5",
+          "frame-6",
+          "frame-7"
+        ],
+        "n": [
+          112,
+          224,
+          336
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "grsr-exteriors",
+      "after": [
+        "harmonic",
+        "exp",
+        "gr",
+        "alternating"
+      ]
+    }
+  ]
+}

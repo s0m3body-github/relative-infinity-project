@@ -1,0 +1,35 @@
+{
+  "title": "J0651 · held Gemini eclipse predictions",
+  "stages": [
+    {
+      "name": "training",
+      "recipe": "gemini-fit",
+      "grid": {
+        "setting": [
+          "nominal",
+          "sequence",
+          "inclusive",
+          "ensemble",
+          "fine"
+        ],
+        "fold": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "radius": [
+          5,
+          7
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "gemini-compare",
+      "after": [
+        "training"
+      ]
+    }
+  ]
+}

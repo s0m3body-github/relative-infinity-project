@@ -1,0 +1,46 @@
+{
+  "title": "Propagate the inner partial waves for the nested target",
+  "description": "One frozen physical interaction across successively larger target spaces with the measured rows and all J through 112.",
+  "memory_class": "large",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "34",
+        "g2",
+        "g4",
+        "g6",
+        "h2",
+        "h4",
+        "angular"
+      ],
+      "default": "34"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "54.4",
+        "50"
+      ],
+      "default": "54.4"
+    },
+    "block": {
+      "type": "integer",
+      "min": 0,
+      "max": 8,
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Propagate the inner partial waves for the nested target",
+      "module": "rip_queue.backward_ladder",
+      "args": [
+        "high",
+        "{model}",
+        "{energy}",
+        "{block}"
+      ]
+    }
+  ]
+}

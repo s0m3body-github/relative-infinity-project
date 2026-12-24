@@ -1,0 +1,28 @@
+{
+  "title": "Constrain delayed returns and slower transfer by the hydride threshold",
+  "description": "Bound the scattering response above threshold using the same two-electron ground product and three explicit spectroscopic allowances.",
+  "memory_class": "light",
+  "parameters": {
+    "scope": {
+      "type": "choice",
+      "choices": [
+        "williams",
+        "all",
+        "34",
+        "36",
+        "angular",
+        "radial"
+      ],
+      "default": "williams"
+    }
+  },
+  "steps": [
+    {
+      "name": "Score independent bound-state and scattering evidence",
+      "module": "rip_queue.ground_transfer",
+      "args": [
+        "{scope}"
+      ]
+    }
+  ]
+}

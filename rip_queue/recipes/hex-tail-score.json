@@ -1,0 +1,53 @@
+{
+  "title": "Independent hydrogen waves through J=24 or 32",
+  "description": "Replace consecutive independent singlet and triplet columns through J=24 or 32, keeping the remaining finite waves and Born controls.",
+  "datasets": [
+    "coupled-exit-matrices",
+    "hydrogen-validation",
+    "williams-inputs",
+    "pilot-reference",
+    "pilot-support",
+    "hydrogen-twelve"
+  ],
+  "parameters": {
+    "grid": {
+      "type": "choice",
+      "choices": [
+        "base",
+        "radial",
+        "angular",
+        "joint"
+      ],
+      "default": "base"
+    },
+    "target": {
+      "type": "choice",
+      "choices": [
+        "34",
+        "36"
+      ],
+      "default": "34"
+    },
+    "through": {
+      "type": "choice",
+      "choices": [
+        "24",
+        "32"
+      ],
+      "default": "24"
+    }
+  },
+  "steps": [
+    {
+      "name": "Join signed forecasts and verify comparison controls",
+      "module": "rip_queue.parallel_reductions",
+      "args": [
+        "hex",
+        "{grid}",
+        "{target}",
+        "{through}"
+      ]
+    }
+  ],
+  "memory_class": "heavy"
+}

@@ -1,0 +1,39 @@
+{
+  "title": "J1537 decay tails and withheld astrometric epochs",
+  "stages": [
+    {
+      "name": "cells",
+      "recipe": "j1537-tails",
+      "grid": {
+        "omit": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "scheme": [
+          "paired",
+          "nearby",
+          "gaussian"
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "j1537-tails-score",
+      "after": [
+        "cells"
+      ]
+    }
+  ]
+}

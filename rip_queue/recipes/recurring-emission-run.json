@@ -1,0 +1,66 @@
+{
+  "title": "Measure two emitted phases and the work of the receiver coupling",
+  "description": "Measure two emitted phases and the work of the receiver coupling",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "third",
+        "1"
+      ],
+      "default": "0"
+    },
+    "angle": {
+      "type": "choice",
+      "choices": [
+        "0.60",
+        "0.85"
+      ],
+      "default": "0.60"
+    },
+    "launch": {
+      "type": "choice",
+      "choices": [
+        "-0.4",
+        "0",
+        "0.4",
+        "push/0.4"
+      ],
+      "default": "-0.4"
+    },
+    "coupling": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "0.001",
+        "0.004",
+        "0.016"
+      ],
+      "default": "0"
+    },
+    "resolution": {
+      "type": "choice",
+      "choices": [
+        "16",
+        "32",
+        "64"
+      ],
+      "default": "16"
+    }
+  },
+  "steps": [
+    {
+      "name": "Measure two emitted phases and the work of the receiver coupling",
+      "module": "synthesis.consolidation.returns.pattern.emission",
+      "args": [
+        "{law}",
+        "{angle}",
+        "{launch}",
+        "{coupling}",
+        "{resolution}"
+      ]
+    }
+  ]
+}

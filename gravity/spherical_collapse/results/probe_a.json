@@ -1,0 +1,45 @@
+{
+  "preparation": "ideal",
+  "cases": [
+    {
+      "case": "gravity-probe-a-clock",
+      "criterion": "The predicted gain must agree with the reported slope within two total quoted errors.",
+      "source": "https://doi.org/10.1103/PhysRevLett.45.2081",
+      "status": "PASS",
+      "metrics": {
+        "residual_in_quoted_errors": -0.03571428571428571
+      },
+      "standard": {
+        "theory": "GR clock and radio transfer on the tracked trajectory",
+        "family": "Moving clocks in terrestrial gravity",
+        "status": "PASS",
+        "metrics": {
+          "residual_in_quoted_errors": -0.03571428571428571
+        }
+      },
+      "comparison": {
+        "unit": "gain minus one (ppm)",
+        "observed_rms": 2.5,
+        "hajduch_error_pct": 100.0,
+        "standard_error_pct": 100.0,
+        "model_distance_pct": 0.0,
+        "hajduch_rmse": 2.5,
+        "standard_rmse": 2.5,
+        "rmse_hajduch_minus_standard": 0.0,
+        "max_abs_model_difference": 0.0,
+        "points": [
+          {
+            "setting": "1976 rocket maser, Doppler-compensated fitted gain",
+            "observed": 2.5,
+            "observed_se": 70.0,
+            "hajduch": 0.0,
+            "standard": 0.0,
+            "hajduch_minus_observed": -2.5,
+            "standard_minus_observed": -2.5,
+            "hajduch_minus_standard": 0.0
+          }
+        ]
+      }
+    }
+  ]
+}

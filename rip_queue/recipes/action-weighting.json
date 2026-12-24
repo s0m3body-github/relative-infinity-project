@@ -1,0 +1,53 @@
+{
+  "title": "J1757 published nine-year receiver noise",
+  "description": "Carry the fifteen reported EFAC and EQUAD corrections through six year deletions and test the original common calibration with and without shared receiver noise.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "stress",
+        "bare",
+        "unloaded"
+      ],
+      "default": "stress"
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "uniform",
+        "smooth",
+        "peaked",
+        "sine"
+      ],
+      "default": "uniform"
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        100,
+        105,
+        110,
+        115,
+        120,
+        125,
+        130,
+        135,
+        140
+      ],
+      "default": 100
+    }
+  },
+  "steps": [
+    {
+      "name": "J1757 published nine-year receiver noise",
+      "module": "synthesis.relativity.action.weighting",
+      "args": [
+        "trial",
+        "{law}",
+        "{shape}",
+        "{radius}"
+      ]
+    }
+  ]
+}

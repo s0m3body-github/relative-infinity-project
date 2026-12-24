@@ -1,0 +1,55 @@
+{
+  "title": "Predict archived turns by alternating scheduled launch speeds",
+  "description": "Predict archived turns by alternating scheduled launch speeds",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "AB_20_96_8",
+        "AB_20_96_16",
+        "AB_20_96_32",
+        "AB_20_144_8",
+        "AB_20_144_16",
+        "AB_20_144_32",
+        "AB_20_192_8",
+        "AB_20_192_16",
+        "AB_20_192_32",
+        "AA_20_96_8",
+        "AA_20_96_16",
+        "AA_20_96_32",
+        "AA_20_192_8",
+        "AA_20_192_16",
+        "AA_20_192_32",
+        "AA_22_96_8",
+        "AA_22_96_16",
+        "AA_22_96_32",
+        "AA_22_192_8",
+        "AA_22_192_16",
+        "AA_22_192_32",
+        "AA_24_96_8",
+        "AA_24_96_16",
+        "AA_24_96_32",
+        "AA_24_192_8",
+        "AA_24_192_16",
+        "AA_24_192_32",
+        "AA_28_96_8",
+        "AA_28_96_16",
+        "AA_28_96_32",
+        "AA_28_192_8",
+        "AA_28_192_16",
+        "AA_28_192_32"
+      ],
+      "default": "AB_20_96_8"
+    }
+  },
+  "steps": [
+    {
+      "name": "Predict archived turns by alternating scheduled launch speeds",
+      "module": "cosmology.emergent.turn_archive",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

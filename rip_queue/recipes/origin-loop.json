@@ -1,0 +1,77 @@
+{
+  "title": "Test a closed local return and repeated spin records before the ordinary correction",
+  "parameters": {
+    "axis": {
+      "type": "choice",
+      "choices": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "default": "X"
+    },
+    "order": {
+      "type": "choice",
+      "choices": [
+        "3",
+        "2",
+        "4",
+        "6",
+        "9"
+      ],
+      "default": "3"
+    },
+    "coupling": {
+      "type": "choice",
+      "choices": [
+        "positive",
+        "negative",
+        "weak",
+        "silent"
+      ],
+      "default": "positive"
+    },
+    "bias": {
+      "type": "choice",
+      "choices": [
+        "half",
+        "biased"
+      ],
+      "default": "half"
+    },
+    "memory": {
+      "type": "choice",
+      "choices": [
+        "strong",
+        "reverse"
+      ],
+      "default": "strong"
+    },
+    "seed": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Calibrated transfer",
+      "module": "foundations.local_dynamics.entanglement.transfer.cost.local.tasks",
+      "args": [
+        "loop",
+        "run",
+        "{axis}",
+        "{order}",
+        "{coupling}",
+        "{bias}",
+        "{memory}",
+        "{seed}"
+      ]
+    }
+  ],
+  "description": "Test a closed local return and repeated spin records before the ordinary correction",
+  "memory_class": "light"
+}

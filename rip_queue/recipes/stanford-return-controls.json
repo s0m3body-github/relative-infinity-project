@@ -1,0 +1,11 @@
+{
+  "title": "Independent Stanford test of the delayed material phase",
+  "description": "Bound the weighted upper and wide residuals at one common survey position, then carry the Florence measurement into Stanford's original pointwise criterion.",
+  "memory_class": "light",
+  "parameters": {
+    "resolution": {"type": "choice", "choices": ["coarse", "fine"], "default": "fine"}
+  },
+  "steps": [
+    {"name": "Bound all positive returns at both upper heights and the protected wide control", "module": "rip_queue.material_phase", "args": ["stanford", "{resolution}"]}
+  ]
+}

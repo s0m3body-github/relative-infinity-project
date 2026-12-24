@@ -1,0 +1,29 @@
+{
+  "title": "Hajduch · Compare Hann and uniform windows on the same recorded signals",
+  "stages": [
+    {
+      "name": "cases",
+      "recipe": "recurring-weighting-run",
+      "grid": {
+        "law": [
+          "1",
+          "0",
+          "0.5",
+          "linear"
+        ],
+        "resolution": [
+          "16",
+          "32",
+          "64"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "recurring-weighting-score",
+      "after": [
+        "cases"
+      ]
+    }
+  ]
+}

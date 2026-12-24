@@ -1,0 +1,25 @@
+{
+  "title": "S2 · Can one local clock standard connect motion and gravity?",
+  "description": "Compare the eight recorded clocks against one complete calibration. Separate fixed-orbit changes from changes after fitting the early data. Keep the original joint criterion.",
+  "memory_class": "light",
+  "parameters": {
+    "case": {
+      "type": "choice",
+      "choices": [
+        "primary",
+        "correlated",
+        "flagged"
+      ],
+      "default": "primary"
+    }
+  },
+  "steps": [
+    {
+      "name": "Read matched S2 fits and check the clock ratios",
+      "module": "gravity.material_universality.exchange_clock.capacity.progression.composition",
+      "args": [
+        "{case}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Recombine recorded photon classes before scoring the two links and receiver",
+  "parameters": {
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "diffusion",
+        "linear",
+        "archive"
+      ],
+      "default": "diffusion"
+    },
+    "acceptance": {
+      "type": "choice",
+      "choices": [
+        "count",
+        "fixed"
+      ],
+      "default": "count"
+    },
+    "anchor": {
+      "type": "choice",
+      "choices": [
+        "fidelity",
+        "axes",
+        "transverse"
+      ],
+      "default": "fidelity"
+    },
+    "method": {
+      "type": "choice",
+      "choices": [
+        "histogram",
+        "equal",
+        "during",
+        "after"
+      ],
+      "default": "histogram"
+    },
+    "memory": {
+      "type": "choice",
+      "choices": [
+        "redistribute",
+        "idle",
+        "published"
+      ],
+      "default": "redistribute"
+    }
+  },
+  "steps": [
+    {
+      "name": "Calibrated transfer",
+      "module": "foundations.local_dynamics.entanglement.transfer.cost.local.tasks",
+      "args": [
+        "sideband",
+        "run",
+        "{shape}",
+        "{acceptance}",
+        "{anchor}",
+        "{method}",
+        "{memory}"
+      ]
+    }
+  ],
+  "description": "Recombine recorded photon classes before scoring the two links and receiver",
+  "memory_class": "light"
+}

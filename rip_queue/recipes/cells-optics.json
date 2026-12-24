@@ -1,0 +1,28 @@
+{
+  "title": "Fit S2 and check both shadow calibrations and signal velocities for a closed path",
+  "description": "Fit S2 and check both shadow calibrations and signal velocities for a closed path",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "ring2",
+        "ring4",
+        "ring8",
+        "ring16",
+        "ring32"
+      ],
+      "default": "ring2"
+    }
+  },
+  "steps": [
+    {
+      "name": "Fit S2 and check both shadow calibrations and signal velocities for a closed path",
+      "module": "gravity.compact_binary.strong_fall.support.elastic.campaign",
+      "args": [
+        "optics",
+        "{law}"
+      ]
+    }
+  ]
+}

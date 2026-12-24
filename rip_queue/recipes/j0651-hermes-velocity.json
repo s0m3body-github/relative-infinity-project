@@ -1,0 +1,31 @@
+{
+  "title": "J0651 · compare the 2012 and 2019 primary velocity controls",
+  "description": "Pair prompt and delayed rates at one primary speed",
+  "memory_class": "light",
+  "parameters": {
+    "setting": {
+      "type": "choice",
+      "choices": [
+        "old-centre",
+        "new-centre",
+        "old-formal-1",
+        "old-adopted-1",
+        "new-1",
+        "old-formal-2",
+        "old-adopted-2",
+        "new-2"
+      ],
+      "default": "old-centre"
+    }
+  },
+  "steps": [
+    {
+      "name": "Pair prompt and delayed rates at one primary speed",
+      "module": "synthesis.relativity.individual.spin.inertia.velocity",
+      "args": [
+        "trial",
+        "{setting}"
+      ]
+    }
+  ]
+}

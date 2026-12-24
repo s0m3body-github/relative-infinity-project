@@ -1,0 +1,25 @@
+{
+  "title": "Collect the 140 degree target sequence and protected counts",
+  "description": "One frozen physical interaction across successively larger target spaces with the measured rows and all J through 112.",
+  "memory_class": "light",
+  "parameters": {
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "54.4",
+        "50"
+      ],
+      "default": "54.4"
+    }
+  },
+  "steps": [
+    {
+      "name": "Collect the 140 degree target sequence and protected counts",
+      "module": "rip_queue.backward_ladder",
+      "args": [
+        "summary",
+        "{energy}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "title": "Derive surface clock, work and inertia with one local response",
+  "description": "Derive surface clock, work and inertia with one local response",
+  "memory_class": "light",
+  "parameters": {
+    "kappa": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "-1",
+        "0.5",
+        "0.99",
+        "0.999",
+        "1.001",
+        "1.01",
+        "1.5"
+      ],
+      "default": "0"
+    },
+    "gas": {
+      "type": "choice",
+      "choices": [
+        "rep4",
+        "rep8",
+        "rep16",
+        "rep2",
+        "rep1",
+        "helium"
+      ],
+      "default": "rep4"
+    },
+    "offset": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "-1",
+        "1"
+      ],
+      "default": "0"
+    },
+    "method": {
+      "type": "choice",
+      "choices": [
+        "radial",
+        "fine"
+      ],
+      "default": "radial"
+    }
+  },
+  "steps": [
+    {
+      "name": "Derive surface clock, work and inertia with one local response",
+      "module": "synthesis.consolidation.balance",
+      "args": [
+        "{kappa}",
+        "{gas}",
+        "{offset}",
+        "{method}"
+      ]
+    }
+  ]
+}

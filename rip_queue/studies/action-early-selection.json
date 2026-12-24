@@ -1,0 +1,46 @@
+{
+  "title": "J1757 histories selected from six years of arrivals",
+  "stages": [
+    {
+      "name": "models",
+      "recipe": "action-early-selection",
+      "grid": {
+        "law": [
+          "stress",
+          "bare",
+          "unloaded"
+        ],
+        "shape": [
+          "uniform",
+          "smooth",
+          "peaked",
+          "sine"
+        ],
+        "radius": [
+          100,
+          105,
+          110,
+          115,
+          120,
+          125,
+          130,
+          135,
+          140
+        ],
+        "solution": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "action-early-selection-score",
+      "after": [
+        "models"
+      ]
+    }
+  ]
+}

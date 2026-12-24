@@ -1,0 +1,47 @@
+{
+  "title": "Fast-drive site spacing",
+  "description": "Resolve the 2.5 ms two-error boundary. Keep 5 ms, the uniform offset and the halved step as controls.",
+  "memory_class": "light",
+  "parameters": {
+    "ms": {
+      "type": "choice",
+      "choices": [
+        "2.5",
+        "5"
+      ],
+      "default": "2.5"
+    },
+    "sites": {
+      "type": "choice",
+      "choices": [
+        "56",
+        "80",
+        "112",
+        "160",
+        "224"
+      ],
+      "default": "56"
+    },
+    "key": {
+      "type": "choice",
+      "choices": [
+        "base",
+        "half",
+        "offset"
+      ],
+      "default": "base"
+    }
+  },
+  "steps": [
+    {
+      "name": "Fast-drive site spacing",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.spacing",
+      "args": [
+        "trial",
+        "{ms}",
+        "{sites}",
+        "{key}"
+      ]
+    }
+  ]
+}

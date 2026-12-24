@@ -1,0 +1,44 @@
+{
+  "title": "Hex joint detector and reference scores",
+  "description": "Join the named completed attempts and score all common controls on one frozen input set.",
+  "datasets": [
+    "coupled-exit-matrices",
+    "hydrogen-validation",
+    "williams-inputs",
+    "pilot-reference",
+    "pilot-support",
+    "hydrogen-twelve"
+  ],
+  "parameters": {
+    "grid": {
+      "type": "choice",
+      "choices": [
+        "base",
+        "radial",
+        "angular",
+        "joint"
+      ],
+      "default": "base"
+    },
+    "target": {
+      "type": "choice",
+      "choices": [
+        "34",
+        "36"
+      ],
+      "default": "34"
+    }
+  },
+  "steps": [
+    {
+      "name": "Join signed forecasts and verify comparison controls",
+      "module": "rip_queue.parallel_reductions",
+      "args": [
+        "hex",
+        "{grid}",
+        "{target}"
+      ]
+    }
+  ],
+  "memory_class": "heavy"
+}

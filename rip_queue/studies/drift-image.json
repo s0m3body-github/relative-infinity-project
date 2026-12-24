@@ -1,0 +1,48 @@
+{
+  "title": "Hajduch · Circulation · measured images, sign and drive speed",
+  "stages": [
+    {
+      "name": "transfer",
+      "recipe": "drift-image",
+      "grid": {
+        "path": [
+          "forward",
+          "sliding",
+          "backward",
+          "pass20",
+          "turn20",
+          "fixed",
+          "fast2",
+          "fast5",
+          "fast12",
+          "fast30"
+        ],
+        "setting": [
+          "four",
+          "three",
+          "six",
+          "offset",
+          "time",
+          "space"
+        ],
+        "part": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "drift-image-score",
+      "after": [
+        "transfer"
+      ]
+    }
+  ]
+}

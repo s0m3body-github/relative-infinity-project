@@ -1,0 +1,70 @@
+{
+  "title": "Finer space and half steps with both energy origins",
+  "description": "Check paired local and wave states or recorded CCD pixels under fixed apparatus controls.",
+  "memory_class": "light",
+  "parameters": {
+    "drive": {
+      "type": "choice",
+      "choices": [
+        "5",
+        "2.5",
+        "15"
+      ],
+      "default": "5"
+    },
+    "level": {
+      "type": "choice",
+      "choices": [
+        "finehalf"
+      ],
+      "default": "finehalf"
+    },
+    "mode": {
+      "type": "choice",
+      "choices": [
+        "pair"
+      ],
+      "default": "pair"
+    },
+    "twist": {
+      "type": "choice",
+      "choices": [
+        "-0.5",
+        "0.5"
+      ],
+      "default": "-0.5"
+    },
+    "block": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Finer space and half steps with both energy origins",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.transverse.cloud.resolve.paired",
+      "args": [
+        "run",
+        "{drive}",
+        "{level}",
+        "{mode}",
+        "{twist}",
+        "{block}"
+      ]
+    }
+  ]
+}

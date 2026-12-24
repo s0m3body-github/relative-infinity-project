@@ -1,0 +1,70 @@
+# What must a cavity remember when energy returns?
+
+The single-photon circuit tests which stored quantities suffice at the measured precision. While the photon can return, the two energy populations and the **signed exchange current** suffice to advance the resonant exchange. Erasing the current once at 200 ns, while preserving every energy population, raises the late forecast error from 0.0276 to 0.1866 in excited-state probability. The moving-atom comparison gives a different result. Its late traces do not consistently select between keeping and erasing the current at 40 µs. Both boundaries are changes made in the calculations. The laboratories recorded uninterrupted interactions. [Circuit experiment and raw-data archive](https://github.com/Qcrew/Valadares-NC-ODT/tree/1e20cfe7f090b13a0b8571629b83691987da8171/fig3) · [Moving-atom experiment](https://doi.org/10.1103/PhysRevLett.76.1800) · [Comparison protocol](protocol.md)
+
+![Held-out circuit and atom readouts with forecasts for keeping and erasing the exchange phase](results/cavity_returns.png)
+
+The upper-left panel shows the circuit’s forward test, including the standard error of five held-out acquisition-block fractions per duration. The other panels show the late moving-atom data using the earlier vacuum spectral calibration. Dots denote measured excitation or transfer fractions. Lines connect forecasts at the measured durations. The atomic panels use an expanded vertical scale.
+
+## A smaller local description
+
+Consider an initially excited atom and a resonant cavity. Within each pair of configurations |e,n⟩ and |g,n+1⟩, let z be the excited minus ground population and y twice the imaginary part of their coherence, choosing the coupling real. Use conditional variables within each pair and weight them by its probability wₙ when predicting the atomic readout. If f₀ is the vacuum population oscillation frequency, the angle through one segment is αₙ = 2π√(n+1) ∫ f₀(t)dt. The integral measures local interaction along the trajectory. The finite update is
+
+    z′ = z cos αₙ − y sin αₙ
+    y′ = z sin αₙ + y cos αₙ
+    P(ground) = [1 − Σ wₙ zₙ]/2.
+
+The cavity energy current on resonance is hν times half the angular exchange rate times y within a pair. The square z²+y² is invariant under the closed update. On a known pure orbit starting at z=1, a stored energy population and the **sign** of the current specify the point on the orbit, including its unique future at a turning point. More generally its radius is an input. For uninterrupted evolution from the specified excited preparation, a single accumulated interaction angle advances every occupied pair. Their relative rates and initial weights supply the rest. A coherent input of known mean even fixes the weights through the Poisson distribution. This is a small state description tailored to a preparation and a readout. [Finite update](model.py) · [Derivation of the occupation-dependent rate](../../../simulator/README.md#what-fixes-the-photon-number-dependence)
+
+There are **two distinct phases** here. Randomizing the initial optical phase of the whole coherent field leaves this population history exactly invariant. The population readout and resonant interaction both conserve total excitation as a sector label, so matrix elements between different total excitations drop out of the readout. Erasing y *within* each pair changes the next energy transfer. Starting at z=1, the retained and erased imbalances after two successive angles a and b are cos(a+b) and cos(a)cos(b). Their difference is −sin(a)sin(b). A full atom–field density-matrix calculation checks both expressions for a coherent superposition and its number-diagonal mixture, including the erasure at the same cut. [Independent checks](validate.py)
+
+**Why a summed current can fail.** Take equal weights in the n=0 and n=3 pairs. Their exchange frequencies have ratio 1:2. Set both imbalances to zero. One allowed state has quadratures (1, −½), another (−1, ½). Both have identical atom and cavity energy distributions, identical reduced states of each subsystem, and total current zero. A quarter vacuum period later the two ground-state probabilities are **¾ and ¼**. In a general superposition of populated sectors, information about opposing currents can matter even when their sum vanishes. For m distinct positive frequencies, all future resonant population readings determine the 2m weighted initial quadratures on this family. Even derivatives at zero give a Vandermonde system in the squared frequencies for the imbalances. Odd derivatives give the same invertible system for frequency-weighted currents. This establishes observability for arbitrary sector data. Preparations with specified initial directions have fewer independent variables. [Exact rational example](validate.py)
+
+## Single-photon return in a superconducting circuit
+
+Valadares et al. brought a transmon into resonance with a storage cavity for a programmed duration. We replayed the existing nominally resonant setting and its two archive splits, each with 25 held-out durations and 1,000 held-out classifications per duration. Each split supplies its own earlier fitted frequency, phase, gain, offset and drift. Both use the 1.5 µs envelope. We propagate the phase offset up to the 200 ns boundary, which divides the original early and late durations. We apply the same envelope and detector to both predictions. Readout is an ensemble fraction at the pulse end. The electronics’ switching response, imperfect initialization and visibility limit inference about the physical current. [Primary article](https://doi.org/10.1038/s41467-024-50201-7) · [Original calibration and splits](../phase_current/README.md) · [Reduced raw counts](../detuning/data/swap_counts.csv)
+
+| Held-out durations | Count | RMS keeping phase | RMS erasing phase |
+| --- | ---: | ---: | ---: |
+| Original interleaved test | 25 | 0.02394 | 0.13135 |
+| Interleaved, later than 200 ns | 13 | 0.01777 | 0.17998 |
+| Original forward test, all later than 200 ns | 25 | 0.02763 | 0.18655 |
+
+On the original interleaved criterion, keeping phase clears the maximum-error bound of 0.301 and the comparison RMS of 0.03258. Erasing phase clears only the maximum-error bound. Retaining phase wins in all five later acquisition blocks on each split. The splits reuse the same campaign. A fractional survival q of the quadrature gives an exact interpolation between the two forecasts. With every calibration fixed, the original two inequalities hold for **0.82364 < q ≤ 1**, to the displayed precision. This is the tolerance of the specified one-time erasure in the model. Its lower endpoint is set by the RMS criterion. It carries no confidence level for a material dephasing rate. Autonomous single-excitation exchange and the calibrated readout are physical assumptions. A separately driven readout or an externally programmed oscillation could also store timing information. [Pointwise signed residuals](results/circuit_predictions.csv) · [Block comparisons](results/circuit_blocks.csv) · [Retention threshold](results/circuit_retention.csv)
+
+## Collapse and revival for a moving atom
+
+Brune et al. prepared excited Rydberg atoms and read out their ground-state fraction after crossing a microwave cavity. Each atom samples a Gaussian coupling along its path. Effective time is the integral of coupling divided by its peak value. For a full passage it is √π w/v. A detuning switch truncates the early segment; slower atoms supply the segment above 40 µs and require different flux conditions. Thus the memory cut is at 40 µs of *effective interaction*. It is a hypothetical deletion of the exchange quadrature in each occupied number sector. All the populations and their photon-number distribution survive. The source re-establishes the cavity preparation between atoms. [Primary paper, Fig. 2 and acquisition protocol](https://doi.org/10.1103/PhysRevLett.76.1800)
+
+We extracted 78, 87, 76 and 80 open-circle markers from panels A–D. A circle template reads the white interior and dark rim of each marker on the original embedded bitmap. Matching from right to left handles partial overlap from later markers. The table retains 39 unresolved channels with empty values. Axes use the printed time ticks and the transfer ticks 0 and 0.5 in each panel. A pixel corresponds to about 0.16 µs or 0.002–0.0023 in transfer. This is graphical resolution. The original experiment reports roughly 1% velocity accuracy and about 200,000 atoms per recording. Only panel A displays error bars. Individual counts, covariance and per-marker uncertainties for B–D are unavailable here. All forecasts use unweighted RMS. A tighter circle-quality selection checks sensitivity to overlap. [Extracted positions and quality flags](atomic_markers.csv) · [Marked source figure for visual inspection](results/marker_audit.png) · [Reproducible extraction](extract.py)
+
+The primary vacuum rate is **46.18 kHz**, from the project's original extraction of panel a’s unconstrained Fourier curve. Panel A calibrates a common detector response b − A exp(−rt) Σwₙzₙ using the thermal mean 0.05 estimated from cavity temperature. The fitted b and A are 0.488 and 0.470, with 1/r = 45.2 µs. This empirical envelope assumes transferable visibility and damping. The cavity photon lifetime is about 220 µs and the authors report velocity-dependent background counts. A single effective exponential cannot separate these effects. For B, C and D, only the first 15 µs set their respective Poisson means of **0.338, 1.061 and 1.905**. No calibration uses any late B–D observation in this forecast. The 15–40 µs interval is an intermediate prediction made before the deletion. [Earlier vacuum spectrum](../coherent/data/atomic_spectrum.csv) · [All calibration values](results/atomic_calibrations.csv)
+
+| Injected-field panel | Late markers | Keep phase | Erase phase | Constant detector offset |
+| --- | ---: | ---: | ---: | ---: |
+| B | 48 | 0.03866 | 0.03819 | 0.06345 |
+| C | 38 | 0.04419 | 0.04041 | 0.04250 |
+| D | 43 | 0.04927 | 0.04440 | 0.04242 |
+
+These are RMS errors in the late transfer fraction. Both exchange forecasts beat the constant for B. Erasure scores slightly better on all three primary traces, and the constant scores best for D. Changing only the marker-quality selection reverses the phase ranking in B and D. The time-domain comparison carries no inherited pass threshold. Absolute errors and calibration sensitivity are more informative here than a count of wins. [Signed forecasts at every recovered time](results/atomic_predictions.csv) · [Errors by panel and window](results/atomic_scores.csv)
+
+**Two calibration checks requested for this comparison.** The published mean occupations 0.40, 0.85 and 1.77 were inferred from fits to the same full oscillations. Substituting them gives late keep/erase errors of 0.03728/0.03901, 0.04521/0.03833 and 0.04933/0.04452. This is a sensitivity check with shared data. For the independent transfer check, estimating the frequency from the vacuum time trace alone gives **47.195 kHz**. Re-estimating the detector on A and the means on the early B–D points gives late pairs **0.03132/0.03929**, **0.03537/0.03356**, and **0.05128/0.04286**. The time and spectral calibrations share the vacuum acquisition. The injected late readouts enter neither estimate. A separate 50 kHz geometry-based check is also tabulated. [Full comparison including sensitivities](results/atomic_scores.csv)
+
+## What survives the simplification
+
+The earlier passing-pulse calculation could discard each outgoing interval after it left the qubit. In a resonant cavity, a shared excitation can still return. For one occupied pair the energy imbalance and its signed phase quadrature determine that return exactly under closed exchange. Across many pairs a sum can hide oppositely directed currents. The smaller representation supported here is the number distribution and the exchange angle for the specified preparation and controls. Conventional cavity dynamics supply the exchange rate and its occupation dependence. Neither campaign varied gravitational potential or tested a specifically five-dimensional coupling. The atomic residuals give no basis for adding a universal deletion of phase to the local law. [Passing-pulse calculation](../drive_energy/pulse_mode/README.md) · [Foundational question](../../../foundations/five_dimensional_model/hajduch_in_plain_words.md)
+
+## Reproduction
+
+From the project root, use a Python environment with NumPy, SciPy, Pillow and Matplotlib. The extraction also needs Poppler's pdfimages. It verifies the primary PDF by SHA-256. The stored marker table suffices for all forecasts.
+
+~~~sh
+python3 -m quantum.energy_exchange.cavity_memory.extract build/oscillator-exchange/Brune1996.pdf --out build/cavity-memory
+python3 -m quantum.energy_exchange.cavity_memory.analyse --markers build/cavity-memory/atomic_markers.csv
+python3 -m quantum.energy_exchange.cavity_memory.validate
+python3 -m quantum.energy_exchange.cavity_memory.figure
+python3 -S -m simulator check --case swap-revival --table
+python3 -S -m unittest discover -s simulator -t .
+~~~
+
+The finite calculation uses the simulator's rational unit-circle updates and its square-root rung construction. The conventional reference uses analytic resonant rotations under the same calibration. The highest included initial cavity number is 30. Over the preparation search range 0 ≤ μ ≤ 4, the omitted Poisson weight is bounded by (4³¹/31!)/(1−4/32) < 6.41 × 10⁻¹⁶. For the vacuum thermal distribution the exact tail is (0.05/1.05)³¹. Trigonometric comparisons, detector fitting and figure extraction have separate numerical errors. The largest finite/reference difference over the atomic forecasts is below 2.2 × 10⁻⁸ in readout fraction. All 62 simulator implementation tests passed. The full measured replays for both simulator preparations reproduce their prior records byte for byte, with eight passing cases and five gaps each. [Implementation](analyse.py) · [Circuit case and original criterion](../../../simulator/README.md)

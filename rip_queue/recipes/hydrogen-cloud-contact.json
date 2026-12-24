@@ -1,0 +1,51 @@
+{
+  "title": "Hydrogen contact density and transit time",
+  "description": "Three finite radial contact hypotheses, each with fixed-duration and constant-speed-scaled encounters. Every shard calibrates the same 25 primary inputs and scores independent energies.",
+  "datasets": [
+    "hydrogen-validation",
+    "williams-inputs",
+    "pilot-reference",
+    "pilot-support",
+    "hydrogen-twelve"
+  ],
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "mean",
+        "cloud2",
+        "cloud3"
+      ],
+      "default": "mean"
+    },
+    "target": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "34",
+        "36"
+      ],
+      "default": "34"
+    },
+    "panel": {
+      "type": "choice",
+      "choices": [
+        "angles",
+        "excitation",
+        "spin"
+      ],
+      "default": "angles"
+    }
+  },
+  "steps": [
+    {
+      "name": "Propagate a measured panel with both timing laws",
+      "module": "rip_queue.cloud_contact",
+      "args": [
+        "{law}",
+        "{target}",
+        "{panel}"
+      ]
+    }
+  ]
+}

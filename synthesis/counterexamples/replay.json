@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-05",
+  "previous_case_count": 183,
+  "previous_study": "J0348 inclination and Parkes projected orbit",
+  "json_digest": "UTF-8 standard-library JSON with sorted keys and compact separators",
+  "preparations": {
+    "ideal": {
+      "full_case_count": 187,
+      "same_prior_reports": 183,
+      "prior_reports_sha256": "338e763736e9cde8b8ce649240e71fd9a96b5c1fcd4048a2efee51167722566e",
+      "reports_sha256": "9cbf8c31363a10869e2274044ecb742795c3fa308cf744e343dadff99fbfe939",
+      "verdicts": {
+        "GAP/GAP": 56,
+        "GAP/PASS": 22,
+        "PASS/GAP": 5,
+        "PASS/PASS": 104
+      },
+      "priority_verdicts": {
+        "case": {
+          "open": 12,
+          "pass": 104,
+          "replayed": 10
+        },
+        "component": {
+          "open": 14,
+          "pass": 222,
+          "replayed": 2
+        },
+        "calibration": {
+          "open": 15,
+          "pass": 2,
+          "unscored": 3
+        }
+      },
+      "numerical_gate": "open",
+      "priority_entries": 384,
+      "priority_entries_open": 44
+    },
+    "stage-survival": {
+      "full_case_count": 187,
+      "same_prior_reports": 183,
+      "prior_reports_sha256": "d9806ae82bafc654814b5a33ffa8dbc3a2b21efb2ec6b1b0836aea18de860d78",
+      "reports_sha256": "54a162833afdf3828c67b365654c636bf56029dfb163a95372f5d47586eed68e",
+      "verdicts": {
+        "GAP/GAP": 56,
+        "GAP/PASS": 22,
+        "PASS/GAP": 5,
+        "PASS/PASS": 104
+      },
+      "priority_verdicts": {
+        "case": {
+          "open": 12,
+          "pass": 104,
+          "replayed": 10
+        },
+        "component": {
+          "open": 14,
+          "pass": 223,
+          "replayed": 2
+        },
+        "calibration": {
+          "open": 15,
+          "pass": 2,
+          "unscored": 3
+        }
+      },
+      "numerical_gate": "open",
+      "priority_entries": 385,
+      "priority_entries_open": 44
+    }
+  },
+  "inputs_sha256": {
+    "quantum/electromagnetism/two_photon/ion_measurements.csv": "319ded4593626916c39a7df2ba6564aadb065828f9ad98833cbe576444166245",
+    "quantum/electromagnetism/two_photon/heavy_ions.csv": "72cf1a13c2673f82ba6ab6a0cb5502f567579d2112e8f0c40664cd58598b2d6c",
+    "/Documents/RelativeInfinityProject/synthesis/counterexamples/priority.csv": "34f68438f48c22058f86908aeee72e21da1973cf1eb056d4ae9dc730cba8d219"
+  },
+  "ion_reports": [
+    {
+      "case": "hydrogenic-current-helium-rate",
+      "criterion": "Every metastable 2s result within twice its quoted experimental error in its reported units.",
+      "source": "Published metastable-level measurements and calculated references identified per ion.",
+      "status": "PASS",
+      "metrics": {
+        "max_abs_quoted_errors": 0.32165565954076103,
+        "within_two_quoted_errors": 1
+      },
+      "standard": {
+        "theory": "Published Coulomb and atomic-radiation calculations specified per ion",
+        "family": "Atomic electrodynamics",
+        "status": "PASS",
+        "metrics": {
+          "max_abs_quoted_errors": 0.3350400000000036,
+          "within_two_quoted_errors": 1
+        }
+      },
+      "comparison": {
+        "unit": "s\u207b\u00b9",
+        "observed_rms": 525.0,
+        "hajduch_error_pct": 0.30602804804071376,
+        "standard_error_pct": 0.3190857142857177,
+        "model_distance_pct": 0.01305766624500393,
+        "hajduch_rmse": 1.6066472522137474,
+        "standard_rmse": 1.675200000000018,
+        "rmse_hajduch_minus_standard": -0.06855274778627063,
+        "max_abs_model_difference": 0.06855274778627063,
+        "points": [
+          {
+            "setting": "He+",
+            "observed": 525.0,
+            "observed_se": 5.0,
+            "hajduch": 526.6066472522137,
+            "standard": 526.6752,
+            "hajduch_minus_observed": 1.6066472522137474,
+            "standard_minus_observed": 1.675200000000018,
+            "hajduch_minus_standard": -0.06855274778627063,
+            "source": "https://doi.org/10.1103/PhysRevA.17.670",
+            "standard_source": "https://doi.org/10.1051/0004-6361:20077921",
+            "hajduch_numeric_bounds": [
+              526.6050162067237,
+              526.6082782977038
+            ],
+            "electric_pair_per_s": 526.604090990363,
+            "magnetic_photon_per_s": 0.002556261850695633
+          }
+        ]
+      }
+    },
+    {
+      "case": "hydrogenic-current-ion-lifetimes",
+      "criterion": "Every metastable 2s result within twice its quoted experimental error in its reported units.",
+      "source": "Published metastable-level measurements and calculated references identified per ion.",
+      "status": "PASS",
+      "metrics": {
+        "max_abs_quoted_errors": 0.4793453552806568,
+        "within_two_quoted_errors": 4
+      },
+      "standard": {
+        "theory": "Published Coulomb and atomic-radiation calculations specified per ion",
+        "family": "Atomic electrodynamics",
+        "status": "PASS",
+        "metrics": {
+          "max_abs_quoted_errors": 0.5294117647058824,
+          "within_two_quoted_errors": 4
+        }
+      },
+      "comparison": {
+        "unit": "ns",
+        "observed_rms": 255.65770532540185,
+        "hajduch_error_pct": 2.680299660117497,
+        "standard_error_pct": 2.7796631992295042,
+        "model_distance_pct": 0.1671477772009963,
+        "hajduch_rmse": 6.852392606900937,
+        "standard_rmse": 7.106423150924803,
+        "rmse_hajduch_minus_standard": -0.25403054402386616,
+        "max_abs_model_difference": 0.8518363625302641,
+        "points": [
+          {
+            "setting": "O7+",
+            "observed": 453.0,
+            "observed_se": 43.0,
+            "hajduch": 464.01860783900065,
+            "standard": 464.0,
+            "hajduch_minus_observed": 11.018607839000651,
+            "standard_minus_observed": 11.0,
+            "hajduch_minus_standard": 0.018607839000651438,
+            "source": "https://doi.org/10.1103/PhysRevA.9.2242",
+            "standard_source": "https://doi.org/10.1103/PhysRevA.9.2242",
+            "hajduch_numeric_bounds": [
+              464.01717243255604,
+              464.0200432454452
+            ],
+            "electric_pair_per_s": 2152396.3809783547,
+            "magnetic_photon_per_s": 2689.6072036897567
+          },
+          {
+            "setting": "F8+",
+            "observed": 237.0,
+            "observed_se": 17.0,
+            "hajduch": 228.85183636253026,
+            "standard": 228.0,
+            "hajduch_minus_observed": -8.148163637469736,
+            "standard_minus_observed": -9.0,
+            "hajduch_minus_standard": 0.8518363625302641,
+            "source": "https://doi.org/10.1103/PhysRevA.9.2242",
+            "standard_source": "https://doi.org/10.1103/PhysRevA.9.2242",
+            "hajduch_numeric_bounds": [
+              228.85112896022883,
+              228.8525437648317
+            ],
+            "electric_pair_per_s": 4360896.907571613,
+            "magnetic_photon_per_s": 8742.488397350842
+          },
+          {
+            "setting": "S15+",
+            "observed": 7.3,
+            "observed_se": 0.7,
+            "hajduch": 7.163262338279186,
+            "standard": 7.23,
+            "hajduch_minus_observed": -0.13673766172081425,
+            "standard_minus_observed": -0.0699999999999994,
+            "hajduch_minus_standard": -0.06673766172081486,
+            "source": "https://doi.org/10.1103/PhysRevA.5.1160",
+            "standard_source": "https://escholarship.org/content/qt2xs1z3h8/qt2xs1z3h8.pdf",
+            "hajduch_numeric_bounds": [
+              7.163240594130485,
+              7.163284082427887
+            ],
+            "electric_pair_per_s": 136816618.15553302,
+            "magnetic_photon_per_s": 2784579.285665541
+          },
+          {
+            "setting": "Ar17+",
+            "observed": 3.487,
+            "observed_se": 0.036,
+            "hajduch": 3.49929616358764,
+            "standard": 3.497,
+            "hajduch_minus_observed": 0.012296163587639963,
+            "standard_minus_observed": 0.009999999999999787,
+            "hajduch_minus_standard": 0.0022961635876401765,
+            "source": "https://doi.org/10.1103/PhysRevA.28.2001",
+            "standard_source": "https://doi.org/10.1103/PhysRevA.28.2001",
+            "hajduch_numeric_bounds": [
+              3.499285669544732,
+              3.4993066576305485
+            ],
+            "electric_pair_per_s": 276693902.85849756,
+            "magnetic_photon_per_s": 9077850.448529534
+          }
+        ]
+      }
+    },
+    {
+      "case": "hydrogenic-current-heavy-lifetimes",
+      "criterion": "Every metastable 2s result within twice its quoted experimental error in its reported units.",
+      "source": "Published metastable-level measurements and calculated references identified per ion.",
+      "status": "PASS",
+      "metrics": {
+        "max_abs_quoted_errors": 0.6016555401029993,
+        "within_two_quoted_errors": 2
+      },
+      "standard": {
+        "theory": "Published Coulomb and atomic-radiation calculations specified per ion",
+        "family": "Atomic electrodynamics",
+        "status": "PASS",
+        "metrics": {
+          "max_abs_quoted_errors": 0.9166666666666698,
+          "within_two_quoted_errors": 2
+        }
+      },
+      "comparison": {
+        "unit": "ps",
+        "observed_rms": 155.70268141557486,
+        "hajduch_error_pct": 0.5134935720145254,
+        "standard_error_pct": 0.7552599753859092,
+        "model_distance_pct": 0.2633502445349092,
+        "hajduch_rmse": 0.7995232605232321,
+        "standard_rmse": 1.1759600333344713,
+        "rmse_hajduch_minus_standard": -0.3764367728112392,
+        "max_abs_model_difference": 0.5675773060198139,
+        "points": [
+          {
+            "setting": "Ni27+",
+            "observed": 217.1,
+            "observed_se": 1.8,
+            "hajduch": 216.0175773060198,
+            "standard": 215.45,
+            "hajduch_minus_observed": -1.0824226939801918,
+            "standard_minus_observed": -1.6500000000000057,
+            "hajduch_minus_standard": 0.5675773060198139,
+            "source": "https://doi.org/10.1103/PhysRevLett.62.2809",
+            "standard_source": "https://doi.org/10.1103/PhysRevLett.62.2809",
+            "hajduch_numeric_bounds": [
+              216.0170200278146,
+              216.018134584225
+            ],
+            "electric_pair_per_s": 3855778090.5393033,
+            "magnetic_photon_per_s": 773474827.1064312
+          },
+          {
+            "setting": "Kr35+",
+            "observed": 36.8,
+            "observed_se": 1.4,
+            "hajduch": 37.126857766914085,
+            "standard": 37.008,
+            "hajduch_minus_observed": 0.3268577669140882,
+            "standard_minus_observed": 0.2080000000000055,
+            "hajduch_minus_standard": 0.11885776691408267,
+            "source": "https://doi.org/10.1103/PhysRevA.47.903",
+            "standard_source": "https://doi.org/10.1103/PhysRevA.47.903",
+            "hajduch_numeric_bounds": [
+              37.1267847910204,
+              37.12693074280777
+            ],
+            "electric_pair_per_s": 17093113981.065912,
+            "magnetic_photon_per_s": 9841565120.568754
+          }
+        ]
+      }
+    },
+    {
+      "case": "krypton-magnetic-branch",
+      "criterion": "Every metastable 2s result within twice its quoted experimental error in its reported units.",
+      "source": "Published metastable-level measurements and calculated references identified per ion.",
+      "status": "PASS",
+      "metrics": {
+        "max_abs_quoted_errors": 0.6258071088125854,
+        "within_two_quoted_errors": 1
+      },
+      "standard": {
+        "theory": "Published Coulomb and atomic-radiation calculations specified per ion",
+        "family": "Atomic electrodynamics",
+        "status": "PASS",
+        "metrics": {
+          "max_abs_quoted_errors": 0.5533333333333353,
+          "within_two_quoted_errors": 1
+        }
+      },
+      "comparison": {
+        "unit": "fraction",
+        "observed_rms": 0.356,
+        "hajduch_error_pct": 2.636625964937867,
+        "standard_error_pct": 2.3314606741573116,
+        "model_distance_pct": 0.30516529078055493,
+        "hajduch_rmse": 0.009386388435178805,
+        "standard_rmse": 0.00830000000000003,
+        "rmse_hajduch_minus_standard": 0.0010863884351787756,
+        "max_abs_model_difference": 0.0010863884351787756,
+        "points": [
+          {
+            "setting": "Kr35+",
+            "observed": 0.356,
+            "observed_se": 0.015,
+            "hajduch": 0.3653863884351788,
+            "standard": 0.3643,
+            "hajduch_minus_observed": 0.009386388435178805,
+            "standard_minus_observed": 0.00830000000000003,
+            "hajduch_minus_standard": 0.0010863884351787756,
+            "source": "https://doi.org/10.1103/PhysRevA.47.903",
+            "standard_source": "https://doi.org/10.1103/PhysRevA.47.903",
+            "hajduch_numeric_bounds": [
+              0.3653856702381688,
+              0.36538710663218876
+            ],
+            "electric_pair_per_s": 17093113981.065912,
+            "magnetic_photon_per_s": 9841565120.568754
+          }
+        ]
+      }
+    }
+  ],
+  "unit_tests": 773
+}

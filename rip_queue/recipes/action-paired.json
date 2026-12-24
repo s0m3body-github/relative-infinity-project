@@ -1,0 +1,53 @@
+{
+  "title": "J1757 simultaneous Green Bank instruments",
+  "description": "Test the same orbit on both backend reductions and retain all the raw and year-deletion controls.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "stress",
+        "bare",
+        "unloaded"
+      ],
+      "default": "stress"
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "uniform",
+        "smooth",
+        "peaked",
+        "sine"
+      ],
+      "default": "uniform"
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        100,
+        105,
+        110,
+        115,
+        120,
+        125,
+        130,
+        135,
+        140
+      ],
+      "default": 100
+    }
+  },
+  "steps": [
+    {
+      "name": "J1757 simultaneous Green Bank instruments",
+      "module": "synthesis.relativity.action.paired",
+      "args": [
+        "trial",
+        "{law}",
+        "{shape}",
+        "{radius}"
+      ]
+    }
+  ]
+}

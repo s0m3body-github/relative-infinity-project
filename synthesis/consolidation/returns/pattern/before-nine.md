@@ -1,0 +1,9 @@
+# Predictions before reading the nine-packet experiment
+
+22 December 2026 · Independent assessment from the colleague’s second message. Logged after the jobs were queued and before inspecting their outcomes. [Original protocol](visibility.md) and [assignments](after-frozen-jobs.json) remain fixed.
+
+1. Reflection of space together with exchanging the two propagation channels leaves the centre reading invariant. With p complete pairs of free binary phases, and all other mirrored packets identical, reflection fixes 2^p of the 4^p masks. There are (4^p+2^p)/2 orbits. At 2, 4, 6 and 8 free phases the caps on distinct central histories are 3, 10, 36 and 136. These are upper bounds. Even the last cap can still cost eight fixed-length bits. The odd prefixes are not closed under reflection.
+2. A labelled side window should resolve some reflected pairs left indistinguishable by the central observer. Count pairs exceeding twice the tolerance in the recorded history, show witnesses, and retain negative results. No prediction of eight-bit recovery. Use the specified 0.5, 1 and 2 percentage point tolerances, with 1 primary.
+3. Examine how groups change when freeing the next phase. Report label counts alongside bits. Distinguish new incompatible pairs, unchanged old readings and changes in a chosen partition. A colour class need not be unique. Check all eight nested families on both laws.
+
+For an unrestricted vector decoder, join preparations when a coordinate gap is strictly above twice the tolerance. The smallest label count equals the graph’s chromatic number. Seek verified clique and colouring witnesses, with exact search where needed. For a common error allowance δ use the looser threshold 2(ε+δ) to certify necessary labels and the tighter 2(ε−δ) to certify sufficiency. Keep quantization, numerical sensitivity and continuum certification distinct. The independent continuum note addresses the original linear three-packet experiment only.

@@ -1,0 +1,24 @@
+{
+  "title": "Independent queue takeover drill",
+  "stages": [
+    {
+      "name": "parents",
+      "recipe": "queue-drill",
+      "grid": {
+        "suite": [
+          "ha",
+          "ha_files",
+          "queue",
+          "studies"
+        ]
+      }
+    },
+    {
+      "name": "score",
+      "recipe": "queue-drill-score",
+      "after": [
+        "parents"
+      ]
+    }
+  ]
+}

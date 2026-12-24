@@ -1,0 +1,41 @@
+{
+  "title": "Hajduch · Remote settings with unequal source weights and finite counting",
+  "stages": [
+    {
+      "name": "records",
+      "recipe": "bond-margins",
+      "grid": {
+        "source": [
+          "tilted",
+          "balanced",
+          "slight",
+          "skew",
+          "product"
+        ],
+        "power": [
+          "2",
+          "1",
+          "3",
+          "4"
+        ],
+        "grid": [
+          "4",
+          "12",
+          "32",
+          "256"
+        ],
+        "steps": [
+          "32",
+          "64"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "bond-margins-score",
+      "after": [
+        "records"
+      ]
+    }
+  ]
+}

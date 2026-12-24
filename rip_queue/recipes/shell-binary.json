@@ -1,0 +1,66 @@
+{
+  "title": "Predict the GW170817 tidal combination with a fixed stellar material",
+  "description": "Predict the GW170817 tidal combination with a fixed stellar material",
+  "memory_class": "light",
+  "parameters": {
+    "name": {
+      "type": "choice",
+      "choices": [
+        "early",
+        "late",
+        "plain",
+        "stiff",
+        "softer",
+        "stiffer",
+        "lower",
+        "upper",
+        "delayed"
+      ],
+      "default": "early"
+    },
+    "axis": {
+      "type": "choice",
+      "choices": [
+        "count",
+        "areal"
+      ],
+      "default": "count"
+    },
+    "chirp": {
+      "type": "choice",
+      "choices": [
+        "1.185",
+        "1.186",
+        "1.187"
+      ],
+      "default": "1.185"
+    },
+    "ratio": {
+      "type": "choice",
+      "choices": [
+        "0.73",
+        "0.76",
+        "0.79",
+        "0.82",
+        "0.85",
+        "0.88",
+        "0.92",
+        "0.96",
+        "1.00"
+      ],
+      "default": "0.73"
+    }
+  },
+  "steps": [
+    {
+      "name": "Predict the GW170817 tidal combination with a fixed stellar material",
+      "module": "synthesis.consolidation.dynamics.transfer",
+      "args": [
+        "{name}",
+        "{axis}",
+        "{chirp}",
+        "{ratio}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Hajduch · Test the same laser offsets at 24 by 18 sites",
+  "stages": [
+    {
+      "name": "records",
+      "recipe": "beam-space",
+      "grid": {
+        "drive": [
+          "5",
+          "15"
+        ],
+        "level": [
+          "space-1",
+          "space+1",
+          "space-3",
+          "space+3"
+        ],
+        "mode": [
+          "pair"
+        ],
+        "twist": [
+          "-0.5",
+          "0.5"
+        ],
+        "block": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "beam-space-score",
+      "after": [
+        "records"
+      ]
+    }
+  ]
+}

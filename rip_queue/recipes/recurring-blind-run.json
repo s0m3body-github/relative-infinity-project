@@ -1,0 +1,56 @@
+{
+  "title": "Detect tracks from intensity alone for twelve unseen compact preparations",
+  "description": "Detect tracks from intensity alone for twelve unseen compact preparations",
+  "memory_class": "light",
+  "parameters": {
+    "separation": {
+      "type": "choice",
+      "choices": [
+        "11",
+        "15"
+      ],
+      "default": "11"
+    },
+    "phase": {
+      "type": "choice",
+      "choices": [
+        "3",
+        "11",
+        "19",
+        "27",
+        "0",
+        "16"
+      ],
+      "default": "3"
+    },
+    "law": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "linear"
+      ],
+      "default": "0"
+    },
+    "resolution": {
+      "type": "choice",
+      "choices": [
+        "16",
+        "32",
+        "64"
+      ],
+      "default": "16"
+    }
+  },
+  "steps": [
+    {
+      "name": "Detect tracks from intensity alone for twelve unseen compact preparations",
+      "module": "synthesis.consolidation.returns.pattern.blind",
+      "args": [
+        "{separation}",
+        "{phase}",
+        "{law}",
+        "{resolution}"
+      ]
+    }
+  ]
+}

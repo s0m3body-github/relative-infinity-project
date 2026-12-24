@@ -1,0 +1,24 @@
+{
+  "title": "Check spatial clock shifts and centre definitions against the recovered records",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "recurring-cosmos-records-run",
+      "grid": {
+        "part": [
+          "96",
+          "48",
+          "24"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "recurring-cosmos-records-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

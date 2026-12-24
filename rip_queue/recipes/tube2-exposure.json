@@ -1,0 +1,25 @@
+{
+  "title": "Separate cloud displacement and camera shift",
+  "description": "Propagate a trapped transverse state, retain signed transport and combine detector counts before fitting.",
+  "memory_class": "light",
+  "parameters": {
+    "drive": {
+      "type": "choice",
+      "choices": [
+        "2.5",
+        "5",
+        "15"
+      ],
+      "default": "2.5"
+    }
+  },
+  "steps": [
+    {
+      "name": "Separate cloud displacement and camera shift",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.transverse.cloud.early",
+      "args": [
+        "{drive}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Hajduch · Verify Hidden Phase in a clean public tree including every integer node, data, figures and existing tests",
+  "stages": [
+    {
+      "name": "cases",
+      "recipe": "recurring-hidden-release-run",
+      "grid": {
+        "mode": [
+          "nodes",
+          "endpoints",
+          "precision",
+          "figures",
+          "tree",
+          "suite"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "recurring-hidden-release-score",
+      "after": [
+        "cases"
+      ]
+    }
+  ]
+}

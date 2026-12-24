@@ -1,0 +1,24 @@
+{
+  "title": "Score the 7:1 encounter on the Michigan angular measurements",
+  "description": "Require both archived replays and both reserved energy curves.",
+  "memory_class": "light",
+  "parameters": {
+    "atom": {
+      "type": "choice",
+      "choices": [
+        "34",
+        "36"
+      ],
+      "default": "34"
+    }
+  },
+  "steps": [
+    {
+      "name": "Grade the independent measurements",
+      "module": "rip_queue.encounter_eighth",
+      "args": [
+        "{atom}"
+      ]
+    }
+  ]
+}

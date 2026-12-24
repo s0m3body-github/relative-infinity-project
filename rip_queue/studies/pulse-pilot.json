@@ -1,0 +1,226 @@
+{
+  "title": "Pulse \u00b7 small-grid validation",
+  "stages": [
+    {
+      "name": "supported-64",
+      "recipe": "pulse-grid-64",
+      "grid": {
+        "speed": [
+          "1",
+          "0.8"
+        ],
+        "n": [
+          64
+        ],
+        "mode": [
+          "supported"
+        ]
+      }
+    },
+    {
+      "name": "read-supported-64",
+      "recipe": "pulse-panel",
+      "after": [
+        "supported-64"
+      ],
+      "grid": {
+        "sweep": [
+          "pilot"
+        ],
+        "n": [
+          64
+        ],
+        "mode": [
+          "supported"
+        ]
+      }
+    },
+    {
+      "name": "unsupported-64",
+      "recipe": "pulse-grid-64",
+      "grid": {
+        "speed": [
+          "1",
+          "0.8"
+        ],
+        "n": [
+          64
+        ],
+        "mode": [
+          "unsupported"
+        ]
+      }
+    },
+    {
+      "name": "read-unsupported-64",
+      "recipe": "pulse-panel",
+      "after": [
+        "unsupported-64"
+      ],
+      "grid": {
+        "sweep": [
+          "pilot"
+        ],
+        "n": [
+          64
+        ],
+        "mode": [
+          "unsupported"
+        ]
+      }
+    },
+    {
+      "name": "driven-64",
+      "recipe": "pulse-grid-64",
+      "grid": {
+        "speed": [
+          "1",
+          "0.8"
+        ],
+        "n": [
+          64
+        ],
+        "mode": [
+          "driven"
+        ]
+      }
+    },
+    {
+      "name": "read-driven-64",
+      "recipe": "pulse-panel",
+      "after": [
+        "driven-64"
+      ],
+      "grid": {
+        "sweep": [
+          "pilot"
+        ],
+        "n": [
+          64
+        ],
+        "mode": [
+          "driven"
+        ]
+      }
+    },
+    {
+      "name": "supported-128",
+      "recipe": "pulse-grid-128",
+      "grid": {
+        "speed": [
+          "1",
+          "0.8"
+        ],
+        "n": [
+          128
+        ],
+        "mode": [
+          "supported"
+        ]
+      }
+    },
+    {
+      "name": "read-supported-128",
+      "recipe": "pulse-panel",
+      "after": [
+        "supported-128"
+      ],
+      "grid": {
+        "sweep": [
+          "pilot"
+        ],
+        "n": [
+          128
+        ],
+        "mode": [
+          "supported"
+        ]
+      }
+    },
+    {
+      "name": "unsupported-128",
+      "recipe": "pulse-grid-128",
+      "grid": {
+        "speed": [
+          "1",
+          "0.8"
+        ],
+        "n": [
+          128
+        ],
+        "mode": [
+          "unsupported"
+        ]
+      }
+    },
+    {
+      "name": "read-unsupported-128",
+      "recipe": "pulse-panel",
+      "after": [
+        "unsupported-128"
+      ],
+      "grid": {
+        "sweep": [
+          "pilot"
+        ],
+        "n": [
+          128
+        ],
+        "mode": [
+          "unsupported"
+        ]
+      }
+    },
+    {
+      "name": "driven-128",
+      "recipe": "pulse-grid-128",
+      "grid": {
+        "speed": [
+          "1",
+          "0.8"
+        ],
+        "n": [
+          128
+        ],
+        "mode": [
+          "driven"
+        ]
+      }
+    },
+    {
+      "name": "read-driven-128",
+      "recipe": "pulse-panel",
+      "after": [
+        "driven-128"
+      ],
+      "grid": {
+        "sweep": [
+          "pilot"
+        ],
+        "n": [
+          128
+        ],
+        "mode": [
+          "driven"
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "pulse-score",
+      "after": [
+        "read-supported-64",
+        "read-unsupported-64",
+        "read-driven-64",
+        "read-supported-128",
+        "read-unsupported-128",
+        "read-driven-128"
+      ],
+      "grid": {
+        "sweep": [
+          "pilot"
+        ]
+      }
+    }
+  ]
+}

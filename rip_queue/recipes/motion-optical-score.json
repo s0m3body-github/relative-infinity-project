@@ -1,0 +1,25 @@
+{
+  "title": "J0651 · joint timing check",
+  "description": "Carry every optical solution to the original and Brown mass ranges, the ZTF band and both eclipse records. Keep all failed fits.",
+  "memory_class": "light",
+  "parameters": {
+    "kind": {
+      "type": "choice",
+      "choices": [
+        "fit",
+        "draw"
+      ],
+      "default": "fit"
+    }
+  },
+  "steps": [
+    {
+      "name": "J0651 · joint timing check",
+      "module": "synthesis.relativity.motion.optics",
+      "args": [
+        "score",
+        "{kind}"
+      ]
+    }
+  ]
+}

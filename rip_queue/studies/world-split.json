@@ -1,0 +1,60 @@
+{
+  "title": "Measure both Stanford peaks after the independent 44 full pulses",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "world-split-run",
+      "grid": {
+        "part": [
+          "tests",
+          "timing",
+          "phase",
+          "clocks",
+          "ink_48_0_15",
+          "ink_48_0_25",
+          "ink_48_65_15",
+          "ink_48_65_25",
+          "ink_48_130_15",
+          "ink_48_130_25",
+          "ink_96_0_15",
+          "ink_96_0_25",
+          "ink_96_65_15",
+          "ink_96_65_25",
+          "ink_96_130_15",
+          "ink_96_130_25",
+          "ink_128_0_15",
+          "ink_128_0_25",
+          "ink_128_65_15",
+          "ink_128_65_25",
+          "ink_128_130_15",
+          "ink_128_130_25",
+          "ink_192_0_15",
+          "ink_192_0_25",
+          "ink_192_65_15",
+          "ink_192_65_25",
+          "ink_192_130_15",
+          "ink_192_130_25",
+          "beam_0.25_lo",
+          "beam_0.25_hi",
+          "beam_0.5_lo",
+          "beam_0.5_hi",
+          "beam_1_lo",
+          "beam_1_hi",
+          "beam_2_lo",
+          "beam_2_hi",
+          "beam_4_lo",
+          "beam_4_hi",
+          "beam_8_lo",
+          "beam_8_hi"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "world-split-score",
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

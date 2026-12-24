@@ -1,0 +1,43 @@
+{
+  "title": "Hajduch · One stellar material for the Double Pulsar clock, spin power and orbital advance",
+  "stages": [
+    {
+      "name": "timing",
+      "recipe": "shell-rotation",
+      "grid": {
+        "name": [
+          "early",
+          "late",
+          "plain",
+          "stiff",
+          "softer",
+          "stiffer",
+          "lower",
+          "upper",
+          "delayed"
+        ],
+        "axis": [
+          "count",
+          "areal"
+        ],
+        "law": [
+          "stress",
+          "bare",
+          "unloaded"
+        ],
+        "layers": [
+          "1024",
+          "4096",
+          "16384"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "shell-spin-score",
+      "after": [
+        "timing"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "J1757 receiver drift trained outside each withheld observation group",
+  "description": "Compare one moving history and its frozen control on held visits, bands and years across distance and Galactic corrections.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "stress",
+        "bare",
+        "unloaded"
+      ],
+      "default": "stress"
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "uniform",
+        "smooth",
+        "peaked",
+        "sine"
+      ],
+      "default": "uniform"
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        100,
+        105,
+        110,
+        115,
+        120,
+        125,
+        130,
+        135,
+        140
+      ],
+      "default": 100
+    },
+    "solution": {
+      "type": "choice",
+      "choices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "default": 1
+    }
+  },
+  "steps": [
+    {
+      "name": "J1757 receiver drift trained outside each withheld observation group",
+      "module": "synthesis.relativity.action.drift_transfer",
+      "args": [
+        "trial",
+        "{law}",
+        "{shape}",
+        "{radius}",
+        "{solution}"
+      ]
+    }
+  ]
+}

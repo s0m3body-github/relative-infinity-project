@@ -1,0 +1,13 @@
+{
+  "title": "Test every spin and orbital phase distribution on the Williams panel",
+  "description": "Use the same phase distribution at every measured angle for each spin. Compare sharing it across orbitals with separate 2s and 2p responses. Verify each feasible example or separating bound.",
+  "memory_class": "light",
+  "datasets": ["williams-inputs"],
+  "parameters": {
+    "model": {"type": "choice", "choices": ["34", "36", "radial", "angular"], "default": "34"}
+  },
+  "steps": [
+    {"name": "Intersect measured bands on independent spin and orbital disks",
+     "module": "rip_queue.orbital_phases", "args": ["{model}"]}
+  ]
+}

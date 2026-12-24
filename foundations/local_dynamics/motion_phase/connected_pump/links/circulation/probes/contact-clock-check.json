@@ -1,0 +1,1118 @@
+{
+  "run": {
+    "id": "dab807f466f84ae2bffe21b1e3fd25ad",
+    "recipe": "contact-clock-check",
+    "revision": "3cedb3e650784d60690144b90f0018fcf94e80bc",
+    "status": "completed",
+    "verdict": "gap"
+  },
+  "sha256": "05bcfb52f2bcf853db31d85443e2edeb6b03248a74d2a28f204d532b39ed0467",
+  "data": {
+    "ideal": {
+      "ytterbium-drift-electron-oscillator": {
+        "case": "ytterbium-drift-electron-oscillator",
+        "criterion": "Nominal galaxy-calibrated phase at the specified mass, curvature and central external inputs within 1.96 measured standard errors.",
+        "source": "Lange et al. (2021), Table I and Fig. 3, E3/caesium frequency-ratio drift.",
+        "status": "GAP",
+        "metrics": {
+          "nominal_signed_residual_se": -12.454288478583434
+        },
+        "standard": {
+          "theory": "Fixed constants",
+          "family": "Optical and microwave clock comparison",
+          "status": "PASS",
+          "metrics": {
+            "nominal_signed_residual_se": 0.911764705882353
+          }
+        },
+        "comparison": {
+          "unit": "10^-17 per year in log(E3/Cs)",
+          "observed_rms": 3.1,
+          "hajduch_error_pct": 1365.9542202317314,
+          "standard_error_pct": 100.0,
+          "model_distance_pct": 1465.9542202317316,
+          "hajduch_rmse": 42.34458082718368,
+          "standard_rmse": 3.1,
+          "rmse_hajduch_minus_standard": 39.244580827183675,
+          "max_abs_model_difference": 45.44458082718368,
+          "points": [
+            {
+              "setting": "Yb+ electric octupole / Cs hyperfine",
+              "observed": -3.1,
+              "observed_se": 3.4,
+              "hajduch": -45.44458082718368,
+              "standard": 0.0,
+              "hajduch_minus_observed": -42.34458082718368,
+              "standard_minus_observed": 3.1,
+              "hajduch_minus_standard": -45.44458082718368
+            }
+          ]
+        },
+        "benchmark": "1e-29 d=16",
+        "phase_angle_share_at_nominal_density": 0.09391679017895932,
+        "hubble_displacements_drift_per_yr": [
+          -1.9552739559150356E-16,
+          3.5446076470488985E-16
+        ],
+        "phase_independent_abs_ceiling_per_yr": 4.544472900874868E-16,
+        "equal_phase_sectors": {
+          "32_worst_error_at_least_per_yr": 4.432858193243462E-17,
+          "64_worst_error_at_most_per_yr": 2.2307629197801306E-17,
+          "64_widened_amplitude_upper_per_yr": 3.281734804487847E-17
+        }
+      },
+      "quasar-hydrogen-electron-oscillator": {
+        "case": "quasar-hydrogen-electron-oscillator",
+        "criterion": "The full phase envelope widened by 1.96 propagated calibration errors at each end lies inside the measured 1.96-error interval.",
+        "source": "Bagdonaite et al. (2015), J1443+2724, corrected 89-line UVES fit.",
+        "status": "PASS",
+        "metrics": {
+          "largest_endpoint_residual_se": 1.255739633355027
+        },
+        "standard": {
+          "theory": "Fixed proton-to-electron mass ratio",
+          "family": "Molecular absorption",
+          "status": "PASS",
+          "metrics": {
+            "largest_endpoint_residual_se": 1.2555553408646705
+          }
+        },
+        "comparison": {
+          "unit": "ppm in absorber mu / laboratory mu minus one",
+          "observed_rms": 9.5,
+          "hajduch_error_pct": 99.8086168317595,
+          "standard_error_pct": 100.0,
+          "model_distance_pct": 0.19138316824051588,
+          "hajduch_rmse": 9.481818599017151,
+          "standard_rmse": 9.5,
+          "rmse_hajduch_minus_standard": -0.018181400982848928,
+          "max_abs_model_difference": 0.018181400982849007,
+          "points": [
+            {
+              "setting": "J1443+2724, z = 4.224",
+              "observed": -9.5,
+              "observed_se": 7.566372975210778,
+              "hajduch": -0.018181400982849007,
+              "standard": 0.0,
+              "hajduch_minus_observed": 9.481818599017151,
+              "standard_minus_observed": 9.5,
+              "hajduch_minus_standard": -0.018181400982849007
+            }
+          ]
+        },
+        "benchmark": "1e-29 d=16",
+        "phase_and_calibration_envelope_ppm": [
+          -0.1992393406118066,
+          0.0013944257185678234
+        ],
+        "statistical_error_ppm": 5.4,
+        "wavelength_systematic_ppm": 5.3
+      },
+      "simultaneous-qubit-phase": {
+        "case": "simultaneous-qubit-phase",
+        "criterion": "Predict the seven simultaneous phases from the separate drives. Require chi-squared at most 14.067 for seven readings, conditional on independent reported fits and linear interpolation in microwave power.",
+        "source": "https://doi.org/10.1038/s41567-026-03466-2",
+        "status": "GAP",
+        "metrics": {
+          "chi2": 39.58185965456284,
+          "degrees_of_freedom": 7
+        },
+        "standard": {
+          "theory": "Additive microwave-induced phase on the spectator spin",
+          "family": "Dispersive spin control",
+          "status": "GAP",
+          "metrics": {
+            "chi2": 39.581859654562976,
+            "degrees_of_freedom": 7
+          }
+        },
+        "comparison": {
+          "unit": "rad/gate",
+          "observed_rms": 0.0754633979343321,
+          "hajduch_error_pct": 3.334330192382135,
+          "standard_error_pct": 3.3343301923821373,
+          "model_distance_pct": 6.964363733413153E-15,
+          "hajduch_rmse": 0.0025161988615219114,
+          "standard_rmse": 0.0025161988615219136,
+          "rmse_hajduch_minus_standard": -2.168404344971009E-18,
+          "max_abs_model_difference": 1.3877787807814457E-17,
+          "points": [
+            {
+              "setting": "Q3 phase, both neighbors at 0",
+              "observed": 0.00043643176541507955,
+              "observed_se": 0.0007258118025501581,
+              "hajduch": 0.0,
+              "standard": 0.0,
+              "hajduch_minus_observed": -0.00043643176541507955,
+              "standard_minus_observed": -0.00043643176541507955,
+              "hajduch_minus_standard": 0.0,
+              "amplitude": 0.0,
+              "q2_alone_rad": 0.0,
+              "q4_alone_rad": 0.0,
+              "total_conditional_se_rad": 0.0007258118025501581,
+              "simultaneous_marginal_half_width_rad": 0.0022429270804383925,
+              "equal_slots_rad": 0.0,
+              "equal_slots_minus_observed": -0.00043643176541507955
+            },
+            {
+              "setting": "Q3 phase, both neighbors at 0.05",
+              "observed": 0.003802120821848831,
+              "observed_se": 0.0013148697197615197,
+              "hajduch": 0.0053135384596814115,
+              "standard": 0.005313538459681411,
+              "hajduch_minus_observed": 0.0015114176378325803,
+              "standard_minus_observed": 0.0015114176378325794,
+              "hajduch_minus_standard": 8.673617379884035E-19,
+              "amplitude": 0.05,
+              "q2_alone_rad": 0.0005663384383041148,
+              "q4_alone_rad": 0.004747200021377296,
+              "total_conditional_se_rad": 0.001735498939346309,
+              "simultaneous_marginal_half_width_rad": 0.008599979961250538,
+              "equal_slots_rad": 0.0026567692298407053,
+              "equal_slots_minus_observed": -0.0011453515920081259
+            },
+            {
+              "setting": "Q3 phase, both neighbors at 0.1",
+              "observed": 0.01767034012363311,
+              "observed_se": 0.00072825047640898,
+              "hajduch": 0.01885851883708884,
+              "standard": 0.01885851883708884,
+              "hajduch_minus_observed": 0.00118817871345573,
+              "standard_minus_observed": 0.00118817871345573,
+              "hajduch_minus_standard": 0.0,
+              "amplitude": 0.1,
+              "q2_alone_rad": -0.002455093325508242,
+              "q4_alone_rad": 0.021313612162597084,
+              "total_conditional_se_rad": 0.0013992337981385049,
+              "simultaneous_marginal_half_width_rad": 0.00796648092655148,
+              "equal_slots_rad": 0.009429259418544422,
+              "equal_slots_minus_observed": -0.008241080705088688
+            },
+            {
+              "setting": "Q3 phase, both neighbors at 0.15",
+              "observed": 0.039287915645299876,
+              "observed_se": 0.0004927503895356204,
+              "hajduch": 0.043624200278997854,
+              "standard": 0.043624200278997854,
+              "hajduch_minus_observed": 0.004336284633697979,
+              "standard_minus_observed": 0.004336284633697979,
+              "hajduch_minus_standard": 0.0,
+              "amplitude": 0.15,
+              "q2_alone_rad": -0.006904487147003259,
+              "q4_alone_rad": 0.05052868742600111,
+              "total_conditional_se_rad": 0.00103423416338375,
+              "simultaneous_marginal_half_width_rad": 0.006689454530698885,
+              "equal_slots_rad": 0.021812100139498927,
+              "equal_slots_minus_observed": -0.01747581550580095
+            },
+            {
+              "setting": "Q3 phase, both neighbors at 0.2",
+              "observed": 0.06946296216564463,
+              "observed_se": 0.0003764467009805647,
+              "hajduch": 0.07201040488952348,
+              "standard": 0.0720104048895235,
+              "hajduch_minus_observed": 0.0025474427238788566,
+              "standard_minus_observed": 0.0025474427238788705,
+              "hajduch_minus_standard": -1.3877787807814457E-17,
+              "amplitude": 0.2,
+              "q2_alone_rad": -0.013071550187386722,
+              "q4_alone_rad": 0.08508195507691022,
+              "total_conditional_se_rad": 0.0006996666955827227,
+              "simultaneous_marginal_half_width_rad": 0.0044784165773047125,
+              "equal_slots_rad": 0.03600520244476174,
+              "equal_slots_minus_observed": -0.033457759720882885
+            },
+            {
+              "setting": "Q3 phase, both neighbors at 0.25",
+              "observed": 0.10526669609718198,
+              "observed_se": 0.0011413919792696435,
+              "hajduch": 0.10716156730704891,
+              "standard": 0.10716156730704891,
+              "hajduch_minus_observed": 0.0018948712098669357,
+              "standard_minus_observed": 0.0018948712098669357,
+              "hajduch_minus_standard": 0.0,
+              "amplitude": 0.25,
+              "q2_alone_rad": -0.0221387947557697,
+              "q4_alone_rad": 0.1293003620628186,
+              "total_conditional_se_rad": 0.0014127901139659167,
+              "simultaneous_marginal_half_width_rad": 0.007816711997440915,
+              "equal_slots_rad": 0.05358078365352445,
+              "equal_slots_minus_observed": -0.05168591244365753
+            },
+            {
+              "setting": "Q3 phase, both neighbors at 0.3",
+              "observed": 0.14861514977706136,
+              "observed_se": 0.0006356526138990342,
+              "hajduch": 0.1520135032902018,
+              "standard": 0.1520135032902018,
+              "hajduch_minus_observed": 0.0033983535131404397,
+              "standard_minus_observed": 0.0033983535131404397,
+              "hajduch_minus_standard": 0.0,
+              "amplitude": 0.3,
+              "q2_alone_rad": -0.03060850387626324,
+              "q4_alone_rad": 0.18262200716646504,
+              "total_conditional_se_rad": 0.0011508057697361728,
+              "simultaneous_marginal_half_width_rad": 0.005469978347528405,
+              "equal_slots_rad": 0.07600675164510089,
+              "equal_slots_minus_observed": -0.07260839813196047
+            }
+          ]
+        },
+        "equal_slot_trial": {
+          "chi2": 15330.43438509413,
+          "rmse_rad": 0.036718342149975755
+        },
+        "residual_covariance_rad2": [
+          [
+            5.268027727211097E-7,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0000030119565684721642,
+            6.04619287771094E-8,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            6.04619287771094E-8,
+            0.000001957855221853106,
+            1.1807793722169316E-7,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.1807793722169316E-7,
+            0.0000010696403047100853,
+            6.080585243633276E-8,
+            7.4966119442054E-9,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            6.080585243633276E-8,
+            4.895334849076463E-7,
+            3.667411697411764E-8,
+            9.102046005504277E-9
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            7.4966119442054E-9,
+            3.667411697411764E-8,
+            0.000001995975906119828,
+            5.138251777300794E-8
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            9.102046005504277E-9,
+            5.138251777300794E-8,
+            0.000001324353919658065
+          ]
+        ],
+        "shared_error_witnesses": {
+          "additive": {
+            "necessary_marginal_error_multiple": 2.003171828479791,
+            "sufficient_marginal_error_multiple": 2.370543543752946,
+            "signed_adjustments_in_sheet_order": [
+              -0.2579599898176535,
+              -1.371154651321203,
+              -2.329716837659568,
+              -0.9261757276039702,
+              -0.09490632768730234,
+              0.0,
+              0.0,
+              0.0,
+              -0.5214312810978886,
+              -0.08867981499949405,
+              -0.4040617301366055,
+              -2.0515943519428914,
+              -2.33271404605253,
+              -1.6653878180740347,
+              -1.364191355341421,
+              -0.542957161243079,
+              -0.24333224487348198,
+              -2.370543543752946,
+              -0.6013015548681704,
+              0.650155143906974,
+              0.2663692074972809,
+              1.8451995477386387,
+              1.744178371637619,
+              0.8967871164554698,
+              1.5914956162815443
+            ]
+          },
+          "equal_slots": {
+            "necessary_marginal_error_multiple": 60.36265451624145,
+            "sufficient_marginal_error_multiple": 72.03345060375818,
+            "signed_adjustments_in_sheet_order": [
+              0.7002137417297337,
+              6.99113284429077,
+              28.92826159126603,
+              18.469780835461584,
+              2.1478005335070867,
+              0.0,
+              0.0,
+              0.0,
+              0.2628777108280636,
+              0.9902130057240651,
+              4.511817940744654,
+              9.152911396343644,
+              10.407088982432247,
+              25.455605192456463,
+              20.85178969826567,
+              11.4394612857489,
+              5.126720841901504,
+              53.64715727648527,
+              -0.6013015548681704,
+              -0.6555467694745775,
+              -5.948642396011416,
+              -16.46421764909913,
+              -53.31985202698903,
+              -37.78847479150549,
+              -72.03345060375818
+            ]
+          }
+        },
+        "marginal_95_sensitivity": {
+          "normal_quantile": 3.090232306167813,
+          "marginal_inputs": 25,
+          "mixed_phase_at_0_30_rad": [
+            -0.008868331860668845,
+            0.002071624834387965
+          ],
+          "simultaneous_fraction_of_additive": [
+            0.9429759558951465,
+            1.0139495991979137
+          ]
+        },
+        "calibration_sensitivity": {
+          "local_power_interpolation": {
+            "chi2_zero": 39.58185965456284,
+            "coefficient": -0.004372065330869545,
+            "standard_error": 0.0010407008767827758,
+            "lower95": -0.006411801568043041,
+            "upper95": -0.0023323290936960485,
+            "chi2_with_coefficient": 21.93280512649412
+          },
+          "local_voltage_interpolation": {
+            "chi2_zero": 39.37846415649353,
+            "coefficient": -0.004163095754127256,
+            "standard_error": 0.001039293066056864,
+            "lower95": -0.0062000727329809165,
+            "upper95": -0.0021261187752735955,
+            "chi2_with_coefficient": 23.33283537102334
+          },
+          "global_single_drive_power_laws": {
+            "chi2_zero": 56.75489577063275,
+            "coefficient": -0.005811872013284887,
+            "standard_error": 0.000938201597440934,
+            "lower95": -0.007650713354507063,
+            "upper95": -0.003973030672062711,
+            "chi2_with_coefficient": 18.38065928574852
+          },
+          "single_drive_power_law_fits": {
+            "Q2": {
+              "coefficient": -0.3475615371266545,
+              "exponent": 2.0363612600086665,
+              "chi2": 34.81127948674844,
+              "dof": 6
+            },
+            "Q4": {
+              "coefficient": 1.7834942557277378,
+              "exponent": 1.8916948133568092,
+              "chi2": 22.24349202245808,
+              "dof": 8
+            }
+          }
+        },
+        "descriptive_alternatives": {
+          "offset_on_nonzero_simultaneous_pulses_rad": {
+            "chi2_zero": 39.58185965456284,
+            "coefficient": -0.0027116777319915347,
+            "standard_error": 0.00046524850172055066,
+            "lower95": -0.003623548039225035,
+            "upper95": -0.0017998074247580344,
+            "chi2_with_coefficient": 5.611027692963724
+          },
+          "relative_change_of_additive_phase": {
+            "chi2_zero": 39.58185965456284,
+            "coefficient": -0.02889089506207751,
+            "standard_error": 0.00545379183563276,
+            "lower95": -0.03958013063909631,
+            "upper95": -0.01820165948505871,
+            "chi2_with_coefficient": 11.519455259829979
+          }
+        },
+        "low_to_high_excess_forecasts": {
+          "mixed_power": {
+            "low_drive_coefficient": -0.06971277113447946,
+            "low_drive_standard_error": 0.01651302841011988,
+            "high_predicted_excess_rad": [
+              -0.013770423927798417,
+              -0.0336191990424766,
+              -0.06971277113447946
+            ],
+            "high_observed_minus_forecast_rad": [
+              0.01122298120391956,
+              0.031724327832609665,
+              0.06631441762133902
+            ],
+            "high_forecast_error_covariance_rad2": [
+              [
+                0.00001074836503637114,
+                0.000025523928356462494,
+                0.00005290813803024514
+              ],
+              [
+                0.000025523928356462487,
+                0.00006529805845381656,
+                0.00013143339337216457
+              ],
+              [
+                0.00005290813803024514,
+                0.00013143339337216457,
+                0.00027400446119308443
+              ]
+            ],
+            "high_chi2": 20.80498135849303
+          },
+          "activation_offset": {
+            "low_drive_coefficient": -0.0029346927352998523,
+            "low_drive_standard_error": 0.0007771063734293156,
+            "high_predicted_excess_rad": [
+              -0.0029346927352998523,
+              -0.0029346927352998523,
+              -0.0029346927352998523
+            ],
+            "high_observed_minus_forecast_rad": [
+              0.00038725001142099567,
+              0.0010398215254329166,
+              -0.00046366077784058737
+            ],
+            "high_forecast_error_covariance_rad2": [
+              [
+                0.0000010283956185386833,
+                6.040435084652865E-7,
+                5.804802706332542E-7
+              ],
+              [
+                6.040435084652865E-7,
+                0.0000025918525554711287,
+                6.512680002608899E-7
+              ],
+              [
+                5.804802706332542E-7,
+                6.512680002608899E-7,
+                0.000001928248235282528
+              ]
+            ],
+            "high_chi2": 0.8465360937995915
+          },
+          "fractional_gain": {
+            "low_drive_coefficient": -0.09763840175583223,
+            "low_drive_standard_error": 0.02301150884475076,
+            "high_predicted_excess_rad": [
+              -0.007030980843203439,
+              -0.0104630841615103,
+              -0.014842355506560248
+            ],
+            "high_observed_minus_forecast_rad": [
+              0.004483538119324583,
+              0.008568212951643363,
+              0.011444001993419809
+            ],
+            "high_forecast_error_covariance_rad2": [
+              [
+                0.0000030499528859426267,
+                0.000003973496238898517,
+                0.000005609878347726859
+              ],
+              [
+                0.000003973496238898517,
+                0.000008042856785414692,
+                0.000008653288265538277
+              ],
+              [
+                0.000005609878347726859,
+                0.000008653288265538277,
+                0.000013560778211353383
+              ]
+            ],
+            "high_chi2": 10.594086760891775
+          }
+        }
+      }
+    },
+    "stage-survival": {
+      "ytterbium-drift-electron-oscillator": {
+        "case": "ytterbium-drift-electron-oscillator",
+        "criterion": "Nominal galaxy-calibrated phase at the specified mass, curvature and central external inputs within 1.96 measured standard errors.",
+        "source": "Lange et al. (2021), Table I and Fig. 3, E3/caesium frequency-ratio drift.",
+        "status": "GAP",
+        "metrics": {
+          "nominal_signed_residual_se": -12.454288478583434
+        },
+        "standard": {
+          "theory": "Fixed constants",
+          "family": "Optical and microwave clock comparison",
+          "status": "PASS",
+          "metrics": {
+            "nominal_signed_residual_se": 0.911764705882353
+          }
+        },
+        "comparison": {
+          "unit": "10^-17 per year in log(E3/Cs)",
+          "observed_rms": 3.1,
+          "hajduch_error_pct": 1365.9542202317314,
+          "standard_error_pct": 100.0,
+          "model_distance_pct": 1465.9542202317316,
+          "hajduch_rmse": 42.34458082718368,
+          "standard_rmse": 3.1,
+          "rmse_hajduch_minus_standard": 39.244580827183675,
+          "max_abs_model_difference": 45.44458082718368,
+          "points": [
+            {
+              "setting": "Yb+ electric octupole / Cs hyperfine",
+              "observed": -3.1,
+              "observed_se": 3.4,
+              "hajduch": -45.44458082718368,
+              "standard": 0.0,
+              "hajduch_minus_observed": -42.34458082718368,
+              "standard_minus_observed": 3.1,
+              "hajduch_minus_standard": -45.44458082718368
+            }
+          ]
+        },
+        "benchmark": "1e-29 d=16",
+        "phase_angle_share_at_nominal_density": 0.09391679017895932,
+        "hubble_displacements_drift_per_yr": [
+          -1.9552739559150356E-16,
+          3.5446076470488985E-16
+        ],
+        "phase_independent_abs_ceiling_per_yr": 4.544472900874868E-16,
+        "equal_phase_sectors": {
+          "32_worst_error_at_least_per_yr": 4.432858193243462E-17,
+          "64_worst_error_at_most_per_yr": 2.2307629197801306E-17,
+          "64_widened_amplitude_upper_per_yr": 3.281734804487847E-17
+        }
+      },
+      "quasar-hydrogen-electron-oscillator": {
+        "case": "quasar-hydrogen-electron-oscillator",
+        "criterion": "The full phase envelope widened by 1.96 propagated calibration errors at each end lies inside the measured 1.96-error interval.",
+        "source": "Bagdonaite et al. (2015), J1443+2724, corrected 89-line UVES fit.",
+        "status": "PASS",
+        "metrics": {
+          "largest_endpoint_residual_se": 1.255739633355027
+        },
+        "standard": {
+          "theory": "Fixed proton-to-electron mass ratio",
+          "family": "Molecular absorption",
+          "status": "PASS",
+          "metrics": {
+            "largest_endpoint_residual_se": 1.2555553408646705
+          }
+        },
+        "comparison": {
+          "unit": "ppm in absorber mu / laboratory mu minus one",
+          "observed_rms": 9.5,
+          "hajduch_error_pct": 99.8086168317595,
+          "standard_error_pct": 100.0,
+          "model_distance_pct": 0.19138316824051588,
+          "hajduch_rmse": 9.481818599017151,
+          "standard_rmse": 9.5,
+          "rmse_hajduch_minus_standard": -0.018181400982848928,
+          "max_abs_model_difference": 0.018181400982849007,
+          "points": [
+            {
+              "setting": "J1443+2724, z = 4.224",
+              "observed": -9.5,
+              "observed_se": 7.566372975210778,
+              "hajduch": -0.018181400982849007,
+              "standard": 0.0,
+              "hajduch_minus_observed": 9.481818599017151,
+              "standard_minus_observed": 9.5,
+              "hajduch_minus_standard": -0.018181400982849007
+            }
+          ]
+        },
+        "benchmark": "1e-29 d=16",
+        "phase_and_calibration_envelope_ppm": [
+          -0.1992393406118066,
+          0.0013944257185678234
+        ],
+        "statistical_error_ppm": 5.4,
+        "wavelength_systematic_ppm": 5.3
+      },
+      "simultaneous-qubit-phase": {
+        "case": "simultaneous-qubit-phase",
+        "criterion": "Predict the seven simultaneous phases from the separate drives. Require chi-squared at most 14.067 for seven readings, conditional on independent reported fits and linear interpolation in microwave power.",
+        "source": "https://doi.org/10.1038/s41567-026-03466-2",
+        "status": "GAP",
+        "metrics": {
+          "chi2": 39.58185965456284,
+          "degrees_of_freedom": 7
+        },
+        "standard": {
+          "theory": "Additive microwave-induced phase on the spectator spin",
+          "family": "Dispersive spin control",
+          "status": "GAP",
+          "metrics": {
+            "chi2": 39.581859654562976,
+            "degrees_of_freedom": 7
+          }
+        },
+        "comparison": {
+          "unit": "rad/gate",
+          "observed_rms": 0.0754633979343321,
+          "hajduch_error_pct": 3.334330192382135,
+          "standard_error_pct": 3.3343301923821373,
+          "model_distance_pct": 6.964363733413153E-15,
+          "hajduch_rmse": 0.0025161988615219114,
+          "standard_rmse": 0.0025161988615219136,
+          "rmse_hajduch_minus_standard": -2.168404344971009E-18,
+          "max_abs_model_difference": 1.3877787807814457E-17,
+          "points": [
+            {
+              "setting": "Q3 phase, both neighbors at 0",
+              "observed": 0.00043643176541507955,
+              "observed_se": 0.0007258118025501581,
+              "hajduch": 0.0,
+              "standard": 0.0,
+              "hajduch_minus_observed": -0.00043643176541507955,
+              "standard_minus_observed": -0.00043643176541507955,
+              "hajduch_minus_standard": 0.0,
+              "amplitude": 0.0,
+              "q2_alone_rad": 0.0,
+              "q4_alone_rad": 0.0,
+              "total_conditional_se_rad": 0.0007258118025501581,
+              "simultaneous_marginal_half_width_rad": 0.0022429270804383925,
+              "equal_slots_rad": 0.0,
+              "equal_slots_minus_observed": -0.00043643176541507955
+            },
+            {
+              "setting": "Q3 phase, both neighbors at 0.05",
+              "observed": 0.003802120821848831,
+              "observed_se": 0.0013148697197615197,
+              "hajduch": 0.0053135384596814115,
+              "standard": 0.005313538459681411,
+              "hajduch_minus_observed": 0.0015114176378325803,
+              "standard_minus_observed": 0.0015114176378325794,
+              "hajduch_minus_standard": 8.673617379884035E-19,
+              "amplitude": 0.05,
+              "q2_alone_rad": 0.0005663384383041148,
+              "q4_alone_rad": 0.004747200021377296,
+              "total_conditional_se_rad": 0.001735498939346309,
+              "simultaneous_marginal_half_width_rad": 0.008599979961250538,
+              "equal_slots_rad": 0.0026567692298407053,
+              "equal_slots_minus_observed": -0.0011453515920081259
+            },
+            {
+              "setting": "Q3 phase, both neighbors at 0.1",
+              "observed": 0.01767034012363311,
+              "observed_se": 0.00072825047640898,
+              "hajduch": 0.01885851883708884,
+              "standard": 0.01885851883708884,
+              "hajduch_minus_observed": 0.00118817871345573,
+              "standard_minus_observed": 0.00118817871345573,
+              "hajduch_minus_standard": 0.0,
+              "amplitude": 0.1,
+              "q2_alone_rad": -0.002455093325508242,
+              "q4_alone_rad": 0.021313612162597084,
+              "total_conditional_se_rad": 0.0013992337981385049,
+              "simultaneous_marginal_half_width_rad": 0.00796648092655148,
+              "equal_slots_rad": 0.009429259418544422,
+              "equal_slots_minus_observed": -0.008241080705088688
+            },
+            {
+              "setting": "Q3 phase, both neighbors at 0.15",
+              "observed": 0.039287915645299876,
+              "observed_se": 0.0004927503895356204,
+              "hajduch": 0.043624200278997854,
+              "standard": 0.043624200278997854,
+              "hajduch_minus_observed": 0.004336284633697979,
+              "standard_minus_observed": 0.004336284633697979,
+              "hajduch_minus_standard": 0.0,
+              "amplitude": 0.15,
+              "q2_alone_rad": -0.006904487147003259,
+              "q4_alone_rad": 0.05052868742600111,
+              "total_conditional_se_rad": 0.00103423416338375,
+              "simultaneous_marginal_half_width_rad": 0.006689454530698885,
+              "equal_slots_rad": 0.021812100139498927,
+              "equal_slots_minus_observed": -0.01747581550580095
+            },
+            {
+              "setting": "Q3 phase, both neighbors at 0.2",
+              "observed": 0.06946296216564463,
+              "observed_se": 0.0003764467009805647,
+              "hajduch": 0.07201040488952348,
+              "standard": 0.0720104048895235,
+              "hajduch_minus_observed": 0.0025474427238788566,
+              "standard_minus_observed": 0.0025474427238788705,
+              "hajduch_minus_standard": -1.3877787807814457E-17,
+              "amplitude": 0.2,
+              "q2_alone_rad": -0.013071550187386722,
+              "q4_alone_rad": 0.08508195507691022,
+              "total_conditional_se_rad": 0.0006996666955827227,
+              "simultaneous_marginal_half_width_rad": 0.0044784165773047125,
+              "equal_slots_rad": 0.03600520244476174,
+              "equal_slots_minus_observed": -0.033457759720882885
+            },
+            {
+              "setting": "Q3 phase, both neighbors at 0.25",
+              "observed": 0.10526669609718198,
+              "observed_se": 0.0011413919792696435,
+              "hajduch": 0.10716156730704891,
+              "standard": 0.10716156730704891,
+              "hajduch_minus_observed": 0.0018948712098669357,
+              "standard_minus_observed": 0.0018948712098669357,
+              "hajduch_minus_standard": 0.0,
+              "amplitude": 0.25,
+              "q2_alone_rad": -0.0221387947557697,
+              "q4_alone_rad": 0.1293003620628186,
+              "total_conditional_se_rad": 0.0014127901139659167,
+              "simultaneous_marginal_half_width_rad": 0.007816711997440915,
+              "equal_slots_rad": 0.05358078365352445,
+              "equal_slots_minus_observed": -0.05168591244365753
+            },
+            {
+              "setting": "Q3 phase, both neighbors at 0.3",
+              "observed": 0.14861514977706136,
+              "observed_se": 0.0006356526138990342,
+              "hajduch": 0.1520135032902018,
+              "standard": 0.1520135032902018,
+              "hajduch_minus_observed": 0.0033983535131404397,
+              "standard_minus_observed": 0.0033983535131404397,
+              "hajduch_minus_standard": 0.0,
+              "amplitude": 0.3,
+              "q2_alone_rad": -0.03060850387626324,
+              "q4_alone_rad": 0.18262200716646504,
+              "total_conditional_se_rad": 0.0011508057697361728,
+              "simultaneous_marginal_half_width_rad": 0.005469978347528405,
+              "equal_slots_rad": 0.07600675164510089,
+              "equal_slots_minus_observed": -0.07260839813196047
+            }
+          ]
+        },
+        "equal_slot_trial": {
+          "chi2": 15330.43438509413,
+          "rmse_rad": 0.036718342149975755
+        },
+        "residual_covariance_rad2": [
+          [
+            5.268027727211097E-7,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0000030119565684721642,
+            6.04619287771094E-8,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            6.04619287771094E-8,
+            0.000001957855221853106,
+            1.1807793722169316E-7,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.1807793722169316E-7,
+            0.0000010696403047100853,
+            6.080585243633276E-8,
+            7.4966119442054E-9,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            6.080585243633276E-8,
+            4.895334849076463E-7,
+            3.667411697411764E-8,
+            9.102046005504277E-9
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            7.4966119442054E-9,
+            3.667411697411764E-8,
+            0.000001995975906119828,
+            5.138251777300794E-8
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            9.102046005504277E-9,
+            5.138251777300794E-8,
+            0.000001324353919658065
+          ]
+        ],
+        "shared_error_witnesses": {
+          "additive": {
+            "necessary_marginal_error_multiple": 2.003171828479791,
+            "sufficient_marginal_error_multiple": 2.370543543752946,
+            "signed_adjustments_in_sheet_order": [
+              -0.2579599898176535,
+              -1.371154651321203,
+              -2.329716837659568,
+              -0.9261757276039702,
+              -0.09490632768730234,
+              0.0,
+              0.0,
+              0.0,
+              -0.5214312810978886,
+              -0.08867981499949405,
+              -0.4040617301366055,
+              -2.0515943519428914,
+              -2.33271404605253,
+              -1.6653878180740347,
+              -1.364191355341421,
+              -0.542957161243079,
+              -0.24333224487348198,
+              -2.370543543752946,
+              -0.6013015548681704,
+              0.650155143906974,
+              0.2663692074972809,
+              1.8451995477386387,
+              1.744178371637619,
+              0.8967871164554698,
+              1.5914956162815443
+            ]
+          },
+          "equal_slots": {
+            "necessary_marginal_error_multiple": 60.36265451624145,
+            "sufficient_marginal_error_multiple": 72.03345060375818,
+            "signed_adjustments_in_sheet_order": [
+              0.7002137417297337,
+              6.99113284429077,
+              28.92826159126603,
+              18.469780835461584,
+              2.1478005335070867,
+              0.0,
+              0.0,
+              0.0,
+              0.2628777108280636,
+              0.9902130057240651,
+              4.511817940744654,
+              9.152911396343644,
+              10.407088982432247,
+              25.455605192456463,
+              20.85178969826567,
+              11.4394612857489,
+              5.126720841901504,
+              53.64715727648527,
+              -0.6013015548681704,
+              -0.6555467694745775,
+              -5.948642396011416,
+              -16.46421764909913,
+              -53.31985202698903,
+              -37.78847479150549,
+              -72.03345060375818
+            ]
+          }
+        },
+        "marginal_95_sensitivity": {
+          "normal_quantile": 3.090232306167813,
+          "marginal_inputs": 25,
+          "mixed_phase_at_0_30_rad": [
+            -0.008868331860668845,
+            0.002071624834387965
+          ],
+          "simultaneous_fraction_of_additive": [
+            0.9429759558951465,
+            1.0139495991979137
+          ]
+        },
+        "calibration_sensitivity": {
+          "local_power_interpolation": {
+            "chi2_zero": 39.58185965456284,
+            "coefficient": -0.004372065330869545,
+            "standard_error": 0.0010407008767827758,
+            "lower95": -0.006411801568043041,
+            "upper95": -0.0023323290936960485,
+            "chi2_with_coefficient": 21.93280512649412
+          },
+          "local_voltage_interpolation": {
+            "chi2_zero": 39.37846415649353,
+            "coefficient": -0.004163095754127256,
+            "standard_error": 0.001039293066056864,
+            "lower95": -0.0062000727329809165,
+            "upper95": -0.0021261187752735955,
+            "chi2_with_coefficient": 23.33283537102334
+          },
+          "global_single_drive_power_laws": {
+            "chi2_zero": 56.75489577063275,
+            "coefficient": -0.005811872013284887,
+            "standard_error": 0.000938201597440934,
+            "lower95": -0.007650713354507063,
+            "upper95": -0.003973030672062711,
+            "chi2_with_coefficient": 18.38065928574852
+          },
+          "single_drive_power_law_fits": {
+            "Q2": {
+              "coefficient": -0.3475615371266545,
+              "exponent": 2.0363612600086665,
+              "chi2": 34.81127948674844,
+              "dof": 6
+            },
+            "Q4": {
+              "coefficient": 1.7834942557277378,
+              "exponent": 1.8916948133568092,
+              "chi2": 22.24349202245808,
+              "dof": 8
+            }
+          }
+        },
+        "descriptive_alternatives": {
+          "offset_on_nonzero_simultaneous_pulses_rad": {
+            "chi2_zero": 39.58185965456284,
+            "coefficient": -0.0027116777319915347,
+            "standard_error": 0.00046524850172055066,
+            "lower95": -0.003623548039225035,
+            "upper95": -0.0017998074247580344,
+            "chi2_with_coefficient": 5.611027692963724
+          },
+          "relative_change_of_additive_phase": {
+            "chi2_zero": 39.58185965456284,
+            "coefficient": -0.02889089506207751,
+            "standard_error": 0.00545379183563276,
+            "lower95": -0.03958013063909631,
+            "upper95": -0.01820165948505871,
+            "chi2_with_coefficient": 11.519455259829979
+          }
+        },
+        "low_to_high_excess_forecasts": {
+          "mixed_power": {
+            "low_drive_coefficient": -0.06971277113447946,
+            "low_drive_standard_error": 0.01651302841011988,
+            "high_predicted_excess_rad": [
+              -0.013770423927798417,
+              -0.0336191990424766,
+              -0.06971277113447946
+            ],
+            "high_observed_minus_forecast_rad": [
+              0.01122298120391956,
+              0.031724327832609665,
+              0.06631441762133902
+            ],
+            "high_forecast_error_covariance_rad2": [
+              [
+                0.00001074836503637114,
+                0.000025523928356462494,
+                0.00005290813803024514
+              ],
+              [
+                0.000025523928356462487,
+                0.00006529805845381656,
+                0.00013143339337216457
+              ],
+              [
+                0.00005290813803024514,
+                0.00013143339337216457,
+                0.00027400446119308443
+              ]
+            ],
+            "high_chi2": 20.80498135849303
+          },
+          "activation_offset": {
+            "low_drive_coefficient": -0.0029346927352998523,
+            "low_drive_standard_error": 0.0007771063734293156,
+            "high_predicted_excess_rad": [
+              -0.0029346927352998523,
+              -0.0029346927352998523,
+              -0.0029346927352998523
+            ],
+            "high_observed_minus_forecast_rad": [
+              0.00038725001142099567,
+              0.0010398215254329166,
+              -0.00046366077784058737
+            ],
+            "high_forecast_error_covariance_rad2": [
+              [
+                0.0000010283956185386833,
+                6.040435084652865E-7,
+                5.804802706332542E-7
+              ],
+              [
+                6.040435084652865E-7,
+                0.0000025918525554711287,
+                6.512680002608899E-7
+              ],
+              [
+                5.804802706332542E-7,
+                6.512680002608899E-7,
+                0.000001928248235282528
+              ]
+            ],
+            "high_chi2": 0.8465360937995915
+          },
+          "fractional_gain": {
+            "low_drive_coefficient": -0.09763840175583223,
+            "low_drive_standard_error": 0.02301150884475076,
+            "high_predicted_excess_rad": [
+              -0.007030980843203439,
+              -0.0104630841615103,
+              -0.014842355506560248
+            ],
+            "high_observed_minus_forecast_rad": [
+              0.004483538119324583,
+              0.008568212951643363,
+              0.011444001993419809
+            ],
+            "high_forecast_error_covariance_rad2": [
+              [
+                0.0000030499528859426267,
+                0.000003973496238898517,
+                0.000005609878347726859
+              ],
+              [
+                0.000003973496238898517,
+                0.000008042856785414692,
+                0.000008653288265538277
+              ],
+              [
+                0.000005609878347726859,
+                0.000008653288265538277,
+                0.000013560778211353383
+              ]
+            ],
+            "high_chi2": 10.594086760891775
+          }
+        }
+      }
+    }
+  }
+}

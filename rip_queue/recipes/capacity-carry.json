@@ -1,0 +1,62 @@
+{
+  "title": "Bounded memory at crossing light rays",
+  "description": "Charge all residual bits to the two incoming words. Compare the exposed and complete signals, direct rotation, both exchange orders, inactive crossings and two detectors.",
+  "memory_class": "light",
+  "parameters": {
+    "n": {
+      "type": "choice",
+      "choices": [
+        64,
+        128,
+        256,
+        512
+      ],
+      "default": 64
+    },
+    "layout": {
+      "type": "choice",
+      "choices": [
+        "free",
+        "matched",
+        "wide"
+      ],
+      "default": "free"
+    },
+    "offset": {
+      "type": "choice",
+      "choices": [
+        5,
+        0,
+        2,
+        8
+      ],
+      "default": 5
+    },
+    "shard": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Bounded memory at crossing light rays",
+      "module": "gravity.material_universality.exchange_clock.capacity.carry",
+      "args": [
+        "{n}",
+        "{layout}",
+        "{offset}",
+        "{shard}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title":"Test the phase exclusion after replacing the incident electron waves",
+  "description":"Use independent Hex amplitudes at 54.4 eV while retaining the same 50 eV atom and original optical strength. Test the same protected readings, both 50 eV digitizations and all four phase disks.",
+  "memory_class":"light",
+  "datasets":["williams-inputs"],
+  "parameters":{"grid":{"type":"choice","choices":["base","radial","angular","joint"],"default":"base"},"target":{"type":"choice","choices":["34","36"],"default":"34"},"through":{"type":"choice","choices":["24","32"],"default":"24"}},
+  "steps":[{"name":"Transfer the frozen exit correction and bound the whole phase family","module":"rip_queue.incident_phase","args":["{grid}","{target}","{through}"]}]
+}

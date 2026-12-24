@@ -1,0 +1,75 @@
+{
+  "title": "Check pulse transfer and phase against continuous dynamics at four resolutions",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "world-ladder-accuracy-run",
+      "grid": {
+        "part": [
+          "tests",
+          "area_half_0",
+          "area_half_0.08",
+          "area_half_1",
+          "area_full_0",
+          "area_full_0.08",
+          "area_full_1",
+          "area_select_0",
+          "area_select_0.08",
+          "area_select_1",
+          "maximum_half_0",
+          "maximum_half_0.08",
+          "maximum_half_1",
+          "maximum_full_0",
+          "maximum_full_0.08",
+          "maximum_full_1",
+          "maximum_select_0",
+          "maximum_select_0.08",
+          "maximum_select_1",
+          "maximum_wait_0",
+          "maximum_wait_0.08",
+          "maximum_wait_1",
+          "short_half_0",
+          "short_half_0.08",
+          "short_half_1",
+          "short_full_0",
+          "short_full_0.08",
+          "short_full_1",
+          "short_select_0",
+          "short_select_0.08",
+          "short_select_1",
+          "short_wait_0",
+          "short_wait_0.08",
+          "short_wait_1",
+          "long_half_0",
+          "long_half_0.08",
+          "long_half_1",
+          "long_full_0",
+          "long_full_0.08",
+          "long_full_1",
+          "long_select_0",
+          "long_select_0.08",
+          "long_select_1",
+          "long_wait_0",
+          "long_wait_0.08",
+          "long_wait_1",
+          "doublet_half_0",
+          "doublet_half_0.08",
+          "doublet_half_1",
+          "doublet_full_0",
+          "doublet_full_0.08",
+          "doublet_full_1",
+          "linked_half_0",
+          "linked_half_0.08",
+          "linked_half_1"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "world-ladder-accuracy-score",
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Compare nested material, one S2 history, two detectors and the shadow",
+  "description": "Compare nested material, one S2 history, two detectors and the shadow",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "once1",
+        "fixed1",
+        "limit",
+        "once2",
+        "every2",
+        "fixed2",
+        "once4",
+        "every4",
+        "fixed4",
+        "once8",
+        "every8",
+        "fixed8",
+        "once64",
+        "every64",
+        "fixed64"
+      ],
+      "default": "once1"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare nested material, one S2 history, two detectors and the shadow",
+      "module": "gravity.compact_binary.strong_fall.support.review",
+      "args": [
+        "body",
+        "{law}"
+      ]
+    }
+  ]
+}

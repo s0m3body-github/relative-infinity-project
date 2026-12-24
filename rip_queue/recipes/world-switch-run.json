@@ -1,0 +1,44 @@
+{
+  "title": "Predict each Stanford upper reading using only its two companion channels",
+  "description": "Predict each Stanford upper reading using only its two companion channels",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "repeat",
+        "corrected_base",
+        "corrected_gain",
+        "corrected_bias",
+        "corrected_both",
+        "reference_base",
+        "reference_gain",
+        "reference_bias",
+        "reference_both",
+        "coast_base",
+        "coast_gain",
+        "coast_bias",
+        "coast_both",
+        "fixed_base",
+        "fixed_gain",
+        "fixed_bias",
+        "fixed_both",
+        "incoming_base",
+        "incoming_gain",
+        "incoming_bias",
+        "incoming_both"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Predict each Stanford upper reading using only its two companion channels",
+      "module": "synthesis.consolidation.world.reaction.source.laboratory.response.balance.switch",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

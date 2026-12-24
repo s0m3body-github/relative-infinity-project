@@ -1,0 +1,7 @@
+# Measurement protocol
+
+Use the signed apparent velocity of the white dwarf minus that of the M star. Fit both years separately. Fix the geometry from Table 2 of Parsons et al. independently of the measured systemic-velocity difference. Fit orbital sine and cosine terms and an intercept for each stellar tracer. The white dwarf moves toward the observer just after primary eclipse. Exposure midpoints, exposure durations and barycentric corrections are specific to each arm.
+
+Use Mg II with the oscillator-strength-weighted air wavelength of its three components. Exclude phases within 0.05 cycle of primary eclipse and of phase 0.50 for Mg. Use both Na I features as the primary red-arm tracer. Check them separately, use a second harmonic to diagnose surface structure, and compare year and night estimates. A line offset inferred from sodium is a centre-of-light measurement. Compare with the published Roche-tomography result separately.
+
+Estimate the narrow telluric features in the observed red-arm frame. Compare fits with and without that correction. Use the background [O I] 6300 line to check the red-arm wavelength scale. A sky line and the stellar image illuminate the slit differently. Report assumptions and sensitivity to line width, phase selection and Mg blend centroid. Propagate the correlation of the fitted orbital amplitudes and line offsets. Report missing input covariance when interpreting the predicted shift.

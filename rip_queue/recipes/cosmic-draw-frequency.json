@@ -1,0 +1,26 @@
+{
+  "title": "Frequency of jointly passing six measured windows",
+  "description": "Count same-draw successes, both clocks, individual controls, exact binomial sampling intervals and the first eight resolution checks.",
+  "memory_class": "light",
+  "datasets": [],
+  "parameters": {
+    "scale": {
+      "type": "choice",
+      "choices": [
+        "high",
+        "red"
+      ],
+      "default": "high"
+    }
+  },
+  "steps": [
+    {
+      "name": "Frequency of jointly passing six measured windows",
+      "module": "rip_queue.cosmic_draws",
+      "args": [
+        "summarize",
+        "{scale}"
+      ]
+    }
+  ]
+}

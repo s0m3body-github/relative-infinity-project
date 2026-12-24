@@ -1,0 +1,72 @@
+{
+  "title": "Hajduch · Which stars remain stable when their layers move?",
+  "stages": [
+    {
+      "name": "modes",
+      "recipe": "shell-modes",
+      "grid": {
+        "gas": [
+          "rep4",
+          "rep1",
+          "helium",
+          "rep2",
+          "rep8",
+          "rep16"
+        ],
+        "offset": [
+          "0",
+          "-1",
+          "1"
+        ],
+        "mesh": [
+          "uniform",
+          "outer"
+        ],
+        "level": [
+          "160",
+          "320",
+          "640",
+          "1280"
+        ]
+      }
+    },
+    {
+      "name": "work",
+      "recipe": "shell-work",
+      "grid": {
+        "gas": [
+          "rep4",
+          "rep1",
+          "helium",
+          "rep2",
+          "rep8",
+          "rep16"
+        ],
+        "offset": [
+          "0",
+          "-1",
+          "1"
+        ],
+        "shape": [
+          "tilt",
+          "breathing",
+          "node",
+          "surface"
+        ],
+        "step": [
+          "0.012",
+          "0.006",
+          "0.003"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "shell-stability-score",
+      "after": [
+        "modes",
+        "work"
+      ]
+    }
+  ]
+}

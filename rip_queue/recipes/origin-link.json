@@ -1,0 +1,60 @@
+{
+  "title": "Transfer one calibrated state through seven link windows and four receiver settings",
+  "parameters": {
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "diffusion",
+        "linear",
+        "flat",
+        "archive"
+      ],
+      "default": "diffusion"
+    },
+    "acceptance": {
+      "type": "choice",
+      "choices": [
+        "count",
+        "fixed"
+      ],
+      "default": "count"
+    },
+    "memory": {
+      "type": "choice",
+      "choices": [
+        "redistribute",
+        "published",
+        "iid",
+        "idle"
+      ],
+      "default": "redistribute"
+    },
+    "bar": {
+      "type": "choice",
+      "choices": [
+        "accepted",
+        "measured",
+        "rounded",
+        "low",
+        "high"
+      ],
+      "default": "accepted"
+    }
+  },
+  "steps": [
+    {
+      "name": "Calibrated transfer",
+      "module": "foundations.local_dynamics.entanglement.transfer.cost.local.tasks",
+      "args": [
+        "link",
+        "run",
+        "{shape}",
+        "{acceptance}",
+        "{memory}",
+        "{bar}"
+      ]
+    }
+  ],
+  "description": "Transfer one calibrated state through seven link windows and four receiver settings",
+  "memory_class": "light"
+}

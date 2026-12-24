@@ -1,0 +1,39 @@
+{
+  "title": "Enclose Stanford fringe visibility over continuous camera masks and wavelengths",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "world-trial-aperture-run",
+      "grid": {
+        "part": [
+          "tests",
+          "blue_blue_64",
+          "blue_blue_128",
+          "blue_plot_64",
+          "blue_plot_128",
+          "blue_red_64",
+          "blue_red_128",
+          "plot_blue_64",
+          "plot_blue_128",
+          "plot_plot_64",
+          "plot_plot_128",
+          "plot_red_64",
+          "plot_red_128",
+          "red_blue_64",
+          "red_blue_128",
+          "red_plot_64",
+          "red_plot_128",
+          "red_red_64",
+          "red_red_128"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "world-trial-aperture-score",
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Static fields \u00b7 clocks and source reconstruction",
+  "stages": [
+    {
+      "name": "controls",
+      "recipe": "field-controls",
+      "grid": {
+        "branch": [
+          "clocks",
+          "rays",
+          "joint",
+          "trace",
+          "limits",
+          "response",
+          "geometry"
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "field-controls-score",
+      "after": [
+        "controls"
+      ]
+    }
+  ]
+}

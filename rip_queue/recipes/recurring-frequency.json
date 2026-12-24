@@ -1,0 +1,20 @@
+{
+  "title": "Test energy derivatives against both received signals and compare reported replication",
+  "description": "Test energy derivatives against both received signals and compare reported replication",
+  "memory_class": "light",
+  "parameters": {},
+  "steps": [
+    {
+      "name": "Check fixed momentum versus fixed launch and the slope sign",
+      "module": "foundations.local_dynamics.cell_growth.check",
+      "args": [
+        "synthesis.consolidation.returns.pattern.test_frequency"
+      ]
+    },
+    {
+      "name": "Test energy derivatives against both received signals and compare reported replication",
+      "module": "synthesis.consolidation.returns.pattern.frequency",
+      "args": []
+    }
+  ]
+}

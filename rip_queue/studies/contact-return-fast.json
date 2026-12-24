@@ -1,0 +1,39 @@
+{
+  "title": "Hajduch · Short interruption scan",
+  "stages": [
+    {
+      "name": "transfer",
+      "recipe": "contact-return-fast",
+      "grid": {
+        "drive": [
+          "2.5"
+        ],
+        "level": [
+          "coarse"
+        ],
+        "pause": [
+          "0.1",
+          "0.25",
+          "0.5",
+          "1"
+        ],
+        "arm": [
+          "store",
+          "flip",
+          "bare",
+          "noise0",
+          "noise2",
+          "noise4",
+          "noise6"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "contact-return-fast-score",
+      "after": [
+        "transfer"
+      ]
+    }
+  ]
+}

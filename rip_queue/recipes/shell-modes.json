@@ -1,0 +1,58 @@
+{
+  "title": "Quadratic work and the four lowest radial modes",
+  "description": "Quadratic work and the four lowest radial modes",
+  "memory_class": "light",
+  "parameters": {
+    "gas": {
+      "type": "choice",
+      "choices": [
+        "rep4",
+        "rep1",
+        "helium",
+        "rep2",
+        "rep8",
+        "rep16"
+      ],
+      "default": "rep4"
+    },
+    "offset": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "-1",
+        "1"
+      ],
+      "default": "0"
+    },
+    "mesh": {
+      "type": "choice",
+      "choices": [
+        "uniform",
+        "outer"
+      ],
+      "default": "uniform"
+    },
+    "level": {
+      "type": "choice",
+      "choices": [
+        "160",
+        "320",
+        "640",
+        "1280"
+      ],
+      "default": "160"
+    }
+  },
+  "steps": [
+    {
+      "name": "Quadratic work and the four lowest radial modes",
+      "module": "synthesis.consolidation.dynamics.stability",
+      "args": [
+        "{gas}",
+        "{offset}",
+        "{mesh}",
+        "{level}"
+      ]
+    }
+  ]
+}

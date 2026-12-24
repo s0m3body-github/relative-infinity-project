@@ -1,0 +1,37 @@
+{
+  "title": "Field exchange · refinement and signed arrivals",
+  "description": "Keep the static calibration while changing the local kinetic storage. Compare clock records, conservation, optical paths and measured controls separately.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "exp",
+        "gr",
+        "reciprocal",
+        "flat",
+        "quadratic"
+      ],
+      "default": "exp"
+    },
+    "storage": {
+      "type": "choice",
+      "choices": [
+        "uniform",
+        "optical"
+      ],
+      "default": "uniform"
+    }
+  },
+  "steps": [
+    {
+      "name": "Field exchange · refinement and signed arrivals",
+      "module": "gravity.orbits.s2_redshift.centre.field",
+      "args": [
+        "panel",
+        "{law}",
+        "{storage}"
+      ]
+    }
+  ]
+}

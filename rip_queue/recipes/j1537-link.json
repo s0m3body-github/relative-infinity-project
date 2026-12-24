@@ -1,0 +1,50 @@
+{
+  "title": "J1537 joint fit of the clocks and sky positions",
+  "description": "Profile the radio and position measurements against one state. Preserve the predictions before adjustment, the 26 signed sky residuals and the fit cost.",
+  "memory_class": "light",
+  "parameters": {
+    "noise": {
+      "type": "choice",
+      "choices": [
+        "quoted",
+        "nearby",
+        "stationary",
+        "same",
+        "opposite",
+        "half",
+        "random",
+        "annual"
+      ],
+      "default": "quoted"
+    },
+    "field": {
+      "type": "choice",
+      "choices": [
+        "PJM17_best",
+        "Piffl14",
+        "BT08",
+        "DB98Mod3"
+      ],
+      "default": "PJM17_best"
+    },
+    "height": {
+      "type": "choice",
+      "choices": [
+        "plane",
+        "raised"
+      ],
+      "default": "plane"
+    }
+  },
+  "steps": [
+    {
+      "name": "J1537 joint fit of the clocks and sky positions",
+      "module": "synthesis.relativity.observations.link",
+      "args": [
+        "{noise}",
+        "{field}",
+        "{height}"
+      ]
+    }
+  ]
+}

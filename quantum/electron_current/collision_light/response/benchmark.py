@@ -11,9 +11,9 @@ LABELS = ("1s", "2s", "2p")
 
 
 @cache
-def entries():
+def entries(path=HERE / "partial_waves.csv"):
     results = {}
-    for row in records.rows(HERE / "partial_waves.csv"):
+    for row in records.rows(path):
         key = (int(row["J"]), int(row["spin"]), row["target"], int(row["j"]))
         if key in results:
             raise ValueError(f"Duplicated partial wave {key}")
@@ -28,29 +28,30 @@ def published(row, scheme):
     return complex(*coordinates), hypot(*half_units)
 
 
-def replace_low(run, scheme, labels, through=4):
+def replace_low(run, scheme, labels, through=4, *, energy=100.0, first=0, table=None):
     """Diagnostic substitution; all direct Born terms and the higher waves are retained."""
     if (
         scheme not in ("70", "80")
-        or not 0 <= through <= 4
+        or not 0 <= first <= through <= 4
         or not set(labels) <= set(LABELS)
     ):
         raise ValueError(
             "Choose a published matrix, orbital labels and partial waves through J=0..4"
         )
-    key = "100.0"
+    rows = entries() if table is None else table
+    key = str(float(energy))
     partials = run["partials"][key].copy()
     output = dict(run, partials={**run["partials"], key: partials})
-    ki = sqrt(200 / readout.HARTREE_EV)
+    ki = sqrt(2 * energy / readout.HARTREE_EV)
     energies = run["target"]["energies"]
-    for J in range(through + 1):
+    for J in range(first, through + 1):
         block = partials[str(J)] = deepcopy(partials[str(J)])
         for c in block["columns"]:
             a, j = c[:2]
             if LABELS[a] in labels:
                 kf = sqrt(ki**2 + 2 * (energies[0] - energies[a]))
                 for spin in (0, 1):
-                    t, _ = published(entries()[J, spin, LABELS[a], j], scheme)
+                    t, _ = published(rows[J, spin, LABELS[a], j], scheme)
                     scattering = -2j * pi * sqrt(ki * kf) * t
                     c[spin + 2] = [scattering.real, scattering.imag]
     return output

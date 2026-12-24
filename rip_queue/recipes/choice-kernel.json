@@ -1,0 +1,54 @@
+{
+  "title": "Project shared directions onto the Delft and NIST analyzers",
+  "description": "Project shared directions onto the Delft and NIST analyzers",
+  "memory_class": "light",
+  "parameters": {
+    "dimension": {
+      "type": "choice",
+      "choices": [
+        "3",
+        "2",
+        "4",
+        "5",
+        "8",
+        "16"
+      ],
+      "default": "3"
+    },
+    "count": {
+      "type": "choice",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "8"
+      ],
+      "default": "2"
+    },
+    "buckets": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "4",
+        "16",
+        "64",
+        "256"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Project shared directions onto the Delft and NIST analyzers",
+      "module": "foundations.local_dynamics.entanglement.connectivity.choice.kernel",
+      "args": [
+        "run",
+        "{dimension}",
+        "{count}",
+        "{buckets}"
+      ]
+    }
+  ]
+}

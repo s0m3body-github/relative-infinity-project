@@ -1,0 +1,42 @@
+{
+  "title": "Hajduch · Transport · momentum and optical phase",
+  "stages": [
+    {
+      "name": "transfer",
+      "recipe": "drift-spectrum",
+      "grid": {
+        "path": [
+          "forward",
+          "sliding",
+          "backward",
+          "pass20",
+          "turn20",
+          "pass30",
+          "turn30",
+          "fixed",
+          "fast2",
+          "fast5",
+          "fast12",
+          "fast30"
+        ],
+        "grid": [
+          "initial",
+          "base",
+          "time",
+          "deep",
+          "space",
+          "momentum",
+          "wide",
+          "midpoint"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "drift-spectrum-score",
+      "after": [
+        "transfer"
+      ]
+    }
+  ]
+}

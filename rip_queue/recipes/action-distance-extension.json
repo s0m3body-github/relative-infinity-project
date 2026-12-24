@@ -1,0 +1,64 @@
+{
+  "title": "J1757 distance boundaries and gaps",
+  "description": "Check previously untested distances and four overlaps on each Galactic correction. Require drift and prediction tests on the same setting.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "stress",
+        "bare",
+        "unloaded"
+      ],
+      "default": "stress"
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "uniform",
+        "smooth",
+        "peaked",
+        "sine"
+      ],
+      "default": "uniform"
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        100,
+        105,
+        110,
+        115,
+        120,
+        125,
+        130,
+        135,
+        140
+      ],
+      "default": 100
+    },
+    "solution": {
+      "type": "choice",
+      "choices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "default": 1
+    }
+  },
+  "steps": [
+    {
+      "name": "J1757 distance boundaries and gaps",
+      "module": "synthesis.relativity.action.distance_extension",
+      "args": [
+        "trial",
+        "{law}",
+        "{shape}",
+        "{radius}",
+        "{solution}"
+      ]
+    }
+  ]
+}

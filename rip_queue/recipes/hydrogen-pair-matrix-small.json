@@ -1,0 +1,45 @@
+{
+  "title": "Solve a matrix response inside the colliding atom",
+  "description": "Keep both spins and all open channels. Validate a signed off-diagonal change against a separate direct solve.",
+  "memory_class": "medium",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "12"
+      ],
+      "default": "12"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "16.5",
+        "30",
+        "40",
+        "50",
+        "54",
+        "54.4",
+        "100",
+        "200"
+      ],
+      "default": "16.5"
+    },
+    "j": {
+      "type": "integer",
+      "min": 0,
+      "max": 2,
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Solve a matrix response inside the colliding atom",
+      "module": "rip_queue.pair_matrix",
+      "args": [
+        "{model}",
+        "{energy}",
+        "{j}"
+      ]
+    }
+  ]
+}

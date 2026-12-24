@@ -1,0 +1,57 @@
+{
+  "title": "Short interruption scan",
+  "description": "One matched interruption, store inversion, phase quadratures and the same environment for both dynamical laws.",
+  "memory_class": "light",
+  "parameters": {
+    "drive": {
+      "type": "choice",
+      "choices": [
+        "2.5"
+      ],
+      "default": "2.5"
+    },
+    "level": {
+      "type": "choice",
+      "choices": [
+        "coarse"
+      ],
+      "default": "coarse"
+    },
+    "pause": {
+      "type": "choice",
+      "choices": [
+        "0.1",
+        "0.25",
+        "0.5",
+        "1"
+      ],
+      "default": "0.1"
+    },
+    "arm": {
+      "type": "choice",
+      "choices": [
+        "store",
+        "flip",
+        "bare",
+        "noise0",
+        "noise2",
+        "noise4",
+        "noise6"
+      ],
+      "default": "store"
+    }
+  },
+  "steps": [
+    {
+      "name": "Short interruption scan",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.environment",
+      "args": [
+        "trial",
+        "{drive}",
+        "{level}",
+        "{pause}",
+        "{arm}"
+      ]
+    }
+  ]
+}

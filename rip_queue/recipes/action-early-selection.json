@@ -1,0 +1,64 @@
+{
+  "title": "J1757 histories selected from six years of arrivals",
+  "description": "Rank on the 23,627 earlier arrivals only. Freeze the winners before checking later estimates and receiver contrasts.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "stress",
+        "bare",
+        "unloaded"
+      ],
+      "default": "stress"
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "uniform",
+        "smooth",
+        "peaked",
+        "sine"
+      ],
+      "default": "uniform"
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        100,
+        105,
+        110,
+        115,
+        120,
+        125,
+        130,
+        135,
+        140
+      ],
+      "default": 100
+    },
+    "solution": {
+      "type": "choice",
+      "choices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "default": 1
+    }
+  },
+  "steps": [
+    {
+      "name": "J1757 histories selected from six years of arrivals",
+      "module": "synthesis.relativity.action.early_selection",
+      "args": [
+        "trial",
+        "{law}",
+        "{shape}",
+        "{radius}",
+        "{solution}"
+      ]
+    }
+  ]
+}

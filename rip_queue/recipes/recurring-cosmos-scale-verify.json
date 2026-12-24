@@ -1,0 +1,24 @@
+{
+  "title": "Check original detector summaries and a commensurate constant reference",
+  "description": "Verify admissible grids, signed records and timing allowances",
+  "memory_class": "light",
+  "parameters": {
+    "scope": {
+      "type": "choice",
+      "choices": [
+        "interim",
+        "full"
+      ],
+      "default": "full"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check clock comparison",
+      "module": "cosmology.emergent.scale_verify",
+      "args": [
+        "{scope}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Check spatial clock shifts and centre definitions against the recovered records",
+  "description": "Check spatial clock shifts and centre definitions against the recovered records",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "96",
+        "48",
+        "24"
+      ],
+      "default": "96"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check spatial clock shifts and centre definitions against the recovered records",
+      "module": "cosmology.emergent.record_audit",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

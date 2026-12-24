@@ -1,0 +1,172 @@
+{
+  "title": "Hajduch · Does maintaining a connection cost local work?",
+  "stages": [
+    {
+      "name": "pilot",
+      "recipe": "cost-smoke"
+    },
+    {
+      "name": "retention",
+      "recipe": "cost-retention",
+      "grid": {
+        "split": [
+          "short",
+          "long",
+          "interleaved"
+        ],
+        "pulse": [
+          "wP",
+          "woP"
+        ],
+        "axis": [
+          "XY",
+          "X",
+          "Y"
+        ],
+        "shared": [
+          "1",
+          "0.5",
+          "0"
+        ],
+        "drift": [
+          "0",
+          "0.5"
+        ],
+        "steps": [
+          "121",
+          "241",
+          "61"
+        ]
+      },
+      "after": [
+        "pilot"
+      ]
+    },
+    {
+      "name": "cadence",
+      "recipe": "cost-cadence",
+      "grid": {
+        "power": [
+          "1",
+          "1.09",
+          "0.9",
+          "1.25"
+        ],
+        "anchors": [
+          "1",
+          "3"
+        ],
+        "source": [
+          "xy",
+          "all"
+        ]
+      },
+      "after": [
+        "pilot"
+      ]
+    },
+    {
+      "name": "records",
+      "recipe": "cost-records",
+      "grid": {
+        "axis": [
+          "X",
+          "Y",
+          "Z"
+        ],
+        "alpha": [
+          "0.2",
+          "-0.2",
+          "0",
+          "0.05",
+          "-0.05"
+        ],
+        "p": [
+          "0.5",
+          "0.25"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "after": [
+        "pilot"
+      ]
+    },
+    {
+      "name": "retention-review",
+      "recipe": "cost-reduce",
+      "grid": {
+        "part": [
+          "retention"
+        ]
+      },
+      "after": [
+        "retention"
+      ]
+    },
+    {
+      "name": "cadence-review",
+      "recipe": "cost-reduce",
+      "grid": {
+        "part": [
+          "cadence"
+        ]
+      },
+      "after": [
+        "cadence"
+      ]
+    },
+    {
+      "name": "records-review",
+      "recipe": "cost-reduce",
+      "grid": {
+        "part": [
+          "records"
+        ]
+      },
+      "after": [
+        "records"
+      ]
+    },
+    {
+      "name": "suite",
+      "recipe": "simulator-tests"
+    },
+    {
+      "name": "measurements",
+      "recipe": "measurement-replay",
+      "grid": {
+        "preparation": [
+          "ideal",
+          "stage-survival"
+        ],
+        "case": [
+          "all"
+        ]
+      }
+    },
+    {
+      "name": "register",
+      "recipe": "parity-register",
+      "grid": {
+        "preparation": [
+          "ideal",
+          "stage-survival"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "cost-review",
+      "after": [
+        "retention-review",
+        "cadence-review",
+        "records-review"
+      ]
+    }
+  ]
+}

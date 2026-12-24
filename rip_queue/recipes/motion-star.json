@@ -1,0 +1,47 @@
+{
+  "title": "J0651 · distributed spin inertia",
+  "description": "Keep archived light calibrations and mode kernels fixed. Compute the angular response for both stellar profiles at each mass and radius.",
+  "memory_class": "light",
+  "parameters": {
+    "material": {
+      "type": "choice",
+      "choices": [
+        "common",
+        "577",
+        "581",
+        "582"
+      ],
+      "default": "common"
+    },
+    "law": {
+      "type": "choice",
+      "choices": [
+        "stress",
+        "bare",
+        "unloaded"
+      ],
+      "default": "stress"
+    },
+    "n": {
+      "type": "choice",
+      "choices": [
+        256,
+        1024,
+        4096
+      ],
+      "default": 256
+    }
+  },
+  "steps": [
+    {
+      "name": "J0651 · distributed spin inertia",
+      "module": "synthesis.relativity.motion.white",
+      "args": [
+        "solve",
+        "{material}",
+        "{law}",
+        "{n}"
+      ]
+    }
+  ]
+}

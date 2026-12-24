@@ -1,0 +1,41 @@
+{
+  "title": "Calculate the incident hydrogen waves for the blind angular forecast",
+  "description": "Store all positive-energy channels and flux errors for the frozen target. Use exchange through J = 32 and the two-spin direct solve through J = 4.",
+  "memory_class": "heavy",
+  "parameters": {
+    "atom": {
+      "type": "choice",
+      "choices": [
+        "34",
+        "36"
+      ],
+      "default": "34"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "30",
+        "40"
+      ],
+      "default": "30"
+    },
+    "block": {
+      "type": "integer",
+      "min": 0,
+      "max": 11,
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Calculate the incident hydrogen waves for the blind angular forecast",
+      "module": "rip_queue.encounter_forecast",
+      "args": [
+        "sector",
+        "{atom}",
+        "{energy}",
+        "{block}"
+      ]
+    }
+  ]
+}

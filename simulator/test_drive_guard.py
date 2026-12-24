@@ -233,11 +233,9 @@ class OutgoingGuardTest(unittest.TestCase):
         self.assertEqual(shape["common_onset_delay_required_s"], Q(18, 17))
 
     def test_published_guard_keeps_the_earlier_misses_and_one_shared_anchor(self):
-        from foundations.local_dynamics.contact_clock.recoil.driven.absorbing_drive.guard import (
-            west,
-        )
+        from simulator.evidence import evaluate
 
-        case = west.measurement()
+        (case,) = evaluate(case="laser-calorimeter-guard")
         self.assertEqual((case["status"], case["standard"]["status"]), ("GAP", "GAP"))
         points = case["comparison"]["points"]
         self.assertEqual(len(points), 6)

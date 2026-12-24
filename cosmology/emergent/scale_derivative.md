@@ -1,0 +1,7 @@
+# Resolving the small calibrated change under the old probe
+
+The endpoint subtraction in the [original experiment](common_probe.md) compares numbers close to unity. Here differentiate the coupled stationary equations at fixed individual charges, with the old potential p = 0, path B and \(b\in[0,0.1]\). The Jacobian gives both the raw log-frequency derivative and the field derivative \(h_b\). For the frozen matter operator the infinitesimal spatial dilation of the full mass at a fixed b has log drive \(1+xh'\). Its frequency derivative divided by frequency is one for each species on the line. Subtract this response times \(1+h_b(0)\) before taking the difference.
+
+The remaining drive is \(h_b(x)-h_b(0)-(1+h_b(0))xh'(x)\). Evaluate the difference either directly or by integrating the derivative of the scalar gradient obtained from the full coupled solve. The latter avoids subtracting two almost equal scalar values. Apply the fixed-field matter Jacobian to this remaining drive. The matter tails at the far end of the half-ring give the boundary sensitivity of this subtraction. Keep the ring Green function in the scalar calculation. Record the original derivative as a control.
+
+Use 4 and 8 point Gauss integration in b, three spectral orders, two ring lengths and the supplied angle. Use 64× as a scaling control. The earlier finite-difference result and both signs remain in the record. Differences of quadrature, discretization and boundary choices measure sensitivity. This calculation supplies no rigorous roundoff bound.

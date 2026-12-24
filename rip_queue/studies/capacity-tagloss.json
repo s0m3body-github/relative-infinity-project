@@ -1,0 +1,60 @@
+{
+  "title": "Separate spin and position records in the measured caesium walk",
+  "stages": [
+    {
+      "name": "cells",
+      "recipe": "capacity-tagloss",
+      "grid": {
+        "site": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          40,
+          60,
+          80,
+          120,
+          160,
+          240
+        ],
+        "mrad": [
+          0,
+          15,
+          30,
+          45,
+          60,
+          75,
+          90,
+          105,
+          120,
+          135,
+          150,
+          165,
+          180,
+          -15,
+          -30,
+          -45,
+          -60,
+          -75,
+          -90,
+          -105,
+          -120,
+          -135,
+          -150,
+          -165,
+          -180
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "capacity-tagloss-score",
+      "after": [
+        "cells"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1569 @@
+{
+  "previous_case_count": 187,
+  "json_digest": "UTF-8 standard-library JSON with sorted keys and compact separators",
+  "preparations": {
+    "ideal": {
+      "cases": 192,
+      "prior_reports_sha256": "9cbf8c31363a10869e2274044ecb742795c3fa308cf744e343dadff99fbfe939",
+      "reports_sha256": "f5d751bb7ccbec4a3723eb45e7f396aff962519419c53bbd8a10f0fda6f4e524",
+      "verdicts": {
+        "GAP/GAP": 57,
+        "GAP/PASS": 22,
+        "PASS/GAP": 5,
+        "PASS/PASS": 108
+      },
+      "reference_passing_cases": 130,
+      "open_entries": 14,
+      "priority_entries": 417,
+      "protocols_to_review": [],
+      "by_scope": {
+        "case": {
+          "open": 11,
+          "pass": 108,
+          "replayed": 11
+        },
+        "component": {
+          "pass": 236,
+          "replayed": 16
+        },
+        "calibration": {
+          "pass": 17,
+          "replayed": 15,
+          "unscored": 3
+        }
+      }
+    },
+    "stage-survival": {
+      "cases": 192,
+      "prior_reports_sha256": "54a162833afdf3828c67b365654c636bf56029dfb163a95372f5d47586eed68e",
+      "reports_sha256": "54b16b59b5cd872cb85d806c6a38575f13cd8eac7cd288c48bf65bc1389630e6",
+      "verdicts": {
+        "GAP/GAP": 57,
+        "GAP/PASS": 22,
+        "PASS/GAP": 5,
+        "PASS/PASS": 108
+      },
+      "reference_passing_cases": 130,
+      "open_entries": 14,
+      "priority_entries": 418,
+      "protocols_to_review": [],
+      "by_scope": {
+        "case": {
+          "open": 11,
+          "pass": 108,
+          "replayed": 11
+        },
+        "component": {
+          "pass": 237,
+          "replayed": 16
+        },
+        "calibration": {
+          "pass": 17,
+          "replayed": 15,
+          "unscored": 3
+        }
+      }
+    }
+  },
+  "new_reports": [
+    {
+      "case": "hydrogen-plaquette-lifetime",
+      "criterion": "Each measured 2p lifetime must agree within two quoted errors, over every finer cell at the same calibration.",
+      "source": "https://doi.org/10.1103/PhysRev.148.1, https://doi.org/10.1103/PhysRev.175.44, https://scholarworks.montana.edu/bitstreams/1688fed3-372b-4ed8-b97f-9037237da4dd/download#page=140",
+      "status": "PASS",
+      "metrics": {
+        "maximum_quoted_errors": 1.9616161023023382
+      },
+      "standard": {
+        "theory": "Nonrelativistic hydrogenic E1 length form, ordinary photon modes",
+        "family": "Atomic radiation",
+        "status": "PASS",
+        "metrics": {
+          "maximum_quoted_errors": 1.9616140379369051
+        }
+      },
+      "comparison": {
+        "unit": "ns",
+        "observed_rms": 1.5851419494796042,
+        "hajduch_error_pct": 1.5131452953282558,
+        "standard_error_pct": 1.5131440203781779,
+        "model_distance_pct": 2.7318681017262556e-06,
+        "hajduch_rmse": 0.02398550083282523,
+        "standard_rmse": 0.023985480623056707,
+        "rmse_hajduch_minus_standard": 2.020976852187828e-08,
+        "max_abs_model_difference": 4.3303987284915024e-08,
+        "points": [
+          {
+            "setting": "Bickel\u2013Goodman 1966",
+            "observed": 1.6,
+            "observed_se": 0.004,
+            "hajduch": 1.5961939381006622,
+            "standard": 1.596193894796675,
+            "hajduch_minus_observed": -0.0038060618993378537,
+            "standard_minus_observed": -0.0038061052033251386,
+            "hajduch_minus_standard": 4.3303987284915024e-08,
+            "refinement_bounds_ns": [
+              1.5961939381006622,
+              1.5961939381483492
+            ]
+          },
+          {
+            "setting": "Chupp et al. 1968",
+            "observed": 1.6,
+            "observed_se": 0.01,
+            "hajduch": 1.5961939381006622,
+            "standard": 1.596193894796675,
+            "hajduch_minus_observed": -0.0038060618993378537,
+            "standard_minus_observed": -0.0038061052033251386,
+            "hajduch_minus_standard": 4.3303987284915024e-08,
+            "refinement_bounds_ns": [
+              1.5961939381006622,
+              1.5961939381483492
+            ]
+          },
+          {
+            "setting": "Kelley 1977",
+            "observed": 1.555,
+            "observed_se": 0.021,
+            "hajduch": 1.5961939381006622,
+            "standard": 1.596193894796675,
+            "hajduch_minus_observed": 0.0411939381006623,
+            "standard_minus_observed": 0.04119389479667501,
+            "hajduch_minus_standard": 4.3303987284915024e-08,
+            "refinement_bounds_ns": [
+              1.5961939381006622,
+              1.5961939381483492
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "case": "helium-plaquette-lifetime",
+      "criterion": "Each measured 2p lifetime must agree within two quoted errors, over every finer cell at the same calibration.",
+      "source": "https://doi.org/10.1103/PhysRevA.46.113",
+      "status": "PASS",
+      "metrics": {
+        "maximum_quoted_errors": 0.304601693270646
+      },
+      "standard": {
+        "theory": "Nonrelativistic hydrogenic E1 length form, ordinary photon modes",
+        "family": "Atomic radiation",
+        "status": "PASS",
+        "metrics": {
+          "maximum_quoted_errors": 0.30463743778056757
+        }
+      },
+      "comparison": {
+        "unit": "ns",
+        "observed_rms": 0.099717,
+        "hajduch_error_pct": 0.022909962188289588,
+        "standard_error_pct": 0.02291265063483916,
+        "model_distance_pct": 2.6884465495740513e-06,
+        "hajduch_rmse": 2.2845126995296727e-05,
+        "standard_rmse": 2.2847807833542566e-05,
+        "rmse_hajduch_minus_standard": -2.680838245838757e-09,
+        "max_abs_model_difference": 2.680838245838757e-09,
+        "points": [
+          {
+            "setting": "Drake\u2013Kwela\u2013van Wijngaarden 1992",
+            "observed": 0.099717,
+            "observed_se": 7.5e-05,
+            "hajduch": 0.0996941548730047,
+            "standard": 0.09969415219216646,
+            "hajduch_minus_observed": -2.2845126995296727e-05,
+            "standard_minus_observed": -2.2847807833542566e-05,
+            "hajduch_minus_standard": 2.680838245838757e-09,
+            "refinement_bounds_ns": [
+              0.0996941548730047,
+              0.09969415492069782
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "case": "hydrogen-plaquette-beam",
+      "criterion": "At the beam velocities from the quantum beats, each predicted log survival lies in the simultaneous on/off counting intervals for the 15 scans in Tables 3\u20135.",
+      "source": "https://scholarworks.montana.edu/server/api/core/bitstreams/1688fed3-372b-4ed8-b97f-9037237da4dd/content#page=79",
+      "status": "GAP",
+      "metrics": {
+        "inside_simultaneous_intervals": 14,
+        "scans": 15
+      },
+      "standard": {
+        "theory": "Ordinary hydrogen electric-dipole length form at the same measured beam speeds",
+        "family": "Atomic radiation",
+        "status": "GAP",
+        "metrics": {
+          "inside_simultaneous_intervals": 14,
+          "scans": 15
+        }
+      },
+      "comparison": {
+        "unit": "ln(far/near photon signal)",
+        "observed_rms": 1.6404496843922365,
+        "hajduch_error_pct": 2.8794160686120387,
+        "standard_error_pct": 2.8794136085182656,
+        "model_distance_pct": 2.640011257713407e-06,
+        "hajduch_rmse": 0.04723537180988553,
+        "standard_rmse": 0.04723533145328499,
+        "rmse_hajduch_minus_standard": 4.035660054052537e-08,
+        "max_abs_model_difference": 6.585883882692656e-08,
+        "points": [
+          {
+            "setting": "T19 9A",
+            "observed": -2.484065198558702,
+            "observed_se": null,
+            "hajduch": -2.4275703601152547,
+            "standard": -2.4275704259740936,
+            "hajduch_minus_observed": 0.05649483844344738,
+            "standard_minus_observed": 0.056494772584608555,
+            "hajduch_minus_standard": 6.585883882692656e-08
+          },
+          {
+            "setting": "T19 9B",
+            "observed": -1.7619558336113053,
+            "observed_se": null,
+            "hajduch": -1.7339788286537534,
+            "standard": -1.733978875695781,
+            "hajduch_minus_observed": 0.027977004957551843,
+            "standard_minus_observed": 0.027976957915524236,
+            "hajduch_minus_standard": 4.704202760663634e-08
+          },
+          {
+            "setting": "T19 11A",
+            "observed": -1.7670699672462584,
+            "observed_se": null,
+            "hajduch": -1.7339788286537534,
+            "standard": -1.733978875695781,
+            "hajduch_minus_observed": 0.03309113859250501,
+            "standard_minus_observed": 0.0330910915504774,
+            "hajduch_minus_standard": 4.704202760663634e-08
+          },
+          {
+            "setting": "T19 11B",
+            "observed": -1.769582229899257,
+            "observed_se": null,
+            "hajduch": -1.7339788286537534,
+            "standard": -1.733978875695781,
+            "hajduch_minus_observed": 0.03560340124550354,
+            "standard_minus_observed": 0.035603354203475934,
+            "hajduch_minus_standard": 4.704202760663634e-08
+          },
+          {
+            "setting": "T19 11C",
+            "observed": -1.7743544205045296,
+            "observed_se": null,
+            "hajduch": -1.7339788286537534,
+            "standard": -1.733978875695781,
+            "hajduch_minus_observed": 0.040375591850776216,
+            "standard_minus_observed": 0.04037554480874861,
+            "hajduch_minus_standard": 4.704202760663634e-08
+          },
+          {
+            "setting": "T22 3E",
+            "observed": -1.5393956659526236,
+            "observed_se": null,
+            "hajduch": -1.4729183369478778,
+            "standard": -1.4729183769074574,
+            "hajduch_minus_observed": 0.06647732900474579,
+            "standard_minus_observed": 0.06647728904516614,
+            "hajduch_minus_standard": 3.995957964519903e-08
+          },
+          {
+            "setting": "T22 3F",
+            "observed": -1.506385797195904,
+            "observed_se": null,
+            "hajduch": -1.4729183369478778,
+            "standard": -1.4729183769074574,
+            "hajduch_minus_observed": 0.03346746024802627,
+            "standard_minus_observed": 0.033467420288446625,
+            "hajduch_minus_standard": 3.995957964519903e-08
+          },
+          {
+            "setting": "T22 3H",
+            "observed": -1.513006393228107,
+            "observed_se": null,
+            "hajduch": -1.4729183369478778,
+            "standard": -1.4729183769074574,
+            "hajduch_minus_observed": 0.04008805628022927,
+            "standard_minus_observed": 0.04008801632064962,
+            "hajduch_minus_standard": 3.995957964519903e-08
+          },
+          {
+            "setting": "T22 3I",
+            "observed": -1.5152587877677417,
+            "observed_se": null,
+            "hajduch": -1.4729183369478778,
+            "standard": -1.4729183769074574,
+            "hajduch_minus_observed": 0.04234045081986393,
+            "standard_minus_observed": 0.04234041086028428,
+            "hajduch_minus_standard": 3.995957964519903e-08
+          },
+          {
+            "setting": "T22 6A",
+            "observed": -1.529765557354179,
+            "observed_se": null,
+            "hajduch": -1.4729183369478778,
+            "standard": -1.4729183769074574,
+            "hajduch_minus_observed": 0.0568472204063013,
+            "standard_minus_observed": 0.05684718044672166,
+            "hajduch_minus_standard": 3.995957964519903e-08
+          },
+          {
+            "setting": "T22 6B",
+            "observed": -1.5618507149706733,
+            "observed_se": null,
+            "hajduch": -1.4729183369478778,
+            "standard": -1.4729183769074574,
+            "hajduch_minus_observed": 0.08893237802279552,
+            "standard_minus_observed": 0.08893233806321588,
+            "hajduch_minus_standard": 3.995957964519903e-08
+          },
+          {
+            "setting": "T23 3A",
+            "observed": -1.394666935741265,
+            "observed_se": null,
+            "hajduch": -1.3498099788712274,
+            "standard": -1.3498100154909354,
+            "hajduch_minus_observed": 0.044856956870037656,
+            "standard_minus_observed": 0.044856920250329724,
+            "hajduch_minus_standard": 3.661970793267244e-08
+          },
+          {
+            "setting": "T23 3B",
+            "observed": -1.381899669522467,
+            "observed_se": null,
+            "hajduch": -1.3498099788712274,
+            "standard": -1.3498100154909354,
+            "hajduch_minus_observed": 0.032089690651239566,
+            "standard_minus_observed": 0.032089654031531634,
+            "hajduch_minus_standard": 3.661970793267244e-08
+          },
+          {
+            "setting": "T23 3C",
+            "observed": -1.3785556255279003,
+            "observed_se": null,
+            "hajduch": -1.3498099788712274,
+            "standard": -1.3498100154909354,
+            "hajduch_minus_observed": 0.028745646656672896,
+            "standard_minus_observed": 0.028745610036964964,
+            "hajduch_minus_standard": 3.661970793267244e-08
+          },
+          {
+            "setting": "T23 5",
+            "observed": -1.3892137612665652,
+            "observed_se": null,
+            "hajduch": -1.3498099788712274,
+            "standard": -1.3498100154909354,
+            "hajduch_minus_observed": 0.039403782395337705,
+            "standard_minus_observed": 0.03940374577562977,
+            "hajduch_minus_standard": 3.661970793267244e-08
+          }
+        ]
+      },
+      "beam_controls": [
+        {
+          "run": "T19",
+          "set": "9A",
+          "positions": 5,
+          "delta_cm": 1.778,
+          "survival": 0.08340348377905847,
+          "lower": 0.06811222895707054,
+          "upper": 0.09984546126453,
+          "log_survival": -2.484065198558702,
+          "extra_log": -4.855076322268017,
+          "reference_log": -2.4275704259740936,
+          "extra_inside": false,
+          "reference_inside": true,
+          "extra_log_at_setting": -5.089644646329555,
+          "reference_log_at_setting": -2.5448561468494533,
+          "extra_inside_at_setting": false,
+          "reference_inside_at_setting": true,
+          "reference_speed_low_cm_ns": 0.4145737618299841,
+          "reference_speed_high_cm_ns": 0.48337296620397013,
+          "cap_130": 0.011517611585093188,
+          "cap_260": 0.04258176942297386,
+          "minimum_extra_keV": 358.84713708709444,
+          "gain_needed_130": 5.913745957992337,
+          "maximum_spacing_fraction_130": 0.6018530355752226,
+          "maximum_extra_rate_ratio_130": 0.20370607115044514,
+          "fit_per_cm": 1.3878795625204234,
+          "beat_speed_cm_per_ns": 0.4588,
+          "nominal_energy_keV": 100,
+          "plaquette_log": -2.4275703601152547,
+          "plaquette_log_bounds": [
+            -2.4275703601152547,
+            -2.4275703600427305
+          ],
+          "time_steps": 3875,
+          "time_log_bounds": [
+            -2.4275703601152547,
+            -2.4268099354156942
+          ],
+          "plaquette_inside": true,
+          "plaquette_minus_observed": 0.05649483844344738,
+          "reference_minus_observed": 0.056494772584608555,
+          "plaquette_log_at_setting": -2.5448560778087086,
+          "plaquette_log_bounds_at_setting": [
+            -2.5448560778087086,
+            -2.54485607773268
+          ],
+          "time_steps_at_setting": 4063,
+          "time_log_bounds_at_setting": [
+            -2.5448560778087086,
+            -2.5440589139241157
+          ],
+          "plaquette_inside_at_setting": true,
+          "plaquette_minus_observed_at_setting": -0.06079087925000648,
+          "reference_minus_observed_at_setting": -0.06079094829075116
+        },
+        {
+          "run": "T19",
+          "set": "9B",
+          "positions": 3,
+          "delta_cm": 1.27,
+          "survival": 0.17170870154163712,
+          "lower": 0.14948036592196154,
+          "upper": 0.19563470808784145,
+          "log_survival": -1.7619558336113053,
+          "extra_log": -3.4679116587628696,
+          "reference_log": -1.733978875695781,
+          "extra_inside": false,
+          "reference_inside": true,
+          "extra_log_at_setting": -3.6354604616639676,
+          "reference_log_at_setting": -1.8177543906067524,
+          "extra_inside_at_setting": false,
+          "reference_inside_at_setting": true,
+          "reference_speed_low_cm_ns": 0.4185884550475194,
+          "reference_speed_high_cm_ns": 0.48760923511565957,
+          "cap_130": 0.04123432384823724,
+          "cap_260": 0.10492381529456708,
+          "minimum_extra_keV": 365.83087330286656,
+          "gain_needed_130": 3.625144102571523,
+          "maximum_spacing_fraction_130": 0.5960795373710264,
+          "maximum_extra_rate_ratio_130": 0.19215907474205265,
+          "fit_per_cm": 1.3874501596031514,
+          "beat_speed_cm_per_ns": 0.4588,
+          "nominal_energy_keV": 100,
+          "plaquette_log": -1.7339788286537534,
+          "plaquette_log_bounds": [
+            -1.7339788286537534,
+            -1.7339788286019502
+          ],
+          "time_steps": 2768,
+          "time_log_bounds": [
+            -1.7339788286537534,
+            -1.7334356681540672
+          ],
+          "plaquette_inside": true,
+          "plaquette_minus_observed": 0.027977004957551843,
+          "reference_minus_observed": 0.027976957915524236,
+          "plaquette_log_at_setting": -1.8177543412919348,
+          "plaquette_log_bounds_at_setting": [
+            -1.8177543412919348,
+            -1.8177543412376287
+          ],
+          "time_steps_at_setting": 2902,
+          "time_log_bounds_at_setting": [
+            -1.8177543412919348,
+            -1.8171849385172254
+          ],
+          "plaquette_inside_at_setting": true,
+          "plaquette_minus_observed_at_setting": -0.05579850768062955,
+          "reference_minus_observed_at_setting": -0.05579855699544711
+        },
+        {
+          "run": "T19",
+          "set": "11A",
+          "positions": 5,
+          "delta_cm": 1.27,
+          "survival": 0.17083280193852826,
+          "lower": 0.14898725604875945,
+          "upper": 0.19429931882811982,
+          "log_survival": -1.7670699672462584,
+          "extra_log": -3.4679116587628696,
+          "reference_log": -1.733978875695781,
+          "extra_inside": false,
+          "reference_inside": true,
+          "extra_log_at_setting": -3.6354604616639676,
+          "reference_log_at_setting": -1.8177543906067524,
+          "extra_inside_at_setting": false,
+          "reference_inside_at_setting": true,
+          "reference_speed_low_cm_ns": 0.4178621203799478,
+          "reference_speed_high_cm_ns": 0.48557126388604727,
+          "cap_130": 0.04123432384823724,
+          "cap_260": 0.10492381529456708,
+          "minimum_extra_keV": 364.56239525910553,
+          "gain_needed_130": 3.613185379178435,
+          "maximum_spacing_fraction_130": 0.5971158542823906,
+          "maximum_extra_rate_ratio_130": 0.1942317085647812,
+          "fit_per_cm": 1.3965021660619459,
+          "beat_speed_cm_per_ns": 0.4588,
+          "nominal_energy_keV": 100,
+          "plaquette_log": -1.7339788286537534,
+          "plaquette_log_bounds": [
+            -1.7339788286537534,
+            -1.7339788286019502
+          ],
+          "time_steps": 2768,
+          "time_log_bounds": [
+            -1.7339788286537534,
+            -1.7334356681540672
+          ],
+          "plaquette_inside": true,
+          "plaquette_minus_observed": 0.03309113859250501,
+          "reference_minus_observed": 0.0330910915504774,
+          "plaquette_log_at_setting": -1.8177543412919348,
+          "plaquette_log_bounds_at_setting": [
+            -1.8177543412919348,
+            -1.8177543412376287
+          ],
+          "time_steps_at_setting": 2902,
+          "time_log_bounds_at_setting": [
+            -1.8177543412919348,
+            -1.8171849385172254
+          ],
+          "plaquette_inside_at_setting": true,
+          "plaquette_minus_observed_at_setting": -0.050684374045676384,
+          "reference_minus_observed_at_setting": -0.050684423360493946
+        },
+        {
+          "run": "T19",
+          "set": "11B",
+          "positions": 4,
+          "delta_cm": 1.27,
+          "survival": 0.1704041637216475,
+          "lower": 0.14853880995222435,
+          "upper": 0.19388366979812113,
+          "log_survival": -1.769582229899257,
+          "extra_log": -3.4679116587628696,
+          "reference_log": -1.733978875695781,
+          "extra_inside": false,
+          "reference_inside": true,
+          "extra_log_at_setting": -3.6354604616639676,
+          "reference_log_at_setting": -1.8177543906067524,
+          "extra_inside_at_setting": false,
+          "reference_inside_at_setting": true,
+          "reference_speed_low_cm_ns": 0.417201678805975,
+          "reference_speed_high_cm_ns": 0.4849375630771614,
+          "cap_130": 0.04123432384823724,
+          "cap_260": 0.10492381529456708,
+          "minimum_extra_keV": 363.4109058252184,
+          "gain_needed_130": 3.602309825642366,
+          "maximum_spacing_fraction_130": 0.5980612884085514,
+          "maximum_extra_rate_ratio_130": 0.19612257681710285,
+          "fit_per_cm": 1.3942920891436352,
+          "beat_speed_cm_per_ns": 0.4588,
+          "nominal_energy_keV": 100,
+          "plaquette_log": -1.7339788286537534,
+          "plaquette_log_bounds": [
+            -1.7339788286537534,
+            -1.7339788286019502
+          ],
+          "time_steps": 2768,
+          "time_log_bounds": [
+            -1.7339788286537534,
+            -1.7334356681540672
+          ],
+          "plaquette_inside": true,
+          "plaquette_minus_observed": 0.03560340124550354,
+          "reference_minus_observed": 0.035603354203475934,
+          "plaquette_log_at_setting": -1.8177543412919348,
+          "plaquette_log_bounds_at_setting": [
+            -1.8177543412919348,
+            -1.8177543412376287
+          ],
+          "time_steps_at_setting": 2902,
+          "time_log_bounds_at_setting": [
+            -1.8177543412919348,
+            -1.8171849385172254
+          ],
+          "plaquette_inside_at_setting": true,
+          "plaquette_minus_observed_at_setting": -0.04817211139267785,
+          "reference_minus_observed_at_setting": -0.048172160707495415
+        },
+        {
+          "run": "T19",
+          "set": "11C",
+          "positions": 4,
+          "delta_cm": 1.27,
+          "survival": 0.16959289986494308,
+          "lower": 0.14771809996895374,
+          "upper": 0.19309010871740145,
+          "log_survival": -1.7743544205045296,
+          "extra_log": -3.4679116587628696,
+          "reference_log": -1.733978875695781,
+          "extra_inside": false,
+          "reference_inside": true,
+          "extra_log_at_setting": -3.6354604616639676,
+          "reference_log_at_setting": -1.8177543906067524,
+          "extra_inside_at_setting": false,
+          "reference_inside_at_setting": true,
+          "reference_speed_low_cm_ns": 0.41599324005492355,
+          "reference_speed_high_cm_ns": 0.4837285188557789,
+          "cap_130": 0.04123432384823724,
+          "cap_260": 0.10492381529456708,
+          "minimum_extra_keV": 361.30869072087836,
+          "gain_needed_130": 3.5824062621380572,
+          "maximum_spacing_fraction_130": 0.5997989614201487,
+          "maximum_extra_rate_ratio_130": 0.1995979228402972,
+          "fit_per_cm": 1.3952935783468337,
+          "beat_speed_cm_per_ns": 0.4588,
+          "nominal_energy_keV": 100,
+          "plaquette_log": -1.7339788286537534,
+          "plaquette_log_bounds": [
+            -1.7339788286537534,
+            -1.7339788286019502
+          ],
+          "time_steps": 2768,
+          "time_log_bounds": [
+            -1.7339788286537534,
+            -1.7334356681540672
+          ],
+          "plaquette_inside": true,
+          "plaquette_minus_observed": 0.040375591850776216,
+          "reference_minus_observed": 0.04037554480874861,
+          "plaquette_log_at_setting": -1.8177543412919348,
+          "plaquette_log_bounds_at_setting": [
+            -1.8177543412919348,
+            -1.8177543412376287
+          ],
+          "time_steps_at_setting": 2902,
+          "time_log_bounds_at_setting": [
+            -1.8177543412919348,
+            -1.8171849385172254
+          ],
+          "plaquette_inside_at_setting": true,
+          "plaquette_minus_observed_at_setting": -0.04339992078740518,
+          "reference_minus_observed_at_setting": -0.04339997010222274
+        },
+        {
+          "run": "T22",
+          "set": "3E",
+          "positions": 4,
+          "delta_cm": 1.016,
+          "survival": 0.21451069838166612,
+          "lower": 0.19794071597271978,
+          "upper": 0.2318405470769744,
+          "log_survival": -1.5393956659526236,
+          "extra_log": -2.9457976006967352,
+          "reference_log": -1.4729183769074574,
+          "extra_inside": false,
+          "reference_inside": true,
+          "extra_log_at_setting": -3.065697608667432,
+          "reference_log_at_setting": -1.5328691776989376,
+          "extra_inside_at_setting": false,
+          "reference_inside_at_setting": true,
+          "reference_speed_low_cm_ns": 0.39292771083887396,
+          "reference_speed_high_cm_ns": 0.4354139998348587,
+          "cap_130": 0.07802020767563847,
+          "cap_260": 0.16470214657518809,
+          "minimum_extra_keV": 322.3525973874868,
+          "gain_needed_130": 2.5370442077729316,
+          "maximum_spacing_fraction_130": 0.6350147797865285,
+          "maximum_extra_rate_ratio_130": 0.27002955957305697,
+          "fit_per_cm": 1.5144347024840799,
+          "beat_speed_cm_per_ns": 0.4321,
+          "nominal_energy_keV": 90,
+          "plaquette_log": -1.4729183369478778,
+          "plaquette_log_bounds": [
+            -1.4729183369478778,
+            -1.472918336903874
+          ],
+          "time_steps": 2352,
+          "time_log_bounds": [
+            -1.4729183369478778,
+            -1.4724569523873094
+          ],
+          "plaquette_inside": true,
+          "plaquette_minus_observed": 0.06647732900474579,
+          "reference_minus_observed": 0.06647728904516614,
+          "plaquette_log_at_setting": -1.5328691361129212,
+          "plaquette_log_bounds_at_setting": [
+            -1.5328691361129212,
+            -1.5328691360671263
+          ],
+          "time_steps_at_setting": 2447,
+          "time_log_bounds_at_setting": [
+            -1.5328691361129212,
+            -1.532388972253844
+          ],
+          "plaquette_inside_at_setting": true,
+          "plaquette_minus_observed_at_setting": 0.006526529839702366,
+          "reference_minus_observed_at_setting": 0.006526488253685958
+        },
+        {
+          "run": "T22",
+          "set": "3F",
+          "positions": 4,
+          "delta_cm": 1.016,
+          "survival": 0.22170983597503727,
+          "lower": 0.20472143531633616,
+          "upper": 0.2395158781777564,
+          "log_survival": -1.506385797195904,
+          "extra_log": -2.9457976006967352,
+          "reference_log": -1.4729183769074574,
+          "extra_inside": false,
+          "reference_inside": true,
+          "extra_log_at_setting": -3.065697608667432,
+          "reference_log_at_setting": -1.5328691776989376,
+          "extra_inside_at_setting": false,
+          "reference_inside_at_setting": true,
+          "reference_speed_low_cm_ns": 0.40127047007707706,
+          "reference_speed_high_cm_ns": 0.4453348812259216,
+          "cap_130": 0.07802020767563847,
+          "cap_260": 0.16470214657518809,
+          "minimum_extra_keV": 336.18649272665493,
+          "gain_needed_130": 2.6239539910922294,
+          "maximum_spacing_fraction_130": 0.6218099822437989,
+          "maximum_extra_rate_ratio_130": 0.24361996448759785,
+          "fit_per_cm": 1.484819529324308,
+          "beat_speed_cm_per_ns": 0.4321,
+          "nominal_energy_keV": 90,
+          "plaquette_log": -1.4729183369478778,
+          "plaquette_log_bounds": [
+            -1.4729183369478778,
+            -1.472918336903874
+          ],
+          "time_steps": 2352,
+          "time_log_bounds": [
+            -1.4729183369478778,
+            -1.4724569523873094
+          ],
+          "plaquette_inside": true,
+          "plaquette_minus_observed": 0.03346746024802627,
+          "reference_minus_observed": 0.033467420288446625,
+          "plaquette_log_at_setting": -1.5328691361129212,
+          "plaquette_log_bounds_at_setting": [
+            -1.5328691361129212,
+            -1.5328691360671263
+          ],
+          "time_steps_at_setting": 2447,
+          "time_log_bounds_at_setting": [
+            -1.5328691361129212,
+            -1.532388972253844
+          ],
+          "plaquette_inside_at_setting": true,
+          "plaquette_minus_observed_at_setting": -0.026483338917017152,
+          "reference_minus_observed_at_setting": -0.02648338050303356
+        },
+        {
+          "run": "T22",
+          "set": "3H",
+          "positions": 4,
+          "delta_cm": 1.016,
+          "survival": 0.22024683303430653,
+          "lower": 0.2034911525585844,
+          "upper": 0.2377970724105304,
+          "log_survival": -1.513006393228107,
+          "extra_log": -2.9457976006967352,
+          "reference_log": -1.4729183769074574,
+          "extra_inside": false,
+          "reference_inside": true,
+          "extra_log_at_setting": -3.065697608667432,
+          "reference_log_at_setting": -1.5328691776989376,
+          "extra_inside_at_setting": false,
+          "reference_inside_at_setting": true,
+          "reference_speed_low_cm_ns": 0.3997515657917613,
+          "reference_speed_high_cm_ns": 0.44310238612460046,
+          "cap_130": 0.07802020767563847,
+          "cap_260": 0.16470214657518809,
+          "minimum_extra_keV": 333.6462175781681,
+          "gain_needed_130": 2.6081852204826133,
+          "maximum_spacing_fraction_130": 0.6241730468207907,
+          "maximum_extra_rate_ratio_130": 0.24834609364158144,
+          "fit_per_cm": 1.485919608789341,
+          "beat_speed_cm_per_ns": 0.4321,
+          "nominal_energy_keV": 90,
+          "plaquette_log": -1.4729183369478778,
+          "plaquette_log_bounds": [
+            -1.4729183369478778,
+            -1.472918336903874
+          ],
+          "time_steps": 2352,
+          "time_log_bounds": [
+            -1.4729183369478778,
+            -1.4724569523873094
+          ],
+          "plaquette_inside": true,
+          "plaquette_minus_observed": 0.04008805628022927,
+          "reference_minus_observed": 0.04008801632064962,
+          "plaquette_log_at_setting": -1.5328691361129212,
+          "plaquette_log_bounds_at_setting": [
+            -1.5328691361129212,
+            -1.5328691360671263
+          ],
+          "time_steps_at_setting": 2447,
+          "time_log_bounds_at_setting": [
+            -1.5328691361129212,
+            -1.532388972253844
+          ],
+          "plaquette_inside_at_setting": true,
+          "plaquette_minus_observed_at_setting": -0.019862742884814155,
+          "reference_minus_observed_at_setting": -0.019862784470830563
+        },
+        {
+          "run": "T22",
+          "set": "3I",
+          "positions": 4,
+          "delta_cm": 1.016,
+          "survival": 0.21975130853803762,
+          "lower": 0.20274876900600616,
+          "upper": 0.23761168628563326,
+          "log_survival": -1.5152587877677417,
+          "extra_log": -2.9457976006967352,
+          "reference_log": -1.4729183769074574,
+          "extra_inside": false,
+          "reference_inside": true,
+          "extra_log_at_setting": -3.065697608667432,
+          "reference_log_at_setting": -1.5328691776989376,
+          "extra_inside_at_setting": false,
+          "reference_inside_at_setting": true,
+          "reference_speed_low_cm_ns": 0.39883615857448246,
+          "reference_speed_high_cm_ns": 0.4428619736127843,
+          "cap_130": 0.07802020767563847,
+          "cap_260": 0.16470214657518809,
+          "minimum_extra_keV": 332.1199072242832,
+          "gain_needed_130": 2.598669947777052,
+          "maximum_spacing_fraction_130": 0.6256059008713165,
+          "maximum_extra_rate_ratio_130": 0.25121180174263313,
+          "fit_per_cm": 1.491105884979792,
+          "beat_speed_cm_per_ns": 0.4321,
+          "nominal_energy_keV": 90,
+          "plaquette_log": -1.4729183369478778,
+          "plaquette_log_bounds": [
+            -1.4729183369478778,
+            -1.472918336903874
+          ],
+          "time_steps": 2352,
+          "time_log_bounds": [
+            -1.4729183369478778,
+            -1.4724569523873094
+          ],
+          "plaquette_inside": true,
+          "plaquette_minus_observed": 0.04234045081986393,
+          "reference_minus_observed": 0.04234041086028428,
+          "plaquette_log_at_setting": -1.5328691361129212,
+          "plaquette_log_bounds_at_setting": [
+            -1.5328691361129212,
+            -1.5328691360671263
+          ],
+          "time_steps_at_setting": 2447,
+          "time_log_bounds_at_setting": [
+            -1.5328691361129212,
+            -1.532388972253844
+          ],
+          "plaquette_inside_at_setting": true,
+          "plaquette_minus_observed_at_setting": -0.017610348345179494,
+          "reference_minus_observed_at_setting": -0.017610389931195902
+        },
+        {
+          "run": "T22",
+          "set": "6A",
+          "positions": 4,
+          "delta_cm": 1.016,
+          "survival": 0.2165864384619956,
+          "lower": 0.1991123487947089,
+          "upper": 0.23493939209356154,
+          "log_survival": -1.529765557354179,
+          "extra_log": -2.9457976006967352,
+          "reference_log": -1.4729183769074574,
+          "extra_inside": false,
+          "reference_inside": true,
+          "extra_log_at_setting": -3.065697608667432,
+          "reference_log_at_setting": -1.5328691776989376,
+          "extra_inside_at_setting": false,
+          "reference_inside_at_setting": true,
+          "reference_speed_low_cm_ns": 0.3943643212291402,
+          "reference_speed_high_cm_ns": 0.4394045863515184,
+          "cap_130": 0.07802020767563847,
+          "cap_260": 0.16470214657518809,
+          "minimum_extra_keV": 324.7140582102612,
+          "gain_needed_130": 2.5520612508813025,
+          "maximum_spacing_fraction_130": 0.6327011174985667,
+          "maximum_extra_rate_ratio_130": 0.26540223499713345,
+          "fit_per_cm": 1.5089466839272863,
+          "beat_speed_cm_per_ns": 0.4321,
+          "nominal_energy_keV": 90,
+          "plaquette_log": -1.4729183369478778,
+          "plaquette_log_bounds": [
+            -1.4729183369478778,
+            -1.472918336903874
+          ],
+          "time_steps": 2352,
+          "time_log_bounds": [
+            -1.4729183369478778,
+            -1.4724569523873094
+          ],
+          "plaquette_inside": true,
+          "plaquette_minus_observed": 0.0568472204063013,
+          "reference_minus_observed": 0.05684718044672166,
+          "plaquette_log_at_setting": -1.5328691361129212,
+          "plaquette_log_bounds_at_setting": [
+            -1.5328691361129212,
+            -1.5328691360671263
+          ],
+          "time_steps_at_setting": 2447,
+          "time_log_bounds_at_setting": [
+            -1.5328691361129212,
+            -1.532388972253844
+          ],
+          "plaquette_inside_at_setting": true,
+          "plaquette_minus_observed_at_setting": -0.0031035787587421204,
+          "reference_minus_observed_at_setting": -0.0031036203447585287
+        },
+        {
+          "run": "T22",
+          "set": "6B",
+          "positions": 4,
+          "delta_cm": 1.016,
+          "survival": 0.20974752887936168,
+          "lower": 0.1925189641642689,
+          "upper": 0.2278067685922671,
+          "log_survival": -1.5618507149706733,
+          "extra_log": -2.9457976006967352,
+          "reference_log": -1.4729183769074574,
+          "extra_inside": false,
+          "reference_inside": false,
+          "extra_log_at_setting": -3.065697608667432,
+          "reference_log_at_setting": -1.5328691776989376,
+          "extra_inside_at_setting": false,
+          "reference_inside_at_setting": true,
+          "reference_speed_low_cm_ns": 0.386305242820734,
+          "reference_speed_high_cm_ns": 0.43024868176299597,
+          "cap_130": 0.07802020767563847,
+          "cap_260": 0.16470214657518809,
+          "minimum_extra_keV": 311.5781981445469,
+          "gain_needed_130": 2.4675525725930907,
+          "maximum_spacing_fraction_130": 0.6459027539959455,
+          "maximum_extra_rate_ratio_130": 0.29180550799189114,
+          "fit_per_cm": 1.5377448199258588,
+          "beat_speed_cm_per_ns": 0.4321,
+          "nominal_energy_keV": 90,
+          "plaquette_log": -1.4729183369478778,
+          "plaquette_log_bounds": [
+            -1.4729183369478778,
+            -1.472918336903874
+          ],
+          "time_steps": 2352,
+          "time_log_bounds": [
+            -1.4729183369478778,
+            -1.4724569523873094
+          ],
+          "plaquette_inside": false,
+          "plaquette_minus_observed": 0.08893237802279552,
+          "reference_minus_observed": 0.08893233806321588,
+          "plaquette_log_at_setting": -1.5328691361129212,
+          "plaquette_log_bounds_at_setting": [
+            -1.5328691361129212,
+            -1.5328691360671263
+          ],
+          "time_steps_at_setting": 2447,
+          "time_log_bounds_at_setting": [
+            -1.5328691361129212,
+            -1.532388972253844
+          ],
+          "plaquette_inside_at_setting": true,
+          "plaquette_minus_observed_at_setting": 0.0289815788577521,
+          "reference_minus_observed_at_setting": 0.02898153727173569
+        },
+        {
+          "run": "T23",
+          "set": "3A",
+          "positions": 4,
+          "delta_cm": 1.016,
+          "survival": 0.24791559444158517,
+          "lower": 0.22364615538047272,
+          "upper": 0.2737569795267216,
+          "log_survival": -1.394666935741265,
+          "extra_log": -2.6995841503303115,
+          "reference_log": -1.3498100154909354,
+          "extra_inside": false,
+          "reference_inside": true,
+          "extra_log_at_setting": -2.8382731227454383,
+          "reference_log_at_setting": -1.4191554233683592,
+          "extra_inside_at_setting": false,
+          "reference_inside_at_setting": true,
+          "reference_speed_low_cm_ns": 0.42495452339790885,
+          "reference_speed_high_cm_ns": 0.4912555477345221,
+          "cap_130": 0.07802020767563847,
+          "cap_260": 0.16470214657518809,
+          "minimum_extra_keV": 377.04290741784956,
+          "gain_needed_130": 2.866515766149459,
+          "maximum_spacing_fraction_130": 0.5871481613521352,
+          "maximum_extra_rate_ratio_130": 0.17429632270427053,
+          "fit_per_cm": 1.368422530111646,
+          "beat_speed_cm_per_ns": 0.4715,
+          "nominal_energy_keV": 105,
+          "plaquette_log": -1.3498099788712274,
+          "plaquette_log_bounds": [
+            -1.3498099788712274,
+            -1.3498099788309015
+          ],
+          "time_steps": 2155,
+          "time_log_bounds": [
+            -1.3498099788712274,
+            -1.3493871574096907
+          ],
+          "plaquette_inside": true,
+          "plaquette_minus_observed": 0.044856956870037656,
+          "reference_minus_observed": 0.044856920250329724,
+          "plaquette_log_at_setting": -1.419155384867343,
+          "plaquette_log_bounds_at_setting": [
+            -1.419155384867343,
+            -1.4191553848249454
+          ],
+          "time_steps_at_setting": 2266,
+          "time_log_bounds_at_setting": [
+            -1.419155384867343,
+            -1.4187108412920473
+          ],
+          "plaquette_inside_at_setting": true,
+          "plaquette_minus_observed_at_setting": -0.02448844912607795,
+          "reference_minus_observed_at_setting": -0.024488487627094102
+        },
+        {
+          "run": "T23",
+          "set": "3B",
+          "positions": 4,
+          "delta_cm": 1.016,
+          "survival": 0.25110109060402686,
+          "lower": 0.22645534897896982,
+          "upper": 0.27740152787560274,
+          "log_survival": -1.381899669522467,
+          "extra_log": -2.6995841503303115,
+          "reference_log": -1.3498100154909354,
+          "extra_inside": false,
+          "reference_inside": true,
+          "extra_log_at_setting": -2.8382731227454383,
+          "reference_log_at_setting": -1.4191554233683592,
+          "extra_inside_at_setting": false,
+          "reference_inside_at_setting": true,
+          "reference_speed_low_cm_ns": 0.4285253913623356,
+          "reference_speed_high_cm_ns": 0.49632086376247053,
+          "cap_130": 0.07802020767563847,
+          "cap_260": 0.16470214657518809,
+          "minimum_extra_keV": 383.4060696862107,
+          "gain_needed_130": 2.90252174052697,
+          "maximum_spacing_fraction_130": 0.5822545150672213,
+          "maximum_extra_rate_ratio_130": 0.1645090301344425,
+          "fit_per_cm": 1.3568341728583033,
+          "beat_speed_cm_per_ns": 0.4715,
+          "nominal_energy_keV": 105,
+          "plaquette_log": -1.3498099788712274,
+          "plaquette_log_bounds": [
+            -1.3498099788712274,
+            -1.3498099788309015
+          ],
+          "time_steps": 2155,
+          "time_log_bounds": [
+            -1.3498099788712274,
+            -1.3493871574096907
+          ],
+          "plaquette_inside": true,
+          "plaquette_minus_observed": 0.032089690651239566,
+          "reference_minus_observed": 0.032089654031531634,
+          "plaquette_log_at_setting": -1.419155384867343,
+          "plaquette_log_bounds_at_setting": [
+            -1.419155384867343,
+            -1.4191553848249454
+          ],
+          "time_steps_at_setting": 2266,
+          "time_log_bounds_at_setting": [
+            -1.419155384867343,
+            -1.4187108412920473
+          ],
+          "plaquette_inside_at_setting": true,
+          "plaquette_minus_observed_at_setting": -0.03725571534487604,
+          "reference_minus_observed_at_setting": -0.03725575384589219
+        },
+        {
+          "run": "T23",
+          "set": "3C",
+          "positions": 10,
+          "delta_cm": 1.016,
+          "survival": 0.25194218924972006,
+          "lower": 0.23761831956159488,
+          "upper": 0.26678908241670085,
+          "log_survival": -1.3785556255279003,
+          "extra_log": -2.6995841503303115,
+          "reference_log": -1.3498100154909354,
+          "extra_inside": false,
+          "reference_inside": true,
+          "extra_log_at_setting": -2.8382731227454383,
+          "reference_log_at_setting": -1.4191554233683592,
+          "extra_inside_at_setting": false,
+          "reference_inside_at_setting": true,
+          "reference_speed_low_cm_ns": 0.4428705745141889,
+          "reference_speed_high_cm_ns": 0.4816722078887737,
+          "cap_130": 0.07802020767563847,
+          "cap_260": 0.16470214657518809,
+          "minimum_extra_keV": 409.5052909051869,
+          "gain_needed_130": 3.0455996803990866,
+          "maximum_spacing_fraction_130": 0.563390576793634,
+          "maximum_extra_rate_ratio_130": 0.12678115358726796,
+          "fit_per_cm": 1.3591820101631116,
+          "beat_speed_cm_per_ns": 0.4715,
+          "nominal_energy_keV": 105,
+          "plaquette_log": -1.3498099788712274,
+          "plaquette_log_bounds": [
+            -1.3498099788712274,
+            -1.3498099788309015
+          ],
+          "time_steps": 2155,
+          "time_log_bounds": [
+            -1.3498099788712274,
+            -1.3493871574096907
+          ],
+          "plaquette_inside": true,
+          "plaquette_minus_observed": 0.028745646656672896,
+          "reference_minus_observed": 0.028745610036964964,
+          "plaquette_log_at_setting": -1.419155384867343,
+          "plaquette_log_bounds_at_setting": [
+            -1.419155384867343,
+            -1.4191553848249454
+          ],
+          "time_steps_at_setting": 2266,
+          "time_log_bounds_at_setting": [
+            -1.419155384867343,
+            -1.4187108412920473
+          ],
+          "plaquette_inside_at_setting": true,
+          "plaquette_minus_observed_at_setting": -0.04059975933944271,
+          "reference_minus_observed_at_setting": -0.04059979784045886
+        },
+        {
+          "run": "T23",
+          "set": "5",
+          "positions": 4,
+          "delta_cm": 1.016,
+          "survival": 0.2492712142895002,
+          "lower": 0.2234009840098401,
+          "upper": 0.27698809066461777,
+          "log_survival": -1.3892137612665652,
+          "extra_log": -2.6995841503303115,
+          "reference_log": -1.3498100154909354,
+          "extra_inside": false,
+          "reference_inside": true,
+          "extra_log_at_setting": -2.8382731227454383,
+          "reference_log_at_setting": -1.4191554233683592,
+          "extra_inside_at_setting": false,
+          "reference_inside_at_setting": true,
+          "reference_speed_low_cm_ns": 0.42464359396058626,
+          "reference_speed_high_cm_ns": 0.49574439288272926,
+          "cap_130": 0.07802020767563847,
+          "cap_260": 0.16470214657518809,
+          "minimum_extra_keV": 376.4913619980574,
+          "gain_needed_130": 2.8633733575615214,
+          "maximum_spacing_fraction_130": 0.5875781650681503,
+          "maximum_extra_rate_ratio_130": 0.17515633013630064,
+          "fit_per_cm": 1.3689227513557551,
+          "beat_speed_cm_per_ns": 0.4715,
+          "nominal_energy_keV": 105,
+          "plaquette_log": -1.3498099788712274,
+          "plaquette_log_bounds": [
+            -1.3498099788712274,
+            -1.3498099788309015
+          ],
+          "time_steps": 2155,
+          "time_log_bounds": [
+            -1.3498099788712274,
+            -1.3493871574096907
+          ],
+          "plaquette_inside": true,
+          "plaquette_minus_observed": 0.039403782395337705,
+          "reference_minus_observed": 0.03940374577562977,
+          "plaquette_log_at_setting": -1.419155384867343,
+          "plaquette_log_bounds_at_setting": [
+            -1.419155384867343,
+            -1.4191553848249454
+          ],
+          "time_steps_at_setting": 2266,
+          "time_log_bounds_at_setting": [
+            -1.419155384867343,
+            -1.4187108412920473
+          ],
+          "plaquette_inside_at_setting": true,
+          "plaquette_minus_observed_at_setting": -0.0299416236007779,
+          "reference_minus_observed_at_setting": -0.029941662101794053
+        }
+      ]
+    },
+    {
+      "case": "helium-quench-asymmetry",
+      "criterion": "Every predicted reading, including its stated transfer interval, lies within two quoted errors.",
+      "source": "https://doi.org/10.1103/PhysRevA.25.862 \u00b7 https://doi.org/10.1103/PhysRevA.28.3340",
+      "status": "PASS",
+      "metrics": {
+        "worst_absolute_quoted_errors": 0.8724395599232265
+      },
+      "standard": {
+        "theory": "Published electromagnetic quenching asymmetries with the same apparatus transfer",
+        "family": "Atomic radiation",
+        "status": "PASS",
+        "metrics": {
+          "worst_absolute_quoted_errors": 0.7635467980295513
+        }
+      },
+      "comparison": {
+        "unit": "signed optical asymmetry",
+        "observed_rms": 0.007646474589312385,
+        "hajduch_error_pct": 0.6482998373874875,
+        "standard_error_pct": 0.6810729021861593,
+        "model_distance_pct": 0.043567806482913134,
+        "hajduch_rmse": 4.9572082328387745e-05,
+        "standard_rmse": 5.207806640035706e-05,
+        "rmse_hajduch_minus_standard": -2.5059840719693154e-06,
+        "max_abs_model_difference": 4.165833270251829e-06,
+        "points": [
+          {
+            "setting": "1982, 144 V/cm",
+            "observed": 0.00769,
+            "observed_se": 0.0001,
+            "hajduch": 0.007622165833270252,
+            "standard": 0.007618,
+            "hajduch_minus_observed": -6.783416672974819e-05,
+            "standard_minus_observed": -7.200000000000002e-05,
+            "hajduch_minus_standard": 4.165833270251829e-06,
+            "source": "https://doi.org/10.1103/PhysRevA.25.862",
+            "hajduch_bounds": [
+              0.007622155833270252,
+              0.0076221758332702515
+            ],
+            "standard_bounds": [
+              0.007618,
+              0.007618
+            ]
+          },
+          {
+            "setting": "1983, 246.71 V/cm",
+            "observed": 0.0076027,
+            "observed_se": 2.03e-05,
+            "hajduch": 0.007620400523066442,
+            "standard": 0.0076182,
+            "hajduch_minus_observed": 1.7700523066441556e-05,
+            "standard_minus_observed": 1.549999999999989e-05,
+            "hajduch_minus_standard": 2.2005230664416675e-06,
+            "source": "https://doi.org/10.1103/PhysRevA.28.3340",
+            "hajduch_bounds": [
+              0.007620390523066442,
+              0.007620410523066442
+            ],
+            "standard_bounds": [
+              0.0076182,
+              0.0076182
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "case": "helium-quench-detector-ratios",
+      "criterion": "Every predicted reading, including its stated transfer interval, lies within two quoted errors.",
+      "source": "https://doi.org/10.1103/PhysRevA.46.113",
+      "status": "PASS",
+      "metrics": {
+        "worst_absolute_quoted_errors": 0.9910695025903365
+      },
+      "standard": {
+        "theory": "Published electromagnetic quenching asymmetries with the same apparatus transfer",
+        "family": "Atomic radiation",
+        "status": "PASS",
+        "metrics": {
+          "worst_absolute_quoted_errors": 0.9873979430097554
+        }
+      },
+      "comparison": {
+        "unit": "adjacent detector intensity ratio",
+        "observed_rms": 1.0153104000348399,
+        "hajduch_error_pct": 0.00098186692029197,
+        "standard_error_pct": 0.000980695289167442,
+        "model_distance_pct": 5.5426957260629424e-06,
+        "hajduch_rmse": 9.968996956226165e-06,
+        "standard_rmse": 9.957101263568783e-06,
+        "rmse_hajduch_minus_standard": 1.1895692657381301e-08,
+        "max_abs_model_difference": 6.507027627833395e-08,
+        "points": [
+          {
+            "setting": "1992 run 1, 492.2 V/cm",
+            "observed": 1.015315,
+            "observed_se": 1.9e-05,
+            "hajduch": 1.0153145274497493,
+            "standard": 1.0153144761336836,
+            "hajduch_minus_observed": -4.725502507074708e-07,
+            "standard_minus_observed": -5.238663163265045e-07,
+            "hajduch_minus_standard": 5.131606561903368e-08,
+            "source": "https://doi.org/10.1103/PhysRevA.46.113",
+            "hajduch_bounds": [
+              1.0153111289247212,
+              1.0153179258553005
+            ],
+            "standard_bounds": [
+              1.0153110978877928,
+              1.0153178542598886
+            ]
+          },
+          {
+            "setting": "1992 run 2, 492.2 V/cm",
+            "observed": 1.0152986,
+            "observed_se": 1.95e-05,
+            "hajduch": 1.0153145274497493,
+            "standard": 1.0153144761336836,
+            "hajduch_minus_observed": 1.5927449749320033e-05,
+            "standard_minus_observed": 1.5876133683701e-05,
+            "hajduch_minus_standard": 5.131606561903368e-08,
+            "source": "https://doi.org/10.1103/PhysRevA.46.113",
+            "hajduch_bounds": [
+              1.0153111289247212,
+              1.0153179258553005
+            ],
+            "standard_bounds": [
+              1.0153110978877928,
+              1.0153178542598886
+            ]
+          },
+          {
+            "setting": "1992 run 3, 532.2 V/cm",
+            "observed": 1.0153176,
+            "observed_se": 2.1e-05,
+            "hajduch": 1.0153109490044592,
+            "standard": 1.015310883934183,
+            "hajduch_minus_observed": -6.650995540757876e-06,
+            "standard_minus_observed": -6.71606581703621e-06,
+            "hajduch_minus_standard": 6.507027627833395e-08,
+            "source": "https://doi.org/10.1103/PhysRevA.46.113",
+            "hajduch_bounds": [
+              1.015307562232805,
+              1.0153143356565466
+            ],
+            "standard_bounds": [
+              1.0153075174416644,
+              1.0153142503069268
+            ]
+          }
+        ]
+      },
+      "extra_width_control": {
+        "fraction_bracket": [
+          0.0017148904553323518,
+          0.0017148904589703307
+        ],
+        "limiting_run": "1992 run 2",
+        "runs": [
+          {
+            "campaign": "1992 run 1",
+            "observed": 1.015315,
+            "error": 1.9e-05,
+            "lower_ratio_at_lo": 1.0153375999999452,
+            "lower_ratio_at_hi": 1.0153376000000016,
+            "lower_ratio_doubled": 1.030863104805611
+          },
+          {
+            "campaign": "1992 run 2",
+            "observed": 1.0152986,
+            "error": 1.95e-05,
+            "lower_ratio_at_lo": 1.0153375999999452,
+            "lower_ratio_at_hi": 1.0153376000000016,
+            "lower_ratio_doubled": 1.030863104805611
+          },
+          {
+            "campaign": "1992 run 3",
+            "observed": 1.0153176,
+            "error": 2.1e-05,
+            "lower_ratio_at_lo": 1.0153340270319604,
+            "lower_ratio_at_hi": 1.0153340270320166,
+            "lower_ratio_doubled": 1.0308558684218585
+          }
+        ]
+      }
+    }
+  ],
+  "implementation_tests": 785,
+  "spatial_refinement": [
+    {
+      "Z": 1,
+      "maximum_spacing": "reduced Compton wavelength",
+      "relative_to_compton": 1.0,
+      "lifetime_ns": [
+        1.5961939381006622,
+        1.5961939381483492
+      ],
+      "maximum_t": 9.958431411949152e-11
+    },
+    {
+      "Z": 1,
+      "maximum_spacing": "Bohr radius",
+      "relative_to_compton": 137.035999206,
+      "lifetime_ns": [
+        1.5961930426445756,
+        1.5961939381483492
+      ],
+      "maximum_t": 1.8700803987736241e-06
+    },
+    {
+      "Z": 2,
+      "maximum_spacing": "reduced Compton wavelength",
+      "relative_to_compton": 1.0,
+      "lifetime_ns": [
+        0.0996941548730047,
+        0.09969415492069782
+      ],
+      "maximum_t": 1.59464776718193e-09
+    },
+    {
+      "Z": 2,
+      "maximum_spacing": "Bohr radius",
+      "relative_to_compton": 137.035999206,
+      "lifetime_ns": [
+        0.09969325929045955,
+        0.09969415492069782
+      ],
+      "maximum_t": 2.994567526746028e-05
+    }
+  ],
+  "metastable_controls": [
+    {
+      "ion": "He+",
+      "observable": "rate_s",
+      "bounds": [
+        526.6050162067224,
+        526.6082787176944
+      ],
+      "observed": 525.0,
+      "error": 5.0,
+      "reference": 526.6752,
+      "signed_bounds_in_errors": [
+        0.3210032413444878,
+        0.3216557435388722
+      ],
+      "source": "https://doi.org/10.1103/PhysRevA.17.670"
+    },
+    {
+      "ion": "O7+",
+      "observable": "lifetime_ns",
+      "bounds": [
+        464.0170778119855,
+        464.0200433164989
+      ],
+      "observed": 453.0,
+      "error": 43.0,
+      "reference": 464.0,
+      "signed_bounds_in_errors": [
+        0.2562111119066389,
+        0.2562800771278817
+      ],
+      "source": "https://doi.org/10.1103/PhysRevA.9.2242"
+    },
+    {
+      "ion": "F8+",
+      "observable": "lifetime_ns",
+      "bounds": [
+        228.85105426596388,
+        228.8525438548564
+      ],
+      "observed": 237.0,
+      "error": 17.0,
+      "reference": 228.0,
+      "signed_bounds_in_errors": [
+        -0.4793497490609481,
+        -0.47926212618491726
+      ],
+      "source": "https://doi.org/10.1103/PhysRevA.9.2242"
+    },
+    {
+      "ion": "S15+",
+      "observable": "lifetime_ns",
+      "bounds": [
+        7.163217660447429,
+        7.1632843642511626
+      ],
+      "observed": 7.3,
+      "error": 0.7,
+      "reference": 7.23,
+      "signed_bounds_in_errors": [
+        -0.19540334221795877,
+        -0.19530805106976754
+      ],
+      "source": "https://doi.org/10.1103/PhysRevA.5.1160"
+    },
+    {
+      "ion": "Ar17+",
+      "observable": "lifetime_ns",
+      "bounds": [
+        3.499267940520856,
+        3.4993070094173278
+      ],
+      "observed": 3.487,
+      "error": 0.036,
+      "reference": 3.497,
+      "signed_bounds_in_errors": [
+        0.34077612557933035,
+        0.34186137270354594
+      ],
+      "source": "https://doi.org/10.1103/PhysRevA.28.2001"
+    },
+    {
+      "ion": "Ni27+",
+      "observable": "lifetime_ps",
+      "bounds": [
+        216.01150733001518,
+        216.01881112169556
+      ],
+      "observed": 217.1,
+      "error": 1.8,
+      "reference": 215.45,
+      "signed_bounds_in_errors": [
+        -0.6047181499915647,
+        -0.6006604879469061
+      ],
+      "source": "https://doi.org/10.1103/PhysRevLett.62.2809"
+    },
+    {
+      "ion": "Kr35+",
+      "observable": "lifetime_ps",
+      "bounds": [
+        37.12481203866697,
+        37.12763472498844
+      ],
+      "observed": 36.8,
+      "error": 1.4,
+      "reference": 37.008,
+      "signed_bounds_in_errors": [
+        0.23200859904783552,
+        0.23402480356317315
+      ],
+      "source": "https://doi.org/10.1103/PhysRevA.47.903"
+    },
+    {
+      "ion": "Kr35+",
+      "observable": "magnetic_fraction",
+      "bounds": [
+        0.36535422234925097,
+        0.36538710663368906
+      ],
+      "observed": 0.356,
+      "error": 0.015,
+      "reference": 0.3643,
+      "signed_bounds_in_errors": [
+        0.623614823283399,
+        0.6258071089126054
+      ],
+      "source": "https://doi.org/10.1103/PhysRevA.47.903"
+    }
+  ],
+  "inputs_sha256": {
+    "quantum/electron_current/radiation/data/quench.csv": "bdbf85b72963bc1efebaa622f234b9d0503a18df651d48b80ed3027a8482d23c",
+    "quantum/electron_current/radiation/data/quench_optics.csv": "0bd9517f2d2512e34aa125f5f94b78dcde23bd10fa72ab8831367d58b147c3b9",
+    "quantum/electron_current/radiation/beam_test/scans.csv": "85cdb73a1df52a037b00257c5c0264fbd07a1c56ff84001c915997841d83f3c2",
+    "quantum/electron_current/radiation/data/kelley_t18.csv": "153f2663359f377fec346795b9e6ac3f27552b8ca753f71a120f9361be8f3068",
+    "gravity/quantum_exchange/hydrogen_source/lifetimes.csv": "aaa016c29a2f3a16c9518aaf79aa6259fbb70a36d42cb5e2d00d3acd6da6bc12",
+    "quantum/electromagnetism/two_photon/ion_measurements.csv": "319ded4593626916c39a7df2ba6564aadb065828f9ad98833cbe576444166245",
+    "quantum/electromagnetism/two_photon/heavy_ions.csv": "72cf1a13c2673f82ba6ab6a0cb5502f567579d2112e8f0c40664cd58598b2d6c",
+    "synthesis/counterexamples/priority.csv": "431bc6a75a9b9ac9818fd4f0adf214cc8d7aa8357eae1729211178456e8c8ba3",
+    "quantum/electron_current/radiation/data/impact_ratios.csv": "6205dd8b4f4494c1c70ec35beb7939d1135ab6518491f6217f435b8d5a4d999c",
+    "quantum/electron_current/collision_light/data/nominal.json": "1d5973c1bb8c8b875a21f3d29fe20812504cd0eaba1332f1aace9ed617fe6d23",
+    "quantum/electron_current/collision_light/results/aperture.csv": "1568acd45bafa113d41065e67cfd53ed622edc8962b41e9672af9505d2fd4f71"
+  }
+}

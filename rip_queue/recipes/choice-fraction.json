@@ -1,0 +1,70 @@
+{
+  "title": "Test partial coordination on held ion chains under three error models",
+  "description": "Test partial coordination on held ion chains under three error models",
+  "memory_class": "light",
+  "parameters": {
+    "dimension": {
+      "type": "choice",
+      "choices": [
+        "3",
+        "2",
+        "4",
+        "8"
+      ],
+      "default": "3"
+    },
+    "count": {
+      "type": "choice",
+      "choices": [
+        "2",
+        "3"
+      ],
+      "default": "2"
+    },
+    "split": {
+      "type": "choice",
+      "choices": [
+        "short",
+        "full"
+      ],
+      "default": "short"
+    },
+    "rho": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "0.5",
+        "0.9"
+      ],
+      "default": "0"
+    },
+    "block": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Test partial coordination on held ion chains under three error models",
+      "module": "foundations.local_dynamics.entanglement.connectivity.choice.fraction",
+      "args": [
+        "run",
+        "{dimension}",
+        "{count}",
+        "{split}",
+        "{rho}",
+        "{block}"
+      ]
+    }
+  ]
+}

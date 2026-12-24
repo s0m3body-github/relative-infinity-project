@@ -1,0 +1,60 @@
+{
+  "title": "Calibrate angular shape across ion series with reference simulations",
+  "description": "Compare a finite joint process to calibrated quantum and local controls and preserve all counterexamples.",
+  "memory_class": "light",
+  "parameters": {
+    "group": {
+      "type": "choice",
+      "choices": [
+        "all",
+        "plus",
+        "minus",
+        "mixed"
+      ],
+      "default": "all"
+    },
+    "split": {
+      "type": "choice",
+      "choices": [
+        "short",
+        "full"
+      ],
+      "default": "short"
+    },
+    "rho": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "0.5"
+      ],
+      "default": "0"
+    },
+    "block": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Calibrate angular shape across ion series with reference simulations",
+      "module": "foundations.local_dynamics.entanglement.connectivity.shape",
+      "args": [
+        "run",
+        "{group}",
+        "{split}",
+        "{rho}",
+        "{block}"
+      ]
+    }
+  ]
+}

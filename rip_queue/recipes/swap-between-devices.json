@@ -1,0 +1,42 @@
+{
+  "title": "Transfer one quantum-current scale between independent microwave circuits",
+  "description": "Calibrate on the Valadares acquisition, then forecast fourteen Hofheinz pulse optima with both full-period branches and a first-pulse offset control.",
+  "memory_class": "light",
+  "parameters": {
+    "split": {
+      "type": "choice",
+      "choices": [
+        "interleaved",
+        "later"
+      ],
+      "default": "interleaved"
+    },
+    "calibration": {
+      "type": "choice",
+      "choices": [
+        "nominal",
+        "shifted"
+      ],
+      "default": "nominal"
+    },
+    "fold": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Transfer one quantum-current scale between independent microwave circuits",
+      "module": "rip_queue.swap_between_devices",
+      "args": [
+        "{split}",
+        "{calibration}",
+        "{fold}"
+      ]
+    }
+  ]
+}

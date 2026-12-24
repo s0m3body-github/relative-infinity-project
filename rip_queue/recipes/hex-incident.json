@@ -1,0 +1,7 @@
+{
+  "title":"Independent electron–hydrogen incident partial waves",
+  "description":"Solve both electron spins with full exchange in a two-electron B-spline ECS basis, export raw complex amplitudes and compare the five printed low partial waves.",
+  "datasets":["hex-ecs"],
+  "parameters":{"j":{"type":"integer","min":0,"max":32,"default":0},"grid":{"type":"choice","choices":["base","radial","angular","joint"],"default":"base"}},
+  "steps":[{"name":"Compute singlet and triplet incident amplitudes with Hex ECS","module":"rip_queue.hex_incident","args":["{j}","{grid}"]}]
+}

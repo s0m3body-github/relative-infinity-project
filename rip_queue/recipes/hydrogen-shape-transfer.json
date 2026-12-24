@@ -1,0 +1,43 @@
+{
+  "title": "Replay the nominated interaction on one detector",
+  "description": "Williams joint calibration on 34 and 36 orbitals with the original bands and a frozen transfer to the detector archive.",
+  "memory_class": "compact",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "34",
+        "36",
+        "angular",
+        "radial"
+      ],
+      "default": "12"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "16.5",
+        "30",
+        "40",
+        "50",
+        "54",
+        "54.4",
+        "100",
+        "200"
+      ],
+      "default": "16.5"
+    }
+  },
+  "steps": [
+    {
+      "name": "Replay the nominated interaction on one detector",
+      "module": "rip_queue.shape_panel",
+      "args": [
+        "transfer",
+        "{model}",
+        "{energy}"
+      ]
+    }
+  ]
+}

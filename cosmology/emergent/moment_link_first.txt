@@ -1,0 +1,26 @@
+test_clock_window (cosmology.emergent.test_moment_link.Moments.test_clock_window) ... ok
+test_endpoint_is_singular (cosmology.emergent.test_moment_link.Moments.test_endpoint_is_singular) ... FAIL
+test_equal_derivative_different_force (cosmology.emergent.test_moment_link.Moments.test_equal_derivative_different_force) ... ok
+test_independent_frequency (cosmology.emergent.test_moment_link.Moments.test_independent_frequency) ... FAIL
+
+======================================================================
+FAIL: test_endpoint_is_singular (cosmology.emergent.test_moment_link.Moments.test_endpoint_is_singular)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/project/cosmology/emergent/test_moment_link.py", line 17, in test_endpoint_is_singular
+    self.assertGreater(m.bare(.01)[0]*4*np.sin(.01),300.)
+AssertionError: 164.49114819025158 not greater than 300.0
+
+======================================================================
+FAIL: test_independent_frequency (cosmology.emergent.test_moment_link.Moments.test_independent_frequency)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/project/cosmology/emergent/test_moment_link.py", line 29, in test_independent_frequency
+    self.assertAlmostEqual(d["uniform"]["clock"],1.,6)
+AssertionError: 0.9999981844778052 != 1.0 within 6 places (1.8155221948035205e-06 difference)
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.972s
+
+FAILED (failures=2)
+

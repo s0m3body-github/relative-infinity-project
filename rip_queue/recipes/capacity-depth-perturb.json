@@ -1,0 +1,68 @@
+{
+  "title": "Weak field precision · two records and mixing",
+  "description": "Replay the 512-site clock, moving beat and fall. Freeze the 32-bit selection, test 36/40/44 bits, reserve depth 26 and check the signs of all numerical responses.",
+  "memory_class": "light",
+  "parameters": {
+    "mrad": {
+      "type": "choice",
+      "choices": [
+        150,
+        50,
+        300
+      ],
+      "default": 150
+    },
+    "depth": {
+      "type": "choice",
+      "choices": [
+        18,
+        6,
+        12,
+        22,
+        26
+      ],
+      "default": 18
+    },
+    "law": {
+      "type": "choice",
+      "choices": [
+        "phase",
+        "inertia",
+        "compensated"
+      ],
+      "default": "phase"
+    },
+    "bits": {
+      "type": "choice",
+      "choices": [
+        36,
+        40,
+        44
+      ],
+      "default": 36
+    },
+    "shard": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Weak field precision · two records and mixing",
+      "module": "gravity.material_universality.exchange_clock.capacity.depth",
+      "args": [
+        "perturb",
+        "{mrad}",
+        "{depth}",
+        "{law}",
+        "{bits}",
+        "{shard}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "J0651 · Hermes 2019 timing and revised optics",
+  "description": "Try common optical inputs under each timing calibration",
+  "memory_class": "light",
+  "parameters": {
+    "calibration": {
+      "type": "choice",
+      "choices": [
+        "brown",
+        "spectra",
+        "light"
+      ],
+      "default": "brown"
+    },
+    "width": {
+      "type": "choice",
+      "choices": [
+        1,
+        2
+      ],
+      "default": 1
+    }
+  },
+  "steps": [
+    {
+      "name": "Try common optical inputs under each timing calibration",
+      "module": "synthesis.relativity.individual.spin.inertia.hermes",
+      "args": [
+        "witness",
+        "{calibration}",
+        "{width}"
+      ]
+    }
+  ]
+}

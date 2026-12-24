@@ -1,0 +1,65 @@
+{
+  "title": "Compare the two outgoing signals with the same uncoupled preparations",
+  "description": "Compare the two outgoing signals with the same uncoupled preparations",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "third",
+        "1"
+      ],
+      "default": "0"
+    },
+    "speed": {
+      "type": "choice",
+      "choices": [
+        "0.4",
+        "0.55"
+      ],
+      "default": "0.4"
+    },
+    "case": {
+      "type": "choice",
+      "choices": [
+        "alone/60",
+        "alone/85",
+        "small/0",
+        "small/1",
+        "small/2",
+        "small/3",
+        "large/0",
+        "large/1",
+        "large/2",
+        "large/3",
+        "mixed/0",
+        "mixed/1",
+        "mixed/2",
+        "mixed/3"
+      ],
+      "default": "alone/60"
+    },
+    "resolution": {
+      "type": "choice",
+      "choices": [
+        "20",
+        "40",
+        "80"
+      ],
+      "default": "20"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare the two outgoing signals with the same uncoupled preparations",
+      "module": "synthesis.consolidation.returns.pattern.collision",
+      "args": [
+        "{law}",
+        "{speed}",
+        "{case}",
+        "{resolution}"
+      ]
+    }
+  ]
+}

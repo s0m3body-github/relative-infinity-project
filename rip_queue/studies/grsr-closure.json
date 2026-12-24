@@ -1,0 +1,1350 @@
+{
+  "title": "GR/SR parity · stellar orbit to reserved radio triangles",
+  "stages": [
+    {
+      "name": "harmonic-primary",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "primary"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-harmonic-primary",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "primary"
+        ]
+      },
+      "after": [
+        "harmonic-primary"
+      ]
+    },
+    {
+      "name": "harmonic-correlated",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "correlated"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-harmonic-correlated",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "correlated"
+        ]
+      },
+      "after": [
+        "harmonic-correlated"
+      ]
+    },
+    {
+      "name": "harmonic-flagged",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "flagged"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-harmonic-flagged",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "flagged"
+        ]
+      },
+      "after": [
+        "harmonic-flagged"
+      ]
+    },
+    {
+      "name": "harmonic-frame-0",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "frame-0"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-harmonic-frame-0",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "frame-0"
+        ]
+      },
+      "after": [
+        "harmonic-frame-0"
+      ]
+    },
+    {
+      "name": "harmonic-frame-1",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "frame-1"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-harmonic-frame-1",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "frame-1"
+        ]
+      },
+      "after": [
+        "harmonic-frame-1"
+      ]
+    },
+    {
+      "name": "harmonic-frame-2",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "frame-2"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-harmonic-frame-2",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "frame-2"
+        ]
+      },
+      "after": [
+        "harmonic-frame-2"
+      ]
+    },
+    {
+      "name": "harmonic-frame-3",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "frame-3"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-harmonic-frame-3",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "frame-3"
+        ]
+      },
+      "after": [
+        "harmonic-frame-3"
+      ]
+    },
+    {
+      "name": "harmonic-frame-4",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "frame-4"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-harmonic-frame-4",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "frame-4"
+        ]
+      },
+      "after": [
+        "harmonic-frame-4"
+      ]
+    },
+    {
+      "name": "harmonic-frame-5",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "frame-5"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-harmonic-frame-5",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "frame-5"
+        ]
+      },
+      "after": [
+        "harmonic-frame-5"
+      ]
+    },
+    {
+      "name": "harmonic-frame-6",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "frame-6"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-harmonic-frame-6",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "frame-6"
+        ]
+      },
+      "after": [
+        "harmonic-frame-6"
+      ]
+    },
+    {
+      "name": "harmonic-frame-7",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "frame-7"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-harmonic-frame-7",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "harmonic"
+        ],
+        "case": [
+          "frame-7"
+        ]
+      },
+      "after": [
+        "harmonic-frame-7"
+      ]
+    },
+    {
+      "name": "exp-primary",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "primary"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-exp-primary",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "primary"
+        ]
+      },
+      "after": [
+        "exp-primary"
+      ]
+    },
+    {
+      "name": "exp-correlated",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "correlated"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-exp-correlated",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "correlated"
+        ]
+      },
+      "after": [
+        "exp-correlated"
+      ]
+    },
+    {
+      "name": "exp-flagged",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "flagged"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-exp-flagged",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "flagged"
+        ]
+      },
+      "after": [
+        "exp-flagged"
+      ]
+    },
+    {
+      "name": "exp-frame-0",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "frame-0"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-exp-frame-0",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "frame-0"
+        ]
+      },
+      "after": [
+        "exp-frame-0"
+      ]
+    },
+    {
+      "name": "exp-frame-1",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "frame-1"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-exp-frame-1",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "frame-1"
+        ]
+      },
+      "after": [
+        "exp-frame-1"
+      ]
+    },
+    {
+      "name": "exp-frame-2",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "frame-2"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-exp-frame-2",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "frame-2"
+        ]
+      },
+      "after": [
+        "exp-frame-2"
+      ]
+    },
+    {
+      "name": "exp-frame-3",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "frame-3"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-exp-frame-3",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "frame-3"
+        ]
+      },
+      "after": [
+        "exp-frame-3"
+      ]
+    },
+    {
+      "name": "exp-frame-4",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "frame-4"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-exp-frame-4",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "frame-4"
+        ]
+      },
+      "after": [
+        "exp-frame-4"
+      ]
+    },
+    {
+      "name": "exp-frame-5",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "frame-5"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-exp-frame-5",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "frame-5"
+        ]
+      },
+      "after": [
+        "exp-frame-5"
+      ]
+    },
+    {
+      "name": "exp-frame-6",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "frame-6"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-exp-frame-6",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "frame-6"
+        ]
+      },
+      "after": [
+        "exp-frame-6"
+      ]
+    },
+    {
+      "name": "exp-frame-7",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "frame-7"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-exp-frame-7",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "exp"
+        ],
+        "case": [
+          "frame-7"
+        ]
+      },
+      "after": [
+        "exp-frame-7"
+      ]
+    },
+    {
+      "name": "gr-primary",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "primary"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-gr-primary",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "primary"
+        ]
+      },
+      "after": [
+        "gr-primary"
+      ]
+    },
+    {
+      "name": "gr-correlated",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "correlated"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-gr-correlated",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "correlated"
+        ]
+      },
+      "after": [
+        "gr-correlated"
+      ]
+    },
+    {
+      "name": "gr-flagged",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "flagged"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-gr-flagged",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "flagged"
+        ]
+      },
+      "after": [
+        "gr-flagged"
+      ]
+    },
+    {
+      "name": "gr-frame-0",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "frame-0"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-gr-frame-0",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "frame-0"
+        ]
+      },
+      "after": [
+        "gr-frame-0"
+      ]
+    },
+    {
+      "name": "gr-frame-1",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "frame-1"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-gr-frame-1",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "frame-1"
+        ]
+      },
+      "after": [
+        "gr-frame-1"
+      ]
+    },
+    {
+      "name": "gr-frame-2",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "frame-2"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-gr-frame-2",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "frame-2"
+        ]
+      },
+      "after": [
+        "gr-frame-2"
+      ]
+    },
+    {
+      "name": "gr-frame-3",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "frame-3"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-gr-frame-3",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "frame-3"
+        ]
+      },
+      "after": [
+        "gr-frame-3"
+      ]
+    },
+    {
+      "name": "gr-frame-4",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "frame-4"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-gr-frame-4",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "frame-4"
+        ]
+      },
+      "after": [
+        "gr-frame-4"
+      ]
+    },
+    {
+      "name": "gr-frame-5",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "frame-5"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-gr-frame-5",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "frame-5"
+        ]
+      },
+      "after": [
+        "gr-frame-5"
+      ]
+    },
+    {
+      "name": "gr-frame-6",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "frame-6"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-gr-frame-6",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "frame-6"
+        ]
+      },
+      "after": [
+        "gr-frame-6"
+      ]
+    },
+    {
+      "name": "gr-frame-7",
+      "recipe": "grsr-visibility",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "frame-7"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "read-gr-frame-7",
+      "recipe": "grsr-triangles",
+      "grid": {
+        "law": [
+          "gr"
+        ],
+        "case": [
+          "frame-7"
+        ]
+      },
+      "after": [
+        "gr-frame-7"
+      ]
+    },
+    {
+      "name": "evaluation",
+      "recipe": "grsr-interferometry",
+      "grid": {},
+      "after": [
+        "read-harmonic-primary",
+        "read-harmonic-correlated",
+        "read-harmonic-flagged",
+        "read-harmonic-frame-0",
+        "read-harmonic-frame-1",
+        "read-harmonic-frame-2",
+        "read-harmonic-frame-3",
+        "read-harmonic-frame-4",
+        "read-harmonic-frame-5",
+        "read-harmonic-frame-6",
+        "read-harmonic-frame-7",
+        "read-exp-primary",
+        "read-exp-correlated",
+        "read-exp-flagged",
+        "read-exp-frame-0",
+        "read-exp-frame-1",
+        "read-exp-frame-2",
+        "read-exp-frame-3",
+        "read-exp-frame-4",
+        "read-exp-frame-5",
+        "read-exp-frame-6",
+        "read-exp-frame-7",
+        "read-gr-primary",
+        "read-gr-correlated",
+        "read-gr-flagged",
+        "read-gr-frame-0",
+        "read-gr-frame-1",
+        "read-gr-frame-2",
+        "read-gr-frame-3",
+        "read-gr-frame-4",
+        "read-gr-frame-5",
+        "read-gr-frame-6",
+        "read-gr-frame-7"
+      ]
+    }
+  ]
+}

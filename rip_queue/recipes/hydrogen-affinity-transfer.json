@@ -1,0 +1,60 @@
+{
+  "title": "Test hydride-constrained collision interactions",
+  "description": "Preserve the isolated S-wave singlet by spin and angular symmetry, or bound its interaction norm independently.",
+  "memory_class": "light",
+  "parameters": {
+    "action": {
+      "type": "choice",
+      "choices": [
+        "transfer"
+      ],
+      "default": "transfer"
+    },
+    "source": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "calibration",
+        "joint"
+      ],
+      "default": "12"
+    },
+    "model": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "34",
+        "36",
+        "radial",
+        "angular"
+      ],
+      "default": "12"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "16.5",
+        "30",
+        "40",
+        "50",
+        "54",
+        "54.4",
+        "100",
+        "200"
+      ],
+      "default": "16.5"
+    }
+  },
+  "steps": [
+    {
+      "name": "Test hydride-constrained collision interactions",
+      "module": "rip_queue.affinity_search",
+      "args": [
+        "{action}",
+        "{source}",
+        "{model}",
+        "{energy}"
+      ]
+    }
+  ]
+}

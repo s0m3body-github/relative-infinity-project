@@ -1,0 +1,61 @@
+{
+  "title": "J0651 · can spin work hide the timing difference?",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "j0651-spin-trial",
+      "grid": {
+        "part": [
+          "archive",
+          "checks",
+          "221240",
+          "221241",
+          "221242",
+          "221243",
+          "221244",
+          "221245",
+          "221246",
+          "221247",
+          "221248",
+          "221249",
+          "221250",
+          "221251"
+        ]
+      }
+    },
+    {
+      "name": "bound",
+      "recipe": "j0651-spin-bound",
+      "after": [
+        "trials"
+      ]
+    },
+    {
+      "name": "optics",
+      "recipe": "j0651-spin-light",
+      "grid": {
+        "setting": [
+          "nominal",
+          "sequence",
+          "inclusive",
+          "ensemble",
+          "fine"
+        ],
+        "radius": [
+          5,
+          7
+        ]
+      },
+      "after": [
+        "bound"
+      ]
+    },
+    {
+      "name": "comparison",
+      "recipe": "j0651-spin-score",
+      "after": [
+        "optics"
+      ]
+    }
+  ]
+}

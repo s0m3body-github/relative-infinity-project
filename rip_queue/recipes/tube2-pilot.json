@@ -1,0 +1,33 @@
+{
+  "title": "Check a transverse cloud and the CCD exposure clock",
+  "description": "Propagate a trapped transverse state, retain signed transport and combine detector counts before fitting.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "wave",
+        "local"
+      ],
+      "default": "wave"
+    },
+    "size": {
+      "type": "choice",
+      "choices": [
+        "base",
+        "fine"
+      ],
+      "default": "base"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check a transverse cloud and the CCD exposure clock",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.transverse.cloud.pilot",
+      "args": [
+        "{law}",
+        "{size}"
+      ]
+    }
+  ]
+}

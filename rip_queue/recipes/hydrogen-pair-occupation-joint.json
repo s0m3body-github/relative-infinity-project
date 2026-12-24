@@ -1,0 +1,7 @@
+{
+  "title": "Transfer the H-minus bound to electron–hydrogen collisions",
+  "description": "Use the same nonnegative pair cost for all detector readings and targets. Compare the free cost with independent photodetachment bounds and explicit allowances for recoil and radiative changes.",
+  "memory_class": "light",
+  "parameters": {"scope": {"type": "choice", "choices": ["williams", "all"], "default": "williams"}},
+  "steps": [{"name": "Score independent bound-state and scattering evidence", "module": "rip_queue.pair_occupation_joint", "args": ["{scope}"]}]
+}

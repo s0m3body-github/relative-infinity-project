@@ -1,0 +1,64 @@
+{
+  "title": "J1757 distance, Galactic acceleration and receiver drift",
+  "description": "Compare two orbital calibrations, five forces and three Galactic fields at both timing windows and all three dispersion distances.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "stress",
+        "bare",
+        "unloaded"
+      ],
+      "default": "stress"
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "uniform",
+        "smooth",
+        "peaked",
+        "sine"
+      ],
+      "default": "uniform"
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        100,
+        105,
+        110,
+        115,
+        120,
+        125,
+        130,
+        135,
+        140
+      ],
+      "default": 100
+    },
+    "solution": {
+      "type": "choice",
+      "choices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "default": 1
+    }
+  },
+  "steps": [
+    {
+      "name": "J1757 distance, Galactic acceleration and receiver drift",
+      "module": "synthesis.relativity.action.distance_drift",
+      "args": [
+        "trial",
+        "{law}",
+        "{shape}",
+        "{radius}",
+        "{solution}"
+      ]
+    }
+  ]
+}

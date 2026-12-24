@@ -1,0 +1,76 @@
+{
+  "title": "Compare signed axial wave phases, rotation and regular stellar solutions",
+  "description": "Compare signed axial wave phases, rotation and regular stellar solutions",
+  "memory_class": "light",
+  "parameters": {
+    "star": {
+      "type": "choice",
+      "choices": [
+        "delayed-1.3375",
+        "delayed-1.51",
+        "delayed-1.90",
+        "early-1.3375",
+        "early-1.51",
+        "early-1.90",
+        "late-1.3375",
+        "late-1.51",
+        "late-1.90",
+        "lower-1.3375",
+        "lower-1.51",
+        "lower-1.90",
+        "plain-1.3375",
+        "softer-1.3375",
+        "softer-1.51",
+        "softer-1.90",
+        "stiff-1.3375",
+        "stiff-1.51",
+        "stiff-1.90",
+        "stiffer-1.3375",
+        "stiffer-1.51",
+        "stiffer-1.90",
+        "upper-1.3375",
+        "upper-1.51",
+        "upper-1.90"
+      ],
+      "default": "delayed-1.3375"
+    },
+    "axis": {
+      "type": "choice",
+      "choices": [
+        "count",
+        "areal"
+      ],
+      "default": "count"
+    },
+    "ell": {
+      "type": "choice",
+      "choices": [
+        "2",
+        "3",
+        "4"
+      ],
+      "default": "2"
+    },
+    "cells": {
+      "type": "choice",
+      "choices": [
+        "512",
+        "2048",
+        "8192"
+      ],
+      "default": "512"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare signed axial wave phases, rotation and regular stellar solutions",
+      "module": "synthesis.consolidation.shear.axial",
+      "args": [
+        "{star}",
+        "{axis}",
+        "{ell}",
+        "{cells}"
+      ]
+    }
+  ]
+}

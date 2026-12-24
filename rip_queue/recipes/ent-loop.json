@@ -1,0 +1,58 @@
+{
+  "title": "Three qubits with fixed and phase-coherent finite supplies",
+  "description": "Use archived apparatus records with matched controls and retain signed comparisons.",
+  "memory_class": "light",
+  "parameters": {
+    "n": {
+      "type": "choice",
+      "choices": [
+        "4",
+        "16",
+        "64",
+        "128",
+        "256"
+      ],
+      "default": "4"
+    },
+    "span": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "2",
+        "8",
+        "16"
+      ],
+      "default": "0"
+    },
+    "phase": {
+      "type": "choice",
+      "choices": [
+        "1",
+        "-1",
+        "0"
+      ],
+      "default": "1"
+    },
+    "start": {
+      "type": "choice",
+      "choices": [
+        "1",
+        "3"
+      ],
+      "default": "1"
+    }
+  },
+  "steps": [
+    {
+      "name": "Three qubits with fixed and phase-coherent finite supplies",
+      "module": "foundations.local_dynamics.entanglement.loop",
+      "args": [
+        "run",
+        "{n}",
+        "{span}",
+        "{phase}",
+        "{start}"
+      ]
+    }
+  ]
+}

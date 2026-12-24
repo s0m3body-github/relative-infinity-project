@@ -1,0 +1,611 @@
+{
+  "title": "S2 · one orbit, two reserved observations",
+  "stages": [
+    {
+      "name": "primary",
+      "recipe": "s2-joint-fit",
+      "grid": {
+        "case": [
+          "primary"
+        ],
+        "block": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127
+        ]
+      }
+    },
+    {
+      "name": "read-primary",
+      "recipe": "s2-joint-panel",
+      "grid": {
+        "case": [
+          "primary"
+        ]
+      },
+      "after": [
+        "primary"
+      ]
+    },
+    {
+      "name": "correlated",
+      "recipe": "s2-joint-fit",
+      "grid": {
+        "case": [
+          "correlated"
+        ],
+        "block": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63
+        ]
+      }
+    },
+    {
+      "name": "read-correlated",
+      "recipe": "s2-joint-panel",
+      "grid": {
+        "case": [
+          "correlated"
+        ]
+      },
+      "after": [
+        "correlated"
+      ]
+    },
+    {
+      "name": "flagged",
+      "recipe": "s2-joint-fit",
+      "grid": {
+        "case": [
+          "flagged"
+        ],
+        "block": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "name": "read-flagged",
+      "recipe": "s2-joint-panel",
+      "grid": {
+        "case": [
+          "flagged"
+        ]
+      },
+      "after": [
+        "flagged"
+      ]
+    },
+    {
+      "name": "frame-0",
+      "recipe": "s2-joint-fit",
+      "grid": {
+        "case": [
+          "frame-0"
+        ],
+        "block": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "name": "read-frame-0",
+      "recipe": "s2-joint-panel",
+      "grid": {
+        "case": [
+          "frame-0"
+        ]
+      },
+      "after": [
+        "frame-0"
+      ]
+    },
+    {
+      "name": "frame-1",
+      "recipe": "s2-joint-fit",
+      "grid": {
+        "case": [
+          "frame-1"
+        ],
+        "block": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "name": "read-frame-1",
+      "recipe": "s2-joint-panel",
+      "grid": {
+        "case": [
+          "frame-1"
+        ]
+      },
+      "after": [
+        "frame-1"
+      ]
+    },
+    {
+      "name": "frame-2",
+      "recipe": "s2-joint-fit",
+      "grid": {
+        "case": [
+          "frame-2"
+        ],
+        "block": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "name": "read-frame-2",
+      "recipe": "s2-joint-panel",
+      "grid": {
+        "case": [
+          "frame-2"
+        ]
+      },
+      "after": [
+        "frame-2"
+      ]
+    },
+    {
+      "name": "frame-3",
+      "recipe": "s2-joint-fit",
+      "grid": {
+        "case": [
+          "frame-3"
+        ],
+        "block": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "name": "read-frame-3",
+      "recipe": "s2-joint-panel",
+      "grid": {
+        "case": [
+          "frame-3"
+        ]
+      },
+      "after": [
+        "frame-3"
+      ]
+    },
+    {
+      "name": "frame-4",
+      "recipe": "s2-joint-fit",
+      "grid": {
+        "case": [
+          "frame-4"
+        ],
+        "block": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "name": "read-frame-4",
+      "recipe": "s2-joint-panel",
+      "grid": {
+        "case": [
+          "frame-4"
+        ]
+      },
+      "after": [
+        "frame-4"
+      ]
+    },
+    {
+      "name": "frame-5",
+      "recipe": "s2-joint-fit",
+      "grid": {
+        "case": [
+          "frame-5"
+        ],
+        "block": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "name": "read-frame-5",
+      "recipe": "s2-joint-panel",
+      "grid": {
+        "case": [
+          "frame-5"
+        ]
+      },
+      "after": [
+        "frame-5"
+      ]
+    },
+    {
+      "name": "frame-6",
+      "recipe": "s2-joint-fit",
+      "grid": {
+        "case": [
+          "frame-6"
+        ],
+        "block": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "name": "read-frame-6",
+      "recipe": "s2-joint-panel",
+      "grid": {
+        "case": [
+          "frame-6"
+        ]
+      },
+      "after": [
+        "frame-6"
+      ]
+    },
+    {
+      "name": "frame-7",
+      "recipe": "s2-joint-fit",
+      "grid": {
+        "case": [
+          "frame-7"
+        ],
+        "block": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "name": "read-frame-7",
+      "recipe": "s2-joint-panel",
+      "grid": {
+        "case": [
+          "frame-7"
+        ]
+      },
+      "after": [
+        "frame-7"
+      ]
+    },
+    {
+      "name": "evaluation",
+      "recipe": "s2-joint-score",
+      "after": [
+        "read-primary",
+        "read-correlated",
+        "read-flagged",
+        "read-frame-0",
+        "read-frame-1",
+        "read-frame-2",
+        "read-frame-3",
+        "read-frame-4",
+        "read-frame-5",
+        "read-frame-6",
+        "read-frame-7"
+      ]
+    }
+  ]
+}

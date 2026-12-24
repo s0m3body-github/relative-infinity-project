@@ -1,0 +1,34 @@
+{
+  "title": "Transfer two common phase returns to held-out atom interferometer readings",
+  "description": "Fit the two shares at the first Stanford upper miss and Florence two-cloud centre, then forecast the other Stanford heights and the independent three-cloud phase.",
+  "memory_class": "light",
+  "steps": [
+    {
+      "name": "Transfer two common phase returns to held-out atom interferometer readings",
+      "module": "foundations.five_dimensional_model.clock_and_fall.ring.timing.paired_returns",
+      "args": [
+        "{resolution}",
+        "{damping}"
+      ]
+    }
+  ],
+  "parameters": {
+    "resolution": {
+      "type": "choice",
+      "choices": [
+        "coarse",
+        "fine"
+      ],
+      "default": "coarse"
+    },
+    "damping": {
+      "type": "choice",
+      "choices": [
+        "25",
+        "100",
+        "250"
+      ],
+      "default": "25"
+    }
+  }
+}

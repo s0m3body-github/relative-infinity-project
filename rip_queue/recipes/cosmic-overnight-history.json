@@ -1,0 +1,35 @@
+{
+  "title": "Transfer three oscillator masses and two initial excesses to new external draws",
+  "description": "Four fixed histories on paired indices 288 through 351, with fixed-electron controls and both resolutions.",
+  "memory_class": "light",
+  "datasets": [
+    "cosmic-transfer"
+  ],
+  "parameters": {
+    "scale": {
+      "type": "choice",
+      "choices": [
+        "red",
+        "high"
+      ],
+      "default": "red"
+    },
+    "index": {
+      "type": "integer",
+      "min": 288,
+      "max": 351,
+      "default": 288
+    }
+  },
+  "steps": [
+    {
+      "name": "Transfer three oscillator masses and two initial excesses to new external draws",
+      "module": "rip_queue.cosmic_preparations",
+      "args": [
+        "mass",
+        "{scale}",
+        "{index}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Twelfth-order spatial check of the trapped camera",
+  "description": "Propagate a trapped transverse state, retain signed transport and combine detector counts before fitting.",
+  "memory_class": "light",
+  "parameters": {
+    "drive": {
+      "type": "choice",
+      "choices": [
+        "5",
+        "2.5",
+        "15"
+      ],
+      "default": "5"
+    },
+    "level": {
+      "type": "choice",
+      "choices": [
+        "fine"
+      ],
+      "default": "fine"
+    },
+    "law": {
+      "type": "choice",
+      "choices": [
+        "local",
+        "wave"
+      ],
+      "default": "local"
+    },
+    "twist": {
+      "type": "choice",
+      "choices": [
+        "-0.5",
+        "0.5"
+      ],
+      "default": "-0.5"
+    },
+    "block": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Twelfth-order spatial check of the trapped camera",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.transverse.cloud.study",
+      "args": [
+        "run",
+        "{drive}",
+        "{level}",
+        "{law}",
+        "{twist}",
+        "{block}"
+      ]
+    }
+  ]
+}

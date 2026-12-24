@@ -1,0 +1,45 @@
+{
+  "title": "Independent hydrogen waves at the Michigan and forecast energies",
+  "description": "Compute signed singlet and triplet Hex amplitudes for the 1s, 2s and 2p exits on fixed independent grids. Retain the solver deck, raw output and convergence log.",
+  "datasets": [
+    "hex-ecs"
+  ],
+  "parameters": {
+    "j": {
+      "type": "integer",
+      "min": 0,
+      "max": 32,
+      "default": 0
+    },
+    "grid": {
+      "type": "choice",
+      "choices": [
+        "base",
+        "radial",
+        "angular",
+        "joint"
+      ],
+      "default": "base"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "30",
+        "40"
+      ],
+      "default": "30"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compute singlet and triplet incident amplitudes with Hex ECS",
+      "module": "rip_queue.hex_incident",
+      "args": [
+        "{j}",
+        "{grid}",
+        "{energy}"
+      ]
+    }
+  ],
+  "memory_class": "heavy"
+}

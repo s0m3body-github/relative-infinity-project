@@ -1,0 +1,137 @@
+{
+  "title": "Hajduch · Can a connection prepared in advance be used once?",
+  "stages": [
+    {
+      "name": "tests",
+      "recipe": "transfer-check"
+    },
+    {
+      "name": "contact",
+      "recipe": "transfer-contact",
+      "grid": {
+        "bits": [
+          "0",
+          "3",
+          "4",
+          "6",
+          "8",
+          "12",
+          "16",
+          "24"
+        ]
+      },
+      "after": [
+        "tests"
+      ]
+    },
+    {
+      "name": "archive",
+      "recipe": "transfer-archive",
+      "grid": {
+        "protocol": [
+          "delft"
+        ]
+      },
+      "after": [
+        "tests"
+      ]
+    },
+    {
+      "name": "storage",
+      "recipe": "transfer-storage",
+      "grid": {
+        "drive": [
+          "wL",
+          "woL"
+        ],
+        "pulse": [
+          "wP",
+          "woP"
+        ],
+        "axes": [
+          "XY",
+          "Z"
+        ],
+        "shared": [
+          "0",
+          "0.5",
+          "1"
+        ],
+        "steps": [
+          "41",
+          "81",
+          "161"
+        ]
+      },
+      "after": [
+        "tests"
+      ]
+    },
+    {
+      "name": "route",
+      "recipe": "transfer-route",
+      "grid": {
+        "alpha": [
+          "-1",
+          "-0.25",
+          "-0.01",
+          "0",
+          "0.01",
+          "0.05",
+          "0.25",
+          "1"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ]
+      },
+      "after": [
+        "tests"
+      ]
+    },
+    {
+      "name": "suite",
+      "recipe": "simulator-tests"
+    },
+    {
+      "name": "measurements",
+      "recipe": "measurement-replay",
+      "grid": {
+        "preparation": [
+          "ideal",
+          "stage-survival"
+        ],
+        "case": [
+          "all"
+        ]
+      }
+    },
+    {
+      "name": "register",
+      "recipe": "parity-register",
+      "grid": {
+        "preparation": [
+          "ideal",
+          "stage-survival"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "transfer-review",
+      "after": [
+        "contact",
+        "archive",
+        "storage",
+        "route"
+      ]
+    }
+  ]
+}

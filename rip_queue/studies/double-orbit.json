@@ -1,0 +1,40 @@
+{
+  "title": "One Double Pulsar orbit for two timing campaigns",
+  "stages": [
+    {
+      "name": "stars",
+      "recipe": "double-orbit",
+      "grid": {
+        "law": [
+          "stress",
+          "bare",
+          "unloaded"
+        ],
+        "shape": [
+          "uniform",
+          "smooth",
+          "peaked",
+          "sine"
+        ],
+        "radius": [
+          100,
+          105,
+          110,
+          115,
+          120,
+          125,
+          130,
+          135,
+          140
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "double-orbit-score",
+      "after": [
+        "stars"
+      ]
+    }
+  ]
+}

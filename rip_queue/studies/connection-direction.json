@@ -1,0 +1,40 @@
+{
+  "title": "Hajduch · Which part of the receiver changes the X reading?",
+  "stages": [
+    {
+      "name": "branch",
+      "recipe": "cost-direction",
+      "grid": {
+        "source": [
+          "optical",
+          "aligned",
+          "herald00",
+          "herald01",
+          "herald10",
+          "herald11"
+        ],
+        "timing": [
+          "average",
+          "budget",
+          "early",
+          "late",
+          "absolute"
+        ],
+        "bar": [
+          "accepted",
+          "rounded",
+          "measured",
+          "low",
+          "high"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "cost-direction-review",
+      "after": [
+        "branch"
+      ]
+    }
+  ]
+}

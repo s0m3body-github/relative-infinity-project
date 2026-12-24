@@ -1,0 +1,38 @@
+{
+  "title": "Sgr A* · S2 stellar scale",
+  "description": "Use the same exterior for S2 and radio transfer. Keep the held date, the two frequency bands, paired pipeline checks and simulated alterations separate.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "exp",
+        "gr",
+        "reciprocal",
+        "flat",
+        "quadratic"
+      ],
+      "default": "exp"
+    },
+    "case": {
+      "type": "choice",
+      "choices": [
+        "primary",
+        "correlated",
+        "frame-0"
+      ],
+      "default": "primary"
+    }
+  },
+  "steps": [
+    {
+      "name": "Sgr A* · S2 stellar scale",
+      "module": "gravity.orbits.s2_redshift.centre.transfer",
+      "args": [
+        "stellar",
+        "{law}",
+        "{case}"
+      ]
+    }
+  ]
+}

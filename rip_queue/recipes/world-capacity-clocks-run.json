@@ -1,0 +1,34 @@
+{
+  "title": "Check shared local updates against silicon and atomic frequency ratios",
+  "description": "Check shared local updates against silicon and atomic frequency ratios",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "axis_4",
+        "axis_1",
+        "axis_2",
+        "axis_8",
+        "face_4",
+        "face_1",
+        "face_2",
+        "face_8",
+        "body_4",
+        "body_1",
+        "body_2",
+        "body_8"
+      ],
+      "default": "axis_4"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check shared local updates against silicon and atomic frequency ratios",
+      "module": "synthesis.consolidation.world.expansion.capacity.instruments",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

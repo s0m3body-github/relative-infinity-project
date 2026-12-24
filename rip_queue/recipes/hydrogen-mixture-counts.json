@@ -1,0 +1,43 @@
+{
+  "title": "Record separate counts for all 33 frozen encounter variants",
+  "description": "Preserve absolute counts and conditional readout denominators at the original calibration.",
+  "memory_class": "light",
+  "datasets": [
+    "hydrogen-validation",
+    "williams-inputs"
+  ],
+  "parameters": {
+    "atom": {
+      "type": "choice",
+      "choices": [
+        "34",
+        "36",
+        "radial",
+        "angular"
+      ],
+      "default": "34"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "16.5",
+        "50",
+        "54",
+        "54.4",
+        "100"
+      ],
+      "default": "16.5"
+    }
+  },
+  "steps": [
+    {
+      "name": "Record separate counts for all 33 frozen encounter variants",
+      "module": "rip_queue.encounter_middle",
+      "args": [
+        "{atom}",
+        "{energy}",
+        "mixture"
+      ]
+    }
+  ]
+}

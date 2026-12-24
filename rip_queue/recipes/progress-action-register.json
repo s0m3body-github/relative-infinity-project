@@ -1,0 +1,24 @@
+{
+  "title": "Action checks · register",
+  "description": "Both archived measurement preparations and reference passes",
+  "memory_class": "light",
+  "parameters": {
+    "preparation": {
+      "type": "choice",
+      "choices": [
+        "ideal",
+        "stage-survival"
+      ],
+      "default": "ideal"
+    }
+  },
+  "steps": [
+    {
+      "name": "Action checks · register",
+      "module": "gravity.material_universality.exchange_clock.capacity.progression.matter.controls",
+      "args": [
+        "{preparation}"
+      ]
+    }
+  ]
+}

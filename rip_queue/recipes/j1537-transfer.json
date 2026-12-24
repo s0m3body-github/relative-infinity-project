@@ -1,0 +1,53 @@
+{
+  "title": "J1537 orbital clocks and decay at the measured parallax",
+  "description": "Hold out Shapiro shape or clock delay. Test apparent period change with four Galactic models, paired positions and alternative error conventions.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "stress",
+        "bare",
+        "unloaded"
+      ],
+      "default": "stress"
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "uniform",
+        "smooth",
+        "peaked",
+        "sine"
+      ],
+      "default": "uniform"
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        100,
+        105,
+        110,
+        115,
+        120,
+        125,
+        130,
+        135,
+        140
+      ],
+      "default": 100
+    }
+  },
+  "steps": [
+    {
+      "name": "J1537 orbital clocks and decay at the measured parallax",
+      "module": "synthesis.relativity.observations.j1537",
+      "args": [
+        "trial",
+        "{law}",
+        "{shape}",
+        "{radius}"
+      ]
+    }
+  ]
+}

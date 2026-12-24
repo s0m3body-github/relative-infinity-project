@@ -1,0 +1,472 @@
+{
+  "pilot": false,
+  "inputs": {
+    "ee978fda0d204aab8248890b47031be2": "b4e3fcd50d9dea3a1e1caed85df7336cbafb80559188f5f494831fb28c225446",
+    "e7be38af68dd43e290ac34bc5c86e8f7": "de0095eded2e12568e08b5480f2c22b1f3bf28b9c9169210d7c2dffc839f496a",
+    "d7e678efe5314b7792120ba6edc767b1": "3aa71b7e64133c3e7ccec3bce23ebd6e7fe1d365886d4d7fdb29d57e3047a523",
+    "8b49410d84f44d8388b95899ad360802": "a13cff1c6071dd0b009aebd628cb2f8fd8e672ed50bca421d61873c24bbeb2b6",
+    "6cdfbd2fe48f4420bf0294a5b2753520": "107dd5eec8ca340202e072f209eb29836c9af960b83d8ccd305ca395730963fa",
+    "8b8380b04e9546e29affea3fe61ab75e": "e2c0cd49a2a98042c7fc7e41181dc23430b2084f7ad03856d256fa634d542413",
+    "490d1ea2d3a047c98f208bbfb051d225": "b59c6aec9ad61a9c00704987835275aebe27a5ce47e5b9939821438da2058117",
+    "4eaaead124be48899f0c2eb6823af37e": "32712303cb818700502046a0495841cc0e121a35f425474aa57dc94931240fab",
+    "4a20da0645dc47438d06317df341db84": "74230de5827ea35ccab425ffaf37cbd10632f93313b772518bf10cac2437f3fc",
+    "93f1a906f4334d1ca25127c261b81921": "4f12f42877a9d57a548dba9de8111c044417e66a6f01363e18425ff0c077a268",
+    "ed18a37b1d70486b8aed47d2f18b9c38": "4476c8d930ff8db942c2dc73912d63b743fdf50768bd82d372729f4e8d409b96"
+  },
+  "checks": [
+    {
+      "module": "synthesis.consolidation.dynamics.test_shell",
+      "tests": 4
+    },
+    {
+      "module": "synthesis.consolidation.dynamics.test_pulse",
+      "tests": 3
+    },
+    {
+      "module": "synthesis.consolidation.dynamics.test_material",
+      "tests": 4
+    },
+    {
+      "module": "synthesis.consolidation.dynamics.test_ray",
+      "tests": 2
+    },
+    {
+      "module": "synthesis.consolidation.dynamics.test_transfer",
+      "tests": 3
+    }
+  ],
+  "node_snapshot": {
+    "shell-stability": {
+      "brain": 360,
+      "brain-d2": 1
+    },
+    "shell-pulse": {
+      "brain": 392,
+      "brain-d2": 23,
+      "brain-d1": 18
+    },
+    "shell-radius": {
+      "brain": 459,
+      "brain-d1": 27,
+      "brain-d2": 11
+    },
+    "shell-ray": {
+      "brain": 266,
+      "brain-d1": 13,
+      "brain-d2": 10
+    },
+    "shell-transfer": {
+      "brain": 103,
+      "brain-d1": 2,
+      "brain-d2": 3,
+      "unassigned": 397
+    }
+  },
+  "parity": {
+    "case": {
+      "replayed": 12,
+      "pass": 49,
+      "open": 1
+    },
+    "component": {
+      "pass": 19
+    },
+    "calibration": {
+      "open": 1
+    }
+  },
+  "cold_logg": 25.246403886714255,
+  "modes": {
+    "boost": {
+      "stable": 18,
+      "unstable": 3,
+      "superluminal": [],
+      "max_ref_error": 0.00001512675245056891
+    },
+    "bare": {
+      "stable": 18,
+      "unstable": 3,
+      "superluminal": [],
+      "max_ref_error": 0.6827810224196663
+    },
+    "extra": {
+      "stable": 18,
+      "unstable": 3,
+      "superluminal": [],
+      "max_ref_error": 0.41209330638132763
+    }
+  },
+  "pulse": {
+    "tests": 84,
+    "flagged": 0,
+    "max_ledger": 2.0979440407131733E-11,
+    "max_reversal": 9.592585740074268E-12,
+    "min_partial": 0.3040966252745142,
+    "max_early": 6.94350992704782E-103,
+    "max_sound": 0.6026253741699811,
+    "resolved": {
+      "bare": 24,
+      "extra": 23
+    }
+  },
+  "rays": {
+    "one": {
+      "bare": 27,
+      "extra": 27
+    },
+    "echo": {
+      "bare": 28,
+      "extra": 28
+    }
+  },
+  "wave_mismatch": {
+    "boost": 0.003193125893530074,
+    "bare": 0.0022793449292673753,
+    "extra": 0.005094882950645265
+  },
+  "example": {
+    "bare": {
+      "local": 0.08565281431656566,
+      "finite": -0.2794834611841157,
+      "direct": -0.279604770815984,
+      "echo": -0.6402748456868501
+    },
+    "extra": {
+      "local": 0.07529279477057554,
+      "finite": -0.4144930418747972,
+      "direct": -0.4146155356379915,
+      "echo": -0.78927632401804
+    }
+  },
+  "flags": {
+    "shell-stability-score": [],
+    "shell-pulse-score": [],
+    "shell-radius-score": [],
+    "shell-ray-score": [],
+    "shell-transfer-score": []
+  },
+  "screen": {
+    "contact": {
+      "total": 24,
+      "central": [],
+      "all_offsets": [],
+      "flags": {}
+    },
+    "core": {
+      "total": 224,
+      "central": [
+        "0/0.46/threequarters",
+        "0.375/0.50/unit"
+      ],
+      "all_offsets": [
+        "0/0.46/threequarters"
+      ],
+      "flags": {}
+    }
+  },
+  "transfer": {
+    "flags": [],
+    "selected": {
+      "early": {
+        "frozen": true,
+        "available": 27,
+        "range": [
+          377.58642512166284,
+          392.05429840240447
+        ],
+        "hpd": 27,
+        "central": 27,
+        "third": {
+          "km": [
+            12.352564367799848,
+            12.352564055575725
+          ],
+          "stable": true,
+          "spin_ok": true,
+          "signed": [
+            [
+              1.0525643677998477,
+              0.0
+            ],
+            [
+              1.0525640555757239,
+              0.0
+            ]
+          ],
+          "inside": [
+            false,
+            true
+          ]
+        },
+        "transfer": false
+      },
+      "late": {
+        "frozen": true,
+        "available": 27,
+        "range": [
+          292.5856684637338,
+          313.2989651125622
+        ],
+        "hpd": 27,
+        "central": 27,
+        "third": {
+          "km": [
+            12.338773912726559,
+            12.338773622722686
+          ],
+          "stable": true,
+          "spin_ok": true,
+          "signed": [
+            [
+              1.0387739127265583,
+              0.0
+            ],
+            [
+              1.038773622722685,
+              0.0
+            ]
+          ],
+          "inside": [
+            false,
+            true
+          ]
+        },
+        "transfer": false
+      }
+    },
+    "controls": {
+      "delayed": {
+        "frozen": false,
+        "available": 27,
+        "range": [
+          168.39544257562412,
+          189.94803533675724
+        ],
+        "hpd": 27,
+        "central": 27,
+        "third": {
+          "km": [
+            11.384788868231745,
+            11.384789418182242
+          ],
+          "stable": true,
+          "spin_ok": true,
+          "signed": [
+            [
+              0.08478886823174392,
+              0.0
+            ],
+            [
+              0.0847894181822415,
+              0.0
+            ]
+          ],
+          "inside": [
+            false,
+            true
+          ]
+        },
+        "transfer": false
+      },
+      "lower": {
+        "frozen": false,
+        "available": 27,
+        "range": [
+          707.9882887810064,
+          742.4026971466893
+        ],
+        "hpd": 5,
+        "central": 27,
+        "third": {
+          "km": [
+            13.618028270394612,
+            13.618027888400269
+          ],
+          "stable": true,
+          "spin_ok": true,
+          "signed": [
+            [
+              2.3180282703946116,
+              0.8480282703946127
+            ],
+            [
+              2.318027888400268,
+              0.848027888400269
+            ]
+          ],
+          "inside": [
+            false,
+            false
+          ]
+        },
+        "transfer": false
+      },
+      "plain": {
+        "frozen": false,
+        "available": 11,
+        "range": [
+          701.8984769920035,
+          789.8505467921649
+        ],
+        "hpd": 3,
+        "central": 11,
+        "third": {
+          "km": [
+            14.030495781822962,
+            14.030496239874212
+          ],
+          "stable": true,
+          "spin_ok": true,
+          "signed": [
+            [
+              2.7304957818229614,
+              1.2604957818229625
+            ],
+            [
+              2.7304962398742116,
+              1.2604962398742128
+            ]
+          ],
+          "inside": [
+            false,
+            false
+          ]
+        },
+        "transfer": false
+      },
+      "softer": {
+        "frozen": false,
+        "available": 27,
+        "range": [
+          336.03526245631303,
+          347.44726345515846
+        ],
+        "hpd": 27,
+        "central": 27,
+        "third": {
+          "km": [
+            12.136158216733959,
+            12.136158243611376
+          ],
+          "stable": true,
+          "spin_ok": true,
+          "signed": [
+            [
+              0.8361582167339581,
+              0.0
+            ],
+            [
+              0.8361582436113757,
+              0.0
+            ]
+          ],
+          "inside": [
+            false,
+            true
+          ]
+        },
+        "transfer": false
+      },
+      "stiff": {
+        "frozen": false,
+        "available": 27,
+        "range": [
+          17016.256329226286,
+          19494.418138126188
+        ],
+        "hpd": 0,
+        "central": 0,
+        "third": {
+          "km": [
+            31.691195838066616,
+            31.691195870307695
+          ],
+          "stable": true,
+          "spin_ok": false,
+          "signed": [
+            [
+              20.391195838066615,
+              18.921195838066616
+            ],
+            [
+              20.391195870307694,
+              18.921195870307695
+            ]
+          ],
+          "inside": [
+            false,
+            false
+          ]
+        },
+        "transfer": false
+      },
+      "stiffer": {
+        "frozen": false,
+        "available": 27,
+        "range": [
+          397.1948289336124,
+          413.18541415345857
+        ],
+        "hpd": 27,
+        "central": 27,
+        "third": {
+          "km": [
+            12.446891013027985,
+            12.4468916577811
+          ],
+          "stable": true,
+          "spin_ok": true,
+          "signed": [
+            [
+              1.1468910130279841,
+              0.0
+            ],
+            [
+              1.146891657781099,
+              0.0
+            ]
+          ],
+          "inside": [
+            false,
+            true
+          ]
+        },
+        "transfer": false
+      },
+      "upper": {
+        "frozen": false,
+        "available": 27,
+        "range": [
+          204.55835093586225,
+          209.71231505641398
+        ],
+        "hpd": 27,
+        "central": 27,
+        "third": {
+          "km": [
+            11.254008285525078,
+            11.254008073836276
+          ],
+          "stable": true,
+          "spin_ok": true,
+          "signed": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "inside": [
+            true,
+            true
+          ]
+        },
+        "transfer": true
+      }
+    }
+  },
+  "scope": "No change to the original parity record."
+}

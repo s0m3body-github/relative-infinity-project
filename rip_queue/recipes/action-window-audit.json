@@ -1,0 +1,7 @@
+{
+  "title":"Verify prior timing decisions and report separate distance windows",
+  "description":"Compare both original calibration distances. Optionally require the later transfer to reproduce every common linear cut.",
+  "memory_class":"compact",
+  "parameters":{"mode":{"type":"choice","choices":["original","cross"],"default":"original"}},
+  "steps":[{"name":"Check pinned controls and connected ranges","module":"synthesis.relativity.action.window_audit","args":["{mode}"]}]
+}

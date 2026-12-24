@@ -1,0 +1,45 @@
+{
+  "title": "Predict Bradley memory with an independently changed attempt duration",
+  "description": "Predict Bradley memory with an independently changed attempt duration",
+  "memory_class": "light",
+  "parameters": {
+    "power": {
+      "type": "choice",
+      "choices": [
+        "1",
+        "1.09",
+        "0.9",
+        "1.25"
+      ],
+      "default": "1"
+    },
+    "anchors": {
+      "type": "choice",
+      "choices": [
+        "1",
+        "3"
+      ],
+      "default": "1"
+    },
+    "source": {
+      "type": "choice",
+      "choices": [
+        "xy",
+        "all"
+      ],
+      "default": "xy"
+    }
+  },
+  "steps": [
+    {
+      "name": "Predict Bradley memory with an independently changed attempt duration",
+      "module": "foundations.local_dynamics.entanglement.transfer.cost.batch",
+      "args": [
+        "cadence",
+        "{power}",
+        "{anchors}",
+        "{source}"
+      ]
+    }
+  ]
+}

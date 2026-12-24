@@ -1,0 +1,29 @@
+{
+  "title": "Test a shared collision law across the reserved beams",
+  "description": "Preserve individual preparations and report every sampled strength passing the same controls.",
+  "memory_class": "light",
+  "parameters": {
+    "scope": {
+      "type": "choice",
+      "choices": [
+        "williams",
+        "all",
+        "12",
+        "34",
+        "36",
+        "angular",
+        "radial"
+      ],
+      "default": "williams"
+    }
+  },
+  "steps": [
+    {
+      "name": "Score independent bound-state and scattering evidence",
+      "module": "rip_queue.interior_joint",
+      "args": [
+        "{scope}"
+      ]
+    }
+  ]
+}

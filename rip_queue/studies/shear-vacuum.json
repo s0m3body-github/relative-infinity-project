@@ -1,0 +1,42 @@
+{
+  "title": "Hajduch · Can different clock slices agree in empty space?",
+  "stages": [
+    {
+      "name": "tilts",
+      "recipe": "shear-tilt",
+      "grid": {
+        "profile": [
+          "line",
+          "diagonal",
+          "cross",
+          "triple",
+          "twist",
+          "oblique"
+        ],
+        "slope": [
+          "18",
+          "55",
+          "88"
+        ],
+        "order": [
+          "2",
+          "4"
+        ],
+        "pitch": [
+          "32",
+          "64",
+          "128",
+          "256",
+          "512"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "shear-vacuum-score",
+      "after": [
+        "tilts"
+      ]
+    }
+  ]
+}

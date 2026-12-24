@@ -1,0 +1,34 @@
+{
+  "title": "Hajduch · Six-cycle camera regression",
+  "stages": [
+    {
+      "name": "transfer",
+      "recipe": "drift-transfer",
+      "grid": {
+        "path": [
+          "forward",
+          "sliding"
+        ],
+        "label": [
+          "small",
+          "nominal",
+          "half",
+          "wide",
+          "weak",
+          "large"
+        ],
+        "solver": [
+          "local",
+          "wave"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "drift-transfer-score",
+      "after": [
+        "transfer"
+      ]
+    }
+  ]
+}

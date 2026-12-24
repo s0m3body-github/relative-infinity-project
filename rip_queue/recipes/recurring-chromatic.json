@@ -1,0 +1,35 @@
+{
+  "title": "Hidden Phase · Finite histories",
+  "description": "Verify exact intensity colourings on existing field records",
+  "memory_class": "light",
+  "parameters": {
+    "panel": {
+      "type": "choice",
+      "choices": [
+        "uniform",
+        "geometric",
+        "anchors"
+      ],
+      "default": "uniform"
+    },
+    "level": {
+      "type": "choice",
+      "choices": [
+        "coarse",
+        "medium",
+        "fine"
+      ],
+      "default": "coarse"
+    }
+  },
+  "steps": [
+    {
+      "name": "Verify exact intensity colourings on existing field records",
+      "module": "repo.publication.chromatic_check",
+      "args": [
+        "{panel}",
+        "{level}"
+      ]
+    }
+  ]
+}

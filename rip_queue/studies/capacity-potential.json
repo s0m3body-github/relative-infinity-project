@@ -1,0 +1,45 @@
+{
+  "title": "Does weight act on both channels as a common phase?",
+  "stages": [
+    {
+      "name": "cells",
+      "recipe": "capacity-potential",
+      "grid": {
+        "mrad": [
+          150,
+          50,
+          300
+        ],
+        "depth": [
+          18,
+          6,
+          12,
+          22
+        ],
+        "law": [
+          "phase",
+          "inertia",
+          "compensated"
+        ],
+        "bits": [
+          24,
+          16,
+          28,
+          32
+        ],
+        "shard": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "capacity-potential-score",
+      "after": [
+        "cells"
+      ]
+    }
+  ]
+}

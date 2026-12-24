@@ -1,0 +1,28 @@
+{
+  "title": "Lithium clocks at three speeds on the same local update",
+  "stages": [
+    {
+      "name": "cells",
+      "recipe": "capacity-drift",
+      "grid": {
+        "slow": [
+          0,
+          1,
+          -1
+        ],
+        "fast": [
+          0,
+          1,
+          -1
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "capacity-drift-score",
+      "after": [
+        "cells"
+      ]
+    }
+  ]
+}

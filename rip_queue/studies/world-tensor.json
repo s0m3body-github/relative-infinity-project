@@ -1,0 +1,45 @@
+{
+  "title": "Check quadrupole recoil from separate retarded density momentum and stress fields",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "world-tensor-run",
+      "grid": {
+        "part": [
+          "tests",
+          "diagonal-16-0-2",
+          "diagonal-16-0-4",
+          "diagonal-32-0-2",
+          "diagonal-32-0-4",
+          "diagonal-32-16-2",
+          "diagonal-32-16-4",
+          "diagonal-64-0-2",
+          "diagonal-64-0-4",
+          "diagonal-64-16-2",
+          "diagonal-64-16-4",
+          "diagonal-64-32-2",
+          "diagonal-64-32-4",
+          "shear-16-0-2",
+          "shear-16-0-4",
+          "shear-32-0-2",
+          "shear-32-0-4",
+          "shear-32-16-2",
+          "shear-32-16-4",
+          "shear-64-0-2",
+          "shear-64-0-4",
+          "shear-64-16-2",
+          "shear-64-16-4",
+          "shear-64-32-2",
+          "shear-64-32-4"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "world-tensor-score",
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

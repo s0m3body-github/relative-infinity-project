@@ -1,0 +1,60 @@
+{
+  "title": "Optical drift · measured and reversed controls",
+  "description": "Separate transport by the initial and excited bands from their interference. Check two interventions between complete cycles and shifted momentum samples.",
+  "memory_class": "light",
+  "parameters": {
+    "path": {
+      "type": "choice",
+      "choices": [
+        "forward",
+        "sliding",
+        "backward",
+        "pass20",
+        "turn20",
+        "fixed",
+        "fast2",
+        "fast5",
+        "fast12",
+        "fast30"
+      ],
+      "default": "forward"
+    },
+    "setting": {
+      "type": "choice",
+      "choices": [
+        "main"
+      ],
+      "default": "main"
+    },
+    "part": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Optical drift · measured and reversed controls",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.band",
+      "args": [
+        "controls",
+        "{path}",
+        "{setting}",
+        "{part}"
+      ]
+    }
+  ]
+}

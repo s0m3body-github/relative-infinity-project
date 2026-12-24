@@ -65,8 +65,7 @@ def forecast(angle):
     return readout.intensities(m, 50, angle)["excitation"]
 
 
-def report():
-    obs = list(observations())
+def panel(case, obs, predictions):
 
     def score(p):
         z = [mixture.signed_error(v, r) for v, r in zip(p, obs, strict=True)]
@@ -82,7 +81,7 @@ def report():
         )
 
     result = paired_report(
-        "hydrogen-contact-return-50ev",
+        case,
         mixture.SOURCE,
         "Every 50 eV filled circle within two plotted error bars on the side of the residual.",
         "Published 50 eV convergent close-coupling calculation, Khakoo et al., Fig. 2(a)",
@@ -95,19 +94,12 @@ def report():
             )
             for r in obs
         ],
-        score([forecast(r["angle_deg"]) for r in obs]),
+        score(predictions),
         score([r["standard"] for r in obs]),
         family="Electron–hydrogen collisions",
     )
-    result["excitation_calibration"] = measurements.training_record()
     result["published_reduced_chi_squared"] = {"CCC": 0.51, "DWBA": 7.0}
-    path = transfer.TARGET
-    run = readout.archive(TARGET)
-    modes = exchange.directions(TARGET, "outside")
-    cal = exchange.training(path, "outside")[0]
     for p, r in zip(result["comparison"]["points"], obs, strict=True):
-        angle = r["angle_deg"]
-        curve = transfer.curve(run, 50, angle, "excitation", modes)
         p.update(
             observed_lower=r["lower"],
             observed_upper=r["upper"],
@@ -124,6 +116,18 @@ def report():
             <= r["standard_interval"][0]
             and r["standard_interval"][1] <= r["tight_high"],
         )
+    return result
+
+
+def report():
+    obs = list(observations())
+    result = panel("hydrogen-contact-return-50ev", obs, [forecast(r["angle_deg"]) for r in obs])
+    result["excitation_calibration"] = measurements.training_record()
+    run = readout.archive(TARGET)
+    modes = exchange.directions(TARGET, "outside")
+    cal = exchange.training(transfer.TARGET, "outside")[0]
+    for p, r in zip(result["comparison"]["points"], obs, strict=True):
+        curve = transfer.curve(run, 50, r["angle_deg"], "excitation", modes)
         for key, lo, hi in (
             ("bars", "lower", "upper"),
             ("pixels", "pixel_lower", "pixel_upper"),

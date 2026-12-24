@@ -1,0 +1,41 @@
+{
+  "title": "Hajduch · Interlaced phase offsets",
+  "stages": [
+    {
+      "name": "transfer",
+      "recipe": "contact-return-phase",
+      "grid": {
+        "drive": [
+          "2.5",
+          "10"
+        ],
+        "level": [
+          "middle"
+        ],
+        "pause": [
+          "0",
+          "0.1",
+          "0.25",
+          "0.5",
+          "0.75",
+          "1",
+          "1.5",
+          "2"
+        ],
+        "arm": [
+          "noise1",
+          "noise3",
+          "noise5",
+          "noise7"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "contact-return-phase-score",
+      "after": [
+        "transfer"
+      ]
+    }
+  ]
+}

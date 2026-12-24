@@ -1,0 +1,7 @@
+{
+  "title":"Compare matched numerical experiments and retain signed controls",
+  "description":"Combine the four hydrogen grids, the frozen energy transfer, or the Stanford, Florence and caesium laboratory controls. Verify identities, resolutions and checksums for every input.",
+  "memory_class":"light",
+  "parameters":{"study":{"type":"choice","choices":["collision","laboratory","spin-energy"],"default":"laboratory"}},
+  "steps":[{"name":"Read completed evidence and compare the frozen predictions","module":"rip_queue.overnight","args":["{study}"]}]
+}

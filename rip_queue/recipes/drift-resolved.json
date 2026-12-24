@@ -1,0 +1,92 @@
+{
+  "title": "Local contacts · resolve drift after each cycle",
+  "description": "Repeat the two sensitive paths with 1,536 momenta. Change the step and site spacing separately and keep the three contact rules.",
+  "memory_class": "light",
+  "parameters": {
+    "path": {
+      "type": "choice",
+      "choices": [
+        "pass30",
+        "turn30"
+      ],
+      "default": "pass30"
+    },
+    "setting": {
+      "type": "choice",
+      "choices": [
+        "mass",
+        "rapid",
+        "dense",
+        "linear",
+        "rational"
+      ],
+      "default": "mass"
+    },
+    "part": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Local contacts · resolve drift after each cycle",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.resolved",
+      "args": [
+        "resolved",
+        "{path}",
+        "{setting}",
+        "{part}"
+      ]
+    }
+  ]
+}

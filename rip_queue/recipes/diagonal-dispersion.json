@@ -1,0 +1,78 @@
+{
+  "title": "Local stencil order and overall energy reference",
+  "description": "Use the same diagonal drive, transverse confinement, preparation and signed current for each comparison.",
+  "memory_class": "light",
+  "parameters": {
+    "drive": {
+      "type": "choice",
+      "choices": [
+        "5",
+        "2.5",
+        "15"
+      ],
+      "default": "5"
+    },
+    "level": {
+      "type": "choice",
+      "choices": [
+        "twelve",
+        "four",
+        "eight",
+        "time12",
+        "zero12",
+        "wide12"
+      ],
+      "default": "twelve"
+    },
+    "geometry": {
+      "type": "choice",
+      "choices": [
+        "full"
+      ],
+      "default": "full"
+    },
+    "block": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Local stencil order and overall energy reference",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.transverse.study",
+      "args": [
+        "run",
+        "{drive}",
+        "{level}",
+        "{geometry}",
+        "{block}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "J0651 · can spin work hide the timing difference? · light curves",
+  "description": "Fit only optical nuisance parameters at the returned stellar geometries",
+  "memory_class": "light",
+  "parameters": {
+    "setting": {
+      "type": "choice",
+      "choices": [
+        "nominal",
+        "sequence",
+        "inclusive",
+        "ensemble",
+        "fine"
+      ],
+      "default": "nominal"
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        5,
+        7
+      ],
+      "default": 5
+    }
+  },
+  "steps": [
+    {
+      "name": "Fit only optical nuisance parameters at the returned stellar geometries",
+      "module": "synthesis.relativity.individual.spin.light",
+      "args": [
+        "{setting}",
+        "{radius}"
+      ]
+    }
+  ]
+}

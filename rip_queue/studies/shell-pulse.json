@@ -1,0 +1,48 @@
+{
+  "title": "Hajduch · Can a pulse travel locally and return the clock to its starting state?",
+  "stages": [
+    {
+      "name": "pulses",
+      "recipe": "shell-signal",
+      "grid": {
+        "gas": [
+          "rep4",
+          "rep1",
+          "helium",
+          "rep2",
+          "rep8",
+          "rep16"
+        ],
+        "law": [
+          "boost",
+          "bare",
+          "extra"
+        ],
+        "direction": [
+          "out",
+          "in"
+        ],
+        "shape": [
+          "single",
+          "opposed"
+        ],
+        "level": [
+          "200",
+          "400",
+          "800"
+        ],
+        "courant": [
+          "0.65",
+          "0.325"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "shell-pulse-score",
+      "after": [
+        "pulses"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title": "GR and SR review of reference coverage and nominal binary rates",
+  "stages": [
+    {"name": "inputs", "recipe": "world-status-run",
+     "grid": {"part": ["ideal", "stage-survival", "rates", "pulses", "tests"]}},
+    {"name": "review", "recipe": "world-status-score", "grid": {}, "after": ["inputs"]}
+  ]
+}

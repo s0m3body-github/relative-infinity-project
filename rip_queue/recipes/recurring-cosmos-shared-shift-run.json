@@ -1,0 +1,36 @@
+{
+  "title": "Calibrated response from the spatial moments of two clocks sharing a field",
+  "description": "Calibrated response from the spatial moments of two clocks sharing a field",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "AB_1",
+        "AB_2",
+        "AB_4",
+        "AB_8",
+        "AB_16",
+        "AB_32",
+        "AB_64",
+        "AC_1",
+        "AC_2",
+        "AC_4",
+        "AC_8",
+        "AC_16",
+        "AC_32",
+        "AC_64"
+      ],
+      "default": "AB_1"
+    }
+  },
+  "steps": [
+    {
+      "name": "Calibrated response from the spatial moments of two clocks sharing a field",
+      "module": "cosmology.emergent.shared_shift",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "preparation": "ideal",
+  "cases": [
+    {
+      "case": "sgr-a-shadow-size",
+      "criterion": "Compare separately with both published 68% credible intervals for the common image.",
+      "source": "https://doi.org/10.3847/2041-8213/ac6674",
+      "status": "PASS",
+      "metrics": {
+        "fractional_shadow_diameter_excess": 1.262177448353619e-29
+      },
+      "standard": {
+        "theory": "Nonspinning Schwarzschild critical curve",
+        "family": "Spherical gravitational optics",
+        "status": "PASS",
+        "metrics": {
+          "fractional_shadow_diameter_excess": 0
+        }
+      },
+      "comparison": {
+        "unit": "fractional excess over Schwarzschild",
+        "observed_rms": 0.06324555320336758,
+        "hajduch_error_pct": 100.0,
+        "standard_error_pct": 100.0,
+        "model_distance_pct": 1.9956777740484888e-26,
+        "hajduch_rmse": 0.06324555320336758,
+        "standard_rmse": 0.06324555320336758,
+        "rmse_hajduch_minus_standard": 0.0,
+        "max_abs_model_difference": 1.262177448353619e-29,
+        "points": [
+          {
+            "setting": "VLTI",
+            "observed": -0.08,
+            "observed_se": null,
+            "hajduch": 1.262177448353619e-29,
+            "standard": 0,
+            "hajduch_minus_observed": 0.08,
+            "standard_minus_observed": 0.08,
+            "hajduch_minus_standard": 1.262177448353619e-29,
+            "credible68_low": -0.17,
+            "credible68_high": 0.01
+          },
+          {
+            "setting": "Keck",
+            "observed": -0.04,
+            "observed_se": null,
+            "hajduch": 1.262177448353619e-29,
+            "standard": 0,
+            "hajduch_minus_observed": 0.04,
+            "standard_minus_observed": 0.04,
+            "hajduch_minus_standard": 1.262177448353619e-29,
+            "credible68_low": -0.14,
+            "credible68_high": 0.05
+          }
+        ]
+      }
+    }
+  ]
+}

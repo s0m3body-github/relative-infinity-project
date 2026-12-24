@@ -1,0 +1,39 @@
+{
+  "title": "Transfer the frozen 7:1 hydrogen encounter to independent beams",
+  "description": "Replay 50 and 54.4 eV absolute counts and ratios and forecast the 30 and 40 eV angular distributions.",
+  "memory_class": "heavy",
+  "parameters": {
+    "atom": {
+      "type": "choice",
+      "choices": [
+        "34",
+        "36"
+      ],
+      "default": "34"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "30",
+        "40",
+        "50",
+        "54.4"
+      ],
+      "default": "30"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compute the frozen two-branch detector",
+      "module": "rip_queue.encounter_eighth",
+      "args": [
+        "{atom}",
+        "{energy}"
+      ]
+    }
+  ],
+  "datasets": [
+    "hydrogen-validation",
+    "williams-inputs"
+  ]
+}

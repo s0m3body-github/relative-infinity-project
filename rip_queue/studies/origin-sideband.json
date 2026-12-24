@@ -1,0 +1,43 @@
+{
+  "title": "Hajduch · Restore the rejected photons and predict all four receiver windows",
+  "stages": [
+    {
+      "name": "sideband",
+      "recipe": "origin-sideband",
+      "grid": {
+        "shape": [
+          "diffusion",
+          "linear",
+          "archive"
+        ],
+        "acceptance": [
+          "count",
+          "fixed"
+        ],
+        "anchor": [
+          "fidelity",
+          "axes",
+          "transverse"
+        ],
+        "method": [
+          "histogram",
+          "equal",
+          "during",
+          "after"
+        ],
+        "memory": [
+          "redistribute",
+          "idle",
+          "published"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "origin-sideband-score",
+      "after": [
+        "sideband"
+      ]
+    }
+  ]
+}

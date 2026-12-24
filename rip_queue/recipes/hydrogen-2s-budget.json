@@ -1,0 +1,12 @@
+{
+  "title": "Can the 2s exit supply enough 100-degree excitation?",
+  "description": "Allow independent 2s timing and arbitrary 2p response. Bound the 100-degree 2s count after preserving the 20- and 70-degree 2s measurements.",
+  "memory_class": "light",
+  "parameters": {
+    "model": {"type": "choice", "choices": ["34", "36", "radial", "angular"], "default": "34"}
+  },
+  "steps": [
+    {"name": "Compare the measured minimum 2s yield with the phase envelope",
+     "module": "rip_queue.phase_distribution", "args": ["{model}", "orbital"]}
+  ]
+}

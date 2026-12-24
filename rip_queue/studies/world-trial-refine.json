@@ -1,0 +1,57 @@
+{
+  "title": "Resolve distant fringes for the measured Stanford camera fractions",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "world-trial-refine-run",
+      "grid": {
+        "part": [
+          "tests",
+          "2_0.5_base",
+          "2_0.5_next",
+          "2_0.5_fine",
+          "2_2.0_base",
+          "2_2.0_next",
+          "2_2.0_fine",
+          "2_8.0_base",
+          "2_8.0_next",
+          "2_8.0_fine",
+          "30_0.5_base",
+          "30_0.5_next",
+          "30_0.5_fine",
+          "30_2.0_base",
+          "30_2.0_next",
+          "30_2.0_fine",
+          "30_8.0_base",
+          "30_8.0_next",
+          "30_8.0_fine",
+          "60_0.5_base",
+          "60_0.5_next",
+          "60_0.5_fine",
+          "60_2.0_base",
+          "60_2.0_next",
+          "60_2.0_fine",
+          "60_8.0_base",
+          "60_8.0_next",
+          "60_8.0_fine",
+          "90_0.5_base",
+          "90_0.5_next",
+          "90_0.5_fine",
+          "90_2.0_base",
+          "90_2.0_next",
+          "90_2.0_fine",
+          "90_8.0_base",
+          "90_8.0_next",
+          "90_8.0_fine"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "world-trial-refine-score",
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

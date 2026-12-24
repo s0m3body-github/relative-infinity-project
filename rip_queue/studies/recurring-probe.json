@@ -1,0 +1,42 @@
+{
+  "title": "Hajduch · the signal phase left by a passing pattern",
+  "stages": [
+    {
+      "name": "cases",
+      "recipe": "recurring-probe-run",
+      "grid": {
+        "law": [
+          "0",
+          "third",
+          "1"
+        ],
+        "angle": [
+          "0.60",
+          "0.85"
+        ],
+        "speed": [
+          "-0.4",
+          "0",
+          "0.4"
+        ],
+        "amount": [
+          "0",
+          "0.04",
+          "0.4"
+        ],
+        "resolution": [
+          "20",
+          "40",
+          "80"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "recurring-probe-score",
+      "after": [
+        "cases"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Refine both equilibrium derivatives and the zero-load control near the sign change",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "recurring-cosmos-binding-precision-run",
+      "grid": {
+        "part": [
+          "384_0.002",
+          "384_0.004",
+          "384_0.001",
+          "384_0",
+          "256_0.002",
+          "256_0.004",
+          "256_0.001",
+          "256_0",
+          "128_0.002",
+          "128_0.004",
+          "128_0.001",
+          "128_0"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "recurring-cosmos-binding-precision-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

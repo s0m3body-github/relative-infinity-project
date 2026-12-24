@@ -1,0 +1,45 @@
+{
+  "title": "Propagate intermediate early Moon calibrations",
+  "description": "Use half and one-and-a-half covariance radii displaced by half a sector, then propagate both numerical meshes.",
+  "memory_class": "light",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "figure",
+        "combined",
+        "combined_reversed"
+      ],
+      "default": "figure"
+    },
+    "resolution": {
+      "type": "choice",
+      "choices": [
+        "nominal",
+        "fine"
+      ],
+      "default": "nominal"
+    },
+    "setting": {
+      "type": "integer",
+      "min": 17,
+      "max": 32,
+      "default": 17
+    }
+  },
+  "steps": [
+    {
+      "name": "Propagate intermediate early Moon calibrations",
+      "module": "rip_queue.lunar_alternatives",
+      "args": [
+        "{model}",
+        "{resolution}",
+        "{setting}",
+        "intermediate"
+      ]
+    }
+  ],
+  "datasets": [
+    "lunar-kernels"
+  ]
+}

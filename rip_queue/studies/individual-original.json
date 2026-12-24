@@ -1,0 +1,28 @@
+{
+  "title": "GR/SR · Recover the original individual criteria",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "individual-original-run",
+      "grid": {
+        "part": [
+          "ideal",
+          "stage-survival",
+          "priority",
+          "shadow",
+          "eclipse",
+          "orbit",
+          "aperture",
+          "optical"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "individual-original-score",
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

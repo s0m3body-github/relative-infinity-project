@@ -1,0 +1,46 @@
+{
+  "title": "Look for the sender choice in a spin reading, local cost and their product",
+  "description": "Look for the sender choice in a spin reading, local cost and their product",
+  "memory_class": "light",
+  "parameters": {
+    "alpha": {
+      "type": "choice",
+      "choices": [
+        "-1",
+        "-0.25",
+        "-0.01",
+        "0",
+        "0.01",
+        "0.05",
+        "0.25",
+        "1"
+      ],
+      "default": "-1"
+    },
+    "seed": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Look for the sender choice in a spin reading, local cost and their product",
+      "module": "foundations.local_dynamics.entanglement.transfer.batch",
+      "args": [
+        "route",
+        "{alpha}",
+        "{seed}"
+      ]
+    }
+  ]
+}

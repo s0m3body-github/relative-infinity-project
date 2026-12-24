@@ -1,0 +1,44 @@
+{
+  "title": "Hajduch · Transfer the same dwell to slower drives",
+  "stages": [
+    {
+      "name": "transfer",
+      "recipe": "contact-map-transfer",
+      "grid": {
+        "ms": [
+          "10",
+          "15"
+        ],
+        "level": [
+          "coarse",
+          "short",
+          "middle",
+          "time",
+          "fine",
+          "tight",
+          "wide"
+        ],
+        "arm": [
+          "pre",
+          "post",
+          "bare",
+          "preShift",
+          "postShift",
+          "preMirror",
+          "postMirror",
+          "preBack",
+          "postBack",
+          "preLong",
+          "postLong"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "contact-map-transfer-score",
+      "after": [
+        "transfer"
+      ]
+    }
+  ]
+}

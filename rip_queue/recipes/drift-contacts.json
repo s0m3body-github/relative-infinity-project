@@ -1,0 +1,64 @@
+{
+  "title": "Local exchange · motion from alternating connections",
+  "description": "Compare three bounded pair rotations, two atomic displacements, their direction controls and cycle times. Include mirror order, phase erasure, closed and weakened links, and resolution checks.",
+  "memory_class": "light",
+  "parameters": {
+    "path": {
+      "type": "choice",
+      "choices": [
+        "forward",
+        "sliding",
+        "backward",
+        "pass20",
+        "turn20",
+        "pass30",
+        "turn30",
+        "fixed",
+        "fast2",
+        "fast5",
+        "fast12",
+        "fast30"
+      ],
+      "default": "forward"
+    },
+    "rule": {
+      "type": "choice",
+      "choices": [
+        "mass",
+        "linear",
+        "rational"
+      ],
+      "default": "mass"
+    },
+    "grid": {
+      "type": "choice",
+      "choices": [
+        "core",
+        "rapid",
+        "slow",
+        "coarse",
+        "fine",
+        "dense",
+        "wide",
+        "mirror",
+        "cut",
+        "erase",
+        "prepared",
+        "weak"
+      ],
+      "default": "core"
+    }
+  },
+  "steps": [
+    {
+      "name": "Local exchange · motion from alternating connections",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.exchange",
+      "args": [
+        "trial",
+        "{path}",
+        "{rule}",
+        "{grid}"
+      ]
+    }
+  ]
+}

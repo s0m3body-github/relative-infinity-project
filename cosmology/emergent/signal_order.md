@@ -1,0 +1,7 @@
+# Can we resolve the order of the completion events?
+
+[Forecast](order_forecast.md) · [Earlier moving ray histories](local_echo_results.json)
+
+Keep the earlier gap, charges and full field histories through time 576. Reconstruct the individual marks and cumulative phase every half unit. Recheck all 23 previous direct and long readings on each grid. Use those same 23 emission dates for the beta comparison. For sequences take sends 0 through 256 every 16 in both experiments and use the exact return of the first signal as the second start. No waiting for a send grid, clock rounding or additional reflection delay is allowed. Rays are passive. Compare one directed lap and the historic outward and returning laps separately. Both start toward the neighbour.
+
+Use null coordinates along each interpolated trajectory. Record both finish times, their signed difference and the material elapsed difference. Recalibrate the completed events by a nonlinear increasing function. Repeat using every other worldline sample. Compare both independent mesh extrapolations and half-unit sampling. A resolved sign requires the magnitude of the extrapolated difference to exceed the sum of the extrapolation change, finest-grid change and the sampling change with a numerical floor. This is a sensitivity test. Static and constant-velocity rigid controls commute analytically. A rigid gap following the accelerated emitter tests a distinct source of noncommutation. Also fix the emitter and replay the measured gap alone.

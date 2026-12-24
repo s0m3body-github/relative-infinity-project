@@ -1,0 +1,38 @@
+{
+  "title": "Hajduch · Diagnose the microwave transfer with independently specified analyzer variants",
+  "stages": [
+    {
+      "name": "records",
+      "recipe": "bond-readout",
+      "grid": {
+        "observer": [
+          "none",
+          "phase",
+          "bias",
+          "both"
+        ],
+        "count": [
+          "3",
+          "5"
+        ],
+        "grid": [
+          "0",
+          "16",
+          "64",
+          "256"
+        ],
+        "weight": [
+          "flat",
+          "precision"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "bond-readout-score",
+      "after": [
+        "records"
+      ]
+    }
+  ]
+}

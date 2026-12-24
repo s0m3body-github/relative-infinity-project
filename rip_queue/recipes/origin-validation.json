@@ -1,0 +1,70 @@
+{
+  "title": "Freeze directional errors on just one long-window panel and predict the rest on four grids",
+  "parameters": {
+    "material": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "0.25",
+        "0.5",
+        "0.75",
+        "1"
+      ],
+      "default": "0"
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "diffusion",
+        "linear",
+        "archive"
+      ],
+      "default": "diffusion"
+    },
+    "anchor": {
+      "type": "choice",
+      "choices": [
+        "fidelity",
+        "axes",
+        "transverse"
+      ],
+      "default": "fidelity"
+    },
+    "memory": {
+      "type": "choice",
+      "choices": [
+        "redistribute",
+        "idle",
+        "published",
+        "kick",
+        "turn-both"
+      ],
+      "default": "redistribute"
+    },
+    "bar": {
+      "type": "choice",
+      "choices": [
+        "nominal",
+        "extremes"
+      ],
+      "default": "nominal"
+    }
+  },
+  "steps": [
+    {
+      "name": "Calibrated transfer",
+      "module": "foundations.local_dynamics.entanglement.transfer.cost.local.tasks",
+      "args": [
+        "validation",
+        "run",
+        "{material}",
+        "{shape}",
+        "{anchor}",
+        "{memory}",
+        "{bar}"
+      ]
+    }
+  ],
+  "description": "Freeze directional errors on just one long-window panel and predict the rest on four grids",
+  "memory_class": "light"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "J1757 leave one radio visit out",
+  "stages": [
+    {
+      "name": "models",
+      "recipe": "action-influence",
+      "grid": {
+        "law": [
+          "stress",
+          "bare",
+          "unloaded"
+        ],
+        "shape": [
+          "uniform",
+          "smooth",
+          "peaked",
+          "sine"
+        ],
+        "radius": [
+          100,
+          105,
+          110,
+          115,
+          120,
+          125,
+          130,
+          135,
+          140
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "action-influence-score",
+      "after": [
+        "models"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Check all spherical spreads with a mounted pendulum and finer volume grids",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "world-mounted-run",
+      "grid": {
+        "part": [
+          "tests",
+          "0_main_12",
+          "0_main_16",
+          "0_negativeX_12",
+          "0_negativeY_12",
+          "0_both_12",
+          "0_taper_12",
+          "0_gap_12",
+          "0_text_12",
+          "0_uniform_12",
+          "0_fixed_12",
+          "0_level_12",
+          "0_level_16",
+          "0_incl_12",
+          "0_incl_16",
+          "0_glass_12",
+          "0_coated_12",
+          "0_aligned_12",
+          "1_main_12",
+          "1_main_16",
+          "1_negativeX_12",
+          "1_negativeY_12",
+          "1_both_12",
+          "1_taper_12",
+          "1_gap_12",
+          "1_text_12",
+          "1_uniform_12",
+          "1_fixed_12",
+          "1_level_12",
+          "1_level_16",
+          "1_incl_12",
+          "1_incl_16",
+          "1_glass_12",
+          "1_coated_12",
+          "1_aligned_12"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "world-mounted-score",
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

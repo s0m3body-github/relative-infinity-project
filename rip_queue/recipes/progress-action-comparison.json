@@ -1,0 +1,25 @@
+{
+  "title": "S2 and Mercury · compare the same law across instruments",
+  "description": "Compare each action with its fixed-orbit clock substitution. Keep every supported calibration and the separate measurement errors.",
+  "memory_class": "light",
+  "parameters": {
+    "panel": {
+      "type": "choice",
+      "choices": [
+        "primary",
+        "correlated",
+        "joint"
+      ],
+      "default": "primary"
+    }
+  },
+  "steps": [
+    {
+      "name": "S2 and Mercury · compare the same law across instruments",
+      "module": "gravity.material_universality.exchange_clock.capacity.progression.matter.compare",
+      "args": [
+        "{panel}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "title": "J1537 uncertainty coverage on the real schedule",
+  "description": "Test whether two bootstrap procedures and three error conventions recover known parallax, preserving sky coordinates, timing and weights.",
+  "memory_class": "light",
+  "parameters": {
+    "noise": {
+      "type": "choice",
+      "choices": [
+        "quoted",
+        "nearby",
+        "stationary",
+        "same",
+        "opposite",
+        "half",
+        "random",
+        "annual",
+        "heavy"
+      ],
+      "default": "quoted"
+    },
+    "shard": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "J1537 uncertainty coverage on the real schedule",
+      "module": "synthesis.relativity.observations.schedule",
+      "args": [
+        "{noise}",
+        "{shard}"
+      ]
+    }
+  ]
+}

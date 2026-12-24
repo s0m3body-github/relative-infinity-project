@@ -63,11 +63,9 @@ class AbsorbingDrive(unittest.TestCase):
             self.assertLess(abs(Q(direct) - (low + high) / 2), Q(1, 10**13))
 
     def test_separate_material_measurement_keeps_both_signed_residuals(self):
-        from foundations.local_dynamics.contact_clock.recoil.driven.absorbing_drive.optics import (
-            report,
-        )
+        from simulator.evidence import evaluate
 
-        r = report()
+        (r,) = evaluate(case="graphene-drive-conductance")
         (p,) = r["comparison"]["points"]
         self.assertEqual(p["observed"], 61.0)
         self.assertEqual(p["observed_se"], 6.0)

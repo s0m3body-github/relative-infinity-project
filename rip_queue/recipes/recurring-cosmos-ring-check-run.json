@@ -1,0 +1,40 @@
+{
+  "title": "Locate loss of phase or energy and replay a one-ULP initial perturbation",
+  "description": "Locate loss of phase or energy and replay a one-ULP initial perturbation",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "96_light_8",
+        "96_light_16",
+        "96_light_32",
+        "96_light_48",
+        "144_light_8",
+        "144_light_16",
+        "144_light_32",
+        "144_light_48",
+        "192_light_8",
+        "192_light_16",
+        "192_light_32",
+        "192_light_48",
+        "96_base_16",
+        "96_base_32",
+        "96_plus_16",
+        "96_plus_32",
+        "96_minus_16",
+        "96_minus_32"
+      ],
+      "default": "96_light_8"
+    }
+  },
+  "steps": [
+    {
+      "name": "Locate loss of phase or energy and replay a one-ULP initial perturbation",
+      "module": "cosmology.emergent.ring_check",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

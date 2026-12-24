@@ -1,0 +1,44 @@
+{
+  "title": "Hajduch · detect a moving clock from two emitted signals",
+  "stages": [
+    {
+      "name": "cases",
+      "recipe": "recurring-emission-run",
+      "grid": {
+        "law": [
+          "0",
+          "third",
+          "1"
+        ],
+        "angle": [
+          "0.60",
+          "0.85"
+        ],
+        "launch": [
+          "-0.4",
+          "0",
+          "0.4",
+          "push/0.4"
+        ],
+        "coupling": [
+          "0",
+          "0.001",
+          "0.004",
+          "0.016"
+        ],
+        "resolution": [
+          "16",
+          "32",
+          "64"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "recurring-emission-score",
+      "after": [
+        "cases"
+      ]
+    }
+  ]
+}

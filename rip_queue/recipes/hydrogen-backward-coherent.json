@@ -1,0 +1,11 @@
+{
+  "title": "Repeat the two short-range ground transfers with fully coherent higher waves",
+  "description": "Reconstruct a second preparation of the two J=0–1 candidates. Keep the 100 eV optical calibration and change the J=5–16 phase event probability to zero. This supplies the other endpoint for a probability shared across energies.",
+  "memory_class": "light",
+  "datasets": ["hydrogen-validation", "williams-inputs"],
+  "parameters": {
+    "target": {"type": "choice", "choices": ["34", "36", "radial", "angular"], "default": "34"},
+    "energy": {"type": "choice", "choices": ["16.5", "50", "54", "54.4", "100"], "default": "54.4"}
+  },
+  "steps": [{"name": "Reconstruct the original coherent detector after a short-range reciprocal transfer", "module": "rip_queue.backward_exchange", "args": ["{target}", "{energy}", "coherent"]}]
+}

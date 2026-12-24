@@ -1,0 +1,49 @@
+{
+  "title": "Hajduch · Does the idle fit survive a direct comparison of the measured lengths?",
+  "stages": [
+    {
+      "name": "amplitude",
+      "recipe": "origin-amplitude",
+      "grid": {
+        "mode": [
+          "mixed",
+          "relax"
+        ],
+        "resolution": [
+          "fine",
+          "coarse"
+        ],
+        "timing": [
+          "single",
+          "double"
+        ],
+        "sensor": [
+          "component",
+          "length",
+          "raw"
+        ],
+        "split": [
+          "short",
+          "opposite",
+          "interleaved"
+        ],
+        "errors": [
+          "common",
+          "independent"
+        ],
+        "spread": [
+          "gaussian",
+          "broad",
+          "narrow"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "origin-amplitude-score",
+      "after": [
+        "amplitude"
+      ]
+    }
+  ]
+}

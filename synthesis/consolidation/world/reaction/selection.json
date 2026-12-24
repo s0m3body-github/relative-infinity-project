@@ -1,0 +1,2827 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/readings.py": "1d56c29451c8258452ca186e9bcc9913a048c006f6a884a7ce9f8850470498a5",
+    "synthesis/consolidation/world/test_readings.py": "6f7879ae5f72b22888d54f5729e6b6c810f6b5e2f61a7753cd72d7b76d0a5f6b",
+    "synthesis/consolidation/world/protocol.md": "2b173264799f25ee6b419fc63d027c0c7adb2a76743ebc79b4e663a4384f35a5",
+    "synthesis/consolidation/world/circular.py": "d943ceaf7d56a87d3bc2a13719610f3113ad93f79866492357ebba1f8db18a6c",
+    "synthesis/consolidation/world/crossing.py": "119680ad1bc50eaa2915ed064b30a8fedc9bdc9cd052486a70a661d3d1bdeaf9",
+    "synthesis/consolidation/world/circular.json": "9ddef9fd8329c91356c79a18a75bff6218c745ed13431052319760f58d445f15",
+    "synthesis/consolidation/world/crossing.json": "b6612f80942ee0cc232aa28091413a990090cb2f8ee8d0f8b9aadf359011ff0f",
+    "synthesis/consolidation/world/regression.json": "fee811c29a3d11921710327f862fcdb76d547358e4b66a7d7962333def6a4b1b",
+    "simulator/world.py": "a3487d13a6b5c80f9591101b10c993639073bc80e2662ab246980aad59c97875",
+    "simulator/evidence.py": "fb6381829a545e9bec8d2fd35c53a9bbfa075ec6c3af4c9d84decd3023a67b90",
+    "simulator/parity.py": "91c863500bb00ab798af03f3d368d76413476968a9781248a605cc77e9240615",
+    "synthesis/relativity/parity/clocks.py": "c95334c9d176d743dba641e2e77f0cce938dd415779bc88cdb59b31c4fa7a335",
+    "synthesis/relativity/individual/tide/coverage.json": "24fb94a4d2bd8251f2f6a17abc22f7367dc2a3b4f433f5ed49c012944db5983b",
+    "synthesis/consolidation/ledger.json": "de302e82d3ec0c87848cde03911881dd292f12a9d9320e8635c1333809225f36",
+    "more.py": "7eb8f3ce60a4cc3b7233ab20ae0ff8489b30f7194e7a3b018d5dbe359a1718df",
+    "test_more.py": "01aac333ef59b5af9eeee66b86400c4999bea096348fa94ecb42725bb6f0de74",
+    "edition.py": "68ac8a5b52d9559bbdb1be2619f3ab59c8cd223175fb2bb6a407292a04507c2e",
+    "supplement": "7a5af91d1db9d7c9795710af706b9dce13050933d2b46a8911402d919ac69d71",
+    "eccentric.py": "4300708d06b89fc97cd24b1a4cf655359df8c0ebb9d747355ec1e8d79f432927",
+    "test_eccentric.py": "0ea1a6207e3c883d9d36f68390a885a28464753614a7bffdfa69be9ee4ff632c",
+    "eccentric.md": "49d4e138fd9905dec5b2bdad21ad5ae1eda084ecaf693674ef81e272fed9c176",
+    "source.py": "023329f56be77d846940647001b652ed842108ccf90d576c87cb8f9c4aaa6b26",
+    "study.json": "1e69d08b46ad3ada9d5bdb6953a77053cdcde16ba93f8e7d7cf2e863dc7d00fe",
+    "records.py": "c41081930caafb39c276257c3b39e195c21837f1fd15fd5627015da0ba352dd1",
+    "archive.json": "a904d655992858f89deeb378921d1721bd98cd54fe04d8e48316df005dc2d29f",
+    "protocol.md": "1168887e57a708d7041d9fff5020c0589ff2b1bac1bc94bec286db10c9206418",
+    "study.py": "784005caf285cd7ae0daf1412c0df5c6776426d3640374f3d6c6b404a9b3c6fd",
+    "law.py": "4d758e0aca7ea392c872a1571da0db496dde38b6eeeb442d7722af7cd9b96bc7",
+    "test_reaction.py": "8da036e8e9295ca252c608e3f629bc2c93ba16ad20aeb3f6003d88151900c23d",
+    "../world_inputs.json": "da60bf07ed5c3186235b2b13db15cbfae3a16bb5e2b98a23787d7dcc698e273b",
+    "../crossing.json": "b6612f80942ee0cc232aa28091413a990090cb2f8ee8d0f8b9aadf359011ff0f",
+    "../support.json": "c21d0f7c6d790ced7b3987bc8ae4aa34ee34170c6a72e2b40ec4af88eb03b6cc",
+    "../edition.json": "667de68170e20f41a8248c1db6c53e8680a0f6882d8b227ae51e68dd1d5862fa",
+    "replay.py": "10c593b3e3dd58426909471f23ea220e01f80ce4c1f039c309202f8a09651f8f",
+    "field.py": "961b40d422a34c3ed5df0e8b455e8e847e85c8939e6a446347021470a1bd20e5",
+    "test_field.py": "94a83cfa0dc6275016a1ca169e02e3d03bdf6f1edec4d3055d070794ef7d2327",
+    "forward.json": "2fec40bd719b3e7182138097aef4e8710babd6b1f58646f6b8090660b311fd31",
+    "periodic.json": "fab9f2849f209057842b3197afe58e1c9d83e9937ecc995cfa33dcb96436811e",
+    "audit": "0f7d2fdf072daaddb101e52a8a8513725bf86d5960efb10287b724f31d4af2f1",
+    "j2222": "da60f5b7288fbeb37a95517189351351d07ed52aa659ca5f7574a2c0187d0c03"
+  },
+  "inputs": {
+    "030c400e33af4e779bd3da33071ba74f": "4a97432c46a9258e636316d1e38e52855828f58ddaf106afcc717afad437a70d",
+    "07696582245f47bab1a5354b4bfa9486": "6966e7c89a760bcca0df376cf9dfdd410331821379a7928f1cf9fd77a14c6f81",
+    "07e7344f031a4ccfb8321e3e45c7d451": "363d5e354f5aef754f323a0bd950dfd412f5f33257a1214bb6b30fb3f1a77bd3",
+    "1c6c8c58f5fd4ec099b37761eccc8b54": "a6b92234f804f1f60b04ec5a3421c05c3c1ab845f92afd86b76af63a2763455e",
+    "1cee4e3203df43ed85a47ec6fd98d4a0": "10fb652036636a83e16705c2e314149a7bb7293619648149c11255ccd9f7ce9d",
+    "1f3e3987217049959ac6bb03819258e4": "bae7e217ce2eeb03e552509ccc0f27016443ae77b25b458a810e6dde54c071ce",
+    "2bc4a20711c24949b5e4da28b68af478": "0286db44ff874f58e66c419a3b386325497f90c48188965d29d93c55e131f6da",
+    "3823fc36b82c45598c492e48cad2dd4b": "51eb2d0923866ad54b78cfd7f63fc7a4e84b8eaf0124b7c78c7030611548d77a",
+    "38cc58bebce94cd99c34f96fb290de8a": "6780e897c48ac736822642f9eed7b781386bca1817bc9403d1c465d7723002f0",
+    "3b54433f9d534ee1b85e1fc9d9ed622e": "c8845c3b04d6c5736799572b04020422216ece15d784909560adf98e0b21b292",
+    "3bd6866485cf4cd9948b593b1220fcba": "81c3166be2ea9765136abb70928859ca3be336118b1e858b753b4abffd537327",
+    "40caf9af92f24d548514db32f3d0e9a2": "9a47ed38e6f167d4cd13e70e222eeee59ba454564125cdb0d592af3fbea12279",
+    "42f0002a57f8493c88b201175cc39b69": "7504b3a709067be76d2de8796c66e2667ee14d9d6323b360fe5e9e388de5a597",
+    "455e9a4b9fb74c088f3a05a2c700427d": "d0487eca3591dd39acabc76fdedf436873ae88924bfc4bd39f7b07234748ee5a",
+    "45ff0c9413944d86aa67ee9f497ae71e": "de839d350ebcc1139785bccf0ebadd035d193d47fed09f3b725e268a448cc6d5",
+    "48de2b0f4c0b403f8eff0f449e1329a1": "24738a2c06b2fddbc6002e03d6b1fe0a4d6f1c030de910a54101bd3c81a25ea1",
+    "50f18193be384e30aec5b259960eb55b": "fe3f9357ebf3b36646bac8d2a030299ea03cf73c39c2874d5621ccbbb5a1f38f",
+    "510e4ede7281485a88351e22922c85e5": "cd95ce58b5dc1e8ffebf0e7acebea18122318eccc57a2adaf459267f3fdf83f9",
+    "51d0d5727db94505bb7186a7c8f37bf2": "ec0437174e5f48b797e1e84fb4a4762076bf44e41b87188f2068a98691b0bbf6",
+    "5448f218bbd841d69f03ea9ae30d6ccd": "17709f002cfa0ed935105c6af1a5975ec38f546fc6b19eae60b4cc57ce3c87d7",
+    "599e43257567491bb251166bd4bbec36": "00ba2d123684ef6cb046934cf589eb9df7ad741f399158bc9655077ab1c72398",
+    "5b9d4dea837c4915b90f13c0f83c2415": "40f20d18d20786df8cd26c9fed76940905c35909091f5d7994407fe57f5595fd",
+    "5cb560ae6958406c8a4b452b78189bc4": "1ef26c15364aedda2f579dcff8a409e7ac23e5da0b7b859719f5d9414e005c72",
+    "67dad8c7ac394fe39e7e7a3018cd8709": "80e92d26851fd9458f743a3909f4cdb3f1aa1a0d276b26e17cb7eef82a8119e0",
+    "6c33a4f2f9064d348c4e708e5b929138": "9bd24a4de7250218eead890d30504d867d3a7ed64f1588d832d1f1f5198ffb3f",
+    "6d45c1c919a6438c9e3f6c30a8e09f87": "a9c184a2e8dc52c0aa9d69443020b02491c264281d6fdb1bd5966aa0948b8da7",
+    "70cbda5b1c024753be4aab590f0b4e4b": "78889fababfbd9af9ba9034f535858e0fe59073c59bc5525dc1a521b108c0da9",
+    "8488db1e6c74411f9774c721bd89ca55": "3d3e41ed85af952561769020aeadea6d182b839ad421237174fdc11e257019b0",
+    "88ceea3f79f34716ad69ca6df60a2530": "45ada0d7efd515da643f163921d8b07c9f99e2059bd4b00ef8bb5963c6ac2a0e",
+    "88e1692893e34249bd40159799f536f2": "bf05cd8a9d2ca8e79af5d7fa95dc1cb4a53b04f49df469500f986080da302e70",
+    "9a9750666ce74fa4b78675d1287304da": "bfc04ecf91f2158522c2f5480c4e0871dec8697506e0ce1b917d41992d821dd2",
+    "9d562c6a051e4bcb818f511f5b58e6ce": "73195a6f5252b162895bcc7725eab91a4e6c25a92a313195a21b48ad9863125b",
+    "9f0722c0504f4bfeb6d07f8d9e1fe4e7": "da0c3876183519e6eecf9adbc5546c645ebe41edf5de0c62ff350c53d40e6193",
+    "a73afb8bbd8449438fc8ceaff9381db2": "66f8a6ff6f163b0eaf0b841b32acf883f6b797b094a297ddfe403224876e1ec8",
+    "b09fa9a77067458c9dc539d70554a6f4": "78459b7ef1bb882752805452b39564724d2acef118149ee7565fe83a6038204c",
+    "b16ed7fab6e947cea7377026f56327e9": "5772bd5c4509fa7f3f2e3e087df15b852e8dcf7c3b43fc782fcfb89325d82d90",
+    "b2e9fdb3709645fa8e7acd123454c8c9": "751560c85b009dad947178d53a3156c5a934569ba49452bfaa2ad3bc4ca80858",
+    "ba876c8f2d1b4b87ab9df7a688aab18c": "f9893995a8596f940d7e5267c547773c2d7fac0ea40a0d744c9241dd5dfb02f8",
+    "bbd7378b170348a98332ead8adc87544": "350feb6c2e081fb2fc0b6ea771b611ce0cae253ba0d6a29aa90a85d92787766b",
+    "bf6d58123d764732824c00de591bb244": "85d9e8c42ec2db14f1a0387e82557b1695306f992f02804a95842e52554f0261",
+    "cd3769c32b8d4d8989d13819a5b6416d": "f0b0f3b25620c96f93e6220d87b2bcfa3f9e4eb2ef16ba9605b377d7d7e08292",
+    "cd8d34ed8d5846db8c4417dea3abea90": "8e9e45c693e631cb127ee5cae73e903f229aca18d7fb6ca3a4a85ec70d7fb287",
+    "d42c2c4804ad4044b3606b735219aa6b": "40d399759320b683e6161f1aff5601438ca29df852ec91301c589e0c9a2eb2f7",
+    "d696523623b6448f9d75074cdc683d91": "70fbb5f9892134bdca12bd705bb3cb92228e935c55ad68385a091037623f949a",
+    "d9e887793f61425b832da77475a03d3e": "694330b1f0bc72bc4f4f8fbc848c23468b2895b1d4cb77e78af2bfbcc6f1735b",
+    "dae7cec15fc043aba0756db6d77ade4c": "5ecb67e6e394810f90a22cb7ceca892d240810b76f3d1cf6b825c8c4c2fdb6e1",
+    "df2f474fd9ac4bd8858d67d2b9922bf0": "b2e11d3964b3429c7d97e522c40aeaf1cb5566641ddc1bc9a1fdffd2cc33c4e0",
+    "e6f4c75a7edd4abcb9431d1c42f2cee5": "8b691c4479f2dbfd0ee69149a35d50f021d64af543f4017ccf7b51ef97eea31b",
+    "e95b8f16c4924ef59e8259622cc77d01": "fe308c6b62dce13d6ff2f13eb4c688d645e85201ca707624a329b48b877264fe",
+    "f08ac240740e491d9440ddbd6a44b4fb": "25878c63b39d681dfdec01e4dc8c28b5d593d0a6a28df59466d6ef145a2a81e4",
+    "f4d800be05834f4cbe0bac52bc14cfcf": "998190b13521a3221f1e58026cfb7c4a3b50191be4159b87ad8c175cc83db00b"
+  },
+  "flags": [],
+  "field": {
+    "ok": true,
+    "tests": 3,
+    "exact": {
+      "metric": "(Fraction(4, 1), Fraction(-2, 1))",
+      "clock": "1",
+      "ruler": "1",
+      "longitudinal": "0",
+      "reaction": "2/5",
+      "axes": "2/5",
+      "average": "2/5",
+      "axis_defect": "1/6",
+      "corner_defect": "-1/9",
+      "identity": "True",
+      "missing": "1/12000"
+    }
+  },
+  "tests": 19,
+  "results": {
+    "direct": {
+      "rounding": {
+        "ideal": -8.2850125608808,
+        "stage_survival": -8.285012560880801,
+        "identical": false,
+        "unit": "fs/s"
+      },
+      "results": {
+        "ideal": {
+          "review": {
+            "shared": [
+              [
+                "b1913-calibrated-delay",
+                "case",
+                ""
+              ],
+              [
+                "b1913-crossing-delay",
+                "case",
+                ""
+              ],
+              [
+                "boulder-strontium-clock-gradient",
+                "case",
+                ""
+              ],
+              [
+                "boulder-strontium-clock-gradient",
+                "component",
+                "14 in-cloud gradient runs"
+              ],
+              [
+                "boulder-strontium-clock-gradient",
+                "component",
+                "two regions, 92-hour comparison"
+              ],
+              [
+                "capture-mass-energy",
+                "case",
+                ""
+              ],
+              [
+                "earth-moon-differential-fall",
+                "case",
+                ""
+              ],
+              [
+                "galileo-hydrogen-redshift",
+                "case",
+                ""
+              ],
+              [
+                "gpb-frame-dragging",
+                "case",
+                ""
+              ],
+              [
+                "gpb-geodetic-drift",
+                "case",
+                ""
+              ],
+              [
+                "gravity-probe-a-clock",
+                "case",
+                ""
+              ],
+              [
+                "gw170817-hanford-quadratures",
+                "case",
+                ""
+              ],
+              [
+                "hydrogen-3s-low-pressure-repeat",
+                "case",
+                ""
+              ],
+              [
+                "hydrogen-6p-seasonal-lines",
+                "component",
+                "G1C minus G1A"
+              ],
+              [
+                "hydrogen-6p-seasonal-lines",
+                "component",
+                "G7B minus G7A"
+              ],
+              [
+                "hydrogen-8d-seasonal-line",
+                "case",
+                ""
+              ],
+              [
+                "hydrogen-8s-8d-repetition",
+                "component",
+                "Colorado minus Paris, 2S–8S"
+              ],
+              [
+                "hydrogen-circular-ramsey-dates",
+                "case",
+                ""
+              ],
+              [
+                "hydrogen-maser-caesium-season",
+                "case",
+                ""
+              ],
+              [
+                "hydrogen-optical-season",
+                "case",
+                ""
+              ],
+              [
+                "j0337-ratio-exchange",
+                "case",
+                ""
+              ],
+              [
+                "j0337-reciprocal-fall",
+                "case",
+                ""
+              ],
+              [
+                "j0348-geometric-parallax",
+                "case",
+                ""
+              ],
+              [
+                "j0348-shapiro-inclination",
+                "case",
+                ""
+              ],
+              [
+                "j0348-spectrum-decay",
+                "case",
+                ""
+              ],
+              [
+                "j0348-spectrum-scalar-decay",
+                "case",
+                ""
+              ],
+              [
+                "j0651-directional-eclipse",
+                "case",
+                ""
+              ],
+              [
+                "j0651-load-radiation",
+                "case",
+                ""
+              ],
+              [
+                "j0651-material-delay",
+                "case",
+                ""
+              ],
+              [
+                "j0651-overlap-arrivals",
+                "case",
+                ""
+              ],
+              [
+                "j0651-overlap-radiation",
+                "case",
+                ""
+              ],
+              [
+                "j0651-quarter-stellar-clock",
+                "calibration",
+                "Brown two-error optical masses, frozen quarter and one stellar return"
+              ],
+              [
+                "j0651-quarter-stellar-clock",
+                "case",
+                ""
+              ],
+              [
+                "j0651-scalar-eclipse",
+                "case",
+                ""
+              ],
+              [
+                "j0651-structured-radiation",
+                "case",
+                ""
+              ],
+              [
+                "j0651-ztf-frozen-delay",
+                "case",
+                ""
+              ],
+              [
+                "j0737-two-orbits",
+                "case",
+                ""
+              ],
+              [
+                "j1012-load-vlbi",
+                "case",
+                ""
+              ],
+              [
+                "j1539-junction-surface-gravity",
+                "case",
+                ""
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "case",
+                ""
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 0 minus 6, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 1 minus 7, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 2 minus 8, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 3 minus 9, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 4 minus 10, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 5 minus 11, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 0 minus 6, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 1 minus 7, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 2 minus 8, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 3 minus 9, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 4 minus 10, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 5 minus 11, divided by two"
+              ],
+              [
+                "j1539-material-surface-gravity",
+                "case",
+                ""
+              ],
+              [
+                "j1738-directional-radiation",
+                "case",
+                ""
+              ],
+              [
+                "j1738-scalar-radiation",
+                "case",
+                ""
+              ],
+              [
+                "j1757-calibrated-delay",
+                "case",
+                ""
+              ],
+              [
+                "j1757-crossing-delay",
+                "case",
+                ""
+              ],
+              [
+                "j2222-structured-radiation",
+                "case",
+                ""
+              ],
+              [
+                "lares-combined-nodes",
+                "case",
+                ""
+              ],
+              [
+                "lunar-axis-apache",
+                "case",
+                ""
+              ],
+              [
+                "lunar-axis-grasse",
+                "case",
+                ""
+              ],
+              [
+                "lunar-combined-rotation",
+                "case",
+                ""
+              ],
+              [
+                "lunar-log-exchange",
+                "case",
+                ""
+              ],
+              [
+                "lunar-rigid-rotation",
+                "case",
+                ""
+              ],
+              [
+                "lunar-scalar-inertia",
+                "case",
+                ""
+              ],
+              [
+                "m87-ratio-exchange-shadow",
+                "case",
+                ""
+              ],
+              [
+                "madison-strontium-clock-gradient",
+                "case",
+                ""
+              ],
+              [
+                "madison-strontium-clock-gradient",
+                "component",
+                "14 blinded runs, after unblinding"
+              ],
+              [
+                "madison-strontium-clock-gradient",
+                "component",
+                "four height differences, same data"
+              ],
+              [
+                "mercury-linear-clock",
+                "case",
+                ""
+              ],
+              [
+                "mercury-perihelion",
+                "case",
+                ""
+              ],
+              [
+                "mercury-range",
+                "case",
+                ""
+              ],
+              [
+                "pound-snider-stationary-shift",
+                "case",
+                ""
+              ],
+              [
+                "raised-clock",
+                "case",
+                ""
+              ],
+              [
+                "s2-moving-clock",
+                "case",
+                ""
+              ],
+              [
+                "sgr-a-shadow-size",
+                "case",
+                ""
+              ],
+              [
+                "sgra-universal-clock-shadow",
+                "case",
+                ""
+              ],
+              [
+                "solar-eclipse-deflection",
+                "case",
+                ""
+              ],
+              [
+                "solar-eclipse-star-shifts",
+                "case",
+                ""
+              ],
+              [
+                "solar-hydrogen-continuum-window",
+                "case",
+                ""
+              ],
+              [
+                "solar-mass-loss-messenger",
+                "case",
+                ""
+              ],
+              [
+                "vlba-solar-shell-work",
+                "case",
+                ""
+              ]
+            ],
+            "remaining": [],
+            "counts": {
+              "case": 62,
+              "component": 19,
+              "calibration": 1
+            },
+            "direct": 49
+          },
+          "statuses": {
+            "PASS/PASS": 49,
+            "GAP/GAP": 3
+          },
+          "deviations": {
+            "j2222-structured-radiation": 7.951861391575221E-12,
+            "b1913-crossing-delay": 0.273070145973179,
+            "j1757-crossing-delay": 0.7579823840496829,
+            "j0737-two-orbits": 5.25032017861804E-7
+          },
+          "replacements": {
+            "b1913-crossing-delay": {
+              "digest": "3fda1b582edef2fd40cebdcb68ec27bc9ab0ea602730378fb9489de1a1dd61b3",
+              "criterion": "Intersect the two-error corrected timing interval using the covariance-based mass allowance.",
+              "source": "https://doi.org/10.3847/0004-637X/829/1/55",
+              "previous": "PASS",
+              "standard": "PASS",
+              "unit": "fs/s orbital period derivative",
+              "passed": true,
+              "aliases": {
+                "b1913-calibrated-delay": {
+                  "points": [
+                    {
+                      "setting": "Weisberg & Huang, intrinsic derivative, Eq. 23",
+                      "observed": -2398.0,
+                      "observed_se": 4.0,
+                      "hajduch": -1194.701319219332,
+                      "standard": -2402.627582831375,
+                      "hajduch_minus_observed": 1203.298680780668,
+                      "standard_minus_observed": -4.6275828313750935,
+                      "hajduch_minus_standard": 1207.9262636120432
+                    }
+                  ],
+                  "status": "GAP",
+                  "digest": "3fda1b582edef2fd40cebdcb68ec27bc9ab0ea602730378fb9489de1a1dd61b3",
+                  "criterion": "Intersect the two-error corrected timing interval using the covariance-based mass allowance."
+                }
+              },
+              "components": [],
+              "conditional": false,
+              "points": [
+                {
+                  "setting": "Weisberg & Huang, intrinsic derivative, Eq. 23",
+                  "observed": -2398.0,
+                  "observed_se": 4.0,
+                  "hajduch": -2402.2039929092866,
+                  "standard": -2402.627582831375,
+                  "hajduch_minus_observed": -4.203992909286626,
+                  "standard_minus_observed": -4.6275828313750935,
+                  "hajduch_minus_standard": 0.4235899220884676,
+                  "reduced": -2402.6275828312614,
+                  "reduced_minus_observed": -4.627582831261407
+                }
+              ],
+              "details": {
+                "power": 0.9999999999999994,
+                "limits": [
+                  1.0,
+                  1.0
+                ],
+                "prediction": -2402.6275828313737,
+                "residual": -4.627582831373729,
+                "outcome": "pass",
+                "outer": [
+                  -2402.73,
+                  -2402.53
+                ],
+                "vlbi": {
+                  "observed_fs": -2415.0,
+                  "two_error_band": [
+                    -2421.0,
+                    -2397.0
+                  ],
+                  "trial_minus_observed": 12.796007090713374,
+                  "reference_minus_observed": 12.372417168624906,
+                  "distance_kpc": [
+                    4.1,
+                    -0.7,
+                    2.0
+                  ],
+                  "original_ratio": 0.9983,
+                  "original_ratio_sd": 0.0016,
+                  "vlbi_ratio": [
+                    1.005,
+                    -0.003,
+                    0.001
+                  ]
+                },
+                "residual_vlbi": 12.37241716862627,
+                "force": -2402.6275828312614
+              }
+            },
+            "j0737-two-orbits": {
+              "digest": "944ac21dd96f71c531ee1a383a55935628f4b0094f31a277561c07fc44fd25b4",
+              "criterion": "The two-marginal-error projected-orbit and scintillation box must intersect the corrected timing band at two errors.",
+              "source": "https://arxiv.org/abs/2112.06795",
+              "previous": "PASS",
+              "standard": "PASS",
+              "unit": "10^-12 s/s orbital period derivative",
+              "passed": true,
+              "aliases": {},
+              "components": [],
+              "conditional": false,
+              "points": [
+                {
+                  "setting": "Kramer et al. 2021 Eq. 44",
+                  "observed": -1.247782,
+                  "observed_se": 0.000079,
+                  "hajduch": -1.2504999064812572,
+                  "standard": -1.2504999064812625,
+                  "hajduch_minus_observed": -0.0027179064812572484,
+                  "standard_minus_observed": -0.0027179064812625775,
+                  "hajduch_minus_standard": 5.329070518200751E-15,
+                  "reduced": -1.250499906481259,
+                  "reduced_minus_observed": -0.002717906481259025
+                }
+              ],
+              "details": {
+                "band": [
+                  -1.24794,
+                  -1.2476239999999998
+                ],
+                "endpoints": [
+                  -1.2411212306559312,
+                  -1.26186200219823
+                ]
+              }
+            },
+            "j1757-crossing-delay": {
+              "digest": "7b4f3c4bb2627a7f05834537210e816a86de01b4712f6740da8d2bdef4af5ef7",
+              "criterion": "Intersect the two-error apparent timing band over 0–20 kpc, two proper-motion errors, conservative mass uncertainties and the stated Galactic potentials.",
+              "source": "https://doi.org/10.1093/mnras/stag1861",
+              "previous": "PASS",
+              "standard": "PASS",
+              "unit": "fs/s orbital period derivative",
+              "passed": true,
+              "aliases": {
+                "j1757-calibrated-delay": {
+                  "points": [
+                    {
+                      "setting": "Singha et al., apparent orbital derivative, Table 2",
+                      "observed": -5282.0,
+                      "observed_se": 2.0,
+                      "hajduch": -2670.9808137644436,
+                      "standard": -5294.669813865432,
+                      "hajduch_minus_observed": 2611.0191862355564,
+                      "standard_minus_observed": -12.669813865431934,
+                      "hajduch_minus_standard": 2623.6890001009883
+                    }
+                  ],
+                  "status": "GAP",
+                  "digest": "7b4f3c4bb2627a7f05834537210e816a86de01b4712f6740da8d2bdef4af5ef7",
+                  "criterion": "Intersect the two-error apparent timing band over 0–20 kpc, two proper-motion errors, conservative mass uncertainties and the stated Galactic potentials."
+                }
+              },
+              "components": [],
+              "conditional": false,
+              "points": [
+                {
+                  "setting": "Singha et al., apparent orbital derivative, Table 2",
+                  "observed": -5282.0,
+                  "observed_se": 2.0,
+                  "hajduch": -5293.4656642251275,
+                  "standard": -5294.669813865432,
+                  "hajduch_minus_observed": -11.465664225127512,
+                  "standard_minus_observed": -12.669813865431934,
+                  "hajduch_minus_standard": 1.204149640304422,
+                  "reduced": -5294.669813865423,
+                  "reduced_minus_observed": -12.669813865422839
+                }
+              ],
+              "details": {
+                "power": 0.9999999999999983,
+                "limits": [
+                  1.0,
+                  1.0
+                ],
+                "prediction": -5294.669813865423,
+                "residual": -12.669813865422839,
+                "outcome": "pass",
+                "outer": [
+                  -5301.114579243313,
+                  -5253.956430248503
+                ],
+                "external": {
+                  "range": [
+                    -26.187231831687168,
+                    19.77908756487141
+                  ],
+                  "markers": {
+                    "NE2001": {
+                      "kpc": 7.379989490991434,
+                      "external_fs": 11.885716799177123
+                    },
+                    "NE2025": {
+                      "kpc": 10.930015752760184,
+                      "external_fs": -20.327980982557555
+                    },
+                    "YMW16": {
+                      "kpc": 19.55997894900803,
+                      "external_fs": 2.106019720854441
+                    }
+                  }
+                },
+                "distance_control": {
+                  "NE2001": 19.54388391631133,
+                  "NE2025": -12.66981386542315,
+                  "YMW16": 9.764186837988435
+                },
+                "force": -5294.669813865423
+              }
+            },
+            "j2222-structured-radiation": {
+              "digest": "bce06201969f961d4f7bc645981e17bca1be192a0228fc2addb23e0891ed41b6",
+              "criterion": "Use Guo et al. Shapiro-only masses and motion-corrected orbital decay within two published errors, with eccentric harmonics and negligible spin work.",
+              "source": "https://arxiv.org/abs/2107.09474",
+              "previous": "PASS",
+              "standard": "PASS",
+              "unit": "fs/s orbital period derivative",
+              "passed": true,
+              "aliases": {},
+              "components": [],
+              "conditional": false,
+              "points": [
+                {
+                  "setting": "Intrinsic change of the 2.446-day orbit",
+                  "observed": -14.299999999999972,
+                  "observed_se": 7.6,
+                  "hajduch": -7.975991483024461,
+                  "standard": -7.975991483467105,
+                  "hajduch_minus_observed": 6.324008516975511,
+                  "standard_minus_observed": 6.324008516532867,
+                  "hajduch_minus_standard": 4.426441435612105E-10,
+                  "reduced": -7.975991483467137,
+                  "reduced_minus_observed": 6.324008516532835
+                }
+              ],
+              "details": {
+                "band": [
+                  -29.49999999999997,
+                  0.900000000000027
+                ],
+                "endpoints": [
+                  -8.2850125608808,
+                  -7.670211421846287
+                ]
+              }
+            }
+          }
+        },
+        "stage-survival": {
+          "review": {
+            "shared": [
+              [
+                "b1913-calibrated-delay",
+                "case",
+                ""
+              ],
+              [
+                "b1913-crossing-delay",
+                "case",
+                ""
+              ],
+              [
+                "boulder-strontium-clock-gradient",
+                "case",
+                ""
+              ],
+              [
+                "boulder-strontium-clock-gradient",
+                "component",
+                "14 in-cloud gradient runs"
+              ],
+              [
+                "boulder-strontium-clock-gradient",
+                "component",
+                "two regions, 92-hour comparison"
+              ],
+              [
+                "capture-mass-energy",
+                "case",
+                ""
+              ],
+              [
+                "earth-moon-differential-fall",
+                "case",
+                ""
+              ],
+              [
+                "galileo-hydrogen-redshift",
+                "case",
+                ""
+              ],
+              [
+                "gpb-frame-dragging",
+                "case",
+                ""
+              ],
+              [
+                "gpb-geodetic-drift",
+                "case",
+                ""
+              ],
+              [
+                "gravity-probe-a-clock",
+                "case",
+                ""
+              ],
+              [
+                "gw170817-hanford-quadratures",
+                "case",
+                ""
+              ],
+              [
+                "hydrogen-3s-low-pressure-repeat",
+                "case",
+                ""
+              ],
+              [
+                "hydrogen-6p-seasonal-lines",
+                "component",
+                "G1C minus G1A"
+              ],
+              [
+                "hydrogen-6p-seasonal-lines",
+                "component",
+                "G7B minus G7A"
+              ],
+              [
+                "hydrogen-8d-seasonal-line",
+                "case",
+                ""
+              ],
+              [
+                "hydrogen-8s-8d-repetition",
+                "component",
+                "Colorado minus Paris, 2S–8S"
+              ],
+              [
+                "hydrogen-circular-ramsey-dates",
+                "case",
+                ""
+              ],
+              [
+                "hydrogen-maser-caesium-season",
+                "case",
+                ""
+              ],
+              [
+                "hydrogen-optical-season",
+                "case",
+                ""
+              ],
+              [
+                "j0337-ratio-exchange",
+                "case",
+                ""
+              ],
+              [
+                "j0337-reciprocal-fall",
+                "case",
+                ""
+              ],
+              [
+                "j0348-geometric-parallax",
+                "case",
+                ""
+              ],
+              [
+                "j0348-shapiro-inclination",
+                "case",
+                ""
+              ],
+              [
+                "j0348-spectrum-decay",
+                "case",
+                ""
+              ],
+              [
+                "j0348-spectrum-scalar-decay",
+                "case",
+                ""
+              ],
+              [
+                "j0651-directional-eclipse",
+                "case",
+                ""
+              ],
+              [
+                "j0651-load-radiation",
+                "case",
+                ""
+              ],
+              [
+                "j0651-material-delay",
+                "case",
+                ""
+              ],
+              [
+                "j0651-overlap-arrivals",
+                "case",
+                ""
+              ],
+              [
+                "j0651-overlap-radiation",
+                "case",
+                ""
+              ],
+              [
+                "j0651-quarter-stellar-clock",
+                "calibration",
+                "Brown two-error optical masses, frozen quarter and one stellar return"
+              ],
+              [
+                "j0651-quarter-stellar-clock",
+                "case",
+                ""
+              ],
+              [
+                "j0651-scalar-eclipse",
+                "case",
+                ""
+              ],
+              [
+                "j0651-structured-radiation",
+                "case",
+                ""
+              ],
+              [
+                "j0651-ztf-frozen-delay",
+                "case",
+                ""
+              ],
+              [
+                "j0737-two-orbits",
+                "case",
+                ""
+              ],
+              [
+                "j1012-load-vlbi",
+                "case",
+                ""
+              ],
+              [
+                "j1539-junction-surface-gravity",
+                "case",
+                ""
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "case",
+                ""
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 0 minus 6, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 1 minus 7, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 2 minus 8, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 3 minus 9, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 4 minus 10, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 5 minus 11, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 0 minus 6, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 1 minus 7, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 2 minus 8, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 3 minus 9, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 4 minus 10, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 5 minus 11, divided by two"
+              ],
+              [
+                "j1539-material-surface-gravity",
+                "case",
+                ""
+              ],
+              [
+                "j1738-directional-radiation",
+                "case",
+                ""
+              ],
+              [
+                "j1738-scalar-radiation",
+                "case",
+                ""
+              ],
+              [
+                "j1757-calibrated-delay",
+                "case",
+                ""
+              ],
+              [
+                "j1757-crossing-delay",
+                "case",
+                ""
+              ],
+              [
+                "j2222-structured-radiation",
+                "case",
+                ""
+              ],
+              [
+                "lares-combined-nodes",
+                "case",
+                ""
+              ],
+              [
+                "lunar-axis-apache",
+                "case",
+                ""
+              ],
+              [
+                "lunar-axis-grasse",
+                "case",
+                ""
+              ],
+              [
+                "lunar-combined-rotation",
+                "case",
+                ""
+              ],
+              [
+                "lunar-log-exchange",
+                "case",
+                ""
+              ],
+              [
+                "lunar-rigid-rotation",
+                "case",
+                ""
+              ],
+              [
+                "lunar-scalar-inertia",
+                "case",
+                ""
+              ],
+              [
+                "m87-ratio-exchange-shadow",
+                "case",
+                ""
+              ],
+              [
+                "madison-strontium-clock-gradient",
+                "case",
+                ""
+              ],
+              [
+                "madison-strontium-clock-gradient",
+                "component",
+                "14 blinded runs, after unblinding"
+              ],
+              [
+                "madison-strontium-clock-gradient",
+                "component",
+                "four height differences, same data"
+              ],
+              [
+                "mercury-linear-clock",
+                "case",
+                ""
+              ],
+              [
+                "mercury-perihelion",
+                "case",
+                ""
+              ],
+              [
+                "mercury-range",
+                "case",
+                ""
+              ],
+              [
+                "pound-snider-stationary-shift",
+                "case",
+                ""
+              ],
+              [
+                "raised-clock",
+                "case",
+                ""
+              ],
+              [
+                "s2-moving-clock",
+                "case",
+                ""
+              ],
+              [
+                "sgr-a-shadow-size",
+                "case",
+                ""
+              ],
+              [
+                "sgra-universal-clock-shadow",
+                "case",
+                ""
+              ],
+              [
+                "solar-eclipse-deflection",
+                "case",
+                ""
+              ],
+              [
+                "solar-eclipse-star-shifts",
+                "case",
+                ""
+              ],
+              [
+                "solar-hydrogen-continuum-window",
+                "case",
+                ""
+              ],
+              [
+                "solar-mass-loss-messenger",
+                "case",
+                ""
+              ],
+              [
+                "vlba-solar-shell-work",
+                "case",
+                ""
+              ]
+            ],
+            "remaining": [],
+            "counts": {
+              "case": 62,
+              "component": 19,
+              "calibration": 1
+            },
+            "direct": 49
+          },
+          "statuses": {
+            "PASS/PASS": 49,
+            "GAP/GAP": 3
+          },
+          "deviations": {
+            "j2222-structured-radiation": 7.951861391575221E-12,
+            "b1913-crossing-delay": 0.273070145973179,
+            "j1757-crossing-delay": 0.7579823840496829,
+            "j0737-two-orbits": 5.25032017861804E-7
+          },
+          "replacements": {
+            "b1913-crossing-delay": {
+              "digest": "3fda1b582edef2fd40cebdcb68ec27bc9ab0ea602730378fb9489de1a1dd61b3",
+              "criterion": "Intersect the two-error corrected timing interval using the covariance-based mass allowance.",
+              "source": "https://doi.org/10.3847/0004-637X/829/1/55",
+              "previous": "PASS",
+              "standard": "PASS",
+              "unit": "fs/s orbital period derivative",
+              "passed": true,
+              "aliases": {
+                "b1913-calibrated-delay": {
+                  "points": [
+                    {
+                      "setting": "Weisberg & Huang, intrinsic derivative, Eq. 23",
+                      "observed": -2398.0,
+                      "observed_se": 4.0,
+                      "hajduch": -1194.701319219332,
+                      "standard": -2402.627582831375,
+                      "hajduch_minus_observed": 1203.298680780668,
+                      "standard_minus_observed": -4.6275828313750935,
+                      "hajduch_minus_standard": 1207.9262636120432
+                    }
+                  ],
+                  "status": "GAP",
+                  "digest": "3fda1b582edef2fd40cebdcb68ec27bc9ab0ea602730378fb9489de1a1dd61b3",
+                  "criterion": "Intersect the two-error corrected timing interval using the covariance-based mass allowance."
+                }
+              },
+              "components": [],
+              "conditional": false,
+              "points": [
+                {
+                  "setting": "Weisberg & Huang, intrinsic derivative, Eq. 23",
+                  "observed": -2398.0,
+                  "observed_se": 4.0,
+                  "hajduch": -2402.2039929092866,
+                  "standard": -2402.627582831375,
+                  "hajduch_minus_observed": -4.203992909286626,
+                  "standard_minus_observed": -4.6275828313750935,
+                  "hajduch_minus_standard": 0.4235899220884676,
+                  "reduced": -2402.6275828312614,
+                  "reduced_minus_observed": -4.627582831261407
+                }
+              ],
+              "details": {
+                "power": 0.9999999999999994,
+                "limits": [
+                  1.0,
+                  1.0
+                ],
+                "prediction": -2402.6275828313737,
+                "residual": -4.627582831373729,
+                "outcome": "pass",
+                "outer": [
+                  -2402.73,
+                  -2402.53
+                ],
+                "vlbi": {
+                  "observed_fs": -2415.0,
+                  "two_error_band": [
+                    -2421.0,
+                    -2397.0
+                  ],
+                  "trial_minus_observed": 12.796007090713374,
+                  "reference_minus_observed": 12.372417168624906,
+                  "distance_kpc": [
+                    4.1,
+                    -0.7,
+                    2.0
+                  ],
+                  "original_ratio": 0.9983,
+                  "original_ratio_sd": 0.0016,
+                  "vlbi_ratio": [
+                    1.005,
+                    -0.003,
+                    0.001
+                  ]
+                },
+                "residual_vlbi": 12.37241716862627,
+                "force": -2402.6275828312614
+              }
+            },
+            "j0737-two-orbits": {
+              "digest": "944ac21dd96f71c531ee1a383a55935628f4b0094f31a277561c07fc44fd25b4",
+              "criterion": "The two-marginal-error projected-orbit and scintillation box must intersect the corrected timing band at two errors.",
+              "source": "https://arxiv.org/abs/2112.06795",
+              "previous": "PASS",
+              "standard": "PASS",
+              "unit": "10^-12 s/s orbital period derivative",
+              "passed": true,
+              "aliases": {},
+              "components": [],
+              "conditional": false,
+              "points": [
+                {
+                  "setting": "Kramer et al. 2021 Eq. 44",
+                  "observed": -1.247782,
+                  "observed_se": 0.000079,
+                  "hajduch": -1.2504999064812572,
+                  "standard": -1.2504999064812625,
+                  "hajduch_minus_observed": -0.0027179064812572484,
+                  "standard_minus_observed": -0.0027179064812625775,
+                  "hajduch_minus_standard": 5.329070518200751E-15,
+                  "reduced": -1.250499906481259,
+                  "reduced_minus_observed": -0.002717906481259025
+                }
+              ],
+              "details": {
+                "band": [
+                  -1.24794,
+                  -1.2476239999999998
+                ],
+                "endpoints": [
+                  -1.2411212306559312,
+                  -1.26186200219823
+                ]
+              }
+            },
+            "j1757-crossing-delay": {
+              "digest": "7b4f3c4bb2627a7f05834537210e816a86de01b4712f6740da8d2bdef4af5ef7",
+              "criterion": "Intersect the two-error apparent timing band over 0–20 kpc, two proper-motion errors, conservative mass uncertainties and the stated Galactic potentials.",
+              "source": "https://doi.org/10.1093/mnras/stag1861",
+              "previous": "PASS",
+              "standard": "PASS",
+              "unit": "fs/s orbital period derivative",
+              "passed": true,
+              "aliases": {
+                "j1757-calibrated-delay": {
+                  "points": [
+                    {
+                      "setting": "Singha et al., apparent orbital derivative, Table 2",
+                      "observed": -5282.0,
+                      "observed_se": 2.0,
+                      "hajduch": -2670.9808137644436,
+                      "standard": -5294.669813865432,
+                      "hajduch_minus_observed": 2611.0191862355564,
+                      "standard_minus_observed": -12.669813865431934,
+                      "hajduch_minus_standard": 2623.6890001009883
+                    }
+                  ],
+                  "status": "GAP",
+                  "digest": "7b4f3c4bb2627a7f05834537210e816a86de01b4712f6740da8d2bdef4af5ef7",
+                  "criterion": "Intersect the two-error apparent timing band over 0–20 kpc, two proper-motion errors, conservative mass uncertainties and the stated Galactic potentials."
+                }
+              },
+              "components": [],
+              "conditional": false,
+              "points": [
+                {
+                  "setting": "Singha et al., apparent orbital derivative, Table 2",
+                  "observed": -5282.0,
+                  "observed_se": 2.0,
+                  "hajduch": -5293.4656642251275,
+                  "standard": -5294.669813865432,
+                  "hajduch_minus_observed": -11.465664225127512,
+                  "standard_minus_observed": -12.669813865431934,
+                  "hajduch_minus_standard": 1.204149640304422,
+                  "reduced": -5294.669813865423,
+                  "reduced_minus_observed": -12.669813865422839
+                }
+              ],
+              "details": {
+                "power": 0.9999999999999983,
+                "limits": [
+                  1.0,
+                  1.0
+                ],
+                "prediction": -5294.669813865423,
+                "residual": -12.669813865422839,
+                "outcome": "pass",
+                "outer": [
+                  -5301.114579243313,
+                  -5253.956430248503
+                ],
+                "external": {
+                  "range": [
+                    -26.187231831687168,
+                    19.77908756487141
+                  ],
+                  "markers": {
+                    "NE2001": {
+                      "kpc": 7.379989490991434,
+                      "external_fs": 11.885716799177123
+                    },
+                    "NE2025": {
+                      "kpc": 10.930015752760184,
+                      "external_fs": -20.327980982557555
+                    },
+                    "YMW16": {
+                      "kpc": 19.55997894900803,
+                      "external_fs": 2.106019720854441
+                    }
+                  }
+                },
+                "distance_control": {
+                  "NE2001": 19.54388391631133,
+                  "NE2025": -12.66981386542315,
+                  "YMW16": 9.764186837988435
+                },
+                "force": -5294.669813865423
+              }
+            },
+            "j2222-structured-radiation": {
+              "digest": "bce06201969f961d4f7bc645981e17bca1be192a0228fc2addb23e0891ed41b6",
+              "criterion": "Use Guo et al. Shapiro-only masses and motion-corrected orbital decay within two published errors, with eccentric harmonics and negligible spin work.",
+              "source": "https://arxiv.org/abs/2107.09474",
+              "previous": "PASS",
+              "standard": "PASS",
+              "unit": "fs/s orbital period derivative",
+              "passed": true,
+              "aliases": {},
+              "components": [],
+              "conditional": false,
+              "points": [
+                {
+                  "setting": "Intrinsic change of the 2.446-day orbit",
+                  "observed": -14.299999999999972,
+                  "observed_se": 7.6,
+                  "hajduch": -7.975991483024461,
+                  "standard": -7.975991483467105,
+                  "hajduch_minus_observed": 6.324008516975511,
+                  "standard_minus_observed": 6.324008516532867,
+                  "hajduch_minus_standard": 4.426441435612105E-10,
+                  "reduced": -7.975991483467137,
+                  "reduced_minus_observed": 6.324008516532835
+                }
+              ],
+              "details": {
+                "band": [
+                  -29.49999999999997,
+                  0.900000000000027
+                ],
+                "endpoints": [
+                  -8.285012560880801,
+                  -7.670211421846287
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "stored": {
+      "rounding": {
+        "ideal": -8.285012560872428,
+        "stage_survival": -8.285012560872428,
+        "identical": true,
+        "unit": "fs/s"
+      },
+      "results": {
+        "ideal": {
+          "review": {
+            "shared": [
+              [
+                "b1913-calibrated-delay",
+                "case",
+                ""
+              ],
+              [
+                "b1913-crossing-delay",
+                "case",
+                ""
+              ],
+              [
+                "boulder-strontium-clock-gradient",
+                "case",
+                ""
+              ],
+              [
+                "boulder-strontium-clock-gradient",
+                "component",
+                "14 in-cloud gradient runs"
+              ],
+              [
+                "boulder-strontium-clock-gradient",
+                "component",
+                "two regions, 92-hour comparison"
+              ],
+              [
+                "capture-mass-energy",
+                "case",
+                ""
+              ],
+              [
+                "earth-moon-differential-fall",
+                "case",
+                ""
+              ],
+              [
+                "galileo-hydrogen-redshift",
+                "case",
+                ""
+              ],
+              [
+                "gpb-frame-dragging",
+                "case",
+                ""
+              ],
+              [
+                "gpb-geodetic-drift",
+                "case",
+                ""
+              ],
+              [
+                "gravity-probe-a-clock",
+                "case",
+                ""
+              ],
+              [
+                "gw170817-hanford-quadratures",
+                "case",
+                ""
+              ],
+              [
+                "hydrogen-3s-low-pressure-repeat",
+                "case",
+                ""
+              ],
+              [
+                "hydrogen-6p-seasonal-lines",
+                "component",
+                "G1C minus G1A"
+              ],
+              [
+                "hydrogen-6p-seasonal-lines",
+                "component",
+                "G7B minus G7A"
+              ],
+              [
+                "hydrogen-8d-seasonal-line",
+                "case",
+                ""
+              ],
+              [
+                "hydrogen-8s-8d-repetition",
+                "component",
+                "Colorado minus Paris, 2S–8S"
+              ],
+              [
+                "hydrogen-circular-ramsey-dates",
+                "case",
+                ""
+              ],
+              [
+                "hydrogen-maser-caesium-season",
+                "case",
+                ""
+              ],
+              [
+                "hydrogen-optical-season",
+                "case",
+                ""
+              ],
+              [
+                "j0337-ratio-exchange",
+                "case",
+                ""
+              ],
+              [
+                "j0337-reciprocal-fall",
+                "case",
+                ""
+              ],
+              [
+                "j0348-geometric-parallax",
+                "case",
+                ""
+              ],
+              [
+                "j0348-shapiro-inclination",
+                "case",
+                ""
+              ],
+              [
+                "j0348-spectrum-decay",
+                "case",
+                ""
+              ],
+              [
+                "j0348-spectrum-scalar-decay",
+                "case",
+                ""
+              ],
+              [
+                "j0651-directional-eclipse",
+                "case",
+                ""
+              ],
+              [
+                "j0651-load-radiation",
+                "case",
+                ""
+              ],
+              [
+                "j0651-material-delay",
+                "case",
+                ""
+              ],
+              [
+                "j0651-overlap-arrivals",
+                "case",
+                ""
+              ],
+              [
+                "j0651-overlap-radiation",
+                "case",
+                ""
+              ],
+              [
+                "j0651-quarter-stellar-clock",
+                "calibration",
+                "Brown two-error optical masses, frozen quarter and one stellar return"
+              ],
+              [
+                "j0651-quarter-stellar-clock",
+                "case",
+                ""
+              ],
+              [
+                "j0651-scalar-eclipse",
+                "case",
+                ""
+              ],
+              [
+                "j0651-structured-radiation",
+                "case",
+                ""
+              ],
+              [
+                "j0651-ztf-frozen-delay",
+                "case",
+                ""
+              ],
+              [
+                "j0737-two-orbits",
+                "case",
+                ""
+              ],
+              [
+                "j1012-load-vlbi",
+                "case",
+                ""
+              ],
+              [
+                "j1539-junction-surface-gravity",
+                "case",
+                ""
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "case",
+                ""
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 0 minus 6, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 1 minus 7, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 2 minus 8, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 3 minus 9, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 4 minus 10, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 5 minus 11, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 0 minus 6, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 1 minus 7, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 2 minus 8, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 3 minus 9, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 4 minus 10, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 5 minus 11, divided by two"
+              ],
+              [
+                "j1539-material-surface-gravity",
+                "case",
+                ""
+              ],
+              [
+                "j1738-directional-radiation",
+                "case",
+                ""
+              ],
+              [
+                "j1738-scalar-radiation",
+                "case",
+                ""
+              ],
+              [
+                "j1757-calibrated-delay",
+                "case",
+                ""
+              ],
+              [
+                "j1757-crossing-delay",
+                "case",
+                ""
+              ],
+              [
+                "j2222-structured-radiation",
+                "case",
+                ""
+              ],
+              [
+                "lares-combined-nodes",
+                "case",
+                ""
+              ],
+              [
+                "lunar-axis-apache",
+                "case",
+                ""
+              ],
+              [
+                "lunar-axis-grasse",
+                "case",
+                ""
+              ],
+              [
+                "lunar-combined-rotation",
+                "case",
+                ""
+              ],
+              [
+                "lunar-log-exchange",
+                "case",
+                ""
+              ],
+              [
+                "lunar-rigid-rotation",
+                "case",
+                ""
+              ],
+              [
+                "lunar-scalar-inertia",
+                "case",
+                ""
+              ],
+              [
+                "m87-ratio-exchange-shadow",
+                "case",
+                ""
+              ],
+              [
+                "madison-strontium-clock-gradient",
+                "case",
+                ""
+              ],
+              [
+                "madison-strontium-clock-gradient",
+                "component",
+                "14 blinded runs, after unblinding"
+              ],
+              [
+                "madison-strontium-clock-gradient",
+                "component",
+                "four height differences, same data"
+              ],
+              [
+                "mercury-linear-clock",
+                "case",
+                ""
+              ],
+              [
+                "mercury-perihelion",
+                "case",
+                ""
+              ],
+              [
+                "mercury-range",
+                "case",
+                ""
+              ],
+              [
+                "pound-snider-stationary-shift",
+                "case",
+                ""
+              ],
+              [
+                "raised-clock",
+                "case",
+                ""
+              ],
+              [
+                "s2-moving-clock",
+                "case",
+                ""
+              ],
+              [
+                "sgr-a-shadow-size",
+                "case",
+                ""
+              ],
+              [
+                "sgra-universal-clock-shadow",
+                "case",
+                ""
+              ],
+              [
+                "solar-eclipse-deflection",
+                "case",
+                ""
+              ],
+              [
+                "solar-eclipse-star-shifts",
+                "case",
+                ""
+              ],
+              [
+                "solar-hydrogen-continuum-window",
+                "case",
+                ""
+              ],
+              [
+                "solar-mass-loss-messenger",
+                "case",
+                ""
+              ],
+              [
+                "vlba-solar-shell-work",
+                "case",
+                ""
+              ]
+            ],
+            "remaining": [],
+            "counts": {
+              "case": 62,
+              "component": 19,
+              "calibration": 1
+            },
+            "direct": 49
+          },
+          "statuses": {
+            "PASS/PASS": 49,
+            "GAP/GAP": 3
+          },
+          "deviations": {
+            "j2222-structured-radiation": 2.398081733190338E-14,
+            "b1913-crossing-delay": 2.2737367544323206E-12,
+            "j1757-crossing-delay": 3.637978807091713E-12,
+            "j0737-two-orbits": 1.3322676295501878E-15
+          },
+          "replacements": {
+            "b1913-crossing-delay": {
+              "digest": "3fda1b582edef2fd40cebdcb68ec27bc9ab0ea602730378fb9489de1a1dd61b3",
+              "criterion": "Intersect the two-error corrected timing interval using the covariance-based mass allowance.",
+              "source": "https://doi.org/10.3847/0004-637X/829/1/55",
+              "previous": "PASS",
+              "standard": "PASS",
+              "unit": "fs/s orbital period derivative",
+              "passed": true,
+              "aliases": {
+                "b1913-calibrated-delay": {
+                  "points": [
+                    {
+                      "setting": "Weisberg & Huang, intrinsic derivative, Eq. 23",
+                      "observed": -2398.0,
+                      "observed_se": 4.0,
+                      "hajduch": -1194.701319219332,
+                      "standard": -2402.627582831375,
+                      "hajduch_minus_observed": 1203.298680780668,
+                      "standard_minus_observed": -4.6275828313750935,
+                      "hajduch_minus_standard": 1207.9262636120432
+                    }
+                  ],
+                  "status": "GAP",
+                  "digest": "3fda1b582edef2fd40cebdcb68ec27bc9ab0ea602730378fb9489de1a1dd61b3",
+                  "criterion": "Intersect the two-error corrected timing interval using the covariance-based mass allowance."
+                }
+              },
+              "components": [],
+              "conditional": false,
+              "points": [
+                {
+                  "setting": "Weisberg & Huang, intrinsic derivative, Eq. 23",
+                  "observed": -2398.0,
+                  "observed_se": 4.0,
+                  "hajduch": -2402.2039929092866,
+                  "standard": -2402.627582831375,
+                  "hajduch_minus_observed": -4.203992909286626,
+                  "standard_minus_observed": -4.6275828313750935,
+                  "hajduch_minus_standard": 0.4235899220884676,
+                  "reduced": -2402.3545126852905,
+                  "reduced_minus_observed": -4.354512685290501
+                }
+              ],
+              "details": {
+                "power": 0.9998863452047568,
+                "limits": [
+                  0.9994102976814307,
+                  0.9999999687170285
+                ],
+                "prediction": -2402.354512685403,
+                "residual": -4.354512685402824,
+                "outcome": "pass",
+                "outer": [
+                  -2402.7299248354657,
+                  -2401.113222488568
+                ],
+                "vlbi": {
+                  "observed_fs": -2415.0,
+                  "two_error_band": [
+                    -2421.0,
+                    -2397.0
+                  ],
+                  "trial_minus_observed": 12.796007090713374,
+                  "reference_minus_observed": 12.372417168624906,
+                  "distance_kpc": [
+                    4.1,
+                    -0.7,
+                    2.0
+                  ],
+                  "original_ratio": 0.9983,
+                  "original_ratio_sd": 0.0016,
+                  "vlbi_ratio": [
+                    1.005,
+                    -0.003,
+                    0.001
+                  ]
+                },
+                "residual_vlbi": 12.645487314597176,
+                "force": -2402.3545126852905
+              }
+            },
+            "j0737-two-orbits": {
+              "digest": "944ac21dd96f71c531ee1a383a55935628f4b0094f31a277561c07fc44fd25b4",
+              "criterion": "The two-marginal-error projected-orbit and scintillation box must intersect the corrected timing band at two errors.",
+              "source": "https://arxiv.org/abs/2112.06795",
+              "previous": "PASS",
+              "standard": "PASS",
+              "unit": "10^-12 s/s orbital period derivative",
+              "passed": true,
+              "aliases": {},
+              "components": [],
+              "conditional": false,
+              "points": [
+                {
+                  "setting": "Kramer et al. 2021 Eq. 44",
+                  "observed": -1.247782,
+                  "observed_se": 0.000079,
+                  "hajduch": -1.2504999064812572,
+                  "standard": -1.2504999064812625,
+                  "hajduch_minus_observed": -0.0027179064812572484,
+                  "standard_minus_observed": -0.0027179064812625775,
+                  "hajduch_minus_standard": 5.329070518200751E-15,
+                  "reduced": -1.2504993814492424,
+                  "reduced_minus_observed": -0.0027173814492424953
+                }
+              ],
+              "details": {
+                "band": [
+                  -1.24794,
+                  -1.2476239999999998
+                ],
+                "endpoints": [
+                  -1.2411207111658915,
+                  -1.2618614704366644
+                ]
+              }
+            },
+            "j1757-crossing-delay": {
+              "digest": "7b4f3c4bb2627a7f05834537210e816a86de01b4712f6740da8d2bdef4af5ef7",
+              "criterion": "Intersect the two-error apparent timing band over 0–20 kpc, two proper-motion errors, conservative mass uncertainties and the stated Galactic potentials.",
+              "source": "https://doi.org/10.1093/mnras/stag1861",
+              "previous": "PASS",
+              "standard": "PASS",
+              "unit": "fs/s orbital period derivative",
+              "passed": true,
+              "aliases": {
+                "j1757-calibrated-delay": {
+                  "points": [
+                    {
+                      "setting": "Singha et al., apparent orbital derivative, Table 2",
+                      "observed": -5282.0,
+                      "observed_se": 2.0,
+                      "hajduch": -2670.9808137644436,
+                      "standard": -5294.669813865432,
+                      "hajduch_minus_observed": 2611.0191862355564,
+                      "standard_minus_observed": -12.669813865431934,
+                      "hajduch_minus_standard": 2623.6890001009883
+                    }
+                  ],
+                  "status": "GAP",
+                  "digest": "7b4f3c4bb2627a7f05834537210e816a86de01b4712f6740da8d2bdef4af5ef7",
+                  "criterion": "Intersect the two-error apparent timing band over 0–20 kpc, two proper-motion errors, conservative mass uncertainties and the stated Galactic potentials."
+                }
+              },
+              "components": [],
+              "conditional": false,
+              "points": [
+                {
+                  "setting": "Singha et al., apparent orbital derivative, Table 2",
+                  "observed": -5282.0,
+                  "observed_se": 2.0,
+                  "hajduch": -5293.4656642251275,
+                  "standard": -5294.669813865432,
+                  "hajduch_minus_observed": -11.465664225127512,
+                  "standard_minus_observed": -12.669813865431934,
+                  "hajduch_minus_standard": 1.204149640304422,
+                  "reduced": -5293.911831481377,
+                  "reduced_minus_observed": -11.911831481376794
+                }
+              ],
+              "details": {
+                "power": 0.9998562887260494,
+                "limits": [
+                  0.999255298066109,
+                  0.9999999470243605
+                ],
+                "prediction": -5293.911831481377,
+                "residual": -11.911831481376794,
+                "outcome": "pass",
+                "outer": [
+                  -5301.114299800663,
+                  -5250.029069209559
+                ],
+                "external": {
+                  "range": [
+                    -26.187231831687168,
+                    19.77908756487141
+                  ],
+                  "markers": {
+                    "NE2001": {
+                      "kpc": 7.379989490991434,
+                      "external_fs": 11.885716799177123
+                    },
+                    "NE2025": {
+                      "kpc": 10.930015752760184,
+                      "external_fs": -20.327980982557555
+                    },
+                    "YMW16": {
+                      "kpc": 19.55997894900803,
+                      "external_fs": 2.106019720854441
+                    }
+                  }
+                },
+                "distance_control": {
+                  "NE2001": 20.30186630035725,
+                  "NE2025": -11.91183148137723,
+                  "YMW16": 10.522169222034353
+                },
+                "force": -5293.911831481377
+              }
+            },
+            "j2222-structured-radiation": {
+              "digest": "bce06201969f961d4f7bc645981e17bca1be192a0228fc2addb23e0891ed41b6",
+              "criterion": "Use Guo et al. Shapiro-only masses and motion-corrected orbital decay within two published errors, with eccentric harmonics and negligible spin work.",
+              "source": "https://arxiv.org/abs/2107.09474",
+              "previous": "PASS",
+              "standard": "PASS",
+              "unit": "fs/s orbital period derivative",
+              "passed": true,
+              "aliases": {},
+              "components": [],
+              "conditional": false,
+              "points": [
+                {
+                  "setting": "Intrinsic change of the 2.446-day orbit",
+                  "observed": -14.299999999999972,
+                  "observed_se": 7.6,
+                  "hajduch": -7.975991483024461,
+                  "standard": -7.975991483467105,
+                  "hajduch_minus_observed": 6.324008516975511,
+                  "standard_minus_observed": 6.324008516532867,
+                  "hajduch_minus_standard": 4.426441435612105E-10,
+                  "reduced": -7.975991483459209,
+                  "reduced_minus_observed": 6.324008516540763
+                }
+              ],
+              "details": {
+                "band": [
+                  -29.49999999999997,
+                  0.900000000000027
+                ],
+                "endpoints": [
+                  -8.285012560872428,
+                  -7.670211421838791
+                ]
+              }
+            }
+          }
+        },
+        "stage-survival": {
+          "review": {
+            "shared": [
+              [
+                "b1913-calibrated-delay",
+                "case",
+                ""
+              ],
+              [
+                "b1913-crossing-delay",
+                "case",
+                ""
+              ],
+              [
+                "boulder-strontium-clock-gradient",
+                "case",
+                ""
+              ],
+              [
+                "boulder-strontium-clock-gradient",
+                "component",
+                "14 in-cloud gradient runs"
+              ],
+              [
+                "boulder-strontium-clock-gradient",
+                "component",
+                "two regions, 92-hour comparison"
+              ],
+              [
+                "capture-mass-energy",
+                "case",
+                ""
+              ],
+              [
+                "earth-moon-differential-fall",
+                "case",
+                ""
+              ],
+              [
+                "galileo-hydrogen-redshift",
+                "case",
+                ""
+              ],
+              [
+                "gpb-frame-dragging",
+                "case",
+                ""
+              ],
+              [
+                "gpb-geodetic-drift",
+                "case",
+                ""
+              ],
+              [
+                "gravity-probe-a-clock",
+                "case",
+                ""
+              ],
+              [
+                "gw170817-hanford-quadratures",
+                "case",
+                ""
+              ],
+              [
+                "hydrogen-3s-low-pressure-repeat",
+                "case",
+                ""
+              ],
+              [
+                "hydrogen-6p-seasonal-lines",
+                "component",
+                "G1C minus G1A"
+              ],
+              [
+                "hydrogen-6p-seasonal-lines",
+                "component",
+                "G7B minus G7A"
+              ],
+              [
+                "hydrogen-8d-seasonal-line",
+                "case",
+                ""
+              ],
+              [
+                "hydrogen-8s-8d-repetition",
+                "component",
+                "Colorado minus Paris, 2S–8S"
+              ],
+              [
+                "hydrogen-circular-ramsey-dates",
+                "case",
+                ""
+              ],
+              [
+                "hydrogen-maser-caesium-season",
+                "case",
+                ""
+              ],
+              [
+                "hydrogen-optical-season",
+                "case",
+                ""
+              ],
+              [
+                "j0337-ratio-exchange",
+                "case",
+                ""
+              ],
+              [
+                "j0337-reciprocal-fall",
+                "case",
+                ""
+              ],
+              [
+                "j0348-geometric-parallax",
+                "case",
+                ""
+              ],
+              [
+                "j0348-shapiro-inclination",
+                "case",
+                ""
+              ],
+              [
+                "j0348-spectrum-decay",
+                "case",
+                ""
+              ],
+              [
+                "j0348-spectrum-scalar-decay",
+                "case",
+                ""
+              ],
+              [
+                "j0651-directional-eclipse",
+                "case",
+                ""
+              ],
+              [
+                "j0651-load-radiation",
+                "case",
+                ""
+              ],
+              [
+                "j0651-material-delay",
+                "case",
+                ""
+              ],
+              [
+                "j0651-overlap-arrivals",
+                "case",
+                ""
+              ],
+              [
+                "j0651-overlap-radiation",
+                "case",
+                ""
+              ],
+              [
+                "j0651-quarter-stellar-clock",
+                "calibration",
+                "Brown two-error optical masses, frozen quarter and one stellar return"
+              ],
+              [
+                "j0651-quarter-stellar-clock",
+                "case",
+                ""
+              ],
+              [
+                "j0651-scalar-eclipse",
+                "case",
+                ""
+              ],
+              [
+                "j0651-structured-radiation",
+                "case",
+                ""
+              ],
+              [
+                "j0651-ztf-frozen-delay",
+                "case",
+                ""
+              ],
+              [
+                "j0737-two-orbits",
+                "case",
+                ""
+              ],
+              [
+                "j1012-load-vlbi",
+                "case",
+                ""
+              ],
+              [
+                "j1539-junction-surface-gravity",
+                "case",
+                ""
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "case",
+                ""
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 0 minus 6, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 1 minus 7, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 2 minus 8, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 3 minus 9, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 4 minus 10, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "primary bins 5 minus 11, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 0 minus 6, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 1 minus 7, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 2 minus 8, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 3 minus 9, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 4 minus 10, divided by two"
+              ],
+              [
+                "j1539-keck-line-velocities",
+                "component",
+                "secondary bins 5 minus 11, divided by two"
+              ],
+              [
+                "j1539-material-surface-gravity",
+                "case",
+                ""
+              ],
+              [
+                "j1738-directional-radiation",
+                "case",
+                ""
+              ],
+              [
+                "j1738-scalar-radiation",
+                "case",
+                ""
+              ],
+              [
+                "j1757-calibrated-delay",
+                "case",
+                ""
+              ],
+              [
+                "j1757-crossing-delay",
+                "case",
+                ""
+              ],
+              [
+                "j2222-structured-radiation",
+                "case",
+                ""
+              ],
+              [
+                "lares-combined-nodes",
+                "case",
+                ""
+              ],
+              [
+                "lunar-axis-apache",
+                "case",
+                ""
+              ],
+              [
+                "lunar-axis-grasse",
+                "case",
+                ""
+              ],
+              [
+                "lunar-combined-rotation",
+                "case",
+                ""
+              ],
+              [
+                "lunar-log-exchange",
+                "case",
+                ""
+              ],
+              [
+                "lunar-rigid-rotation",
+                "case",
+                ""
+              ],
+              [
+                "lunar-scalar-inertia",
+                "case",
+                ""
+              ],
+              [
+                "m87-ratio-exchange-shadow",
+                "case",
+                ""
+              ],
+              [
+                "madison-strontium-clock-gradient",
+                "case",
+                ""
+              ],
+              [
+                "madison-strontium-clock-gradient",
+                "component",
+                "14 blinded runs, after unblinding"
+              ],
+              [
+                "madison-strontium-clock-gradient",
+                "component",
+                "four height differences, same data"
+              ],
+              [
+                "mercury-linear-clock",
+                "case",
+                ""
+              ],
+              [
+                "mercury-perihelion",
+                "case",
+                ""
+              ],
+              [
+                "mercury-range",
+                "case",
+                ""
+              ],
+              [
+                "pound-snider-stationary-shift",
+                "case",
+                ""
+              ],
+              [
+                "raised-clock",
+                "case",
+                ""
+              ],
+              [
+                "s2-moving-clock",
+                "case",
+                ""
+              ],
+              [
+                "sgr-a-shadow-size",
+                "case",
+                ""
+              ],
+              [
+                "sgra-universal-clock-shadow",
+                "case",
+                ""
+              ],
+              [
+                "solar-eclipse-deflection",
+                "case",
+                ""
+              ],
+              [
+                "solar-eclipse-star-shifts",
+                "case",
+                ""
+              ],
+              [
+                "solar-hydrogen-continuum-window",
+                "case",
+                ""
+              ],
+              [
+                "solar-mass-loss-messenger",
+                "case",
+                ""
+              ],
+              [
+                "vlba-solar-shell-work",
+                "case",
+                ""
+              ]
+            ],
+            "remaining": [],
+            "counts": {
+              "case": 62,
+              "component": 19,
+              "calibration": 1
+            },
+            "direct": 49
+          },
+          "statuses": {
+            "PASS/PASS": 49,
+            "GAP/GAP": 3
+          },
+          "deviations": {
+            "j2222-structured-radiation": 2.398081733190338E-14,
+            "b1913-crossing-delay": 2.2737367544323206E-12,
+            "j1757-crossing-delay": 3.637978807091713E-12,
+            "j0737-two-orbits": 1.3322676295501878E-15
+          },
+          "replacements": {
+            "b1913-crossing-delay": {
+              "digest": "3fda1b582edef2fd40cebdcb68ec27bc9ab0ea602730378fb9489de1a1dd61b3",
+              "criterion": "Intersect the two-error corrected timing interval using the covariance-based mass allowance.",
+              "source": "https://doi.org/10.3847/0004-637X/829/1/55",
+              "previous": "PASS",
+              "standard": "PASS",
+              "unit": "fs/s orbital period derivative",
+              "passed": true,
+              "aliases": {
+                "b1913-calibrated-delay": {
+                  "points": [
+                    {
+                      "setting": "Weisberg & Huang, intrinsic derivative, Eq. 23",
+                      "observed": -2398.0,
+                      "observed_se": 4.0,
+                      "hajduch": -1194.701319219332,
+                      "standard": -2402.627582831375,
+                      "hajduch_minus_observed": 1203.298680780668,
+                      "standard_minus_observed": -4.6275828313750935,
+                      "hajduch_minus_standard": 1207.9262636120432
+                    }
+                  ],
+                  "status": "GAP",
+                  "digest": "3fda1b582edef2fd40cebdcb68ec27bc9ab0ea602730378fb9489de1a1dd61b3",
+                  "criterion": "Intersect the two-error corrected timing interval using the covariance-based mass allowance."
+                }
+              },
+              "components": [],
+              "conditional": false,
+              "points": [
+                {
+                  "setting": "Weisberg & Huang, intrinsic derivative, Eq. 23",
+                  "observed": -2398.0,
+                  "observed_se": 4.0,
+                  "hajduch": -2402.2039929092866,
+                  "standard": -2402.627582831375,
+                  "hajduch_minus_observed": -4.203992909286626,
+                  "standard_minus_observed": -4.6275828313750935,
+                  "hajduch_minus_standard": 0.4235899220884676,
+                  "reduced": -2402.3545126852905,
+                  "reduced_minus_observed": -4.354512685290501
+                }
+              ],
+              "details": {
+                "power": 0.9998863452047568,
+                "limits": [
+                  0.9994102976814307,
+                  0.9999999687170285
+                ],
+                "prediction": -2402.354512685403,
+                "residual": -4.354512685402824,
+                "outcome": "pass",
+                "outer": [
+                  -2402.7299248354657,
+                  -2401.113222488568
+                ],
+                "vlbi": {
+                  "observed_fs": -2415.0,
+                  "two_error_band": [
+                    -2421.0,
+                    -2397.0
+                  ],
+                  "trial_minus_observed": 12.796007090713374,
+                  "reference_minus_observed": 12.372417168624906,
+                  "distance_kpc": [
+                    4.1,
+                    -0.7,
+                    2.0
+                  ],
+                  "original_ratio": 0.9983,
+                  "original_ratio_sd": 0.0016,
+                  "vlbi_ratio": [
+                    1.005,
+                    -0.003,
+                    0.001
+                  ]
+                },
+                "residual_vlbi": 12.645487314597176,
+                "force": -2402.3545126852905
+              }
+            },
+            "j0737-two-orbits": {
+              "digest": "944ac21dd96f71c531ee1a383a55935628f4b0094f31a277561c07fc44fd25b4",
+              "criterion": "The two-marginal-error projected-orbit and scintillation box must intersect the corrected timing band at two errors.",
+              "source": "https://arxiv.org/abs/2112.06795",
+              "previous": "PASS",
+              "standard": "PASS",
+              "unit": "10^-12 s/s orbital period derivative",
+              "passed": true,
+              "aliases": {},
+              "components": [],
+              "conditional": false,
+              "points": [
+                {
+                  "setting": "Kramer et al. 2021 Eq. 44",
+                  "observed": -1.247782,
+                  "observed_se": 0.000079,
+                  "hajduch": -1.2504999064812572,
+                  "standard": -1.2504999064812625,
+                  "hajduch_minus_observed": -0.0027179064812572484,
+                  "standard_minus_observed": -0.0027179064812625775,
+                  "hajduch_minus_standard": 5.329070518200751E-15,
+                  "reduced": -1.2504993814492424,
+                  "reduced_minus_observed": -0.0027173814492424953
+                }
+              ],
+              "details": {
+                "band": [
+                  -1.24794,
+                  -1.2476239999999998
+                ],
+                "endpoints": [
+                  -1.2411207111658915,
+                  -1.2618614704366644
+                ]
+              }
+            },
+            "j1757-crossing-delay": {
+              "digest": "7b4f3c4bb2627a7f05834537210e816a86de01b4712f6740da8d2bdef4af5ef7",
+              "criterion": "Intersect the two-error apparent timing band over 0–20 kpc, two proper-motion errors, conservative mass uncertainties and the stated Galactic potentials.",
+              "source": "https://doi.org/10.1093/mnras/stag1861",
+              "previous": "PASS",
+              "standard": "PASS",
+              "unit": "fs/s orbital period derivative",
+              "passed": true,
+              "aliases": {
+                "j1757-calibrated-delay": {
+                  "points": [
+                    {
+                      "setting": "Singha et al., apparent orbital derivative, Table 2",
+                      "observed": -5282.0,
+                      "observed_se": 2.0,
+                      "hajduch": -2670.9808137644436,
+                      "standard": -5294.669813865432,
+                      "hajduch_minus_observed": 2611.0191862355564,
+                      "standard_minus_observed": -12.669813865431934,
+                      "hajduch_minus_standard": 2623.6890001009883
+                    }
+                  ],
+                  "status": "GAP",
+                  "digest": "7b4f3c4bb2627a7f05834537210e816a86de01b4712f6740da8d2bdef4af5ef7",
+                  "criterion": "Intersect the two-error apparent timing band over 0–20 kpc, two proper-motion errors, conservative mass uncertainties and the stated Galactic potentials."
+                }
+              },
+              "components": [],
+              "conditional": false,
+              "points": [
+                {
+                  "setting": "Singha et al., apparent orbital derivative, Table 2",
+                  "observed": -5282.0,
+                  "observed_se": 2.0,
+                  "hajduch": -5293.4656642251275,
+                  "standard": -5294.669813865432,
+                  "hajduch_minus_observed": -11.465664225127512,
+                  "standard_minus_observed": -12.669813865431934,
+                  "hajduch_minus_standard": 1.204149640304422,
+                  "reduced": -5293.911831481377,
+                  "reduced_minus_observed": -11.911831481376794
+                }
+              ],
+              "details": {
+                "power": 0.9998562887260494,
+                "limits": [
+                  0.999255298066109,
+                  0.9999999470243605
+                ],
+                "prediction": -5293.911831481377,
+                "residual": -11.911831481376794,
+                "outcome": "pass",
+                "outer": [
+                  -5301.114299800663,
+                  -5250.029069209559
+                ],
+                "external": {
+                  "range": [
+                    -26.187231831687168,
+                    19.77908756487141
+                  ],
+                  "markers": {
+                    "NE2001": {
+                      "kpc": 7.379989490991434,
+                      "external_fs": 11.885716799177123
+                    },
+                    "NE2025": {
+                      "kpc": 10.930015752760184,
+                      "external_fs": -20.327980982557555
+                    },
+                    "YMW16": {
+                      "kpc": 19.55997894900803,
+                      "external_fs": 2.106019720854441
+                    }
+                  }
+                },
+                "distance_control": {
+                  "NE2001": 20.30186630035725,
+                  "NE2025": -11.91183148137723,
+                  "YMW16": 10.522169222034353
+                },
+                "force": -5293.911831481377
+              }
+            },
+            "j2222-structured-radiation": {
+              "digest": "bce06201969f961d4f7bc645981e17bca1be192a0228fc2addb23e0891ed41b6",
+              "criterion": "Use Guo et al. Shapiro-only masses and motion-corrected orbital decay within two published errors, with eccentric harmonics and negligible spin work.",
+              "source": "https://arxiv.org/abs/2107.09474",
+              "previous": "PASS",
+              "standard": "PASS",
+              "unit": "fs/s orbital period derivative",
+              "passed": true,
+              "aliases": {},
+              "components": [],
+              "conditional": false,
+              "points": [
+                {
+                  "setting": "Intrinsic change of the 2.446-day orbit",
+                  "observed": -14.299999999999972,
+                  "observed_se": 7.6,
+                  "hajduch": -7.975991483024461,
+                  "standard": -7.975991483467105,
+                  "hajduch_minus_observed": 6.324008516975511,
+                  "standard_minus_observed": 6.324008516532867,
+                  "hajduch_minus_standard": 4.426441435612105E-10,
+                  "reduced": -7.975991483459209,
+                  "reduced_minus_observed": 6.324008516540763
+                }
+              ],
+              "details": {
+                "band": [
+                  -29.49999999999997,
+                  0.900000000000027
+                ],
+                "endpoints": [
+                  -8.285012560872428,
+                  -7.670211421838791
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "j2222_fast_direct_fs": "-8.285012560880783753585551176248378907510527328096351582024119636422211"
+}

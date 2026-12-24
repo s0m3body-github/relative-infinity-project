@@ -1,0 +1,40 @@
+{
+  "title": "Propagate the g-extended target through the measured angular range",
+  "memory_class": "large",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "g2"
+      ],
+      "default": "g2"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "16.5",
+        "30",
+        "100"
+      ],
+      "default": "16.5"
+    },
+    "block": {
+      "type": "integer",
+      "min": 0,
+      "max": 8,
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Propagate the g-extended target through the measured angular range",
+      "module": "rip_queue.backward_ladder",
+      "args": [
+        "high",
+        "{model}",
+        "{energy}",
+        "{block}"
+      ]
+    }
+  ]
+}

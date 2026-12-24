@@ -1,0 +1,105 @@
+{
+  "title": "Spatial · evolve fields on 512³ cells",
+  "description": "Evolve a staggered lattice in its cosine and sine basis and record signed clock and electric signals with independent propagation controls.",
+  "memory_class": "medium",
+  "parameters": {
+    "n": {
+      "type": "choice",
+      "choices": [
+        512
+      ],
+      "default": 512
+    },
+    "mode": {
+      "type": "choice",
+      "choices": [
+        "supported",
+        "unsupported",
+        "driven"
+      ],
+      "default": "supported"
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        "0.5",
+        "0.75"
+      ],
+      "default": "0.5"
+    },
+    "power": {
+      "type": "choice",
+      "choices": [
+        6,
+        3
+      ],
+      "default": 6
+    },
+    "frequency": {
+      "type": "choice",
+      "choices": [
+        7,
+        3
+      ],
+      "default": 7
+    },
+    "speed": {
+      "type": "choice",
+      "choices": [
+        "0.8",
+        "1"
+      ],
+      "default": "0.8"
+    },
+    "temporal": {
+      "type": "choice",
+      "choices": [
+        1,
+        2,
+        4
+      ],
+      "default": 1
+    },
+    "rule": {
+      "type": "choice",
+      "choices": [
+        "balanced",
+        "fourth"
+      ],
+      "default": "balanced"
+    },
+    "omega": {
+      "type": "choice",
+      "choices": [
+        0
+      ],
+      "default": 0
+    },
+    "eta": {
+      "type": "choice",
+      "choices": [
+        0
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Spatial · evolve fields on 512³ cells",
+      "module": "foundations.five_dimensional_model.clock_and_fall.charged_pair.pulse.campaign",
+      "args": [
+        "solve",
+        "{n}",
+        "{mode}",
+        "{radius}",
+        "{power}",
+        "{frequency}",
+        "{speed}",
+        "{temporal}",
+        "{rule}",
+        "{omega}",
+        "{eta}"
+      ]
+    }
+  ]
+}

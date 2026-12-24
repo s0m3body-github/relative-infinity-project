@@ -1,0 +1,38 @@
+{
+  "title": "GR/SR · J0651 with a fixed quarter and one response per star",
+  "description": "Check common optical inputs and the full interval of possible spins",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "ideal",
+        "stage-survival",
+        "tests",
+        "fits",
+        "22122600",
+        "22122601",
+        "22122602",
+        "22122603",
+        "22122604",
+        "22122605",
+        "22122606",
+        "22122607",
+        "22122608",
+        "22122609",
+        "22122610",
+        "22122611"
+      ],
+      "default": "ideal"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check common optical inputs and the full interval of possible spins",
+      "module": "synthesis.relativity.individual.brown",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

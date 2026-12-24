@@ -1,0 +1,69 @@
+{
+  "title": "Hajduch · Can local exchanges carry a signal at the speed the ruler requires?",
+  "stages": [
+    {
+      "name": "checks",
+      "recipe": "support-link-tests"
+    },
+    {
+      "name": "linked",
+      "recipe": "support-link",
+      "grid": {
+        "law": [
+          "once1",
+          "once2",
+          "every2",
+          "once4",
+          "every4",
+          "once8",
+          "every8",
+          "once64",
+          "every64"
+        ],
+        "degree": [
+          "six",
+          "twelve",
+          "two",
+          "four"
+        ],
+        "mode": [
+          "fresh",
+          "links",
+          "both",
+          "slowlinks",
+          "private"
+        ]
+      }
+    },
+    {
+      "name": "constant",
+      "recipe": "support-link",
+      "grid": {
+        "law": [
+          "fixed1",
+          "limit",
+          "fixed2",
+          "fixed4",
+          "fixed8",
+          "fixed64"
+        ],
+        "degree": [
+          "six"
+        ],
+        "mode": [
+          "fresh",
+          "private"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "support-link-review",
+      "after": [
+        "checks",
+        "linked",
+        "constant"
+      ]
+    }
+  ]
+}

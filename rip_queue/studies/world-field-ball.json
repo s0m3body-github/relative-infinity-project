@@ -1,0 +1,49 @@
+{
+  "title": "Check the full unit ball for one magnetization against all protected readings",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "world-field-ball-run",
+      "grid": {
+        "part": [
+          "tests",
+          "0_old",
+          "0_new",
+          "1_old",
+          "1_new",
+          "2_old",
+          "2_new",
+          "3_old",
+          "3_new",
+          "4_old",
+          "4_new",
+          "5_old",
+          "5_new",
+          "6_old",
+          "6_new",
+          "7_old",
+          "7_new",
+          "8_old",
+          "8_new",
+          "9_old",
+          "9_new",
+          "10_old",
+          "10_new",
+          "11_old",
+          "11_new",
+          "12_old",
+          "12_new",
+          "13_old",
+          "13_new"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "world-field-ball-score",
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Spin transfer and the Double Pulsar",
+  "description": "Couple the shell current and the independently measured orbit. Radius in tenths of a km. Keep central residuals, a common projected orbit and four resolutions.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "stress",
+        "bare",
+        "unloaded"
+      ],
+      "default": "stress"
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "uniform",
+        "smooth",
+        "peaked",
+        "sine"
+      ],
+      "default": "uniform"
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        100,
+        105,
+        110,
+        115,
+        120,
+        125,
+        130,
+        135,
+        140
+      ],
+      "default": 100
+    }
+  },
+  "steps": [
+    {
+      "name": "Spin transfer and the Double Pulsar",
+      "module": "synthesis.relativity.motion.rotation",
+      "args": [
+        "solve",
+        "{law}",
+        "{shape}",
+        "{radius}"
+      ]
+    }
+  ]
+}

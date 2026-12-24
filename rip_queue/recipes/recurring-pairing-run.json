@@ -1,0 +1,57 @@
+{
+  "title": "Measure the complex Soler charge separately on each side of the release",
+  "description": "Measure the complex Soler charge separately on each side of the release",
+  "memory_class": "light",
+  "parameters": {
+    "separation": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "10",
+        "16"
+      ],
+      "default": "12"
+    },
+    "phase": {
+      "type": "choice",
+      "choices": [
+        "16",
+        "0",
+        "8",
+        "24"
+      ],
+      "default": "16"
+    },
+    "law": {
+      "type": "choice",
+      "choices": [
+        "1",
+        "0",
+        "0.5",
+        "linear"
+      ],
+      "default": "1"
+    },
+    "resolution": {
+      "type": "choice",
+      "choices": [
+        "16",
+        "32",
+        "64"
+      ],
+      "default": "16"
+    }
+  },
+  "steps": [
+    {
+      "name": "Measure the complex Soler charge separately on each side of the release",
+      "module": "synthesis.consolidation.returns.pattern.pairing",
+      "args": [
+        "{separation}",
+        "{phase}",
+        "{law}",
+        "{resolution}"
+      ]
+    }
+  ]
+}

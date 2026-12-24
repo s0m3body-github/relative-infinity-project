@@ -1,0 +1,60 @@
+# A signed response from the GW170817 network
+
+**Livingston and Virgo predict the directional pattern at Hanford in this event when its frequency information is retained.** Using only the site surveys and the optical sky position gives the signed relation H = −1.917354 L − 2.061396 V after aligning arrival times. Each input and output is calibrated strain projected onto the same filter. Hanford took no part in choosing the template mass, time, or phase. Its earlier noise entered the shared frequency weighting. The two independent implementations agree in the target to less than 0.00000007 Livingston noise units. Their physical directional responses coincide to this order. [Reduced public readings](data/gw170817.json) · [LIGO–Virgo source files](https://dcc.ligo.org/LIGO-P1700349/public)
+
+| Hanford component, 90–230 Hz | Measured ± background SD | Material prediction | GR reference | Material minus measured |
+| --- | ---: | ---: | ---: | ---: |
+| In phase | −0.117 ± 1.288 | −2.780 | −2.780 | −2.663 |
+| In quadrature | +0.382 ± 1.197 | +3.528 | +3.528 | +3.145 |
+
+The two donors bring substantial additional noise. The residual standard deviations are 5.704 and 5.822, with a nonzero covariance. The signed donor contributions are (−0.931, +7.173) from Livingston and (−1.849, −3.645) from Virgo. The primary pooled measurement on its own has little power in this particular filter. Ignoring frequency cancellations would make the near-zero Hanford value misleading. [Both signed predictions and covariance](results/network.json)
+
+| Candidate prediction | Pooled statistic, 95% threshold 6.37 | Three-band statistic, 95% threshold 14.58 | Three-band statistic with calibration sensitivity |
+| --- | ---: | ---: | ---: |
+| Two transverse shear components, L1 and V1 predict H1 | 0.615 | 1.326 | 1.306 |
+| Zero Hanford response | 0.103 | 67.053 | 50.309 |
+| Pure transverse breathing wave from the optical direction, L1 predicts H1 | 1.531 | 30.857 | 24.068 |
+
+In the three ordered frequency intervals the measured Hanford quadratures are (−2.345, +3.688), (+1.364, −2.944), and (+0.864, −0.362). Their sum gives the weak pooled signal. Across 68 background windows, 64 leave-one-out tensor statistics exceed the event statistic. The largest corresponding background scores for the two controls are smaller than their event scores. The measured angular relation here is shared with weak GR. It does not identify a common upstream time response, the microscopic source of radiation, or a full astrophysical polarization model. A transfer different at each instrument could affect the relation. [Subband values and simultaneous controls](data/gw170817.json) · [Scope of the two-polarization prediction](derivation.md#what-the-material-clock-fixes)
+
+![Signed phase near the 45-degree null and the pooled Hanford residual with its two-donor prediction ellipse.](results/phase.png)
+
+## Measurement protocol
+
+Use the cleaned 4,096 Hz H1, L1 and V1 records of GW170817. Forecast Hanford using Livingston and Virgo. Fix the source direction from the independently imaged optical counterpart and the arm geometry from LAL. Preserve each signed quadrature. A common time filter in all three detectors commutes with the tensor response, so this measurement can test the directional coupling but cannot distinguish upstream completions producing different common incident waveforms.
+
+The reduction fixes the waveform filter using Livingston alone below 85 Hz and scores the common filter in 90–230 Hz. The template is a filter for defining a signed measurement. The two incident polarization waveforms in the scored band are unconstrained. Compute the target as a real linear combination of the other two calibrated strains after accounting for the geometric arrival times. Use off-event windows to estimate the full two-quadrature residual covariance, including donor noise. Score both quadratures together against its 95% region. Retain the zero-response comparison, the two donor contributions, calibration sensitivity and the independently calculated conventional antenna response. These choices precede inspection of the Hanford event projection. The experiment and its published detection were already known.
+
+[Strain and checksums](https://dcc.ligo.org/LIGO-P1700349/public) · [Optical position](https://doi.org/10.1126/science.aap9811) · [Instrument calibration and source properties](https://doi.org/10.1103/PhysRevX.9.011001)
+
+Use the first 512 s after GPS 1187007104 to estimate noise spectra. Use the subsequent disjoint 16 s windows ending by GPS 1187008704 for the noise covariance, leaving more than 160 s before the target. For the common scored filter, weight frequencies by the inverse of the summed Hanford and propagated donor noise spectra. In the 65–85 Hz fit use only Livingston data and its noise spectrum. Use an equal-mass, zero-spin TaylorF2 filter with detector-frame chirp mass searched over 1.18–1.22 solar masses and geocentric end time within 80 ms of the published approximate GPS epoch 1187008882.43. Choose its phase from the same donor fit. Retain the noise-only ellipse and the sensitivity to independent broad-band gain and phase errors using the 2017 discovery paper’s respective one-standard-deviation envelopes of 7% and 3° at LIGO and 10% and 10° at Virgo. A direct, best-case zero-response control predicts zero at Hanford irrespective of the donor measurements. [Discovery paper, p. 4](https://arxiv.org/pdf/1710.05832#page=4)
+
+## A source with a measured phase
+
+Virgo’s O3 Newtonian calibrators had optical rotor timing. At 31, 35 and 55 Hz the reported reconstructed-minus-injected phases of the far rotor were +24.7, +21.5 and +33.1 mrad. The interpolated near-rotor phases were +1.5, +3.05 and +16.3 mrad. The authors used the near/far differences and opposite rotations to estimate a shared elevation offset of 5.6 ± 1.3 mm. Their overall systematic phase uncertainties from that geometry and the phase origin were 3.4 and 2.7 mrad for the near and far rotors, with a separate 10 µs readout timing allowance. The follow-up analysis uses the near-rotor and photon-force records to forecast five higher-frequency phases. The inferred extra delay is 5.42 ± 3.77 µs statistically with a shared ±16.8 µs timing allowance. The different 30 Hz signs in the source figure and table are retained. [Source-timed mirror comparison](../../../../gravity/rotating_source/virgo_phase/README.md) A rotor pulls on a suspended mirror through a near field. Applying a port introduced for transverse radiation to these data would require deriving its coupling to that near field, the suspension and the calibrated readout. A filter common to both rotors cancels in a same-frequency phase difference. [Virgo experiment, Tables 5 and 6 and section 8](https://arxiv.org/pdf/2011.03728#page=11)
+
+The Livingston-only fit gave a chirp mass of 1.201858 solar masses and an end time 28.2 ms before the search centre. Its extrapolated phase may rotate appreciably over the high-frequency band. Keep the prespecified two-quadrature score. Before opening the Hanford event projection, also divide 90–230 Hz at 120 and 160 Hz, preserving both quadratures in each of the three intervals. Carry the full six-component covariance across the 68 simultaneous background windows. This secondary check can retain a direction test when positive and negative contributions cancel in the full band. It reuses the same event.
+
+## From the instrument files to the recorded numbers
+
+Use the sky position RA 13h 09m 48.085s, declination −23° 22′ 53.343″. In Earth-fixed coordinates take two orthogonal unit vectors in the sky plane. If an arm has transverse components e and n, its two shear responses are e²−n² and 2en. Take half the difference between the two surveyed arms of each instrument. Write the resulting row Fⱼ. Then Fᴴ = aFᴸ + bFⱽ fixes both donor weights by two linear equations. This works for any pair of incident shear waveforms, including a common filtered waveform. Extending the sheet calculation to the distant merger assumes that these two transverse components describe the arriving wave. The source evolution and its absolute phase are unconstrained in the forecast. [Optical counterpart](https://arxiv.org/abs/1710.05452) · [LAL arm and site survey constants](https://git.ligo.org/lscsoft/lalsuite/-/blob/master/lal/lib/tools/LALDetectors.h) · [Independent detector response](https://git.ligo.org/lscsoft/lalsuite/-/blob/master/lal/lib/tools/DetResponse.c)
+
+Take a 16 s FFT after a one-second raised-cosine taper at each end. Correct each arrival by its geographic light time. Pool the first 512 s control span with four-second Hann windows, half-overlap, and a median Welch spectrum. Divide the common scored frequency kernel by Sᴴ + a²Sᴸ + b²Sⱽ. The complex projection takes the overlap with the equal-mass TaylorF2 filter and rotates into the measured low-band Livingston phase convention. A common fixed scale puts all projections in units of one Livingston background quadrature RMS. Subtract each site’s off-event mean. The two real components keep the sign convention of the installed instruments. The filter defines the observable. Detector geometry alone predicts the linear combination of the two donor readings for any such common filter. [Reduction code](reduce.py) · [Detector tensors, covariance and independent reference](network.py)
+
+Use the sample covariance S of H−aL−bV on 68 disjoint windows matched across the three sites. The prediction covariance is (1+1/68)S since the off-event mean is itself estimated. The two-component statistic is the squared Mahalanobis distance of the event residual. For independent Gaussian windows with common covariance, the 95% threshold is 67 × (0.05^(−2/66) − 1). The six-component control uses the corresponding Hotelling prediction region. Stationarity and the Gaussian-tail approximation enter that interpretation. The sites’ hardware calibration is common across a given site’s projections. The broad-band sensitivity adds each site’s independent gain and phase perturbations as rank-one covariances, using the discovery uncertainties. The collaboration’s full frequency-dependent calibration has additional correlations. Using the finite light paths of a single reflection shifts the two predicted quadratures by (+0.00462, −0.00337) noise units. Moving the sky geometry four seconds earlier shifts forecast minus observation by (−0.01259, −0.00727). The released strain already includes the instruments’ sensing and control calibration. The lower-band phase fit is tied to Livingston. The published network detection supplied the approximate epoch. [Single-reflection transfer](https://arxiv.org/abs/0808.3805) · [Noise-subtracted release and calibration version](https://dcc.ligo.org/LIGO-P1700349/public) · [Discovery calibration](https://arxiv.org/pdf/1710.05832#page=4)
+
+### Reproduce the strain reduction
+
+From the project root, with the three full compressed HDF5 files in the input directory, omit `--download` to run entirely from disk. File checksums, timestamps, all four compact-binary quality bits, the compact-binary injection flag and sample spacing are checked. Livingston’s burst flag changes during the transient. The release includes the collaboration’s glitch subtraction. The 2017 data, optical position and the software versions below identify the retrospective reduction.
+
+```sh
+uv venv --python 3.12 build/contact-wave/env
+uv pip install --python build/contact-wave/env/bin/python lalsuite==7.26.16 numpy==2.3.5 scipy==1.16.3 h5py==3.16.0
+OPENBLAS_NUM_THREADS=1 build/contact-wave/env/bin/python -m foundations.local_dynamics.contact_clock.waves.reduce \
+  --download --inputs build/contact-wave --out build/contact-wave/gw170817.json
+python3 -S -m simulator check --case gw170817-hanford-quadratures --json
+MPLBACKEND=Agg build/contact-wave/env/bin/python -m foundations.local_dynamics.contact_clock.waves.plot \
+  --out build/contact-wave/phase.png
+```
+
+[Published MD5 sums](https://dcc.ligo.org/public/0146/P1700349/001/md5.txt) · [Extracted signed readings and background controls](data/gw170817.json)

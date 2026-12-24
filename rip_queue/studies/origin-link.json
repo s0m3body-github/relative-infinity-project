@@ -1,0 +1,41 @@
+{
+  "title": "Hajduch · Can one pair preparation explain both the links and the receiver?",
+  "stages": [
+    {
+      "name": "link",
+      "recipe": "origin-link",
+      "grid": {
+        "shape": [
+          "diffusion",
+          "linear",
+          "flat",
+          "archive"
+        ],
+        "acceptance": [
+          "count",
+          "fixed"
+        ],
+        "memory": [
+          "redistribute",
+          "published",
+          "iid",
+          "idle"
+        ],
+        "bar": [
+          "accepted",
+          "measured",
+          "rounded",
+          "low",
+          "high"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "origin-link-score",
+      "after": [
+        "link"
+      ]
+    }
+  ]
+}

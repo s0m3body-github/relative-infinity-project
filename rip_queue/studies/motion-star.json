@@ -1,0 +1,34 @@
+{
+  "title": "GR/SR parity · the same angular response in both white dwarfs",
+  "stages": [
+    {
+      "name": "spin",
+      "recipe": "motion-star",
+      "grid": {
+        "material": [
+          "common",
+          "577",
+          "581",
+          "582"
+        ],
+        "law": [
+          "stress",
+          "bare",
+          "unloaded"
+        ],
+        "n": [
+          256,
+          1024,
+          4096
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "motion-star-score",
+      "after": [
+        "spin"
+      ]
+    }
+  ]
+}

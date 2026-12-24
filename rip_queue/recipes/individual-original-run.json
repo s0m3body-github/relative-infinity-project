@@ -1,0 +1,30 @@
+{
+  "title": "GR/SR · Recover the original individual criteria",
+  "description": "Replay the released parity decisions or their physical regression controls",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "ideal",
+        "stage-survival",
+        "priority",
+        "shadow",
+        "eclipse",
+        "orbit",
+        "aperture",
+        "optical"
+      ],
+      "default": "ideal"
+    }
+  },
+  "steps": [
+    {
+      "name": "Replay the released parity decisions or their physical regression controls",
+      "module": "synthesis.relativity.individual.original",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

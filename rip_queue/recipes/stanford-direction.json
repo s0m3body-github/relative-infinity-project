@@ -1,0 +1,12 @@
+{
+  "title": "Directional phase response to the Stanford tungsten mass",
+  "description": "Test one shared axial susceptibility across all nine runs, both detector reductions and a common physical source placement.",
+  "memory_class": "light",
+  "parameters": {
+    "station": {"type": "choice", "choices": ["centre","toward","away","up","down","toward_up","away_up","toward_down","away_down"], "default": "centre"},
+    "resolution": {"type": "choice", "choices": ["coarse","fine"], "default": "fine"}
+  },
+  "steps": [
+    {"name": "Transfer the two angular moments to the observed phases", "module": "rip_queue.priority_checks", "args": ["stanford-direction","{station}","{resolution}"]}
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Compare intermittent and coherent activation of the hydrogen channel field",
+  "description": "Test three outgoing-energy scalings, frozen at 100 eV, before and after the 7:1 encounter. Preserve both endpoint preparations and absolute counts.",
+  "memory_class": "light",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "radial",
+        "angular"
+      ],
+      "default": "radial"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "30",
+        "50",
+        "54"
+      ],
+      "default": "30"
+    }
+  },
+  "steps": [
+    {
+      "name": "Replay the zero-field detector and transfer trained channel phases",
+      "module": "rip_queue.matched_target_field",
+      "args": [
+        "{model}",
+        "{energy}",
+        "transfer"
+      ]
+    }
+  ]
+}

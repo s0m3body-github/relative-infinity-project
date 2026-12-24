@@ -1,0 +1,55 @@
+{
+  "title": "GR/SR parity · J0651 · optical uncertainty across instruments",
+  "stages": [
+    {
+      "name": "resample",
+      "recipe": "motion-draw",
+      "grid": {
+        "aperture": [
+          5,
+          7
+        ],
+        "quality": [
+          "cut",
+          "all"
+        ],
+        "mode": [
+          "roche",
+          "free"
+        ],
+        "fold": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "block": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "motion-optical-score",
+      "after": [
+        "resample"
+      ],
+      "grid": {
+        "kind": [
+          "draw"
+        ]
+      }
+    }
+  ]
+}

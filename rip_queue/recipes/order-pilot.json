@@ -1,0 +1,64 @@
+{
+  "title": "Check midpoint switching and the detector on short trajectories",
+  "description": "Check midpoint switching and the detector on short trajectories",
+  "memory_class": "light",
+  "parameters": {
+    "panel": {
+      "type": "choice",
+      "choices": [
+        "early",
+        "curve",
+        "slopes",
+        "fine",
+        "clock",
+        "space",
+        "mirror"
+      ],
+      "default": "early"
+    },
+    "drive": {
+      "type": "choice",
+      "choices": [
+        "5",
+        "15",
+        "10",
+        "sliding",
+        "forward"
+      ],
+      "default": "5"
+    },
+    "start": {
+      "type": "choice",
+      "choices": [
+        "-3",
+        "0",
+        "3"
+      ],
+      "default": "-3"
+    },
+    "mode": {
+      "type": "choice",
+      "choices": [
+        "pair",
+        "local",
+        "wave"
+      ],
+      "default": "pair"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check midpoint switching and the detector on short trajectories",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.transverse.cloud.resolve.beam.order.paths",
+      "args": [
+        "pilot",
+        "{panel}",
+        "{drive}",
+        "{start}",
+        "{mode}",
+        "0.5",
+        "0"
+      ]
+    }
+  ]
+}

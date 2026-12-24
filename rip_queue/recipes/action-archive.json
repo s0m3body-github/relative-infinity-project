@@ -1,0 +1,53 @@
+{
+  "title": "J1757 clock transfer on 23,627 real arrivals",
+  "description": "Compare nine timing projections from the 2023 archive with the 2026 joint contour. One stellar state per trial at both epochs. Include both shape centres and both distance branches.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "stress",
+        "bare",
+        "unloaded"
+      ],
+      "default": "stress"
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "uniform",
+        "smooth",
+        "peaked",
+        "sine"
+      ],
+      "default": "uniform"
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        100,
+        105,
+        110,
+        115,
+        120,
+        125,
+        130,
+        135,
+        140
+      ],
+      "default": 100
+    }
+  },
+  "steps": [
+    {
+      "name": "J1757 clock transfer on 23,627 real arrivals",
+      "module": "synthesis.relativity.action.archive",
+      "args": [
+        "trial",
+        "{law}",
+        "{shape}",
+        "{radius}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Eliminate arbitrary gravitational strength between Stanford and the torsion periods",
+  "description": "Eliminate arbitrary gravitational strength between Stanford and the torsion periods",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "I",
+        "Iempty",
+        "IIempty",
+        "II",
+        "tu_0_full_low",
+        "tu_0_full_high",
+        "tu_0_bare_low",
+        "tu_0_bare_high",
+        "tu_0_level_low",
+        "tu_0_level_high",
+        "tu_0_swing_low",
+        "tu_0_swing_high",
+        "tu_1_full_low",
+        "tu_1_full_high",
+        "tu_1_bare_low",
+        "tu_1_bare_high",
+        "tu_1_level_low",
+        "tu_1_level_high",
+        "tu_1_swing_low",
+        "tu_1_swing_high",
+        "s_corrected_low",
+        "s_corrected_high",
+        "s_incoming_low",
+        "s_incoming_high",
+        "s_fixed_low",
+        "s_fixed_high",
+        "s_coast_low",
+        "s_coast_high"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Eliminate arbitrary gravitational strength between Stanford and the torsion periods",
+      "module": "synthesis.consolidation.world.reaction.source.laboratory.response.balance.bound",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Search conservative two-shell interactions",
+  "description": "Use twenty-five calibration inputs at 100 eV or diagnose six disputed Williams observations at a common strength.",
+  "memory_class": "light",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "34",
+        "36",
+        "radial",
+        "angular"
+      ],
+      "default": "12"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "100",
+        "54.4"
+      ],
+      "default": "100"
+    },
+    "family": {
+      "type": "choice",
+      "choices": [
+        "quadrupole",
+        "third-shell",
+        "radial-exchange",
+        "exchange-quadrupole",
+        "node-plus",
+        "node-minus",
+        "two-shell-cost",
+        "shared-matrix",
+        "full-matrix"
+      ],
+      "default": "quadrupole"
+    },
+    "shard": {
+      "type": "integer",
+      "min": 0,
+      "max": 7,
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Search conservative two-shell interactions",
+      "module": "rip_queue.matrix_search",
+      "args": [
+        "{model}",
+        "{energy}",
+        "{family}",
+        "{shard}"
+      ]
+    }
+  ]
+}

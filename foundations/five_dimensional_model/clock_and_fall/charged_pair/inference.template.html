@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How much of a source can a clock see?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ef;color:#18323c;font:16px/1.53 system-ui,sans-serif}
+main{width:min(1060px,94%);margin:32px auto 70px}
+h1,h2,p,figure{margin:0 0 .75em}h1{font:500 clamp(31px,5vw,47px)/1.08 Georgia,serif;letter-spacing:-.03em}
+h2{font-size:20px;letter-spacing:-.02em}a{color:#076b68}.eyebrow{font-weight:750;color:#09675f;font-size:12px;letter-spacing:.13em;text-transform:uppercase}
+section{padding:clamp(16px,2.4vw,27px);border:1px solid #d5dad4;border-radius:16px;background:white}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+.figures{display:flex;gap:10px}figure{width:50%;text-align:center}
+svg{display:block;width:100%;height:auto}figcaption{font-size:14px;line-height:1.32}
+label{display:flex;justify-content:space-between;font-size:15px;gap:12px;font-weight:650}
+input{width:100%;accent-color:#076b68;margin:10px 0 16px}
+button{color:#14454e;background:#f3f6f5;padding:7px 12px;border:1px solid #bfceca;border-radius:20px;cursor:pointer;font:inherit;font-size:14px}
+button:hover{background:#d8ece6}.small,small{font-size:14px;color:#496168}output{color:#076b68;font-variant-numeric:tabular-nums}
+.num{display:block;font:500 clamp(20px,3vw,30px)/1.25 Georgia,serif;overflow-wrap:anywhere}
+.reading{border-top:1px solid #d9e0df;padding:12px 0 5px}
+#status{background:#e5f3ed;color:#12534a;padding:10px 12px;border-radius:8px;font-weight:650;margin-top:12px}
+#status[data-mode="low"]{background:#eef1f6;color:#415372}
+#status[data-mode="open"]{background:#fcf1da;color:#7a541c}
+#graph{max-width:530px}summary{cursor:pointer;font-weight:650}details{margin-top:12px}
+@media(max-width:740px){.columns{grid-template-columns:1fr}main{margin-top:18px}}
+</style>
+</head>
+<body><main>
+<p class="eyebrow">Relative Infinity Project &nbsp; / &nbsp; Static charged sources</p>
+<h1>How much of a source can a clock see?</h1>
+<p>Keep the total mass, charge and radius fixed. Along the line through the centre perpendicular to the page, both arrangements give identical clock rates, echoes, pull and tidal forces. Move the receivers into the page’s plane to tell the arrangements apart.</p>
+<div class="columns">
+<section>
+<h2>Two possible arrangements</h2>
+<div class="figures">
+<figure><svg id="first" viewBox="-110 -110 220 220" role="img" aria-label="Two directions toward a source and a gap"></svg><figcaption id="one"></figcaption></figure>
+<figure><svg id="second" viewBox="-110 -110 220 220" role="img" aria-label="Both directions toward sources"></svg><figcaption id="two"></figcaption></figure>
+</div>
+<p class="small">Look down the symmetry axis. The centre sends pulses in two directions. Set the receivers along the solid and dashed rays so the echoes take equally long. Positions shown are schematic.</p>
+<label for="n">Sources in the first arrangement <output id="count"></output></label>
+<input type="range" min="4" max="64" id="n" value="4">
+<label for="time">Round trip on the central clock <output id="duration"></output></label>
+<input type="range" min="1" max="125" id="time" value="100">
+<button id="base">Four vs eight</button> <button id="border">Try the uncertain case</button>
+</section>
+<section>
+<h2>What the receivers can distinguish</h2>
+<p class="small">Each receiver counts incoming pulses per cycle of its own clock. Subtract the dashed-ray reading from the solid-ray reading.</p>
+<div aria-live="polite">
+<div class="reading"><small id="rangeLabel"></small><output class="num" id="interval"></output></div>
+<div class="reading"><small id="zeroLabel"></small><output class="num">0 by symmetry</output></div>
+<p id="status"></p>
+</div>
+<svg id="graph" viewBox="0 0 420 166" role="img" aria-label="Logarithmic contrast bounds against round trip time, with an illustrative detection threshold"></svg>
+<p class="small">The teal band shows the allowed contrast on a log scale. The dashed line marks an illustrative 10⁻¹⁸ resolution. The vertical line marks the selected time.</p>
+<p class="small" id="numerical"></p>
+</section></div>
+<section>
+<h2>Why an extra clock can help</h2>
+<p>All sources are equally far from any point on the axis. The angular averages that determine local tidal forces are also identical. In the plane, one ray faces a source while the other faces a gap. Doubling the source count fills that gap with another source. Rotation then takes one ray exactly onto the other.</p>
+<details><summary>Assumptions and error bounds</summary>
+<p>Each source has the same sign of charge, balanced against its mass. The static geometry has a one-light-second coordinate radius and total mass length one quarter of that radius. Clocks, receivers and reflectors are ideal. Angular alignment is known. The estimate accounts for different receiver radii at equal radar time.</p>
+<p>D2 bounded the ratios with rational arithmetic. The displayed limits are rounded outwards. D1 independently integrated 16 cases. The resolution is a design assumption. This calculation assigns no detection probability and uses no astronomical readings.</p>
+</details>
+</section>
+</main>
+<script>
+const grid=__GRID__, checks=__RAYS__
+const el=id=>document.getElementById(id)
+function diagram(id,m,n,r){
+ let svg='<circle r="92" fill="#f3f7f5" stroke="#bfd3cc"/>'
+ for(let i=0;i<m;i++){
+  const a=2*Math.PI*i/m
+  svg+='<circle cx="'+(92*Math.cos(a))+'" cy="'+(-92*Math.sin(a))+'" r="'+Math.min(8,19/Math.sqrt(m),220/m)+'" fill="#193946"/>'
+ }
+ for(let i=0;i<2;i++){
+  const x=r*Math.cos(i*Math.PI/n),y=-r*Math.sin(i*Math.PI/n)
+  svg+='<path d="M0 0L'+x+' '+y+'" stroke="'+(i?'#b6642d':'#047871')+'" stroke-width="2.6" '+(i?'stroke-dasharray="4 2"':'')+'/><circle cx="'+x+'" cy="'+y+'" r="3" fill="'+(i?'#b6642d':'#047871')+'"/>'
+ }
+ el(id).innerHTML=svg+'<circle r="4.3" fill="#193946"/>'
+}
+function plot(rows,t){
+ const left=48,bottom=135,span=350
+ const low=Math.min(-22,Math.floor(Math.log10(rows[t-1][0]))-4)
+ const x=j=>left+span*(j-1)/124, y=v=>bottom-123*(Math.log10(v)-low)/(-low)
+ const pts=idx=>rows.map((entry,i)=>[x(i+1),Math.min(147,y(entry[idx]))].join(','))
+ let svg='<defs><clipPath id="window"><rect x="48" y="12" width="350" height="123"/></clipPath></defs>'
+ svg+='<g clip-path="url(#window)"><polygon points="'+pts(0).concat(pts(1).reverse()).join(' ')+'" fill="#98d4c3"/><polyline points="'+pts(0).join(' ')+'" fill="none" stroke="#07766b" stroke-width="1.8"/>'
+ svg+='<path d="M48 '+y(1e-18)+'H398" stroke="#a85421" stroke-dasharray="4 3"/><path d="M'+x(t)+' 12V135" stroke="#46616c"/><circle cx="'+x(t)+'" cy="'+y(rows[t-1][0])+'" r="4" fill="#076b68"/></g>'
+ svg+='<path d="M48 12V135H398" stroke="#b6c4c6" fill="none"/><g fill="#415f66" font-size="12"><text x="30" y="15">1</text><text x="1" y="'+(y(1e-18)+4)+'" fill="#a85421">10⁻¹⁸</text><text x="48" y="155">0.01 s</text><text x="190" y="155">Echo time</text><text x="361" y="155">1.25 s</text></g>'
+ el('graph').innerHTML=svg
+}
+function show(){
+ const n=+el('n').value,t=+el('time').value
+ const rows=grid[n-4], [lower,upper,flag]=rows[t-1]
+ el('count').textContent=n
+ el('duration').textContent=(t/100).toFixed(2)+' s'
+ el('one').textContent=n+' sources'
+ el('two').textContent=(2*n)+' sources'
+ diagram('first',n,n,12+34*t/125)
+ diagram('second',2*n,n,12+34*t/125)
+ el('rangeLabel').textContent=n+' sources · predicted contrast bounds'
+ el('zeroLabel').textContent=(2*n)+' sources · predicted contrast'
+ el('interval').textContent=lower+' to '+upper
+ el('status').textContent=flag>0?'The contrast exceeds the assumed resolution.':flag<0?'The contrast falls below the assumed resolution.':'The bounds straddle the assumed resolution.'
+ el('status').dataset.mode=flag>0?'high':flag<0?'low':'open'
+ const check=checks[n+'-'+t]
+ el('numerical').textContent=check?'D1’s direct integration gives '+check.toPrecision(6)+', within D2’s bounds.':'D2’s bounds include the adjustment needed to keep both echo times equal.'
+ plot(rows,t)
+}
+el('n').oninput=el('time').oninput=show
+el('base').onclick=()=>{el('n').value=4;el('time').value=100;show()}
+el('border').onclick=()=>{el('n').value=32;el('time').value=74;show()}
+show()
+</script>
+</body></html>

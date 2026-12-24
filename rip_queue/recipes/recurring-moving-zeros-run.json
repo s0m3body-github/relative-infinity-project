@@ -1,0 +1,73 @@
+{
+  "title": "Measure the initial Thirring spectrum in a bounded angle and rapidity range",
+  "description": "Measure the initial Thirring spectrum in a bounded angle and rapidity range",
+  "memory_class": "light",
+  "parameters": {
+    "separation": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "10",
+        "16"
+      ],
+      "default": "12"
+    },
+    "phase": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "16",
+        "8",
+        "24",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31"
+      ],
+      "default": "0"
+    },
+    "scan": {
+      "type": "choice",
+      "choices": [
+        "16",
+        "32"
+      ],
+      "default": "16"
+    }
+  },
+  "steps": [
+    {
+      "name": "Measure the initial Thirring spectrum in a bounded angle and rapidity range",
+      "module": "synthesis.consolidation.returns.pattern.moving_zeros",
+      "args": [
+        "{separation}",
+        "{phase}",
+        "{scan}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Test independent singlet and triplet responses over the entire strength range",
+  "description": "Bound the measured angular constraints using positive three-mode matrices and a checked separating inequality.",
+  "memory_class": "light",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "34",
+        "36",
+        "radial",
+        "angular"
+      ],
+      "default": "12"
+    },
+    "scope": {
+      "type": "choice",
+      "choices": [
+        "ratios",
+        "100",
+        "backward",
+        "controls",
+        "priority",
+        "measured"
+      ],
+      "default": "ratios"
+    }
+  },
+  "steps": [
+    {
+      "name": "Test independent singlet and triplet responses over the entire strength range",
+      "module": "rip_queue.exchange_moments",
+      "args": [
+        "{model}",
+        "{scope}"
+      ]
+    }
+  ]
+}

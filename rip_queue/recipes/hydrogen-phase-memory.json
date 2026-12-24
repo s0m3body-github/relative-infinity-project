@@ -1,0 +1,30 @@
+{
+  "title": "Test energy-dependent phase memory in the g-orbital return",
+  "description": "Choose a return factor using other energies and forecast the withheld 54.4 eV yields and polarization.",
+  "memory_class": "compact",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": ["constant-phase", "transit-phase", "causal-pole"],
+      "default": "transit-phase"
+    },
+    "label": {
+      "type": "choice",
+      "choices": ["hundred", "old-constant"],
+      "default": "hundred"
+    },
+    "shard": {
+      "type": "integer",
+      "min": 0,
+      "max": 3,
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Fit the phase-memory return outside 54.4 eV",
+      "module": "rip_queue.phase_memory",
+      "args": ["{law}", "{label}", "{shard}"]
+    }
+  ]
+}

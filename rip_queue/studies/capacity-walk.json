@@ -1,0 +1,44 @@
+{
+  "title": "Can the finite exchange reproduce caesium spin and site readings?",
+  "stages": [
+    {
+      "name": "cells",
+      "recipe": "capacity-walk",
+      "grid": {
+        "bits": [
+          12,
+          8,
+          16,
+          20,
+          24
+        ],
+        "parts": [
+          8,
+          256,
+          64,
+          1
+        ],
+        "channel": [
+          "sign",
+          "quarter",
+          "ideal"
+        ],
+        "shard": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "capacity-walk-score",
+      "after": [
+        "cells"
+      ]
+    }
+  ]
+}

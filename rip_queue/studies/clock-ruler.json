@@ -1,0 +1,40 @@
+{
+  "title": "Hajduch · Mercury, a stellar orbit and the shadow from one clock and ruler",
+  "stages": [
+    {
+      "name": "records",
+      "recipe": "clock-ruler",
+      "grid": {
+        "clock": [
+          "one",
+          "limit",
+          "checks",
+          "two",
+          "unequal",
+          "four"
+        ],
+        "ruler": [
+          "inverse",
+          "harmonic"
+        ]
+      }
+    },
+    {
+      "name": "checks",
+      "recipe": "clock-ruler-checks",
+      "grid": {
+        "mode": [
+          "new",
+          "benchmark"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "clock-ruler-score",
+      "after": [
+        "records"
+      ]
+    }
+  ]
+}

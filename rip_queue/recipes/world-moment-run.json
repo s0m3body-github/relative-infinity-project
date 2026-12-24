@@ -1,0 +1,39 @@
+{
+  "title": "Check the nodal force from the same spatial differences as the source",
+  "description": "Check the nodal force from the same spatial differences as the source",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "read-64-step-half",
+        "read-64-step-clock",
+        "read-64-pulse-half",
+        "read-64-pulse-clock",
+        "read-128-step-half",
+        "read-128-step-clock",
+        "read-128-pulse-half",
+        "read-128-pulse-clock",
+        "read-256-step-half",
+        "read-256-step-clock",
+        "read-256-pulse-half",
+        "read-256-pulse-clock",
+        "read-384-step-half",
+        "read-384-step-clock",
+        "read-384-pulse-half",
+        "read-384-pulse-clock"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check the nodal force from the same spatial differences as the source",
+      "module": "synthesis.consolidation.world.reaction.source.instrument",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

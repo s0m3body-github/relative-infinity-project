@@ -1,0 +1,23 @@
+{
+  "title": "Verify the public verdicts, a shared mechanical load and the isolated export",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "world-verify-run",
+      "grid": {
+        "part": [
+          "preview",
+          "public",
+          "load"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "world-verify-score",
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Hajduch · One clock and one material law inside and outside a star",
+  "stages": [
+    {
+      "name": "profiles",
+      "recipe": "consolidation-balance",
+      "grid": {
+        "kappa": [
+          "0",
+          "1",
+          "-1",
+          "0.5",
+          "0.99",
+          "0.999",
+          "1.001",
+          "1.01",
+          "1.5"
+        ],
+        "gas": [
+          "rep4",
+          "rep8",
+          "rep16",
+          "rep2",
+          "rep1",
+          "helium"
+        ],
+        "offset": [
+          "0",
+          "-1",
+          "1"
+        ],
+        "method": [
+          "radial",
+          "fine"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "consolidation-score",
+      "after": [
+        "profiles"
+      ]
+    }
+  ]
+}

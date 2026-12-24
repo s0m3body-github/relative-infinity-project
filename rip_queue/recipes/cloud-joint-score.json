@@ -1,0 +1,44 @@
+{
+  "title": "Cloud joint detector and reference scores",
+  "description": "Join the named completed attempts and score all common controls on one frozen input set.",
+  "datasets": [
+    "williams-solver-results",
+    "hydrogen-validation",
+    "williams-inputs",
+    "pilot-reference",
+    "pilot-support",
+    "hydrogen-twelve"
+  ],
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "mean",
+        "cloud2",
+        "cloud3"
+      ],
+      "default": "mean"
+    },
+    "target": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "34",
+        "36"
+      ],
+      "default": "34"
+    }
+  },
+  "steps": [
+    {
+      "name": "Join signed forecasts and verify comparison controls",
+      "module": "rip_queue.parallel_reductions",
+      "args": [
+        "cloud",
+        "{law}",
+        "{target}"
+      ]
+    }
+  ],
+  "memory_class": "heavy"
+}

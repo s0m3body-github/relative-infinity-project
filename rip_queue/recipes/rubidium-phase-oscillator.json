@@ -1,0 +1,12 @@
+{
+  "title": "Oscillatory material phase with a signed return",
+  "description": "Set a shared returned fraction from Florence and the 4.31 cm upper reading. Reserve the other Stanford readings and keep the original position-dependent errors.",
+  "memory_class": "light",
+  "parameters": {
+    "resolution": {"type": "choice", "choices": ["coarse", "fine"], "default": "fine"},
+    "damping": {"type": "integer", "min": 25, "max": 800, "default": 100}
+  },
+  "steps": [
+    {"name": "Search the half-period and returned fraction at fixed damping", "module": "rip_queue.material_phase", "args": ["oscillator", "{resolution}", "{damping}"]}
+  ]
+}

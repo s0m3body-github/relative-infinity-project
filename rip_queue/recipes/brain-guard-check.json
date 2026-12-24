@@ -1,0 +1,13 @@
+{
+  "title": "Check Brain quota recovery and fan protection",
+  "description": "Reproduce SQLite contention in a disposable database with simulated hardware and quota writes.",
+  "memory_class": "light",
+  "parameters": {},
+  "steps": [
+    {
+      "name": "Exercise thermal safeguards and database recovery",
+      "module": "unittest",
+      "args": ["discover", "-s", "ansible/brain-health", "-p", "test_*.py", "-v"]
+    }
+  ]
+}

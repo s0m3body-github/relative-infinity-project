@@ -1,0 +1,40 @@
+{
+  "title": "Bound a shared causal clock response at a fixed source placement",
+  "description": "Shared prompt, delay, exponential and damped modes scored on Stanford and both Florence experiments.",
+  "memory_class": "light",
+  "parameters": {
+    "resolution": {
+      "type": "choice",
+      "choices": [
+        "coarse",
+        "fine"
+      ],
+      "default": "coarse"
+    },
+    "placement": {
+      "type": "choice",
+      "choices": [
+        "centre",
+        "left",
+        "right",
+        "above",
+        "below",
+        "ne",
+        "nw",
+        "se",
+        "sw"
+      ],
+      "default": "centre"
+    }
+  },
+  "steps": [
+    {
+      "name": "Bound a shared causal clock response at a fixed source placement",
+      "module": "rip_queue.clock_kernel_bank",
+      "args": [
+        "{resolution}",
+        "{placement}"
+      ]
+    }
+  ]
+}

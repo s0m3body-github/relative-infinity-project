@@ -1,0 +1,51 @@
+{
+  "title": "Compare signed histories and exchange both detector channels",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "recurring-cosmos-signed-residual-run",
+      "grid": {
+        "part": [
+          "mean",
+          "ring_full",
+          "B_base",
+          "B_long",
+          "B_source",
+          "B_fine",
+          "B_coarse",
+          "B_time",
+          "B_strong",
+          "B_short",
+          "C_base",
+          "C_long",
+          "C_source",
+          "C_fine",
+          "C_coarse",
+          "C_time",
+          "C_strong",
+          "C_short",
+          "flip_AB_24_0",
+          "flip_AB_24_1",
+          "flip_AB_48_0",
+          "flip_AB_48_1",
+          "flip_AB_96_0",
+          "flip_AB_96_1",
+          "flip_AC_24_0",
+          "flip_AC_24_1",
+          "flip_AC_48_0",
+          "flip_AC_48_1",
+          "flip_AC_96_0",
+          "flip_AC_96_1"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "recurring-cosmos-signed-residual-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

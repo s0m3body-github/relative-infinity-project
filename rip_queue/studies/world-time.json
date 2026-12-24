@@ -1,0 +1,69 @@
+{
+  "title": "Unfitted time step on two previous and two reserved pulse lengths",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "world-time-run",
+      "grid": {
+        "part": [
+          "tests",
+          "faces-64-4",
+          "faces-64-5",
+          "faces-64-7",
+          "faces-64-8",
+          "faces-128-4",
+          "faces-128-5",
+          "faces-128-7",
+          "faces-128-8",
+          "faces-256-4",
+          "faces-256-5",
+          "faces-256-7",
+          "faces-256-8",
+          "faces-384-4",
+          "faces-384-5",
+          "faces-384-7",
+          "faces-384-8",
+          "middle-64-4",
+          "middle-64-5",
+          "middle-64-7",
+          "middle-64-8",
+          "middle-128-4",
+          "middle-128-5",
+          "middle-128-7",
+          "middle-128-8",
+          "middle-256-4",
+          "middle-256-5",
+          "middle-256-7",
+          "middle-256-8",
+          "middle-384-4",
+          "middle-384-5",
+          "middle-384-7",
+          "middle-384-8",
+          "corners-64-4",
+          "corners-64-5",
+          "corners-64-7",
+          "corners-64-8",
+          "corners-128-4",
+          "corners-128-5",
+          "corners-128-7",
+          "corners-128-8",
+          "corners-256-4",
+          "corners-256-5",
+          "corners-256-7",
+          "corners-256-8",
+          "corners-384-4",
+          "corners-384-5",
+          "corners-384-7",
+          "corners-384-8"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "world-time-score",
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

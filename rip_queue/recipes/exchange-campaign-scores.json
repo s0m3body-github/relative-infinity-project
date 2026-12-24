@@ -1,0 +1,25 @@
+{
+  "title": "Verify joint evidence at fixed physical preparations",
+  "description": "Check the angular inequalities, cross-apparatus ranges or held collision panels from complete parent receipts.",
+  "memory_class": "light",
+  "parameters": {
+    "scope": {
+      "type": "choice",
+      "choices": [
+        "moments",
+        "clock",
+        "matrix"
+      ],
+      "default": "moments"
+    }
+  },
+  "steps": [
+    {
+      "name": "Verify joint evidence at fixed physical preparations",
+      "module": "rip_queue.exchange_campaign_scores",
+      "args": [
+        "{scope}"
+      ]
+    }
+  ]
+}

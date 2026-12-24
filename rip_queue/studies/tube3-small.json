@@ -1,0 +1,46 @@
+{
+  "title": "Hajduch · Resolve time and uniform shifts again on the finer mesh",
+  "stages": [
+    {
+      "name": "transfer",
+      "recipe": "tube3-small",
+      "grid": {
+        "drive": [
+          "5",
+          "15"
+        ],
+        "level": [
+          "finequarter"
+        ],
+        "mode": [
+          "pair"
+        ],
+        "twist": [
+          "-0.5",
+          "0.5"
+        ],
+        "block": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "tube3-small-score",
+      "after": [
+        "transfer"
+      ]
+    }
+  ]
+}

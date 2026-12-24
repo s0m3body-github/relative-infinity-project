@@ -1,0 +1,41 @@
+{
+  "title": "Finite input budgets in a Lorentz invariant causal diamond",
+  "description": "Test the mean field and its squared signal at a zero and two nonzero amplitudes. Keep the same Poisson events for all four rules.",
+  "memory_class": "light",
+  "parameters": {
+    "mu": {
+      "type": "choice",
+      "choices": [
+        16,
+        64,
+        256,
+        512
+      ],
+      "default": 16
+    },
+    "shard": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Finite input budgets in a Lorentz invariant causal diamond",
+      "module": "gravity.material_universality.exchange_clock.capacity.diamond",
+      "args": [
+        "{mu}",
+        "{shard}"
+      ]
+    }
+  ]
+}

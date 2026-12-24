@@ -1,0 +1,50 @@
+{
+  "title": "Transport · momentum and optical phase",
+  "description": "Resolve the two reported lattice depths using a plane wave expansion and integrated velocity. Preserve both measured slopes, the turn, reversal and no-drive controls.",
+  "memory_class": "light",
+  "parameters": {
+    "path": {
+      "type": "choice",
+      "choices": [
+        "forward",
+        "sliding",
+        "backward",
+        "pass20",
+        "turn20",
+        "pass30",
+        "turn30",
+        "fixed",
+        "fast2",
+        "fast5",
+        "fast12",
+        "fast30"
+      ],
+      "default": "forward"
+    },
+    "grid": {
+      "type": "choice",
+      "choices": [
+        "initial",
+        "base",
+        "time",
+        "deep",
+        "space",
+        "momentum",
+        "wide",
+        "midpoint"
+      ],
+      "default": "initial"
+    }
+  },
+  "steps": [
+    {
+      "name": "Transport · momentum and optical phase",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.spectral",
+      "args": [
+        "trial",
+        "{path}",
+        "{grid}"
+      ]
+    }
+  ]
+}

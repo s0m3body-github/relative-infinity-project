@@ -1,0 +1,51 @@
+{
+  "title": "Test frequency-dependent storage on two white-dwarf clocks",
+  "description": "Retain the original and Brown J0651 calibrations, linked geometry, eleven journal eclipses, prompt reference and J1539 spectroscopic gravity.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "constant",
+        "slow",
+        "fast"
+      ],
+      "default": "constant"
+    },
+    "limit": {
+      "type": "choice",
+      "choices": [
+        "0.125",
+        "0.25",
+        "junction"
+      ],
+      "default": "0.125"
+    },
+    "profile": {
+      "type": "choice",
+      "choices": [
+        "equal",
+        "thermal"
+      ],
+      "default": "equal"
+    },
+    "shard": {
+      "type": "integer",
+      "min": 0,
+      "max": 1,
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Carry the common stellar response to both binaries",
+      "module": "rip_queue.stellar_storage",
+      "args": [
+        "{law}",
+        "{limit}",
+        "{profile}",
+        "{shard}"
+      ]
+    }
+  ]
+}

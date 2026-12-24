@@ -1,0 +1,12 @@
+{
+  "title": "Causal phase return in the Stanford and Florence rubidium experiments",
+  "description": "Use the short Florence reading to bound a common phase delay at Stanford and cover the full 5 mm Stanford source-position ball.",
+  "memory_class": "light",
+  "parameters": {
+    "resolution": {"type": "choice", "choices": ["coarse", "fine"], "default": "fine"},
+    "configuration": {"type": "choice", "choices": ["nominal", "apex-plus-mm", "spacing-plus-mm", "apex-later-ms"], "default": "nominal"}
+  },
+  "steps": [
+    {"name": "Integrate the signed source phases and bound every positive normalized delay response", "module": "rip_queue.material_phase", "args": ["{resolution}", "{configuration}"]}
+  ]
+}

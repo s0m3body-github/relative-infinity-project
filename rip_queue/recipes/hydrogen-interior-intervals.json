@@ -1,0 +1,27 @@
+{
+  "title": "Check the continuous strengths at the disputed Williams angles",
+  "description": "Bound rational amplitudes on subdivided strength intervals including zero and the blocked limit. Keep unresolved intervals explicit.",
+  "memory_class": "light",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "34",
+        "36",
+        "angular",
+        "radial"
+      ],
+      "default": "34"
+    }
+  },
+  "steps": [
+    {
+      "name": "Bound selected angular counts and the two-angle quotient",
+      "module": "rip_queue.interior_intervals",
+      "args": [
+        "{model}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Trace both published Tu frequency contrasts to the periods symbols and timing bounds",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "world-periods-run",
+      "grid": {
+        "part": [
+          "tests",
+          "previous",
+          "I",
+          "Iempty",
+          "IIempty",
+          "II"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "world-periods-score",
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

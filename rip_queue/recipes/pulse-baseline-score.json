@@ -1,0 +1,25 @@
+{
+  "title": "Clock transfer · reserved clocks",
+  "description": "Evaluate the unchanged clean criterion and separate every instrument sensitivity.",
+  "memory_class": "light",
+  "parameters": {
+    "study": {
+      "type": "choice",
+      "choices": [
+        "baselines",
+        "distance"
+      ],
+      "default": "baselines"
+    }
+  },
+  "steps": [
+    {
+      "name": "Clock transfer · reserved clocks",
+      "module": "foundations.five_dimensional_model.clock_and_fall.charged_pair.pulse.distance",
+      "args": [
+        "score",
+        "{study}"
+      ]
+    }
+  ]
+}

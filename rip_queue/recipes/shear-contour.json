@@ -1,0 +1,72 @@
+{
+  "title": "Measure signed distances from both joint J0614 contours with and without spin",
+  "description": "Measure signed distances from both joint J0614 contours with and without spin",
+  "memory_class": "light",
+  "parameters": {
+    "name": {
+      "type": "choice",
+      "choices": [
+        "early",
+        "late",
+        "plain",
+        "stiff",
+        "softer",
+        "stiffer",
+        "lower",
+        "upper",
+        "delayed"
+      ],
+      "default": "early"
+    },
+    "axis": {
+      "type": "choice",
+      "choices": [
+        "count",
+        "areal"
+      ],
+      "default": "count"
+    },
+    "block": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Measure signed distances from both joint J0614 contours with and without spin",
+      "module": "synthesis.consolidation.shear.contours",
+      "args": [
+        "{name}",
+        "{axis}",
+        "{block}"
+      ]
+    }
+  ]
+}

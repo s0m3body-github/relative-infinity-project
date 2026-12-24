@@ -1,0 +1,44 @@
+{
+  "title": "Sgr A* · reserved triangles",
+  "description": "Keep the same S2 scale across each nominal fit and its orientation reversal. Retain all calibration sensitivities.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "harmonic",
+        "exp",
+        "gr"
+      ],
+      "default": "harmonic"
+    },
+    "case": {
+      "type": "choice",
+      "choices": [
+        "primary",
+        "correlated",
+        "flagged",
+        "frame-0",
+        "frame-1",
+        "frame-2",
+        "frame-3",
+        "frame-4",
+        "frame-5",
+        "frame-6",
+        "frame-7"
+      ],
+      "default": "primary"
+    }
+  },
+  "steps": [
+    {
+      "name": "Sgr A* · reserved triangles",
+      "module": "synthesis.relativity.parity.closure",
+      "args": [
+        "panel",
+        "{law}",
+        "{case}"
+      ]
+    }
+  ]
+}

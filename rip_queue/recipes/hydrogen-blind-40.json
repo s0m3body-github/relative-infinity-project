@@ -1,0 +1,25 @@
+{
+  "title": "Freeze absolute hydrogen excitation predictions on the complete blind 40 eV angular grid",
+  "description": "Couple the independently solved incident atom to all nine protected successors, both pure clocks and the original angular controls. Save every predicted summed count on the absolute scale.",
+  "memory_class": "compact",
+  "parameters": {
+    "atom": {
+      "type": "choice",
+      "choices": [
+        "34",
+        "36"
+      ],
+      "default": "34"
+    }
+  },
+  "steps": [
+    {
+      "name": "Publish frozen absolute excitation on all 156 angles",
+      "module": "rip_queue.encounter_grafe",
+      "args": [
+        "{atom}",
+        "40"
+      ]
+    }
+  ]
+}

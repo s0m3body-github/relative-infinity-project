@@ -1,0 +1,38 @@
+{
+  "title": "J0651 · can Keck test the thermal spin limit?",
+  "stages": [
+    {
+      "name": "profiles",
+      "recipe": "j0651-rotation-trial",
+      "grid": {
+        "setting": [
+          "nominal",
+          "wide",
+          "curved",
+          "broad",
+          "closer_quadrature",
+          "lower_aperture"
+        ],
+        "line": [
+          "MgII",
+          "MgI"
+        ],
+        "aperture": [
+          5,
+          7
+        ],
+        "order": [
+          24,
+          48
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "j0651-rotation-score",
+      "after": [
+        "profiles"
+      ]
+    }
+  ]
+}

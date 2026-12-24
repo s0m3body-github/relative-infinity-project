@@ -1,0 +1,30 @@
+{
+  "title": "Score transferred orbital returns against yields and polarization",
+  "memory_class": "compact",
+  "parameters": {
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "54.4",
+        "50",
+        "16.5",
+        "30",
+        "100"
+      ],
+      "default": "54.4"
+    }
+  },
+  "steps": [
+    {
+      "name": "Score transferred orbital returns against yields and polarization",
+      "module": "rip_queue.g_return",
+      "args": [
+        "score",
+        "{energy}"
+      ]
+    }
+  ],
+  "datasets": [
+    "hydrogen-detectors"
+  ]
+}

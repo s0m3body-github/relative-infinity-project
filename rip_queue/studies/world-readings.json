@@ -1,0 +1,51 @@
+{
+  "title": "Compare the reduced equations on the original instruments",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "world-readings-run",
+      "grid": {
+        "part": [
+          "tests",
+          "control",
+          "laboratory",
+          "ideal.clocks",
+          "ideal.redshift",
+          "ideal.atoms",
+          "ideal.lines",
+          "ideal.solar",
+          "ideal.mercury",
+          "ideal.shadow",
+          "ideal.spectra",
+          "ideal.distant",
+          "ideal.pulsars",
+          "ideal.arrivals",
+          "ideal.survey",
+          "ideal.structure",
+          "ideal.overlap",
+          "stage-survival.clocks",
+          "stage-survival.redshift",
+          "stage-survival.atoms",
+          "stage-survival.lines",
+          "stage-survival.solar",
+          "stage-survival.mercury",
+          "stage-survival.shadow",
+          "stage-survival.spectra",
+          "stage-survival.distant",
+          "stage-survival.pulsars",
+          "stage-survival.arrivals",
+          "stage-survival.survey",
+          "stage-survival.structure",
+          "stage-survival.overlap"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "world-readings-score",
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

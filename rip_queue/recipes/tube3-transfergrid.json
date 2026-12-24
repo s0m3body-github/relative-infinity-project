@@ -1,0 +1,70 @@
+{
+  "title": "Twelfth-order spatial check of both slow transfers",
+  "description": "Check paired local and wave states or recorded CCD pixels under fixed apparatus controls.",
+  "memory_class": "light",
+  "parameters": {
+    "drive": {
+      "type": "choice",
+      "choices": [
+        "forward",
+        "sliding"
+      ],
+      "default": "forward"
+    },
+    "level": {
+      "type": "choice",
+      "choices": [
+        "transferfine"
+      ],
+      "default": "transferfine"
+    },
+    "mode": {
+      "type": "choice",
+      "choices": [
+        "local",
+        "wave"
+      ],
+      "default": "local"
+    },
+    "twist": {
+      "type": "choice",
+      "choices": [
+        "-0.5",
+        "0.5"
+      ],
+      "default": "-0.5"
+    },
+    "block": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Twelfth-order spatial check of both slow transfers",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.transverse.cloud.resolve.paired",
+      "args": [
+        "run",
+        "{drive}",
+        "{level}",
+        "{mode}",
+        "{twist}",
+        "{block}"
+      ]
+    }
+  ]
+}

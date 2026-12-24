@@ -1,0 +1,41 @@
+{
+  "title": "Estimate the energy of a radial mismatch from a seismic Earth model",
+  "description": "Estimate the energy of a radial mismatch from a seismic Earth model",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "speeds-1",
+        "speeds-2",
+        "speeds-4",
+        "speeds-8",
+        "speeds-16",
+        "speeds-32",
+        "speeds-64",
+        "speeds-128",
+        "speeds-256",
+        "moduli-1",
+        "moduli-2",
+        "moduli-4",
+        "moduli-8",
+        "moduli-16",
+        "moduli-32",
+        "moduli-64",
+        "moduli-128",
+        "moduli-256"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Estimate the energy of a radial mismatch from a seismic Earth model",
+      "module": "synthesis.consolidation.world.expansion.elastic",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

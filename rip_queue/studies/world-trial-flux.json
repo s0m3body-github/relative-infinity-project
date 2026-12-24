@@ -1,0 +1,57 @@
+{
+  "title": "Use the measured sum of both Stanford images to predict the oscillating difference",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "world-trial-flux-run",
+      "grid": {
+        "part": [
+          "tests",
+          "blue_blue_signed_4",
+          "blue_blue_signed_8",
+          "blue_blue_positive_4",
+          "blue_blue_positive_8",
+          "blue_plot_signed_4",
+          "blue_plot_signed_8",
+          "blue_plot_positive_4",
+          "blue_plot_positive_8",
+          "blue_red_signed_4",
+          "blue_red_signed_8",
+          "blue_red_positive_4",
+          "blue_red_positive_8",
+          "plot_blue_signed_4",
+          "plot_blue_signed_8",
+          "plot_blue_positive_4",
+          "plot_blue_positive_8",
+          "plot_plot_signed_4",
+          "plot_plot_signed_8",
+          "plot_plot_positive_4",
+          "plot_plot_positive_8",
+          "plot_red_signed_4",
+          "plot_red_signed_8",
+          "plot_red_positive_4",
+          "plot_red_positive_8",
+          "red_blue_signed_4",
+          "red_blue_signed_8",
+          "red_blue_positive_4",
+          "red_blue_positive_8",
+          "red_plot_signed_4",
+          "red_plot_signed_8",
+          "red_plot_positive_4",
+          "red_plot_positive_8",
+          "red_red_signed_4",
+          "red_red_signed_8",
+          "red_red_positive_4",
+          "red_red_positive_8"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "world-trial-flux-score",
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

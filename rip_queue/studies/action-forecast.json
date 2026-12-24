@@ -1,0 +1,40 @@
+{
+  "title": "J1757 conditional timing forecasts for six omitted years",
+  "stages": [
+    {
+      "name": "models",
+      "recipe": "action-forecast",
+      "grid": {
+        "law": [
+          "stress",
+          "bare",
+          "unloaded"
+        ],
+        "shape": [
+          "uniform",
+          "smooth",
+          "peaked",
+          "sine"
+        ],
+        "radius": [
+          100,
+          105,
+          110,
+          115,
+          120,
+          125,
+          130,
+          135,
+          140
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "action-forecast-score",
+      "after": [
+        "models"
+      ]
+    }
+  ]
+}

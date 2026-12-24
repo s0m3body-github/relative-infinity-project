@@ -1,0 +1,33 @@
+{
+  "title": "Hydrogen optical scale under the original training errors",
+  "description": "Enclose all fitted strengths under the 25 original one-bar and two-pixel intervals and propagate them to the absolute 2p count.",
+  "datasets": [
+    "hydrogen-validation",
+    "williams-inputs",
+    "pilot-reference",
+    "pilot-support",
+    "hydrogen-twelve",
+    "coupled-exit-matrices"
+  ],
+  "parameters": {
+    "target": {
+      "type": "choice",
+      "choices": [
+        "small",
+        "primary",
+        "control"
+      ],
+      "default": "primary"
+    }
+  },
+  "steps": [
+    {
+      "name": "Enclose the calibration and detector on 8192 strength cells",
+      "module": "rip_queue.exit_uncertainty",
+      "args": [
+        "{target}"
+      ]
+    }
+  ],
+  "memory_class": "light"
+}

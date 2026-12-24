@@ -1,0 +1,33 @@
+{
+  "title": "Compare cosmic clock and light histories on the thirteen DESI distances",
+  "description": "Compare cosmic clock and light histories on the thirteen DESI distances",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "p0",
+        "p1",
+        "p3",
+        "p10",
+        "p50",
+        "p100",
+        "m1",
+        "m3",
+        "m10",
+        "m50",
+        "m100"
+      ],
+      "default": "p0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare cosmic clock and light histories on the thirteen DESI distances",
+      "module": "synthesis.consolidation.world.expansion.standards.survey",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

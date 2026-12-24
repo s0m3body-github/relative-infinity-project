@@ -1,0 +1,11 @@
+{
+  "title": "Four lunar campaigns under one early material calibration",
+  "description": "Propagate the conditional early orbit, lag and core friction displacement through every telescope and epoch, with a paired DE421 reduction.",
+  "memory_class": "light", "datasets": ["lunar-kernels"],
+  "parameters": {
+    "model": {"type":"choice", "choices":["combined","figure","combined_reversed"], "default":"combined"},
+    "resolution": {"type":"choice", "choices":["nominal","fine"], "default":"nominal"},
+    "setting": {"type":"integer", "min":0,"max":16,"default":0}
+  },
+  "steps": [{"name":"Propagate four lunar panels and their signed controls", "module":"rip_queue.lunar_alternatives", "args":["{model}","{resolution}","{setting}"]}]
+}

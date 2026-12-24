@@ -1,0 +1,108 @@
+{
+  "title": "Hajduch · Can the clock also set the ruler and the fall of a star?",
+  "stages": [
+    {
+      "name": "material",
+      "recipe": "support-body",
+      "grid": {
+        "law": [
+          "once1",
+          "fixed1",
+          "limit",
+          "once2",
+          "every2",
+          "fixed2",
+          "once4",
+          "every4",
+          "fixed4",
+          "once8",
+          "every8",
+          "fixed8",
+          "once64",
+          "every64",
+          "fixed64"
+        ]
+      }
+    },
+    {
+      "name": "stars",
+      "recipe": "support-fluid",
+      "grid": {
+        "law": [
+          "once1",
+          "fixed1",
+          "limit",
+          "once2",
+          "every2",
+          "fixed2",
+          "once4",
+          "every4",
+          "fixed4",
+          "once8",
+          "every8",
+          "fixed8",
+          "once64",
+          "every64",
+          "fixed64"
+        ],
+        "gas": [
+          "middle",
+          "stiff",
+          "soft"
+        ],
+        "band": [
+          "dense",
+          "dilute",
+          "medium",
+          "light"
+        ],
+        "method": [
+          "radius",
+          "enthalpy"
+        ]
+      }
+    },
+    {
+      "name": "regressions",
+      "recipe": "simulator-tests"
+    },
+    {
+      "name": "measurements",
+      "recipe": "measurement-replay",
+      "grid": {
+        "preparation": [
+          "ideal",
+          "stage-survival"
+        ],
+        "case": [
+          "all"
+        ]
+      }
+    },
+    {
+      "name": "priority",
+      "recipe": "parity-register",
+      "grid": {
+        "preparation": [
+          "ideal",
+          "stage-survival"
+        ]
+      }
+    },
+    {
+      "name": "pulsar",
+      "recipe": "support-structure",
+      "after": [
+        "stars"
+      ]
+    },
+    {
+      "name": "comparison",
+      "recipe": "support-review",
+      "after": [
+        "material",
+        "pulsar"
+      ]
+    }
+  ]
+}

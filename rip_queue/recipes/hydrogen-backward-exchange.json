@@ -1,0 +1,11 @@
+{
+  "title": "Can finite low-wave exchange restore the backward hydrogen excitation?",
+  "description": "Reconstruct coherent and random-sign transfers from the dipole or ground channel to 2s on three angular-momentum windows. Retain the frozen 5–16 phases, absolute orbital counts, signed photon correlations and independent beam energies.",
+  "memory_class": "light",
+  "datasets": ["hydrogen-validation", "williams-inputs"],
+  "parameters": {
+    "model": {"type": "choice", "choices": ["34", "36", "radial", "angular"], "default": "34"},
+    "energy": {"type": "choice", "choices": ["16.5", "50", "54", "54.4", "100"], "default": "54.4"}
+  },
+  "steps": [{"name": "Rotate the outgoing flux and verify the full signed detector at an off-grid strength", "module": "rip_queue.backward_exchange", "args": ["{model}", "{energy}"]}]
+}

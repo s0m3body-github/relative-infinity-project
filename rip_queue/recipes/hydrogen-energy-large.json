@@ -1,0 +1,60 @@
+{
+  "title": "Propagate the remaining partial waves for the frozen energy scan",
+  "description": "Frozen eight-reading interaction with both spins and the archived open-channel tolerance. Intermediate beam energies are forecasts.",
+  "memory_class": "large",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "34",
+        "36"
+      ],
+      "default": "34"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "49",
+        "49.5",
+        "49.9",
+        "50",
+        "50.1",
+        "50.5",
+        "51",
+        "52",
+        "53",
+        "53.8",
+        "54",
+        "54.2",
+        "54.3",
+        "54.35",
+        "54.4",
+        "54.45",
+        "54.5",
+        "54.6",
+        "55.2",
+        "55.5",
+        "56"
+      ],
+      "default": "49"
+    },
+    "block": {
+      "type": "integer",
+      "min": 0,
+      "max": 13,
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Propagate the remaining partial waves for the frozen energy scan",
+      "module": "rip_queue.shape_energy_scan",
+      "args": [
+        "high",
+        "{model}",
+        "{energy}",
+        "{block}"
+      ]
+    }
+  ]
+}

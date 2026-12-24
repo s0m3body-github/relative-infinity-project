@@ -1,0 +1,33 @@
+{
+  "title": "J0651 · sensitivity to the secondary radius",
+  "stages": [
+    {
+      "name": "radii",
+      "recipe": "j0651-radius-trial",
+      "grid": {
+        "setting": [
+          "nominal",
+          "sequence",
+          "inclusive",
+          "ensemble",
+          "fine"
+        ],
+        "radius": [
+          5,
+          7
+        ],
+        "shape": [
+          "roche",
+          "free_modulation"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "j0651-radius-score",
+      "after": [
+        "radii"
+      ]
+    }
+  ]
+}

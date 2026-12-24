@@ -1,0 +1,62 @@
+{
+  "title": "Two sources sharing one causal field",
+  "description": "Hold the events and marks fixed across source switches. Score linearity, two detector readings and the cost of selecting incoming signals.",
+  "memory_class": "light",
+  "parameters": {
+    "mu": {
+      "type": "choice",
+      "choices": [
+        64,
+        256,
+        512,
+        1024
+      ],
+      "default": 64
+    },
+    "side": {
+      "type": "choice",
+      "choices": [
+        2,
+        4,
+        8
+      ],
+      "default": 2
+    },
+    "offset": {
+      "type": "choice",
+      "choices": [
+        0,
+        2,
+        5,
+        8
+      ],
+      "default": 0
+    },
+    "shard": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Two sources sharing one causal field",
+      "module": "gravity.material_universality.exchange_clock.capacity.overlap",
+      "args": [
+        "{mu}",
+        "{side}",
+        "{offset}",
+        "{shard}"
+      ]
+    }
+  ]
+}

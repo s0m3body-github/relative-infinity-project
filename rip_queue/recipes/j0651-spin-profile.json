@@ -1,0 +1,64 @@
+{
+  "title": "J0651 · optical cost of exactly overlapping decay rates",
+  "description": "Constrain the two timing intervals while profiling Gemini brightness and geometry",
+  "memory_class": "light",
+  "parameters": {
+    "setting": {
+      "type": "choice",
+      "choices": [
+        "nominal",
+        "sequence",
+        "inclusive",
+        "ensemble",
+        "fine"
+      ],
+      "default": "nominal"
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        5,
+        7
+      ],
+      "default": 5
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "roche",
+        "free_modulation"
+      ],
+      "default": "roche"
+    },
+    "goal": {
+      "type": "choice",
+      "choices": [
+        "shared",
+        "overlap",
+        "central"
+      ],
+      "default": "shared"
+    },
+    "initial": {
+      "type": "choice",
+      "choices": [
+        "optical",
+        "interval"
+      ],
+      "default": "optical"
+    }
+  },
+  "steps": [
+    {
+      "name": "Constrain the two timing intervals while profiling Gemini brightness and geometry",
+      "module": "synthesis.relativity.individual.spin.profile",
+      "args": [
+        "{setting}",
+        "{radius}",
+        "{shape}",
+        "{goal}",
+        "{initial}"
+      ]
+    }
+  ]
+}

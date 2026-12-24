@@ -10,6 +10,7 @@ from pathlib import Path
 from statistics import median
 
 from .. import records, readout
+from synthesis.counterexamples.components import decisions
 from . import experiment, mixture, original as molecular, reproduce
 
 
@@ -239,8 +240,6 @@ def excitation_report():
 
 
 def results(folder, destination):
-    from synthesis.counterexamples.components import decisions
-
     output, summary = fitted_model()
     result = dict(summary)
     folder.mkdir(exist_ok=True, parents=True)

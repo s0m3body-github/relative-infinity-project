@@ -1,0 +1,27 @@
+{
+  "title": "Check original settings, reserved heights and detector controls from the stored trials",
+  "description": "Re-evaluate the exact input receipts of one completed study.",
+  "memory_class": "medium",
+  "parameters": {
+    "study": {
+      "type": "choice",
+      "choices": [
+        "steer",
+        "cloud",
+        "coupled",
+        "fountain",
+        "reentry"
+      ],
+      "default": "steer"
+    }
+  },
+  "steps": [
+    {
+      "name": "Review the original packets",
+      "module": "synthesis.consolidation.world.reaction.source.laboratory.response.crossing.review",
+      "args": [
+        "{study}"
+      ]
+    }
+  ]
+}

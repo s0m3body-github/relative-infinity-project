@@ -1,0 +1,72 @@
+{
+  "title": "Score the frozen hydrogen wave against the withheld 140 degree readings",
+  "memory_class": "compact",
+  "parameters": {
+    "panel": {
+      "type": "choice",
+      "choices": [
+        "yields",
+        "polarization",
+        "joint",
+        "other-beams"
+      ],
+      "default": "yields"
+    },
+    "group": {
+      "type": "choice",
+      "choices": [
+        "core",
+        "four"
+      ],
+      "default": "core"
+    },
+    "family": {
+      "type": "choice",
+      "choices": [
+        "singlet-p",
+        "triplet-p",
+        "singlet-p-d",
+        "fixed-singlet-p",
+        "all"
+      ],
+      "default": "singlet-p"
+    },
+    "law": {
+      "type": "choice",
+      "choices": [
+        "constant",
+        "constant-transit-phase"
+      ],
+      "default": "constant"
+    },
+    "cap": {
+      "type": "choice",
+      "choices": [
+        "2",
+        "8"
+      ],
+      "default": "2"
+    },
+    "count": {
+      "type": "integer",
+      "min": 1,
+      "max": 512,
+      "default": 1
+    }
+  },
+  "steps": [
+    {
+      "name": "Score the frozen hydrogen wave against the withheld 140 degree readings",
+      "module": "rip_queue.withheld_wave",
+      "args": [
+        "reduce",
+        "{panel}",
+        "{group}",
+        "{family}",
+        "{law}",
+        "{cap}",
+        "{count}"
+      ]
+    }
+  ]
+}

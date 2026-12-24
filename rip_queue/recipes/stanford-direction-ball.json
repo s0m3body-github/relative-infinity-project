@@ -1,0 +1,12 @@
+{
+  "title": "Directional tungsten phase throughout the surveyed placement ball",
+  "description": "Bound the phase with one common 5 mm displacement in three dimensions, including opposite sides of the sector bisector.",
+  "memory_class": "light",
+  "parameters": {
+    "reading": {"type": "choice", "choices": ["upper-431","upper-895","wide-control","upper-control"], "default": "upper-431"},
+    "resolution": {"type": "choice", "choices": ["coarse","fine"], "default": "fine"}
+  },
+  "steps": [
+    {"name": "Bound the phase and its directional contribution throughout the ball", "module": "rip_queue.priority_checks", "args": ["stanford-direction-ball","{reading}","{resolution}"]}
+  ]
+}

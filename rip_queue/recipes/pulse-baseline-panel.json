@@ -1,0 +1,39 @@
+{
+  "title": "Clock transfer · material panel",
+  "description": "Verify all 32 fields and aggregate signed receiver errors at each speed.",
+  "memory_class": "light",
+  "parameters": {
+    "n": {
+      "type": "choice",
+      "choices": [
+        256,
+        512,
+        768
+      ],
+      "default": 256
+    },
+    "material": {
+      "type": "choice",
+      "choices": [
+        "rigid",
+        "free",
+        "drive",
+        "field",
+        "opposed",
+        "aligned"
+      ],
+      "default": "rigid"
+    }
+  },
+  "steps": [
+    {
+      "name": "Clock transfer · material panel",
+      "module": "foundations.five_dimensional_model.clock_and_fall.charged_pair.pulse.distance",
+      "args": [
+        "panel",
+        "{n}",
+        "{material}"
+      ]
+    }
+  ]
+}

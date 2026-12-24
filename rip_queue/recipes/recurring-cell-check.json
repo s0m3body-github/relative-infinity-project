@@ -1,0 +1,16 @@
+{
+  "title": "Check bounded root proposals and both previous slow cases",
+  "description": "Verify spectral calibration and forbid integration outside a winding cell",
+  "memory_class": "light",
+  "parameters": {},
+  "steps": [
+    {
+      "name": "Run spectral regressions",
+      "module": "foundations.local_dynamics.cell_growth.check",
+      "args": [
+        "synthesis.consolidation.returns.pattern.test_bound_roots",
+        "synthesis.consolidation.returns.pattern.test_moving_zeros"
+      ]
+    }
+  ]
+}

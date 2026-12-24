@@ -1,0 +1,67 @@
+{
+  "title": "Does weight act on both channels as a common phase?",
+  "description": "Test the scalar phase alternative with the same held moving clocks, phase costs and opposite gradients as the mixing perturbation.",
+  "memory_class": "light",
+  "parameters": {
+    "mrad": {
+      "type": "choice",
+      "choices": [
+        150,
+        50,
+        300
+      ],
+      "default": 150
+    },
+    "depth": {
+      "type": "choice",
+      "choices": [
+        18,
+        6,
+        12,
+        22
+      ],
+      "default": 18
+    },
+    "law": {
+      "type": "choice",
+      "choices": [
+        "phase",
+        "inertia",
+        "compensated"
+      ],
+      "default": "phase"
+    },
+    "bits": {
+      "type": "choice",
+      "choices": [
+        24,
+        16,
+        28,
+        32
+      ],
+      "default": 24
+    },
+    "shard": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Does weight act on both channels as a common phase?",
+      "module": "gravity.material_universality.exchange_clock.capacity.potential",
+      "args": [
+        "{mrad}",
+        "{depth}",
+        "{law}",
+        "{bits}",
+        "{shard}"
+      ]
+    }
+  ]
+}

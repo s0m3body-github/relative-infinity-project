@@ -1,0 +1,40 @@
+{
+  "title": "Directional clocks and Lorentz symmetry in three dimensions",
+  "description": "Compare ordered, time-symmetric and cyclic transport. Track angular splitting and test whether a nonlinear boost preserves additive exchange.",
+  "memory_class": "light",
+  "parameters": {
+    "order": {
+      "type": "choice",
+      "choices": [
+        "ordered",
+        "palindrome",
+        "cycle"
+      ],
+      "default": "ordered"
+    },
+    "repeats": {
+      "type": "choice",
+      "choices": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "default": 1
+    }
+  },
+  "steps": [
+    {
+      "name": "Directional clocks and Lorentz symmetry in three dimensions",
+      "module": "gravity.material_universality.exchange_clock.capacity.axes",
+      "args": [
+        "{order}",
+        "{repeats}"
+      ]
+    }
+  ]
+}

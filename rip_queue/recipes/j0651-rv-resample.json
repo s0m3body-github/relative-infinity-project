@@ -1,0 +1,54 @@
+{
+  "title": "J0651 · localize velocity shifts and repeat the MMT error calibration",
+  "description": "Compare Gaussian and block residual errors on a thousand mock campaigns",
+  "memory_class": "light",
+  "parameters": {
+    "weight": {
+      "type": "choice",
+      "choices": [
+        "quoted",
+        "extra15",
+        "estimated"
+      ],
+      "default": "quoted"
+    },
+    "noise": {
+      "type": "choice",
+      "choices": [
+        "gaussian",
+        "exposure",
+        "orbit",
+        "shifted"
+      ],
+      "default": "gaussian"
+    },
+    "chunk": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare Gaussian and block residual errors on a thousand mock campaigns",
+      "module": "synthesis.relativity.individual.spin.inertia.diagnostics.spectroscopy",
+      "args": [
+        "resample",
+        "{weight}",
+        "{noise}",
+        "{chunk}"
+      ]
+    }
+  ]
+}

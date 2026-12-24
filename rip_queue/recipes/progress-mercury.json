@@ -1,0 +1,63 @@
+{
+  "title": "Mercury · motion from the clock action",
+  "description": "Calibrate on 593 early passes, predict 220 MESSENGER ranges. Vary the solar shape, integration step and velocity coupling. Retain all 13 station drift controls.",
+  "memory_class": "light",
+  "datasets": [
+    "lunar-kernels"
+  ],
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "gr",
+        "add",
+        "smooth",
+        "linear",
+        "lead",
+        "half",
+        "reverse",
+        "tenth",
+        "minus-tenth",
+        "percent",
+        "minus-percent",
+        "milli",
+        "minus-milli",
+        "two-milli",
+        "minus-two-milli",
+        "half-milli",
+        "minus-half-milli",
+        "small",
+        "minus-small"
+      ],
+      "default": "gr"
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "central",
+        "low",
+        "high"
+      ],
+      "default": "central"
+    },
+    "resolution": {
+      "type": "choice",
+      "choices": [
+        "nominal",
+        "fine"
+      ],
+      "default": "nominal"
+    }
+  },
+  "steps": [
+    {
+      "name": "Mercury · motion from the clock action",
+      "module": "gravity.material_universality.exchange_clock.capacity.progression.matter.mercury",
+      "args": [
+        "{law}",
+        "{shape}",
+        "{resolution}"
+      ]
+    }
+  ]
+}

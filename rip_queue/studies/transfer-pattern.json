@@ -1,0 +1,45 @@
+{
+  "title": "GR/SR parity · an S2 clock and a rotating emission pattern",
+  "stages": [
+    {
+      "name": "pattern",
+      "recipe": "transfer-pattern",
+      "grid": {
+        "law": [
+          "harmonic",
+          "exp",
+          "gr",
+          "alternating"
+        ],
+        "case": [
+          "primary",
+          "correlated",
+          "frame-0"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "scale": [
+          "nominal",
+          "near",
+          "far",
+          "fast",
+          "slow"
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "transfer-pattern-score",
+      "after": [
+        "pattern"
+      ]
+    }
+  ]
+}

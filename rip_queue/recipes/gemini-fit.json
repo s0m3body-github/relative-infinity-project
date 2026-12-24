@@ -1,0 +1,47 @@
+{
+  "title": "J0651 · held Gemini eclipse predictions",
+  "description": "Train eclipse geometries and predict a whole set of reserved orbits",
+  "memory_class": "light",
+  "parameters": {
+    "setting": {
+      "type": "choice",
+      "choices": [
+        "nominal",
+        "sequence",
+        "inclusive",
+        "ensemble",
+        "fine"
+      ],
+      "default": "nominal"
+    },
+    "fold": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "default": 0
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        5,
+        7
+      ],
+      "default": 5
+    }
+  },
+  "steps": [
+    {
+      "name": "Train eclipse geometries and predict a whole set of reserved orbits",
+      "module": "synthesis.relativity.individual.photometry.fits",
+      "args": [
+        "{setting}",
+        "{fold}",
+        "{radius}"
+      ]
+    }
+  ]
+}

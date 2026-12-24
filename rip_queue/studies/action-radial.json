@@ -1,0 +1,37 @@
+{
+  "title": "Two-body action and timing deformation",
+  "stages": [
+    {
+      "name": "models",
+      "recipe": "action-radial",
+      "grid": {
+        "law": [
+          "alternate",
+          "exponential",
+          "dressed",
+          "reference"
+        ],
+        "fraction": [
+          1,
+          5,
+          10,
+          20,
+          35,
+          48,
+          50,
+          52,
+          75,
+          90,
+          99
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "action-radial-score",
+      "after": [
+        "models"
+      ]
+    }
+  ]
+}

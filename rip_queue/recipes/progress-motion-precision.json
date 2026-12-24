@@ -1,0 +1,33 @@
+{
+  "title": "S2 · trajectory precision and material-clock controls",
+  "description": "Check the three matter actions at two orbit tolerances with all readings held fixed. Include the two lithium experiments.",
+  "memory_class": "light",
+  "parameters": {
+    "panel": {
+      "type": "choice",
+      "choices": [
+        "primary",
+        "correlated",
+        "flagged",
+        "frame-0",
+        "frame-1",
+        "frame-2",
+        "frame-3",
+        "frame-4",
+        "frame-5",
+        "frame-6",
+        "frame-7"
+      ],
+      "default": "primary"
+    }
+  },
+  "steps": [
+    {
+      "name": "S2 · trajectory precision and material-clock controls",
+      "module": "gravity.material_universality.exchange_clock.capacity.progression.matter.stellar",
+      "args": [
+        "{panel}"
+      ]
+    }
+  ]
+}

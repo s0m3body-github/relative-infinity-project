@@ -1,0 +1,75 @@
+{
+  "title": "Calibrate clocks from the exchanged phases before, during and after a journey",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "recurring-cosmos-signals-run",
+      "grid": {
+        "part": [
+          "384_inferred_0.375_right_96",
+          "384_inferred_0.375_left_96",
+          "384_inferred_0.25_right_96",
+          "384_inferred_0.25_left_96",
+          "128_inferred_0.375_right_96",
+          "128_inferred_0.375_left_96",
+          "384_equal_0.375_right_96",
+          "384_equal_0.375_left_96",
+          "384_equal_0.25_right_96",
+          "384_equal_0.25_left_96",
+          "128_equal_0.375_right_96",
+          "128_equal_0.375_left_96",
+          "384_passive_0.375_right_96",
+          "384_passive_0.375_left_96",
+          "384_passive_0.25_right_96",
+          "384_passive_0.25_left_96",
+          "128_passive_0.375_right_96",
+          "128_passive_0.375_left_96",
+          "384_inferred_0.375_right_48",
+          "384_inferred_0.375_left_48",
+          "384_inferred_0.25_right_48",
+          "384_inferred_0.25_left_48",
+          "128_inferred_0.375_right_48",
+          "128_inferred_0.375_left_48",
+          "384_equal_0.375_right_48",
+          "384_equal_0.375_left_48",
+          "384_equal_0.25_right_48",
+          "384_equal_0.25_left_48",
+          "128_equal_0.375_right_48",
+          "128_equal_0.375_left_48",
+          "384_passive_0.375_right_48",
+          "384_passive_0.375_left_48",
+          "384_passive_0.25_right_48",
+          "384_passive_0.25_left_48",
+          "128_passive_0.375_right_48",
+          "128_passive_0.375_left_48",
+          "384_inferred_0.375_right_24",
+          "384_inferred_0.375_left_24",
+          "384_inferred_0.25_right_24",
+          "384_inferred_0.25_left_24",
+          "128_inferred_0.375_right_24",
+          "128_inferred_0.375_left_24",
+          "384_equal_0.375_right_24",
+          "384_equal_0.375_left_24",
+          "384_equal_0.25_right_24",
+          "384_equal_0.25_left_24",
+          "128_equal_0.375_right_24",
+          "128_equal_0.375_left_24",
+          "384_passive_0.375_right_24",
+          "384_passive_0.375_left_24",
+          "384_passive_0.25_right_24",
+          "384_passive_0.25_left_24",
+          "128_passive_0.375_right_24",
+          "128_passive_0.375_left_24"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "recurring-cosmos-signals-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

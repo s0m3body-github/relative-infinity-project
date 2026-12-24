@@ -1,0 +1,32 @@
+{
+  "title": "Hajduch · Spatial check of the signed dwell effect",
+  "stages": [
+    {
+      "name": "transfer",
+      "recipe": "contact-map-space",
+      "grid": {
+        "ms": [
+          "2.5",
+          "5"
+        ],
+        "level": [
+          "fineTime",
+          "s64",
+          "s96",
+          "s128"
+        ],
+        "arm": [
+          "pre",
+          "post"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "contact-map-space-score",
+      "after": [
+        "transfer"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "preparation": "stage-survival",
+  "cases": 261,
+  "published": 261,
+  "scores": {
+    "PASS/PASS": 132,
+    "GAP/GAP": 83,
+    "GAP/PASS": 33,
+    "PASS/GAP": 13
+  },
+  "differences": [],
+  "target_changes": [],
+  "targets": {
+    "open_targets": 52,
+    "merged_targets": 2,
+    "protocols_to_review": [],
+    "reference_passing_cases": 165
+  },
+  "merged": [
+    {
+      "case": "hydrogen-material-p-total",
+      "scope": "case",
+      "setting": "",
+      "candidate": false,
+      "reference": true,
+      "status": "merged",
+      "replay": null,
+      "absolute_scale": {
+        "interval": [
+          1.916999837220492,
+          3.0300000000000002
+        ],
+        "hajduch": {
+          "value": 2.3510586221993313,
+          "inside": true,
+          "support": "gap",
+          "minus_james": 0.22105880306545123,
+          "minus_williams": -0.4389413778006688
+        },
+        "standard": {
+          "value": 2.8526,
+          "inside": true,
+          "support": "williams",
+          "minus_james": 0.7226001808661198,
+          "minus_williams": 0.06259999999999977
+        }
+      },
+      "original_status": "open"
+    },
+    {
+      "case": "hydrogen-pair-optical-scale",
+      "scope": "calibration",
+      "setting": "Independent Williams 1981 total 2p, printed two-error interval",
+      "candidate": false,
+      "reference": true,
+      "status": "merged",
+      "replay": null,
+      "absolute_scale": {
+        "interval": [
+          1.916999837220492,
+          3.0300000000000002
+        ],
+        "hajduch": {
+          "value": 2.308587453385633,
+          "inside": true,
+          "support": "james",
+          "minus_james": 0.17858763425175317,
+          "minus_williams": -0.48141254661436683
+        },
+        "standard": {
+          "value": 2.8526,
+          "inside": true,
+          "support": "williams",
+          "minus_james": 0.7226001808661198,
+          "minus_williams": 0.06259999999999977
+        }
+      },
+      "original_status": "open"
+    }
+  ],
+  "lunar": {
+    "metrics": {
+      "n": 358,
+      "nights": 80,
+      "mean_m": -0.009368604072595205,
+      "rms_m": 0.0566150567352845,
+      "equal_night_rms_m": 0.05933631440298063,
+      "night_mean_rms_m": 0.044750118442650186,
+      "median_m": -0.00356303376072191
+    },
+    "fine": {
+      "n": 358,
+      "nights": 80,
+      "mean_m": -0.009285370108586105,
+      "rms_m": 0.05653231704415873,
+      "equal_night_rms_m": 0.05928949040081802,
+      "night_mean_rms_m": 0.044660071486790895,
+      "median_m": -0.0037829544184390077
+    },
+    "refinement": {
+      "n": 358,
+      "nights": 80,
+      "mean_m": -0.0000832339640090989,
+      "rms_m": 0.0006207711312216902,
+      "equal_night_rms_m": 0.0006416216969119999,
+      "night_mean_rms_m": 0.00043401683848970926,
+      "median_m": -0.00011037019005759666
+    },
+    "calibration": {
+      "training_points": 3676,
+      "last_training": "2018-12-24T07:04:50.0000000",
+      "calibration_sha256": "db3447d64529dbfe18caa3dad4d8d59d3c65d60efe74d14527cc7b0be967c56d",
+      "forecast_sha256": "3a9b3970d6fe8681ba61746172814f418c460db7a56b7fd3dc86a9dd9b4a6044",
+      "retrospective": true
+    }
+  },
+  "probe_differences": {
+    "stanford-ring-bragg-narrow": {
+      "numeric_count": 11,
+      "non_numeric_or_structure": [],
+      "largest_changes": [
+        {
+          "field": "/common_transverse_position/seven_cm_sigma/1",
+          "original": 1.7314230941245812,
+          "replay": 1.7314230941245827,
+          "delta": 1.5543122344752192E-15
+        },
+        {
+          "field": "/common_transverse_position/minimum_worst_statistical_pull",
+          "original": 2.368513200612237,
+          "replay": 2.3685132006122385,
+          "delta": 1.3322676295501878E-15
+        },
+        {
+          "field": "/common_transverse_position/minimum_excess_rad",
+          "original": 0.007923971947378691,
+          "replay": 0.007923971947378802,
+          "delta": 1.1102230246251565E-16
+        },
+        {
+          "field": "/common_transverse_position/observables/1/seven_cm_rad",
+          "original": 0.31169762119446204,
+          "replay": 0.3116976211944621,
+          "delta": 5.551115123125783E-17
+        }
+      ],
+      "scored_fields": []
+    },
+    "three-cloud-gravity-phase": {
+      "numeric_count": 23,
+      "non_numeric_or_structure": [],
+      "largest_changes": [
+        {
+          "field": "/metrics/residual_in_statistical_errors",
+          "original": -9.813849676105955,
+          "replay": -9.813849676103734,
+          "delta": 2.220446049250313E-12
+        },
+        {
+          "field": "/comparison/model_distance_pct",
+          "original": 3.0985335389109665E-8,
+          "replay": 3.098557617487318E-8,
+          "delta": 2.407857635175596E-13
+        },
+        {
+          "field": "/comparison/hajduch_error_pct",
+          "original": 1.0642164839442565,
+          "replay": 1.0642164839440158,
+          "delta": -2.4069635173873394E-13
+        },
+        {
+          "field": "/lower_to_upper_gradient/1/predicted_upper",
+          "original": 0.21143951055335464,
+          "replay": 0.21143951055332533,
+          "delta": -2.930988785010413E-14
+        }
+      ],
+      "scored_fields": [
+        {
+          "field": "/comparison/model_distance_pct",
+          "original": 3.0985335389109665E-8,
+          "replay": 3.098557617487318E-8,
+          "delta": 2.407857635175596E-13
+        },
+        {
+          "field": "/comparison/hajduch_error_pct",
+          "original": 1.0642164839442565,
+          "replay": 1.0642164839440158,
+          "delta": -2.4069635173873394E-13
+        },
+        {
+          "field": "/comparison/hajduch_rmse",
+          "original": 0.005888309805663572,
+          "replay": 0.00588830980566224,
+          "delta": -1.3322676295501878E-15
+        },
+        {
+          "field": "/comparison/max_abs_model_difference",
+          "original": 1.7144186070794376E-10,
+          "replay": 1.714431929755733E-10,
+          "delta": 1.3322676295501878E-15
+        },
+        {
+          "field": "/comparison/points/0/hajduch",
+          "original": 0.5474116901943364,
+          "replay": 0.5474116901943378,
+          "delta": 1.3322676295501878E-15
+        },
+        {
+          "field": "/comparison/points/0/hajduch_minus_observed",
+          "original": -0.005888309805663572,
+          "replay": -0.00588830980566224,
+          "delta": 1.3322676295501878E-15
+        },
+        {
+          "field": "/comparison/points/0/hajduch_minus_standard",
+          "original": 1.7144186070794376E-10,
+          "replay": 1.714431929755733E-10,
+          "delta": 1.3322676295501878E-15
+        },
+        {
+          "field": "/comparison/rmse_hajduch_minus_standard",
+          "original": -1.7144186070794376E-10,
+          "replay": -1.714431929755733E-10,
+          "delta": -1.3322676295501878E-15
+        }
+      ]
+    },
+    "tungsten-source-phase": {
+      "numeric_count": 23,
+      "non_numeric_or_structure": [],
+      "largest_changes": [
+        {
+          "field": "/metrics/residual_microrad",
+          "original": -1240.4054761471218,
+          "replay": -1240.4054761515627,
+          "delta": -4.440835255081765E-9
+        },
+        {
+          "field": "/metrics/residual_in_statistical_errors",
+          "original": -19.688975811859073,
+          "replay": -19.688975811929566,
+          "delta": -7.049294481475954E-11
+        },
+        {
+          "field": "/comparison/model_distance_pct",
+          "original": 0.0000011767288834537045,
+          "replay": 0.0000011767296940277637,
+          "delta": 8.105740591894808E-13
+        },
+        {
+          "field": "/comparison/hajduch_error_pct",
+          "original": 0.22640507349318667,
+          "replay": 0.22640507349399724,
+          "delta": 8.105738302788268E-13
+        }
+      ],
+      "scored_fields": [
+        {
+          "field": "/comparison/model_distance_pct",
+          "original": 0.0000011767288834537045,
+          "replay": 0.0000011767296940277637,
+          "delta": 8.105740591894808E-13
+        },
+        {
+          "field": "/comparison/hajduch_error_pct",
+          "original": 0.22640507349318667,
+          "replay": 0.22640507349399724,
+          "delta": 8.105738302788268E-13
+        },
+        {
+          "field": "/comparison/hajduch_rmse",
+          "original": 0.0012404054761471217,
+          "replay": 0.0012404054761515626,
+          "delta": 4.440892098500626E-15
+        },
+        {
+          "field": "/comparison/max_abs_model_difference",
+          "original": 6.44694453377781E-9,
+          "replay": 6.446948974669908E-9,
+          "delta": 4.440892098500626E-15
+        },
+        {
+          "field": "/comparison/points/0/hajduch",
+          "original": 0.5466295945238528,
+          "replay": 0.5466295945238484,
+          "delta": -4.440892098500626E-15
+        },
+        {
+          "field": "/comparison/points/0/hajduch_minus_observed",
+          "original": -0.0012404054761471217,
+          "replay": -0.0012404054761515626,
+          "delta": -4.440892098500626E-15
+        },
+        {
+          "field": "/comparison/points/0/hajduch_minus_standard",
+          "original": -6.44694453377781E-9,
+          "replay": -6.446948974669908E-9,
+          "delta": -4.440892098500626E-15
+        },
+        {
+          "field": "/comparison/rmse_hajduch_minus_standard",
+          "original": 6.44694453377781E-9,
+          "replay": 6.446948974669908E-9,
+          "delta": 4.440892098500626E-15
+        }
+      ]
+    }
+  },
+  "probe_hashes": {
+    "tungsten-source-phase": {
+      "previous": "bf2074986ad1e7dc4c93f12ce467a3f1cc68c9c29025bbcda44b60cd3e7de4f5",
+      "actual": "07ed38d8b0f88871c65582b758e72428b11b6fd2ffb8cbc00855b5adc90cc9e7"
+    },
+    "three-cloud-gravity-phase": {
+      "previous": "f0745f5ed815512e647705e578b82bc1553521514a045e8980d37ac2d013a22a",
+      "actual": "238ea62f5673e5ebbbae2a32f0958b0b8e0232d53cb5b52e2e748cdd20cde6b9"
+    },
+    "stanford-ring-bragg-narrow": {
+      "previous": "64eaab642f02685c81ffba74c2767827c63c9508495282a92a9ae542387b13a0",
+      "actual": "3854b3149505b2c09c7c8b7f04fc2c4e2fff15ac4baa08b1b65b6cbeadcb7b51"
+    }
+  },
+  "parent_inputs": {
+    "d68511b699a145fb8c00e1a127323a7d": "3fde39a000d34405f7559fba6c51e588cc56d558c180d52c7f52dfca547a0e2a"
+  },
+  "simulation_inputs": {
+    "gravity/orbits/lunar_echo/attitude/data/rotation.csv": "3a9b3970d6fe8681ba61746172814f418c460db7a56b7fd3dc86a9dd9b4a6044",
+    "gravity/orbits/lunar_echo/attitude/rotation.py": "21065901d17a83eb3029469dc6fb3255bac9cea53e64f64164a562f0ec598614",
+    "quantum/electron_current/collision_light/response/prompt_light/adjudication.py": "72cfefc831a42daec4632a99019a2c4b01af29ea4ea84336ef9be085ba7376ca",
+    "simulator/evidence.py": "eb6303e8fd68544361330e4242fd8dc413cea98824c7ab28e13946ca67f45087",
+    "simulator/parity.py": "ee234e57886250706c19ff97c03bcac5d871d512186277938e8c00f300958f36",
+    "simulator/test_absolute_scale.py": "a34ce467032ada87fffda24caddcb6afa57c35c54ce76d9b50fa422c62c1a4be",
+    "simulator/test_combined_rotation.py": "7ece1ad33ce3e52649ba590985076e7a06be956b8c88f9c50427a4cb994a3064",
+    "synthesis/counterexamples/priority.csv": "603e3d9e85178f1246d750de67c16b1d2b8f0c9c3beb93009744910506e39291"
+  },
+  "tests": "same code checks on ideal preparation",
+  "edition_sha": "567876644cac20b139f99f9be2b602a86e42a5731ef74f5d1762139cafd83c3b",
+  "overlay_sha": "7a5af91d1db9d7c9795710af706b9dce13050933d2b46a8911402d919ac69d71",
+  "missing": [],
+  "added": [
+    "lunar-combined-rotation"
+  ],
+  "changed_common": [
+    "stanford-ring-bragg-narrow",
+    "three-cloud-gravity-phase",
+    "tungsten-source-phase"
+  ],
+  "previous_cases": 260,
+  "previous_scores": {
+    "PASS/PASS": 131,
+    "GAP/GAP": 83,
+    "GAP/PASS": 33,
+    "PASS/GAP": 13
+  }
+}

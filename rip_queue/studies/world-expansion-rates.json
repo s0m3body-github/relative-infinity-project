@@ -1,0 +1,48 @@
+{
+  "title": "Test independent expansion loads on clocks, solar GM and eight binary systems",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "world-expansion-rates-run",
+      "grid": {
+        "part": [
+          "tests",
+          "clock",
+          "solar",
+          "previous",
+          "j0737",
+          "j0348",
+          "j0651",
+          "j1012",
+          "j1738",
+          "j1757",
+          "b1913",
+          "j2222",
+          "distance-central-0",
+          "distance-central-3",
+          "distance-central-4",
+          "distance-lowLow-0",
+          "distance-lowLow-3",
+          "distance-lowLow-4",
+          "distance-lowHigh-0",
+          "distance-lowHigh-3",
+          "distance-lowHigh-4",
+          "distance-highLow-0",
+          "distance-highLow-3",
+          "distance-highLow-4",
+          "distance-highHigh-0",
+          "distance-highHigh-3",
+          "distance-highHigh-4"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "world-expansion-rates-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

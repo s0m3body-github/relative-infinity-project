@@ -1,0 +1,23 @@
+{
+  "title": "Freeze the common resonance before reading either held angle",
+  "description": "Hold every 60 and 90 degree reading outside training. Use the same real symmetric interaction on both atom representations.",
+  "memory_class": "compact",
+  "parameters": {
+    "action": {
+      "type": "choice",
+      "choices": [
+        "freeze"
+      ],
+      "default": "freeze"
+    }
+  },
+  "steps": [
+    {
+      "name": "Freeze the common resonance before reading either held angle",
+      "module": "rip_queue.shape_poles",
+      "args": [
+        "freeze"
+      ]
+    }
+  ]
+}

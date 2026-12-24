@@ -1,0 +1,68 @@
+--- a/source/background.c
++++ b/source/background.c
+@@ -118,7 +118,7 @@
+    The owning Python calculation writes a uniform log(a) table in the run directory.
+-   Column order: mass ratio, extra baryon energy, kinetic energy, kinetic pressure
+-   derivative. The last three densities are multiplied by a^3/rho_crit,0. */
++   After mass ratio: electron excess energy, scalar energy, dP/dln(a), scalar
++   pressure. Each of the last four columns has units rho_crit,0 / a^3. */
+-struct exchange_epoch { double q, baryon, kinetic, dpressure; };
++struct exchange_epoch { double q, baryon, field, dpressure, pressure; };
+ static struct exchange_epoch exchange_rows[8193];
+ static int exchange_count = 0;
+ static double exchange_start;
+@@ -135,8 +135,8 @@
+   }
+   for (int i = 0; i < size; i++) {
+     struct exchange_epoch *r = exchange_rows+i;
+-    if (fscanf(fp, "%lf %lf %lf %lf", &r->q, &r->baryon, &r->kinetic, &r->dpressure) != 4 ||
+-        !(r->q > 0.) || !(r->kinetic >= 0.)) {
++    if (fscanf(fp, "%lf %lf %lf %lf %lf", &r->q, &r->baryon, &r->field, &r->dpressure, &r->pressure) != 5 ||
++        !(r->q > 0.) || !(r->field >= 0.)) {
+       fclose(fp);
+       class_stop(pba->error_message, "Invalid electron history at row %d", i);
+     }
+@@ -148,13 +148,21 @@
+ 
+ static struct exchange_epoch exchange_at(double log_a) {
+   double offset = (1. - log_a / exchange_start) * (exchange_count - 1);
+-  if (offset <= 0.) return exchange_rows[0];
++  if (offset <= 0.) {
++    struct exchange_epoch r = exchange_rows[0];
++    /* Frozen incoming potential is constant per physical volume. */
++    double volume = exp(3.*(log_a-exchange_start));
++    r.field *= volume;
++    r.pressure *= volume;
++    return r;
++  }
+   if (offset >= exchange_count - 1) return exchange_rows[exchange_count-1];
+   int i = (int)offset;
+   double f = offset - i;
+   struct exchange_epoch a = exchange_rows[i], b = exchange_rows[i+1];
+   struct exchange_epoch r = {a.q + f*(b.q-a.q), a.baryon + f*(b.baryon-a.baryon),
+-                             a.kinetic + f*(b.kinetic-a.kinetic), a.dpressure + f*(b.dpressure-a.dpressure)};
++                             a.field + f*(b.field-a.field), a.dpressure + f*(b.dpressure-a.dpressure),
++                             a.pressure + f*(b.pressure-a.pressure)};
+   return r;
+ }
+ 
+@@ -477,8 +485,8 @@
+   struct exchange_epoch flow = exchange_at(log(a));
+   double density_unit = pow(pba->H0,2) / pow(a,3);
+   pvecback[pba->index_bg_rho_b] += density_unit * flow.baryon;
+-  rho_tot += density_unit * flow.kinetic;
+-  p_tot += density_unit * flow.kinetic;
++  rho_tot += density_unit * flow.field;
++  p_tot += density_unit * flow.pressure;
+   dp_dloga += density_unit * flow.dpressure;
+   rho_tot += pvecback[pba->index_bg_rho_b];
+   p_tot += 0;
+@@ -582,7 +590,7 @@
+   /* Lambda */
+   if (pba->has_lambda == _TRUE_) {
+     pvecback[pba->index_bg_rho_lambda] = pba->Omega0_lambda * pow(pba->H0,2);
+-    pvecback[pba->index_bg_rho_lambda] -= exchange_rows[exchange_count-1].kinetic * pow(pba->H0,2);
++    pvecback[pba->index_bg_rho_lambda] -= exchange_rows[exchange_count-1].field * pow(pba->H0,2);
+     rho_tot += pvecback[pba->index_bg_rho_lambda];
+     p_tot -= pvecback[pba->index_bg_rho_lambda];
+   }

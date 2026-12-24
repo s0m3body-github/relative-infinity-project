@@ -1,0 +1,53 @@
+{
+  "title": "Earth to Double Pulsar spin transfer",
+  "description": "Solve the same stellar state over the intersecting calibration boxes at 32768 shells. Remove both Shapiro shapes together and predict the allowed tilt from the remaining readings. Radius in tenths of a km.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "stress",
+        "bare",
+        "unloaded"
+      ],
+      "default": "stress"
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "uniform",
+        "smooth",
+        "peaked",
+        "sine"
+      ],
+      "default": "uniform"
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        100,
+        105,
+        110,
+        115,
+        120,
+        125,
+        130,
+        135,
+        140
+      ],
+      "default": 100
+    }
+  },
+  "steps": [
+    {
+      "name": "Earth to Double Pulsar spin transfer",
+      "module": "synthesis.relativity.double.transfer",
+      "args": [
+        "scan",
+        "{law}",
+        "{shape}",
+        "{radius}"
+      ]
+    }
+  ]
+}

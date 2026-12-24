@@ -1,0 +1,46 @@
+{
+  "title": "Two clocks · new waveforms, drift, noise and detector delays",
+  "stages": [
+    {
+      "name": "records",
+      "recipe": "pulse-receivers",
+      "grid": {
+        "drive": [
+          "chirp",
+          "double",
+          "smooth"
+        ],
+        "shape": [
+          "narrow",
+          "broad"
+        ],
+        "mode": [
+          "supported",
+          "unsupported"
+        ],
+        "speed": [
+          "0.8",
+          "0.9",
+          "1"
+        ],
+        "samples": [
+          256,
+          1024
+        ],
+        "block": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "pulse-receivers-score",
+      "after": [
+        "records"
+      ]
+    }
+  ]
+}

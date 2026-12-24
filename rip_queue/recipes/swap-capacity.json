@@ -1,0 +1,55 @@
+{
+  "title": "Compare four phase-sensitive rates on a detuned quantum swap",
+  "description": "Fit the resonant control and transfer to the measured detuning sweep with separate calibration and test shots and durations.",
+  "memory_class": "compact",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "current",
+        "population",
+        "inphase",
+        "signed"
+      ],
+      "default": "current"
+    },
+    "strength": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "0.125",
+        "0.5",
+        "0.75"
+      ],
+      "default": "0"
+    },
+    "split": {
+      "type": "choice",
+      "choices": [
+        "interleaved",
+        "later"
+      ],
+      "default": "interleaved"
+    },
+    "calibration": {
+      "type": "choice",
+      "choices": [
+        "nominal",
+        "shifted"
+      ],
+      "default": "nominal"
+    }
+  },
+  "steps": [
+    {
+      "name": "Predict omitted swap waveforms",
+      "module": "rip_queue.swap_capacity",
+      "args": [
+        "{law}",
+        "{strength}",
+        "{split}",
+        "{calibration}"
+      ]
+    }
+  ]
+}

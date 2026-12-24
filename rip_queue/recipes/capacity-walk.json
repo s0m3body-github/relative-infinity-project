@@ -1,0 +1,61 @@
+{
+  "title": "Can the finite exchange reproduce caesium spin and site readings?",
+  "description": "Hold the 1D calibration and six inverse pulses fixed. Score both apparatus channels, common phases, longer walks and the separate Robens correlation.",
+  "memory_class": "light",
+  "parameters": {
+    "bits": {
+      "type": "choice",
+      "choices": [
+        12,
+        8,
+        16,
+        20,
+        24
+      ],
+      "default": 12
+    },
+    "parts": {
+      "type": "choice",
+      "choices": [
+        8,
+        256,
+        64,
+        1
+      ],
+      "default": 8
+    },
+    "channel": {
+      "type": "choice",
+      "choices": [
+        "sign",
+        "quarter",
+        "ideal"
+      ],
+      "default": "sign"
+    },
+    "shard": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Can the finite exchange reproduce caesium spin and site readings?",
+      "module": "gravity.material_universality.exchange_clock.capacity.walk",
+      "args": [
+        "{bits}",
+        "{parts}",
+        "{channel}",
+        "{shard}"
+      ]
+    }
+  ]
+}

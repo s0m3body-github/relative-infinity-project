@@ -1,0 +1,28 @@
+{
+  "title": "Check fixed clocks, state overlaps and larger camera domains",
+  "description": "Check paired local and wave states or recorded CCD pixels under fixed apparatus controls.",
+  "memory_class": "light",
+  "parameters": {
+    "case": {
+      "type": "choice",
+      "choices": [
+        "clock",
+        "walls",
+        "image",
+        "grid",
+        "depth"
+      ],
+      "default": "clock"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check fixed clocks, state overlaps and larger camera domains",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.transverse.cloud.resolve.paired",
+      "args": [
+        "pilot",
+        "{case}"
+      ]
+    }
+  ]
+}

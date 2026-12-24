@@ -1,0 +1,54 @@
+{
+  "title": "J0651 · one stellar state",
+  "description": "Use the same orbit and material for velocity, stellar masses, survey decay and eight reserved eclipse arrivals. Retain the eleven adverse arrivals.",
+  "memory_class": "light",
+  "parameters": {
+    "material": {
+      "type": "choice",
+      "choices": [
+        "common",
+        "uniform",
+        "577",
+        "581",
+        "582"
+      ],
+      "default": "common"
+    },
+    "cal": {
+      "type": "choice",
+      "choices": [
+        "brown",
+        "original",
+        "roche",
+        "free_modulation"
+      ],
+      "default": "brown"
+    },
+    "block": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "J0651 · one stellar state",
+      "module": "synthesis.relativity.parity.binary",
+      "args": [
+        "evaluate",
+        "{material}",
+        "{cal}",
+        "{block}"
+      ]
+    }
+  ]
+}

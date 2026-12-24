@@ -1,0 +1,75 @@
+{
+  "title": "Follow signed wave energy, reversal and received clock phase",
+  "description": "Follow signed wave energy, reversal and received clock phase",
+  "memory_class": "light",
+  "parameters": {
+    "gas": {
+      "type": "choice",
+      "choices": [
+        "rep4",
+        "rep1",
+        "helium",
+        "rep2",
+        "rep8",
+        "rep16"
+      ],
+      "default": "rep4"
+    },
+    "law": {
+      "type": "choice",
+      "choices": [
+        "boost",
+        "bare",
+        "extra"
+      ],
+      "default": "boost"
+    },
+    "direction": {
+      "type": "choice",
+      "choices": [
+        "out",
+        "in"
+      ],
+      "default": "out"
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "single",
+        "opposed"
+      ],
+      "default": "single"
+    },
+    "level": {
+      "type": "choice",
+      "choices": [
+        "200",
+        "400",
+        "800"
+      ],
+      "default": "200"
+    },
+    "courant": {
+      "type": "choice",
+      "choices": [
+        "0.65",
+        "0.325"
+      ],
+      "default": "0.65"
+    }
+  },
+  "steps": [
+    {
+      "name": "Follow signed wave energy, reversal and received clock phase",
+      "module": "synthesis.consolidation.dynamics.pulse",
+      "args": [
+        "{gas}",
+        "{law}",
+        "{direction}",
+        "{shape}",
+        "{level}",
+        "{courant}"
+      ]
+    }
+  ]
+}

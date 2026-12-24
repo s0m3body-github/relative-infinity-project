@@ -1,0 +1,1387 @@
+{
+  "previous_case_count": 225,
+  "preparations": {
+    "ideal": {
+      "cases": 231,
+      "preceding_sha256": "62b4580b2db20aac8c6318017faf7415249f8a4f1ddcb7962f6fb4156a5e0d11",
+      "reports_sha256": "df4d8cd00b808d9419541d0d4bc61f9da1be291dd2617cd77203d0a9a8b66c30",
+      "reference_passing_cases": 145,
+      "open_entries": 75,
+      "by_scope": {
+        "case": {
+          "open": 20,
+          "pass": 114,
+          "replayed": 11
+        },
+        "component": {
+          "open": 46,
+          "pass": 623,
+          "replayed": 24
+        },
+        "calibration": {
+          "open": 6,
+          "pass": 30,
+          "replayed": 15,
+          "unscored": 3
+        }
+      },
+      "verdicts": {
+        "GAP/GAP": 74,
+        "GAP/PASS": 31,
+        "PASS/GAP": 12,
+        "PASS/PASS": 114
+      }
+    },
+    "stage-survival": {
+      "cases": 231,
+      "preceding_sha256": "69b34a9c6588cbdf572abc6eaa36207e8dd9504abd2516053522b34568fde9af",
+      "reports_sha256": "5276c78e36ea9addfb7d54b55364f8134f7f6b864cccb0de041f1ec852595b51",
+      "reference_passing_cases": 145,
+      "open_entries": 75,
+      "by_scope": {
+        "case": {
+          "open": 20,
+          "pass": 114,
+          "replayed": 11
+        },
+        "component": {
+          "open": 46,
+          "pass": 624,
+          "replayed": 24
+        },
+        "calibration": {
+          "open": 6,
+          "pass": 30,
+          "replayed": 15,
+          "unscored": 3
+        }
+      },
+      "verdicts": {
+        "GAP/GAP": 74,
+        "GAP/PASS": 31,
+        "PASS/GAP": 12,
+        "PASS/PASS": 114
+      }
+    }
+  },
+  "new_reports": [
+    {
+      "case": "hydrogen-prompt-delayed-ratio",
+      "criterion": "All three readings within two side-specific plotted statistical widths at the nominal beam settings.",
+      "source": "Kauppila, Ott and Fite (1970), Phys. Rev. A 1, 1099, Eq. 8 and Fig. 4, doi:10.1103/PhysRevA.1.1099, https://doi.org/10.1103/PhysRevLett.82.3980",
+      "status": "PASS",
+      "metrics": {
+        "within_one": 2,
+        "within_two": 3,
+        "total": 3,
+        "maximum_bars": 1.4395555127649602
+      },
+      "standard": {
+        "theory": "Born cross sections with experimental polarizations, solid curve in Kauppila, Ott and Fite, Fig. 4",
+        "family": "Electron–hydrogen collisions",
+        "status": "GAP",
+        "metrics": {
+          "within_one": 1,
+          "within_two": 1,
+          "total": 3,
+          "maximum_bars": 5.588235294117647
+        }
+      },
+      "comparison": {
+        "unit": "delayed / prompt photon count",
+        "observed_rms": 0.09150258509382313,
+        "hajduch_error_pct": 5.353931172681245,
+        "standard_error_pct": 17.341771557497857,
+        "model_distance_pct": 12.779435638511416,
+        "hajduch_rmse": 0.004898985427147378,
+        "standard_rmse": 0.015868169276175893,
+        "rmse_hajduch_minus_standard": -0.010969183849028515,
+        "max_abs_model_difference": 0.01724232213334105,
+        "points": [
+          {
+            "setting": "55 eV",
+            "observed": 0.09553253694276227,
+            "observed_se": 0.004400574963278114,
+            "hajduch": 0.10151547156005572,
+            "standard": 0.11875779369339677,
+            "hajduch_minus_observed": 0.005982934617293448,
+            "standard_minus_observed": 0.0232252567506345,
+            "hajduch_minus_standard": -0.01724232213334105,
+            "acceptance_lower": 0.08624243424250848,
+            "acceptance_upper": 0.10384473409562094,
+            "observed_lower": 0.09088748559263538,
+            "observed_upper": 0.0996886355191916,
+            "plotted_energy": 55.38420715378189,
+            "horizontal_pixel_range": [
+              54.640646198943855,
+              56.137886636346465
+            ],
+            "extraction": 0.0014668583210927046,
+            "finite_bars": 1.4395555127649602,
+            "reference_bars": 5.588235294117647,
+            "finite_inside_all_pixel_choices": false,
+            "instant": 0.09458122554817545,
+            "fine_only": 0.10144255104105804,
+            "quadrature_change": 9.431344594190705e-14,
+            "cascade": {
+              "3": {
+                "metastable_feed": 0.04727730015189117,
+                "prompt_feed": 0.08769686608687585,
+                "side_fraction": 0.034451919037645426,
+                "ratio": 0.08419589421032872,
+                "dipole_orientation_range": [
+                  0.08277009982143575,
+                  0.08492737194591893
+                ]
+              },
+              "4": {
+                "metastable_feed": 0.06358559723049689,
+                "prompt_feed": 0.11926041908207101,
+                "side_fraction": 0.04627789729008717,
+                "ratio": 0.08887783328601445,
+                "dipole_orientation_range": [
+                  0.08686780363871059,
+                  0.08991813888497309
+                ]
+              },
+              "6": {
+                "metastable_feed": 0.0758632227728881,
+                "prompt_feed": 0.14319094250422348,
+                "side_fraction": 0.05505269424151381,
+                "ratio": 0.09232166288012247,
+                "dipole_orientation_range": [
+                  0.08984846290201517,
+                  0.0936100340254071
+                ]
+              },
+              "9": {
+                "metastable_feed": 0.08163826617834916,
+                "prompt_feed": 0.15457356083587148,
+                "side_fraction": 0.05917003059780947,
+                "ratio": 0.09391517814027495,
+                "dipole_orientation_range": [
+                  0.09121653554078765,
+                  0.0953252780449409
+                ]
+              },
+              "10": {
+                "metastable_feed": 0.08256691198039465,
+                "prompt_feed": 0.15641709026479142,
+                "side_fraction": 0.05983350080974648,
+                "ratio": 0.09416965113651504,
+                "dipole_orientation_range": [
+                  0.09143423592197696,
+                  0.09559966682206746
+                ]
+              }
+            },
+            "quench_polarization_range": [
+              0.10160720240785096,
+              0.10284631463233694
+            ],
+            "reference_input_range": [
+              0.11533512427751379,
+              0.12218046310927975
+            ],
+            "reference_inside_all_input_and_pixel_choices": false
+          },
+          {
+            "setting": "100 eV",
+            "observed": 0.08832980784936066,
+            "observed_se": 0.005254550697400551,
+            "hajduch": 0.09330420453677925,
+            "standard": 0.10299367026071105,
+            "hajduch_minus_observed": 0.004974396687418586,
+            "standard_minus_observed": 0.014663862411350384,
+            "hajduch_minus_standard": -0.009689465723931798,
+            "acceptance_lower": 0.07806510416141539,
+            "acceptance_upper": 0.0990833069510176,
+            "observed_lower": 0.08319745600538803,
+            "observed_upper": 0.09370655740018913,
+            "plotted_energy": 100.80777593932957,
+            "horizontal_pixel_range": [
+              99.45431462903692,
+              102.17965633506155
+            ],
+            "extraction": 0.0014663862411350378,
+            "finite_bars": 0.9251680109690279,
+            "reference_bars": 2.727272727272731,
+            "finite_inside_all_pixel_choices": true,
+            "instant": 0.09086551242010447,
+            "fine_only": 0.09327965857109838,
+            "quadrature_change": 1.2277013819450566e-07,
+            "cascade": {
+              "3": {
+                "metastable_feed": 0.04194401649777331,
+                "prompt_feed": 0.05934633681694855,
+                "side_fraction": 0.028359508007231242,
+                "ratio": 0.07543298072352007,
+                "dipole_orientation_range": [
+                  0.07437831452041702,
+                  0.07597161009472098
+                ]
+              },
+              "4": {
+                "metastable_feed": 0.05604835224624302,
+                "prompt_feed": 0.08169857541177764,
+                "side_fraction": 0.03862824798428374,
+                "ratio": 0.08065629160643507,
+                "dipole_orientation_range": [
+                  0.07912800353491115,
+                  0.08144278967546399
+                ]
+              },
+              "6": {
+                "metastable_feed": 0.0666451676150661,
+                "prompt_feed": 0.09867585568795713,
+                "side_fraction": 0.046283822620491015,
+                "ratio": 0.08450130596020947,
+                "dipole_orientation_range": [
+                  0.08259001515439465,
+                  0.08549051289383777
+                ]
+              },
+              "9": {
+                "metastable_feed": 0.07162359205207848,
+                "prompt_feed": 0.10671572865402904,
+                "side_fraction": 0.04986686520643457,
+                "ratio": 0.08628406878607058,
+                "dipole_orientation_range": [
+                  0.08418504660045932,
+                  0.08737332726946663
+                ]
+              },
+              "10": {
+                "metastable_feed": 0.07242422312577984,
+                "prompt_feed": 0.10801157184057089,
+                "side_fraction": 0.05044185170667364,
+                "ratio": 0.08656940740798831,
+                "dipole_orientation_range": [
+                  0.08443975851929938,
+                  0.08767503012497382
+                ]
+              }
+            },
+            "quench_polarization_range": [
+              0.09338851556497511,
+              0.09452739990113336
+            ],
+            "reference_input_range": [
+              0.09957210236472928,
+              0.1064152381566928
+            ],
+            "reference_inside_all_input_and_pixel_choices": false
+          },
+          {
+            "setting": "200 eV",
+            "observed": 0.0904961251498196,
+            "observed_se": 0.005130452415920611,
+            "hajduch": 0.08711085623766537,
+            "standard": 0.09147335418142354,
+            "hajduch_minus_observed": -0.003385268912154224,
+            "standard_minus_observed": 0.0009772290316039378,
+            "hajduch_minus_standard": -0.004362497943758162,
+            "acceptance_lower": 0.07974660580217642,
+            "acceptance_upper": 0.10026841546585886,
+            "observed_lower": 0.08512136547599801,
+            "observed_upper": 0.09538227030783923,
+            "plotted_energy": 200.8867601605128,
+            "horizontal_pixel_range": [
+              198.18969607027125,
+              203.6205272421364
+            ],
+            "extraction": 0.0014658435474058885,
+            "finite_bars": -0.6298456335903877,
+            "reference_bars": 0.20000000000000226,
+            "finite_inside_all_pixel_choices": true,
+            "instant": 0.08815069466347404,
+            "fine_only": 0.08712093246410596,
+            "quadrature_change": 0.0001521885120455979,
+            "cascade": {
+              "3": {
+                "metastable_feed": 0.03009897545604501,
+                "prompt_feed": 0.033064387445094,
+                "side_fraction": 0.023097229605331462,
+                "ratio": 0.06892349315627747,
+                "dipole_orientation_range": [
+                  0.06813660969692806,
+                  0.06932379003013693
+                ]
+              },
+              "4": {
+                "metastable_feed": 0.040253923847577956,
+                "prompt_feed": 0.045736050585974755,
+                "side_fraction": 0.031668732674127786,
+                "ratio": 0.07466680194232148,
+                "dipole_orientation_range": [
+                  0.07350292962774828,
+                  0.07526267028875033
+                ]
+              },
+              "6": {
+                "metastable_feed": 0.047865668033192504,
+                "prompt_feed": 0.05553308920994674,
+                "side_fraction": 0.038193343660421576,
+                "ratio": 0.07888988489965992,
+                "dipole_orientation_range": [
+                  0.07741158133504687,
+                  0.07965041380646116
+                ]
+              },
+              "9": {
+                "metastable_feed": 0.05143488022934713,
+                "prompt_feed": 0.06021380001932804,
+                "side_fraction": 0.0412796540527575,
+                "ratio": 0.08084577623999951,
+                "dipole_orientation_range": [
+                  0.07921087743121161,
+                  0.08168879756587578
+                ]
+              },
+              "10": {
+                "metastable_feed": 0.052008090296145545,
+                "prompt_feed": 0.060970481414174896,
+                "side_fraction": 0.041776726606283815,
+                "ratio": 0.08115844402749968,
+                "dipole_orientation_range": [
+                  0.07949786376730453,
+                  0.08201502383458602
+                ]
+              }
+            },
+            "quench_polarization_range": [
+              0.0871895708667958,
+              0.08825285831639086
+            ],
+            "reference_input_range": [
+              0.0880530525708098,
+              0.09489365579203728
+            ],
+            "reference_inside_all_input_and_pixel_choices": true
+          }
+        ]
+      },
+      "material_calibration": {
+        "orbitals": 34,
+        "kind": "mixed",
+        "strength": -0.09171876360182467,
+        "energy_eV": 100,
+        "method": "25-angle mixed-hydrogen collision fit on the independent helium intensity scale"
+      },
+      "detector_calibration": {
+        "prompt_directional_cascade": 0.02,
+        "quench_3p_coefficient": 0.23,
+        "quench_polarization": -0.323,
+        "measured_quench_polarization": [
+          -0.3,
+          0.02
+        ],
+        "spin_retention": 0.3267321290845737,
+        "integration_lifetimes": 24.0,
+        "lifetime_ns": 1.596,
+        "fine_MHz": 10969.0,
+        "hyper_MHz": [
+          59.2,
+          23.65
+        ]
+      }
+    },
+    {
+      "case": "hydrogen-prompt-delayed-ccc",
+      "criterion": "All three readings within two side-specific plotted statistical widths at the nominal beam settings.",
+      "source": "Kauppila, Ott and Fite (1970), Phys. Rev. A 1, 1099, Eq. 8 and Fig. 4, doi:10.1103/PhysRevA.1.1099, Ott, Kauppila and Fite (1970), Phys. Rev. A 1, 1089, Fig. 5, doi:10.1103/PhysRevA.1.1089, Bray and Stelbovics, Phys. Rev. A 46, 6995 (1992), Curtin hydrogen CCC data archive, https://atom.curtin.edu.au/ccc-db/index.html, https://doi.org/10.1103/PhysRevLett.82.3980",
+      "status": "PASS",
+      "metrics": {
+        "within_one": 2,
+        "within_two": 3,
+        "total": 3,
+        "maximum_bars": 1.4395555127649602
+      },
+      "standard": {
+        "theory": "Curtin convergent close coupling, conditioned on the independent Ott prompt polarization and reported cascade",
+        "family": "Electron–hydrogen collisions",
+        "status": "GAP",
+        "metrics": {
+          "within_one": 1,
+          "within_two": 2,
+          "total": 3,
+          "maximum_bars": 2.2308360197419126
+        }
+      },
+      "comparison": {
+        "unit": "delayed / prompt photon count",
+        "observed_rms": 0.09150258509382313,
+        "hajduch_error_pct": 5.353931172681245,
+        "standard_error_pct": 7.934175976842786,
+        "model_distance_pct": 2.6354321954058615,
+        "hajduch_rmse": 0.004898985427147378,
+        "standard_rmse": 0.007259976124704242,
+        "rmse_hajduch_minus_standard": -0.002360990697556864,
+        "max_abs_model_difference": 0.0032886397886031926,
+        "points": [
+          {
+            "setting": "55 eV",
+            "observed": 0.09553253694276227,
+            "observed_se": 0.004400574963278114,
+            "hajduch": 0.10151547156005572,
+            "standard": 0.10480411134865891,
+            "hajduch_minus_observed": 0.005982934617293448,
+            "standard_minus_observed": 0.00927157440589664,
+            "hajduch_minus_standard": -0.0032886397886031926,
+            "acceptance_lower": 0.08624243424250848,
+            "acceptance_upper": 0.10384473409562094,
+            "observed_lower": 0.09088748559263538,
+            "observed_upper": 0.0996886355191916,
+            "plotted_energy": 55.38420715378189,
+            "horizontal_pixel_range": [
+              54.640646198943855,
+              56.137886636346465
+            ],
+            "extraction": 0.0014668583210927046,
+            "finite_bars": 1.4395555127649602,
+            "reference_bars": 2.2308360197419126,
+            "finite_inside_all_pixel_choices": false,
+            "instant": 0.09458122554817545,
+            "fine_only": 0.10144255104105804,
+            "quadrature_change": 9.431344594190705e-14,
+            "cascade": {
+              "3": {
+                "metastable_feed": 0.04727730015189117,
+                "prompt_feed": 0.08769686608687585,
+                "side_fraction": 0.034451919037645426,
+                "ratio": 0.08419589421032872,
+                "dipole_orientation_range": [
+                  0.08277009982143575,
+                  0.08492737194591893
+                ]
+              },
+              "4": {
+                "metastable_feed": 0.06358559723049689,
+                "prompt_feed": 0.11926041908207101,
+                "side_fraction": 0.04627789729008717,
+                "ratio": 0.08887783328601445,
+                "dipole_orientation_range": [
+                  0.08686780363871059,
+                  0.08991813888497309
+                ]
+              },
+              "6": {
+                "metastable_feed": 0.0758632227728881,
+                "prompt_feed": 0.14319094250422348,
+                "side_fraction": 0.05505269424151381,
+                "ratio": 0.09232166288012247,
+                "dipole_orientation_range": [
+                  0.08984846290201517,
+                  0.0936100340254071
+                ]
+              },
+              "9": {
+                "metastable_feed": 0.08163826617834916,
+                "prompt_feed": 0.15457356083587148,
+                "side_fraction": 0.05917003059780947,
+                "ratio": 0.09391517814027495,
+                "dipole_orientation_range": [
+                  0.09121653554078765,
+                  0.0953252780449409
+                ]
+              },
+              "10": {
+                "metastable_feed": 0.08256691198039465,
+                "prompt_feed": 0.15641709026479142,
+                "side_fraction": 0.05983350080974648,
+                "ratio": 0.09416965113651504,
+                "dipole_orientation_range": [
+                  0.09143423592197696,
+                  0.09559966682206746
+                ]
+              }
+            },
+            "quench_polarization_range": [
+              0.10160720240785096,
+              0.10284631463233694
+            ],
+            "reference": 0.10480411134865891,
+            "bracket": [
+              48.6058,
+              56.6058
+            ],
+            "reference_input_range": [
+              0.10286863081855274,
+              0.10968137500021985
+            ],
+            "prompt_polarization": 0.12282712133714632,
+            "prompt_polarization_range": [
+              0.08366784996300641,
+              0.16150345505882496
+            ],
+            "polarization_energies": [
+              50,
+              60
+            ],
+            "reference_inside_all_input_and_pixel_choices": false
+          },
+          {
+            "setting": "100 eV",
+            "observed": 0.08832980784936066,
+            "observed_se": 0.005254550697400551,
+            "hajduch": 0.09330420453677925,
+            "standard": 0.09578702509947522,
+            "hajduch_minus_observed": 0.004974396687418586,
+            "standard_minus_observed": 0.007457217250114556,
+            "hajduch_minus_standard": -0.00248282056269597,
+            "acceptance_lower": 0.07806510416141539,
+            "acceptance_upper": 0.0990833069510176,
+            "observed_lower": 0.08319745600538803,
+            "observed_upper": 0.09370655740018913,
+            "plotted_energy": 100.80777593932957,
+            "horizontal_pixel_range": [
+              99.45431462903692,
+              102.17965633506155
+            ],
+            "extraction": 0.0014663862411350378,
+            "finite_bars": 0.9251680109690279,
+            "reference_bars": 1.3869378105895829,
+            "finite_inside_all_pixel_choices": true,
+            "instant": 0.09086551242010447,
+            "fine_only": 0.09327965857109838,
+            "quadrature_change": 1.2277013819450566e-07,
+            "cascade": {
+              "3": {
+                "metastable_feed": 0.04194401649777331,
+                "prompt_feed": 0.05934633681694855,
+                "side_fraction": 0.028359508007231242,
+                "ratio": 0.07543298072352007,
+                "dipole_orientation_range": [
+                  0.07437831452041702,
+                  0.07597161009472098
+                ]
+              },
+              "4": {
+                "metastable_feed": 0.05604835224624302,
+                "prompt_feed": 0.08169857541177764,
+                "side_fraction": 0.03862824798428374,
+                "ratio": 0.08065629160643507,
+                "dipole_orientation_range": [
+                  0.07912800353491115,
+                  0.08144278967546399
+                ]
+              },
+              "6": {
+                "metastable_feed": 0.0666451676150661,
+                "prompt_feed": 0.09867585568795713,
+                "side_fraction": 0.046283822620491015,
+                "ratio": 0.08450130596020947,
+                "dipole_orientation_range": [
+                  0.08259001515439465,
+                  0.08549051289383777
+                ]
+              },
+              "9": {
+                "metastable_feed": 0.07162359205207848,
+                "prompt_feed": 0.10671572865402904,
+                "side_fraction": 0.04986686520643457,
+                "ratio": 0.08628406878607058,
+                "dipole_orientation_range": [
+                  0.08418504660045932,
+                  0.08737332726946663
+                ]
+              },
+              "10": {
+                "metastable_feed": 0.07242422312577984,
+                "prompt_feed": 0.10801157184057089,
+                "side_fraction": 0.05044185170667364,
+                "ratio": 0.08656940740798831,
+                "dipole_orientation_range": [
+                  0.08443975851929938,
+                  0.08767503012497382
+                ]
+              }
+            },
+            "quench_polarization_range": [
+              0.09338851556497511,
+              0.09452739990113336
+            ],
+            "reference": 0.09578702509947522,
+            "bracket": [
+              88.6058,
+              104.6058
+            ],
+            "reference_input_range": [
+              0.09454820343713893,
+              0.09903189466946094
+            ],
+            "prompt_polarization": 0.050149623139799177,
+            "prompt_polarization_range": [
+              0.025489649235294336,
+              0.07287548144395069
+            ],
+            "polarization_energies": [
+              100
+            ],
+            "reference_inside_all_input_and_pixel_choices": false
+          },
+          {
+            "setting": "200 eV",
+            "observed": 0.0904961251498196,
+            "observed_se": 0.005130452415920611,
+            "hajduch": 0.08711085623766537,
+            "standard": 0.08642800778249314,
+            "hajduch_minus_observed": -0.003385268912154224,
+            "standard_minus_observed": -0.004068117367326457,
+            "hajduch_minus_standard": 0.000682848455172233,
+            "acceptance_lower": 0.07974660580217642,
+            "acceptance_upper": 0.10026841546585886,
+            "observed_lower": 0.08512136547599801,
+            "observed_upper": 0.09538227030783923,
+            "plotted_energy": 200.8867601605128,
+            "horizontal_pixel_range": [
+              198.18969607027125,
+              203.6205272421364
+            ],
+            "extraction": 0.0014658435474058885,
+            "finite_bars": -0.6298456335903877,
+            "reference_bars": -0.756892887163069,
+            "finite_inside_all_pixel_choices": true,
+            "instant": 0.08815069466347404,
+            "fine_only": 0.08712093246410596,
+            "quadrature_change": 0.0001521885120455979,
+            "cascade": {
+              "3": {
+                "metastable_feed": 0.03009897545604501,
+                "prompt_feed": 0.033064387445094,
+                "side_fraction": 0.023097229605331462,
+                "ratio": 0.06892349315627747,
+                "dipole_orientation_range": [
+                  0.06813660969692806,
+                  0.06932379003013693
+                ]
+              },
+              "4": {
+                "metastable_feed": 0.040253923847577956,
+                "prompt_feed": 0.045736050585974755,
+                "side_fraction": 0.031668732674127786,
+                "ratio": 0.07466680194232148,
+                "dipole_orientation_range": [
+                  0.07350292962774828,
+                  0.07526267028875033
+                ]
+              },
+              "6": {
+                "metastable_feed": 0.047865668033192504,
+                "prompt_feed": 0.05553308920994674,
+                "side_fraction": 0.038193343660421576,
+                "ratio": 0.07888988489965992,
+                "dipole_orientation_range": [
+                  0.07741158133504687,
+                  0.07965041380646116
+                ]
+              },
+              "9": {
+                "metastable_feed": 0.05143488022934713,
+                "prompt_feed": 0.06021380001932804,
+                "side_fraction": 0.0412796540527575,
+                "ratio": 0.08084577623999951,
+                "dipole_orientation_range": [
+                  0.07921087743121161,
+                  0.08168879756587578
+                ]
+              },
+              "10": {
+                "metastable_feed": 0.052008090296145545,
+                "prompt_feed": 0.060970481414174896,
+                "side_fraction": 0.041776726606283815,
+                "ratio": 0.08115844402749968,
+                "dipole_orientation_range": [
+                  0.07949786376730453,
+                  0.08201502383458602
+                ]
+              }
+            },
+            "quench_polarization_range": [
+              0.0871895708667958,
+              0.08825285831639086
+            ],
+            "reference": 0.08642800778249314,
+            "bracket": [
+              168.6058,
+              200.6058
+            ],
+            "reference_input_range": [
+              0.08549780087411576,
+              0.09081762898314691
+            ],
+            "prompt_polarization": 0.0036005446965611657,
+            "prompt_polarization_range": [
+              -0.027342428347175964,
+              0.03357654983268151
+            ],
+            "polarization_energies": [
+              200
+            ],
+            "reference_inside_all_input_and_pixel_choices": true
+          }
+        ]
+      },
+      "material_calibration": {
+        "orbitals": 34,
+        "kind": "mixed",
+        "strength": -0.09171876360182467,
+        "energy_eV": 100,
+        "method": "25-angle mixed-hydrogen collision fit on the independent helium intensity scale"
+      },
+      "detector_calibration": {
+        "prompt_directional_cascade": 0.02,
+        "quench_3p_coefficient": 0.23,
+        "quench_polarization": -0.323,
+        "measured_quench_polarization": [
+          -0.3,
+          0.02
+        ],
+        "spin_retention": 0.3267321290845737,
+        "integration_lifetimes": 24.0,
+        "lifetime_ns": 1.596,
+        "fine_MHz": 10969.0,
+        "hyper_MHz": [
+          59.2,
+          23.65
+        ]
+      }
+    },
+    {
+      "case": "hydrogen-prompt-polarization",
+      "criterion": "All three readings within two side-specific plotted statistical widths at the nominal beam settings.",
+      "source": "Ott, Kauppila and Fite (1970), Phys. Rev. A 1, 1089, Fig. 5, doi:10.1103/PhysRevA.1.1089, https://doi.org/10.1103/PhysRevLett.82.3980",
+      "status": "PASS",
+      "metrics": {
+        "within_one": 0,
+        "within_two": 3,
+        "total": 3,
+        "maximum_bars": 1.6715255009923489
+      },
+      "standard": {
+        "theory": "Plane-wave Born excitation of exact 1s and 2p hydrogen with the same spin evolution and 2% directional cascade",
+        "family": "Electron–hydrogen collisions",
+        "status": "GAP",
+        "metrics": {
+          "within_one": 0,
+          "within_two": 1,
+          "total": 3,
+          "maximum_bars": 3.5701127680748206
+        }
+      },
+      "comparison": {
+        "unit": "polarization fraction",
+        "observed_rms": 0.08338370997057547,
+        "hajduch_error_pct": 20.814085951792404,
+        "standard_error_pct": 36.60696582588386,
+        "model_distance_pct": 17.060830466442447,
+        "hajduch_rmse": 0.01735555706306887,
+        "standard_rmse": 0.030524246213282674,
+        "rmse_hajduch_minus_standard": -0.013168689150213804,
+        "max_abs_model_difference": 0.021116458442689973,
+        "points": [
+          {
+            "setting": "50 eV",
+            "observed": 0.13539047470998586,
+            "observed_se": 0.011001301906223893,
+            "hajduch": 0.11679944158257985,
+            "standard": 0.09568298313988988,
+            "hajduch_minus_observed": -0.01859103312740601,
+            "standard_minus_observed": -0.03970749157009598,
+            "hajduch_minus_standard": 0.021116458442689973,
+            "acceptance_lower": 0.11314608404245621,
+            "acceptance_upper": 0.15715129166735178,
+            "observed_lower": 0.12426827937622104,
+            "observed_upper": 0.14627088318866882,
+            "plotted_energy": 50.526406429436,
+            "horizontal_pixel_range": [
+              49.85344885687419,
+              51.208448065484944
+            ],
+            "extraction": 0.0014507211304910623,
+            "finite_bars": -1.6715255009923489,
+            "reference_bars": -3.5701127680748206,
+            "finite_inside_all_pixel_choices": false,
+            "instant": 0.3304277532063807,
+            "fine_only": 0.11906365859684014,
+            "quadrature_change": 1.5804024755539103e-13
+          },
+          {
+            "setting": "100 eV",
+            "observed": 0.050149623139799177,
+            "observed_se": 0.009670578001766603,
+            "hajduch": 0.038292099394823115,
+            "standard": 0.026899052785198913,
+            "hajduch_minus_observed": -0.011857523744976062,
+            "standard_minus_observed": -0.023250570354600264,
+            "hajduch_minus_standard": 0.011393046609624202,
+            "acceptance_lower": 0.02984140933608931,
+            "acceptance_upper": 0.06852372134315572,
+            "observed_lower": 0.03999551623794424,
+            "observed_upper": 0.05933667224147745,
+            "plotted_energy": 100.7789079925551,
+            "horizontal_pixel_range": [
+              99.435890445087,
+              102.14006482680122
+            ],
+            "extraction": 0.0014505867002649905,
+            "finite_bars": -1.1677564417615054,
+            "reference_bars": -2.289770097885506,
+            "finite_inside_all_pixel_choices": true,
+            "instant": 0.11413404260874806,
+            "fine_only": 0.03905546502124696,
+            "quadrature_change": -2.4435270623915373e-06
+          },
+          {
+            "setting": "200 eV",
+            "observed": 0.0036005446965611657,
+            "observed_se": 0.013054066752826603,
+            "hajduch": -0.0168302825211836,
+            "standard": -0.022436254493505288,
+            "hajduch_minus_observed": -0.02043082721774477,
+            "standard_minus_observed": -0.026036799190066455,
+            "hajduch_minus_standard": 0.005605971972321686,
+            "acceptance_lower": -0.02299107276290043,
+            "acceptance_upper": 0.02922519424840598,
+            "observed_lower": -0.009695264033169632,
+            "observed_upper": 0.016412869472483573,
+            "plotted_energy": 201.79849790968228,
+            "horizontal_pixel_range": [
+              199.10844083890936,
+              204.52489903002697
+            ],
+            "extraction": 0.0014504518614251779,
+            "finite_bars": -1.5366366674679468,
+            "reference_bars": -1.9582711905177674,
+            "finite_inside_all_pixel_choices": true,
+            "instant": -0.052125834409362526,
+            "fine_only": -0.017172302939301914,
+            "quadrature_change": -0.002472815464946869
+          }
+        ]
+      },
+      "material_calibration": {
+        "orbitals": 34,
+        "kind": "mixed",
+        "strength": -0.09171876360182467,
+        "energy_eV": 100,
+        "method": "25-angle mixed-hydrogen collision fit on the independent helium intensity scale"
+      },
+      "detector_calibration": {
+        "prompt_directional_cascade": 0.02,
+        "quench_3p_coefficient": 0.23,
+        "quench_polarization": -0.323,
+        "measured_quench_polarization": [
+          -0.3,
+          0.02
+        ],
+        "spin_retention": 0.3267321290845737,
+        "integration_lifetimes": 24.0,
+        "lifetime_ns": 1.596,
+        "fine_MHz": 10969.0,
+        "hyper_MHz": [
+          59.2,
+          23.65
+        ]
+      }
+    },
+    {
+      "case": "hydrogen-optical-2p-scale",
+      "criterion": "Direct 2p integral at 54.4 eV within the published estimated 10% absolute normalization of the preferred optical fit.",
+      "source": "James et al. (1997), Phys. Rev. A 55, 1069, Tables II and III, doi:10.1103/PhysRevA.55.1069, Bray and Stelbovics, Phys. Rev. A 46, 6995 (1992), Curtin hydrogen CCC data archive, https://atom.curtin.edu.au/ccc-db/index.html, https://doi.org/10.1103/PhysRevLett.82.3980",
+      "status": "GAP",
+      "metrics": {
+        "fractional_deviation": 0.11442225078443924,
+        "absolute_scale_allowance": 0.1
+      },
+      "standard": {
+        "theory": "Curtin convergent close coupling, linear interpolation of tabulated 1s to 2p cross sections",
+        "family": "Electron–hydrogen collisions",
+        "status": "PASS",
+        "metrics": {
+          "fractional_deviation": 0.0666320624026302,
+          "absolute_scale_allowance": 0.1
+        }
+      },
+      "comparison": {
+        "unit": "Bohr radii squared",
+        "observed_rms": 2.12999981913388,
+        "hajduch_error_pct": 11.442225078443933,
+        "standard_error_pct": 6.663206240263029,
+        "model_distance_pct": 4.779018838180905,
+        "hajduch_rmse": 0.24371937347574724,
+        "standard_rmse": 0.1419262808661199,
+        "rmse_hajduch_minus_standard": 0.10179309260962732,
+        "max_abs_model_difference": 0.10179309260962732,
+        "points": [
+          {
+            "setting": "54.4 eV, direct 2p",
+            "observed": 2.12999981913388,
+            "observed_se": null,
+            "hajduch": 2.3737191926096273,
+            "standard": 2.2719261,
+            "hajduch_minus_observed": 0.24371937347574724,
+            "standard_minus_observed": 0.1419262808661199,
+            "hajduch_minus_standard": 0.10179309260962732,
+            "acceptance_lower": 1.9169998372204922,
+            "acceptance_upper": 2.3429998010472683,
+            "ccc_bracket_eV": [
+              48.6058,
+              56.6058
+            ]
+          }
+        ]
+      },
+      "absolute_calibration": {
+        "james": 2.12999981913388,
+        "williams": 2.79,
+        "james_interval": [
+          1.916999837220492,
+          2.342999801047268
+        ],
+        "williams_interval": [
+          2.55,
+          3.0300000000000002
+        ],
+        "gap": 0.20700019895273147,
+        "minimum_width_multiplier": 1.4569540998178445,
+        "minimax_value": 2.4403310160437175,
+        "minimum_optical_relative_width": 0.19718320024877012,
+        "alternate_scale_gap": 0.09453620850246303,
+        "adjacent_scan_eV": [
+          54.2,
+          56.15
+        ],
+        "linear_scan_at_54_4": [
+          2.110723328826084,
+          2.2119792766610167
+        ],
+        "fit_200": 1.2849113953182254,
+        "scan_200": [
+          1.2299335238804041,
+          1.2889954657678921
+        ],
+        "predicted_200": 1.4064716996617612,
+        "finite_ratio_200_to_54": 0.5925181479092773,
+        "optical_fit_ratio": 0.603244837758112,
+        "optical_scan_ratio": 0.5827071256015602,
+        "ccc_ratio_200_to_54": 0.6103329873933839
+      },
+      "material_calibration": {
+        "orbitals": 34,
+        "kind": "mixed",
+        "strength": -0.09171876360182467,
+        "energy_eV": 100,
+        "method": "25-angle mixed-hydrogen collision fit on the independent helium intensity scale"
+      }
+    },
+    {
+      "case": "hydrogen-jpl-polarization-born",
+      "criterion": "All three silica-analyzer polarizations within two source widths, using the wider transcription bound at 200 eV.",
+      "source": "James, Slevin, Dziczek and McConkey, JPL preprint 96-1686, Table I p. 17 and Appendix, https://ntrs.nasa.gov/citations/20060036758; later journal article doi:10.1103/PhysRevA.57.1787, https://doi.org/10.1103/PhysRevLett.82.3980",
+      "status": "GAP",
+      "metrics": {
+        "within_one": 0,
+        "within_two": 0,
+        "total": 3,
+        "maximum_bars": 3.7217137535306004
+      },
+      "standard": {
+        "theory": "Exact-hydrogen plane-wave Born excitation with the same spin evolution and 2% directional cascade",
+        "family": "Electron–hydrogen collisions",
+        "status": "GAP",
+        "metrics": {
+          "within_one": 0,
+          "within_two": 0,
+          "total": 3,
+          "maximum_bars": 5.424533884392202
+        }
+      },
+      "comparison": {
+        "unit": "polarization fraction",
+        "observed_rms": 0.0805704039955119,
+        "hajduch_error_pct": 20.35640958648217,
+        "standard_error_pct": 35.771544626944845,
+        "model_distance_pct": 17.656549662457188,
+        "hajduch_rmse": 0.016401241442809796,
+        "standard_rmse": 0.02882127802136429,
+        "rmse_hajduch_minus_standard": -0.012420036578554495,
+        "max_abs_model_difference": 0.021116458442689973,
+        "points": [
+          {
+            "setting": "50 eV",
+            "observed": 0.1304,
+            "observed_se": 0.0064,
+            "hajduch": 0.11679944158257985,
+            "standard": 0.09568298313988988,
+            "hajduch_minus_observed": -0.013600558417420139,
+            "standard_minus_observed": -0.03471701686011011,
+            "hajduch_minus_standard": 0.021116458442689973,
+            "energy": 50,
+            "lower": 0.12399999999999999,
+            "upper": 0.13679999999999998,
+            "acceptance_lower": 0.11759999999999998,
+            "acceptance_upper": 0.1432,
+            "reported_width_range": [
+              0.0064,
+              0.0064
+            ],
+            "finite": 0.11679944158257985,
+            "born": 0.09568298313988988,
+            "ccc": 0.1233380412371134,
+            "ccc_bracket": [
+              35.0,
+              54.4
+            ],
+            "ccc_endpoints": [
+              0.17232,
+              0.10897
+            ],
+            "ccc_if_direct_then_diluted": 0.12087128041237112,
+            "allowed_isotropic_fraction": [
+              0.0,
+              0.013282953767231542
+            ],
+            "axial_fraction": 0.5021618983021079,
+            "required_axial_fraction": [
+              0.5033672865634888,
+              0.5422766580120371
+            ],
+            "finite_bars": -2.1250872527218956,
+            "reference_bars": -5.424533884392202
+          },
+          {
+            "setting": "100 eV",
+            "observed": 0.0494,
+            "observed_se": 0.0052,
+            "hajduch": 0.038292099394823115,
+            "standard": 0.026899052785198913,
+            "hajduch_minus_observed": -0.011107900605176885,
+            "standard_minus_observed": -0.022500947214801087,
+            "hajduch_minus_standard": 0.011393046609624202,
+            "energy": 100,
+            "lower": 0.0442,
+            "upper": 0.054599999999999996,
+            "acceptance_lower": 0.039,
+            "acceptance_upper": 0.0598,
+            "reported_width_range": [
+              0.0052,
+              0.0052
+            ],
+            "finite": 0.038292099394823115,
+            "born": 0.026899052785198913,
+            "ccc": 0.03905,
+            "ccc_bracket": [
+              100,
+              100
+            ],
+            "ccc_endpoints": [
+              0.03905,
+              0.03905
+            ],
+            "ccc_if_direct_then_diluted": 0.038269,
+            "allowed_isotropic_fraction": [
+              0.0,
+              0.0018828791307500259
+            ],
+            "axial_fraction": 0.38718540054844536,
+            "required_axial_fraction": [
+              0.3881943399598158,
+              0.4180610361581092
+            ],
+            "finite_bars": -2.136134731764787,
+            "reference_bars": -4.327105233615597
+          },
+          {
+            "setting": "200 eV",
+            "observed": 0.0055,
+            "observed_se": null,
+            "hajduch": -0.0168302825211836,
+            "standard": -0.022436254493505288,
+            "hajduch_minus_observed": -0.022330282521183603,
+            "standard_minus_observed": -0.027936254493505286,
+            "hajduch_minus_standard": 0.005605971972321686,
+            "energy": 200,
+            "lower": -0.0005000000000000004,
+            "upper": 0.0115,
+            "acceptance_lower": -0.006500000000000001,
+            "acceptance_upper": 0.0175,
+            "reported_width_range": [
+              0.005,
+              0.006
+            ],
+            "finite": -0.0168302825211836,
+            "born": -0.022436254493505288,
+            "ccc": -0.02095,
+            "ccc_bracket": [
+              200,
+              200
+            ],
+            "ccc_endpoints": [
+              -0.02095,
+              -0.02095
+            ],
+            "ccc_if_direct_then_diluted": -0.020531,
+            "allowed_isotropic_fraction": [
+              0.6215155632721948,
+              1.0
+            ],
+            "axial_fraction": 0.31010532876662833,
+            "required_axial_fraction": [
+              0.3243310266291405,
+              0.3577693505640143
+            ],
+            "finite_bars": -3.7217137535306004,
+            "reference_bars": -4.656042415584214
+          }
+        ]
+      },
+      "material_calibration": {
+        "orbitals": 34,
+        "kind": "mixed",
+        "strength": -0.09171876360182467,
+        "energy_eV": 100,
+        "method": "25-angle mixed-hydrogen collision fit on the independent helium intensity scale"
+      },
+      "detector_calibration": {
+        "prompt_directional_cascade": 0.02,
+        "quench_3p_coefficient": 0.23,
+        "quench_polarization": -0.323,
+        "measured_quench_polarization": [
+          -0.3,
+          0.02
+        ],
+        "spin_retention": 0.3267321290845737,
+        "integration_lifetimes": 24.0,
+        "lifetime_ns": 1.596,
+        "fine_MHz": 10969.0,
+        "hyper_MHz": [
+          59.2,
+          23.65
+        ]
+      }
+    },
+    {
+      "case": "hydrogen-jpl-polarization-ccc",
+      "criterion": "All three silica-analyzer polarizations within two source widths, using the wider transcription bound at 200 eV.",
+      "source": "James, Slevin, Dziczek and McConkey, JPL preprint 96-1686, Table I p. 17 and Appendix, https://ntrs.nasa.gov/citations/20060036758; later journal article doi:10.1103/PhysRevA.57.1787, https://doi.org/10.1103/PhysRevLett.82.3980",
+      "status": "GAP",
+      "metrics": {
+        "within_one": 0,
+        "within_two": 0,
+        "total": 3,
+        "maximum_bars": 3.7217137535306004
+      },
+      "standard": {
+        "theory": "CCC polarization as tabulated by James et al., interpolated only at 50 eV",
+        "family": "Electron–hydrogen collisions",
+        "status": "GAP",
+        "metrics": {
+          "within_one": 0,
+          "within_two": 2,
+          "total": 3,
+          "maximum_bars": 4.408333333333333
+        }
+      },
+      "comparison": {
+        "unit": "polarization fraction",
+        "observed_rms": 0.0805704039955119,
+        "hajduch_error_pct": 20.35640958648217,
+        "standard_error_pct": 20.972582849379474,
+        "model_distance_pct": 5.564442542464521,
+        "hajduch_rmse": 0.016401241442809796,
+        "standard_rmse": 0.016897694730038482,
+        "rmse_hajduch_minus_standard": -0.0004964532872286861,
+        "max_abs_model_difference": 0.0065385996545335445,
+        "points": [
+          {
+            "setting": "50 eV",
+            "observed": 0.1304,
+            "observed_se": 0.0064,
+            "hajduch": 0.11679944158257985,
+            "standard": 0.1233380412371134,
+            "hajduch_minus_observed": -0.013600558417420139,
+            "standard_minus_observed": -0.007061958762886594,
+            "hajduch_minus_standard": -0.0065385996545335445,
+            "energy": 50,
+            "lower": 0.12399999999999999,
+            "upper": 0.13679999999999998,
+            "acceptance_lower": 0.11759999999999998,
+            "acceptance_upper": 0.1432,
+            "reported_width_range": [
+              0.0064,
+              0.0064
+            ],
+            "finite": 0.11679944158257985,
+            "born": 0.09568298313988988,
+            "ccc": 0.1233380412371134,
+            "ccc_bracket": [
+              35.0,
+              54.4
+            ],
+            "ccc_endpoints": [
+              0.17232,
+              0.10897
+            ],
+            "ccc_if_direct_then_diluted": 0.12087128041237112,
+            "allowed_isotropic_fraction": [
+              0.0,
+              0.013282953767231542
+            ],
+            "axial_fraction": 0.5021618983021079,
+            "required_axial_fraction": [
+              0.5033672865634888,
+              0.5422766580120371
+            ],
+            "finite_bars": -2.1250872527218956,
+            "reference_bars": -1.10343105670103
+          },
+          {
+            "setting": "100 eV",
+            "observed": 0.0494,
+            "observed_se": 0.0052,
+            "hajduch": 0.038292099394823115,
+            "standard": 0.03905,
+            "hajduch_minus_observed": -0.011107900605176885,
+            "standard_minus_observed": -0.010349999999999998,
+            "hajduch_minus_standard": -0.0007579006051768866,
+            "energy": 100,
+            "lower": 0.0442,
+            "upper": 0.054599999999999996,
+            "acceptance_lower": 0.039,
+            "acceptance_upper": 0.0598,
+            "reported_width_range": [
+              0.0052,
+              0.0052
+            ],
+            "finite": 0.038292099394823115,
+            "born": 0.026899052785198913,
+            "ccc": 0.03905,
+            "ccc_bracket": [
+              100,
+              100
+            ],
+            "ccc_endpoints": [
+              0.03905,
+              0.03905
+            ],
+            "ccc_if_direct_then_diluted": 0.038269,
+            "allowed_isotropic_fraction": [
+              0.0,
+              0.0018828791307500259
+            ],
+            "axial_fraction": 0.38718540054844536,
+            "required_axial_fraction": [
+              0.3881943399598158,
+              0.4180610361581092
+            ],
+            "finite_bars": -2.136134731764787,
+            "reference_bars": -1.9903846153846165
+          },
+          {
+            "setting": "200 eV",
+            "observed": 0.0055,
+            "observed_se": null,
+            "hajduch": -0.0168302825211836,
+            "standard": -0.02095,
+            "hajduch_minus_observed": -0.022330282521183603,
+            "standard_minus_observed": -0.02645,
+            "hajduch_minus_standard": 0.004119717478816398,
+            "energy": 200,
+            "lower": -0.0005000000000000004,
+            "upper": 0.0115,
+            "acceptance_lower": -0.006500000000000001,
+            "acceptance_upper": 0.0175,
+            "reported_width_range": [
+              0.005,
+              0.006
+            ],
+            "finite": -0.0168302825211836,
+            "born": -0.022436254493505288,
+            "ccc": -0.02095,
+            "ccc_bracket": [
+              200,
+              200
+            ],
+            "ccc_endpoints": [
+              -0.02095,
+              -0.02095
+            ],
+            "ccc_if_direct_then_diluted": -0.020531,
+            "allowed_isotropic_fraction": [
+              0.6215155632721948,
+              1.0
+            ],
+            "axial_fraction": 0.31010532876662833,
+            "required_axial_fraction": [
+              0.3243310266291405,
+              0.3577693505640143
+            ],
+            "finite_bars": -3.7217137535306004,
+            "reference_bars": -4.408333333333333
+          }
+        ]
+      },
+      "material_calibration": {
+        "orbitals": 34,
+        "kind": "mixed",
+        "strength": -0.09171876360182467,
+        "energy_eV": 100,
+        "method": "25-angle mixed-hydrogen collision fit on the independent helium intensity scale"
+      },
+      "detector_calibration": {
+        "prompt_directional_cascade": 0.02,
+        "quench_3p_coefficient": 0.23,
+        "quench_polarization": -0.323,
+        "measured_quench_polarization": [
+          -0.3,
+          0.02
+        ],
+        "spin_retention": 0.3267321290845737,
+        "integration_lifetimes": 24.0,
+        "lifetime_ns": 1.596,
+        "fine_MHz": 10969.0,
+        "hyper_MHz": [
+          59.2,
+          23.65
+        ]
+      }
+    }
+  ],
+  "implementation_tests": 853,
+  "inputs_sha256": {
+    "prompt_light/data/angle-bounds.json": "ad08380cdbef1e5286173115c46832ce7fe563d5bc98a8f66dc97b25bbebb042",
+    "prompt_light/data/ccc-higher.csv": "cc05eda0d18c4f2c50925762a3e5791764beb37ace2106eebd5313a12eaa7d6a",
+    "prompt_light/data/controls.json": "0aa7e415b10396a603021ef3ad6cdc8e91c8652a54c7a5ade99e6c9b2c770f03",
+    "prompt_light/data/direct-check34.json": "a1bdc3f42a05238ae40eba3829f9256a57f94d7f01b19ffd02c1de66de71c3f9",
+    "prompt_light/data/direct-check36.json": "cd24e1c981daeec33b3a97f9d0c8279035661f07391166608961724c4bdffef2",
+    "prompt_light/data/fig4-ratio.csv": "2ab5045a6144e74fc875355332345b3cf22aaffc87c0a3f75bcbb31e1dea5edc",
+    "prompt_light/data/fig5-polarization.csv": "5b7a2f25a065b25ded66b11fa3ef00d54b041e4aed55ddb7d3f54a4a1d760fff",
+    "prompt_light/data/james1997.csv": "95e1b1de7a4a5ce6780546c5a8a323fa44d9f94c33414c2baeb471525024986f",
+    "prompt_light/data/jpl-polarization.csv": "a670840e706092d0fa447e202d846ff0fac917415ed1ed8d4d108e78d38110f7",
+    "prompt_light/data/magnetic34-100.json": "33da63255a039b13081cec1d03b8631c18fb1dd010ca6d34946c42c4477e57ff",
+    "prompt_light/data/magnetic34-200.json": "fc6553cfe5867d8d6a6de9eea135b4c82344aef51663a9e88970713ff930957b",
+    "prompt_light/data/magnetic34-50.json": "e3cfe2ac4838b0535ac521f044ed12d861f5084fb3775d5aba09ec487c5e32b6",
+    "prompt_light/data/magnetic34-54.4.json": "b7a2991e3d0413c736222a74c1e9b8dcdfe9434495fbeb5bc7d0fb158cf8b2ec",
+    "prompt_light/data/magnetic34-55.json": "882058d09ecbf29de44883701f29089cb4f44c221622b7fa0a8f1fe61e89423b",
+    "prompt_light/data/magnetic36-100.json": "05267864a35672c5bf191c3911582f9db801fdfa71f806a763f1230180b88f46",
+    "prompt_light/data/magnetic36-200.json": "1dbfe838c377921a5a20350bcc99079c87492908aa546b75a6e0c0eab70ccf05",
+    "prompt_light/data/magnetic36-50.json": "035f0848120c1af300d352539a80a62031c4f924ded9e0df26b3666d72a8ac1a",
+    "prompt_light/data/magnetic36-54.4.json": "2b2bfd52eb59b2b197bb601126333be96aaac4f50998cbf9879d1f3334405f98",
+    "prompt_light/data/magnetic36-55.json": "74c412e16a009002b617e9b795de491da9ac775b37a83c50a7719b60ab81bd54",
+    "prompt_light/data/sources.csv": "e0fce41ff837330ee31c8868696519ff9cedd95419f65aebeb3d2292488b3dc1",
+    "prompt_light/later-protocol.txt": "69563eb64de37e42d6ba5ac1bda71a3e34162df755c2d1ad173e3d8382972116",
+    "prompt_light/protocol.txt": "18da59ebe0008ea953387f0d6bb31d3be01ea421539cf11187491ba9a671b57e",
+    "orbital_mixing/data/fit34.json": "d917f9d85e2db89adcca216add46167d4ade8a995e60327cdbbfa0684e50fc5f",
+    "orbital_mixing/data/fit36.json": "4782ac80a638c601ada23106a01e53b97fff616b125ab722e02e1baa7c874221",
+    "orbital_mixing/data/ccc-ground.csv": "cb848b5161537cf01c589e1df36c06c7ca2b400d875c06dc4eea41979bc12dbb",
+    "material_channels/data/williams1981_ratios.csv": "2a7a9b19b79154f034a85063afd13fb8ee92677966f9ef9c6536c51699443c57",
+    "angular_exchange/data/williams1981_counts.csv": "889b1e5835fe4b25c273ba8187f711386e13c01f4b37af72c3ac912dc639a051",
+    "material_channels/data/open34.json.gz": "07b4183912b6dcd74a04f364e4120f622f0011cdaf88eea42a9ad44cbcdbbf09",
+    "orbital_mixing/data/open34-55.json.gz": "79f96edcfc37eae461fe58fbc6a76b50c24ba5319d56339f811af8f958dc46b0",
+    "orbital_mixing/data/dipole34.json": "b080c4e25f1faf4ba2c9e8269df358481728a4e026cf388d5f9b32750271c063",
+    "material_channels/data/open36.json.gz": "b02a4c49a9fd077e71a29323d6126a531aaa9e4f58c441452d37caff04ced579",
+    "orbital_mixing/data/open36-55.json.gz": "35a5ab660c8618a90f215511660e51363ba514b4c229952018c5832675c3c774",
+    "orbital_mixing/data/dipole36.json": "cb688408546baeb05328902708e73bff114da6dfb76abc958c94cc00ae7ca5dd"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Compare four early electron preparations on new external draws",
+  "description": "Two resolutions, both distance calibrations, paired constant mass, eight published windows and alternate clock fits.",
+  "memory_class": "light",
+  "datasets": [
+    "cosmic-transfer"
+  ],
+  "parameters": {
+    "scale": {
+      "type": "choice",
+      "choices": [
+        "red",
+        "high"
+      ],
+      "default": "red"
+    },
+    "index": {
+      "type": "integer",
+      "min": 256,
+      "max": 287,
+      "default": 256
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare four early electron preparations on new external draws",
+      "module": "rip_queue.cosmic_preparations",
+      "args": [
+        "{scale}",
+        "{index}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Circulation · measured images, sign and drive speed",
+  "description": "Check both measured optical shifts, the reversed sweep, retracing and the speed scan under three local periods and numerical controls.",
+  "memory_class": "light",
+  "parameters": {
+    "path": {
+      "type": "choice",
+      "choices": [
+        "forward",
+        "sliding",
+        "backward",
+        "pass20",
+        "turn20",
+        "fixed",
+        "fast2",
+        "fast5",
+        "fast12",
+        "fast30"
+      ],
+      "default": "forward"
+    },
+    "setting": {
+      "type": "choice",
+      "choices": [
+        "four",
+        "three",
+        "six",
+        "offset",
+        "time",
+        "space"
+      ],
+      "default": "four"
+    },
+    "part": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Circulation · measured images, sign and drive speed",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.returns",
+      "args": [
+        "image",
+        "{path}",
+        "{setting}",
+        "{part}"
+      ]
+    }
+  ]
+}

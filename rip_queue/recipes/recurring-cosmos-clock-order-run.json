@@ -1,0 +1,82 @@
+{
+  "title": "Resolve curvature corrections on previously untested paths",
+  "description": "Resolve curvature corrections on previously untested paths",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "low_two_A_0.06",
+        "low_two_C_0.06",
+        "low_four_A_0.06",
+        "low_four_C_0.06",
+        "low_estimated_A_0.06",
+        "low_estimated_C_0.06",
+        "low_two_A_0.03",
+        "low_two_C_0.03",
+        "low_four_A_0.03",
+        "low_four_C_0.03",
+        "low_estimated_A_0.03",
+        "low_estimated_C_0.03",
+        "low_two_A_0.015",
+        "low_two_C_0.015",
+        "low_four_A_0.015",
+        "low_four_C_0.015",
+        "low_estimated_A_0.015",
+        "low_estimated_C_0.015",
+        "low_two_A_0.0075",
+        "low_two_C_0.0075",
+        "low_four_A_0.0075",
+        "low_four_C_0.0075",
+        "low_estimated_A_0.0075",
+        "low_estimated_C_0.0075",
+        "low_two_A_0.00375",
+        "low_two_C_0.00375",
+        "low_four_A_0.00375",
+        "low_four_C_0.00375",
+        "low_estimated_A_0.00375",
+        "low_estimated_C_0.00375",
+        "high_two_A_0.06",
+        "high_two_C_0.06",
+        "high_four_A_0.06",
+        "high_four_C_0.06",
+        "high_estimated_A_0.06",
+        "high_estimated_C_0.06",
+        "high_two_A_0.03",
+        "high_two_C_0.03",
+        "high_four_A_0.03",
+        "high_four_C_0.03",
+        "high_estimated_A_0.03",
+        "high_estimated_C_0.03",
+        "high_two_A_0.015",
+        "high_two_C_0.015",
+        "high_four_A_0.015",
+        "high_four_C_0.015",
+        "high_estimated_A_0.015",
+        "high_estimated_C_0.015",
+        "high_two_A_0.0075",
+        "high_two_C_0.0075",
+        "high_four_A_0.0075",
+        "high_four_C_0.0075",
+        "high_estimated_A_0.0075",
+        "high_estimated_C_0.0075",
+        "high_two_A_0.00375",
+        "high_two_C_0.00375",
+        "high_four_A_0.00375",
+        "high_four_C_0.00375",
+        "high_estimated_A_0.00375",
+        "high_estimated_C_0.00375"
+      ],
+      "default": "low_two_A_0.06"
+    }
+  },
+  "steps": [
+    {
+      "name": "Resolve curvature corrections on previously untested paths",
+      "module": "cosmology.emergent.clock_path_order",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Compare the two phase changes and their energy account",
+  "description": "Compare the two phase changes and their energy account",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "third",
+        "1"
+      ],
+      "default": "0"
+    },
+    "angle": {
+      "type": "choice",
+      "choices": [
+        "0.60",
+        "0.85"
+      ],
+      "default": "0.60"
+    },
+    "speed": {
+      "type": "choice",
+      "choices": [
+        "-0.4",
+        "0",
+        "0.4"
+      ],
+      "default": "-0.4"
+    },
+    "amount": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "0.04",
+        "0.4"
+      ],
+      "default": "0"
+    },
+    "resolution": {
+      "type": "choice",
+      "choices": [
+        "20",
+        "40",
+        "80"
+      ],
+      "default": "20"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare the two phase changes and their energy account",
+      "module": "synthesis.consolidation.returns.pattern.probe",
+      "args": [
+        "{law}",
+        "{angle}",
+        "{speed}",
+        "{amount}",
+        "{resolution}"
+      ]
+    }
+  ]
+}

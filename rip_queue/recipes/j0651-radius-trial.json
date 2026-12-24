@@ -1,0 +1,45 @@
+{
+  "title": "J0651 · sensitivity to the secondary radius",
+  "description": "Change only the secondary radius and score the same Gemini exposures",
+  "memory_class": "light",
+  "parameters": {
+    "setting": {
+      "type": "choice",
+      "choices": [
+        "nominal",
+        "sequence",
+        "inclusive",
+        "ensemble",
+        "fine"
+      ],
+      "default": "nominal"
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        5,
+        7
+      ],
+      "default": 5
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "roche",
+        "free_modulation"
+      ],
+      "default": "roche"
+    }
+  },
+  "steps": [
+    {
+      "name": "Change only the secondary radius and score the same Gemini exposures",
+      "module": "synthesis.relativity.individual.spin.heating.radius",
+      "args": [
+        "{setting}",
+        "{radius}",
+        "{shape}"
+      ]
+    }
+  ]
+}

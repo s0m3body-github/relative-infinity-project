@@ -1,0 +1,29 @@
+test_constant_force (cosmology.emergent.test_turn_archive.Inversion.test_constant_force) ... ok
+test_integral_screen (cosmology.emergent.test_turn_archive.Inversion.test_integral_screen) ... ok
+test_no_extrapolation (cosmology.emergent.test_turn_archive.Inversion.test_no_extrapolation) ... ok
+test_velocity_only (cosmology.emergent.test_turn_archive.Inversion.test_velocity_only) ... FAIL
+
+======================================================================
+FAIL: test_velocity_only (cosmology.emergent.test_turn_archive.Inversion.test_velocity_only)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/project/cosmology/emergent/test_turn_archive.py", line 32, in test_velocity_only
+    self.assertEqual(first["tests"][0]["pchip"],second["tests"][0]["pchip"])
+AssertionError: {'pea[39 chars]dt': 40.000000000000014, 'dr': 0.0, 'fraction'[15 chars]6667} != {'pea[39 chars]dt': -800.0, 'dr': -19.0, 'fraction': -0.8888888888888888}
+- {'dr': 0.0,
+?        ^
+
++ {'dr': -19.0,
+?        ^^^
+
+-  'dt': 40.000000000000014,
+-  'fraction': 0.666666666666667,
++  'dt': -800.0,
++  'fraction': -0.8888888888888888,
+   'peak': 21.0,
+   'time': 100.00000000000001}
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.007s
+
+FAILED (failures=1)

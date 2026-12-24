@@ -1,0 +1,24 @@
+{
+  "title": "Hajduch · phase visibility, boundary flux forecasts and finite apertures",
+  "stages": [
+    {
+      "name": "cases",
+      "recipe": "recurring-visibility-run",
+      "grid": {
+        "resolution": [
+          "16",
+          "32",
+          "64",
+          "128"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "recurring-visibility-score",
+      "after": [
+        "cases"
+      ]
+    }
+  ]
+}

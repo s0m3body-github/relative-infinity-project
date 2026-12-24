@@ -1,0 +1,32 @@
+{
+  "title": "Target response with higher projectile waves",
+  "description": "Compute all open singlet and triplet columns for two equal-size targets at 54.4 eV.",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "radial",
+        "angular"
+      ],
+      "default": "radial"
+    },
+    "block": {
+      "type": "integer",
+      "min": 33,
+      "max": 42,
+      "default": 33
+    }
+  },
+  "memory_class": "heavy",
+  "steps": [
+    {
+      "name": "Compute the frozen target sector and test flux balance",
+      "module": "rip_queue.target_response",
+      "args": [
+        "sector",
+        "{model}",
+        "{block}"
+      ]
+    }
+  ]
+}

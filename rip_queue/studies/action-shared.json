@@ -1,0 +1,40 @@
+{
+  "title": "J1757 common radio noise and two timing estimators",
+  "stages": [
+    {
+      "name": "models",
+      "recipe": "action-shared",
+      "grid": {
+        "law": [
+          "stress",
+          "bare",
+          "unloaded"
+        ],
+        "shape": [
+          "uniform",
+          "smooth",
+          "peaked",
+          "sine"
+        ],
+        "radius": [
+          100,
+          105,
+          110,
+          115,
+          120,
+          125,
+          130,
+          135,
+          140
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "action-shared-score",
+      "after": [
+        "models"
+      ]
+    }
+  ]
+}

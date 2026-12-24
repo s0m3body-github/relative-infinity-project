@@ -1,0 +1,25 @@
+{
+  "title": "Check measured ranges, station calibration and original regressions",
+  "description": "Check measured ranges, station calibration and original regressions",
+  "memory_class": "light",
+  "parameters": {
+    "mode": {
+      "type": "choice",
+      "choices": [
+        "new",
+        "benchmark",
+        "direct"
+      ],
+      "default": "new"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check measured ranges, station calibration and original regressions",
+      "module": "repo.publication.run_clock",
+      "args": [
+        "{mode}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Check the paired solver at a new calibrated depth",
+  "description": "Check the paired solver at a new calibrated depth",
+  "memory_class": "light",
+  "parameters": {
+    "level": {
+      "type": "choice",
+      "choices": [
+        "depth-1",
+        "clock+1",
+        "space-1"
+      ],
+      "default": "depth-1"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check the paired solver at a new calibrated depth",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.transverse.cloud.resolve.beam.analysis",
+      "args": [
+        "pilot",
+        "{level}"
+      ]
+    }
+  ]
+}

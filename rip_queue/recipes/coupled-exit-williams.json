@@ -1,0 +1,30 @@
+{
+  "memory_class": "light",
+  "title": "Williams partial-wave controls with coupled exits",
+  "description": "Score all 4096 archived/direct choices through both 100-degree detectors and the 20-degree 2s control. Transfer both printed substitutions with their rounding.",
+  "datasets": [
+    "williams-inputs",
+    "williams-solver-results",
+    "coupled-exit-matrices"
+  ],
+  "parameters": {
+    "basis": {
+      "type": "choice",
+      "choices": [
+        "primary",
+        "control"
+      ],
+      "default": "primary",
+      "label": "Target (primary 34, control 36)"
+    }
+  },
+  "steps": [
+    {
+      "name": "Score printed and independently solved waves",
+      "module": "rip_queue.exit_williams",
+      "args": [
+        "{basis}"
+      ]
+    }
+  ]
+}

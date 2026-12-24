@@ -1,0 +1,45 @@
+{
+  "title": "Propagate the enlarged hydrogen target through the measured beam energies",
+  "description": "Keep the radial and angular 46-orbital targets, both spin columns, all positive-energy channels and the Born terms.",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "radial",
+        "angular"
+      ],
+      "default": "radial"
+    },
+    "block": {
+      "type": "integer",
+      "min": 0,
+      "max": 32,
+      "default": 0
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "30",
+        "40",
+        "50",
+        "54",
+        "16.5",
+        "100"
+      ],
+      "default": "30"
+    }
+  },
+  "memory_class": "large",
+  "steps": [
+    {
+      "name": "Propagate the enlarged hydrogen target through the measured beam energies",
+      "module": "rip_queue.target_response",
+      "args": [
+        "sector",
+        "{model}",
+        "{block}",
+        "{energy}"
+      ]
+    }
+  ]
+}

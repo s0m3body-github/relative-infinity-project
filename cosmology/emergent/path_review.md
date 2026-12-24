@@ -1,0 +1,16 @@
+# Can we distinguish a clock offset from launch calibration error?
+
+[Clock-path protocol](clock_paths.md) · [Returned comparison](path_results.json)
+
+Keep the original three meshes, both orientation records, starting rate measured by both two-interval differences, isolated carrier calibration and the matched passive and equal controls. The original controller readout changes sign at the primary setting. This retrospective diagnostic keeps all accumulated phases and arrival events unchanged. It asks which part of the sensitivity comes from the denominator. No new force, trajectory, fit to a reunion or externally chosen offset enters the reconstruction.
+
+Let \(S_i=u_i+v_i\), and \(\Phi_i=-\arg S_i(X_i(t),t)\), unwrapped. The density moment position obeys \(\dot X_i=\Re\{\int (R_i-L_i)e^{ikx}dx / \int (R_i+L_i)e^{ikx}dx\}\) with \(k=2\pi/L\) by local continuity. In each travelling profile at release this gives its signed velocity. Adding the second scalar changes local reversal but leaves the initial current and density unchanged. The instantaneous centre phase rate from the equations is
+\[
+ 1+\phi+\Im[(\partial_x u_i-\partial_x v_i)/S_i]
+ -\Re[(L_i u_i+R_i v_i)/S_i]-\dot X_i\Im[\partial_x S_i/S_i].
+\]
+The two travelling profiles were prepared separately with their own scalar fields. For the superposition the additional initial term in the equation for S is exactly the other profile's scalar field times S. Therefore the equivalent rate is \(\omega_i/\gamma_i+h_{j\ne i}(0)\) up to the isolated travelling profile approximation. The possible phase twist is at the distant seam. Compare these two calculations and the quarter-unit starting derivative before applying them to returned phases. Check that the short launch replay reproduces the original rates. No interpretation as an experimentally accessible local calibration is assumed for the formula using the other field.
+
+For the measured reunion times compare first-clock elapsed phase divided by its initial rate minus the corresponding second-clock reading, in model time units. Also retain active minus matched feedback-disabled readings. The latter is a diagnostic of the response to switching on feedback and changes in initial preparation. It cannot replace either raw result. Compare both senses of travel, chronological accuracy of the initial estimate, successive mesh changes, and the two successive second-order extrapolations where available. Treat a reading smaller than four times its last grid change as unresolved in that comparison. These sensitivities do not bound every systematic error. The same-time endpoint detector still uses quarter-unit interpolation.
+
+For the pulses the original comparison reports a derivative per unit amplitude. Recover the actual odd response as half the difference between the two signs. Compare peak rate differences, remaining oscillation in the final 32 units, phase at switch-off and after 128 further units, half-amplitude checks, width and overlap changes, energy and net and gross outward fluxes. Keep the stationary-background control visible. Compare like amplitudes and preparations. Peaks refer to the archived unit-spaced samples. The final phase is one sample of an oscillatory record. A finite offset at that instant need not be permanent.

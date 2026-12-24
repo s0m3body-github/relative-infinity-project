@@ -1,0 +1,28 @@
+{
+  "title": "Verify One energy account in the curated public tree and offline ZIP",
+  "description": "Verify One energy account in the curated public tree and offline ZIP",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "archive",
+        "register",
+        "audit",
+        "links",
+        "clocks"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Verify One energy account in the curated public tree and offline ZIP",
+      "module": "repo.publication.world_preview_check",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

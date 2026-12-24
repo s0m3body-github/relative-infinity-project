@@ -1,0 +1,37 @@
+{
+  "title": "Score a common 2p exchange across beams and target preparations",
+  "description": "Retain the 246 protected comparisons, 108 Williams successes and the 22 Michigan centre-line comparisons from the frozen law.",
+  "memory_class": "light",
+  "parameters": {
+    "kind": {
+      "type": "choice",
+      "choices": [
+        "phase",
+        "differential",
+        "lower",
+        "upper",
+        "real",
+        "imaginary"
+      ],
+      "default": "phase"
+    },
+    "group": {
+      "type": "choice",
+      "choices": [
+        "core",
+        "all"
+      ],
+      "default": "core"
+    }
+  },
+  "steps": [
+    {
+      "name": "Score a common 2p exchange across beams and target preparations",
+      "module": "rip_queue.surface_scores",
+      "args": [
+        "{kind}",
+        "{group}"
+      ]
+    }
+  ]
+}

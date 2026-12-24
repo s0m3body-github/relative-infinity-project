@@ -1,0 +1,30 @@
+{
+  "title": "Recovery after loss of a queue host",
+  "description": "Exercise durable completion, lease loss, dependency and archive checks",
+  "memory_class": "light",
+  "parameters": {
+    "suite": {
+      "type": "choice",
+      "choices": [
+        "recent",
+        "ha",
+        "ha_files",
+        "federation",
+        "queue",
+        "replica_archive",
+        "pool",
+        "studies"
+      ],
+      "default": "recent"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run isolated queue tests",
+      "module": "rip_queue.recovery_check",
+      "args": [
+        "{suite}"
+      ]
+    }
+  ]
+}

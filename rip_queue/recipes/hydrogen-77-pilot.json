@@ -1,0 +1,10 @@
+{
+  "title":"Hydrogen · 77 eV cold replay",
+  "description":"Recompute two collision sectors and recover the spin reading against the archived measurements.",
+  "datasets":["pilot-reference","pilot-support"],
+  "steps":[
+    {"name":"Compute J = 3","module":"rip_queue.science","args":["sector","3"]},
+    {"name":"Compute J = 4","module":"rip_queue.science","args":["sector","4"]},
+    {"name":"Recover the calibrated 77 eV spin reading","module":"rip_queue.science","args":["pilot-reading"]}
+  ]
+}

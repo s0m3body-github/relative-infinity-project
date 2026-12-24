@@ -1,0 +1,66 @@
+{
+  "title": "Mercury · 21 alternative feedback and material actions",
+  "description": "Use one action per new law, the 593 early passes, 220 withheld ranges and all 13 station drift checks. Retain both integration steps and three independently chosen solar shapes.",
+  "memory_class": "light",
+  "datasets": [
+    "lunar-kernels"
+  ],
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "quarter",
+        "negative-quarter",
+        "third",
+        "negative-third",
+        "half",
+        "negative-half",
+        "cubic",
+        "negative-cubic",
+        "speed",
+        "negative-speed",
+        "bounded",
+        "negative-bounded",
+        "echo",
+        "negative-echo",
+        "power",
+        "negative-power",
+        "ring",
+        "negative-ring",
+        "rotating",
+        "negative-rotating",
+        "negative-smooth"
+      ],
+      "default": "quarter"
+    },
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "central",
+        "low",
+        "high"
+      ],
+      "default": "central"
+    },
+    "resolution": {
+      "type": "choice",
+      "choices": [
+        "nominal",
+        "fine"
+      ],
+      "default": "nominal"
+    }
+  },
+  "steps": [
+    {
+      "name": "Mercury · 21 alternative feedback and material actions",
+      "module": "gravity.material_universality.exchange_clock.capacity.progression.matter.families.forecast",
+      "args": [
+        "solar",
+        "{law}",
+        "{shape}",
+        "{resolution}"
+      ]
+    }
+  ]
+}

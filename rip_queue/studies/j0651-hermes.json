@@ -1,0 +1,119 @@
+{
+  "title": "J0651 · external 2019 timing under three optical calibrations",
+  "stages": [
+    {
+      "name": "nodes",
+      "recipe": "j0651-hermes-nodes",
+      "grid": {
+        "star": [
+          0,
+          1
+        ],
+        "strip": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ]
+      }
+    },
+    {
+      "name": "controls",
+      "recipe": "j0651-hermes-controls",
+      "grid": {},
+      "after": [
+        "nodes"
+      ]
+    },
+    {
+      "name": "witness",
+      "recipe": "j0651-hermes-witness",
+      "grid": {
+        "calibration": [
+          "brown",
+          "spectra",
+          "light"
+        ],
+        "width": [
+          1,
+          2
+        ]
+      },
+      "after": [
+        "controls"
+      ]
+    },
+    {
+      "name": "trials",
+      "recipe": "j0651-hermes-trials",
+      "grid": {
+        "calibration": [
+          "brown",
+          "spectra",
+          "light"
+        ],
+        "width": [
+          1,
+          2
+        ],
+        "tile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "after": [
+        "controls"
+      ]
+    },
+    {
+      "name": "score",
+      "recipe": "j0651-hermes-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    },
+    {
+      "name": "examples",
+      "recipe": "j0651-hermes-examples",
+      "grid": {},
+      "after": [
+        "witness"
+      ]
+    }
+  ]
+}

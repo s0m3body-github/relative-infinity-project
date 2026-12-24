@@ -1,0 +1,36 @@
+{
+  "title": "J1537 decay with two Solar heights",
+  "description": "Change the Solar height from zero to 20.8 pc for the same sky measurements and the same two binary calibrations. Track changes in interval inclusion.",
+  "memory_class": "light",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "PJM17_best",
+        "Piffl14",
+        "BT08",
+        "DB98Mod3"
+      ],
+      "default": "PJM17_best"
+    },
+    "scheme": {
+      "type": "choice",
+      "choices": [
+        "paired",
+        "nearby",
+        "gaussian"
+      ],
+      "default": "paired"
+    }
+  },
+  "steps": [
+    {
+      "name": "J1537 decay with two Solar heights",
+      "module": "synthesis.relativity.observations.height",
+      "args": [
+        "{model}",
+        "{scheme}"
+      ]
+    }
+  ]
+}

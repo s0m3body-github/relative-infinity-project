@@ -1,0 +1,57 @@
+{
+  "title": "Propagate a unitary 2p contact through the full coherent detector",
+  "description": "Archive harmonic numerators and denominators for eight angular-momentum or impact-parameter bands, both spin signs, full angle and energy controls.",
+  "memory_class": "light",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "34",
+        "36",
+        "radial",
+        "angular"
+      ],
+      "default": "34"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "16.5",
+        "30",
+        "40",
+        "50",
+        "54",
+        "54.4",
+        "100"
+      ],
+      "default": "16.5"
+    },
+    "kind": {
+      "type": "choice",
+      "choices": [
+        "phase",
+        "differential",
+        "lower",
+        "upper",
+        "real",
+        "imaginary"
+      ],
+      "default": "phase"
+    }
+  },
+  "steps": [
+    {
+      "name": "Propagate a unitary 2p contact through the full coherent detector",
+      "module": "rip_queue.surface_exchange",
+      "args": [
+        "{model}",
+        "{energy}",
+        "{kind}"
+      ]
+    }
+  ],
+  "datasets": [
+    "hydrogen-validation",
+    "williams-inputs"
+  ]
+}

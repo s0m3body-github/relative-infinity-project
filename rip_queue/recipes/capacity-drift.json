@@ -1,0 +1,35 @@
+{
+  "title": "Lithium clocks at three speeds on the same local update",
+  "description": "Use the measured two-speed frequency ratio and the faster laser pair. Locate each cancellation frame and the common conditional time limit.",
+  "memory_class": "light",
+  "parameters": {
+    "slow": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        -1
+      ],
+      "default": 0
+    },
+    "fast": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        -1
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Lithium clocks at three speeds on the same local update",
+      "module": "gravity.material_universality.exchange_clock.capacity.drift",
+      "args": [
+        "{slow}",
+        "{fast}"
+      ]
+    }
+  ]
+}

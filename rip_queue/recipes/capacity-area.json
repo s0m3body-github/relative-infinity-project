@@ -1,0 +1,62 @@
+{
+  "title": "Area alone at a light-ray crossing",
+  "description": "Eliminate absolute lengths in the interaction with a fixed gain and compare two finite area words to the real-area control.",
+  "memory_class": "light",
+  "parameters": {
+    "n": {
+      "type": "choice",
+      "choices": [
+        64,
+        128,
+        256,
+        512
+      ],
+      "default": 64
+    },
+    "layout": {
+      "type": "choice",
+      "choices": [
+        "free",
+        "matched",
+        "wide"
+      ],
+      "default": "free"
+    },
+    "offset": {
+      "type": "choice",
+      "choices": [
+        5,
+        0,
+        2,
+        8
+      ],
+      "default": 5
+    },
+    "shard": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Area alone at a light-ray crossing",
+      "module": "gravity.material_universality.exchange_clock.capacity.area",
+      "args": [
+        "{n}",
+        "{layout}",
+        "{offset}",
+        "{shard}"
+      ]
+    }
+  ]
+}

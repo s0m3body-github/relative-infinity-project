@@ -1,0 +1,34 @@
+{
+  "title": "Refine both equilibrium derivatives and the zero-load control near the sign change",
+  "description": "Refine both equilibrium derivatives and the zero-load control near the sign change",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "384_0.002",
+        "384_0.004",
+        "384_0.001",
+        "384_0",
+        "256_0.002",
+        "256_0.004",
+        "256_0.001",
+        "256_0",
+        "128_0.002",
+        "128_0.004",
+        "128_0.001",
+        "128_0"
+      ],
+      "default": "384_0.002"
+    }
+  },
+  "steps": [
+    {
+      "name": "Refine both equilibrium derivatives and the zero-load control near the sign change",
+      "module": "cosmology.emergent.binding_precision",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

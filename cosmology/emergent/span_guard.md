@@ -1,0 +1,5 @@
+# Can the clock gate reproduce the same windows?
+
+The first [three-exchange screen](return_span_results.json) had no qualifying prefix. Its repeated-tap test failed. Complex multiplication by a conjugate can yield a signed rounding remainder for identical inputs. Compare successive values of the very same unwrapped phase used by the detector and recheck all measurements, including a stalled clock after phase wrapping. The first run saved no raw taps. Preserve the earlier decisions and compare every stop, exchange list and distance. Keep all original time windows, both detectors and the strict test.
+
+Record a separate **exploratory** endpoint comparison after seeing the strict result. For every prefix on all three grids require three exchanges, positive net growth, and positive growth from the first shared send after all meshes report their first exchange. Keep the minimum and maximum long increment, number of falling increments, net growth, growth since first passage, local extrema, three first crossing spreads, and charge retained. Positive total growth explicitly permits downturns. It cannot retroactively qualify a window on the stricter criterion.

@@ -1,0 +1,69 @@
+{
+  "title": "Fit 15 ns error directions, predict shorter gates and test nested grids",
+  "parameters": {
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "diffusion",
+        "archive",
+        "flat",
+        "perfect"
+      ],
+      "default": "diffusion"
+    },
+    "acceptance": {
+      "type": "choice",
+      "choices": [
+        "count",
+        "fixed"
+      ],
+      "default": "count"
+    },
+    "memory": {
+      "type": "choice",
+      "choices": [
+        "redistribute",
+        "idle",
+        "published"
+      ],
+      "default": "redistribute"
+    },
+    "bar": {
+      "type": "choice",
+      "choices": [
+        "accepted",
+        "measured",
+        "low",
+        "high"
+      ],
+      "default": "accepted"
+    },
+    "split": {
+      "type": "choice",
+      "choices": [
+        "detector",
+        "shared",
+        "prepared",
+        "paired"
+      ],
+      "default": "detector"
+    }
+  },
+  "steps": [
+    {
+      "name": "Calibrated transfer",
+      "module": "foundations.local_dynamics.entanglement.transfer.cost.local.tasks",
+      "args": [
+        "angular",
+        "run",
+        "{shape}",
+        "{acceptance}",
+        "{memory}",
+        "{bar}",
+        "{split}"
+      ]
+    }
+  ],
+  "description": "Fit 15 ns error directions, predict shorter gates and test nested grids",
+  "memory_class": "light"
+}

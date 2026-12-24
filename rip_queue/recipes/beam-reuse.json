@@ -1,0 +1,37 @@
+{
+  "title": "Reconstruct the original per-pixel exposure from all occupied blocks",
+  "description": "Reconstruct the original per-pixel exposure from all occupied blocks",
+  "memory_class": "light",
+  "parameters": {
+    "drive": {
+      "type": "choice",
+      "choices": [
+        "5",
+        "15"
+      ],
+      "default": "5"
+    },
+    "level": {
+      "type": "choice",
+      "choices": [
+        "finehalf",
+        "finequarter",
+        "finest",
+        "lower",
+        "higher"
+      ],
+      "default": "finehalf"
+    }
+  },
+  "steps": [
+    {
+      "name": "Reconstruct the original per-pixel exposure from all occupied blocks",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.transverse.cloud.resolve.beam.analysis",
+      "args": [
+        "archive",
+        "{drive}",
+        "{level}"
+      ]
+    }
+  ]
+}

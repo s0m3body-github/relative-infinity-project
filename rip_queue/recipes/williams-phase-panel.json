@@ -1,0 +1,10 @@
+{
+  "memory_class": "light",
+  "title": "Williams · shared phase across angles",
+  "description": "Test whether one phase in J=5–16 can preserve the measured angular sums, orbital counts and ratios.",
+  "datasets": ["williams-inputs"],
+  "parameters": {
+    "basis": {"type":"choice","choices":["primary","control"],"default":"primary","label":"Target (primary 34, control 36)"}
+  },
+  "steps": [{"name":"Intersect the phase intervals across measured angles","module":"rip_queue.campaign","args":["phase","{basis}"]}]
+}

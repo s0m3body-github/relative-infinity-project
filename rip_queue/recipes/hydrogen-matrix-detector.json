@@ -1,0 +1,42 @@
+{
+  "title": "Assemble and verify the full two-shell collision detector",
+  "description": "Reconstruct the archived second-shell change and an independently solved radial coupling at every angle.",
+  "memory_class": "light",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "34",
+        "36",
+        "radial",
+        "angular"
+      ],
+      "default": "12"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "16.5",
+        "30",
+        "40",
+        "50",
+        "54",
+        "54.4",
+        "100",
+        "200"
+      ],
+      "default": "16.5"
+    }
+  },
+  "steps": [
+    {
+      "name": "Assemble and verify the full two-shell collision detector",
+      "module": "rip_queue.matrix_detector",
+      "args": [
+        "{model}",
+        "{energy}"
+      ]
+    }
+  ]
+}

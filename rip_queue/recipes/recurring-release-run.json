@@ -1,0 +1,66 @@
+{
+  "title": "Accelerate a resting pattern, reverse it and remove the net momentum",
+  "description": "Accelerate a resting pattern, reverse it and remove the net momentum",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "third",
+        "1"
+      ],
+      "default": "0"
+    },
+    "angle": {
+      "type": "choice",
+      "choices": [
+        "0.35",
+        "0.60",
+        "0.85"
+      ],
+      "default": "0.35"
+    },
+    "driver": {
+      "type": "choice",
+      "choices": [
+        "fast",
+        "ramp4",
+        "ramp8",
+        "ramp16",
+        "ramp48",
+        "flat48"
+      ],
+      "default": "fast"
+    },
+    "trip": {
+      "type": "choice",
+      "choices": [
+        "back"
+      ],
+      "default": "back"
+    },
+    "resolution": {
+      "type": "choice",
+      "choices": [
+        "16",
+        "32",
+        "64"
+      ],
+      "default": "16"
+    }
+  },
+  "steps": [
+    {
+      "name": "Accelerate a resting pattern, reverse it and remove the net momentum",
+      "module": "synthesis.consolidation.returns.pattern.release",
+      "args": [
+        "{law}",
+        "{angle}",
+        "{driver}",
+        "{trip}",
+        "{resolution}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Do weak exchanges survive rotating thresholds?",
+  "stages": [
+    {
+      "name": "cells",
+      "recipe": "capacity-stagger",
+      "grid": {
+        "n": [
+          64,
+          128,
+          256,
+          512
+        ],
+        "layout": [
+          "free",
+          "matched",
+          "wide"
+        ],
+        "offset": [
+          5,
+          0,
+          2,
+          8
+        ],
+        "shard": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "capacity-stagger-score",
+      "after": [
+        "cells"
+      ]
+    }
+  ]
+}

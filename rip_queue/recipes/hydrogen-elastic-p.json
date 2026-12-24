@@ -1,0 +1,43 @@
+{
+  "title": "Does elastic flux supply the missing hydrogen 2p counts?",
+  "description": "Sixteen fixed J = 2 to 4 singlet and two-spin perturbations, identical training and shared controls.",
+  "memory_class": "light",
+  "datasets": [
+    "hydrogen-validation",
+    "williams-inputs"
+  ],
+  "parameters": {
+    "atom": {
+      "type": "choice",
+      "choices": [
+        "34",
+        "36",
+        "radial",
+        "angular"
+      ],
+      "default": "34"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "16.5",
+        "50",
+        "54",
+        "54.4",
+        "100"
+      ],
+      "default": "16.5"
+    }
+  },
+  "steps": [
+    {
+      "name": "Does elastic flux supply the missing hydrogen 2p counts?",
+      "module": "rip_queue.encounter_middle",
+      "args": [
+        "{atom}",
+        "{energy}",
+        "elastic-p"
+      ]
+    }
+  ]
+}

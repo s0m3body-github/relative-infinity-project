@@ -1,0 +1,37 @@
+{
+  "title": "Hajduch · Loop populations and single-qubit purity in Fig S5",
+  "stages": [
+    {
+      "name": "records",
+      "recipe": "ent-purity",
+      "grid": {
+        "shift": [
+          "0",
+          "-2",
+          "2"
+        ],
+        "vertical": [
+          "0",
+          "-2",
+          "2"
+        ],
+        "width": [
+          "2",
+          "1",
+          "3"
+        ],
+        "threshold": [
+          "60",
+          "35"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "ent-purity-score",
+      "after": [
+        "records"
+      ]
+    }
+  ]
+}

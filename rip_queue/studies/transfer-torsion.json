@@ -1,0 +1,45 @@
+{
+  "title": "GR/SR parity · angular exchange and the first visible change",
+  "stages": [
+    {
+      "name": "angular",
+      "recipe": "transfer-torsion",
+      "grid": {
+        "compact": [
+          1,
+          10,
+          20,
+          32,
+          38
+        ],
+        "power": [
+          1,
+          2,
+          3
+        ],
+        "speed": [
+          30,
+          55,
+          80
+        ],
+        "pulse": [
+          0,
+          1
+        ],
+        "law": [
+          "stress",
+          "bare",
+          "unloaded",
+          "oneway"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "transfer-torsion-score",
+      "after": [
+        "angular"
+      ]
+    }
+  ]
+}

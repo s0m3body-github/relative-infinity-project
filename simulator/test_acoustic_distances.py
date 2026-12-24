@@ -79,7 +79,9 @@ class AcousticDistanceTests(TestCase):
         self.assertGreaterEqual(high**2 * F("138.15"), 147)
 
     def test_published_case_retains_both_signed_residuals_and_the_adverse_result(self):
-        report = records.report()
+        from simulator.evidence import evaluate
+
+        (report,) = evaluate(case="desi-acoustic-ruler")
         self.assertEqual(
             (report["status"], report["standard"]["status"]), ("GAP", "PASS")
         )

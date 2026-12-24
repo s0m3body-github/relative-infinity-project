@@ -116,6 +116,10 @@ def ccc_ratio(energy):
 def optical_details(count, kind, g):
     v54 = prediction(count, kind, g, 54.4)["integrated"]["2p"]
     v200 = prediction(count, kind, g, 200)["integrated"]["2p"]
+    return optical_inputs(v54, v200)
+
+
+def optical_inputs(v54, v200):
     j = scale.table()
     lower, upper = j["II", 54.20], j["II", 56.15]
     at54 = [a + (b - a) * (0.20 / 1.95) for a, b in zip(lower, upper, strict=True)]
@@ -134,6 +138,39 @@ def optical_details(count, kind, g):
     )
 
 
+def optical_report(case, finite, details):
+    observed = details["james"]
+    reference = ccc.interpolation(54.4)["linear"]["2p"]
+
+    def scaled(value):
+        diff = value / observed - 1
+        return Score(
+            [value],
+            abs(diff) <= 0.10,
+            dict(fractional_deviation=diff, absolute_scale_allowance=0.10),
+        )
+
+    r = paired_report(
+        case,
+        JAMES + ", " + ccc.SOURCE + ", " + mixture.SOURCE,
+        "Direct 2p integral at 54.4 eV within the published estimated 10% absolute normalization of the preferred optical fit.",
+        "Curtin convergent close coupling, linear interpolation of tabulated 1s to 2p cross sections",
+        "Bohr radii squared",
+        [Reading("54.4 eV, direct 2p", observed)],
+        scaled(finite),
+        scaled(reference),
+        family="Electron–hydrogen collisions",
+    )
+    r["absolute_calibration"] = details
+    point = r["comparison"]["points"][0]
+    point.update(
+        acceptance_lower=0.90 * observed,
+        acceptance_upper=1.10 * observed,
+        ccc_bracket_eV=ccc.interpolation(54.4)["bracket"],
+    )
+    return r
+
+
 @cache
 def report(case):
     if case not in CASES:
@@ -142,36 +179,8 @@ def report(case):
     g = measurements.calibration(count, kind)
     if case == OPTICAL:
         details = optical_details(count, kind, g)
-        observed = details["james"]
         finite = prediction(count, kind, g, 54.4)["integrated"]["2p"]
-        reference = ccc.interpolation(54.4)["linear"]["2p"]
-
-        def scaled(value):
-            diff = value / observed - 1
-            return Score(
-                [value],
-                abs(diff) <= 0.10,
-                dict(fractional_deviation=diff, absolute_scale_allowance=0.10),
-            )
-
-        r = paired_report(
-            case,
-            JAMES + ", " + ccc.SOURCE + ", " + mixture.SOURCE,
-            "Direct 2p integral at 54.4 eV within the published estimated 10% absolute normalization of the preferred optical fit.",
-            "Curtin convergent close coupling, linear interpolation of tabulated 1s to 2p cross sections",
-            "Bohr radii squared",
-            [Reading("54.4 eV, direct 2p", observed)],
-            scaled(finite),
-            scaled(reference),
-            family="Electron–hydrogen collisions",
-        )
-        r["absolute_calibration"] = details
-        point = r["comparison"]["points"][0]
-        point.update(
-            acceptance_lower=0.90 * observed,
-            acceptance_upper=1.10 * observed,
-            ccc_bracket_eV=ccc.interpolation(54.4)["bracket"],
-        )
+        r = optical_report(case, finite, details)
     else:
         polar = case == POLARIZATION
         rows = [

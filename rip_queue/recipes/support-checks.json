@@ -1,0 +1,24 @@
+{
+  "title": "Check the clock, material support, finite shells and prior gravity readings",
+  "description": "Check the clock, material support, finite shells and prior gravity readings",
+  "memory_class": "light",
+  "parameters": {
+    "mode": {
+      "type": "choice",
+      "choices": [
+        "identities",
+        "controls"
+      ],
+      "default": "identities"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check the clock, material support, finite shells and prior gravity readings",
+      "module": "gravity.compact_binary.strong_fall.support.checks",
+      "args": [
+        "{mode}"
+      ]
+    }
+  ]
+}

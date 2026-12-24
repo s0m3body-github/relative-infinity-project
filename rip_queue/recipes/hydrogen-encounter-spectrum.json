@@ -1,0 +1,35 @@
+{
+  "title": "Which atomic energy scale preserves both the backward hydrogen ratio and the 50 eV angular counts?",
+  "description": "Fit the phase branches only to the 25 existing 100 eV counts, then transfer each law to all atoms and archived detectors and freeze its chance of activation at 30 and 40 eV.",
+  "memory_class": "compact",
+  "parameters": {
+    "family": {
+      "type": "choice",
+      "choices": [
+        "lyman-alpha",
+        "lyman-beta",
+        "balmer-alpha",
+        "continuum",
+        "bohr",
+        "2p-radius",
+        "2s-radius",
+        "2s-orbit",
+        "2s-transit",
+        "2s-round-trip",
+        "exponential",
+        "threshold",
+        "delay-windows"
+      ],
+      "default": "lyman-alpha"
+    }
+  },
+  "steps": [
+    {
+      "name": "Score the common spectrum or invert all continuous clock delays",
+      "module": "rip_queue.encounter_spectrum",
+      "args": [
+        "{family}"
+      ]
+    }
+  ]
+}

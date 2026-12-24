@@ -1,0 +1,11 @@
+# Ordinary clocks and an incoming coordinate disturbance
+
+[Predictions](extended_forecast.md) · [Earlier transformed launch](null_clocks.md)
+
+Use \(F=G=0.2 b\) in the null transformation. For a finite incident wave \(b(p)=\exp[4-1/(r(1-r))]\) for \(0<r=(p-d)/32<1\), zero elsewhere. The two initial log-mass channels translate at the matter speed, one cell each step, with no change of the update and no signal from the clocks. For the first passage the central log mass is \(0.2 b(t)\). Only distant tails know about the wave initially. On \(|x|\le d\), the map and its spinor factors initially equal the identity.
+
+Compare ordinary resting profiles with the exactly transformed tails for d = 0, 4, 12 and 24. Use an even half ring of length 128 (full period 256). Integrate the primitive of each null map with a cubic spline and subtract the identity before integration. Read from the start of the packet through 32 units after it leaves the centre. The domain prevents a wave circling the ring in this interval. Measure normalized central phase rates in the original calibration, including the silent preparation. Retain the initial norm difference, charge, common modulation, peak differential rate, final accumulated offset and complete signed traces.
+
+A second experiment compares one common final standing wave of period 64, at its crest. Use the exact mapped release, abrupt ordinary release or an ordinary release followed by a smooth external quintic amplitude ramp over 16, 64 or 128 time units. Independently launch the two freely translating channels at a zero of their sum, with ordinary matter, 16, 80 or 144 time units before the measured crest. The latter is autonomous transport of the prepared wave. The field velocity need not vanish at a zero of the mass variation. Comparing with the ramp tests whether time since release by itself removes excitation. None of these preparations demonstrates autonomous generation of a flat conformal background by the massive reciprocal scalar.
+
+Compare the same quarter-unit rate intervals on 24, 48 and 96 grids, with selected 192 controls. Extrapolate signed traces before taking maxima. Keep the two successive extrapolations and measured changes. The exact theorem concerns the continuum line and the prescribed log-mass sectors.

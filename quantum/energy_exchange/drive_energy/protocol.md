@@ -1,0 +1,5 @@
+# Comparison protocol for Stevens et al.
+
+Use every measured dot from Fig. 3b of arXiv:2109.09648v2. Group by calibrated rotation angle and the three labels all, ground and excited. Subtract the unconditional input photon number as the authors do, including for the selected records. Hold back both selected curves. Fit no drive strength, angle offset, outcome gain or conditional energy coefficient to this panel. Use the independently reported apparatus calibrations for both laws.
+
+Report signed residuals, RMSE and maximum error in photons for each branch. Use one photon RMS per branch as an engineering target, since one resonant qubit flip exchanges one photon. A pass requires all three branches to meet this target separately. The figure gives no pointwise standard errors or covariance. This threshold has no statistical confidence interpretation. Compare the conditioned curves also with the best possible common prediction for both outcomes at each setting. Freeze this rule before computing the model residuals. Preserve all earlier simulator scores.

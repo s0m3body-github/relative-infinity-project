@@ -1,0 +1,36 @@
+{
+  "title": "Summarize transfer of a fixed angular witness",
+  "description": "List protected and adverse scores on all measured beams and atom preparations.",
+  "memory_class": "light",
+  "parameters": {
+    "action": {
+      "type": "choice",
+      "choices": [
+        "summary"
+      ],
+      "default": "summary"
+    },
+    "source": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "34",
+        "36",
+        "radial",
+        "angular",
+        "joint"
+      ],
+      "default": "12"
+    }
+  },
+  "steps": [
+    {
+      "name": "Summarize transfer of a fixed angular witness",
+      "module": "rip_queue.matrix_cross_target",
+      "args": [
+        "{action}",
+        "{source}"
+      ]
+    }
+  ]
+}

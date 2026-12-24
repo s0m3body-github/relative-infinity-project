@@ -1,0 +1,41 @@
+{
+  "title": "Local transport on crossing light rays",
+  "stages": [
+    {
+      "name": "cells",
+      "recipe": "capacity-links",
+      "grid": {
+        "n": [
+          32,
+          64,
+          128,
+          256
+        ],
+        "layout": [
+          "matched",
+          "free",
+          "wide"
+        ],
+        "offset": [
+          0,
+          2,
+          5,
+          8
+        ],
+        "shard": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "capacity-links-score",
+      "after": [
+        "cells"
+      ]
+    }
+  ]
+}

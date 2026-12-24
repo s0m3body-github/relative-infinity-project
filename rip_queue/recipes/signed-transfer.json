@@ -1,0 +1,24 @@
+{
+  "title": "Neutron exits and chiral photoemission",
+  "description": "Compare positive counts and signed readings. Test held phases, other paths, handedness and timing conventions.",
+  "memory_class": "light",
+  "parameters": {
+    "sample": {
+      "type": "choice",
+      "choices": [
+        "neutron",
+        "molecule"
+      ],
+      "default": "neutron"
+    }
+  },
+  "steps": [
+    {
+      "name": "Neutron exits and chiral photoemission",
+      "module": "quantum.energy_exchange.excitation_time.transfer.screen",
+      "args": [
+        "{sample}"
+      ]
+    }
+  ]
+}

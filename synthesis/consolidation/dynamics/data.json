@@ -1,0 +1,19 @@
+{
+  "radio": {
+    "light": {"name":"PSR J0437-4715", "mass":1.418, "width":0.044, "spin_hz":173.7, "source":"https://arxiv.org/abs/2512.08790"},
+    "heavy": {"name":"PSR J0740+6620", "mass":2.08, "width":0.07, "spin_hz":346.532, "source":"https://arxiv.org/abs/2104.00880"},
+    "triple": {"name":"PSR J0337+1715", "mass":1.4378, "width":0.0013, "spin_hz":0, "source":"../anchors.json", "use":"static transfer only, spin disabled as in previous study"}
+  },
+  "radius_km": {
+    "light": [
+      {"model":"Choudhury et al. preferred", "range":[10.73,12.31],"median":11.36, "source":"https://arxiv.org/abs/2407.06789"},
+      {"model":"Miller et al. model 5, Table 3", "range":[11.82,15.14], "source":"https://arxiv.org/pdf/2512.08790#page=10"}
+    ],
+    "heavy": [
+      {"model":"Salmi et al. joint", "range":[11.61,13.77], "median":12.49, "source":"https://arxiv.org/abs/2406.14466"},
+      {"model":"Dittmann et al. full hydrogen", "range":[11.79,15.01],"median":12.92,"outer":[10.99,18.57],"source":"https://arxiv.org/pdf/2406.14467#page=11"}
+    ]
+  },
+  "rotation":"https://arxiv.org/pdf/2206.12515#page=6",
+  "meaning":"Marginal central credible intervals from two analyses per pulsar, with shared data. Keep each analysis. No conversion to a likelihood or independent trial count."
+}

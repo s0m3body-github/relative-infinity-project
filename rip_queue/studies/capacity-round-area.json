@@ -1,0 +1,45 @@
+{
+  "title": "Hajduch · Reversible rounding with a fixed area gain",
+  "stages": [
+    {
+      "name": "cells",
+      "recipe": "capacity-round-area",
+      "grid": {
+        "n": [
+          256,
+          128,
+          512,
+          64
+        ],
+        "layout": [
+          "free",
+          "matched",
+          "wide"
+        ],
+        "offset": [
+          5,
+          0,
+          2,
+          8
+        ],
+        "shard": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "capacity-round-area-score",
+      "after": [
+        "cells"
+      ]
+    }
+  ]
+}

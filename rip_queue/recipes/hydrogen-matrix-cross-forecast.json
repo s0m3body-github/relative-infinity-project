@@ -1,0 +1,63 @@
+{
+  "title": "Transfer an angular witness across atoms and beams",
+  "description": "Retain the same parameters for every observation and both energy laws.",
+  "memory_class": "light",
+  "parameters": {
+    "action": {
+      "type": "choice",
+      "choices": [
+        "forecast"
+      ],
+      "default": "forecast"
+    },
+    "source": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "34",
+        "36",
+        "radial",
+        "angular",
+        "joint"
+      ],
+      "default": "12"
+    },
+    "model": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "34",
+        "36",
+        "radial",
+        "angular"
+      ],
+      "default": "12"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "16.5",
+        "30",
+        "40",
+        "50",
+        "54",
+        "54.4",
+        "100",
+        "200"
+      ],
+      "default": "16.5"
+    }
+  },
+  "steps": [
+    {
+      "name": "Transfer an angular witness across atoms and beams",
+      "module": "rip_queue.matrix_cross_target",
+      "args": [
+        "{action}",
+        "{source}",
+        "{model}",
+        "{energy}"
+      ]
+    }
+  ]
+}

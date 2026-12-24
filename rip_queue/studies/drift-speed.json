@@ -1,0 +1,48 @@
+{
+  "title": "Hajduch · Short cycles · where does the image shift first change?",
+  "stages": [
+    {
+      "name": "transfer",
+      "recipe": "drift-speed",
+      "grid": {
+        "path": [
+          "fast2",
+          "fast5",
+          "fast12",
+          "fast30"
+        ],
+        "sites": [
+          "12",
+          "16",
+          "20",
+          "28",
+          "40",
+          "56"
+        ],
+        "setting": [
+          "slice",
+          "double",
+          "4a",
+          "4b",
+          "4c",
+          "3a",
+          "3b",
+          "3c",
+          "6a",
+          "6b",
+          "6c",
+          "offseta",
+          "offsetb",
+          "offsetc"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "drift-speed-score",
+      "after": [
+        "transfer"
+      ]
+    }
+  ]
+}

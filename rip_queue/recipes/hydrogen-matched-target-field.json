@@ -1,0 +1,10 @@
+{
+  "title": "Transfer the frozen 100 eV outgoing field to the enlarged hydrogen atoms",
+  "description": "Reconstruct every open column through J = 112. Compare zero and trained field strength before and after the frozen encounter on the 30, 50 and 54 eV beams and the original 100 eV training data.",
+  "memory_class": "light",
+  "parameters": {
+    "model": {"type": "choice", "choices": ["radial", "angular"], "default": "radial"},
+    "energy": {"type": "choice", "choices": ["30", "50", "54", "100"], "default": "30"}
+  },
+  "steps": [{"name": "Replay the zero-field detector and transfer trained channel phases", "module": "rip_queue.matched_target_field", "args": ["{model}", "{energy}"]}]
+}

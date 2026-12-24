@@ -1,0 +1,34 @@
+{
+  "title": "Hajduch · reproduce the compact-packet measurements at t = 200",
+  "stages": [
+    {
+      "name": "cases",
+      "recipe": "recurring-bump-run",
+      "grid": {
+        "separation": [
+          "12"
+        ],
+        "phase": [
+          "0",
+          "16"
+        ],
+        "law": [
+          "0",
+          "1",
+          "linear"
+        ],
+        "resolution": [
+          "24",
+          "48"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "recurring-bump-score",
+      "after": [
+        "cases"
+      ]
+    }
+  ]
+}

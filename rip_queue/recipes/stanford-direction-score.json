@@ -1,0 +1,12 @@
+{
+  "title": "Common directional coupling over the complete Stanford position uncertainty",
+  "description": "Check both signs of the directional response and the two separate measured ceilings using the three matched survey-ball receipts.",
+  "memory_class": "light",
+  "parameters": {
+    "resolution": {"type": "choice", "choices": ["coarse","fine"], "default": "fine"},
+    "control": {"type": "choice", "choices": ["wide-control","upper-control"], "default": "wide-control"}
+  },
+  "steps": [
+    {"name": "Compare the signed enclosures over every real coupling", "module": "rip_queue.priority_checks", "args": ["stanford-direction-score","{resolution}","{control}"]}
+  ]
+}

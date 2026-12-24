@@ -1,0 +1,7 @@
+# Letting the common scale respond
+
+Use the author's [candidate](collective_forecast.md) with \(V=\mu_h^2 h^2/2,\ U=\nu^2 b^2/2\), unit speeds and \(m=\exp(h+b)\). Here \(\mu_h=1/4,\ \alpha=0.15\mu_h,\ \nu=1/L,\ \kappa=\tau\nu\). Vary the b range L and dimensionless load \(\tau\) independently. Test X, Y, and a heavier source of three independent coincident 0.85 waves. The full reciprocal action has \(e^{2b}V\). In the adverse action keep V fixed in both equations. The latter consistently omits the b source from the h potential. All three are solved with the same input charges.
+
+Use a centred half-line boundary solve with exponential vacuum conditions, and test the zero-drive charge against the far amplitude, rest energy, integrated pressure and infinitesimal boost. Insert an infinitesimal source on the seam by adding \(\epsilon\nu e^{\nu H}\) to the b Robin datum, so the empty interior solution is \(\epsilon\cosh(\nu x)\). Compare two increments and two tolerances. The tails beyond H are integrated as vacuum. The b potential energy still need not enter its own source.
+
+For the full theory the screened field sources the entire zero-b matter-plus-h energy \(E_*\) in the limit of very large L. Predict \(w=W(\tau E_*/2)\), \(C=1/(1+w)\), \(R=1/(1+w/2)\). The old screening problem should return if \(\tau\) stays positive as L increases. At finite range retain the weighted form factor. Test both a decreasing self-load and a longer wavelength. A single fixed nonzero range does not isolate the weak, long-range limit.

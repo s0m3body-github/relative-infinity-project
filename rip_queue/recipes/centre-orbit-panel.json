@@ -1,0 +1,48 @@
+{
+  "title": "S2 · forecast the reserved records",
+  "description": "One field for the trajectory, emission clock and propagation. Refit the pre-2018 records at fixed observation law and retain signed errors.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "exp",
+        "gr",
+        "flat",
+        "quadratic",
+        "reciprocal",
+        "straight",
+        "omitted"
+      ],
+      "default": "exp"
+    },
+    "case": {
+      "type": "choice",
+      "choices": [
+        "primary",
+        "correlated",
+        "flagged",
+        "frame-0",
+        "frame-1",
+        "frame-2",
+        "frame-3",
+        "frame-4",
+        "frame-5",
+        "frame-6",
+        "frame-7"
+      ],
+      "default": "primary"
+    }
+  },
+  "steps": [
+    {
+      "name": "S2 · forecast the reserved records",
+      "module": "gravity.orbits.s2_redshift.centre.orbits",
+      "args": [
+        "panel",
+        "{law}",
+        "{case}"
+      ]
+    }
+  ]
+}

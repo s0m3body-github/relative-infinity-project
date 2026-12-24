@@ -1,0 +1,17 @@
+# Use the measured spatial sum as the light envelope
+
+[Two-port test](ports.md) · [Earlier image extraction](../../extraction.md) · [Overstreet, Fig. 3.6a](https://purl.stanford.edu/sr449qv1699)
+
+This is a sensitivity test motivated by the weak integrated signal of the joint Gaussian fit. Use the same two shots, retaining both red and blue marker sets. Calibrate two background levels, two relative heights and the position zeros from the two blue profiles only. Compare the earlier simultaneous fit's red nuisance parameters as a conditional alternative. Include the literal plotted heights with neither subtraction nor gain scaling, because the axes give no absolute calibration. Independently try the blue position zeros, the two plot zeros, and the fitted red centres. The red registration is also conditional. Apply each calibration and registration to both images.
+
+Divide the measured upper and lower profiles by their calibrated heights after background subtraction. Use piecewise linear interpolation between the actual markers over a common symmetric aperture. Use no extrapolation. Compare half widths of 0.75, 1, 1.5 and 1.75 mm. Write S for half the sum, D for half the difference. Preserve signed S and, separately, clamp negative values of S to zero as an envelope sensitivity. Keep D unchanged. Report the negative fraction of integrated absolute weight and the raw normalized imbalance ∫D/∫S from the signed readings.
+
+At period L solve a weighted linear least squares problem in physical distance for
+
+    D(x) = S(x) [a cos(2πx/L) + b sin(2πx/L)].
+
+Leave out successive eighths of the common aperture when fitting a and b. Score each omitted strip against its measured difference and the smooth prediction of zero. The measured sum is supplied at every position. Interpolation shares endpoint data and the two profiles contribute to both the sum and the difference. These errors test the shape of the difference conditional on the sum. They do not measure independent predictive performance on either port. The earlier single-port forecast remains separate.
+
+Use L = 1.5 mm and the reported 1.4 and 1.6 mm endpoints, together with the two imaging predictions for the nominal velocity spread. The printed wavelength comes from the same experiment. For fixed local visibility V = √(a²+b²) the integrated swing under phase shifts is C = V |∫ S exp(2πix/L) dx|/∫ S. Keep the fitted signed value at the actual shot phase. Compare the equalized fraction and the one with the blue height ratio restored. Record the same-frequency projection in the blue control as a diagnostic of spurious modulation. Its physical shear has a different frequency. Treat negative envelope weights or V > 1 as failures of a literal positive model.
+
+Compare four- and eight-point Gauss–Legendre integration per segment. Include marker positions, aperture boundaries, the zeros of S and all validation boundaries as knots. Flag differences in integrated swing above 0.00001. Use the same noise comparison as before. If a positive envelope gives C below the required 5% threshold, adding an ε fraction of the final light in optimally aligned regions at the same local visibility can raise it to at most (1−ε)C + εV. Report the minimum such ε on the equalized scale. It is an inverse requirement, with no evidence that light is actually missing. A single image cannot determine stability over the other trials.

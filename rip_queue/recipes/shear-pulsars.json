@@ -1,0 +1,50 @@
+{
+  "title": "Transfer rotation to orbital advance, emission, clocks and the adverse eclipse",
+  "description": "Transfer rotation to orbital advance, emission, clocks and the adverse eclipse",
+  "memory_class": "light",
+  "parameters": {
+    "name": {
+      "type": "choice",
+      "choices": [
+        "early",
+        "late",
+        "plain",
+        "stiff",
+        "softer",
+        "stiffer",
+        "lower",
+        "upper",
+        "delayed"
+      ],
+      "default": "early"
+    },
+    "axis": {
+      "type": "choice",
+      "choices": [
+        "count",
+        "areal"
+      ],
+      "default": "count"
+    },
+    "layers": {
+      "type": "choice",
+      "choices": [
+        "1024",
+        "4096",
+        "16384"
+      ],
+      "default": "1024"
+    }
+  },
+  "steps": [
+    {
+      "name": "Transfer rotation to orbital advance, emission, clocks and the adverse eclipse",
+      "module": "synthesis.consolidation.shear.binary",
+      "args": [
+        "{name}",
+        "{axis}",
+        "{layers}"
+      ]
+    }
+  ]
+}

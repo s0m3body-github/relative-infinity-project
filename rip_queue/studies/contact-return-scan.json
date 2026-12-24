@@ -1,0 +1,48 @@
+{
+  "title": "Hajduch · Delayed and phase-tagged recovery",
+  "stages": [
+    {
+      "name": "transfer",
+      "recipe": "contact-return-scan",
+      "grid": {
+        "drive": [
+          "2.5",
+          "10"
+        ],
+        "level": [
+          "short",
+          "middle",
+          "time"
+        ],
+        "pause": [
+          "0",
+          "0.1",
+          "0.25",
+          "0.5",
+          "0.75",
+          "1",
+          "1.5",
+          "2"
+        ],
+        "arm": [
+          "store",
+          "flip",
+          "quarter",
+          "reverseTag",
+          "bare",
+          "noise0",
+          "noise2",
+          "noise4",
+          "noise6"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "contact-return-scan-score",
+      "after": [
+        "transfer"
+      ]
+    }
+  ]
+}

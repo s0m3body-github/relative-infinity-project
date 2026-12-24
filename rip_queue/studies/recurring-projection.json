@@ -1,0 +1,31 @@
+{
+  "title": "Hajduch · follow weak peaks to t = 1600 using the initial spectrum",
+  "stages": [
+    {
+      "name": "cases",
+      "recipe": "recurring-projection-run",
+      "grid": {
+        "phase": [
+          "0",
+          "16"
+        ],
+        "law": [
+          "0",
+          "linear"
+        ],
+        "resolution": [
+          "16",
+          "32",
+          "64"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "recurring-projection-score",
+      "after": [
+        "cases"
+      ]
+    }
+  ]
+}

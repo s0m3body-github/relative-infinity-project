@@ -186,7 +186,7 @@ def scenarios(cal, period):
     }
 
 
-def extended(period):
+def extended_calibration(period):
     data = [
         Eclipse(
             r["facility"],
@@ -200,7 +200,11 @@ def extended(period):
     late = [r for r in data if r.epoch * period / DAY > 500]
     if len(early) != 4 or len(late) != 8:
         raise ValueError("Unexpected overlap of historical and extended data")
-    cal = calibrate(early, late, period)
+    return late, calibrate(early, late, period)
+
+
+def extended(period):
+    late, cal = extended_calibration(period)
     return {
         "source": "https://whitedwarf.org/theses/hermes.pdf#page=113",
         "days": [r.epoch * period / DAY for r in late],

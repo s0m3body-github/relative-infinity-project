@@ -1,0 +1,42 @@
+{
+  "title": "Can the next three partial waves supply the missing intermediate-angle hydrogen counts?",
+  "description": "On the preserved 1s-radius gate add a phase-locked 1s to 2s or 2p to 2s exchange at J = 2 to 4. Check sixteen signed alternatives, the frozen detector and independent partial-wave sums.",
+  "memory_class": "light",
+  "datasets": [
+    "hydrogen-validation",
+    "williams-inputs"
+  ],
+  "parameters": {
+    "atom": {
+      "type": "choice",
+      "choices": [
+        "34",
+        "36",
+        "radial",
+        "angular"
+      ],
+      "default": "34"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "16.5",
+        "50",
+        "54",
+        "54.4",
+        "100"
+      ],
+      "default": "16.5"
+    }
+  },
+  "steps": [
+    {
+      "name": "Sum perturbed outgoing waves and score every signed row",
+      "module": "rip_queue.encounter_middle",
+      "args": [
+        "{atom}",
+        "{energy}"
+      ]
+    }
+  ]
+}

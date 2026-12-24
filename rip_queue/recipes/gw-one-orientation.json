@@ -1,0 +1,58 @@
+{
+  "title": "Compare one common GW170817 shear at Hanford and Virgo",
+  "description": "Use Livingston as the sole waveform donor and preserve both optical quadratures at the other two sites.",
+  "memory_class": "light",
+  "parameters": {
+    "tilt": {
+      "type": "choice",
+      "choices": [
+        250,
+        260,
+        270,
+        280,
+        290,
+        300,
+        310,
+        320,
+        330,
+        340,
+        350,
+        360,
+        370,
+        380,
+        390,
+        400,
+        410,
+        420,
+        430,
+        440,
+        450,
+        460,
+        470,
+        480,
+        490,
+        500
+      ],
+      "default": 250
+    },
+    "sign": {
+      "type": "choice",
+      "choices": [
+        -1,
+        1
+      ],
+      "default": -1
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare one common GW170817 shear at Hanford and Virgo",
+      "module": "foundations.local_dynamics.contact_clock.waves.one_donor",
+      "args": [
+        "orientation",
+        "{tilt}",
+        "{sign}"
+      ]
+    }
+  ]
+}

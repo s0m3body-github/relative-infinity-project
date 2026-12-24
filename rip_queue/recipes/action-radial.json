@@ -1,0 +1,45 @@
+{
+  "title": "Two-body action and timing deformation",
+  "description": "Test four two-body continuations with independent radial integration on five meshes at four binding scales. Fractions in percent.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "alternate",
+        "exponential",
+        "dressed",
+        "reference"
+      ],
+      "default": "alternate"
+    },
+    "fraction": {
+      "type": "choice",
+      "choices": [
+        1,
+        5,
+        10,
+        20,
+        35,
+        48,
+        50,
+        52,
+        75,
+        90,
+        99
+      ],
+      "default": 1
+    }
+  },
+  "steps": [
+    {
+      "name": "Two-body action and timing deformation",
+      "module": "synthesis.relativity.action.radial",
+      "args": [
+        "trial",
+        "{law}",
+        "{fraction}"
+      ]
+    }
+  ]
+}

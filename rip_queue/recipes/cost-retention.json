@@ -1,0 +1,74 @@
+{
+  "title": "Transfer one local cost across idle, active and reversed pulse controls",
+  "description": "Transfer one local cost across idle, active and reversed pulse controls",
+  "memory_class": "light",
+  "parameters": {
+    "split": {
+      "type": "choice",
+      "choices": [
+        "short",
+        "long",
+        "interleaved"
+      ],
+      "default": "short"
+    },
+    "pulse": {
+      "type": "choice",
+      "choices": [
+        "wP",
+        "woP"
+      ],
+      "default": "wP"
+    },
+    "axis": {
+      "type": "choice",
+      "choices": [
+        "XY",
+        "X",
+        "Y"
+      ],
+      "default": "XY"
+    },
+    "shared": {
+      "type": "choice",
+      "choices": [
+        "1",
+        "0.5",
+        "0"
+      ],
+      "default": "1"
+    },
+    "drift": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "0.5"
+      ],
+      "default": "0"
+    },
+    "steps": {
+      "type": "choice",
+      "choices": [
+        "121",
+        "241",
+        "61"
+      ],
+      "default": "121"
+    }
+  },
+  "steps": [
+    {
+      "name": "Transfer one local cost across idle, active and reversed pulse controls",
+      "module": "foundations.local_dynamics.entanglement.transfer.cost.batch",
+      "args": [
+        "retention",
+        "{split}",
+        "{pulse}",
+        "{axis}",
+        "{shared}",
+        "{drift}",
+        "{steps}"
+      ]
+    }
+  ]
+}

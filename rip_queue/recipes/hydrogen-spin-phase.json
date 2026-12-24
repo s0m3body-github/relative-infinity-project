@@ -1,0 +1,13 @@
+{
+  "title": "Different phase memory in the singlet and triplet 2s exits",
+  "description": "On each spin allow any independent phase distribution for J=5 through 16. Test the necessary 100-degree 2s supply while preserving the 20- and 70-degree 2s detector bands.",
+  "memory_class": "light",
+  "datasets": ["williams-inputs"],
+  "parameters": {
+    "model": {"type": "choice", "choices": ["34", "36", "radial", "angular"], "default": "34"}
+  },
+  "steps": [
+    {"name": "Bound the two independent spin disks and verify any witness",
+     "module": "rip_queue.spin_phase", "args": ["{model}"]}
+  ]
+}

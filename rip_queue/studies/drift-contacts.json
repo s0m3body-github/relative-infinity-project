@@ -1,0 +1,51 @@
+{
+  "title": "Hajduch · Local exchange · motion from alternating connections",
+  "stages": [
+    {
+      "name": "transfer",
+      "recipe": "drift-contacts",
+      "grid": {
+        "path": [
+          "forward",
+          "sliding",
+          "backward",
+          "pass20",
+          "turn20",
+          "pass30",
+          "turn30",
+          "fixed",
+          "fast2",
+          "fast5",
+          "fast12",
+          "fast30"
+        ],
+        "rule": [
+          "mass",
+          "linear",
+          "rational"
+        ],
+        "grid": [
+          "core",
+          "rapid",
+          "slow",
+          "coarse",
+          "fine",
+          "dense",
+          "wide",
+          "mirror",
+          "cut",
+          "erase",
+          "prepared",
+          "weak"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "drift-contacts-score",
+      "after": [
+        "transfer"
+      ]
+    }
+  ]
+}

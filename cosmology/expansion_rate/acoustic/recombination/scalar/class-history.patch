@@ -1,0 +1,102 @@
+diff --git a/source/background.c b/source/background.c
+index fbbf1c6..66c6357 100644
+--- a/source/background.c
++++ b/source/background.c
+@@ -114,6 +114,50 @@
+ 
+ #include "background.h"
+ 
++/* Homogeneous electron reservoir, in a single background/thermodynamics run.
++   The owning Python calculation writes a uniform log(a) table in the run directory.
++   Column order: mass ratio, extra baryon energy, kinetic energy, kinetic pressure
++   derivative. The last three densities are multiplied by a^3/rho_crit,0. */
++struct exchange_epoch { double q, baryon, kinetic, dpressure; };
++static struct exchange_epoch exchange_rows[8193];
++static int exchange_count = 0;
++static double exchange_start;
++
++static int read_exchange(struct background *pba) {
++  if (exchange_count > 0) return _SUCCESS_;
++  FILE *fp = fopen("electron_history.dat", "r");
++  class_test(fp == NULL, pba->error_message, "Missing electron_history.dat");
++  int size = 0;
++  if (fscanf(fp, "%d %lf", &size, &exchange_start) != 2 ||
++      size < 2 || size > 8193 || !(exchange_start < 0.)) {
++    fclose(fp);
++    class_stop(pba->error_message, "Invalid electron history header");
++  }
++  for (int i = 0; i < size; i++) {
++    struct exchange_epoch *r = exchange_rows+i;
++    if (fscanf(fp, "%lf %lf %lf %lf", &r->q, &r->baryon, &r->kinetic, &r->dpressure) != 4 ||
++        !(r->q > 0.) || !(r->kinetic >= 0.)) {
++      fclose(fp);
++      class_stop(pba->error_message, "Invalid electron history at row %d", i);
++    }
++  }
++  fclose(fp);
++  exchange_count = size;
++  return _SUCCESS_;
++}
++
++static struct exchange_epoch exchange_at(double log_a) {
++  double offset = (1. - log_a / exchange_start) * (exchange_count - 1);
++  if (offset <= 0.) return exchange_rows[0];
++  if (offset >= exchange_count - 1) return exchange_rows[exchange_count-1];
++  int i = (int)offset;
++  double f = offset - i;
++  struct exchange_epoch a = exchange_rows[i], b = exchange_rows[i+1];
++  struct exchange_epoch r = {a.q + f*(b.q-a.q), a.baryon + f*(b.baryon-a.baryon),
++                             a.kinetic + f*(b.kinetic-a.kinetic), a.dpressure + f*(b.dpressure-a.dpressure)};
++  return r;
++}
++
+ /**
+  * Background quantities at given redshift z.
+  *
+@@ -430,6 +474,12 @@ int background_functions(
+ 
+   /* baryons */
+   pvecback[pba->index_bg_rho_b] = pba->Omega0_b * pow(pba->H0,2) / pow(a,3);
++  struct exchange_epoch flow = exchange_at(log(a));
++  double density_unit = pow(pba->H0,2) / pow(a,3);
++  pvecback[pba->index_bg_rho_b] += density_unit * flow.baryon;
++  rho_tot += density_unit * flow.kinetic;
++  p_tot += density_unit * flow.kinetic;
++  dp_dloga += density_unit * flow.dpressure;
+   rho_tot += pvecback[pba->index_bg_rho_b];
+   p_tot += 0;
+   rho_m += pvecback[pba->index_bg_rho_b];
+@@ -532,6 +582,7 @@ int background_functions(
+   /* Lambda */
+   if (pba->has_lambda == _TRUE_) {
+     pvecback[pba->index_bg_rho_lambda] = pba->Omega0_lambda * pow(pba->H0,2);
++    pvecback[pba->index_bg_rho_lambda] -= exchange_rows[exchange_count-1].kinetic * pow(pba->H0,2);
+     rho_tot += pvecback[pba->index_bg_rho_lambda];
+     p_tot -= pvecback[pba->index_bg_rho_lambda];
+   }
+@@ -783,14 +834,8 @@ int background_varconst_of_z(
+     break;
+ 
+   case varconst_instant:
+-    if (z>pba->varconst_transition_redshift){
+-      *alpha = pba->varconst_alpha;
+-      *me = pba->varconst_me;
+-    }
+-    else{
+-      *alpha = 1.;
+-      *me = 1.;
+-    }
++    *alpha = 1.;
++    *me = exchange_at(-log1p(z)).q;
+     break;
+ 
+     /* Implement here your arbitrary model of varying fundamental constants! */
+@@ -819,6 +864,8 @@ int background_init(
+       an error here, the caller would free the tables that the error path below has already freed */
+   pba->is_allocated = _FALSE_;
+ 
++  class_call(read_exchange(pba),pba->error_message,pba->error_message);
++
+   /** - write class version */
+   if (pba->background_verbose > 0) {
+     printf("Running CLASS version %s\n",_VERSION_);

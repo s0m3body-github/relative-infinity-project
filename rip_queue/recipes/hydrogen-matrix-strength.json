@@ -1,0 +1,42 @@
+{
+  "title": "Bound the size of the interaction needed at six Williams readings",
+  "description": "Enclose all weak symmetric changes analytically; check finite witnesses at specified operator norms.",
+  "memory_class": "light",
+  "parameters": {
+    "source": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "34",
+        "36",
+        "radial",
+        "angular",
+        "joint"
+      ],
+      "default": "12"
+    },
+    "cap": {
+      "type": "choice",
+      "choices": [
+        "0.25",
+        "0.5",
+        "1",
+        "2",
+        "4",
+        "8",
+        "32"
+      ],
+      "default": "0.25"
+    }
+  },
+  "steps": [
+    {
+      "name": "Bound the size of the interaction needed at six Williams readings",
+      "module": "rip_queue.matrix_strength",
+      "args": [
+        "{source}",
+        "{cap}"
+      ]
+    }
+  ]
+}

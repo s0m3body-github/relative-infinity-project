@@ -1,0 +1,29 @@
+{
+  "title": "J0651 · Gemini instrument controls",
+  "description": "Replay held eclipses and check comparison stars on the same exposures",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "archive",
+        "ref",
+        "star2",
+        "star3",
+        "star4",
+        "target",
+        "tests"
+      ],
+      "default": "archive"
+    }
+  },
+  "steps": [
+    {
+      "name": "Replay held eclipses and check comparison stars on the same exposures",
+      "module": "synthesis.relativity.individual.photometry.controls",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

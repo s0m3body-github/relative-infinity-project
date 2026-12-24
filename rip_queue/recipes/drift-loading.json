@@ -1,0 +1,46 @@
+{
+  "title": "Initial occupation and phase",
+  "description": "Retain the same two cycles and nominal lattice depths. Test the lowest band, an incoherent mixture, and the reported phase stability.",
+  "memory_class": "light",
+  "parameters": {
+    "ms": {
+      "type": "choice",
+      "choices": [
+        "2.5",
+        "5"
+      ],
+      "default": "2.5"
+    },
+    "model": {
+      "type": "choice",
+      "choices": [
+        "wave",
+        "refined",
+        "fine",
+        "dense"
+      ],
+      "default": "wave"
+    },
+    "phase": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "-0.007",
+        "0.007"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Initial occupation and phase",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.loading",
+      "args": [
+        "trial",
+        "{ms}",
+        "{model}",
+        "{phase}"
+      ]
+    }
+  ]
+}

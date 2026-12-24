@@ -1,0 +1,12 @@
+# One stellar profile for two responses
+
+The existing reciprocal-load calculation gives a star the quadrupole period of a uniform fluid and the spin inertia $0.2MR^2$. A uniform sphere has spin inertia $0.4MR^2$. Test whether choosing both responses from one material action repairs a measured binary discrepancy.
+
+## Choices fixed before the new orbital calculation
+
+- Keep the emitter, reflected fraction, two outgoing streams, orbital energy balance, timing reductions and observational cuts from the [stellar-load study](../impedance.md).
+- For each white dwarf use a nonrotating Newtonian star with pressure proportional to density to the power 5/3. Determine its spin inertia by integration and its quadrupole stiffness by a volume-preserving affine displacement. Use one period of that displacement as the return time. Stellar mass and radius set the scale. Fit no period, radiative strength, density exponent or spin to select the law.
+- Repeat with the independently tabulated fluid fundamental of the same polytrope, the uniform sphere, and the original mixed prescription. These are sensitivity tests. Use the same spin work for prompt GR in each comparison. In pulsar binaries use the old compact-star crossing prescription and the previous 0–30 km radius interval. Treat synchronized feedback as a nuisance range only where the previous study admitted it.
+- Score J0651 first on the four early eclipse groups and the ZTF survey with the published one-error Brown marginal stellar ranges, then report two-error ranges and the earlier primary-mass cap. Score J0348 on the original two-error optical mass, mass-ratio and radius ranges and the corrected CHIME timing. Report signed central residuals, an attainable example for each overlap and an enclosure for each exclusion. A corner of a marginal box carries no joint confidence level.
+- Keep both J1012 astrometric reductions as controls. Add the separate clock PSR J2222−0137 using Shapiro-only masses and the corrected orbital decay. The search for this control exposed the published timing result. It is an external consistency check. Both laws assume the same conversion from Shapiro delay to masses. Carry a conservative radius range, eccentricity effect and the reported timing uncertainty.
+- Keep every pre-existing scored case. Record an adverse result with the specified law even if an alternative stellar calibration would rescue it. The material model and the assumption that a stress packet returns after one oscillation are separately testable.

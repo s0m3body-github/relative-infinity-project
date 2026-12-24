@@ -1,0 +1,10 @@
+Unmodified MATLAB figure records from Figures 3 and 4 of Han et al., [Dataset for Attosecond Control and Measurement of Chiral Photoionization Dynamics](https://doi.org/10.3929/ethz-b-000741781), ETH Zürich, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The enclosing archive is ETH_data_chiral_RABBIT.zip. Only the directory names have been removed. Read these as numerical data, without executing MATLAB callbacks.
+
+## Figure coordinates
+
+The text files contain coordinates extracted from the original vector graphics. They preserve drawing units and are subject to graphical rounding. They do not contain individual experimental events. All changes of axis, conversions and choices of series are in the adjacent Python modules.
+
+* [Cheng et al., v1 source](https://arxiv.org/src/2409.07731v1) · `device1.txt`, `device2.txt` and `black*.txt` carry the coloured and black traces from Fig2.pdf and Fig3.pdf, panels f. `power.txt` contains the three series in Fig. 3e. `power-errors.txt` uses each vertical segment, including the bar with a clipped cap. A zero height has no useful resolution. `frequency.txt` preserves the separate Fig. 2e scan for follow-up. `first.txt` and `second.txt` preserve the two marker types of FigS3.pdf. Use `qpdf --show-object=14 --filtered-stream-data` on the main figure PDFs to inspect the paths. Keep the colour and translation commands when extracting coordinates. The four reported shifts are transcribed separately in the [CSV](../../cheng-delay-candidates.csv).
+* [Masiello et al., v1 source](https://arxiv.org/src/2606.24798v1) · The `Measurement*` and `Results*` files keep the paired ends of vertical error bars in Figures 3–6. Inspect object 9 with the same qpdf options and follow the black error-bar paths. A hash separates panels. The two `curve_*` records preserve the theoretical lines in Fig. 5. The Fig. 3 scan and Fig. 5 weak readings have different phase grids. Do not divide counts from one by counts from the other.
+
+The original download locations and local cache names are in the [source inventory](../../candidates.md#local-acquisition-record).

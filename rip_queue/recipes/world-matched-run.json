@@ -1,0 +1,11 @@
+{
+  "title": "Compare the three binary predictions at identical settings",
+  "description": "Check the J1757 distances and the Double Pulsar projected orbit under both existing reactions",
+  "memory_class": "light",
+  "parameters": {
+    "part": {"type": "choice", "choices": ["tests", "distance", "nominal", "small", "large", "centre", "lower", "upper"], "default": "tests"}
+  },
+  "steps": [
+    {"name": "Score fixed orbits", "module": "synthesis.consolidation.world.reaction.matched", "args": ["{part}"]}
+  ]
+}

@@ -1,0 +1,603 @@
+{
+  "previous_case_count": 222,
+  "preparations": {
+    "ideal": {
+      "cases": 225,
+      "preceding_sha256": "6196c2a031deafff71ec732c05900855c42c4a79dec27f56ab084450c3658824",
+      "reports_sha256": "62b4580b2db20aac8c6318017faf7415249f8a4f1ddcb7962f6fb4156a5e0d11",
+      "reference_passing_cases": 144,
+      "open_entries": 72,
+      "by_scope": {
+        "case": {
+          "open": 19,
+          "pass": 114,
+          "replayed": 11
+        },
+        "component": {
+          "open": 44,
+          "pass": 619,
+          "replayed": 24
+        },
+        "calibration": {
+          "open": 6,
+          "pass": 30,
+          "replayed": 15,
+          "unscored": 3
+        }
+      },
+      "verdicts": {
+        "GAP/GAP": 72,
+        "GAP/PASS": 30,
+        "PASS/GAP": 9,
+        "PASS/PASS": 114
+      }
+    },
+    "stage-survival": {
+      "cases": 225,
+      "preceding_sha256": "dc19ea0c0289e15e393504249f1e9056f925cf5220f08b69db4e07469fbdae24",
+      "reports_sha256": "69b34a9c6588cbdf572abc6eaa36207e8dd9504abd2516053522b34568fde9af",
+      "reference_passing_cases": 144,
+      "open_entries": 72,
+      "by_scope": {
+        "case": {
+          "open": 19,
+          "pass": 114,
+          "replayed": 11
+        },
+        "component": {
+          "open": 44,
+          "pass": 620,
+          "replayed": 24
+        },
+        "calibration": {
+          "open": 6,
+          "pass": 30,
+          "replayed": 15,
+          "unscored": 3
+        }
+      },
+      "verdicts": {
+        "GAP/GAP": 72,
+        "GAP/PASS": 30,
+        "PASS/GAP": 9,
+        "PASS/PASS": 114
+      }
+    }
+  },
+  "new_reports": [
+    {
+      "case": "hydrogen-material-mixed-s-over-p",
+      "criterion": "Every reading within one printed two-standard-deviation width of Williams (1981), Table 2.",
+      "source": "https://doi.org/10.1088/0022-3700/14/7/014, https://doi.org/10.1103/PhysRevLett.82.3980",
+      "status": "GAP",
+      "metrics": {
+        "within_two": 3,
+        "total": 11
+      },
+      "standard": {
+        "theory": "Kingston et al. (1976), three-state close coupling and unitarised Born, as tabulated by Williams (1981)",
+        "family": "Electron–hydrogen collisions",
+        "status": "GAP",
+        "metrics": {
+          "within_two": 10,
+          "total": 11
+        }
+      },
+      "comparison": {
+        "unit": "dimensionless",
+        "observed_rms": 1.305854907713717,
+        "hajduch_error_pct": 24.600589991804508,
+        "standard_error_pct": 3.279887762572155,
+        "model_distance_pct": 23.124341605484478,
+        "hajduch_rmse": 0.3212480117345086,
+        "standard_rmse": 0.04283057531505011,
+        "rmse_hajduch_minus_standard": 0.2784174364194585,
+        "max_abs_model_difference": 0.6318503541626752,
+        "points": [
+          {
+            "setting": "10 deg",
+            "observed": 0.0788,
+            "observed_se": 0.00255,
+            "hajduch": 0.0500809725731113,
+            "standard": 0.0736,
+            "hajduch_minus_observed": -0.028719027426888692,
+            "standard_minus_observed": -0.005199999999999996,
+            "hajduch_minus_standard": -0.023519027426888696
+          },
+          {
+            "setting": "20 deg",
+            "observed": 0.112,
+            "observed_se": 0.026,
+            "hajduch": 0.1468425216268795,
+            "standard": 0.104,
+            "hajduch_minus_observed": 0.034842521626879494,
+            "standard_minus_observed": -0.008000000000000007,
+            "hajduch_minus_standard": 0.0428425216268795
+          },
+          {
+            "setting": "30 deg",
+            "observed": 0.239,
+            "observed_se": 0.0285,
+            "hajduch": 0.28372642829224937,
+            "standard": 0.223,
+            "hajduch_minus_observed": 0.044726428292249376,
+            "standard_minus_observed": -0.015999999999999986,
+            "hajduch_minus_standard": 0.06072642829224936
+          },
+          {
+            "setting": "40 deg",
+            "observed": 0.422,
+            "observed_se": 0.021,
+            "hajduch": 0.3884146470358114,
+            "standard": 0.408,
+            "hajduch_minus_observed": -0.033585352964188575,
+            "standard_minus_observed": -0.014000000000000012,
+            "hajduch_minus_standard": -0.019585352964188563
+          },
+          {
+            "setting": "60 deg",
+            "observed": 0.887,
+            "observed_se": 0.0485,
+            "hajduch": 0.7835591842712495,
+            "standard": 0.893,
+            "hajduch_minus_observed": -0.10344081572875052,
+            "standard_minus_observed": 0.006000000000000005,
+            "hajduch_minus_standard": -0.10944081572875053
+          },
+          {
+            "setting": "70 deg",
+            "observed": 1.15,
+            "observed_se": 0.055,
+            "hajduch": 0.9787863134288679,
+            "standard": 1.22,
+            "hajduch_minus_observed": -0.171213686571132,
+            "standard_minus_observed": 0.07000000000000006,
+            "hajduch_minus_standard": -0.24121368657113207
+          },
+          {
+            "setting": "80 deg",
+            "observed": 1.37,
+            "observed_se": 0.065,
+            "hajduch": 1.1314443339819944,
+            "standard": 1.43,
+            "hajduch_minus_observed": -0.2385556660180057,
+            "standard_minus_observed": 0.05999999999999983,
+            "hajduch_minus_standard": -0.29855566601800554
+          },
+          {
+            "setting": "90 deg",
+            "observed": 1.6,
+            "observed_se": 0.055,
+            "hajduch": 1.261445390350169,
+            "standard": 1.59,
+            "hajduch_minus_observed": -0.3385546096498311,
+            "standard_minus_observed": -0.010000000000000009,
+            "hajduch_minus_standard": -0.3285546096498311
+          },
+          {
+            "setting": "100 deg",
+            "observed": 1.78,
+            "observed_se": 0.12,
+            "hajduch": 1.377851629968117,
+            "standard": 1.73,
+            "hajduch_minus_observed": -0.4021483700318831,
+            "standard_minus_observed": -0.050000000000000044,
+            "hajduch_minus_standard": -0.35214837003188304
+          },
+          {
+            "setting": "120 deg",
+            "observed": 2.02,
+            "observed_se": 0.13,
+            "hajduch": 1.5060189372982462,
+            "standard": 1.96,
+            "hajduch_minus_observed": -0.5139810627017538,
+            "standard_minus_observed": -0.06000000000000005,
+            "hajduch_minus_standard": -0.45398106270175376
+          },
+          {
+            "setting": "140 deg",
+            "observed": 2.17,
+            "observed_se": 0.125,
+            "hajduch": 1.4681496458373249,
+            "standard": 2.1,
+            "hajduch_minus_observed": -0.701850354162675,
+            "standard_minus_observed": -0.06999999999999984,
+            "hajduch_minus_standard": -0.6318503541626752
+          }
+        ]
+      },
+      "material_calibration": {
+        "orbitals": 34,
+        "kind": "mixed",
+        "strength": -0.09171876360182467,
+        "energy_eV": 100,
+        "method": "25-angle sum of squared side-specific bar residuals"
+      }
+    },
+    {
+      "case": "hydrogen-metastable-quench-yield",
+      "criterion": "All three yields within two side-specific plotted statistical bars at nominal published normalization.",
+      "source": "Kauppila, Ott and Fite (1970), Phys. Rev. A 1, 1099, doi:10.1103/PhysRevA.1.1099. Author report NASA-CR-106653 (1969), Eqs. 7 and 9 and Fig. 6, https://ntrs.nasa.gov/citations/19700001322, https://doi.org/10.1103/PhysRevLett.82.3980",
+      "status": "PASS",
+      "metrics": {
+        "within_two": 3,
+        "maximum_bars": 1.2578225755499337,
+        "total": 3,
+        "shared_scale_lower": 0.9550608291990859,
+        "shared_scale_upper": 1.0466568673954895,
+        "common_scale_exists": true
+      },
+      "standard": {
+        "theory": "Plane-wave Born 2s plus 0.23 times 3p, solid curve in Kauppila, Ott and Fite, Fig. 6",
+        "family": "Electron–hydrogen collisions",
+        "status": "GAP",
+        "metrics": {
+          "within_two": 1,
+          "maximum_bars": 15.324324324324335,
+          "total": 3,
+          "shared_scale_lower": 1.511996459245682,
+          "shared_scale_upper": 1.1280580138733824,
+          "common_scale_exists": false
+        }
+      },
+      "comparison": {
+        "unit": "pi times Bohr radius squared",
+        "observed_rms": 0.06866290489264516,
+        "hajduch_error_pct": 4.106805266029139,
+        "standard_error_pct": 49.20963277309552,
+        "model_distance_pct": 46.379798545829196,
+        "hajduch_rmse": 0.0028198517939397308,
+        "standard_rmse": 0.03378876334901052,
+        "rmse_hajduch_minus_standard": -0.03096891155507079,
+        "max_abs_model_difference": 0.052346048706401846,
+        "points": [
+          {
+            "setting": "55 eV",
+            "observed": 0.08676618841943423,
+            "observed_se": 0.003806830563502908,
+            "hajduch": 0.08976559944395933,
+            "standard": 0.14211164815036118,
+            "hajduch_minus_observed": 0.0029994110245250977,
+            "standard_minus_observed": 0.055345459730926944,
+            "hajduch_minus_standard": -0.052346048706401846,
+            "observed_lower": 0.08276413577575169,
+            "observed_upper": 0.0903777969027575,
+            "nominal_energy": 55,
+            "plotted_energy": 55.35485062436213,
+            "horizontal_pixel_range": [
+              54.614192551088266,
+              56.10555323653476
+            ],
+            "extraction": 0.0005856662405389068,
+            "reference_extraction": 0.001952220801796356,
+            "energy": 55,
+            "integrated": {
+              "2s": 0.19011720163022824,
+              "3p": 0.39952063533912346
+            },
+            "born": {
+              "2s": 0.3169769553488168,
+              "3p": 0.6099354122106257
+            },
+            "quench": 0.08976559944395933,
+            "direct_born": 0.14555104705721877,
+            "quadrature_change": -8.229528170033973e-15,
+            "finite_bars": 0.8304917430488332,
+            "reference_bars": 15.324324324324335,
+            "finite_inside_all_pixel_choices": true,
+            "reference_inside_all_pixel_and_reference_choices": false
+          },
+          {
+            "setting": "100 eV",
+            "observed": 0.06628167427967491,
+            "observed_se": 0.003658459472398949,
+            "hajduch": 0.0682551118819271,
+            "standard": 0.08530566353614948,
+            "hajduch_minus_observed": 0.001973437602252187,
+            "standard_minus_observed": 0.01902398925647457,
+            "hajduch_minus_standard": -0.01705055165422238,
+            "observed_lower": 0.06276955318617192,
+            "observed_upper": 0.07008647213096982,
+            "nominal_energy": 100,
+            "plotted_energy": 100.45835922532315,
+            "horizontal_pixel_range": [
+              99.1136439418634,
+              101.82131881018928
+            ],
+            "extraction": 0.0005853535155838363,
+            "reference_extraction": 0.0017560605467515505,
+            "energy": 100,
+            "integrated": {
+              "2s": 0.13290596090409862,
+              "3p": 0.35445129197440417
+            },
+            "born": {
+              "2s": 0.18147373938695444,
+              "3p": 0.4393145939598766
+            },
+            "quench": 0.0682551118819271,
+            "direct_born": 0.08992766636212507,
+            "quadrature_change": -5.435964872679833e-10,
+            "finite_bars": 0.5186708149502754,
+            "reference_bars": 5.000000000000007,
+            "finite_inside_all_pixel_choices": true,
+            "reference_inside_all_pixel_and_reference_choices": false
+          },
+          {
+            "setting": "200 eV",
+            "observed": 0.047139704355623854,
+            "observed_se": 0.002729950919863864,
+            "hajduch": 0.043828545954802504,
+            "standard": 0.04723720260276185,
+            "hajduch_minus_observed": -0.00331115840082135,
+            "standard_minus_observed": 9.749824713799898e-05,
+            "hajduch_minus_standard": -0.003408656647959349,
+            "observed_lower": 0.04450725168289799,
+            "observed_upper": 0.04996715352262572,
+            "nominal_energy": 200,
+            "plotted_energy": 201.37231139617347,
+            "horizontal_pixel_range": [
+              198.67572744737973,
+              204.10549551292087
+            ],
+            "extraction": 0.0005849894828279661,
+            "reference_extraction": 0.0017549684484838568,
+            "energy": 200,
+            "integrated": {
+              "2s": 0.07919015142461602,
+              "3p": 0.25435341984571375
+            },
+            "born": {
+              "2s": 0.09283565347368715,
+              "3p": 0.27861165726690773
+            },
+            "quench": 0.043828545954802504,
+            "direct_born": 0.049948020621251726,
+            "quadrature_change": -4.19762069815699e-06,
+            "finite_bars": -1.2578225755499337,
+            "reference_bars": 0.034482758620690925,
+            "finite_inside_all_pixel_choices": true,
+            "reference_inside_all_pixel_and_reference_choices": true
+          }
+        ]
+      },
+      "material_calibration": {
+        "orbitals": 34,
+        "kind": "mixed",
+        "strength": -0.09171876360182467,
+        "method": "25-angle sum of squared side-specific bar residuals",
+        "energy_eV": 100
+      },
+      "quench_calibration": {
+        "cascade": 0.23,
+        "quench_polarization": -0.323,
+        "reference_scale": "Long et al. prompt intensity normalized to the Born value at 200 eV",
+        "statistical_bars": "one standard deviation",
+        "absolute_scale_covariance": null
+      }
+    },
+    {
+      "case": "hydrogen-metastable-quench-ccc",
+      "criterion": "All three yields within two side-specific plotted statistical bars at nominal published normalization.",
+      "source": "Kauppila, Ott and Fite (1970), Phys. Rev. A 1, 1099, doi:10.1103/PhysRevA.1.1099. Author report NASA-CR-106653 (1969), Eqs. 7 and 9 and Fig. 6, https://ntrs.nasa.gov/citations/19700001322, https://doi.org/10.1103/PhysRevLett.82.3980, Bray and Stelbovics, Phys. Rev. A 46, 6995 (1992), Curtin hydrogen CCC data archive, https://atom.curtin.edu.au/ccc-db/index.html",
+      "status": "PASS",
+      "metrics": {
+        "within_two": 3,
+        "maximum_bars": 1.2578225755499337,
+        "total": 3,
+        "shared_scale_lower": 0.9550608291990859,
+        "shared_scale_upper": 1.0466568673954895,
+        "common_scale_exists": true
+      },
+      "standard": {
+        "theory": "Curtin convergent close coupling, linear interpolation of tabulated 1s to 2s and 3p integrals with the published cascade",
+        "family": "Electron–hydrogen collisions",
+        "status": "PASS",
+        "metrics": {
+          "within_two": 3,
+          "maximum_bars": 1.5080310973327913,
+          "total": 3,
+          "shared_scale_lower": 0.9500449585421644,
+          "shared_scale_upper": 1.0309275479127602,
+          "common_scale_exists": true
+        }
+      },
+      "comparison": {
+        "unit": "pi times Bohr radius squared",
+        "observed_rms": 0.06866290489264516,
+        "hajduch_error_pct": 4.106805266029139,
+        "standard_error_pct": 4.270639689985121,
+        "model_distance_pct": 0.6832061905727681,
+        "hajduch_rmse": 0.0028198517939397308,
+        "standard_rmse": 0.00293234526864204,
+        "rmse_hajduch_minus_standard": -0.00011249347470230911,
+        "max_abs_model_difference": 0.0006586620919060704,
+        "points": [
+          {
+            "setting": "55 eV",
+            "observed": 0.08676618841943423,
+            "observed_se": 0.003806830563502908,
+            "hajduch": 0.08976559944395933,
+            "standard": 0.0892941607434218,
+            "hajduch_minus_observed": 0.0029994110245250977,
+            "standard_minus_observed": 0.0025279723239875623,
+            "hajduch_minus_standard": 0.00047143870053753534,
+            "observed_lower": 0.08276413577575169,
+            "observed_upper": 0.0903777969027575,
+            "nominal_energy": 55,
+            "plotted_energy": 55.35485062436213,
+            "horizontal_pixel_range": [
+              54.614192551088266,
+              56.10555323653476
+            ],
+            "extraction": 0.0005856662405389068,
+            "reference_extraction": null,
+            "energy": 55,
+            "integrated": {
+              "2s": 0.19011720163022824,
+              "3p": 0.39952063533912346
+            },
+            "born": {
+              "2s": 0.3169769553488168,
+              "3p": 0.6099354122106257
+            },
+            "quench": 0.08976559944395933,
+            "direct_born": 0.14555104705721877,
+            "quadrature_change": -8.229528170033973e-15,
+            "ccc_bracket_eV": [
+              48.6058,
+              56.6058
+            ],
+            "ccc_loglog": 0.0892386107233208,
+            "ccc_endpoints": [
+              0.09212938528783308,
+              0.08858213991620092
+            ],
+            "finite_bars": 0.8304917430488332,
+            "reference_bars": 0.6999574665029619,
+            "finite_inside_all_pixel_choices": true,
+            "reference_inside_all_pixel_and_reference_choices": true
+          },
+          {
+            "setting": "100 eV",
+            "observed": 0.06628167427967491,
+            "observed_se": 0.003658459472398949,
+            "hajduch": 0.0682551118819271,
+            "standard": 0.06819107929387604,
+            "hajduch_minus_observed": 0.001973437602252187,
+            "standard_minus_observed": 0.0019094050142011293,
+            "hajduch_minus_standard": 6.403258805105783e-05,
+            "observed_lower": 0.06276955318617192,
+            "observed_upper": 0.07008647213096982,
+            "nominal_energy": 100,
+            "plotted_energy": 100.45835922532315,
+            "horizontal_pixel_range": [
+              99.1136439418634,
+              101.82131881018928
+            ],
+            "extraction": 0.0005853535155838363,
+            "reference_extraction": null,
+            "energy": 100,
+            "integrated": {
+              "2s": 0.13290596090409862,
+              "3p": 0.35445129197440417
+            },
+            "born": {
+              "2s": 0.18147373938695444,
+              "3p": 0.4393145939598766
+            },
+            "quench": 0.0682551118819271,
+            "direct_born": 0.08992766636212507,
+            "quadrature_change": -5.435964872679833e-10,
+            "ccc_bracket_eV": [
+              88.6058,
+              104.6058
+            ],
+            "ccc_loglog": 0.06805347190177424,
+            "ccc_endpoints": [
+              0.0721579864088897,
+              0.06658756340067336
+            ],
+            "finite_bars": 0.5186708149502754,
+            "reference_bars": 0.5018413825983661,
+            "finite_inside_all_pixel_choices": true,
+            "reference_inside_all_pixel_and_reference_choices": false
+          },
+          {
+            "setting": "200 eV",
+            "observed": 0.047139704355623854,
+            "observed_se": 0.002729950919863864,
+            "hajduch": 0.043828545954802504,
+            "standard": 0.043169883862896434,
+            "hajduch_minus_observed": -0.00331115840082135,
+            "standard_minus_observed": -0.00396982049272742,
+            "hajduch_minus_standard": 0.0006586620919060704,
+            "observed_lower": 0.04450725168289799,
+            "observed_upper": 0.04996715352262572,
+            "nominal_energy": 200,
+            "plotted_energy": 201.37231139617347,
+            "horizontal_pixel_range": [
+              198.67572744737973,
+              204.10549551292087
+            ],
+            "extraction": 0.0005849894828279661,
+            "reference_extraction": null,
+            "energy": 200,
+            "integrated": {
+              "2s": 0.07919015142461602,
+              "3p": 0.25435341984571375
+            },
+            "born": {
+              "2s": 0.09283565347368715,
+              "3p": 0.27861165726690773
+            },
+            "quench": 0.043828545954802504,
+            "direct_born": 0.049948020621251726,
+            "quadrature_change": -4.19762069815699e-06,
+            "ccc_bracket_eV": [
+              168.6058,
+              200.6058
+            ],
+            "ccc_loglog": 0.04315536047113894,
+            "ccc_endpoints": [
+              0.048666080188753576,
+              0.043063826191918855
+            ],
+            "finite_bars": -1.2578225755499337,
+            "reference_bars": -1.5080310973327913,
+            "finite_inside_all_pixel_choices": true,
+            "reference_inside_all_pixel_and_reference_choices": false
+          }
+        ]
+      },
+      "material_calibration": {
+        "orbitals": 34,
+        "kind": "mixed",
+        "strength": -0.09171876360182467,
+        "method": "25-angle sum of squared side-specific bar residuals",
+        "energy_eV": 100
+      },
+      "quench_calibration": {
+        "cascade": 0.23,
+        "quench_polarization": -0.323,
+        "reference_scale": "Long et al. prompt intensity normalized to the Born value at 200 eV",
+        "statistical_bars": "one standard deviation",
+        "absolute_scale_covariance": null
+      }
+    }
+  ],
+  "implementation_tests": 844,
+  "inputs_sha256": {
+    "orbital_mixing/data/ccc-ground.csv": "cb848b5161537cf01c589e1df36c06c7ca2b400d875c06dc4eea41979bc12dbb",
+    "orbital_mixing/data/dipole34.json": "b080c4e25f1faf4ba2c9e8269df358481728a4e026cf388d5f9b32750271c063",
+    "orbital_mixing/data/dipole36.json": "cb688408546baeb05328902708e73bff114da6dfb76abc958c94cc00ae7ca5dd",
+    "orbital_mixing/data/dual_weights.json": "3bccfe91ecd5fff6e9054d0b483673f4d2c3d3e65f0b8b1ca3915f6bf61b942b",
+    "orbital_mixing/data/fig6-pixels.csv": "cc4d12bf003d245b40a24f58f64874bb8fdb2e36a0404ab995c85063b717933c",
+    "orbital_mixing/data/fit34.json": "d917f9d85e2db89adcca216add46167d4ade8a995e60327cdbbfa0684e50fc5f",
+    "orbital_mixing/data/fit36.json": "4782ac80a638c601ada23106a01e53b97fff616b125ab722e02e1baa7c874221",
+    "orbital_mixing/data/gain.json": "076ce94034395be09e85e2fdfcd97f2e6027ccb72d481c95ff55fff123f89c8a",
+    "orbital_mixing/data/integrated54.json": "d979faa4878cede2d752289cb9cf6e25fd62f2de6c2ce996d3c4c7ccd3737d1a",
+    "orbital_mixing/data/open34-55.json.gz": "79f96edcfc37eae461fe58fbc6a76b50c24ba5319d56339f811af8f958dc46b0",
+    "orbital_mixing/data/open36-55.json.gz": "35a5ab660c8618a90f215511660e51363ba514b4c229952018c5832675c3c774",
+    "orbital_mixing/data/quench.json": "3b0bc61accc8e1aaebd63ddcfafb3b733e4f024d467fe70abebbb4a6e6177ce6",
+    "orbital_mixing/data/quench34-100.json": "72efdc935ec0af683529e22935ec5d3541674d0a8185829b49414cea56573cda",
+    "orbital_mixing/data/quench34-200.json": "57e37a40d0fc05b9b1620fa930063de2989ac20f2de2e794a96a154b3cccd3cb",
+    "orbital_mixing/data/quench34-55.json": "d0415d9b7ecdf460f808530a635143c0dca34aec25b92b21cc176efd08207d9f",
+    "orbital_mixing/data/quench36-100.json": "40b8c6625f530385591ff483a2e9b3fddca2dab71e3030f50fa88632754985b2",
+    "orbital_mixing/data/quench36-200.json": "5484e7b19d2ddeec6ce552d944ed4c0a983109723ceaa42dcd66e031b29384b2",
+    "orbital_mixing/data/quench36-55.json": "beb0823a61be4423d7d70219afb2be82ea8dcf52251d962a98aacd70b65b8f93",
+    "orbital_mixing/data/results34.json": "839a87da43d3509d380894b0da31b59c32f1acbd9dc01880721989ebe352b13c",
+    "orbital_mixing/data/results36.json": "33588750d9e9c2b8848f003970990a3cab8faf79d48b09ed0187871390053fed",
+    "orbital_mixing/data/strengths34.json": "8fe3e9b00742c146d8238a46453c8d6c052c1e40dd949eeaf105f59656219cfb",
+    "orbital_mixing/data/strengths36.json": "ae9886048faab883413f0e588b123e3deab77a5665f6735d81b5e5d98a593066",
+    "orbital_mixing/data/supply.json": "af8d52faeb9fff7a7b2b8c372d83b6620a3f52827f2bea5f2e105b6862026b38",
+    "orbital_mixing/elastic-protocol.txt": "0bbf6ac38781f3727982e3388c850b0a4daeb1ecba38c097d17b599166d28769",
+    "orbital_mixing/protocol.txt": "11b18f84231596f046fc07d61c238e298a3c6a44ab5fcb73451fb85655db7343",
+    "orbital_mixing/quench-protocol.txt": "a384575f482ededc0587512109c1b6ee6b270832c0d09c4df8672793ce8664ee",
+    "mixture_pixels.csv": "77e98acbfaabe4956d709a9c83996c76125067608958266ac2e723bfe8d8a797",
+    "material_channels/data/williams1981_ratios.csv": "2a7a9b19b79154f034a85063afd13fb8ee92677966f9ef9c6536c51699443c57",
+    "material_channels/data/williams2006_totals.csv": "646df1cd1c815ae92674f8fabc7ad4ee9d6a9e961ea8e0cb5c21ec56104a333f",
+    "material_channels/data/open34.json.gz": "07b4183912b6dcd74a04f364e4120f622f0011cdaf88eea42a9ad44cbcdbbf09",
+    "material_channels/data/open36.json.gz": "b02a4c49a9fd077e71a29323d6126a531aaa9e4f58c441452d37caff04ced579"
+  }
+}

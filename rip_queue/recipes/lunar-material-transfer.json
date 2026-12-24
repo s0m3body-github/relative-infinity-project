@@ -1,0 +1,11 @@
+{
+  "title": "Lunar reflector differences with the frozen mantle and core",
+  "description": "Transfer the 503-night material calibration to the original 358 reflector differences and recover the rigid and DE421 controls.",
+  "datasets": ["lunar-kernels"],
+  "parameters": {
+    "resolution": {"type": "choice", "choices": ["nominal", "fine"], "default": "nominal"}
+  },
+  "steps": [
+    {"name": "Propagate and score 80 Apache Point nights", "module": "rip_queue.lunar_transfer", "args": ["{resolution}"]}
+  ]
+}

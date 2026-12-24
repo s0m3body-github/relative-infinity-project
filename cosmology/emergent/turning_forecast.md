@@ -1,0 +1,25 @@
+# Tests of a one-coordinate force law and clock preparation
+
+At entry the scheduler already showed the whole [excursion study](excursion_limit.md) complete. Nine packets and the preceding panel were public within the project last turn. This record precedes inspection of that study's final comparison. Checks on existing data are retrospective or blind to the remaining packet values. Interleaved new velocities are prospective.
+
+## Predictions supplied by the author
+
+* For .60 and 1.2987749538375275, the two slopes of K with respect to Q are +.8856089953 and −1.1608662569. A common additive charge shift predicts a second-minus-first difference −2.0464752521 δQ to first order. Try both signs of .001, .0001, .00001 and .000001 with independently prepared stationary profiles. For a homogeneous weak temporal probe the leading crossover scale is .2290 times the square root of the absolute shift if the quartic coefficient is +39.02501904. Check the sign for cancellation. Strict concavity rules out simultaneous equality and first-order immunity in a distinct bare pair.
+* For the reported light AB excursion at v=.05, condition on the maximum and time to infer inverse range .04164096, escape speed .0602965 and t40 near 298.11 under the infinite-line exponential approximation. Compare to 314.75 and the delayed return to d−.05. Distinguish that return from a return to d exactly. Inferring from the .01 and .05 distances alone instead predicts .11360851 and turn time 1150.22. The long-time fit predicts a short maximum near 20.670. Use like ring, initial gap and detector, and the same fields, velocities per body and mesh. AB has different rest energies. For a Newtonian relative coordinate use twice the reduced mass in place of a single equal mass. Do not mix rolling AB and static AA.
+* Test the line inverse-square-root waiting time near infinite escape separately from the logarithmic delay near a smooth finite-ring antipode. Neither diagnosis follows from a radius crossing.
+* For the homogeneous rolling source-free solution the proper-time fractional acceleration is 2Λ/a⁴. Compare matched physical launches at a=1,2,4,8 with retained local matter scales and peculiar speeds. The proposed two-body reduction is conditional. Positive net radar growth alone failed as a discriminator in three controls.
+* Probe the ring away from the pair with passive clock rates, both lap directions, adjacent and opposite signals and three material compositions. Static b, prescribed rolling b and reciprocal rolling b are separate controls. Record local fields, motion and what the detector assumes. A passive instrument does not demonstrate fully reciprocal operation.
+
+## Locked reconstruction
+
+For each pair, domain, launch gap, feedback and mesh separately, let f(s) be turning separation as a function of s=v². Fix f(0)=d. Train on distances only. The primary interpolation is monotone cubic Hermite (PCHIP) of f versus s. Use a linear interpolation control. For any interior held-out v predict f(v²) and
+\[
+ t(v)=\int_0^v f'(v^2-y^2)\,dy.
+\]
+Use the entire interval from zero, splitting at every calibration knot. Never condition the predicted time on the withheld distance. Do not extrapolate or silently sort nonmonotone distances into a single-valued force law. Preserve missing turns and compare both interpolation choices and mesh changes. As an interpolation-independent test a monotone potential requires \(t\ge (r_{\max}-d)/(2v)\). A time independent position potential with constant inertial masses requires equal inward and outward squared speeds at the same separation.
+
+On the archive use alternating ranks of distinct scheduled positive speeds in ascending order, starting with training, plus the fixed origin. Keep the two original horizon conventions and antipodes. Report predictions only where the training support is available. The archive has sparse 16 or 64 and 128 time-unit histories. Use these for coarse controls only.
+
+For the prospective test train at .005, .010, .015, .020, .025 and .030. Reserve the midpoints .0025, .0075, .0125, .0175, .0225, .0275. The .025 point is also a fresh target of an archival fit when support permits. For rolling AB extend training from .030 by .002 through .050 and reserve odd thousandths from .031 through .049. Preserve a restricted common grid comparison. Use L=96,192 and 8,16,32 cells per unit. Test static AA, rolling light AB and controls which isolate composition and b feedback. Track both charge centres and local marks. For the charge-centre time reversal diagnostic use 25%, 50% and 75% of each measured first excursion on the outgoing and incoming path, reporting squared speed difference divided by four and by v² after that. Check step-size dependence and return to the same d. Use a separate comparison at shared absolute separations across trajectories. No inferred potential can identify the field mechanism by itself.
+
+Keep the measured parity register unchanged. These are mathematical checks and experiments inside the specified model.

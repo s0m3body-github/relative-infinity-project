@@ -1,0 +1,50 @@
+{
+  "title": "Sgr A* · Try alternative exteriors",
+  "description": "Use the same exterior for S2 and radio transfer. Keep the held date, the two frequency bands, paired pipeline checks and simulated alterations separate.",
+  "memory_class": "light",
+  "parameters": {
+    "source": {
+      "type": "choice",
+      "choices": [
+        "exp",
+        "gr",
+        "reciprocal",
+        "flat",
+        "quadratic"
+      ],
+      "default": "exp"
+    },
+    "trial": {
+      "type": "choice",
+      "choices": [
+        "exp",
+        "gr",
+        "reciprocal",
+        "flat",
+        "quadratic"
+      ],
+      "default": "exp"
+    },
+    "screen": {
+      "type": "choice",
+      "choices": [
+        85,
+        100,
+        115
+      ],
+      "default": 85
+    }
+  },
+  "steps": [
+    {
+      "name": "Sgr A* · Try alternative exteriors",
+      "module": "gravity.orbits.s2_redshift.centre.injections",
+      "args": [
+        "inject",
+        "{source}",
+        "{trial}",
+        "{screen}"
+      ]
+    }
+  ]
+}

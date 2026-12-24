@@ -1,0 +1,53 @@
+{
+  "title": "J0651 · recheck only the six velocity fits stopped by the linear reference",
+  "stages": [
+    {
+      "name": "early",
+      "recipe": "j0651-rv-fits",
+      "grid": {
+        "model": [
+          "zeros"
+        ],
+        "clock": [
+          "early"
+        ],
+        "weight": [
+          "estimated"
+        ]
+      }
+    },
+    {
+      "name": "photo",
+      "recipe": "j0651-rv-fits",
+      "grid": {
+        "model": [
+          "zeros"
+        ],
+        "clock": [
+          "photo"
+        ],
+        "weight": [
+          "quoted",
+          "extra15",
+          "estimated",
+          "equal"
+        ]
+      }
+    },
+    {
+      "name": "catalogue",
+      "recipe": "j0651-rv-fits",
+      "grid": {
+        "model": [
+          "zeros"
+        ],
+        "clock": [
+          "catalogue"
+        ],
+        "weight": [
+          "extra15"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Compare clock and electric records against the 1% criterion",
+  "description": "Require every planned cell, preserving earlier discrepancies and the worst sensor at each resolution.",
+  "memory_class": "light",
+  "parameters": {
+    "study": {
+      "type": "choice",
+      "choices": [
+        "spatial",
+        "support",
+        "refinement"
+      ],
+      "default": "spatial"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare clock and electric records against the 1% criterion",
+      "module": "foundations.five_dimensional_model.clock_and_fall.charged_pair.pulse.campaign",
+      "args": [
+        "score",
+        "{study}"
+      ]
+    }
+  ]
+}

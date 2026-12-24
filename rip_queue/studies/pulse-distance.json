@@ -1,0 +1,292 @@
+{
+  "title": "Shared delay and two reserved clocks · 768³",
+  "stages": [
+    {
+      "name": "rigid-768",
+      "recipe": "pulse-baseline-768",
+      "grid": {
+        "n": [
+          768
+        ],
+        "material": [
+          "rigid"
+        ],
+        "radius": [
+          "0.5625",
+          "0.8125"
+        ],
+        "power": [
+          4,
+          5
+        ],
+        "frequency": [
+          5,
+          9
+        ],
+        "speed": [
+          "0.8",
+          "0.9",
+          "0.95",
+          "1"
+        ]
+      }
+    },
+    {
+      "name": "read-rigid-768",
+      "recipe": "pulse-baseline-panel",
+      "grid": {
+        "n": [
+          768
+        ],
+        "material": [
+          "rigid"
+        ]
+      },
+      "after": [
+        "rigid-768"
+      ]
+    },
+    {
+      "name": "free-768",
+      "recipe": "pulse-baseline-768",
+      "grid": {
+        "n": [
+          768
+        ],
+        "material": [
+          "free"
+        ],
+        "radius": [
+          "0.5625",
+          "0.8125"
+        ],
+        "power": [
+          4,
+          5
+        ],
+        "frequency": [
+          5,
+          9
+        ],
+        "speed": [
+          "0.8",
+          "0.9",
+          "0.95",
+          "1"
+        ]
+      }
+    },
+    {
+      "name": "read-free-768",
+      "recipe": "pulse-baseline-panel",
+      "grid": {
+        "n": [
+          768
+        ],
+        "material": [
+          "free"
+        ]
+      },
+      "after": [
+        "free-768"
+      ]
+    },
+    {
+      "name": "drive-768",
+      "recipe": "pulse-baseline-768",
+      "grid": {
+        "n": [
+          768
+        ],
+        "material": [
+          "drive"
+        ],
+        "radius": [
+          "0.5625",
+          "0.8125"
+        ],
+        "power": [
+          4,
+          5
+        ],
+        "frequency": [
+          5,
+          9
+        ],
+        "speed": [
+          "0.8",
+          "0.9",
+          "0.95",
+          "1"
+        ]
+      }
+    },
+    {
+      "name": "read-drive-768",
+      "recipe": "pulse-baseline-panel",
+      "grid": {
+        "n": [
+          768
+        ],
+        "material": [
+          "drive"
+        ]
+      },
+      "after": [
+        "drive-768"
+      ]
+    },
+    {
+      "name": "field-768",
+      "recipe": "pulse-baseline-768",
+      "grid": {
+        "n": [
+          768
+        ],
+        "material": [
+          "field"
+        ],
+        "radius": [
+          "0.5625",
+          "0.8125"
+        ],
+        "power": [
+          4,
+          5
+        ],
+        "frequency": [
+          5,
+          9
+        ],
+        "speed": [
+          "0.8",
+          "0.9",
+          "0.95",
+          "1"
+        ]
+      }
+    },
+    {
+      "name": "read-field-768",
+      "recipe": "pulse-baseline-panel",
+      "grid": {
+        "n": [
+          768
+        ],
+        "material": [
+          "field"
+        ]
+      },
+      "after": [
+        "field-768"
+      ]
+    },
+    {
+      "name": "opposed-768",
+      "recipe": "pulse-baseline-768",
+      "grid": {
+        "n": [
+          768
+        ],
+        "material": [
+          "opposed"
+        ],
+        "radius": [
+          "0.5625",
+          "0.8125"
+        ],
+        "power": [
+          4,
+          5
+        ],
+        "frequency": [
+          5,
+          9
+        ],
+        "speed": [
+          "0.8",
+          "0.9",
+          "0.95",
+          "1"
+        ]
+      }
+    },
+    {
+      "name": "read-opposed-768",
+      "recipe": "pulse-baseline-panel",
+      "grid": {
+        "n": [
+          768
+        ],
+        "material": [
+          "opposed"
+        ]
+      },
+      "after": [
+        "opposed-768"
+      ]
+    },
+    {
+      "name": "aligned-768",
+      "recipe": "pulse-baseline-768",
+      "grid": {
+        "n": [
+          768
+        ],
+        "material": [
+          "aligned"
+        ],
+        "radius": [
+          "0.5625",
+          "0.8125"
+        ],
+        "power": [
+          4,
+          5
+        ],
+        "frequency": [
+          5,
+          9
+        ],
+        "speed": [
+          "0.8",
+          "0.9",
+          "0.95",
+          "1"
+        ]
+      }
+    },
+    {
+      "name": "read-aligned-768",
+      "recipe": "pulse-baseline-panel",
+      "grid": {
+        "n": [
+          768
+        ],
+        "material": [
+          "aligned"
+        ]
+      },
+      "after": [
+        "aligned-768"
+      ]
+    },
+    {
+      "name": "evaluation",
+      "recipe": "pulse-baseline-score",
+      "grid": {
+        "study": [
+          "distance"
+        ]
+      },
+      "after": [
+        "read-rigid-768",
+        "read-free-768",
+        "read-drive-768",
+        "read-field-768",
+        "read-opposed-768",
+        "read-aligned-768"
+      ]
+    }
+  ]
+}

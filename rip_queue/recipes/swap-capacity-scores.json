@@ -1,0 +1,33 @@
+{
+  "title": "Compare detuned transfer laws on matched control settings",
+  "description": "Pool the same test shots and durations, retaining all five paired acquisition differences.",
+  "memory_class": "compact",
+  "parameters": {
+    "split": {
+      "type": "choice",
+      "choices": [
+        "interleaved",
+        "later"
+      ],
+      "default": "interleaved"
+    },
+    "calibration": {
+      "type": "choice",
+      "choices": [
+        "nominal",
+        "shifted"
+      ],
+      "default": "nominal"
+    }
+  },
+  "steps": [
+    {
+      "name": "Score uniform and capacity-limited predictions",
+      "module": "rip_queue.swap_capacity_scores",
+      "args": [
+        "{split}",
+        "{calibration}"
+      ]
+    }
+  ]
+}

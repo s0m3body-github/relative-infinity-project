@@ -1,0 +1,38 @@
+{
+  "title": "J1537 joint fit of the clocks and sky positions",
+  "stages": [
+    {
+      "name": "cells",
+      "recipe": "j1537-link",
+      "grid": {
+        "noise": [
+          "quoted",
+          "nearby",
+          "stationary",
+          "same",
+          "opposite",
+          "half",
+          "random",
+          "annual"
+        ],
+        "field": [
+          "PJM17_best",
+          "Piffl14",
+          "BT08",
+          "DB98Mod3"
+        ],
+        "height": [
+          "plane",
+          "raised"
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "j1537-link-score",
+      "after": [
+        "cells"
+      ]
+    }
+  ]
+}

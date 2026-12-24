@@ -1,0 +1,79 @@
+{
+  "title": "Propagate a pulse on 512\u00b3 cells",
+  "description": "Measure the neutral clock and electric response to a conserved impulse, with a retarded integral as a separate reference.",
+  "parameters": {
+    "n": {
+      "type": "choice",
+      "choices": [
+        512
+      ],
+      "default": 512
+    },
+    "mode": {
+      "type": "choice",
+      "choices": [
+        "supported",
+        "unsupported",
+        "driven"
+      ],
+      "default": "supported"
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        "0.75",
+        "0.5"
+      ],
+      "default": "0.75"
+    },
+    "power": {
+      "type": "choice",
+      "choices": [
+        3,
+        6
+      ],
+      "default": 3
+    },
+    "frequency": {
+      "type": "choice",
+      "choices": [
+        3,
+        7
+      ],
+      "default": 3
+    },
+    "speed": {
+      "type": "choice",
+      "choices": [
+        "1",
+        "0.8"
+      ],
+      "default": "1"
+    },
+    "temporal": {
+      "type": "choice",
+      "choices": [
+        1,
+        2
+      ],
+      "default": 1
+    }
+  },
+  "memory_class": "heavy",
+  "steps": [
+    {
+      "name": "Propagate a pulse on 512\u00b3 cells",
+      "module": "rip_queue.field_wave",
+      "args": [
+        "solve",
+        "{n}",
+        "{mode}",
+        "{radius}",
+        "{power}",
+        "{frequency}",
+        "{speed}",
+        "{temporal}"
+      ]
+    }
+  ]
+}

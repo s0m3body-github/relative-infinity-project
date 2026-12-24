@@ -1,0 +1,22 @@
+{
+  "title": "Build and test the private standard-library replay against the archived public package",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "world-preview-run",
+      "grid": {
+        "part": [
+          "preview",
+          "base"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "world-preview-score",
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

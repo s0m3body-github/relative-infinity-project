@@ -1,0 +1,43 @@
+{
+  "title": "Hajduch · Phase average sensitivity on measurements",
+  "stages": [
+    {
+      "name": "transfer",
+      "recipe": "contact-predict-phase",
+      "grid": {
+        "drive": [
+          "5",
+          "forward",
+          "sliding",
+          "2.5",
+          "10",
+          "15",
+          "20",
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "level": [
+          "nominal"
+        ],
+        "pause": [
+          "observed"
+        ],
+        "arm": [
+          "noise1",
+          "noise3",
+          "noise5",
+          "noise7"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "contact-predict-phase-score",
+      "after": [
+        "transfer"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Transfer an electron history to the independent optical clocks",
+  "description": "On one correlated calibration draw compare two initial mass excesses and constant mass at two numerical resolutions. Carry their signed clock rates and Earth-sourced Ti/Pt differential acceleration alongside the six original windows.",
+  "memory_class": "light",
+  "datasets": ["cosmic-transfer"],
+  "parameters": {
+    "scale": {"type": "choice", "choices": ["red", "high"], "default": "red"},
+    "index": {"type": "integer", "min": 0, "max": 255, "default": 128}
+  },
+  "steps": [
+    {"name": "Evolve two preparations and read the instruments",
+     "module": "rip_queue.clock_transfer", "args": ["draw", "{scale}", "{index}"]}
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "title": "Hajduch · Can the connections that support a star also determine its inertia?",
+  "stages": [
+    {
+      "name": "identities",
+      "recipe": "support-checks",
+      "grid": {
+        "mode": [
+          "identities",
+          "controls"
+        ]
+      }
+    },
+    {
+      "name": "transport",
+      "recipe": "support-link-tests"
+    },
+    {
+      "name": "regressions",
+      "recipe": "simulator-tests"
+    },
+    {
+      "name": "measurements",
+      "recipe": "measurement-replay",
+      "grid": {
+        "preparation": [
+          "ideal",
+          "stage-survival"
+        ],
+        "case": [
+          "all"
+        ]
+      }
+    },
+    {
+      "name": "priority",
+      "recipe": "parity-register",
+      "grid": {
+        "preparation": [
+          "ideal",
+          "stage-survival"
+        ]
+      }
+    },
+    {
+      "name": "rays",
+      "recipe": "cells-optics",
+      "grid": {
+        "law": [
+          "ring2",
+          "ring4",
+          "ring8",
+          "ring16",
+          "ring32"
+        ]
+      }
+    },
+    {
+      "name": "stars",
+      "recipe": "cells-star",
+      "grid": {
+        "law": [
+          "once1",
+          "fixed64",
+          "once64",
+          "ring2",
+          "ring4",
+          "ring8",
+          "ring16",
+          "ring32",
+          "every64",
+          "limit",
+          "tov"
+        ],
+        "material": [
+          "free",
+          "rep025",
+          "rep1",
+          "rep2",
+          "rep4",
+          "rep8",
+          "rep16",
+          "helium"
+        ],
+        "axis": [
+          "radius",
+          "enthalpy"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "cells-star-review",
+      "after": [
+        "rays",
+        "stars"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "title": "independent binary phases on a fixed nine-packet field",
+  "description": "independent binary phases on a fixed nine-packet field",
+  "memory_class": "light",
+  "parameters": {
+    "block": {
+      "type": "choice",
+      "choices": [
+        "linear",
+        "thirring0",
+        "thirring1",
+        "thirring2",
+        "thirring3",
+        "thirring4",
+        "thirring5",
+        "thirring6",
+        "thirring7",
+        "thirring8",
+        "thirring9",
+        "thirring10",
+        "thirring11",
+        "thirring12",
+        "thirring13",
+        "thirring14",
+        "thirring15"
+      ],
+      "default": "linear"
+    },
+    "mesh": {
+      "type": "choice",
+      "choices": [
+        "low",
+        "middle",
+        "high"
+      ],
+      "default": "low"
+    }
+  },
+  "steps": [
+    {
+      "name": "independent binary phases on a fixed nine-packet field",
+      "module": "synthesis.consolidation.returns.pattern.independent",
+      "args": [
+        "{block}",
+        "{mesh}"
+      ]
+    }
+  ]
+}

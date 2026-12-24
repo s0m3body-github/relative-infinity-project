@@ -1,0 +1,60 @@
+{
+  "title": "Bound all gate readings before detection with independent preparation and measurement loss",
+  "parameters": {
+    "limit": {
+      "type": "choice",
+      "choices": [
+        "perfect",
+        "archive",
+        "stable",
+        "single",
+        "upper"
+      ],
+      "default": "perfect"
+    },
+    "acceptance": {
+      "type": "choice",
+      "choices": [
+        "count",
+        "fixed"
+      ],
+      "default": "count"
+    },
+    "timing": {
+      "type": "choice",
+      "choices": [
+        "matched",
+        "original",
+        "early",
+        "late"
+      ],
+      "default": "matched"
+    },
+    "bar": {
+      "type": "choice",
+      "choices": [
+        "accepted",
+        "measured",
+        "low",
+        "high"
+      ],
+      "default": "accepted"
+    }
+  },
+  "steps": [
+    {
+      "name": "Calibrated transfer",
+      "module": "foundations.local_dynamics.entanglement.transfer.cost.local.tasks",
+      "args": [
+        "ceiling",
+        "run",
+        "{limit}",
+        "{acceptance}",
+        "{timing}",
+        "{bar}"
+      ]
+    }
+  ],
+  "description": "Bound all gate readings before detection with independent preparation and measurement loss",
+  "memory_class": "light"
+}

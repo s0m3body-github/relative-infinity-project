@@ -1,0 +1,24 @@
+{
+  "title": "Check clock histories at common emission times across spatial and temporal refinements",
+  "description": "Check clock histories at common emission times across spatial and temporal refinements",
+  "memory_class": "light",
+  "parameters": {
+    "scope": {
+      "type": "choice",
+      "choices": [
+        "full",
+        "interim"
+      ],
+      "default": "full"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check clock histories at common emission times across spatial and temporal refinements",
+      "module": "cosmology.emergent.history_limits",
+      "args": [
+        "{scope}"
+      ]
+    }
+  ]
+}

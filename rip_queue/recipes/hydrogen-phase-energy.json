@@ -1,0 +1,11 @@
+{
+  "title":"Transfer the same four spin and orbital phase means to a different beam energy",
+  "description":"Compare a constant phase distribution with a fixed interaction length at 16.5, 50, 54, 54.4 and 100 eV. Use the same frozen Williams witness and retain the original absolute and signed detectors.",
+  "memory_class":"light",
+  "datasets":["hydrogen-validation","williams-inputs"],
+  "parameters":{
+    "target":{"type":"choice","choices":["34","36"],"default":"34"},
+    "energy":{"type":"choice","choices":["16.5","50","54","54.4","100"],"default":"50"}
+  },
+  "steps":[{"name":"Propagate the four phases and score the original measurements","module":"rip_queue.spin_energy","args":["{target}","{energy}"]}]
+}

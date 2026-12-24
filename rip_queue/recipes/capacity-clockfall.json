@@ -1,0 +1,67 @@
+{
+  "title": "Moving and lifted clocks with paired fall",
+  "description": "Test three weight laws on matched plane waves and falling packets. The field is an input.",
+  "memory_class": "light",
+  "parameters": {
+    "mrad": {
+      "type": "choice",
+      "choices": [
+        150,
+        50,
+        300
+      ],
+      "default": 150
+    },
+    "depth": {
+      "type": "choice",
+      "choices": [
+        6,
+        12,
+        18
+      ],
+      "default": 6
+    },
+    "law": {
+      "type": "choice",
+      "choices": [
+        "phase",
+        "inertia",
+        "compensated"
+      ],
+      "default": "phase"
+    },
+    "bits": {
+      "type": "choice",
+      "choices": [
+        16,
+        8,
+        12,
+        20,
+        24
+      ],
+      "default": 16
+    },
+    "shard": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Moving and lifted clocks with paired fall",
+      "module": "gravity.material_universality.exchange_clock.capacity.clockfall",
+      "args": [
+        "{mrad}",
+        "{depth}",
+        "{law}",
+        "{bits}",
+        "{shard}"
+      ]
+    }
+  ]
+}

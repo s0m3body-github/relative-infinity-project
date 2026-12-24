@@ -1,0 +1,11 @@
+{
+  "title": "Reserved three-cloud phase for the frozen material responses",
+  "description": "Carry every surviving Stanford and two-cloud example into the 2015 three-cloud detector and replay the same Stanford placement for three critical readings.",
+  "memory_class": "light",
+  "parameters": {
+    "resolution": {"type": "choice", "choices": ["coarse", "fine"], "default": "fine"}
+  },
+  "steps": [
+    {"name": "Predict the 2015 phase with each frozen response and check common placements", "module": "rip_queue.material_phase", "args": ["curvature", "{resolution}"]}
+  ]
+}

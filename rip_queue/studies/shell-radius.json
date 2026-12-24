@@ -1,0 +1,84 @@
+{
+  "title": "Hajduch · Can one stellar material support a heavy pulsar and fit both measured radii?",
+  "stages": [
+    {
+      "name": "contact",
+      "recipe": "shell-contact",
+      "grid": {
+        "axis": [
+          "count",
+          "areal"
+        ],
+        "strength": [
+          "0",
+          "0.125",
+          "0.25",
+          "0.375",
+          "0.5",
+          "0.625",
+          "0.75",
+          "0.875",
+          "1",
+          "1.125",
+          "1.25",
+          "1.375",
+          "1.5",
+          "1.625",
+          "1.75",
+          "1.875",
+          "2",
+          "2.25",
+          "2.5",
+          "2.75",
+          "3",
+          "4",
+          "8",
+          "16"
+        ]
+      }
+    },
+    {
+      "name": "core",
+      "recipe": "shell-core",
+      "grid": {
+        "axis": [
+          "count",
+          "areal"
+        ],
+        "strength": [
+          "0",
+          "0.125",
+          "0.25",
+          "0.375",
+          "0.5",
+          "0.75",
+          "1"
+        ],
+        "gate": [
+          "0.30",
+          "0.34",
+          "0.38",
+          "0.42",
+          "0.46",
+          "0.50",
+          "0.54",
+          "0.58"
+        ],
+        "speed": [
+          "third",
+          "half",
+          "threequarters",
+          "unit"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "shell-radius-score",
+      "after": [
+        "contact",
+        "core"
+      ]
+    }
+  ]
+}

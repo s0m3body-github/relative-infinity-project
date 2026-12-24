@@ -1,0 +1,63 @@
+{
+  "title": "Predict stored spin contrast under matched waits with and without attempts",
+  "description": "Predict stored spin contrast under matched waits with and without attempts",
+  "memory_class": "light",
+  "parameters": {
+    "drive": {
+      "type": "choice",
+      "choices": [
+        "wL",
+        "woL"
+      ],
+      "default": "wL"
+    },
+    "pulse": {
+      "type": "choice",
+      "choices": [
+        "wP",
+        "woP"
+      ],
+      "default": "wP"
+    },
+    "axes": {
+      "type": "choice",
+      "choices": [
+        "XY",
+        "Z"
+      ],
+      "default": "XY"
+    },
+    "shared": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "0.5",
+        "1"
+      ],
+      "default": "0"
+    },
+    "steps": {
+      "type": "choice",
+      "choices": [
+        "41",
+        "81",
+        "161"
+      ],
+      "default": "41"
+    }
+  },
+  "steps": [
+    {
+      "name": "Predict stored spin contrast under matched waits with and without attempts",
+      "module": "foundations.local_dynamics.entanglement.transfer.batch",
+      "args": [
+        "storage",
+        "{drive}",
+        "{pulse}",
+        "{axes}",
+        "{shared}",
+        "{steps}"
+      ]
+    }
+  ]
+}

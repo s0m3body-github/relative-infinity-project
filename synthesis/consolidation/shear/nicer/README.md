@@ -1,0 +1,18 @@
+# One star in both published J0614 contours
+
+22 December 2026 · [Worker](../contours.py) · [Reduction](../contour_score.py) · [Handoff](../runs.md)
+
+**Both frozen materials have common examples at 95%. Neither has one at 68%.** At 1.44 solar masses the two rotating predictions are 0.768 and 0.754 km above the Mauviard 68% contour and inside the Miller 68% contour. The smallest sampled excess over the two 68% boundaries together is 0.614 and 0.548 km respectively. Changing to zero spin does not recover the joint 68% screen. [Full signed results](../nicer.json)
+
+Within the adopted radio range the rotating 95% intersections span 1.40450–1.51 and 1.40775–1.51 solar masses respectively on this grid. The controls retain two numerical flags. For plain material the two solvers disagree on eligibility at two masses. For stiff material no rotating sample satisfied both solvers' eligibility checks. Both are unresolved for those comparisons. Neither flag belongs to the two frozen choices.
+
+The earlier [radius screen](../../dynamics/material.md) at 1.44 solar masses gives 12.353 and 12.339 km for the two frozen rotating materials. The first reported marginal interval is 9.43–11.30 km. The second is 9.88–12.77 km. The two intervals overlap. We retain them and add a separate geometric test at a common mass and radius. This change of question cannot erase either original miss.
+
+* Lucien Mauviard and collaborators, [paper](https://arxiv.org/abs/2506.14883) and [release under CC BY 4.0](https://zenodo.org/records/17380576). The files J0614_STPDT_68.txt and J0614_STPDT_95.txt are unchanged members of Headline_Contours_and_Samples.tar.gz. They give radius first, in km, then mass in solar units. We follow the authors' headline ST+PDT contours. The inference uses radio information, NICER and XMM-Newton.
+* Cole Miller, Alexander Dittmann and collaborators, [paper](https://arxiv.org/abs/2609.00965) and [CC0 release](https://zenodo.org/records/22131748). The files contour68_mr.txt and contour95_mr.txt are the unmodified minimum-area regions. They give mass first. The favoured three-spot NICER analysis and the joint fit have different background issues. Do not equate the two groups' contour definitions.
+
+The downloads and first archive README matched all four Zenodo checksums. The worker fingerprints the four source tables. No light curve has been refitted. These analyses share photons and information on mass. Do not multiply their posteriors, assign a joint confidence level to the intersection or treat the two contours as independent instruments.
+
+Use all nine prior material curves and the same ascending branch, once with the 318 Hz rotation approximation and separately at zero spin. Keep the two frozen materials separate from the sensitivity choices. Evaluate 2,001 common masses from 1.20 to 1.70 solar masses with both the count and areal solvers. At each mass intersect each closed polygon with a fixed-mass line. Preserve gaps and record every signed radius excess above or below the nearest accepted segment. The separate edge distance is negative inside and positive outside.
+
+Require both solvers to supply a stable spherical background at the chosen mass and to stay inside the spin approximation window. Keep the two contour levels separate. Report common hits and the subset at 1.37–1.51 solar masses. The comparison also returns the smallest worst edge distance on three nested grids. This is a sampled test. Polygon resolution, the approximate rotation calibration, X-ray background and emission geometry remain sources of uncertainty. The stability test does not certify the full rotating solution.

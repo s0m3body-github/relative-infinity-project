@@ -1,0 +1,57 @@
+{
+  "title": "One electron history for six cosmological and clock readouts",
+  "description": "Freeze initial excess and momentum before the ruler, propagate correlated calibration changes, and score DESI distances and withheld shapes, ACT, FIRAS, methanol and ytterbium.",
+  "memory_class": "light",
+  "datasets": [
+    "cosmic-transfer"
+  ],
+  "parameters": {
+    "scale": {
+      "type": "choice",
+      "choices": [
+        "high",
+        "red"
+      ],
+      "default": "high"
+    },
+    "exponent": {
+      "type": "integer",
+      "min": 29,
+      "max": 31,
+      "default": 30
+    },
+    "curvature": {
+      "type": "choice",
+      "choices": [
+        "1",
+        "16"
+      ],
+      "default": "16"
+    },
+    "level": {
+      "type": "integer",
+      "min": 1,
+      "max": 3,
+      "default": 2
+    },
+    "axis": {
+      "type": "integer",
+      "min": 0,
+      "max": 8,
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Propagate the field through recombination, spectra and late clocks",
+      "module": "rip_queue.cosmic_alternatives",
+      "args": [
+        "{scale}",
+        "{exponent}",
+        "{curvature}",
+        "{level}",
+        "{axis}"
+      ]
+    }
+  ]
+}

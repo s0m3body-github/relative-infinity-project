@@ -1,0 +1,83 @@
+{
+  "title": "Check the Stanford radial profiles against the Florence tungsten phase",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "world-transfer-run",
+      "grid": {
+        "part": [
+          "tests",
+          "original",
+          "nominal",
+          "f_0_low",
+          "f_0_middle",
+          "f_0_high",
+          "f_1_low",
+          "f_1_middle",
+          "f_1_high",
+          "f_2_low",
+          "f_2_middle",
+          "f_2_high",
+          "f_3_low",
+          "f_3_middle",
+          "f_3_high",
+          "f_4_low",
+          "f_4_middle",
+          "f_4_high",
+          "f_5_low",
+          "f_5_middle",
+          "f_5_high",
+          "f_6_low",
+          "f_6_middle",
+          "f_6_high",
+          "f_7_low",
+          "f_7_middle",
+          "f_7_high",
+          "s_0_0_fine",
+          "s_0_0_extra",
+          "s_0_1_fine",
+          "s_0_1_extra",
+          "s_0_2_fine",
+          "s_0_2_extra",
+          "s_1_0_fine",
+          "s_1_0_extra",
+          "s_1_1_fine",
+          "s_1_1_extra",
+          "s_1_2_fine",
+          "s_1_2_extra",
+          "s_2_0_fine",
+          "s_2_0_extra",
+          "s_2_1_fine",
+          "s_2_1_extra",
+          "s_2_2_fine",
+          "s_2_2_extra",
+          "s_3_0_fine",
+          "s_3_0_extra",
+          "s_3_1_fine",
+          "s_3_1_extra",
+          "s_3_2_fine",
+          "s_3_2_extra",
+          "s_4_0_fine",
+          "s_4_0_extra",
+          "s_4_1_fine",
+          "s_4_1_extra",
+          "s_4_2_fine",
+          "s_4_2_extra",
+          "s_5_0_fine",
+          "s_5_0_extra",
+          "s_5_1_fine",
+          "s_5_1_extra",
+          "s_5_2_fine",
+          "s_5_2_extra"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "world-transfer-score",
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

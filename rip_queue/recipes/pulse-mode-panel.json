@@ -1,0 +1,70 @@
+{
+  "title": "Verify signed traces and conserved quantities",
+  "description": "Require every planned cell, preserving earlier discrepancies and the worst sensor at each resolution.",
+  "memory_class": "light",
+  "parameters": {
+    "study": {
+      "type": "choice",
+      "choices": [
+        "spatial",
+        "support",
+        "refinement"
+      ],
+      "default": "spatial"
+    },
+    "panel": {
+      "type": "choice",
+      "choices": [
+        "supported-balanced-256",
+        "unsupported-balanced-256",
+        "driven-balanced-256",
+        "supported-fourth-256",
+        "unsupported-fourth-256",
+        "driven-fourth-256",
+        "supported-balanced-512",
+        "unsupported-balanced-512",
+        "driven-balanced-512",
+        "supported-fourth-512",
+        "unsupported-fourth-512",
+        "driven-fourth-512",
+        "rigid-256",
+        "reverse-2-256",
+        "field-2-256",
+        "direct-2-256",
+        "reverse-5-256",
+        "field-5-256",
+        "direct-5-256",
+        "reverse-9-256",
+        "field-9-256",
+        "direct-9-256",
+        "rigid-512",
+        "reverse-2-512",
+        "field-2-512",
+        "direct-2-512",
+        "reverse-5-512",
+        "field-5-512",
+        "direct-5-512",
+        "reverse-9-512",
+        "field-9-512",
+        "direct-9-512",
+        "replay-64",
+        "replay-512",
+        "supported-768",
+        "unsupported-768",
+        "driven-768"
+      ],
+      "default": "supported-balanced-256"
+    }
+  },
+  "steps": [
+    {
+      "name": "Verify signed traces and conserved quantities",
+      "module": "foundations.five_dimensional_model.clock_and_fall.charged_pair.pulse.campaign",
+      "args": [
+        "panel",
+        "{study}",
+        "{panel}"
+      ]
+    }
+  ]
+}

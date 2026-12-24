@@ -1,0 +1,41 @@
+{
+  "title": "Hajduch · Can any allowed source coherence recover unconditional X?",
+  "stages": [
+    {
+      "name": "ceiling",
+      "recipe": "origin-ceiling",
+      "grid": {
+        "limit": [
+          "perfect",
+          "archive",
+          "stable",
+          "single",
+          "upper"
+        ],
+        "acceptance": [
+          "count",
+          "fixed"
+        ],
+        "timing": [
+          "matched",
+          "original",
+          "early",
+          "late"
+        ],
+        "bar": [
+          "accepted",
+          "measured",
+          "low",
+          "high"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "origin-ceiling-score",
+      "after": [
+        "ceiling"
+      ]
+    }
+  ]
+}

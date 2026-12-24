@@ -1,0 +1,59 @@
+{
+  "title": "Use the measured sum of both Stanford images to predict the oscillating difference",
+  "description": "Use the measured sum of both Stanford images to predict the oscillating difference",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "blue_blue_signed_4",
+        "blue_blue_signed_8",
+        "blue_blue_positive_4",
+        "blue_blue_positive_8",
+        "blue_plot_signed_4",
+        "blue_plot_signed_8",
+        "blue_plot_positive_4",
+        "blue_plot_positive_8",
+        "blue_red_signed_4",
+        "blue_red_signed_8",
+        "blue_red_positive_4",
+        "blue_red_positive_8",
+        "plot_blue_signed_4",
+        "plot_blue_signed_8",
+        "plot_blue_positive_4",
+        "plot_blue_positive_8",
+        "plot_plot_signed_4",
+        "plot_plot_signed_8",
+        "plot_plot_positive_4",
+        "plot_plot_positive_8",
+        "plot_red_signed_4",
+        "plot_red_signed_8",
+        "plot_red_positive_4",
+        "plot_red_positive_8",
+        "red_blue_signed_4",
+        "red_blue_signed_8",
+        "red_blue_positive_4",
+        "red_blue_positive_8",
+        "red_plot_signed_4",
+        "red_plot_signed_8",
+        "red_plot_positive_4",
+        "red_plot_positive_8",
+        "red_red_signed_4",
+        "red_red_signed_8",
+        "red_red_positive_4",
+        "red_red_positive_8"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Use the measured sum of both Stanford images to predict the oscillating difference",
+      "module": "synthesis.consolidation.world.reaction.source.laboratory.selection.camera.shots.sequence.flux",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

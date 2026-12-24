@@ -1,0 +1,24 @@
+{
+  "title": "Reconcile the 260-case replay with the 261 published comparisons",
+  "description": "Check all shared report hashes, the restored lunar transfer and both hydrogen decisions.",
+  "memory_class": "light",
+  "parameters": {
+    "preparation": {
+      "type": "choice",
+      "choices": [
+        "ideal",
+        "stage-survival"
+      ],
+      "default": "ideal"
+    }
+  },
+  "steps": [
+    {
+      "name": "Replay the sealed supplement and check all original verdicts",
+      "module": "repo.publication.diligence.reconcile",
+      "args": [
+        "{preparation}"
+      ]
+    }
+  ]
+}

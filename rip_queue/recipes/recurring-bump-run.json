@@ -1,0 +1,51 @@
+{
+  "title": "Measure central retention and positions for exactly the reported compact packets",
+  "description": "Measure central retention and positions for exactly the reported compact packets",
+  "memory_class": "light",
+  "parameters": {
+    "separation": {
+      "type": "choice",
+      "choices": [
+        "12"
+      ],
+      "default": "12"
+    },
+    "phase": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "16"
+      ],
+      "default": "0"
+    },
+    "law": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "linear"
+      ],
+      "default": "0"
+    },
+    "resolution": {
+      "type": "choice",
+      "choices": [
+        "24",
+        "48"
+      ],
+      "default": "24"
+    }
+  },
+  "steps": [
+    {
+      "name": "Measure central retention and positions for exactly the reported compact packets",
+      "module": "synthesis.consolidation.returns.pattern.bump",
+      "args": [
+        "{separation}",
+        "{phase}",
+        "{law}",
+        "{resolution}"
+      ]
+    }
+  ]
+}

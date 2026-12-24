@@ -1,0 +1,45 @@
+{
+  "title": "Weak field precision · two records and mixing",
+  "stages": [
+    {
+      "name": "cells",
+      "recipe": "capacity-depth-perturb",
+      "grid": {
+        "mrad": [
+          150,
+          50,
+          300
+        ],
+        "depth": [
+          18,
+          6,
+          12,
+          22,
+          26
+        ],
+        "law": [
+          "phase",
+          "inertia",
+          "compensated"
+        ],
+        "bits": [
+          36,
+          40,
+          44
+        ],
+        "shard": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "capacity-depth-perturb-score",
+      "after": [
+        "cells"
+      ]
+    }
+  ]
+}

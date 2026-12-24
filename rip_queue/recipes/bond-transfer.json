@@ -1,0 +1,47 @@
+{
+  "title": "Test one response law on chains, Delft and two molecular preparations",
+  "description": "Compare a finite joint process to calibrated quantum and local controls and preserve all counterexamples.",
+  "memory_class": "light",
+  "parameters": {
+    "power": {
+      "type": "choice",
+      "choices": [
+        "2",
+        "1",
+        "1.5",
+        "2.5",
+        "3",
+        "4"
+      ],
+      "default": "2"
+    },
+    "grid": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "4",
+        "8",
+        "12",
+        "16",
+        "24",
+        "32",
+        "64",
+        "128",
+        "256",
+        "1024"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Test one response law on chains, Delft and two molecular preparations",
+      "module": "foundations.local_dynamics.entanglement.connectivity.transfer",
+      "args": [
+        "run",
+        "{power}",
+        "{grid}"
+      ]
+    }
+  ]
+}

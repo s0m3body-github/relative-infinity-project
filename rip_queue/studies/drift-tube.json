@@ -1,0 +1,64 @@
+{
+  "title": "Hajduch · Thermal clouds and camera displacement",
+  "stages": [
+    {
+      "name": "transfer",
+      "recipe": "drift-tube",
+      "grid": {
+        "ms": [
+          "2.5",
+          "5",
+          "10",
+          "15",
+          "20",
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "setting": [
+          "nominal-local",
+          "nominal-wave",
+          "small-local",
+          "small-wave",
+          "half-local",
+          "half-wave",
+          "large-local",
+          "large-wave",
+          "wide-local",
+          "wide-wave",
+          "weak-local",
+          "weak-wave",
+          "stiff-local",
+          "stiff-wave",
+          "release-local",
+          "release-wave",
+          "27x30-local",
+          "27x30-wave",
+          "33x30-local",
+          "33x30-wave",
+          "30x27-local",
+          "30x27-wave",
+          "30x33-local",
+          "30x33-wave",
+          "27x27-local",
+          "27x27-wave",
+          "33x33-local",
+          "33x33-wave",
+          "27x33-local",
+          "27x33-wave",
+          "33x27-local",
+          "33x27-wave",
+          "offset-local"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "drift-tube-score",
+      "after": [
+        "transfer"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Measure tilt, curvature and signed constraint errors",
+  "description": "Measure tilt, curvature and signed constraint errors",
+  "memory_class": "light",
+  "parameters": {
+    "profile": {
+      "type": "choice",
+      "choices": [
+        "line",
+        "diagonal",
+        "cross",
+        "triple",
+        "twist",
+        "oblique"
+      ],
+      "default": "line"
+    },
+    "slope": {
+      "type": "choice",
+      "choices": [
+        "18",
+        "55",
+        "88"
+      ],
+      "default": "18"
+    },
+    "order": {
+      "type": "choice",
+      "choices": [
+        "2",
+        "4"
+      ],
+      "default": "2"
+    },
+    "pitch": {
+      "type": "choice",
+      "choices": [
+        "32",
+        "64",
+        "128",
+        "256",
+        "512"
+      ],
+      "default": "32"
+    }
+  },
+  "steps": [
+    {
+      "name": "Measure tilt, curvature and signed constraint errors",
+      "module": "synthesis.consolidation.shear.geometry",
+      "args": [
+        "{profile}",
+        "{slope}",
+        "{order}",
+        "{pitch}"
+      ]
+    }
+  ]
+}

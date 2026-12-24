@@ -1,0 +1,48 @@
+{
+  "title": "J0651 · thermal limits on an identical period change",
+  "description": "Enclose all tabulated stellar modes at physical mass and radius corners",
+  "memory_class": "light",
+  "parameters": {
+    "star": {
+      "type": "choice",
+      "choices": [
+        0,
+        1
+      ],
+      "default": 0
+    },
+    "strip": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Enclose all tabulated stellar modes at physical mass and radius corners",
+      "module": "synthesis.relativity.individual.spin.heating.cover",
+      "args": [
+        "nodes",
+        "{star}",
+        "{strip}"
+      ]
+    }
+  ]
+}

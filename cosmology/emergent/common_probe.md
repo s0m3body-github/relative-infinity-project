@@ -1,0 +1,11 @@
+# Can an imposed common scale restore both stationary responses?
+
+[Predictions](common_scale_forecast.md) · [Earlier exponential response](log_dressing.md)
+
+Uniform probe. Independently solve the old p = 0 and proposed p = 2 problems with mass \(e^{b+h}\) and potential \(e^{pb}\Omega^2 h^2/2\). The static inverse range is \(\mu e^{pb/2}\). Hold \(\alpha=g/c_s^2\) fixed. At \(b=0\) the equilibria are identical. Integrate \(S_p=\int m\rho+pE_{\rm potential}\) and compare to a centred derivative of the independently solved total energies with two increments. Compare frequency and energy ratios at b = 0.1. Repeat the p = 2 experiment with circumference scaled by \(e^{-b}\). At fixed circumference the signed pressure term B gives \(S_2=E-B\) and \(M-S_2=2B+(c_s^{-2}-1)G\) where \(G=2E_{\rm gradient}\). Keep both the finite term and the separate scaled-domain test. The potential at its minimum is zero.
+
+Test separate and co-centred charges, including 0.40 paired with 1.29877495384, at \(\alpha/\mu=0.15,0.05,0.001\). These are selected weak through strong branches. No assumption of existence at unbounded coupling is made. For a spatial control use \(b(x)=\epsilon\cos(2\pi jx/L)\) with wavenumber near 0.2 and periodic boundary. Solve the varying field potential in the same Newton system as the matter. Compare both signs with a halved step.
+
+Momentum. For comoving coordinate \(\xi=\gamma(x-Vt)\) the field coefficient on the second derivative is \(c_s^2\gamma^2(1-V^2/c_s^2)\). Solve again at each finite speed, including the resulting change of the effective coupling, gap and comoving circumference. Compute momentum with a separate spectral differentiation of the reconstructed spinors and field on the positive half-ring. The carrier contributes the common phase gradient \(V\omega_i\) in the comoving coordinate. Evaluate both signs at three decreasing speeds and extrapolate the odd slope. Compare with the stored rest and stress integrals. The finite ring realizes a local phase twist under a boost, so the isolated limit is the intended test.
+
+The 128× forecast is a separate weak shared-field measurement on the old path B. Retain the rounded matched charge. Compare two spectral orders and use \(L=384s\) and \(768s\) at unchanged \(\mu=(\pi/96)/s\). These very small signed differences require separate numerical sensitivity checks.

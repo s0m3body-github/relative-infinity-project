@@ -1,0 +1,54 @@
+{
+  "title": "Compare finite ring equilibrium clocks with the initial and final two-lap windows",
+  "description": "Compare finite ring equilibrium clocks with the initial and final two-lap windows",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "AB_48_rise_start_6",
+        "AB_48_rise_start_10",
+        "AB_48_rise_end_6",
+        "AB_48_rise_end_10",
+        "AB_48_fall_start_6",
+        "AB_48_fall_start_10",
+        "AB_48_fall_end_6",
+        "AB_48_fall_end_10",
+        "AB_96_rise_start_6",
+        "AB_96_rise_start_10",
+        "AB_96_rise_end_6",
+        "AB_96_rise_end_10",
+        "AB_96_fall_start_6",
+        "AB_96_fall_start_10",
+        "AB_96_fall_end_6",
+        "AB_96_fall_end_10",
+        "XY_48_rise_start_6",
+        "XY_48_rise_start_10",
+        "XY_48_rise_end_6",
+        "XY_48_rise_end_10",
+        "XY_48_fall_start_6",
+        "XY_48_fall_start_10",
+        "XY_48_fall_end_6",
+        "XY_48_fall_end_10",
+        "XY_96_rise_start_6",
+        "XY_96_rise_start_10",
+        "XY_96_rise_end_6",
+        "XY_96_rise_end_10",
+        "XY_96_fall_start_6",
+        "XY_96_fall_start_10",
+        "XY_96_fall_end_6",
+        "XY_96_fall_end_10"
+      ],
+      "default": "AB_48_rise_start_6"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare finite ring equilibrium clocks with the initial and final two-lap windows",
+      "module": "cosmology.emergent.rolling_window",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

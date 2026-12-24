@@ -1,0 +1,95 @@
+{
+  "title": "J0651 · held Gemini cycles",
+  "description": "Use only training cycles for stellar and detector inputs. Transfer the frozen shape to both detector apertures on common held samples.",
+  "memory_class": "light",
+  "parameters": {
+    "aperture": {
+      "type": "choice",
+      "choices": [
+        5,
+        7
+      ],
+      "default": 5
+    },
+    "quality": {
+      "type": "choice",
+      "choices": [
+        "cut",
+        "all"
+      ],
+      "default": "cut"
+    },
+    "mode": {
+      "type": "choice",
+      "choices": [
+        "roche",
+        "free",
+        "dark",
+        "bright",
+        "fine",
+        "sequence",
+        "ensemble"
+      ],
+      "default": "roche"
+    },
+    "fold": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "J0651 · held Gemini cycles",
+      "module": "synthesis.relativity.motion.optics",
+      "args": [
+        "fit",
+        "{aperture}",
+        "{quality}",
+        "{mode}",
+        "{fold}"
+      ]
+    }
+  ]
+}

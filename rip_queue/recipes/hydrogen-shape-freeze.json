@@ -1,0 +1,38 @@
+{
+  "title": "Select a training fit across sixteen scrambles",
+  "description": "Williams joint calibration on 34 and 36 orbitals with the original bands and a frozen transfer to the detector archive.",
+  "memory_class": "compact",
+  "parameters": {
+    "family": {
+      "type": "choice",
+      "choices": [
+        "spin-node",
+        "spin-exchange",
+        "triplet-node",
+        "angular-gradient",
+        "angular-matrix",
+        "spin-matrix"
+      ],
+      "default": "spin-node"
+    },
+    "cap": {
+      "type": "choice",
+      "choices": [
+        "2",
+        "8"
+      ],
+      "default": "2"
+    }
+  },
+  "steps": [
+    {
+      "name": "Select a training fit across sixteen scrambles",
+      "module": "rip_queue.shape_panel",
+      "args": [
+        "freeze",
+        "{family}",
+        "{cap}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Check the same J1757 distance and J0737 orbit for GR and both reaction models",
+  "stages": [
+    {"name": "inputs", "recipe": "world-matched-run",
+     "grid": {"part": ["tests", "distance", "nominal", "small", "large", "centre", "lower", "upper"]}},
+    {"name": "comparison", "recipe": "world-matched-score", "grid": {}, "after": ["inputs"]}
+  ]
+}

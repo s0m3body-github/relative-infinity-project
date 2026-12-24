@@ -1,0 +1,45 @@
+{
+  "title": "Moving and lifted clocks with paired fall",
+  "stages": [
+    {
+      "name": "cells",
+      "recipe": "capacity-clockfall",
+      "grid": {
+        "mrad": [
+          150,
+          50,
+          300
+        ],
+        "depth": [
+          6,
+          12,
+          18
+        ],
+        "law": [
+          "phase",
+          "inertia",
+          "compensated"
+        ],
+        "bits": [
+          16,
+          8,
+          12,
+          20,
+          24
+        ],
+        "shard": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "capacity-clockfall-score",
+      "after": [
+        "cells"
+      ]
+    }
+  ]
+}

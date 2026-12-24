@@ -1,0 +1,58 @@
+{
+  "title": "Keck ESI secondary rotation",
+  "description": "Replay both magnesium nights at fixed orbital geometry",
+  "memory_class": "light",
+  "parameters": {
+    "setting": {
+      "type": "choice",
+      "choices": [
+        "nominal",
+        "wide",
+        "curved",
+        "broad",
+        "closer_quadrature",
+        "lower_aperture"
+      ],
+      "default": "nominal"
+    },
+    "line": {
+      "type": "choice",
+      "choices": [
+        "MgII",
+        "MgI"
+      ],
+      "default": "MgII"
+    },
+    "aperture": {
+      "type": "choice",
+      "choices": [
+        5,
+        7
+      ],
+      "default": 5
+    },
+    "order": {
+      "type": "choice",
+      "choices": [
+        24,
+        48
+      ],
+      "default": 24
+    }
+  },
+  "steps": [
+    {
+      "name": "Replay both magnesium nights at fixed orbital geometry",
+      "module": "synthesis.relativity.individual.spin.heating.rotation",
+      "args": [
+        "{setting}",
+        "{line}",
+        "{aperture}",
+        "{order}"
+      ]
+    }
+  ],
+  "datasets": [
+    "j0651-keck"
+  ]
+}

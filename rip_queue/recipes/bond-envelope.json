@@ -1,0 +1,48 @@
+{
+  "title": "Test simultaneous visibility against drift and counting noise",
+  "description": "Compare a finite joint process to calibrated quantum and local controls and preserve all counterexamples.",
+  "memory_class": "light",
+  "parameters": {
+    "group": {
+      "type": "choice",
+      "choices": [
+        "plus",
+        "minus",
+        "mixed"
+      ],
+      "default": "plus"
+    },
+    "grid": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "16",
+        "64",
+        "256",
+        "1024"
+      ],
+      "default": "0"
+    },
+    "rho": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "0.5",
+        "0.9"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Test simultaneous visibility against drift and counting noise",
+      "module": "foundations.local_dynamics.entanglement.connectivity.envelope",
+      "args": [
+        "run",
+        "{group}",
+        "{grid}",
+        "{rho}"
+      ]
+    }
+  ]
+}

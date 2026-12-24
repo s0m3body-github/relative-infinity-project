@@ -1,0 +1,80 @@
+{
+  "title": "Hydrogen coupled 2s and 2p exit preparation",
+  "description": "Build the reciprocal dipole pair generators for both spins through J=112 and calibrate the primary 100 eV group.",
+  "datasets": [
+    "hydrogen-validation",
+    "williams-inputs",
+    "pilot-reference",
+    "pilot-support",
+    "hydrogen-twelve"
+  ],
+  "parameters": {
+    "group": {
+      "type": "choice",
+      "choices": [
+        "n34-e16.5",
+        "n34-e19.6",
+        "n34-e50",
+        "n34-e54",
+        "n34-e54.4",
+        "n34-e55",
+        "n34-e55.4",
+        "n34-e57",
+        "n34-e58.6",
+        "n34-e77",
+        "n34-e100",
+        "n34-e107",
+        "n34-e147",
+        "n34-e197",
+        "n34-e200",
+        "n36-e16.5",
+        "n36-e19.6",
+        "n36-e50",
+        "n36-e54",
+        "n36-e54.4",
+        "n36-e55",
+        "n36-e57",
+        "n36-e77",
+        "n36-e100",
+        "n36-e107",
+        "n36-e147",
+        "n36-e197",
+        "n36-e200",
+        "n12-e57",
+        "n12-e77",
+        "n12-e107",
+        "n12-e147",
+        "n12-e197",
+        "n12-e16.5",
+        "n12-e19.6",
+        "n12-e50",
+        "n12-e54",
+        "n12-e54.4",
+        "n12-e55",
+        "n12-e100",
+        "n12-e200"
+      ],
+      "default": "n34-e100"
+    },
+    "resolution": {
+      "type": "choice",
+      "choices": [
+        "primary",
+        "fine",
+        "extended"
+      ],
+      "default": "primary"
+    }
+  },
+  "steps": [
+    {
+      "name": "Prepare both spin sectors and record their hashes",
+      "module": "rip_queue.exit_campaign",
+      "args": [
+        "prepare",
+        "{group}",
+        "{resolution}"
+      ]
+    }
+  ]
+}

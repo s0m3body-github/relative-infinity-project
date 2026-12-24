@@ -1,0 +1,40 @@
+{
+  "title": "Hajduch · Reserved readings under refinement",
+  "stages": [
+    {
+      "name": "transfer",
+      "recipe": "contact-predict-check",
+      "grid": {
+        "drive": [
+          "5",
+          "forward",
+          "sliding",
+          "2.5",
+          "15"
+        ],
+        "level": [
+          "half",
+          "large"
+        ],
+        "pause": [
+          "observed"
+        ],
+        "arm": [
+          "store",
+          "noise0",
+          "noise2",
+          "noise4",
+          "noise6",
+          "bare"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "contact-predict-check-score",
+      "after": [
+        "transfer"
+      ]
+    }
+  ]
+}

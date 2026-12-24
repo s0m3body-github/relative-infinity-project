@@ -1,0 +1,46 @@
+{
+  "title": "Search a common interaction on four target representations",
+  "description": "Use one matrix at one beam energy for the same six observations on all four targets.",
+  "memory_class": "light",
+  "parameters": {
+    "action": {
+      "type": "choice",
+      "choices": [
+        "search"
+      ],
+      "default": "search"
+    },
+    "family": {
+      "type": "choice",
+      "choices": [
+        "quadrupole",
+        "third-shell",
+        "radial-exchange",
+        "exchange-quadrupole",
+        "node-plus",
+        "node-minus",
+        "two-shell-cost",
+        "shared-matrix",
+        "full-matrix"
+      ],
+      "default": "quadrupole"
+    },
+    "shard": {
+      "type": "integer",
+      "min": 0,
+      "max": 7,
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Search a common interaction on four target representations",
+      "module": "rip_queue.matrix_cross_target",
+      "args": [
+        "{action}",
+        "{family}",
+        "{shard}"
+      ]
+    }
+  ]
+}

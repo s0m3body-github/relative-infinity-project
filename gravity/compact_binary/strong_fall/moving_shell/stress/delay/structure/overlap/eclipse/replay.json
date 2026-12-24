@@ -1,0 +1,2241 @@
+{
+  "date": "2026-12-06",
+  "preceding_replay": "../../../../../../../../../foundations/five_dimensional_model/clock_and_fall/ring/timing/replay.json",
+  "previous_case_count": 241,
+  "inputs": {
+    "J1539_spectrum_and_shapes": {
+      "url": "https://arxiv.org/pdf/1907.11291",
+      "sha256": "ee4fa50a4df8c81ec87f85104f38e3629378fc357c19dc24394ba2089ac43657",
+      "spectral_page": 26
+    },
+    "J1539_ground_ephemeris": {
+      "url": "https://arxiv.org/pdf/2411.02238",
+      "sha256": "f92a9b9aed42d0341497a144498b6632eb59882cadb4dd12e66de5ae1c86cf5a"
+    },
+    "J0651_optical_masses": {
+      "url": "https://arxiv.org/pdf/1604.04269#page=13",
+      "table": 1
+    },
+    "J0651_survey_fit": {
+      "file": "../../../results/survey-fit.json",
+      "sha256": "3e03a12a002ce81953c35beebcd78b14c3bfc62df5dbcebf81b6900899e74aa6"
+    },
+    "J0651_early_arrivals": {
+      "url": "https://arxiv.org/pdf/1208.5051",
+      "sha256": "a3b89922dfafe1335a6b3565f65d7e1aa4297e8b12a8ef6e9365dceb0c7c637a"
+    },
+    "stellar_inputs": {
+      "file": "../data/kernels.json",
+      "sha256": "2424016e93a7e944a32bdaeab403764b264dd75b67df2595c806e9f14c3033a2"
+    },
+    "published_Doppler_data": {
+      "file": "velocities.csv",
+      "sha256": "67a52185b8f9f26213d29ec6a20a6a6bf1b11a0e9c2c13d27ed605a61ae559db",
+      "stars": 2,
+      "bins_per_star": 12,
+      "marginal_intervals": "68%"
+    },
+    "Keck": {
+      "url": "https://koa.ipac.caltech.edu/TAP/sync",
+      "query": "select koaid,object,targname,koaimtyp,progid,ra,dec,date_beg,date_end,utc,mjd_obs,elaptime,ttime,binning,grisname from koa_lris where ((koaid like 'LB.201806%') or (koaid like 'LB.201807%')) and ra between 234.82 and 234.95 and dec between 50.41 and 50.51 order by koaid",
+      "raw_csv_sha256": "bc6e0f9027b773624280181196c68b2a3acc74c5db8019dfb10fc67eebfa6ad7",
+      "file": "exposures.csv",
+      "sha256": "8f06d8cf51a148b42ef3a17b6584b68702473a3b8b390b5d24f2a049e9023f54",
+      "astropy_version": "8.0.3",
+      "iers_release": "0.2026.11.30.0.36.9",
+      "pyerfa_version": "2.0.1.5",
+      "target_ICRS": "15h39m32.16s +50d27m38.8s",
+      "BJD": "TDB at midpoint with builtin solar-system ephemeris and bundled IERS tables",
+      "coordinates_source": "https://irtfweb.ifa.hawaii.edu/observing/telescopeCoordinates.php",
+      "archive_field_definitions": "https://koa.ipac.caltech.edu/UserGuide/results.html"
+    }
+  },
+  "original_cases": [
+    {
+      "case": "j1539-material-surface-gravity",
+      "comparison": {
+        "unit": "dex log10 surface gravity (cm/s²)",
+        "observed_rms": 7.75,
+        "hajduch_error_pct": 3.215142565035123,
+        "standard_error_pct": 0.9505016260856077,
+        "model_distance_pct": 2.264640938949515,
+        "hajduch_rmse": 0.24917354879022202,
+        "standard_rmse": 0.0736638760216346,
+        "rmse_hajduch_minus_standard": 0.17550967276858742,
+        "max_abs_model_difference": 0.17550967276858742,
+        "points": [
+          {
+            "setting": "Hot primary, Burdge et al. Figure 3a",
+            "observed": 7.75,
+            "observed_se": 0.06,
+            "hajduch": 7.999173548790222,
+            "standard": 7.823663876021635,
+            "hajduch_minus_observed": 0.24917354879022202,
+            "standard_minus_observed": 0.0736638760216346,
+            "hajduch_minus_standard": 0.17550967276858742
+          }
+        ]
+      },
+      "metrics": {
+        "forecast_low": 7.916647469161893,
+        "forecast_high": 8.069471387995462,
+        "observed_low": 7.63,
+        "observed_high": 7.87,
+        "minimum_gap": 0.04664746916189255
+      },
+      "standard": {
+        "theory": "Prompt GR quadrupole with identical shape, eclipse timing and tidal allowance",
+        "family": "General relativity",
+        "status": "PASS",
+        "metrics": {
+          "forecast_low": 7.745071909294367,
+          "forecast_high": 7.888703140627809,
+          "observed_low": 7.63,
+          "observed_high": 7.87,
+          "minimum_gap": 0.0
+        }
+      },
+      "status": "GAP",
+      "criterion": "Using eclipse timing and the shape-only light curve, predict the primary spectrum within two quoted gravity errors, allowing all two-marginal-error shapes, timing errors and zero to ten percent tidal decay.",
+      "source": "https://doi.org/10.1038/s41586-019-1403-0"
+    },
+    {
+      "case": "j0651-ztf-frozen-delay",
+      "comparison": {
+        "unit": "10^-12 s/s orbital period derivative",
+        "observed_rms": 8.98671436385563,
+        "hajduch_error_pct": 55.37571050424559,
+        "standard_error_pct": 8.875128734603724,
+        "model_distance_pct": 46.50058176964187,
+        "hajduch_rmse": 4.976456929972149,
+        "standard_rmse": 0.7975824688033111,
+        "rmse_hajduch_minus_standard": 4.178874461168838,
+        "max_abs_model_difference": 4.178874461168838,
+        "points": [
+          {
+            "setting": "2018–2025 ZTF photometry, early journal clock",
+            "observed": -8.98671436385563,
+            "observed_se": 0.10311010720183515,
+            "hajduch": -4.01025743388348,
+            "standard": -8.189131895052318,
+            "hajduch_minus_observed": 4.976456929972149,
+            "standard_minus_observed": 0.7975824688033111,
+            "hajduch_minus_standard": 4.178874461168838
+          }
+        ]
+      },
+      "metrics": {
+        "forecast_low": -7.654033074224177,
+        "forecast_high": -2.030936024558021,
+        "observed_low": -9.522499889805811,
+        "observed_high": -8.455743383895406,
+        "minimum_gap": 0.801710309671229
+      },
+      "standard": {
+        "theory": "Prompt GR quadrupole using the same optical masses, radii, spin allowance and four early eclipse groups",
+        "family": "General relativity",
+        "status": "PASS",
+        "metrics": {
+          "forecast_low": -12.490189065072569,
+          "forecast_high": -5.152726482233922,
+          "observed_low": -9.522499889805811,
+          "observed_high": -8.455743383895406,
+          "minimum_gap": 0.0
+        }
+      },
+      "status": "GAP",
+      "criterion": "Intersect the night-resampled 95% survey timing interval enlarged by the largest stated sensitivity shift, over two stellar errors and zero-to-synchronous spin. Freeze one quarter of the amplitude in material storage.",
+      "source": "https://irsa.ipac.caltech.edu/Missions/ztf.html"
+    }
+  ],
+  "preparations": {
+    "ideal": {
+      "cases": 244,
+      "preceding_sha256": "c2ccdf9239dafebcdfdad2017d699adb244e90226178f952b9defdde8b1cebd6",
+      "reports_sha256": "9313d511f6fb5d19a68ac968a45d0fa1f1e5d1c671d9ed6667000ee46a941ff3",
+      "reference_passing_cases": 154,
+      "open_entries": 77,
+      "by_scope": {
+        "case": {
+          "open": 17,
+          "pass": 123,
+          "replayed": 14
+        },
+        "component": {
+          "open": 47,
+          "pass": 682,
+          "replayed": 24
+        },
+        "calibration": {
+          "open": 10,
+          "pass": 30,
+          "replayed": 15,
+          "unscored": 3
+        }
+      },
+      "verdicts": {
+        "GAP/GAP": 78,
+        "GAP/PASS": 31,
+        "PASS/GAP": 12,
+        "PASS/PASS": 123
+      }
+    },
+    "stage-survival": {
+      "cases": 244,
+      "preceding_sha256": "c28c9275270e68170bac7080d7b46d41163910048632f87ac29be4b4be454eac",
+      "reports_sha256": "399a910a2727f1b6be15e0e50618a10dd5aa2bf94f08105eed401202e0f5deb3",
+      "reference_passing_cases": 154,
+      "open_entries": 77,
+      "by_scope": {
+        "case": {
+          "open": 17,
+          "pass": 123,
+          "replayed": 14
+        },
+        "component": {
+          "open": 47,
+          "pass": 683,
+          "replayed": 24
+        },
+        "calibration": {
+          "open": 10,
+          "pass": 30,
+          "replayed": 15,
+          "unscored": 3
+        }
+      },
+      "verdicts": {
+        "GAP/GAP": 78,
+        "GAP/PASS": 31,
+        "PASS/GAP": 12,
+        "PASS/PASS": 123
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "case": "j1539-junction-surface-gravity",
+      "criterion": "Using eclipse timing and the shape-only light curve, predict the primary spectrum within two quoted gravity errors, allowing all two-marginal-error shapes, timing errors and zero to ten percent tidal decay.",
+      "source": "https://doi.org/10.1038/s41586-019-1403-0",
+      "status": "PASS",
+      "metrics": {
+        "forecast_low": 7.745071909294367,
+        "forecast_high": 7.911937173313181,
+        "observed_low": 7.63,
+        "observed_high": 7.87,
+        "minimum_gap": 0.0
+      },
+      "standard": {
+        "theory": "Prompt GR quadrupole with identical shape, eclipse timing and tidal allowance",
+        "family": "General relativity",
+        "status": "PASS",
+        "metrics": {
+          "forecast_low": 7.745071909294367,
+          "forecast_high": 7.888703140627809,
+          "observed_low": 7.63,
+          "observed_high": 7.87,
+          "minimum_gap": 0.0
+        }
+      },
+      "comparison": {
+        "unit": "dex log10 surface gravity (cm/s²)",
+        "observed_rms": 7.75,
+        "hajduch_error_pct": 1.088432019690043,
+        "standard_error_pct": 0.9505016260856077,
+        "model_distance_pct": 0.13793039360443515,
+        "hajduch_rmse": 0.08435348152597832,
+        "standard_rmse": 0.0736638760216346,
+        "rmse_hajduch_minus_standard": 0.010689605504343724,
+        "max_abs_model_difference": 0.010689605504343724,
+        "points": [
+          {
+            "setting": "Hot primary, Burdge et al. Figure 3a",
+            "observed": 7.75,
+            "observed_se": 0.06,
+            "hajduch": 7.834353481525978,
+            "standard": 7.823663876021635,
+            "hajduch_minus_observed": 0.08435348152597832,
+            "standard_minus_observed": 0.0736638760216346,
+            "hajduch_minus_standard": 0.010689605504343724
+          }
+        ]
+      },
+      "shape": {
+        "r1": [
+          0.139,
+          0.003
+        ],
+        "r2": [
+          0.28,
+          0.004
+        ],
+        "q": [
+          0.395,
+          -0.031,
+          0.043
+        ],
+        "inclination_deg": 84.146
+      },
+      "external_allowance_fs": 1,
+      "timing": {
+        "period_s": 414.78942233088,
+        "period_se_s": 1.1232e-07,
+        "loss": 2.36812e-11,
+        "loss_se": 4.4e-15,
+        "tidal_fraction": [
+          0.0,
+          0.1
+        ]
+      },
+      "initial_timing": {
+        "period_s": 414.7915404,
+        "decay": -2.373e-11,
+        "sd": 5e-14,
+        "reference": 7.8238404648696385
+      },
+      "central_delayed_share": 0.04702213486466001,
+      "central_passive_power": [
+        0.820755785210281,
+        1.0
+      ],
+      "central_all_returns_log_g": [
+        7.814476419288897,
+        7.840857025362709
+      ],
+      "central_comparisons": {
+        "half_kelvin": {
+          "power": 0.13257194749482368,
+          "real": 0.3351425187716871,
+          "imag": 0.14230755287823987,
+          "moment_floor": 0.05473372441881994,
+          "log_g": 7.999173548790222
+        },
+        "half_spectrum": {
+          "power": 0.22982325521958616,
+          "real": 0.36309050151685474,
+          "imag": -0.31303121717781607,
+          "moment_floor": 0.1299107082917052,
+          "log_g": 7.951385081679861
+        },
+        "half_rms": {
+          "power": 0.229496379419953,
+          "real": 0.3604312809561695,
+          "imag": -0.3155719745608722,
+          "moment_floor": 0.1299107082917052,
+          "log_g": 7.9515087083392135
+        },
+        "quarter_kelvin": {
+          "power": 0.45071424625954937,
+          "real": 0.6675712593858435,
+          "imag": 0.07115377643911994,
+          "moment_floor": 0.38065962998595176,
+          "log_g": 7.892883618911931
+        },
+        "quarter_spectrum": {
+          "power": 0.48900106456332404,
+          "real": 0.6815452507584274,
+          "imag": -0.15651560858890803,
+          "moment_floor": 0.46269331755101095,
+          "log_g": 7.885801915103466
+        },
+        "quarter_rms": {
+          "power": 0.4875897353330729,
+          "real": 0.6802156404780847,
+          "imag": -0.1577859872804361,
+          "moment_floor": 0.46269331755101095,
+          "log_g": 7.886052965153747
+        },
+        "junction_kelvin": {
+          "power": 0.8790365429294194,
+          "real": 0.9374739637038082,
+          "imag": 0.013383209887400662,
+          "moment_floor": 0.8611053309116066,
+          "log_g": 7.834862490071109
+        },
+        "junction_spectrum": {
+          "power": 0.8846589982582888,
+          "real": 0.9401023113314851,
+          "imag": -0.02943879222196789,
+          "moment_floor": 0.883322208363412,
+          "log_g": 7.834308696167619
+        },
+        "junction_rms": {
+          "power": 0.8842029763712426,
+          "real": 0.9398522268758063,
+          "imag": -0.029677735894616784,
+          "moment_floor": 0.883322208363412,
+          "log_g": 7.834353481525978
+        }
+      },
+      "gravity_input_box": {
+        "q": [
+          0.333,
+          0.481
+        ],
+        "r1": [
+          0.133,
+          0.145
+        ],
+        "r2": [
+          0.272,
+          0.288
+        ]
+      },
+      "quarter_shape_example": {
+        "q": 0.395,
+        "r1": 0.142,
+        "r2": 0.28,
+        "share": 0.25,
+        "tidal_fraction": 0,
+        "power": 0.4870815135178115,
+        "log_g": 7.867596458391982
+      },
+      "compression_bound": {
+        "amplitude": 0.0005723990790065471,
+        "power": 0.0011447981580130942,
+        "log_g": 0.00010975801715378459
+      },
+      "shape_box_compression_bound": {
+        "amplitude": 0.0009560325501611846,
+        "power": 0.0019120651003223692,
+        "log_g": 0.00018984626611813377
+      },
+      "max_share_guaranteeing_in_band_at_nominal_loss": 0.11706091575095168,
+      "sources": [
+        "https://doi.org/10.1038/s41586-019-1403-0",
+        "https://arxiv.org/abs/2411.02238"
+      ]
+    },
+    {
+      "case": "j0651-quarter-stellar-clock",
+      "criterion": "Intersect the night-resampled 95% survey timing interval enlarged by the largest stated sensitivity shift, over two stellar errors and zero-to-synchronous spin. Freeze one quarter of the amplitude in material storage.",
+      "source": "https://irsa.ipac.caltech.edu/Missions/ztf.html",
+      "status": "PASS",
+      "metrics": {
+        "forecast_low": -10.147799405891785,
+        "forecast_high": -2.9239419624191796,
+        "observed_low": -9.522499889805811,
+        "observed_high": -8.455743383895406,
+        "minimum_gap": 0.0
+      },
+      "standard": {
+        "theory": "Prompt GR quadrupole using the same optical masses, radii, spin allowance and four early eclipse groups",
+        "family": "General relativity",
+        "status": "PASS",
+        "metrics": {
+          "forecast_low": -12.490189065072569,
+          "forecast_high": -5.152726482233922,
+          "observed_low": -9.522499889805811,
+          "observed_high": -8.455743383895406,
+          "minimum_gap": 0.0
+        }
+      },
+      "comparison": {
+        "unit": "10^-12 s/s orbital period derivative",
+        "observed_rms": 8.98671436385563,
+        "hajduch_error_pct": 33.73463475905081,
+        "standard_error_pct": 8.875128734603724,
+        "model_distance_pct": 24.859506024447093,
+        "hajduch_rmse": 3.0316352674858535,
+        "standard_rmse": 0.7975824688033111,
+        "rmse_hajduch_minus_standard": 2.2340527986825425,
+        "max_abs_model_difference": 2.2340527986825425,
+        "points": [
+          {
+            "setting": "2018–2025 ZTF photometry, early journal clock",
+            "observed": -8.98671436385563,
+            "observed_se": 0.10311010720183515,
+            "hajduch": -5.955079096369776,
+            "standard": -8.189131895052318,
+            "hajduch_minus_observed": 3.0316352674858535,
+            "standard_minus_observed": 0.7975824688033111,
+            "hajduch_minus_standard": 2.2340527986825425
+          }
+        ]
+      },
+      "raw_count": 1475,
+      "usable": 1340,
+      "nights": 539,
+      "bootstrap": [
+        -9.178943096301776,
+        -8.799300177399441
+      ],
+      "sensitivity_shift": 0.34355679350403534,
+      "nearby_alias_delta_square": 509.99534687103915,
+      "sources": [
+        "https://irsa.ipac.caltech.edu/Missions/ztf.html",
+        "https://doi.org/10.1088/2041-8205/737/1/L23",
+        "https://arxiv.org/abs/1208.5051",
+        "https://irsa.ipac.caltech.edu/docs/program_interface/ztf_lightcurve_api.html"
+      ],
+      "frozen_delayed_fraction": 0.25,
+      "nominal": {
+        "masses": [
+          0.26,
+          0.5
+        ],
+        "radii": [
+          0.0371,
+          0.0142
+        ],
+        "spin": 0,
+        "share": 0.25,
+        "reference": -8.189131895052402,
+        "rate": -5.955079096369776,
+        "all_spectra_rate": [
+          -8.189131895052402,
+          -5.668157454451747
+        ],
+        "power": 0.7271929641245166,
+        "real": 0.8319591834060717,
+        "imag": -0.18718141272791755,
+        "moment_floor": 0.6921560828536976
+      },
+      "stellar_examples": {
+        "original": [
+          {
+            "marginal_errors": 0,
+            "masses": [
+              0.26,
+              0.5
+            ],
+            "radii": [
+              0.0371,
+              0.0142
+            ],
+            "spin": 0,
+            "share": 0.25,
+            "reference": -8.189131895052402,
+            "rate": -5.955079096369776,
+            "all_spectra_rate": [
+              -8.189131895052402,
+              -5.668157454451747
+            ],
+            "power": 0.7271929641245166,
+            "real": 0.8319591834060717,
+            "imag": -0.18718141272791755,
+            "moment_floor": 0.6921560828536976
+          },
+          {
+            "marginal_errors": 0.5,
+            "masses": [
+              0.28,
+              0.52
+            ],
+            "radii": [
+              0.0371,
+              0.0142
+            ],
+            "spin": 0,
+            "share": 0.25,
+            "reference": -9.016342977873794,
+            "rate": -6.7205764438583175,
+            "all_spectra_rate": [
+              -9.016342977873794,
+              -6.411814891319997
+            ],
+            "power": 0.7453771956491325,
+            "real": 0.843286748906986,
+            "imag": -0.1850531133675372,
+            "moment_floor": 0.711132540882114
+          },
+          {
+            "marginal_errors": 1,
+            "masses": [
+              0.3,
+              0.54
+            ],
+            "radii": [
+              0.0371,
+              0.0142
+            ],
+            "spin": 0,
+            "share": 0.25,
+            "reference": -9.87008660968943,
+            "rate": -7.51530188905405,
+            "all_spectra_rate": [
+              -9.87008660968943,
+              -7.186024375695588
+            ],
+            "power": 0.7614220813094288,
+            "real": 0.8532648614977513,
+            "imag": -0.18265036940190452,
+            "moment_floor": 0.7280609238667767
+          },
+          {
+            "marginal_errors": 1.5,
+            "masses": [
+              0.32,
+              0.56
+            ],
+            "radii": [
+              0.0371,
+              0.0142
+            ],
+            "spin": 0,
+            "share": 0.25,
+            "reference": -10.750025448589914,
+            "rate": -8.338429606921512,
+            "all_spectra_rate": [
+              -10.750025448589914,
+              -7.989780520129752
+            ],
+            "power": 0.7756660341688091,
+            "real": 0.8621099916811292,
+            "imag": -0.1800899675505895,
+            "moment_floor": 0.7432336377564367
+          },
+          {
+            "marginal_errors": 2,
+            "masses": [
+              0.34,
+              0.58
+            ],
+            "radii": [
+              0.0371,
+              0.0142
+            ],
+            "spin": 0,
+            "share": 0.25,
+            "reference": -11.655833791591455,
+            "rate": -9.189263804235635,
+            "all_spectra_rate": [
+              -11.655833791591455,
+              -8.822236331614244
+            ],
+            "power": 0.7883832223881565,
+            "real": 0.8699968312765383,
+            "imag": -0.17745065780925995,
+            "moment_floor": 0.7568944864312174
+          }
+        ],
+        "brown": [
+          {
+            "marginal_errors": 0,
+            "masses": [
+              0.247,
+              0.49
+            ],
+            "radii": [
+              0.0371,
+              0.0142
+            ],
+            "spin": 0,
+            "share": 0.25,
+            "reference": -7.702580545696205,
+            "rate": -5.49627475802842,
+            "all_spectra_rate": [
+              -7.702580545696205,
+              -5.222524372974909
+            ],
+            "power": 0.7135627761918631,
+            "real": 0.8234213313296681,
+            "imag": -0.18852078745629114,
+            "moment_floor": 0.6780226888887231
+          },
+          {
+            "marginal_errors": 0.5,
+            "masses": [
+              0.2545,
+              0.5
+            ],
+            "radii": [
+              0.0371,
+              0.0142
+            ],
+            "spin": 0,
+            "share": 0.25,
+            "reference": -8.035330679221142,
+            "rate": -5.792951892818245,
+            "all_spectra_rate": [
+              -8.035330679221142,
+              -5.508860994799531
+            ],
+            "power": 0.7209350957762638,
+            "real": 0.827997508464694,
+            "imag": -0.1880298427179125,
+            "moment_floor": 0.685579874023741
+          },
+          {
+            "marginal_errors": 1,
+            "masses": [
+              0.262,
+              0.51
+            ],
+            "radii": [
+              0.0371,
+              0.0142
+            ],
+            "spin": 0,
+            "share": 0.25,
+            "reference": -8.373327511540884,
+            "rate": -6.095406655994962,
+            "all_spectra_rate": [
+              -8.373327511540884,
+              -5.801140169767491
+            ],
+            "power": 0.7279551226909154,
+            "real": 0.8323531748626338,
+            "imag": -0.18746550345866095,
+            "moment_floor": 0.6928118077039063
+          },
+          {
+            "marginal_errors": 1.5,
+            "masses": [
+              0.2695,
+              0.52
+            ],
+            "radii": [
+              0.0371,
+              0.0142
+            ],
+            "spin": 0,
+            "share": 0.25,
+            "reference": -8.716533015324423,
+            "rate": -6.403567298603589,
+            "all_spectra_rate": [
+              -8.716533015324423,
+              -6.09928384297995
+            ],
+            "power": 0.7346461359517094,
+            "real": 0.8365030573010215,
+            "imag": -0.1868388906993221,
+            "moment_floor": 0.699737364873956
+          },
+          {
+            "marginal_errors": 2,
+            "masses": [
+              0.277,
+              0.53
+            ],
+            "radii": [
+              0.0371,
+              0.0142
+            ],
+            "spin": 0,
+            "share": 0.25,
+            "reference": -9.064910171909803,
+            "rate": -6.717366402087514,
+            "all_spectra_rate": [
+              -9.064910171909803,
+              -6.403218441651216
+            ],
+            "power": 0.741029560657223,
+            "real": 0.8404606919578944,
+            "imag": -0.1861595711503452,
+            "moment_floor": 0.7063741747263427
+          }
+        ]
+      },
+      "prior_prompt_witness": {
+        "masses": [
+          0.277,
+          0.52
+        ],
+        "radii": [
+          0.0371,
+          0.0142
+        ],
+        "spin": 0,
+        "share": 0.25,
+        "reference": -8.930916932979663,
+        "rate": -6.630156181348211,
+        "all_spectra_rate": [
+          -8.930916932979663,
+          -6.322604149532893
+        ],
+        "power": 0.7423824710388568,
+        "real": 0.8413950854962264,
+        "imag": -0.18557149873203724,
+        "moment_floor": 0.7079456898972022
+      },
+      "attainable_rate_in_survey_band": true,
+      "witness": {
+        "marginal_errors": 2,
+        "masses": [
+          0.34,
+          0.58
+        ],
+        "radii": [
+          0.0371,
+          0.0142
+        ],
+        "spin": 0,
+        "share": 0.25,
+        "reference": -11.655833791591455,
+        "rate": -9.189263804235635,
+        "all_spectra_rate": [
+          -11.655833791591455,
+          -8.822236331614244
+        ],
+        "power": 0.7883832223881565,
+        "real": 0.8699968312765383,
+        "imag": -0.17745065780925995,
+        "moment_floor": 0.7568944864312174
+      },
+      "witness_in_original_optical_box": true,
+      "original_optical_calibration": [
+        [
+          0.26,
+          0.04
+        ],
+        [
+          0.5,
+          0.04
+        ],
+        [
+          0.0371,
+          0.0012
+        ],
+        [
+          0.0142,
+          0.001
+        ]
+      ],
+      "spin_range": [
+        0,
+        1
+      ],
+      "all_positive_spectra_enclosure": [
+        -12.490189065072569,
+        -2.593673815350977
+      ],
+      "brown_compressed_enclosure": [
+        -7.51489099829011,
+        -4.052369621641874
+      ],
+      "rms_over_kelvin_time": 0.6111356021905486,
+      "compression_bounds": {
+        "nominal": {
+          "amplitude": 0.0014019807227636113,
+          "power": 0.0028039614455272225,
+          "rate_bound": 0.022962010106064214,
+          "absolute_change": 0.0015413820913305898
+        },
+        "witness": {
+          "amplitude": 0.0010972409308205595,
+          "power": 0.002194481861641119,
+          "rate_bound": 0.02557851583795108,
+          "absolute_change": 0.0007757255336890978
+        },
+        "original_box": {
+          "amplitude": 0.002569532211004392,
+          "power": 0.005139064422008784,
+          "rate_bound": 0.0641878862484776
+        },
+        "brown_box": {
+          "amplitude": 0.0020467979147661135,
+          "power": 0.004093595829532227,
+          "rate_bound": 0.051129785866850096
+        }
+      },
+      "brown_optical_calibration": [
+        [
+          0.247,
+          0.015
+        ],
+        [
+          0.49,
+          0.02
+        ],
+        [
+          0.0371,
+          0.0012
+        ],
+        [
+          0.0142,
+          0.001
+        ]
+      ],
+      "brown_mass_junction": {
+        "inherited_zero_spin": {
+          "masses": [
+            0.277,
+            0.52
+          ],
+          "radii": [
+            0.0371,
+            0.0142
+          ],
+          "spin": 0,
+          "share": 0.0232399887281194,
+          "reference": -8.930916932979663,
+          "rate": -8.672162893390526,
+          "all_spectra_rate": [
+            -8.930916932979663,
+            -8.669505166140496
+          ],
+          "power": 0.9710271586298578,
+          "real": 0.9852560942988319,
+          "imag": -0.017250718155171076,
+          "moment_floor": 0.9707295713529887
+        },
+        "inherited_synchronous": {
+          "masses": [
+            0.277,
+            0.52
+          ],
+          "radii": [
+            0.0371,
+            0.0142
+          ],
+          "spin": 1,
+          "share": 0.0232399887281194,
+          "reference": -9.479335407496166,
+          "rate": -9.204692126440406,
+          "all_spectra_rate": [
+            -9.479335407496166,
+            -9.201871196829961
+          ],
+          "power": 0.9710271586298578,
+          "real": 0.9852560942988319,
+          "imag": -0.017250718155171076,
+          "moment_floor": 0.9707295713529887
+        },
+        "linked_one_error": {
+          "masses": [
+            0.262,
+            0.5045036344304714
+          ],
+          "radii": [
+            0.0372055262424653,
+            0.014240390098194267
+          ],
+          "spin": 1,
+          "share": 0.025023501249832557,
+          "reference": -8.828342461071793,
+          "rate": -8.536643351531408,
+          "all_spectra_rate": [
+            -8.828342461071793,
+            -8.533542748884207
+          ],
+          "power": 0.9669587908685442,
+          "real": 0.983162031820227,
+          "imag": -0.018740599127753783,
+          "moment_floor": 0.966607580812877
+        },
+        "synchronous_all_returns": [
+          -9.479335407496166,
+          -8.61861586076227
+        ],
+        "linked_with_profile_inertia": {
+          "inertia": 0.20459989469529516,
+          "rate": -8.549088141392803,
+          "reference": -8.841212492327433,
+          "all_spectra_rate": [
+            -8.841212492327433,
+            -8.545983018661207
+          ]
+        }
+      },
+      "central_comparisons": {
+        "half_kelvin": {
+          "masses": [
+            0.26,
+            0.5
+          ],
+          "radii": [
+            0.0371,
+            0.0142
+          ],
+          "spin": 0,
+          "share": 0.5,
+          "reference": -8.189131895052402,
+          "rate": -1.6741315660532479,
+          "all_spectra_rate": [
+            -8.189131895052402,
+            -1.1651050633499154
+          ],
+          "power": 0.20443333768561012,
+          "real": 0.3771929890493442,
+          "imag": -0.2493166394319309,
+          "moment_floor": 0.14227455098797867
+        },
+        "half_spectrum": {
+          "masses": [
+            0.26,
+            0.5
+          ],
+          "radii": [
+            0.0371,
+            0.0142
+          ],
+          "spin": 0,
+          "share": 0.5,
+          "reference": -8.189131895052402,
+          "rate": -4.753805572425347,
+          "all_spectra_rate": [
+            -8.189131895052402,
+            -3.6096677760097435
+          ],
+          "power": 0.5805017715366676,
+          "real": 0.6645114882654501,
+          "imag": -0.3727281227649774,
+          "moment_floor": 0.4407875977905037
+        },
+        "half_rms": {
+          "masses": [
+            0.26,
+            0.5
+          ],
+          "radii": [
+            0.0371,
+            0.0142
+          ],
+          "spin": 0,
+          "share": 0.5,
+          "reference": -8.189131895052402,
+          "rate": -4.757354343681857,
+          "all_spectra_rate": [
+            -8.189131895052402,
+            -3.6096677760097435
+          ],
+          "power": 0.5809351228737798,
+          "real": 0.6639183668121433,
+          "imag": -0.3743628254558351,
+          "moment_floor": 0.4407875977905037
+        },
+        "quarter_kelvin": {
+          "masses": [
+            0.26,
+            0.5
+          ],
+          "radii": [
+            0.0371,
+            0.0142
+          ],
+          "spin": 0,
+          "share": 0.25,
+          "reference": -8.189131895052402,
+          "rate": -4.01025743388348,
+          "all_spectra_rate": [
+            -8.189131895052402,
+            -3.883000808207647
+          ],
+          "power": 0.48970482894607464,
+          "real": 0.6885964945246721,
+          "imag": -0.12465831971596544,
+          "moment_floor": 0.47416513227166673
+        },
+        "quarter_spectrum": {
+          "masses": [
+            0.26,
+            0.5
+          ],
+          "radii": [
+            0.0371,
+            0.0142
+          ],
+          "spin": 0,
+          "share": 0.25,
+          "reference": -8.189131895052402,
+          "rate": -5.956620478461106,
+          "all_spectra_rate": [
+            -8.189131895052402,
+            -5.668157454451747
+          ],
+          "power": 0.727381187016892,
+          "real": 0.8322557441327251,
+          "imag": -0.1863640613824887,
+          "moment_floor": 0.6921560828536976
+        },
+        "quarter_rms": {
+          "masses": [
+            0.26,
+            0.5
+          ],
+          "radii": [
+            0.0371,
+            0.0142
+          ],
+          "spin": 0,
+          "share": 0.25,
+          "reference": -8.189131895052402,
+          "rate": -5.955079096369776,
+          "all_spectra_rate": [
+            -8.189131895052402,
+            -5.668157454451747
+          ],
+          "power": 0.7271929641245166,
+          "real": 0.8319591834060717,
+          "imag": -0.18718141272791755,
+          "moment_floor": 0.6921560828536976
+        },
+        "junction_kelvin": {
+          "masses": [
+            0.26,
+            0.5
+          ],
+          "radii": [
+            0.0371,
+            0.0142
+          ],
+          "spin": 0,
+          "share": 0.02493074792243767,
+          "reference": -8.189131895052402,
+          "rate": -7.689682598558494,
+          "all_spectra_rate": [
+            -8.189131895052402,
+            -7.688417072765445
+          ],
+          "power": 0.939010715312125,
+          "real": 0.9689459108113246,
+          "imag": -0.012431300581093506,
+          "moment_floor": 0.9388561780779875
+        },
+        "junction_spectrum": {
+          "masses": [
+            0.26,
+            0.5
+          ],
+          "radii": [
+            0.0371,
+            0.0142
+          ],
+          "spin": 0,
+          "share": 0.02493074792243767,
+          "reference": -8.189131895052402,
+          "rate": -7.920276967935741,
+          "all_spectra_rate": [
+            -8.189131895052402,
+            -7.9169722301582235
+          ],
+          "power": 0.9671693006582183,
+          "real": 0.9832720409661443,
+          "imag": -0.018584781744514108,
+          "moment_floor": 0.9667657489973256
+        },
+        "junction_rms": {
+          "masses": [
+            0.26,
+            0.5
+          ],
+          "radii": [
+            0.0371,
+            0.0142
+          ],
+          "spin": 0,
+          "share": 0.02493074792243767,
+          "reference": -8.189131895052402,
+          "rate": -7.919825572658095,
+          "all_spectra_rate": [
+            -8.189131895052402,
+            -7.9169722301582235
+          ],
+          "power": 0.9671141793970844,
+          "real": 0.9832424670432648,
+          "imag": -0.018666290465941916,
+          "moment_floor": 0.9667657489973256
+        }
+      },
+      "evolved_helium_primary_control": {
+        "masses": [
+          0.26,
+          0.5
+        ],
+        "radii": [
+          0.0371,
+          0.0142
+        ],
+        "spin": 0,
+        "share": 0.25,
+        "reference": -8.189131895052402,
+        "rate": -7.64519268967383,
+        "all_spectra_rate": [
+          -8.189131895052402,
+          -7.506141124571928
+        ],
+        "power": 0.9335779161516251,
+        "real": 0.9578298741821966,
+        "imag": -0.12704270256784744,
+        "moment_floor": 0.9165979032657767
+      },
+      "eleven_eclipse_joint_chi2": 29.318615236373873,
+      "eight_figure_joint_chi2": 10.048189465973607
+    },
+    {
+      "case": "j1539-keck-line-velocities",
+      "criterion": "At the central eclipse shape and decay, each of twelve half-orbit differences must lie within twice its two asymmetric propagated plotted widths. Apply a 1.20 smearing correction and the central irradiated-face correction.",
+      "source": "https://arxiv.org/pdf/1907.11291#page=26",
+      "status": "PASS",
+      "metrics": {
+        "max_abs_interval_units": 0.5277298709044332
+      },
+      "standard": {
+        "theory": "Prompt GR quadrupole with the same eclipse inputs, coadds and line-formation correction",
+        "family": "Binary spectroscopy",
+        "status": "PASS",
+        "metrics": {
+          "max_abs_interval_units": 0.5277298709044332
+        }
+      },
+      "comparison": {
+        "unit": "km/s",
+        "observed_rms": 369.6132744842529,
+        "hajduch_error_pct": 31.90548871810994,
+        "standard_error_pct": 32.84749230355075,
+        "model_distance_pct": 1.9803805089691342,
+        "hajduch_rmse": 117.92692159121003,
+        "standard_rmse": 121.40869188911688,
+        "rmse_hajduch_minus_standard": -3.4817702979068486,
+        "max_abs_model_difference": 12.892891949087925,
+        "points": [
+          {
+            "setting": "primary bins 0 minus 6, divided by two",
+            "observed": 146.21620000000001,
+            "observed_se": null,
+            "hajduch": -0.0,
+            "standard": -0.0,
+            "hajduch_minus_observed": -146.21620000000001,
+            "standard_minus_observed": -146.21620000000001,
+            "hajduch_minus_standard": 0.0,
+            "observed_lower": -136.73595,
+            "observed_upper": 399.1684,
+            "acceptance_lower": -419.6881,
+            "acceptance_upper": 652.1206
+          },
+          {
+            "setting": "primary bins 1 minus 7, divided by two",
+            "observed": -23.99170000000001,
+            "observed_se": null,
+            "hajduch": -142.60868616023023,
+            "standard": -139.14140144042818,
+            "hajduch_minus_observed": -118.61698616023023,
+            "standard_minus_observed": -115.14970144042817,
+            "hajduch_minus_standard": -3.467284719802052,
+            "observed_lower": -329.64655,
+            "observed_upper": 218.316,
+            "acceptance_lower": -635.3014,
+            "acceptance_upper": 460.6237
+          },
+          {
+            "setting": "primary bins 2 minus 8, divided by two",
+            "observed": -211.6216,
+            "observed_se": null,
+            "hajduch": -247.0054900301634,
+            "standard": -240.99997673115902,
+            "hajduch_minus_observed": -35.3838900301634,
+            "standard_minus_observed": -29.378376731159022,
+            "hajduch_minus_standard": -6.005513299004377,
+            "observed_lower": -483.45115,
+            "observed_upper": 47.9418,
+            "acceptance_lower": -755.2807,
+            "acceptance_upper": 307.5052
+          },
+          {
+            "setting": "primary bins 3 minus 9, divided by two",
+            "observed": -291.4137,
+            "observed_se": null,
+            "hajduch": -285.2173723204605,
+            "standard": -278.2828028808564,
+            "hajduch_minus_observed": 6.196327679539479,
+            "standard_minus_observed": 13.130897119143583,
+            "hajduch_minus_standard": -6.934569439604104,
+            "observed_lower": -528.60705,
+            "observed_upper": -69.0852,
+            "acceptance_lower": -765.8003999999999,
+            "acceptance_upper": 153.2433
+          },
+          {
+            "setting": "primary bins 4 minus 10, divided by two",
+            "observed": -359.23075,
+            "observed_se": null,
+            "hajduch": -247.00549003016343,
+            "standard": -240.99997673115905,
+            "hajduch_minus_observed": 112.22525996983657,
+            "standard_minus_observed": 118.23077326884095,
+            "hajduch_minus_standard": -6.005513299004377,
+            "observed_lower": -592.4947999999999,
+            "observed_upper": -52.57795,
+            "acceptance_lower": -825.7588499999999,
+            "acceptance_upper": 254.07485
+          },
+          {
+            "setting": "primary bins 5 minus 11, divided by two",
+            "observed": -185.6757,
+            "observed_se": null,
+            "hajduch": -142.60868616023023,
+            "standard": -139.14140144042818,
+            "hajduch_minus_observed": 43.06701383976977,
+            "standard_minus_observed": 46.53429855957182,
+            "hajduch_minus_standard": -3.467284719802052,
+            "observed_lower": -455.8212,
+            "observed_upper": 133.28480000000002,
+            "acceptance_lower": -725.9667,
+            "acceptance_upper": 452.24530000000004
+          },
+          {
+            "setting": "secondary bins 0 minus 6, divided by two",
+            "observed": 196.08024999999998,
+            "observed_se": null,
+            "hajduch": 0.0,
+            "standard": 0.0,
+            "hajduch_minus_observed": -196.08024999999998,
+            "standard_minus_observed": -196.08024999999998,
+            "hajduch_minus_standard": 0.0,
+            "observed_lower": -175.47395,
+            "observed_upper": 493.63495,
+            "acceptance_lower": -547.02815,
+            "acceptance_upper": 791.18965
+          },
+          {
+            "setting": "secondary bins 1 minus 7, divided by two",
+            "observed": 440.60815,
+            "observed_se": null,
+            "hajduch": 265.1409575862881,
+            "standard": 258.69451161174413,
+            "hajduch_minus_observed": -175.46719241371193,
+            "standard_minus_observed": -181.9136383882559,
+            "hajduch_minus_standard": 6.446445974543963,
+            "observed_lower": 60.05584999999999,
+            "observed_upper": 610.7244499999999,
+            "acceptance_lower": -320.49645000000004,
+            "acceptance_upper": 780.8407499999998
+          },
+          {
+            "setting": "secondary bins 2 minus 8, divided by two",
+            "observed": 581.09715,
+            "observed_se": null,
+            "hajduch": 459.2376097069158,
+            "standard": 448.07203775075783,
+            "hajduch_minus_observed": -121.85954029308425,
+            "standard_minus_observed": -133.02511224924223,
+            "hajduch_minus_standard": 11.165571956157976,
+            "observed_lower": 267.7443,
+            "observed_upper": 699.26275,
+            "acceptance_lower": -45.60855000000004,
+            "acceptance_upper": 817.4283499999999
+          },
+          {
+            "setting": "secondary bins 3 minus 9, divided by two",
+            "observed": 564.3374,
+            "observed_se": null,
+            "hajduch": 530.2819151725763,
+            "standard": 517.3890232234884,
+            "hajduch_minus_observed": -34.0554848274237,
+            "standard_minus_observed": -46.94837677651162,
+            "hajduch_minus_standard": 12.892891949087925,
+            "observed_lower": 455.78805,
+            "observed_upper": 679.9844499999999,
+            "acceptance_lower": 347.2387,
+            "acceptance_upper": 795.6314999999998
+          },
+          {
+            "setting": "secondary bins 4 minus 10, divided by two",
+            "observed": 495.4895,
+            "observed_se": null,
+            "hajduch": 459.23760970691586,
+            "standard": 448.0720377507579,
+            "hajduch_minus_observed": -36.25189029308416,
+            "standard_minus_observed": -47.417462249242135,
+            "hajduch_minus_standard": 11.165571956157976,
+            "observed_lower": 130.392,
+            "observed_upper": 658.6225999999999,
+            "acceptance_lower": -234.70550000000003,
+            "acceptance_upper": 821.7556999999998
+          },
+          {
+            "setting": "secondary bins 5 minus 11, divided by two",
+            "observed": 435.8229,
+            "observed_se": null,
+            "hajduch": 265.1409575862881,
+            "standard": 258.69451161174413,
+            "hajduch_minus_observed": -170.6819424137119,
+            "standard_minus_observed": -177.12838838825587,
+            "hajduch_minus_standard": 6.446445974543963,
+            "observed_lower": -7.097749999999998,
+            "observed_upper": 630.4149,
+            "acceptance_lower": -450.0184,
+            "acceptance_upper": 825.0069
+          }
+        ]
+      },
+      "input_velocities": [
+        {
+          "star": "primary",
+          "bin": 0,
+          "low": -245.9875,
+          "velocity": -52.3493,
+          "high": 182.1622
+        },
+        {
+          "star": "primary",
+          "bin": 1,
+          "low": -465.1975,
+          "velocity": -220.2495,
+          "high": 21.1642
+        },
+        {
+          "star": "primary",
+          "bin": 2,
+          "low": -395.842,
+          "velocity": -136.1746,
+          "high": 117.131
+        },
+        {
+          "star": "primary",
+          "bin": 3,
+          "low": -520.79,
+          "velocity": -295.7588,
+          "high": -68.8981
+        },
+        {
+          "star": "primary",
+          "bin": 4,
+          "low": -711.7256,
+          "velocity": -468.0665,
+          "high": -200.8316
+        },
+        {
+          "star": "primary",
+          "bin": 5,
+          "low": -660.4158,
+          "velocity": -356.341,
+          "high": -26.9439
+        },
+        {
+          "star": "primary",
+          "bin": 6,
+          "low": -616.1746,
+          "velocity": -344.7817,
+          "high": 27.4844
+        },
+        {
+          "star": "primary",
+          "bin": 7,
+          "low": -415.4678,
+          "velocity": -172.2661,
+          "high": 194.0956
+        },
+        {
+          "star": "primary",
+          "bin": 8,
+          "low": 21.2474,
+          "velocity": 287.0686,
+          "high": 571.0603
+        },
+        {
+          "star": "primary",
+          "bin": 9,
+          "low": 69.2723,
+          "velocity": 287.0686,
+          "high": 536.4241
+        },
+        {
+          "star": "primary",
+          "bin": 10,
+          "low": -95.6757,
+          "velocity": 250.395,
+          "high": 473.264
+        },
+        {
+          "star": "primary",
+          "bin": 11,
+          "low": -293.5135,
+          "velocity": 15.0104,
+          "high": 251.2266
+        },
+        {
+          "star": "secondary",
+          "bin": 0,
+          "low": -360.152,
+          "velocity": 169.3379,
+          "high": 561.9562
+        },
+        {
+          "star": "secondary",
+          "bin": 1,
+          "low": -274.5215,
+          "velocity": 402.0973,
+          "high": 664.7129
+        },
+        {
+          "star": "secondary",
+          "bin": 2,
+          "low": 10.8984,
+          "velocity": 571.8472,
+          "high": 729.6456
+        },
+        {
+          "star": "secondary",
+          "bin": 3,
+          "low": 406.2185,
+          "velocity": 535.1681,
+          "high": 658.2563
+        },
+        {
+          "star": "secondary",
+          "bin": 4,
+          "low": 399.2582,
+          "velocity": 487.1783,
+          "high": 575.8769
+        },
+        {
+          "star": "secondary",
+          "bin": 5,
+          "low": 119.4706,
+          "velocity": 351.4516,
+          "high": 513.3254
+        },
+        {
+          "star": "secondary",
+          "bin": 6,
+          "low": -425.3137,
+          "velocity": -222.8226,
+          "high": -9.2041
+        },
+        {
+          "star": "secondary",
+          "bin": 7,
+          "low": -556.736,
+          "velocity": -479.119,
+          "high": -394.6332
+        },
+        {
+          "star": "secondary",
+          "bin": 8,
+          "low": -668.8799,
+          "velocity": -590.3471,
+          "high": -524.5902
+        },
+        {
+          "star": "secondary",
+          "bin": 9,
+          "low": -701.7126,
+          "velocity": -593.5067,
+          "high": -505.3576
+        },
+        {
+          "star": "secondary",
+          "bin": 10,
+          "low": -741.3683,
+          "velocity": -503.8007,
+          "high": 138.4742
+        },
+        {
+          "star": "secondary",
+          "bin": 11,
+          "low": -747.5044,
+          "velocity": -520.1942,
+          "high": 133.6661
+        }
+      ],
+      "material_centre_of_mass_km_s": [
+        342.2608467845526,
+        866.4831564165888
+      ],
+      "reference_centre_of_mass_km_s": [
+        333.9393634570277,
+        845.4161100177917
+      ],
+      "centre_of_mass_enclosures_km_s": {
+        "finite": [
+          [
+            292.4363555721699,
+            398.73998166521193
+          ],
+          [
+            765.9704498153982,
+            950.4293128593165
+          ]
+        ],
+        "standard": [
+          [
+            292.4363555721699,
+            377.9686271842158
+          ],
+          [
+            765.9704498153982,
+            900.9190929809752
+          ]
+        ]
+      },
+      "line_amplitudes_km_s": {
+        "finite": [
+          285.2173723204605,
+          530.2819151725763
+        ],
+        "standard": [
+          278.2828028808564,
+          517.3890232234884
+        ]
+      },
+      "calibration": {
+        "q": 0.395,
+        "r1": 0.139,
+        "r2": 0.28,
+        "inclination_deg": 84.146,
+        "orbital_period_s": 414.78942233088,
+        "period_loss": 2.36812e-11,
+        "exposure_s": 52.0,
+        "coadd_orbit_fraction": 0.3333333333333333,
+        "brightness_correction": 0.68,
+        "brightness_correction_se": 0.04,
+        "smearing_gain": 1.2,
+        "fit_exposures_reported": 317
+      },
+      "reported_corrected_velocities_km_s": [
+        [
+          292,
+          -283,
+          254
+        ],
+        [
+          961,
+          -139,
+          178
+        ]
+      ],
+      "earlier_half_kelvin": {
+        "predictions": [
+          -0.0,
+          -208.43279201046252,
+          -361.0161857255575,
+          -416.8655840209251,
+          -361.01618572555753,
+          -208.43279201046252,
+          0.0,
+          387.5224683294875,
+          671.2086042211736,
+          775.0449366589751,
+          671.2086042211736,
+          387.5224683294875
+        ],
+        "max_abs_interval_units": 1.8219879941509551
+      },
+      "optics_sensitivity": [
+        {
+          "throughput": 0.8,
+          "brightness_correction": 0.6,
+          "finite": {
+            "max_abs_interval_units": 0.5277298709044332
+          },
+          "reference": {
+            "max_abs_interval_units": 0.5277298709044332
+          }
+        },
+        {
+          "throughput": 0.8,
+          "brightness_correction": 0.76,
+          "finite": {
+            "max_abs_interval_units": 0.7086864543333631
+          },
+          "reference": {
+            "max_abs_interval_units": 0.817858308595306
+          }
+        },
+        {
+          "throughput": 0.8333333333333334,
+          "brightness_correction": 0.6,
+          "finite": {
+            "max_abs_interval_units": 0.5277298709044332
+          },
+          "reference": {
+            "max_abs_interval_units": 0.5277298709044332
+          }
+        },
+        {
+          "throughput": 0.8333333333333334,
+          "brightness_correction": 0.76,
+          "finite": {
+            "max_abs_interval_units": 0.5277298709044332
+          },
+          "reference": {
+            "max_abs_interval_units": 0.6353148340489819
+          }
+        }
+      ],
+      "shutter_audit": {
+        "records": 342,
+        "objects": 328,
+        "paper_count": 317,
+        "unknown_selection": 11,
+        "requested_52": 329,
+        "short_exposure_control": [
+          {
+            "ephemeris": "Burdge 2019",
+            "window": "centres span a third",
+            "quadrature_range": [
+              0.787434559302268,
+              0.8137425767785198
+            ]
+          },
+          {
+            "ephemeris": "Burdge 2019",
+            "window": "full shutters span a third",
+            "quadrature_range": [
+              0.9014879252577108,
+              0.9194077582603238
+            ]
+          },
+          {
+            "ephemeris": "Shaw ground timing",
+            "window": "centres span a third",
+            "quadrature_range": [
+              0.7874366758468079,
+              0.813708452824282
+            ]
+          },
+          {
+            "ephemeris": "Shaw ground timing",
+            "window": "full shutters span a third",
+            "quadrature_range": [
+              0.9003972589078932,
+              0.9186759990451269
+            ]
+          }
+        ],
+        "nights": {
+          "2018-06-17": 134,
+          "2018-07-12": 104,
+          "2018-07-13": 90
+        },
+        "exposure_sha256": "8f06d8cf51a148b42ef3a17b6584b68702473a3b8b390b5d24f2a049e9023f54",
+        "models": [
+          {
+            "ephemeris": "Burdge 2019",
+            "window": "centres span a third",
+            "centre_width": 0.3333333333333333,
+            "pairs": [
+              {
+                "bin": 0,
+                "counts": [
+                  112,
+                  105
+                ],
+                "all_sine": 0.005718088012998978,
+                "sine_range": [
+                  -0.03879666818457637,
+                  0.05178022377153727
+                ],
+                "all_cosine": 0.8063489859370774,
+                "cosine_range": [
+                  0.7969953594089669,
+                  0.8224284781556389
+                ]
+              },
+              {
+                "bin": 1,
+                "counts": [
+                  108,
+                  107
+                ],
+                "all_sine": 0.41348925696057953,
+                "sine_range": [
+                  0.3817784222136398,
+                  0.45772058214743583
+                ],
+                "all_cosine": 0.701800978006388,
+                "cosine_range": [
+                  0.686284424325138,
+                  0.7357277494170537
+                ]
+              },
+              {
+                "bin": 2,
+                "counts": [
+                  110,
+                  110
+                ],
+                "all_sine": 0.7001890592175266,
+                "sine_range": [
+                  0.6848644611327873,
+                  0.7327958162732156
+                ],
+                "all_cosine": 0.3979486890940829,
+                "cosine_range": [
+                  0.3660296741387431,
+                  0.4437912438064058
+                ]
+              },
+              {
+                "bin": 3,
+                "counts": [
+                  112,
+                  112
+                ],
+                "all_sine": 0.798708125793829,
+                "sine_range": [
+                  0.7891756608004372,
+                  0.8133873878699955
+                ],
+                "all_cosine": 0.0021398366925148497,
+                "cosine_range": [
+                  -0.040878322595254694,
+                  0.04612567378284015
+                ]
+              },
+              {
+                "bin": 4,
+                "counts": [
+                  106,
+                  113
+                ],
+                "all_sine": 0.6975788004030448,
+                "sine_range": [
+                  0.6815865471561757,
+                  0.7323137449953183
+                ],
+                "all_cosine": -0.3994066295013501,
+                "cosine_range": [
+                  -0.4453247849995417,
+                  -0.3670754840854248
+                ]
+              },
+              {
+                "bin": 5,
+                "counts": [
+                  108,
+                  109
+                ],
+                "all_sine": 0.41480292179651057,
+                "sine_range": [
+                  0.3831822966880111,
+                  0.45968419087243406
+                ],
+                "all_cosine": -0.6931348356637033,
+                "cosine_range": [
+                  -0.72875158524006,
+                  -0.6774213896943168
+                ]
+              }
+            ]
+          },
+          {
+            "ephemeris": "Burdge 2019",
+            "window": "full shutters span a third",
+            "centre_width": 0.20796915654743664,
+            "pairs": [
+              {
+                "bin": 0,
+                "counts": [
+                  72,
+                  68
+                ],
+                "all_sine": -0.0022793775827221587,
+                "sine_range": [
+                  -0.052138160657317335,
+                  0.04783027574423027
+                ],
+                "all_cosine": 0.9013097125022771,
+                "cosine_range": [
+                  0.8945781117729514,
+                  0.9119341095080349
+                ]
+              },
+              {
+                "bin": 1,
+                "counts": [
+                  72,
+                  71
+                ],
+                "all_sine": 0.4599118976053924,
+                "sine_range": [
+                  0.42203117346520835,
+                  0.5061863508434035
+                ],
+                "all_cosine": 0.7767375819471509,
+                "cosine_range": [
+                  0.7588390706291264,
+                  0.8072825559691501
+                ]
+              },
+              {
+                "bin": 2,
+                "counts": [
+                  68,
+                  71
+                ],
+                "all_sine": 0.7842389139173193,
+                "sine_range": [
+                  0.7658628873150701,
+                  0.8170083353288116
+                ],
+                "all_cosine": 0.45725004556541227,
+                "cosine_range": [
+                  0.4202509547854476,
+                  0.5044131640936408
+                ]
+              },
+              {
+                "bin": 3,
+                "counts": [
+                  65,
+                  66
+                ],
+                "all_sine": 0.9087179061376439,
+                "sine_range": [
+                  0.9021563905932213,
+                  0.9186543162437807
+                ],
+                "all_cosine": -0.008081692871730162,
+                "cosine_range": [
+                  -0.05978849925935287,
+                  0.0419133618925976
+                ]
+              },
+              {
+                "bin": 4,
+                "counts": [
+                  63,
+                  65
+                ],
+                "all_sine": 0.7857818118873487,
+                "sine_range": [
+                  0.7656343923782599,
+                  0.8179354533714597
+                ],
+                "all_cosine": -0.46860789930460506,
+                "cosine_range": [
+                  -0.5159513114345223,
+                  -0.42875818720781356
+                ]
+              },
+              {
+                "bin": 5,
+                "counts": [
+                  66,
+                  70
+                ],
+                "all_sine": 0.47688071107280045,
+                "sine_range": [
+                  0.43834727648619254,
+                  0.5249965065018944
+                ],
+                "all_cosine": -0.7711924918812074,
+                "cosine_range": [
+                  -0.8022867008892123,
+                  -0.751172103791891
+                ]
+              }
+            ]
+          },
+          {
+            "ephemeris": "Shaw ground timing",
+            "window": "centres span a third",
+            "centre_width": 0.3333333333333333,
+            "pairs": [
+              {
+                "bin": 0,
+                "counts": [
+                  112,
+                  105
+                ],
+                "all_sine": 0.004517062386804736,
+                "sine_range": [
+                  -0.040015262041717944,
+                  0.050558713477717884
+                ],
+                "all_cosine": 0.8063535779517501,
+                "cosine_range": [
+                  0.797002729305603,
+                  0.822468333898589
+                ]
+              },
+              {
+                "bin": 1,
+                "counts": [
+                  108,
+                  107
+                ],
+                "all_sine": 0.4124454511592667,
+                "sine_range": [
+                  0.3806857865392501,
+                  0.456691987284478
+                ],
+                "all_cosine": 0.7024140875535345,
+                "cosine_range": [
+                  0.6869362926726594,
+                  0.7362987633123987
+                ]
+              },
+              {
+                "bin": 2,
+                "counts": [
+                  110,
+                  110
+                ],
+                "all_sine": 0.6995973022720425,
+                "sine_range": [
+                  0.6842376314453581,
+                  0.7322455561358543
+                ],
+                "all_cosine": 0.39898998296701244,
+                "cosine_range": [
+                  0.3671185194832399,
+                  0.4448197697257722
+                ]
+              },
+              {
+                "bin": 3,
+                "counts": [
+                  112,
+                  112
+                ],
+                "all_sine": 0.7987072865778595,
+                "sine_range": [
+                  0.7891719205311378,
+                  0.8133758829463693
+                ],
+                "all_cosine": 0.0033300735177607898,
+                "cosine_range": [
+                  -0.03967039907984401,
+                  0.047335865218005424
+                ]
+              },
+              {
+                "bin": 4,
+                "counts": [
+                  106,
+                  113
+                ],
+                "all_sine": 0.6981745612482113,
+                "sine_range": [
+                  0.6822152222054696,
+                  0.7328605826606729
+                ],
+                "all_cosine": -0.39836541132865905,
+                "cosine_range": [
+                  -0.44430110957665103,
+                  -0.36598256685081876
+                ]
+              },
+              {
+                "bin": 5,
+                "counts": [
+                  108,
+                  109
+                ],
+                "all_sine": 0.4158362685983892,
+                "sine_range": [
+                  0.3842653821172464,
+                  0.4607010650923668
+                ],
+                "all_cosine": -0.6925136512327841,
+                "cosine_range": [
+                  -0.7281781161581369,
+                  -0.6767684355608898
+                ]
+              }
+            ]
+          },
+          {
+            "ephemeris": "Shaw ground timing",
+            "window": "full shutters span a third",
+            "centre_width": 0.20796851639130606,
+            "pairs": [
+              {
+                "bin": 0,
+                "counts": [
+                  73,
+                  68
+                ],
+                "all_sine": 0.0004850622422696406,
+                "sine_range": [
+                  -0.049038337470353424,
+                  0.05058200080142369
+                ],
+                "all_cosine": 0.9004626809584113,
+                "cosine_range": [
+                  0.8936919580494971,
+                  0.9110775320790672
+                ]
+              },
+              {
+                "bin": 1,
+                "counts": [
+                  72,
+                  71
+                ],
+                "all_sine": 0.4587511076253325,
+                "sine_range": [
+                  0.42082377639040025,
+                  0.5050538850143109
+                ],
+                "all_cosine": 0.7774225090860449,
+                "cosine_range": [
+                  0.7595901749211182,
+                  0.8079117938774196
+                ]
+              },
+              {
+                "bin": 2,
+                "counts": [
+                  68,
+                  71
+                ],
+                "all_sine": 0.7835563623995612,
+                "sine_range": [
+                  0.7651096167341043,
+                  0.816385231576902
+                ],
+                "all_cosine": 0.45842004494460054,
+                "cosine_range": [
+                  0.42146731278837124,
+                  0.5055589059235148
+                ]
+              },
+              {
+                "bin": 3,
+                "counts": [
+                  66,
+                  66
+                ],
+                "all_sine": 0.9077161383599639,
+                "sine_range": [
+                  0.9010716487429336,
+                  0.9179095529377113
+                ],
+                "all_cosine": -0.010988238607019665,
+                "cosine_range": [
+                  -0.06259979477072977,
+                  0.039016297352927165
+                ]
+              },
+              {
+                "bin": 4,
+                "counts": [
+                  63,
+                  65
+                ],
+                "all_sine": 0.7864773232975447,
+                "sine_range": [
+                  0.7663997137419414,
+                  0.8185779967689766
+                ],
+                "all_cosine": -0.46743888943579726,
+                "cosine_range": [
+                  -0.5148177006410777,
+                  -0.42754323054530924
+                ]
+              },
+              {
+                "bin": 5,
+                "counts": [
+                  66,
+                  70
+                ],
+                "all_sine": 0.4780245286606749,
+                "sine_range": [
+                  0.43953581950608767,
+                  0.5261204884408496
+                ],
+                "all_cosine": -0.7704831801816159,
+                "cosine_range": [
+                  -0.801635512999064,
+                  -0.7503969006336347
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "archive_window_scores": [
+        {
+          "ephemeris": "Burdge 2019",
+          "window": "centres span a third",
+          "finite": 0.5941745667487504,
+          "standard": 0.6850746766153184
+        },
+        {
+          "ephemeris": "Burdge 2019",
+          "window": "full shutters span a third",
+          "finite": 0.6170237301161586,
+          "standard": 0.6148527036383667
+        },
+        {
+          "ephemeris": "Shaw ground timing",
+          "window": "centres span a third",
+          "finite": 0.5962615783913561,
+          "standard": 0.685096069734073
+        },
+        {
+          "ephemeris": "Shaw ground timing",
+          "window": "full shutters span a third",
+          "finite": 0.6117148513266429,
+          "standard": 0.6096729010980038
+        }
+      ],
+      "first_harmonic_km_s": {
+        "primary": [
+          -34.233392108081595,
+          296.8733456366819,
+          617.7124835996605
+        ],
+        "secondary": [
+          275.6877499895807,
+          644.968104425062,
+          825.5057778422412
+        ]
+      }
+    }
+  ],
+  "secondary_velocity_forecast": {
+    "k1_kms": 616.9,
+    "inclination_deg": 84.4,
+    "fractional_radii": [
+      0.22567753683355488,
+      0.08637792514923125
+    ],
+    "observed_band_1e12": [
+      -9.522499889805811,
+      -8.455743383895406
+    ],
+    "velocity_windows_kms": {
+      "quarter": [
+        359.92810569951394,
+        388.5430555310812
+      ],
+      "candidate": [
+        318.7424695231746,
+        346.6495216907085
+      ],
+      "reference": [
+        313.3965584226962,
+        342.5420905520184
+      ]
+    },
+    "velocity_domain_kms": [
+      230,
+      510
+    ],
+    "minimum_log_rate_slope_per_kms": {
+      "quarter": 0.003143967516903721,
+      "candidate": 0.004386235282677986,
+      "reference": 0.004580272653963804
+    },
+    "linked_forward": {
+      "k2_kms": 320.36994179924955,
+      "rate": -8.549088141392815,
+      "reference": -8.841212492327445
+    },
+    "optical_corner_controls": [
+      {
+        "k1_kms": 606.9,
+        "inclination_deg": 79.8,
+        "candidate": 317.37533626884124,
+        "reference": 312.30278461605565
+      },
+      {
+        "k1_kms": 606.9,
+        "inclination_deg": 89.0,
+        "candidate": 329.1404703299529,
+        "reference": 324.6137805963466
+      },
+      {
+        "k1_kms": 626.9,
+        "inclination_deg": 79.8,
+        "candidate": 303.96285478607945,
+        "reference": 297.4629513551814
+      },
+      {
+        "k1_kms": 626.9,
+        "inclination_deg": 89.0,
+        "candidate": 315.3961473162341,
+        "reference": 309.5263218290381
+      }
+    ]
+  },
+  "implementation_tests": 886,
+  "targeted_tests": 56
+}

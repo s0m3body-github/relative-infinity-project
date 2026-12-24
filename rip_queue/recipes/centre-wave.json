@@ -1,0 +1,69 @@
+{
+  "title": "Field exchange · radial update",
+  "description": "Keep the static calibration while changing the local kinetic storage. Compare clock records, conservation, optical paths and measured controls separately.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "exp",
+        "gr",
+        "reciprocal",
+        "flat",
+        "quadratic"
+      ],
+      "default": "exp"
+    },
+    "storage": {
+      "type": "choice",
+      "choices": [
+        "uniform",
+        "optical"
+      ],
+      "default": "uniform"
+    },
+    "n": {
+      "type": "choice",
+      "choices": [
+        512,
+        1024,
+        2048,
+        4096
+      ],
+      "default": 512
+    },
+    "load": {
+      "type": "choice",
+      "choices": [
+        "0.25",
+        "1"
+      ],
+      "default": "0.25"
+    },
+    "strength": {
+      "type": "choice",
+      "choices": [
+        "-0.05",
+        "-0.001",
+        "0.00001",
+        "0.001",
+        "0.05"
+      ],
+      "default": "-0.05"
+    }
+  },
+  "steps": [
+    {
+      "name": "Field exchange · radial update",
+      "module": "gravity.orbits.s2_redshift.centre.field",
+      "args": [
+        "solve",
+        "{law}",
+        "{storage}",
+        "{n}",
+        "{load}",
+        "{strength}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Score the frozen common resonance on the detector archive",
+  "description": "Hold every 60 and 90 degree reading outside training. Use the same real symmetric interaction on both atom representations.",
+  "memory_class": "compact",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "34",
+        "36",
+        "angular",
+        "radial"
+      ],
+      "default": "12"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "16.5",
+        "30",
+        "40",
+        "50",
+        "54",
+        "54.4",
+        "100",
+        "200"
+      ],
+      "default": "16.5"
+    }
+  },
+  "steps": [
+    {
+      "name": "Score the frozen common resonance on the detector archive",
+      "module": "rip_queue.shape_panel",
+      "args": [
+        "pole-transfer",
+        "{model}",
+        "{energy}"
+      ]
+    }
+  ]
+}

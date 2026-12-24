@@ -1,0 +1,68 @@
+{
+  "title": "Causal shell exchange and clock reading",
+  "description": "Exchange angular momentum through material contacts. Evaluate the signed light record, coordinate comparison and energy at nine resolutions.",
+  "memory_class": "light",
+  "parameters": {
+    "compact": {
+      "type": "choice",
+      "choices": [
+        1,
+        10,
+        20,
+        32,
+        38
+      ],
+      "default": 1
+    },
+    "power": {
+      "type": "choice",
+      "choices": [
+        1,
+        2,
+        3
+      ],
+      "default": 1
+    },
+    "speed": {
+      "type": "choice",
+      "choices": [
+        30,
+        55,
+        80
+      ],
+      "default": 30
+    },
+    "pulse": {
+      "type": "choice",
+      "choices": [
+        0,
+        1
+      ],
+      "default": 0
+    },
+    "law": {
+      "type": "choice",
+      "choices": [
+        "stress",
+        "bare",
+        "unloaded",
+        "oneway"
+      ],
+      "default": "stress"
+    }
+  },
+  "steps": [
+    {
+      "name": "Causal shell exchange and clock reading",
+      "module": "synthesis.relativity.transfer.torsion",
+      "args": [
+        "solve",
+        "{compact}",
+        "{power}",
+        "{speed}",
+        "{pulse}",
+        "{law}"
+      ]
+    }
+  ]
+}

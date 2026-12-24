@@ -1,0 +1,60 @@
+# Can one clock-rate field carry the observed orbital energy loss?
+
+## Freeze the normalization before reading the decay
+
+Give the three-dimensional candidate the same measured static gravitational strength $G$, one massless scalar of speed $c$, a quiet incoming boundary and a universal monopole charge per unit inertial mass for both stars. Assume Newtonian circular binding, slow orbital velocities, fixed component masses, and the usual propagation and stellar calibration used to infer the observations. Granting universality removes leading dipole emission even for a neutron star. This assumption is particularly consequential for the pulsar. The detached white-dwarf pair tests the same rate with much weaker self-gravity.
+
+For potential $\phi$ in ordinary units the static gradient work is $\int |\nabla\phi|^2d^3x/(8\pi G)$. The outgoing scalar energy current then gives $P=r^2\langle \dot\phi^2\rangle_\Omega/(Gc)$. The retarded mass source fixes the quadrupole term $\dot\phi=-G n_i n_j J_{ij}/(2rc^2)$, where $J_{ij}$ is the third time derivative of $\sum_a m_a x_{ai}x_{aj}$. The monopole and the mass dipole have zero radiating derivative on this orbit, and its moment trace is constant. The angular averages $\langle n_x^4\rangle=1/5$ and $\langle n_x^2n_y^2\rangle=1/15$ give
+
+$$P_s=GJ_{ij}J_{ij}/(30c^5),\qquad P_t=GJ_{ij}J_{ij}/(5c^5).$$
+
+With the same conservative orbit, the predicted period derivatives have the same **one-to-six ratio**. The quadrupole strength follows from the static normalization. Changing the surface storage of a spherically symmetric body contributes no such leading power on a steady circular orbit. Garrett derived the same ratio for circular binaries in Nordström’s second theory. The present comparison tests the common leading radiation law against measured clocks. [Garrett, equation 40](https://arxiv.org/abs/1102.5332) · [Finite chirp calculation and scoring](radiation.py) · [Project tensor radiation derivation](../../../README.md)
+
+## How many directions does the radiation calculation need?
+
+Six unoriented axes integrate the squared quadrupole exactly for **every symmetric three-dimensional source moment**. This counts directional samples for this angular integral. A known source orientation, a supplied moment invariant or a requirement to predict higher multipoles poses a different problem. This compression works in the scalar and tensor calculations. The six axes are the opposite vertex pairs of a regular icosahedron, a classical spherical design. [Delsarte, Goethals and Seidel](https://doi.org/10.1007/BF03187604)
+
+For each cyclic coordinate plane use the two unit vectors proportional to $(1,\pm\varphi)$ with $\varphi=(1+\sqrt5)/2$. For a symmetric matrix $J$ let $m=(J_{ii}+J_{jj})/2$ and $d=(J_{jj}-J_{ii})/2$ in that plane. Its two projections $n^TJn$ are $m+(d\pm2J_{ij})/\sqrt5$. On squaring and summing, the terms proportional to $md$ telescope around the three planes. The equal-weight six-axis answer uses rational operations alone.
+
+$$\frac13\sum_{(i,j)=(1,2),(2,3),(3,1)}\left[m^2+\frac{d^2+4J_{ij}^2}{5}\right]
+=\frac{(\mathrm{tr}\,J)^2+2J:J}{15}.$$
+
+The right side is the exact spherical average. By polarization the rule also integrates all fourth angular moments needed for transverse tensor power. To see the lower bound, a symmetric matrix has six independent entries. With fewer than six fixed directional projections, some nonzero matrix gives zero on every sampled axis while its exact mean square is positive. For example, with only $J_{12}=J_{21}=1$, the three coordinate axes see zero and the exact mean square is $4/15$. The simulator checks the six-axis result against the project's independent 14-direction calculation. This removes angular integration error from the one-sixth prediction. [Rational implementation](radiation.py) · [Independent angular rule](../../../../../cosmology/expansion_rate/acoustic/recombination/collision.md)
+
+## PSR J1738+0333
+
+Use $P_b=0.3547907398724$ days, optical companion mass $0.181^{+0.008}_{-0.007}$ solar masses and pulsar-to-companion mass ratio $8.1\pm0.2$. These inputs come from white-dwarf atmosphere and evolution models, companion velocity and the pulsar’s projected orbital speed. Neither decay is used to infer these masses. The radio timing fits use weak-field Shapiro parameters fixed from the optical solution and model clock, dispersion and instrument noise. The reference calculated from the rounded nominal inputs is −27.54 fs/s. The 2012 paper’s marginal forecast is $-27.7^{+1.5}_{-1.9}$ fs/s. A femtosecond per second is $10^{-15}$ in $\dot P_b$. [Optical calibration](https://arxiv.org/abs/1204.3948) · [2012 timing analysis and Table 1](https://arxiv.org/abs/1205.1450)
+
+| Timing reduction | Corrected measured decay (fs/s) | Scalar minus observed (fs/s) | Tensor minus observed (fs/s) |
+| --- | ---: | ---: | ---: |
+| 2012 timing campaign | −25.9 ± 3.2 | +21.31 | −1.64 |
+| 2026 combined timing | −27.2, uncertainty allowance 3.13 | +22.61 | −0.34 |
+| 2012 timing with revised VLBA astrometry | −26.1 ± 3.1 | +21.51 | −1.44 |
+| 2023 EPTA-only journal reduction | −36 ± 7 | +31.41 | +8.46 |
+
+For 2026, subtract +9.3 ± 0.6 from apparent −18.2 ± 2.5 for transverse motion and subtract **−0.30 ± 0.03** for Galactic acceleration. The central value reconstructed from the marginal medians is −27.2. The sum of the three quoted uncertainty scales is 3.13 for unknown covariance. The alternative linear timing fit gives −25.1 after the same corrections. The 2012 campaign, European data and new combined fit reuse arrivals. The VLBA result changes the distance and proper motion used in the correction. The two primary rows use one common predicted decay, with no accumulation of significance across reductions. [Vaglio et al., Tables I–II and Galactic model](https://doi.org/10.1103/7j1h-8vf2) · [Ding et al., Table 8](https://doi.org/10.1093/mnras/stac3725) · [EPTA, section 4.8 and Table 4](https://arxiv.org/abs/2306.16224)
+
+Double both quoted optical marginal errors to form a rectangular input range. Magnitude increases with both mass and ratio. The whole scalar interval is **[−5.469, −3.873]** fs/s, rounded outwards. Give each primary observation two timing errors plus 1.6 fs/s for the published mass-loss and tidal bounds. The common timing interval is [−33.90, −19.34]. A gap of **13.87 fs/s** remains. The common tensor prediction lies inside. This envelope is a sensitivity test without an assigned joint confidence level. Even at mass ratio 8.5 the scalar would need a companion of at least **0.420 solar masses** to enter it. If two independent channels shared the measured static force and added their powers linearly, $P/P_t=1-5s/6$ would require a scalar force fraction $s\le 0.493$ under these same bounds. This last number assumes that particular mixture and excludes charge-dependent dipoles. [Inputs, signed residuals and calculation](results/study.json)
+
+### Check the optical inputs
+
+The paper gives 18 Gemini exposures and one Keck point. At three epochs its printed differential velocity disagrees by over 2 km/s with the subtraction of the two velocities in the **same table**. At MJDs 53883.350144, 53905.174549 and 53909.210618 the printed values are −189, +80 and −45 km/s. Subtracting the components gives +80.1, −267.5 and −198.6. Figure 2 also adds 61 km/s to express velocities in the comparison star’s estimated barycentric system. A free constant in each fit absorbs this convention. The table and graph reuse the same spectra. [Journal Table 1 and Fig. 2](https://academic.oup.com/mnras/article/423/4/3316/1747458) · [Transcribed velocities and marker errors](velocities.csv)
+
+Fit an offset and the signed circular cosine at the independently timed orbital phases. The 16 black Gemini points from one plotted cycle give **171.42 ± 5.52 km/s** with reduced $\chi^2=0.97$. All 18 plotted Gemini points give 169.79. The literal selected differential column gives 59.42 and reduced $\chi^2=47.25$. Rebuilding the differences gives 163.32 and 3.87. The authors report 167 ± 5 before and 171 ± 5 after correcting for 3,720 s integrations. Applying the correction to the digitized markers gives ratio 8.32, treating them as already corrected gives 8.12. The article’s reported 8.1 is the primary input. Uncertainty here scales the fitted-amplitude error by the observed scatter. Across the tabulated and plotted fits, both selections and both exposure conventions, the largest ratio after two such errors is 8.989. Even there the most negative scalar prediction at the upper mass is **−5.69 fs/s**. [Extraction and fits](optical.py)
+
+### Public pulse arrivals and their exposure times
+
+The EPTA DR2full release contains 1,019 active arrivals on 11 backends for this pulsar. Seven included timing files reproduce the fitted count after excluding the five Jodrell filenames prefixed with a comment marker. Of those 1,019 active arrivals, 963 give exposure durations of 120.12–4,505.5 s. Fifty-six omit that field. The released parameter file gives apparent $\dot P_b=-37.74\pm8.69$ fs/s. The journal noise analysis gives apparent −30 ± 7 and corrected −36 ± 7. The authors discuss possible smearing during long integrations. [Pinned timing files](https://gitlab.in2p3.fr/epta/epta-dr2/-/tree/2911d0e52e0c8a4e528c4e3aa46b868ced1910e8/EPTA-DR2/DR2full/J1738%2B0333) · [Release guide](https://epta.pages.in2p3.fr/epta-dr2/J1738%2B0333.html) · [NANOGrav nine-year release also used in 2026](https://nanograv.org/science/data/9-year-pulsar-timing-array-data-release)
+
+For an isolated circular timing term proportional to $u^2\cos(2\pi u/P)$ with $u=t-T_{\rm asc}$, a uniform exposure of length $d$ changes it by at most $u^2[(\pi d/P)^2/6+d/(2|u|)+d^2/(12u^2)]$ in absolute units of the same coefficient. Average the centred cosine and bound the linear and quadratic changes in the envelope across the exposure. With a one-day allowance on the station-to-barycentre time conversion, the largest bound on the 963 documented exposures is **3.555% of the local envelope**. A complete joint timing fit also responds to template folding, orbital phase coverage, nuisance parameters and correlated noise. This archive calculation constrains only simple averaging of a specified timing term. [Per-backend counts and exposures](results/epta-exposures.csv) · [Exact upper bound](results/epta-summary.json)
+
+## J0651+2844
+
+Retain the four early eclipse marks as the only clock calibration and freeze the masses $0.26\pm0.04$ and $0.50\pm0.04$ solar masses. The two predictions are −1.365 and −8.189 in $10^{-12}$ s/s. The stellar mass uncertainty is common to all eight later arrivals and scales with each radiation prediction. The timing covariance includes the common early epoch and period. The points were recovered from a dissertation figure and include digitization uncertainty. This is a retrospective chronological forecast. The calibrations of J0651 are separate from the pulsar’s. [Hermes et al., journal timings](https://arxiv.org/abs/1208.5051) · [Eight later observations, Fig. 3.6](https://whitedwarf.org/theses/hermes.pdf#page=113) · [Earlier extraction and tidal model](../../../j0651/README.md)
+
+| Timing group | Scalar squared residual | Tensor squared residual | Joint 95% threshold |
+| --- | ---: | ---: | ---: |
+| Eleven journal times after the four controls | 34.68 | 28.49 | 19.68 |
+| Eight subsequent eclipse measurements | 25.33 | 9.96 | 15.51 |
+
+At day 737.19 the eclipse is 14.19 s early relative to the early linear ephemeris. The scalar predicts 2.46 s early, the tensor 14.77 s early. The plotted point’s own error is 0.79 s. The suite scores the full covariance. Even choosing the most favourable scalar decay over the conservative one-marginal-error stellar mass/radius box and zero-to-synchronous spin feedback gives a squared residual of 23.53 with timing covariance alone. The older journal group contains a facility discrepancy and both laws miss its joint criterion. [All dated residuals, covariance and controls](results/study.json)

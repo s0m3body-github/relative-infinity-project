@@ -1,0 +1,46 @@
+{
+  "title": "Compare propagation against retarded time",
+  "description": "Measure the neutral clock and electric response to a conserved impulse, with a retarded integral as a separate reference.",
+  "parameters": {
+    "sweep": {
+      "type": "choice",
+      "choices": [
+        "pilot",
+        "production"
+      ],
+      "default": "pilot"
+    },
+    "n": {
+      "type": "choice",
+      "choices": [
+        64,
+        128,
+        256,
+        512
+      ],
+      "default": 64
+    },
+    "mode": {
+      "type": "choice",
+      "choices": [
+        "supported",
+        "unsupported",
+        "driven"
+      ],
+      "default": "supported"
+    }
+  },
+  "memory_class": "light",
+  "steps": [
+    {
+      "name": "Compare propagation against retarded time",
+      "module": "rip_queue.field_wave",
+      "args": [
+        "panel",
+        "{sweep}",
+        "{n}",
+        "{mode}"
+      ]
+    }
+  ]
+}

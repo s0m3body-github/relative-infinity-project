@@ -1,0 +1,5 @@
+# Fixed-temperature pulse exposure forecast
+
+Use Fig. 3 of Undseth et al. (2023), six spins at 20 mK with a 16 GHz prepulse and 500 microseconds between shots. For each spin subtract the zero-pulse centre separately in each sweep. Reconstruct the centres with the selected-shot Rabi line fit used in the temperature study. Use only the 2 microsecond amplitude sweep to calibrate a piecewise-linear shift as a function of programmed voltage squared times pulse duration. Predict each nonzero setting of the 200 mV duration sweep inside the training exposure range. Preserve the sign and make a separate peak-voltage-only forecast from the 200 mV amplitude setting, along with a zero-shift control.
+
+Give a fit-to-uncertainty test at 5 percent for the joint residuals, including both shared zero controls and the reuse of neighboring amplitude settings. Report the RMS errors per spin and a separate Gaussian spectral-line reduction. The amplitude sweeps for Q1 and Q2 also occur in Fig. 6. The published spectroscopy measures frequency. A test of a preparation-dependent neighboring-spin phase requires its own quadrature records.

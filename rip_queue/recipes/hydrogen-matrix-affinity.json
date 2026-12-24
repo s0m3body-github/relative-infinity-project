@@ -1,0 +1,39 @@
+{
+  "title": "Test the fitted singlet interaction against hydride spectroscopy",
+  "description": "Use an independent correlated two-electron variational state and the measured photodetachment allowance.",
+  "memory_class": "light",
+  "parameters": {
+    "source": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "34",
+        "36",
+        "radial",
+        "angular",
+        "joint",
+        "calibration"
+      ],
+      "default": "12"
+    },
+    "size": {
+      "type": "choice",
+      "choices": [
+        "8",
+        "12",
+        "16"
+      ],
+      "default": "8"
+    }
+  },
+  "steps": [
+    {
+      "name": "Test the fitted singlet interaction against hydride spectroscopy",
+      "module": "rip_queue.pair_affinity",
+      "args": [
+        "{source}",
+        "{size}"
+      ]
+    }
+  ]
+}

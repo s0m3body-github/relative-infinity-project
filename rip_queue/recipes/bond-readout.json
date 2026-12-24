@@ -1,0 +1,56 @@
+{
+  "title": "Diagnose the microwave transfer with independently specified analyzer variants",
+  "description": "Compare a finite joint process to calibrated quantum and local controls and preserve all counterexamples.",
+  "memory_class": "light",
+  "parameters": {
+    "observer": {
+      "type": "choice",
+      "choices": [
+        "none",
+        "phase",
+        "bias",
+        "both"
+      ],
+      "default": "none"
+    },
+    "count": {
+      "type": "choice",
+      "choices": [
+        "3",
+        "5"
+      ],
+      "default": "3"
+    },
+    "grid": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "16",
+        "64",
+        "256"
+      ],
+      "default": "0"
+    },
+    "weight": {
+      "type": "choice",
+      "choices": [
+        "flat",
+        "precision"
+      ],
+      "default": "flat"
+    }
+  },
+  "steps": [
+    {
+      "name": "Diagnose the microwave transfer with independently specified analyzer variants",
+      "module": "foundations.local_dynamics.entanglement.connectivity.molecular",
+      "args": [
+        "run",
+        "{observer}",
+        "{count}",
+        "{grid}",
+        "{weight}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "title": "S2 · IRS 15NE omission · fit",
+  "description": "Centered derivatives at three precisions. Retain both clock branches, all paired re-estimates and the original cross-host guard.",
+  "memory_class": "light",
+  "parameters": {
+    "method": {
+      "type": "choice",
+      "choices": [
+        "central",
+        "fine",
+        "shifted"
+      ],
+      "default": "central"
+    },
+    "block": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "S2 · IRS 15NE omission · fit",
+      "module": "gravity.orbits.s2_redshift.centre.repair",
+      "args": [
+        "fit",
+        "{method}",
+        "{block}"
+      ]
+    }
+  ]
+}

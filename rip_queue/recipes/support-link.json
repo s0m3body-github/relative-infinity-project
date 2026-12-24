@@ -1,0 +1,61 @@
+{
+  "title": "Time a new neighbour and a return through the last contact",
+  "description": "Time a new neighbour and a return through the last contact",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "once1",
+        "fixed1",
+        "limit",
+        "once2",
+        "every2",
+        "fixed2",
+        "once4",
+        "every4",
+        "fixed4",
+        "once8",
+        "every8",
+        "fixed8",
+        "once64",
+        "every64",
+        "fixed64"
+      ],
+      "default": "once1"
+    },
+    "degree": {
+      "type": "choice",
+      "choices": [
+        "six",
+        "twelve",
+        "two",
+        "four"
+      ],
+      "default": "six"
+    },
+    "mode": {
+      "type": "choice",
+      "choices": [
+        "fresh",
+        "links",
+        "both",
+        "slowlinks",
+        "private"
+      ],
+      "default": "fresh"
+    }
+  },
+  "steps": [
+    {
+      "name": "Time a new neighbour and a return through the last contact",
+      "module": "gravity.compact_binary.strong_fall.support.link_runs",
+      "args": [
+        "run",
+        "{law}",
+        "{degree}",
+        "{mode}"
+      ]
+    }
+  ]
+}

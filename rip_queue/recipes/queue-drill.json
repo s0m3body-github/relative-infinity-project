@@ -1,0 +1,33 @@
+{
+  "title": "Queue takeover with a retained checkpoint",
+  "memory_class": "light",
+  "parameters": {
+    "suite": {
+      "type": "choice",
+      "choices": [
+        "ha",
+        "ha_files",
+        "queue",
+        "studies"
+      ],
+      "default": "ha"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run queue checks",
+      "module": "rip_queue.recovery_check",
+      "args": [
+        "{suite}"
+      ]
+    },
+    {
+      "name": "Verify restored checks",
+      "module": "rip_queue.ha_drill",
+      "args": [
+        "resume",
+        "{suite}"
+      ]
+    }
+  ]
+}

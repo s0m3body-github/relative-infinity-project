@@ -1,0 +1,8 @@
+{
+  "title":"Can odd and even angular momentum send the added 2s yield preferentially backward?",
+  "description":"Reverse the sign of the J=1 ground-to-2s transfer relative to J=0. Reconstruct the coherent and phase-marked detector endpoints for both spin hypotheses.",
+  "memory_class":"light",
+  "datasets":["hydrogen-validation","williams-inputs"],
+  "parameters":{"atom":{"type":"choice","choices":["34","36","radial","angular"],"default":"34"},"energy":{"type":"choice","choices":["16.5","50","54","54.4","100"],"default":"54.4"}},
+  "steps":[{"name":"Re-sum the signed even and odd partial waves","module":"rip_queue.backward_direction","args":["{atom}","{energy}"]}]
+}

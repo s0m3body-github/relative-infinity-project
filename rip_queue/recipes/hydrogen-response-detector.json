@@ -1,0 +1,25 @@
+{
+  "title": "Williams detector for equal-size atomic target controls",
+  "description": "Retain all 113 partial waves and score the protected sum, orbital split, forward control and complete angular panel.",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "radial",
+        "angular"
+      ],
+      "default": "radial"
+    }
+  },
+  "memory_class": "light",
+  "steps": [
+    {
+      "name": "Score signed observations on the complete incident wave",
+      "module": "rip_queue.target_response",
+      "args": [
+        "detector",
+        "{model}"
+      ]
+    }
+  ]
+}

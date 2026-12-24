@@ -1,0 +1,57 @@
+{
+  "title": "Predict stellar structure and inertia from one specified composition and material rule",
+  "description": "Predict stellar structure and inertia from one specified composition and material rule",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "once1",
+        "fixed64",
+        "once64",
+        "ring2",
+        "ring4",
+        "ring8",
+        "ring16",
+        "ring32",
+        "every64",
+        "limit",
+        "tov"
+      ],
+      "default": "once1"
+    },
+    "material": {
+      "type": "choice",
+      "choices": [
+        "free",
+        "rep025",
+        "rep1",
+        "rep2",
+        "rep4",
+        "rep8",
+        "rep16",
+        "helium"
+      ],
+      "default": "free"
+    },
+    "axis": {
+      "type": "choice",
+      "choices": [
+        "radius",
+        "enthalpy"
+      ],
+      "default": "radius"
+    }
+  },
+  "steps": [
+    {
+      "name": "Predict stellar structure and inertia from one specified composition and material rule",
+      "module": "gravity.compact_binary.strong_fall.support.elastic.campaign",
+      "args": [
+        "{law}",
+        "{material}",
+        "{axis}"
+      ]
+    }
+  ]
+}

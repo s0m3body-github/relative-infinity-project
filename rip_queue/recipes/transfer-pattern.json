@@ -1,0 +1,68 @@
+{
+  "title": "Sgr A* · propagate the source phase",
+  "description": "Use the S2 mass to set the clock and ray delays for both legs of each path. Fit April 6 power and one sign and carry the pattern to all April 7 tables.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "harmonic",
+        "exp",
+        "gr",
+        "alternating"
+      ],
+      "default": "harmonic"
+    },
+    "case": {
+      "type": "choice",
+      "choices": [
+        "primary",
+        "correlated",
+        "frame-0"
+      ],
+      "default": "primary"
+    },
+    "n": {
+      "type": "choice",
+      "choices": [
+        112,
+        224
+      ],
+      "default": 112
+    },
+    "scale": {
+      "type": "choice",
+      "choices": [
+        "nominal",
+        "near",
+        "far",
+        "fast",
+        "slow"
+      ],
+      "default": "nominal"
+    },
+    "screen": {
+      "type": "choice",
+      "choices": [
+        85,
+        100,
+        115
+      ],
+      "default": 85
+    }
+  },
+  "steps": [
+    {
+      "name": "Sgr A* · propagate the source phase",
+      "module": "synthesis.relativity.transfer.pattern",
+      "args": [
+        "forecast",
+        "{law}",
+        "{case}",
+        "{n}",
+        "{scale}",
+        "{screen}"
+      ]
+    }
+  ]
+}

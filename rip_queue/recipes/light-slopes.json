@@ -1,0 +1,71 @@
+{
+  "title": "Transfer the two fixed illumination profiles to the six-cycle controls",
+  "description": "Transfer the two fixed illumination profiles to the six-cycle controls",
+  "memory_class": "light",
+  "parameters": {
+    "drive": {
+      "type": "choice",
+      "choices": [
+        "forward",
+        "sliding"
+      ],
+      "default": "forward"
+    },
+    "level": {
+      "type": "choice",
+      "choices": [
+        "slow-3",
+        "slow+3"
+      ],
+      "default": "slow-3"
+    },
+    "mode": {
+      "type": "choice",
+      "choices": [
+        "local",
+        "wave"
+      ],
+      "default": "local"
+    },
+    "twist": {
+      "type": "choice",
+      "choices": [
+        "-0.5",
+        "0.5"
+      ],
+      "default": "-0.5"
+    },
+    "block": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Transfer the two fixed illumination profiles to the six-cycle controls",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.transverse.cloud.resolve.paired",
+      "args": [
+        "run",
+        "{drive}",
+        "{level}",
+        "{mode}",
+        "{twist}",
+        "{block}"
+      ]
+    }
+  ]
+}

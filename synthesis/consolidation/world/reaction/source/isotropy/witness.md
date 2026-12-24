@@ -1,0 +1,11 @@
+# Verify a longer local rule before applying any pulse
+
+24 December 2026 · [Search protocol](extended.md) · [Earlier conditions](protocol.md)
+
+Use the first cubic run with the full directional condition, squared-distance weight to the second power and starting index zero, as the primary candidate. Its key is `3-full-2-0`. Keep the analogous weaker condition as a control. Check every other cubic setting that cleared the numerical screen. This selection uses only local geometry. No energy or torque from these candidates has yet been evaluated. The numerical quartic trials remain exploratory.
+
+Take the scaled coordinates printed by the search to twelve decimal places. Divide the first by ten for b and multiply any variable Y coordinate by 1/50. For each cubic coefficient multiply the printed coordinate by 1/640 because the basis uses pᵢ/4 and the search scale is 1/10. Use the complete quadratic expression from the protocol. Retain the angular equation to determine d exactly near the second printed coordinate divided by 100. No rounded filter is assumed to satisfy the angular equation.
+
+Expand the wave polynomial in the three p variables. The coefficient at offset r of (2 − 2 cos κ)ᵐ is (−1)ʳ binom(2m,m+r). Consequently each bond and the fourth angular residual are at most quadratic in d. Find a strict sign change with monotone derivative, enclose the unique root, and check interval bounds for every bond, unit normalization and the signed fourth and sixth spatial moments. Report the two sixth directional errors separately. Positivity requires all individual off-centre coefficients to be positive here.
+
+On the unit cube in p/4 convert the power coefficients to tensor Bernstein coefficients. A polynomial is between the smallest and largest such coefficients because its basis is nonnegative and sums to one. Subdivide by exact midpoint interpolation if needed. For the gradient factors it suffices to check one axis on the entire cube and both endpoints of the d interval, since the factors are affine in d. The wave polynomial is convex in d on this cube. Bound its maximum at both endpoints as well. Require Sᵢ > 0 and σ² h² λ < 4 on the whole band. Use σ² = 40 b/3 and retain the earlier geometry step as a separate control. This proof concerns empty waves. Check coupled stability separately before a free release.

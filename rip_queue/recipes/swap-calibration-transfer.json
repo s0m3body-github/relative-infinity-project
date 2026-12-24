@@ -1,0 +1,33 @@
+{
+  "title": "Select detuning and progress law on separate settings",
+  "description": "Freeze the choice with first-half shots at alternate settings and test on later shots at the remaining settings.",
+  "memory_class": "compact",
+  "parameters": {
+    "split": {
+      "type": "choice",
+      "choices": [
+        "interleaved",
+        "later"
+      ],
+      "default": "interleaved"
+    },
+    "fold": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Score uniform and capacity-limited predictions",
+      "module": "rip_queue.swap_calibration_transfer",
+      "args": [
+        "{split}",
+        "{fold}"
+      ]
+    }
+  ]
+}

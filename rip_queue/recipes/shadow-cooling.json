@@ -1,0 +1,46 @@
+{
+  "title": "Test finite-time shell ordering with cooling and two-site exchange",
+  "description": "Dispersed and segregated balanced rings with a matched cold control and a common optical transfer.",
+  "memory_class": "light",
+  "parameters": {
+    "sites": {
+      "type": "choice",
+      "choices": [
+        "16",
+        "64",
+        "256"
+      ],
+      "default": "16"
+    },
+    "penalty": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1/8",
+        "1/16"
+      ],
+      "default": "0"
+    },
+    "protocol": {
+      "type": "choice",
+      "choices": [
+        "local",
+        "reach-two",
+        "cool",
+        "cool-reach-two"
+      ],
+      "default": "local"
+    }
+  },
+  "steps": [
+    {
+      "name": "Test finite-time shell ordering with cooling and two-site exchange",
+      "module": "rip_queue.shadow_relaxation",
+      "args": [
+        "{sites}",
+        "{penalty}",
+        "{protocol}"
+      ]
+    }
+  ]
+}

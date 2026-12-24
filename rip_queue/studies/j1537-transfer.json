@@ -1,0 +1,40 @@
+{
+  "title": "J1537 orbital clocks and decay at the measured parallax",
+  "stages": [
+    {
+      "name": "models",
+      "recipe": "j1537-transfer",
+      "grid": {
+        "law": [
+          "stress",
+          "bare",
+          "unloaded"
+        ],
+        "shape": [
+          "uniform",
+          "smooth",
+          "peaked",
+          "sine"
+        ],
+        "radius": [
+          100,
+          105,
+          110,
+          115,
+          120,
+          125,
+          130,
+          135,
+          140
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "j1537-transfer-score",
+      "after": [
+        "models"
+      ]
+    }
+  ]
+}

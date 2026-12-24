@@ -1,0 +1,25 @@
+{
+  "title": "Score pulse convergence and support recoil",
+  "description": "Measure the neutral clock and electric response to a conserved impulse, with a retarded integral as a separate reference.",
+  "parameters": {
+    "sweep": {
+      "type": "choice",
+      "choices": [
+        "pilot",
+        "production"
+      ],
+      "default": "pilot"
+    }
+  },
+  "memory_class": "light",
+  "steps": [
+    {
+      "name": "Score pulse convergence and support recoil",
+      "module": "rip_queue.field_wave",
+      "args": [
+        "score",
+        "{sweep}"
+      ]
+    }
+  ]
+}

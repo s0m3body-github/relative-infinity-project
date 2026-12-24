@@ -1,0 +1,31 @@
+{
+  "title": "Pool the interaction strength bounds",
+  "description": "Keep mathematical lower bounds separate from sampled minima on each target and on all four larger atoms.",
+  "memory_class": "light",
+  "parameters": {
+    "source": {
+      "type": "choice",
+      "choices": [
+        "summary"
+      ],
+      "default": "summary"
+    },
+    "cap": {
+      "type": "choice",
+      "choices": [
+        "all"
+      ],
+      "default": "all"
+    }
+  },
+  "steps": [
+    {
+      "name": "Pool the interaction strength bounds",
+      "module": "rip_queue.matrix_strength",
+      "args": [
+        "{source}",
+        "{cap}"
+      ]
+    }
+  ]
+}

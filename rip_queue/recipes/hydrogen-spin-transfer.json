@@ -1,0 +1,13 @@
+{
+  "title": "Transfer one frozen pair of spin phases to all Williams angles",
+  "description": "Carry the 34-orbital 2s example to every electron count, orbital ratio and measured photon correlation. Test the original 2p response and a shared spin-dependent response.",
+  "memory_class": "light",
+  "datasets": ["williams-inputs"],
+  "parameters": {
+    "model": {"type": "choice", "choices": ["34", "36", "radial", "angular"], "default": "34"}
+  },
+  "steps": [
+    {"name": "Score two frozen orbital responses and preserve every lost reading",
+     "module": "rip_queue.spin_transfer", "args": ["{model}"]}
+  ]
+}

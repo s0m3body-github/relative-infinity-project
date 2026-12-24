@@ -1,0 +1,35 @@
+{
+  "title": "Hajduch · Test simultaneous visibility against drift and counting noise",
+  "stages": [
+    {
+      "name": "records",
+      "recipe": "bond-envelope",
+      "grid": {
+        "group": [
+          "plus",
+          "minus",
+          "mixed"
+        ],
+        "grid": [
+          "0",
+          "16",
+          "64",
+          "256",
+          "1024"
+        ],
+        "rho": [
+          "0",
+          "0.5",
+          "0.9"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "bond-envelope-score",
+      "after": [
+        "records"
+      ]
+    }
+  ]
+}

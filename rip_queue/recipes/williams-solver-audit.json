@@ -1,0 +1,10 @@
+{
+  "title": "Williams · two numerical solvers",
+  "description": "Compare the incident spin columns at 54.4 eV on identical equations, recording the actual solver used for each spin.",
+  "datasets": ["williams-inputs"],
+  "parameters": {
+    "basis": {"type":"choice","choices":["primary","control"],"default":"primary","label":"Target (primary 34, control 36)"},
+    "j": {"type":"integer","min":5,"max":16,"default":5,"label":"Total angular momentum J"}
+  },
+  "steps": [{"name":"Compare direct, production and archived columns","module":"rip_queue.campaign","args":["exchange","{basis}","{j}"]}]
+}

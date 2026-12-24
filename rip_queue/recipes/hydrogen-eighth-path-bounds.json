@@ -1,0 +1,37 @@
+{
+  "title": "Can any probabilities of the three frozen paths match Michigan?",
+  "description": "Reconstruct both pure active paths and the bare path on the same incident waves. Verify the frozen 7:1 detector and integrate each correlated orbital sum at two resolutions.",
+  "memory_class": "light",
+  "parameters": {
+    "atom": {
+      "type": "choice",
+      "choices": [
+        "34",
+        "36"
+      ],
+      "default": "34"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "30",
+        "40"
+      ],
+      "default": "30"
+    }
+  },
+  "steps": [
+    {
+      "name": "Bound angular and integrated excitation over the full probability simplex",
+      "module": "rip_queue.eighth_path_bounds",
+      "args": [
+        "{atom}",
+        "{energy}"
+      ]
+    }
+  ],
+  "datasets": [
+    "hydrogen-validation",
+    "williams-inputs"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title":"Calculate the full family of phase-dependent counts at the transferred energy",
+  "description":"Write the linear count coefficients for every setting and verify against three independently computed density matrices.",
+  "memory_class":"light",
+  "datasets":["hydrogen-validation","williams-inputs"],
+  "parameters":{"target":{"type":"choice","choices":["34","36"],"default":"34"},"energy":{"type":"choice","choices":["50","54","100"],"default":"50"}},
+  "steps":[{"name":"Bound every calibrated count on four complex phase disks","module":"rip_queue.phase_energy_bounds","args":["{target}","{energy}"]}]
+}

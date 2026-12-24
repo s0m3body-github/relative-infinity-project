@@ -1,0 +1,75 @@
+{
+  "title": "Clock transfer · 512³ cells",
+  "description": "Propagate a single pulse and invert the two training baselines. Predict the two reserved clocks with common latency and speed.",
+  "memory_class": "medium",
+  "parameters": {
+    "n": {
+      "type": "choice",
+      "choices": [
+        512
+      ],
+      "default": 512
+    },
+    "material": {
+      "type": "choice",
+      "choices": [
+        "rigid",
+        "free",
+        "drive",
+        "field",
+        "opposed",
+        "aligned"
+      ],
+      "default": "rigid"
+    },
+    "radius": {
+      "type": "choice",
+      "choices": [
+        "0.5625",
+        "0.8125"
+      ],
+      "default": "0.5625"
+    },
+    "power": {
+      "type": "choice",
+      "choices": [
+        4,
+        5
+      ],
+      "default": 4
+    },
+    "frequency": {
+      "type": "choice",
+      "choices": [
+        5,
+        9
+      ],
+      "default": 5
+    },
+    "speed": {
+      "type": "choice",
+      "choices": [
+        "0.8",
+        "0.9",
+        "0.95",
+        "1"
+      ],
+      "default": "0.8"
+    }
+  },
+  "steps": [
+    {
+      "name": "Clock transfer · 512³ cells",
+      "module": "foundations.five_dimensional_model.clock_and_fall.charged_pair.pulse.distance",
+      "args": [
+        "solve",
+        "{n}",
+        "{material}",
+        "{radius}",
+        "{power}",
+        "{frequency}",
+        "{speed}"
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@ from functools import cache
 from pathlib import Path
 from statistics import median
 
-from simulator.comparison import Reading, paired_report
+from simulator.evidence import Reading, paired_report
 from ... import readout, records
 from .. import experiment, mixture, original, redistribution
 from . import compact, transfer

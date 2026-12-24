@@ -1,0 +1,10 @@
+{
+  "title":"Read the Florence gravitational phase at the actual laboratory time",
+  "description":"Compare delayed reads and the frozen material mode with direct quadrature cut at the physical read, retaining the zero-duration control, measured mirror duration and synthetic stress case.",
+  "memory_class":"light",
+  "parameters":{
+    "half_gap_us":{"type":"choice","choices":["0","12","1000"],"default":"12"},
+    "resolution":{"type":"choice","choices":["coarse","fine"],"default":"fine"}
+  },
+  "steps":[{"name":"Compare the old and corrected clocks at each read","module":"rip_queue.bragg_pulse","args":["gate","{half_gap_us}","{resolution}"]}]
+}

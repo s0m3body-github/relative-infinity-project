@@ -1,0 +1,59 @@
+{
+  "title": "Interlaced phase offsets",
+  "description": "One matched interruption, store inversion, phase quadratures and the same environment for both dynamical laws.",
+  "memory_class": "light",
+  "parameters": {
+    "drive": {
+      "type": "choice",
+      "choices": [
+        "2.5",
+        "10"
+      ],
+      "default": "2.5"
+    },
+    "level": {
+      "type": "choice",
+      "choices": [
+        "middle"
+      ],
+      "default": "middle"
+    },
+    "pause": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "0.1",
+        "0.25",
+        "0.5",
+        "0.75",
+        "1",
+        "1.5",
+        "2"
+      ],
+      "default": "0"
+    },
+    "arm": {
+      "type": "choice",
+      "choices": [
+        "noise1",
+        "noise3",
+        "noise5",
+        "noise7"
+      ],
+      "default": "noise1"
+    }
+  },
+  "steps": [
+    {
+      "name": "Interlaced phase offsets",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.environment",
+      "args": [
+        "trial",
+        "{drive}",
+        "{level}",
+        "{pause}",
+        "{arm}"
+      ]
+    }
+  ]
+}

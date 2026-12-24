@@ -1,0 +1,60 @@
+{
+  "title": "Calculate the same stellar inertia for frame dragging and radiated spin energy",
+  "description": "Calculate the same stellar inertia for frame dragging and radiated spin energy",
+  "memory_class": "light",
+  "parameters": {
+    "name": {
+      "type": "choice",
+      "choices": [
+        "early",
+        "late",
+        "plain",
+        "stiff",
+        "softer",
+        "stiffer",
+        "lower",
+        "upper",
+        "delayed"
+      ],
+      "default": "early"
+    },
+    "axis": {
+      "type": "choice",
+      "choices": [
+        "count",
+        "areal"
+      ],
+      "default": "count"
+    },
+    "law": {
+      "type": "choice",
+      "choices": [
+        "stress",
+        "bare",
+        "unloaded"
+      ],
+      "default": "stress"
+    },
+    "layers": {
+      "type": "choice",
+      "choices": [
+        "1024",
+        "4096",
+        "16384"
+      ],
+      "default": "1024"
+    }
+  },
+  "steps": [
+    {
+      "name": "Calculate the same stellar inertia for frame dragging and radiated spin energy",
+      "module": "synthesis.consolidation.dynamics.spin",
+      "args": [
+        "{name}",
+        "{axis}",
+        "{law}",
+        "{layers}"
+      ]
+    }
+  ]
+}

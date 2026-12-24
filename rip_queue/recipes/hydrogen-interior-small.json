@@ -1,0 +1,46 @@
+{
+  "title": "Test radial and directional two-electron modes inside hydrogen",
+  "description": "Compute both spin responses, retaining all open channels. Validate the single-mode reduction at positive and negative strengths.",
+  "memory_class": "medium",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "12"
+      ],
+      "default": "12"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "16.5",
+        "30",
+        "50",
+        "54",
+        "54.4",
+        "100",
+        "40"
+      ],
+      "default": "54.4"
+    },
+    "mode": {
+      "type": "choice",
+      "choices": [
+        "2s",
+        "2p"
+      ],
+      "default": "2s"
+    }
+  },
+  "steps": [
+    {
+      "name": "Solve the interacting orbital pair in both spin sectors",
+      "module": "rip_queue.pair_transfer",
+      "args": [
+        "{model}",
+        "{energy}",
+        "{mode}"
+      ]
+    }
+  ]
+}

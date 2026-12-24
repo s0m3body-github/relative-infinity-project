@@ -1,0 +1,67 @@
+{
+  "title": "Separate spin and position records in the measured caesium walk",
+  "description": "Calibrate on the forward histogram or early widths, then test both inverse pulse conventions and both tag timings without a reversal fit.",
+  "memory_class": "light",
+  "parameters": {
+    "site": {
+      "type": "choice",
+      "choices": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        40,
+        60,
+        80,
+        120,
+        160,
+        240
+      ],
+      "default": 0
+    },
+    "mrad": {
+      "type": "choice",
+      "choices": [
+        0,
+        15,
+        30,
+        45,
+        60,
+        75,
+        90,
+        105,
+        120,
+        135,
+        150,
+        165,
+        180,
+        -15,
+        -30,
+        -45,
+        -60,
+        -75,
+        -90,
+        -105,
+        -120,
+        -135,
+        -150,
+        -165,
+        -180
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Separate spin and position records in the measured caesium walk",
+      "module": "gravity.material_universality.exchange_clock.capacity.tagloss",
+      "args": [
+        "{site}",
+        "{mrad}"
+      ]
+    }
+  ]
+}

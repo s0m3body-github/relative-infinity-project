@@ -1,0 +1,35 @@
+{
+  "title": "Paired clocks and sky on one external calibration draw",
+  "description": "Score two frozen mass histories and ordinary constant-mass electrons on the same correlated inputs, with a new linear and nonlinear control per draw.",
+  "memory_class": "light",
+  "datasets": [
+    "cosmic-transfer"
+  ],
+  "parameters": {
+    "scale": {
+      "type": "choice",
+      "choices": [
+        "high",
+        "red"
+      ],
+      "default": "high"
+    },
+    "index": {
+      "type": "integer",
+      "min": 0,
+      "max": 127,
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Paired clocks and sky on one external calibration draw",
+      "module": "rip_queue.cosmic_draws",
+      "args": [
+        "draw",
+        "{scale}",
+        "{index}"
+      ]
+    }
+  ]
+}

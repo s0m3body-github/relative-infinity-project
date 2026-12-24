@@ -1,0 +1,60 @@
+{
+  "title": "GR/SR parity · shared stellar states for eclipses and spectra",
+  "stages": [
+    {
+      "name": "gemini",
+      "recipe": "grsr-binary",
+      "grid": {
+        "material": [
+          "common",
+          "uniform",
+          "577",
+          "581",
+          "582"
+        ],
+        "cal": [
+          "roche",
+          "free_modulation"
+        ],
+        "block": [
+          0
+        ]
+      }
+    },
+    {
+      "name": "stellar",
+      "recipe": "grsr-binary",
+      "grid": {
+        "material": [
+          "common",
+          "uniform",
+          "577",
+          "581",
+          "582"
+        ],
+        "cal": [
+          "brown",
+          "original"
+        ],
+        "block": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "grsr-binary-score",
+      "after": [
+        "stellar",
+        "gemini"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Carry both published J0614 radius estimates at one timing mass",
+  "description": "Carry both published J0614 radius estimates at one timing mass",
+  "memory_class": "light",
+  "parameters": {
+    "name": {
+      "type": "choice",
+      "choices": [
+        "early",
+        "late",
+        "plain",
+        "stiff",
+        "softer",
+        "stiffer",
+        "lower",
+        "upper",
+        "delayed"
+      ],
+      "default": "early"
+    },
+    "axis": {
+      "type": "choice",
+      "choices": [
+        "count",
+        "areal"
+      ],
+      "default": "count"
+    }
+  },
+  "steps": [
+    {
+      "name": "Carry both published J0614 radius estimates at one timing mass",
+      "module": "synthesis.consolidation.dynamics.transfer",
+      "args": [
+        "{name}",
+        "{axis}"
+      ]
+    }
+  ]
+}

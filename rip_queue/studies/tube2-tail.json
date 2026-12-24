@@ -1,0 +1,36 @@
+{
+  "title": "Hajduch · Thermal state cutoff and chemical potential",
+  "stages": [
+    {
+      "name": "transfer",
+      "recipe": "tube2-tail",
+      "grid": {
+        "case": [
+          "15-main",
+          "forward-main",
+          "sliding-main",
+          "trace-main",
+          "weak-main",
+          "strong-main",
+          "15-fine",
+          "15-wide",
+          "15-weaktrap",
+          "15-projected",
+          "forward-projected",
+          "sliding-projected"
+        ],
+        "twist": [
+          "-0.5",
+          "0.5"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "tube2-tail-score",
+      "after": [
+        "transfer"
+      ]
+    }
+  ]
+}

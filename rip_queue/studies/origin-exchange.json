@@ -1,0 +1,47 @@
+{
+  "title": "Hajduch · How does an operation alter the returning phase?",
+  "stages": [
+    {
+      "name": "exchange",
+      "recipe": "origin-exchange",
+      "grid": {
+        "mode": [
+          "mixed",
+          "relax",
+          "rotate"
+        ],
+        "resolution": [
+          "fine",
+          "middle",
+          "coarse"
+        ],
+        "timing": [
+          "single",
+          "double"
+        ],
+        "sensor": [
+          "component",
+          "length",
+          "raw"
+        ],
+        "split": [
+          "short",
+          "opposite",
+          "interleaved"
+        ],
+        "errors": [
+          "common",
+          "partial",
+          "independent"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "origin-exchange-score",
+      "after": [
+        "exchange"
+      ]
+    }
+  ]
+}

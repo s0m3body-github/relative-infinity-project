@@ -1,0 +1,67 @@
+{
+  "title": "Compare force, weight, conserved energy and signed acceleration under a shared load",
+  "description": "Compare force, weight, conserved energy and signed acceleration under a shared load",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "third",
+        "1"
+      ],
+      "default": "0"
+    },
+    "angle": {
+      "type": "choice",
+      "choices": [
+        "0.35",
+        "0.60",
+        "0.85"
+      ],
+      "default": "0.35"
+    },
+    "response": {
+      "type": "choice",
+      "choices": [
+        "mix",
+        "both"
+      ],
+      "default": "mix"
+    },
+    "load": {
+      "type": "choice",
+      "choices": [
+        "up",
+        "down",
+        "plus",
+        "minus",
+        "shallow",
+        "opposite"
+      ],
+      "default": "up"
+    },
+    "resolution": {
+      "type": "choice",
+      "choices": [
+        "24",
+        "48",
+        "96"
+      ],
+      "default": "24"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare force, weight, conserved energy and signed acceleration under a shared load",
+      "module": "synthesis.consolidation.returns.pattern.fall",
+      "args": [
+        "{law}",
+        "{angle}",
+        "{response}",
+        "{load}",
+        "{resolution}"
+      ]
+    }
+  ]
+}

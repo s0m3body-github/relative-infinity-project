@@ -1,0 +1,207 @@
+{
+  "hypotheses": [
+    {
+      "mass": 0.172,
+      "inclination_deg": 40.20136718385693,
+      "tilt_sd_deg_q_and_f": 0.33043225352474037,
+      "h3_ns": 41.522585678188726,
+      "h4_ns": 15.195670313054382,
+      "shape": 0.36596156199965335,
+      "absorbed_x_ns": 1240.147768239679,
+      "absorbed_eta": 3.2192396815433364e-06,
+      "kinematic_xdot_envelope": 1.0941935079644143e-16,
+      "tail_after_12_ns": 0.000868240754469089,
+      "two_error_inclination_goal_deg": 0.7942578858415243,
+      "reconstructed_velocity_inclination_deg": 40.16347489025094
+    },
+    {
+      "mass": 0.1551,
+      "inclination_deg": 41.921868347344926,
+      "tilt_sd_deg_q_and_f": 0.35108907463812167,
+      "h3_ns": 42.947349936161835,
+      "h4_ns": 16.45235430210681,
+      "shape": 0.3830819439747052,
+      "absorbed_x_ns": 1170.6120679549817,
+      "absorbed_eta": 3.180893167727395e-06,
+      "kinematic_xdot_envelope": 1.0298150889528253e-16,
+      "tail_after_12_ns": 0.001457949074664439,
+      "two_error_inclination_goal_deg": 0.7853454813396673,
+      "reconstructed_velocity_inclination_deg": 41.88160868373846
+    }
+  ],
+  "optical_ratio_reduction": {
+    "n": 25,
+    "semi_amplitude_km_s": 350.6489571030367,
+    "sd_km_s": 4.956498506134566,
+    "zero_km_s": 22.671364755322145,
+    "chi_square": 22.73797672349337,
+    "dof": 23,
+    "ratio": 11.68509101261826,
+    "ratio_sd": 0.16517127735551812
+  },
+  "heavy_inclination_sd_from_mass_deg": 0.28151762363298793,
+  "heavy_two_error_goal_with_mass_sd_deg": 0.7426933531448112,
+  "tilt_change_if_axis_offset_physical_deg": [
+    0.0025347606799246167,
+    0.0026932265757433657
+  ],
+  "fractional_mass_change_at_fixed_tilt_and_ratio": 0.00015705030954382693,
+  "cases": [
+    {
+      "case": "j0348-shapiro-inclination",
+      "criterion": "Propagate the independent optical mass and velocity ratio, then score the third Shapiro harmonic against the published two-error interval.",
+      "source": "https://arxiv.org/abs/1304.6875",
+      "status": "PASS",
+      "metrics": {
+        "forecast_low": 38.951309933266614,
+        "forecast_high": 44.31123078076561,
+        "observed_low": -37.0,
+        "observed_high": 175.0,
+        "minimum_gap": 0.0,
+        "nominal": 41.522585678188726
+      },
+      "standard": {
+        "theory": "GR circular weak-field pulse delay on the same mass and orbit",
+        "family": "General relativity",
+        "status": "PASS",
+        "metrics": {
+          "forecast_low": 38.951309933266614,
+          "forecast_high": 44.31123078076561,
+          "observed_low": -37.0,
+          "observed_high": 175.0,
+          "minimum_gap": 0.0,
+          "nominal": 41.522585678188726
+        }
+      },
+      "comparison": {
+        "unit": "ns orthometric amplitude",
+        "observed_rms": 69.0,
+        "hajduch_error_pct": 39.82233959682794,
+        "standard_error_pct": 39.82233959682794,
+        "model_distance_pct": 0.0,
+        "hajduch_rmse": 27.477414321811274,
+        "standard_rmse": 27.477414321811274,
+        "rmse_hajduch_minus_standard": 0.0,
+        "max_abs_model_difference": 0.0,
+        "points": [
+          {
+            "setting": "J0348 third Shapiro harmonic",
+            "observed": 69.0,
+            "observed_se": 53.0,
+            "hajduch": 41.522585678188726,
+            "standard": 41.522585678188726,
+            "hajduch_minus_observed": -27.477414321811274,
+            "standard_minus_observed": -27.477414321811274,
+            "hajduch_minus_standard": 0.0
+          }
+        ]
+      },
+      "primary_mass": {
+        "mass": 0.172,
+        "inclination_deg": 40.20136718385693,
+        "tilt_sd_deg_q_and_f": 0.33043225352474037,
+        "h3_ns": 41.522585678188726,
+        "h4_ns": 15.195670313054382,
+        "shape": 0.36596156199965335,
+        "absorbed_x_ns": 1240.147768239679,
+        "absorbed_eta": 3.2192396815433364e-06,
+        "kinematic_xdot_envelope": 1.0941935079644143e-16,
+        "tail_after_12_ns": 0.000868240754469089
+      },
+      "mass_alternative": {
+        "mass": 0.1551,
+        "inclination_deg": 41.921868347344926,
+        "tilt_sd_deg_q_and_f": 0.35108907463812167,
+        "h3_ns": 42.947349936161835,
+        "h4_ns": 16.45235430210681,
+        "shape": 0.3830819439747052,
+        "absorbed_x_ns": 1170.6120679549817,
+        "absorbed_eta": 3.180893167727395e-06,
+        "kinematic_xdot_envelope": 1.0298150889528253e-16,
+        "tail_after_12_ns": 0.001457949074664439
+      },
+      "signed_residual_ns": -27.477414321811274,
+      "primary_mass_sd": 0.003,
+      "velocity_ratio": [
+        11.7,
+        0.13
+      ],
+      "shared_input": "Both paths use the leading weak-field light delay and the Keplerian mass function.",
+      "sources": [
+        "https://arxiv.org/abs/1304.6875",
+        "https://doi.org/10.3847/2041-8213/adc25e",
+        "https://arxiv.org/abs/1007.0933"
+      ]
+    },
+    {
+      "case": "j0348-parkes-projected-axis",
+      "criterion": "Transfer the 2013 orbit to the 22-arrival Parkes ELL1 reduction using its timing convention and compare at two quoted errors.",
+      "source": "https://doi.org/10.3847/1538-4357/aca535",
+      "status": "GAP",
+      "metrics": {
+        "forecast_low": 1.190353959250198,
+        "forecast_high": 1.289848511881504,
+        "observed_low": 6.615105987853486,
+        "observed_high": 10.624894012175968,
+        "minimum_gap": 5.325257475971982
+      },
+      "standard": {
+        "theory": "GR with the same circular orbit, first light-delay harmonic and secular drift allowance",
+        "family": "General relativity",
+        "status": "GAP",
+        "metrics": {
+          "forecast_low": 1.190353959250198,
+          "forecast_high": 1.289848511881504,
+          "observed_low": 6.615105987853486,
+          "observed_high": 10.624894012175968,
+          "minimum_gap": 5.325257475971982
+        }
+      },
+      "comparison": {
+        "unit": "microseconds change in projected light time",
+        "observed_rms": 8.620000000014727,
+        "hajduch_error_pct": 85.61367476144162,
+        "standard_error_pct": 85.61367476144162,
+        "model_distance_pct": 0.0,
+        "hajduch_rmse": 7.3798987644488765,
+        "standard_rmse": 7.3798987644488765,
+        "rmse_hajduch_minus_standard": 0.0,
+        "max_abs_model_difference": 0.0,
+        "points": [
+          {
+            "setting": "Parkes minus 2013 fitted projected axis",
+            "observed": 8.620000000014727,
+            "observed_se": 1.0024470060806208,
+            "hajduch": 1.240101235565851,
+            "standard": 1.240101235565851,
+            "hajduch_minus_observed": -7.3798987644488765,
+            "standard_minus_observed": -7.3798987644488765,
+            "hajduch_minus_standard": 0.0
+          }
+        ]
+      },
+      "measured_difference_us": 8.620000000014727,
+      "measured_sd_us": 1.0024470060806208,
+      "conversion_us": 1.240101235565851,
+      "signed_residual_us": -7.3798987644488765,
+      "conversion_eta": 3.219014984113696e-06,
+      "assumed_2013_range_ns": 847.18,
+      "assumed_2013_sine": 0.64546,
+      "matched_convention_prediction_us": 0.0,
+      "drift_bound_us": 0.04974727631565295,
+      "empirical_drift_control": {
+        "absolute_drift_us": 3.6159177600000003,
+        "minimum_gap_us": 1.759086992287635
+      },
+      "chime_2013_difference_us": 1.6800000000039006,
+      "parkes_chime_difference_us": 6.940000000010826,
+      "parkes_chime_difference_sd_us": 1.0530432089900206,
+      "sources": [
+        "https://arxiv.org/abs/1304.6875",
+        "https://doi.org/10.3847/1538-4357/aca535",
+        "https://doi.org/10.3847/2041-8213/adc25e"
+      ],
+      "interpretation": "Test of transferring fitted timing parameters between reductions. The full campaign timing covariance and template systematics are outside this model."
+    }
+  ]
+}

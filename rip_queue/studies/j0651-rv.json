@@ -1,0 +1,72 @@
+{
+  "title": "J0651 · localize velocity shifts and repeat the MMT error calibration",
+  "stages": [
+    {
+      "name": "controls",
+      "recipe": "j0651-rv-controls",
+      "grid": {}
+    },
+    {
+      "name": "fits",
+      "recipe": "j0651-rv-fits",
+      "grid": {
+        "model": [
+          "common",
+          "zeros",
+          "phases",
+          "both"
+        ],
+        "clock": [
+          "early",
+          "photo",
+          "catalogue"
+        ],
+        "weight": [
+          "quoted",
+          "extra15",
+          "estimated",
+          "equal"
+        ]
+      }
+    },
+    {
+      "name": "resample",
+      "recipe": "j0651-rv-resample",
+      "grid": {
+        "weight": [
+          "quoted",
+          "extra15",
+          "estimated"
+        ],
+        "noise": [
+          "gaussian",
+          "exposure",
+          "orbit",
+          "shifted"
+        ],
+        "chunk": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    {
+      "name": "score",
+      "recipe": "j0651-rv-score",
+      "grid": {},
+      "after": [
+        "controls",
+        "fits",
+        "resample"
+      ]
+    }
+  ]
+}

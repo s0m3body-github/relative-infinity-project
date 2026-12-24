@@ -1,0 +1,53 @@
+{
+  "title": "Molecular parity with a fixed cross-preparation contrast",
+  "description": "Use archived apparatus records with matched controls and retain signed comparisons.",
+  "memory_class": "light",
+  "parameters": {
+    "panel": {
+      "type": "choice",
+      "choices": [
+        "e",
+        "f"
+      ],
+      "default": "e"
+    },
+    "harmonics": {
+      "type": "choice",
+      "choices": [
+        "second",
+        "mixed"
+      ],
+      "default": "second"
+    },
+    "split": {
+      "type": "choice",
+      "choices": [
+        "held",
+        "all"
+      ],
+      "default": "held"
+    },
+    "width": {
+      "type": "choice",
+      "choices": [
+        "1",
+        "2",
+        "3"
+      ],
+      "default": "1"
+    }
+  },
+  "steps": [
+    {
+      "name": "Molecular parity with a fixed cross-preparation contrast",
+      "module": "foundations.local_dynamics.entanglement.pairs",
+      "args": [
+        "run",
+        "{panel}",
+        "{harmonics}",
+        "{split}",
+        "{width}"
+      ]
+    }
+  ]
+}

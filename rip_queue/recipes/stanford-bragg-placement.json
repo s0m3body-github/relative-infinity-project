@@ -1,0 +1,12 @@
+{
+  "title":"One tungsten position for both narrow heights and two protected wide readings",
+  "description":"Score timed recoils throughout the full 5 mm ball at one common pulse preparation. Preserve the published phase bands and statistical errors.",
+  "memory_class":"light",
+  "parameters":{
+    "clock":{"type":"choice","choices":["pre-brake","at-splitter","drift"],"default":"pre-brake"},
+    "pair_us":{"type":"integer","min":0,"max":6000,"default":2000},
+    "kick_us":{"type":"integer","min":0,"max":6000,"default":500},
+    "resolution":{"type":"choice","choices":["coarse","fine"],"default":"fine"}
+  },
+  "steps":[{"name":"Bound the same physical position for four critical readings","module":"rip_queue.bragg_pulse","args":["placement","{clock}","{pair_us}","{kick_us}","{resolution}"]}]
+}

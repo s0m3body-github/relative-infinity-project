@@ -1,0 +1,62 @@
+{
+  "title": "Change observer coordinates on the same finite signals",
+  "description": "Probe signed readings at five rapidities with fixed, local and apparatus-dependent units and compare the two ordering conventions.",
+  "memory_class": "light",
+  "parameters": {
+    "n": {
+      "type": "choice",
+      "choices": [
+        64,
+        128,
+        256,
+        512
+      ],
+      "default": 64
+    },
+    "layout": {
+      "type": "choice",
+      "choices": [
+        "free",
+        "matched",
+        "wide"
+      ],
+      "default": "free"
+    },
+    "offset": {
+      "type": "choice",
+      "choices": [
+        5,
+        0,
+        2,
+        8
+      ],
+      "default": 5
+    },
+    "shard": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Change observer coordinates on the same finite signals",
+      "module": "gravity.material_universality.exchange_clock.capacity.frames",
+      "args": [
+        "{n}",
+        "{layout}",
+        "{offset}",
+        "{shard}"
+      ]
+    }
+  ]
+}

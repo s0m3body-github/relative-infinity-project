@@ -1,0 +1,63 @@
+{
+  "title": "Check the independent clock solver and constant-energy composition contours",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "recurring-cosmos-composition-run",
+      "grid": {
+        "part": [
+          "check_384_0.00374_192",
+          "check_384_0.0037418_192",
+          "check_384_0.003741_192",
+          "check_384_0.003743_192",
+          "check_384_0_192",
+          "check_384_0.00374_96",
+          "check_384_0.0037418_96",
+          "check_384_0.003741_96",
+          "check_384_0.003743_96",
+          "check_384_0_96",
+          "match_384_inferred_160",
+          "match_384_forecast_160",
+          "match_384_old_160",
+          "match_384_zero_160",
+          "match_384_inferred_112",
+          "match_384_forecast_112",
+          "match_384_old_112",
+          "match_384_zero_112",
+          "match_512_inferred_160",
+          "match_512_forecast_160",
+          "match_512_old_160",
+          "match_512_zero_160",
+          "match_512_inferred_112",
+          "match_512_forecast_112",
+          "match_512_old_112",
+          "match_512_zero_112",
+          "match_256_inferred_160",
+          "match_256_forecast_160",
+          "match_256_old_160",
+          "match_256_zero_160",
+          "match_256_inferred_112",
+          "match_256_forecast_112",
+          "match_256_old_112",
+          "match_256_zero_112",
+          "match_128_inferred_160",
+          "match_128_forecast_160",
+          "match_128_old_160",
+          "match_128_zero_160",
+          "match_128_inferred_112",
+          "match_128_forecast_112",
+          "match_128_old_112",
+          "match_128_zero_112"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "recurring-cosmos-composition-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

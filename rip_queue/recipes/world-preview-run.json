@@ -1,0 +1,24 @@
+{
+  "title": "Build and test the private standard-library replay against the archived public package",
+  "description": "Build and test the private standard-library replay against the archived public package",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "preview",
+        "base"
+      ],
+      "default": "preview"
+    }
+  },
+  "steps": [
+    {
+      "name": "Build and test the private standard-library replay against the archived public package",
+      "module": "synthesis.consolidation.world.pack",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Hajduch · Use the measured horizontal coordinates and the 140 Hz preparation",
+  "stages": [
+    {
+      "name": "transfer",
+      "recipe": "tube2-timing",
+      "grid": {
+        "drive": [
+          "5",
+          "2.5",
+          "15"
+        ],
+        "level": [
+          "timing",
+          "weaktrap"
+        ],
+        "law": [
+          "local",
+          "wave"
+        ],
+        "twist": [
+          "-0.5",
+          "0.5"
+        ],
+        "block": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "tube2-timing-score",
+      "after": [
+        "transfer"
+      ]
+    }
+  ]
+}

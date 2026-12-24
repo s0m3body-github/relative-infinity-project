@@ -1,0 +1,25 @@
+{
+  "title": "Keep one illumination profile for both speeds and both dynamics",
+  "description": "Keep one illumination profile for both speeds and both dynamics",
+  "memory_class": "light",
+  "parameters": {
+    "series": {
+      "type": "choice",
+      "choices": [
+        "depth",
+        "clock",
+        "space"
+      ],
+      "default": "depth"
+    }
+  },
+  "steps": [
+    {
+      "name": "Keep one illumination profile for both speeds and both dynamics",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.transverse.cloud.resolve.beam.compare",
+      "args": [
+        "{series}"
+      ]
+    }
+  ]
+}

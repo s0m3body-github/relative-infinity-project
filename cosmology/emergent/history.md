@@ -1,0 +1,19 @@
+# Do growing radar distances persist, and do the same fields attract?
+
+24 December 2026 · [Early observations](radar_results.json) · [Local rule](protocol.md)
+
+Freeze the previous 59 preparations and three grids. Repeat the first 240 units from each initial state at the same quarter-unit sample times, verify the original seven receiver values, and propagate to 1,152 units. This spans three periods of the uncoupled homogeneous scalar, whose frequency is a model parameter. A coupled solution need not be periodic. Starting again from the initial state is necessary because the earlier evidence contains detector records rather than restart states.
+
+At each integer emission cycle N with a complete return, count half the cycles between emission and the echo. Use every complete window with separations of two cycles for the first and second differences. Report the signs, extrema, the first negative step and the net change. The 10⁻⁷ cutoff on relative changes ignores roundoff but is no accuracy guarantee. Preserve the early comparison and test later reversals on corresponding grids. Measure the signed drift of the second clock over the same one-cycle intervals and track the variation in the phase of a delayed signal. Keep charge and energy checks, boundary tails, strongest scalar stress of either sign and the worst frozen-profile overlap. A lost positive clock, disappearance of the centre or loss of localization is an adverse physical outcome. Do not silently drop it.
+
+## Release two separated profiles
+
+Use the identical equations, with the two sectors now centred at −d/2 and +d/2. Launch from rest at d = 6, 12, 18 and 24. Take the main charges. Include the fixed control, the initially quiet, low and high homogeneous field and all three susceptibilities under both responses. The maximum separation 24 has a reflection symmetry giving zero net preferred direction. Do not infer a gravity measurement from this one-dimensional scalar interaction.
+
+The phase of the first circular density moment locates each profile on the ring. Unwrap each trajectory and follow the signed difference. A low modulus below 0.5 flags an unreliable centre. Record approach at t = 48 and 96, crossings of the direct separation, and time-dependent separation in grid coordinates. These records are diagnostic fields. A falling radar distance can also arise from a slowing clock. Here we separately ask if the packets themselves move without an imposed velocity. Run to 384, one bare scalar period. Identify an early approach only if its sign exceeds four times the final mesh change plus 10⁻⁶. Retain the null and antipodal residuals.
+
+The expected direction for the initially unexcited scalar can be checked in a static, dilute approximation. A localized profile has integrated source B − ηRL given to first order by the derivative of its frozen rest energy with respect to φ at fixed charge. At φ = 0 this is 4 sin α for η = 0 and 4α cos α for η = 1. Both are positive. Eliminating a weak static scalar on the infinite line gives the cross term −κ S₁S₂ exp(−Ωd/c_s)/(2Ωc_s) where c_s = 1/2. The sign favours approach. The actual simulated field has finite speed and periodic images and is initially homogeneous. This estimate implies neither a Kepler orbit nor a stable binary. No external force is supplied. Distinguish the effect of stored background work on the clocks from that of the local source on motion.
+
+## Collection
+
+Each job returns detector or separation samples and conservation errors. The comparison checks the original readings, fixed controls, antipode and charge, and records lost clocks separately. Missing or invalid input packets stop the comparison. The first experiment and the new experiments at separated centres answer different questions. Do not count successes in different preparations as one simultaneous solution.

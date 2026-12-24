@@ -1,0 +1,42 @@
+{
+  "title": "Distinguish a signed transfer clock from readout harmonics",
+  "description": "Fit global waveform coefficients at separate settings and test the uniform clock, the signed clock and ordinary clock with waveform distortion on held shots.",
+  "memory_class": "compact",
+  "parameters": {
+    "split": {
+      "type": "choice",
+      "choices": [
+        "interleaved",
+        "later"
+      ],
+      "default": "interleaved"
+    },
+    "fold": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1"
+      ],
+      "default": "0"
+    },
+    "calibration": {
+      "type": "choice",
+      "choices": [
+        "nominal",
+        "shifted"
+      ],
+      "default": "nominal"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare clocks and readout harmonics on separate settings",
+      "module": "rip_queue.swap_waveform",
+      "args": [
+        "{split}",
+        "{calibration}",
+        "{fold}"
+      ]
+    }
+  ]
+}

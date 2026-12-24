@@ -1,0 +1,15 @@
+{
+  "title": "Check unsigned detections and both phase signs",
+  "description": "Verify local sampling, conjugate phases, signed motion, gaps and low signals",
+  "memory_class": "light",
+  "parameters": {},
+  "steps": [
+    {
+      "name": "Calibrate temporal and spatial receivers",
+      "module": "foundations.local_dynamics.cell_growth.check",
+      "args": [
+        "synthesis.consolidation.returns.pattern.test_receivers"
+      ]
+    }
+  ]
+}

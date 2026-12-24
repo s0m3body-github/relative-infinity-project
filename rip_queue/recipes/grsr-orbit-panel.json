@@ -1,0 +1,45 @@
+{
+  "title": "S2 · calibration and tail precision",
+  "description": "Score a single calibration with a disjoint covariance sample, exact conditional limits and 65 alternate splits.",
+  "memory_class": "light",
+  "parameters": {
+    "law": {
+      "type": "choice",
+      "choices": [
+        "exp",
+        "gr",
+        "harmonic",
+        "omitted"
+      ],
+      "default": "exp"
+    },
+    "case": {
+      "type": "choice",
+      "choices": [
+        "primary",
+        "correlated",
+        "flagged",
+        "frame-0",
+        "frame-1",
+        "frame-2",
+        "frame-3",
+        "frame-4",
+        "frame-5",
+        "frame-6",
+        "frame-7"
+      ],
+      "default": "primary"
+    }
+  },
+  "steps": [
+    {
+      "name": "S2 · calibration and tail precision",
+      "module": "synthesis.relativity.parity.orbits",
+      "args": [
+        "panel",
+        "{law}",
+        "{case}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "title": "Predict backward hydrogen yields from independent collision controls",
+  "memory_class": "compact",
+  "parameters": {
+    "panel": {
+      "type": "choice",
+      "choices": [
+        "yields",
+        "polarization",
+        "joint",
+        "other-beams"
+      ],
+      "default": "yields"
+    },
+    "group": {
+      "type": "choice",
+      "choices": [
+        "core",
+        "four"
+      ],
+      "default": "core"
+    },
+    "family": {
+      "type": "choice",
+      "choices": [
+        "singlet-p",
+        "triplet-p",
+        "singlet-p-d",
+        "fixed-singlet-p",
+        "all"
+      ],
+      "default": "singlet-p"
+    },
+    "law": {
+      "type": "choice",
+      "choices": [
+        "constant",
+        "constant-transit-phase"
+      ],
+      "default": "constant"
+    },
+    "cap": {
+      "type": "choice",
+      "choices": [
+        "2",
+        "8"
+      ],
+      "default": "2"
+    },
+    "shard": {
+      "type": "integer",
+      "min": 0,
+      "max": 512,
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Predict backward hydrogen yields from independent collision controls",
+      "module": "rip_queue.withheld_wave",
+      "args": [
+        "fit",
+        "{panel}",
+        "{group}",
+        "{family}",
+        "{law}",
+        "{cap}",
+        "{shard}"
+      ]
+    }
+  ],
+  "datasets": [
+    "hydrogen-detectors"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Replay the point diagnostic with separated modal and precision effects",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "world-isotropy-rounding-run",
+      "grid": {
+        "part": [
+          "tests",
+          "extended",
+          "archive",
+          "matched",
+          "ordered",
+          "sum",
+          "frequency",
+          "weights"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "world-isotropy-rounding-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Choose among 33 lunar calibrations on the first 40 nights",
+  "description": "Transfer each selected setting to chronologically reserved panels with equal-night and worst-month choices.",
+  "memory_class": "light",
+  "parameters": {
+    "model": {
+      "type": "choice",
+      "choices": [
+        "figure",
+        "combined",
+        "combined_reversed"
+      ],
+      "default": "figure"
+    }
+  },
+  "steps": [
+    {
+      "name": "Choose among 33 lunar calibrations on the first 40 nights",
+      "module": "rip_queue.lunar_chronology",
+      "args": [
+        "{model}",
+        "extended"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Signed histories of scaled phase ratios",
+  "description": "Compare signed intervals and retain refinement changes and vector plots",
+  "memory_class": "light",
+  "parameters": {
+    "scope": {
+      "type": "choice",
+      "choices": [
+        "interim",
+        "ring",
+        "detector"
+      ],
+      "default": "ring"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare histories",
+      "module": "cosmology.emergent.signed_scales",
+      "args": [
+        "{scope}"
+      ]
+    }
+  ]
+}

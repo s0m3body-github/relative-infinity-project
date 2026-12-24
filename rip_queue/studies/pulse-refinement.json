@@ -1,0 +1,297 @@
+{
+  "title": "Pulse refinement · original update through 768³",
+  "stages": [
+    {
+      "name": "replay-64",
+      "recipe": "pulse-refinement-64",
+      "grid": {
+        "n": [
+          64
+        ],
+        "mode": [
+          "supported",
+          "unsupported",
+          "driven"
+        ],
+        "radius": [
+          "0.5"
+        ],
+        "power": [
+          6
+        ],
+        "frequency": [
+          7
+        ],
+        "speed": [
+          "0.8",
+          "1"
+        ],
+        "temporal": [
+          2
+        ],
+        "rule": [
+          "nearest"
+        ],
+        "omega": [
+          0
+        ],
+        "eta": [
+          0
+        ]
+      }
+    },
+    {
+      "name": "read-replay-64",
+      "recipe": "pulse-mode-panel",
+      "grid": {
+        "study": [
+          "refinement"
+        ],
+        "panel": [
+          "replay-64"
+        ]
+      },
+      "after": [
+        "replay-64"
+      ]
+    },
+    {
+      "name": "replay-512",
+      "recipe": "pulse-refinement-512",
+      "grid": {
+        "n": [
+          512
+        ],
+        "mode": [
+          "supported",
+          "unsupported",
+          "driven"
+        ],
+        "radius": [
+          "0.5"
+        ],
+        "power": [
+          6
+        ],
+        "frequency": [
+          7
+        ],
+        "speed": [
+          "0.8",
+          "1"
+        ],
+        "temporal": [
+          2
+        ],
+        "rule": [
+          "nearest"
+        ],
+        "omega": [
+          0
+        ],
+        "eta": [
+          0
+        ]
+      }
+    },
+    {
+      "name": "read-replay-512",
+      "recipe": "pulse-mode-panel",
+      "grid": {
+        "study": [
+          "refinement"
+        ],
+        "panel": [
+          "replay-512"
+        ]
+      },
+      "after": [
+        "replay-512"
+      ]
+    },
+    {
+      "name": "supported-768",
+      "recipe": "pulse-refinement-768",
+      "grid": {
+        "n": [
+          768
+        ],
+        "mode": [
+          "supported"
+        ],
+        "radius": [
+          "0.5",
+          "0.75"
+        ],
+        "power": [
+          6,
+          3
+        ],
+        "frequency": [
+          7,
+          3
+        ],
+        "speed": [
+          "0.8",
+          "1"
+        ],
+        "temporal": [
+          1,
+          2
+        ],
+        "rule": [
+          "nearest"
+        ],
+        "omega": [
+          0
+        ],
+        "eta": [
+          0
+        ]
+      }
+    },
+    {
+      "name": "read-supported-768",
+      "recipe": "pulse-mode-panel",
+      "grid": {
+        "study": [
+          "refinement"
+        ],
+        "panel": [
+          "supported-768"
+        ]
+      },
+      "after": [
+        "supported-768"
+      ]
+    },
+    {
+      "name": "unsupported-768",
+      "recipe": "pulse-refinement-768",
+      "grid": {
+        "n": [
+          768
+        ],
+        "mode": [
+          "unsupported"
+        ],
+        "radius": [
+          "0.5",
+          "0.75"
+        ],
+        "power": [
+          6,
+          3
+        ],
+        "frequency": [
+          7,
+          3
+        ],
+        "speed": [
+          "0.8",
+          "1"
+        ],
+        "temporal": [
+          1,
+          2
+        ],
+        "rule": [
+          "nearest"
+        ],
+        "omega": [
+          0
+        ],
+        "eta": [
+          0
+        ]
+      }
+    },
+    {
+      "name": "read-unsupported-768",
+      "recipe": "pulse-mode-panel",
+      "grid": {
+        "study": [
+          "refinement"
+        ],
+        "panel": [
+          "unsupported-768"
+        ]
+      },
+      "after": [
+        "unsupported-768"
+      ]
+    },
+    {
+      "name": "driven-768",
+      "recipe": "pulse-refinement-768",
+      "grid": {
+        "n": [
+          768
+        ],
+        "mode": [
+          "driven"
+        ],
+        "radius": [
+          "0.5",
+          "0.75"
+        ],
+        "power": [
+          6,
+          3
+        ],
+        "frequency": [
+          7,
+          3
+        ],
+        "speed": [
+          "0.8",
+          "1"
+        ],
+        "temporal": [
+          1,
+          2
+        ],
+        "rule": [
+          "nearest"
+        ],
+        "omega": [
+          0
+        ],
+        "eta": [
+          0
+        ]
+      }
+    },
+    {
+      "name": "read-driven-768",
+      "recipe": "pulse-mode-panel",
+      "grid": {
+        "study": [
+          "refinement"
+        ],
+        "panel": [
+          "driven-768"
+        ]
+      },
+      "after": [
+        "driven-768"
+      ]
+    },
+    {
+      "name": "evaluation",
+      "recipe": "pulse-mode-score",
+      "grid": {
+        "study": [
+          "refinement"
+        ]
+      },
+      "after": [
+        "read-replay-64",
+        "read-replay-512",
+        "read-supported-768",
+        "read-unsupported-768",
+        "read-driven-768"
+      ]
+    }
+  ]
+}

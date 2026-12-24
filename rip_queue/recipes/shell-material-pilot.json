@@ -1,0 +1,64 @@
+{
+  "title": "Check both mass curves at the extreme material settings",
+  "description": "Check both mass curves at the extreme material settings",
+  "memory_class": "light",
+  "parameters": {
+    "axis": {
+      "type": "choice",
+      "choices": [
+        "count",
+        "areal"
+      ],
+      "default": "count"
+    },
+    "strength": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "0.125",
+        "0.25",
+        "0.375",
+        "0.5",
+        "0.75",
+        "1"
+      ],
+      "default": "0"
+    },
+    "gate": {
+      "type": "choice",
+      "choices": [
+        "0.30",
+        "0.34",
+        "0.38",
+        "0.42",
+        "0.46",
+        "0.50",
+        "0.54",
+        "0.58"
+      ],
+      "default": "0.30"
+    },
+    "speed": {
+      "type": "choice",
+      "choices": [
+        "third",
+        "half",
+        "threequarters",
+        "unit"
+      ],
+      "default": "third"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check both mass curves at the extreme material settings",
+      "module": "synthesis.consolidation.dynamics.material",
+      "args": [
+        "{axis}",
+        "{strength}",
+        "{gate}",
+        "{speed}"
+      ]
+    }
+  ]
+}

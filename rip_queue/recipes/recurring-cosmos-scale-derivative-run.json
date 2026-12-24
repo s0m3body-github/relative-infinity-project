@@ -1,0 +1,70 @@
+{
+  "title": "Integrate the old calibrated response after subtracting the common dilation",
+  "description": "Integrate the old calibrated response after subtracting the common dilation",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "AB_64_384_176_4",
+        "AB_64_384_176_8",
+        "AB_64_384_224_4",
+        "AB_64_384_224_8",
+        "AB_64_384_288_4",
+        "AB_64_384_288_8",
+        "AB_64_768_176_4",
+        "AB_64_768_176_8",
+        "AB_64_768_224_4",
+        "AB_64_768_224_8",
+        "AB_64_768_288_4",
+        "AB_64_768_288_8",
+        "AB_128_384_176_4",
+        "AB_128_384_176_8",
+        "AB_128_384_224_4",
+        "AB_128_384_224_8",
+        "AB_128_384_288_4",
+        "AB_128_384_288_8",
+        "AB_128_768_176_4",
+        "AB_128_768_176_8",
+        "AB_128_768_224_4",
+        "AB_128_768_224_8",
+        "AB_128_768_288_4",
+        "AB_128_768_288_8",
+        "AC_64_384_176_4",
+        "AC_64_384_176_8",
+        "AC_64_384_224_4",
+        "AC_64_384_224_8",
+        "AC_64_384_288_4",
+        "AC_64_384_288_8",
+        "AC_64_768_176_4",
+        "AC_64_768_176_8",
+        "AC_64_768_224_4",
+        "AC_64_768_224_8",
+        "AC_64_768_288_4",
+        "AC_64_768_288_8",
+        "AC_128_384_176_4",
+        "AC_128_384_176_8",
+        "AC_128_384_224_4",
+        "AC_128_384_224_8",
+        "AC_128_384_288_4",
+        "AC_128_384_288_8",
+        "AC_128_768_176_4",
+        "AC_128_768_176_8",
+        "AC_128_768_224_4",
+        "AC_128_768_224_8",
+        "AC_128_768_288_4",
+        "AC_128_768_288_8"
+      ],
+      "default": "AB_64_384_176_4"
+    }
+  },
+  "steps": [
+    {
+      "name": "Integrate the old calibrated response after subtracting the common dilation",
+      "module": "cosmology.emergent.scale_derivative",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

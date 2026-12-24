@@ -1,0 +1,9 @@
+# Which part of the torque depends on how rotation is measured?
+
+23 December 2026 · [Direct check](protocol.md)
+
+For a 48-cell sphere with four-sample stress placement, the provisional [001] forward reading changed when only the component rotation was interpolated differently. Retain the original link measurement, both spin interpolations and real-space histories. Compare an independently specified higher-order orbital generator. Use the same physical field, deformation history and normalization in all readings. No field or source update changes.
+
+Write b = α + 1/24 for the transverse filter coefficient. The free wave has λ = k² − 2b h² k⁴ + O(h⁴) at fixed k. The link first moment therefore differentiates with vector k (1 − 4b h² k²) to this order. Multiply the orbital generator alone by (1 + 4b h² L) to cancel the leading radial error. In the interior this polynomial is symmetric and commutes with the generator and propagation. Apply the two-sample and four-sample component rotations to each orbital choice. Retain separate scalar, momentum and stress torque terms and the static subtraction. This refinement predicts no general cancellation for a nonspherical envelope fixed in the lab.
+
+Evaluate the angular imbalance from the actual compact emission matrices and their rotations. Resolve the common frequency response by independent spectral convolution. Compare the source, static, component and total cumulative impulses against every tick of eight saved direct runs, including oblique orientation and an alternative component interpolation. Check that the direct coefficient of acceleration agrees with the independently grouped tensor weights. Use 10⁻¹⁰ in normalized units for internal checks. Record the signed end and peak magnitudes even when they fail the zero-torque test. This calculation measures the volume-integrated source discrepancy. It does not replace the two-surface transport check.

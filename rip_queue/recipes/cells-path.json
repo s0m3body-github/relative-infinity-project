@@ -1,0 +1,69 @@
+{
+  "title": "Follow an out-and-back transfer and compare reciprocal clock readings",
+  "description": "Follow an out-and-back transfer and compare reciprocal clock readings",
+  "memory_class": "light",
+  "parameters": {
+    "shape": {
+      "type": "choice",
+      "choices": [
+        "divide4",
+        "divide5",
+        "divide6",
+        "divide7",
+        "divide8",
+        "divide10",
+        "share4",
+        "share5",
+        "share6",
+        "share7",
+        "share8",
+        "share10",
+        "double4",
+        "double5",
+        "double6",
+        "double7",
+        "double8",
+        "double10",
+        "cycle4",
+        "cycle5",
+        "cycle6",
+        "cycle7",
+        "cycle8",
+        "cycle10",
+        "grid2",
+        "grid3",
+        "grid4"
+      ],
+      "default": "divide4"
+    },
+    "size": {
+      "type": "choice",
+      "choices": [
+        "4096",
+        "65536"
+      ],
+      "default": "4096"
+    },
+    "block": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Follow an out-and-back transfer and compare reciprocal clock readings",
+      "module": "foundations.local_dynamics.cell_growth.loaded",
+      "args": [
+        "{shape}",
+        "{size}",
+        "{block}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Directly solve a nominated two-shell interaction",
+  "description": "Independently verify every open column at the fitted strength, including the near-resonance sectors.",
+  "memory_class": "large",
+  "parameters": {
+    "action": {
+      "type": "choice",
+      "choices": [
+        "direct"
+      ],
+      "default": "direct"
+    },
+    "source": {
+      "type": "choice",
+      "choices": [
+        "12",
+        "joint",
+        "protected-12",
+        "protected-joint",
+        "bounded-12",
+        "bounded-joint",
+        "shape-joint",
+        "shape-d1",
+        "shape-d2",
+        "pole-joint"
+      ],
+      "default": "12"
+    },
+    "model": {
+      "type": "choice",
+      "choices": [
+        "angular",
+        "radial"
+      ],
+      "default": "angular"
+    },
+    "energy": {
+      "type": "choice",
+      "choices": [
+        "50",
+        "54.4",
+        "100"
+      ],
+      "default": "50"
+    },
+    "j": {
+      "type": "integer",
+      "min": 0,
+      "max": 2,
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Directly solve a nominated two-shell interaction",
+      "module": "rip_queue.matrix_witness",
+      "args": [
+        "{action}",
+        "{source}",
+        "{model}",
+        "{energy}",
+        "{j}"
+      ]
+    }
+  ]
+}

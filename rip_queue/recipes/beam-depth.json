@@ -1,0 +1,72 @@
+{
+  "title": "Resolve the optical depth response near both disputed speeds",
+  "description": "Resolve the optical depth response near both disputed speeds",
+  "memory_class": "light",
+  "parameters": {
+    "drive": {
+      "type": "choice",
+      "choices": [
+        "5",
+        "15"
+      ],
+      "default": "5"
+    },
+    "level": {
+      "type": "choice",
+      "choices": [
+        "depth-1",
+        "depth+1",
+        "depth-2",
+        "depth+2"
+      ],
+      "default": "depth-1"
+    },
+    "mode": {
+      "type": "choice",
+      "choices": [
+        "pair"
+      ],
+      "default": "pair"
+    },
+    "twist": {
+      "type": "choice",
+      "choices": [
+        "-0.5",
+        "0.5"
+      ],
+      "default": "-0.5"
+    },
+    "block": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Resolve the optical depth response near both disputed speeds",
+      "module": "foundations.local_dynamics.motion_phase.connected_pump.links.circulation.probes.transverse.cloud.resolve.paired",
+      "args": [
+        "run",
+        "{drive}",
+        "{level}",
+        "{mode}",
+        "{twist}",
+        "{block}"
+      ]
+    }
+  ]
+}

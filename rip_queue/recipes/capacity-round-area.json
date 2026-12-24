@@ -1,0 +1,63 @@
+{
+  "title": "Reversible rounding with a fixed area gain",
+  "description": "Hold both channel units and the role bit fixed. Test nearest, complementary and original outer shears, exact rewind, two apertures, paired direct error and both observer transformations.",
+  "memory_class": "light",
+  "parameters": {
+    "n": {
+      "type": "choice",
+      "choices": [
+        64,
+        128,
+        256,
+        512
+      ],
+      "default": 64
+    },
+    "layout": {
+      "type": "choice",
+      "choices": [
+        "free",
+        "matched",
+        "wide"
+      ],
+      "default": "free"
+    },
+    "offset": {
+      "type": "choice",
+      "choices": [
+        5,
+        0,
+        2,
+        8
+      ],
+      "default": 5
+    },
+    "shard": {
+      "type": "choice",
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "default": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "Reversible rounding with a fixed area gain",
+      "module": "gravity.material_universality.exchange_clock.capacity.rounding",
+      "args": [
+        "area",
+        "{n}",
+        "{layout}",
+        "{offset}",
+        "{shard}"
+      ]
+    }
+  ]
+}

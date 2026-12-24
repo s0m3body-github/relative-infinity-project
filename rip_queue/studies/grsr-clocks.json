@@ -1,0 +1,24 @@
+{
+  "title": "GR/SR parity · ions, muons and reconstructed kaon lifetimes",
+  "stages": [
+    {
+      "name": "predictions",
+      "recipe": "grsr-clock",
+      "grid": {
+        "law": [
+          "proper",
+          "quadratic",
+          "absent",
+          "floor"
+        ]
+      }
+    },
+    {
+      "name": "evaluation",
+      "recipe": "grsr-clock-score",
+      "after": [
+        "predictions"
+      ]
+    }
+  ]
+}

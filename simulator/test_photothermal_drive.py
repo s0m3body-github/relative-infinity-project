@@ -49,11 +49,9 @@ class PhotothermalDrive(unittest.TestCase):
         )
 
     def test_signed_emission_comparison_retains_unknown_sampling_error(self):
-        from foundations.local_dynamics.contact_clock.recoil.driven.absorbing_drive.photothermal import (
-            emission,
-        )
+        from simulator.evidence import evaluate
 
-        case = emission.report()
+        (case,) = evaluate(case="graphene-pulse-pair-emission")
         (p,) = case["comparison"]["points"]
         self.assertIsNone(p["observed_se"])
         self.assertIn("fitted", case["reference_calibration"])
@@ -63,7 +61,9 @@ class PhotothermalDrive(unittest.TestCase):
         )
 
     def test_published_yield_is_the_scored_observation(self):
-        case = study.report()
+        from simulator.evidence import evaluate
+
+        (case,) = evaluate(case="graphene-photothermal-yield")
         (row,) = case["comparison"]["points"]
         self.assertEqual((row["observed"], row["observed_se"]), (89.6, 4.44))
         self.assertAlmostEqual(row["hajduch_minus_observed"], 10.4)

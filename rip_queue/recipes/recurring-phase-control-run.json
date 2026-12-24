@@ -1,0 +1,36 @@
+{
+  "title": "Hidden Phase · Independent Fourier controls",
+  "description": "Compare the two-field solver, exact solitary wave and parity reduction",
+  "memory_class": "light",
+  "parameters": {
+    "case": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2"
+      ],
+      "default": "0"
+    },
+    "level": {
+      "type": "choice",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "default": "0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare the two-field solver, exact solitary wave and parity reduction",
+      "module": "repo.publication.field_calibration",
+      "args": [
+        "{case}",
+        "{level}"
+      ]
+    }
+  ]
+}

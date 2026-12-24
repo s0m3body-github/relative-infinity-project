@@ -1,0 +1,59 @@
+{
+  "title": "Hajduch · Can rotating rings and passing waves share an exchange law?",
+  "stages": [
+    {
+      "name": "scattering",
+      "recipe": "shear-scatter",
+      "grid": {
+        "star": [
+          "delayed-1.3375",
+          "delayed-1.51",
+          "delayed-1.90",
+          "early-1.3375",
+          "early-1.51",
+          "early-1.90",
+          "late-1.3375",
+          "late-1.51",
+          "late-1.90",
+          "lower-1.3375",
+          "lower-1.51",
+          "lower-1.90",
+          "plain-1.3375",
+          "softer-1.3375",
+          "softer-1.51",
+          "softer-1.90",
+          "stiff-1.3375",
+          "stiff-1.51",
+          "stiff-1.90",
+          "stiffer-1.3375",
+          "stiffer-1.51",
+          "stiffer-1.90",
+          "upper-1.3375",
+          "upper-1.51",
+          "upper-1.90"
+        ],
+        "axis": [
+          "count",
+          "areal"
+        ],
+        "ell": [
+          "2",
+          "3",
+          "4"
+        ],
+        "cells": [
+          "512",
+          "2048",
+          "8192"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "shear-axial-score",
+      "after": [
+        "scattering"
+      ]
+    }
+  ]
+}

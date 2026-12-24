@@ -1,0 +1,45 @@
+{
+  "title": "Hajduch · Two-cycle pump curve",
+  "stages": [
+    {
+      "name": "transfer",
+      "recipe": "drift-curve",
+      "grid": {
+        "ms": [
+          "10",
+          "15",
+          "20",
+          "30",
+          "40",
+          "50",
+          "60"
+        ],
+        "model": [
+          "wave",
+          "refined",
+          "four",
+          "three",
+          "six",
+          "offset",
+          "time",
+          "space",
+          "fine",
+          "fineoffset"
+        ],
+        "sector": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "name": "assessment",
+      "recipe": "drift-curve-score",
+      "after": [
+        "transfer"
+      ]
+    }
+  ]
+}

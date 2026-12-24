@@ -1,0 +1,78 @@
+{
+  "title": "GR/SR parity · angular structure in Sagittarius A* power and closure",
+  "stages": [
+    {
+      "name": "core",
+      "recipe": "transfer-modes",
+      "grid": {
+        "law": [
+          "harmonic",
+          "exp",
+          "gr",
+          "alternating"
+        ],
+        "case": [
+          "primary",
+          "correlated",
+          "frame-0"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          -34,
+          0,
+          34
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "other",
+      "recipe": "transfer-modes",
+      "grid": {
+        "law": [
+          "harmonic",
+          "exp",
+          "gr",
+          "alternating"
+        ],
+        "case": [
+          "flagged",
+          "frame-1",
+          "frame-2",
+          "frame-3",
+          "frame-4",
+          "frame-5",
+          "frame-6",
+          "frame-7"
+        ],
+        "n": [
+          112,
+          224
+        ],
+        "offset": [
+          0
+        ],
+        "screen": [
+          85,
+          100,
+          115
+        ]
+      }
+    },
+    {
+      "name": "paired",
+      "recipe": "transfer-modes-score",
+      "after": [
+        "core",
+        "other"
+      ]
+    }
+  ]
+}
