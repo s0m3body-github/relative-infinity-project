@@ -49,19 +49,17 @@ The [massive Thirring model and its solitary waves](https://arxiv.org/abs/1312.1
 
 With propagation speed, background mass and nonlinear coefficient set to one, our sign convention gives
 
-$$
-i(\partial_t+\partial_x)u=v-|v|^2u,\qquad
-i(\partial_t-\partial_x)v=u-|u|^2v.
-$$
+$\displaystyle i(\partial_t+\partial_x)u=v-|v|^2u,$
+
+$\displaystyle i(\partial_t-\partial_x)v=u-|u|^2v.$
 
 The derivatives carry the two waves in opposite directions. The first term on the right converts one wave into the other. The cubic term changes phase. A positive external coefficient $m=\exp(\sigma)$ multiplies the conversion terms alone.
 
 At unit mass, write $s=\sin a$ and $\omega=\cos a$ with $0<a<\pi/2$. One stationary solution has
 
-$$
-u=\frac{s\,e^{-i\omega t}}{\cosh(sx-ia/2)},\qquad
-v=\frac{s\,e^{-i\omega t}}{\cosh(sx+ia/2)}.
-$$
+$\displaystyle u=\frac{s\hspace{0.16em}e^{-i\omega t}}{\cosh(sx-ia/2)},$
+
+$\displaystyle v=\frac{s\hspace{0.16em}e^{-i\omega t}}{\cosh(sx+ia/2)}.$
 
 The angle $a$ labels the object. Its conserved charge is $Q=4a$ and its rest energy is $E=4\sin a$. Here charge is the integral of $|u|^2+|v|^2$. No electric charge is implied. The clock reports $y=-\partial_t\arg(u+v)/\omega$ at $x=0$, with phase unwrapped. We normalise by the undisturbed rate, so every bare clock starts at one.
 
@@ -124,18 +122,15 @@ Why the minus sign? A special wave-like change in the environment can be absorbe
 
 At unit mass the energy source is $j=2\operatorname{Re}(u^*v)$. For a centred perturbation of fixed shape, first vary the stationary energy at fixed charge. The result is the integral of the perturbation against $j$. Reflection symmetry removes odd powers. A quadratic perturbation $x^2/2$ measures $I_2/2$.
 
-$$
-I_2=\int x^2j(x)\,dx=\frac{\pi^2/3-a^2}{\sin a},
-\qquad K=\frac{1}{2\omega}\frac{dI_2}{dQ}.
-$$
+$\displaystyle I_2=\int x^2j(x)\hspace{0.16em}dx=\frac{\pi^2/3-a^2}{\sin a},$
+
+$\displaystyle K=\frac{1}{2\omega}\frac{dI_2}{dQ}.$
 
 The frequency is $dE/dQ=\omega$. Interchange the energy derivatives along a smooth constrained family, keeping the centre, the external probe and all other controls fixed. For a static cosine, the term of order $k^2$ in the fractional response is $-Kk^2$.
 
 For a weak standing perturbation $\sigma=\epsilon\cos(\nu t)\cos(kx)$ write $\Delta\chi$ for the second clock's fractional rate response per unit amplitude minus the first's. In the regular even forced solution the exact diagonal zero at $\nu=k$ fixes the temporal coefficient.
 
-$$
-\Delta\chi=\Delta K(\nu^2-k^2)+O((\nu^2+k^2)^2).
-$$
+$\displaystyle \Delta\chi=\Delta K(\nu^2-k^2)+O((\nu^2+k^2)^2).$
 
 This argument determines the quadratic term. Higher temporal terms still require dynamics. [Moment and transform](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.24/cosmology/emergent/moment_response.md) · [Analyticity near zero](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.24/cosmology/emergent/analytic_response.md) · [Resolution checks](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.24/cosmology/emergent/moment_findings.md)
 
@@ -158,9 +153,7 @@ The last three steps each need a carefully chosen relationship between the drive
 
 For exact matching the next terms factor as
 
-$$
-\Delta\chi=(\nu^2-k^2)\left[T\nu^2-Jk^2+O((\nu^2+k^2)^2)\right].
-$$
+$\displaystyle \Delta\chi=(\nu^2-k^2)\left[T\nu^2-Jk^2+O((\nu^2+k^2)^2)\right].$
 
 For this pair the numerical coefficients are $T\approx39.02501904$ and $J\approx2.76041878054$. Put $r=\nu/k$ and $z=k^2$. After dividing by $k^4(r^2-1)$ the analytic extension at zero is $Tr^2-J$. Its positive zero near 0.26596 is simple and distinct from one. The implicit function theorem supplies a local second curve of zeros. Truncating its series in $z$ after degree $n$ gives a response of order $O(k^{2n+6})$. A nonzero omitted coefficient is required for the exact leading order.
 
@@ -204,17 +197,15 @@ In this family the result is stronger. Every pair of distinct clocks matched in 
 
 Assume a regular stationary family, common centre and source, fixed external controls, and isolated translational inertia equal to rest energy. Take the normalised even part of the external gradient to be $\cosh(x/L)$. The weighted source integral gives
 
-$$
-R_L=\frac{1}{E}\int j(x)\cosh(x/L)\,dx
-=1+\frac{B}{L^2}+O(L^{-4}),\qquad B=\frac{I_2}{2E}.
-$$
+$\displaystyle R_L=\frac{1}{E}\int j(x)\cosh(x/L)\hspace{0.16em}dx =1+\frac{B}{L^2}+O(L^{-4}),$
+
+$\displaystyle B=\frac{I_2}{2E}.$
 
 The clock experiment weights the **field**. The force experiment weights its **gradient**. Both use the same second moment. With $dE/dQ=\omega$, differentiation gives $K=d(I_2/2)/dE=d(EB)/dE$. In our family
 
-$$
-B(a)=\frac{\pi^2/3-a^2}{8\sin^2 a},\qquad
-K(a)=-B(a)-\frac{a}{2\sin(2a)}.
-$$
+$\displaystyle B(a)=\frac{\pi^2/3-a^2}{8\sin^2 a},$
+
+$\displaystyle K(a)=-B(a)-\frac{a}{2\sin(2a)}.$
 
 On this branch the numerator of $B$ decreases while its denominator increases. No distinct pair shares a value of $B$. For the full linear force integral set $z=1/(2L\sin a)$. When $z<1$, $R_L=\pi z\cos(az)/\sin(\pi z)$. The numerical table also uses an independent stationary boundary calculation. The rounded matched angle gives a residual leading clock coefficient of order $10^{-11}$. Even a perfect leading match leaves higher terms in the response to a finite-range probe.
 
@@ -255,18 +246,17 @@ At 128× doubling the detector region gives 0.006922 ppm. Changing the source re
 
 Write $\sigma=\ln m$. The effective line element and our curvature convention are
 
-$$
-ds^2=e^{2\sigma}(dt^2-dx^2),\qquad
-\mathcal R=2e^{-2\sigma}(\partial_x^2-\partial_t^2)\sigma.
-$$
+$\displaystyle ds^2=e^{2\sigma}(dt^2-dx^2),$
 
-Near the unit background, to first order in the drive and leading derivative order, the local fractional difference is $\Delta K\,\mathcal R/2$. This gives the earlier opposite signs. The nonlinear extension to arbitrary changing fields remains open.
+$\displaystyle \mathcal R=2e^{-2\sigma}(\partial_x^2-\partial_t^2)\sigma.$
 
-One case is exact. Put $p=t+x$, $q=t-x$ and $2\sigma=F(p)+G(q)$. Choose $U'=e^F$ and $V'=e^G$. The metric becomes $dU\,dV$. Given a constant-mass solution in those new null coordinates, set
+Near the unit background, to first order in the drive and leading derivative order, the local fractional difference is $\Delta K\hspace{0.16em}\mathcal R/2$. This gives the earlier opposite signs. The nonlinear extension to arbitrary changing fields remains open.
 
-$$
-u=\sqrt{V'}\,u_0(U,V),\qquad v=\sqrt{U'}\,v_0(U,V).
-$$
+One case is exact. Put $p=t+x$, $q=t-x$ and $2\sigma=F(p)+G(q)$. Choose $U'=e^F$ and $V'=e^G$. The metric becomes $dU\hspace{0.16em}dV$. Given a constant-mass solution in those new null coordinates, set
+
+$\displaystyle u=\sqrt{V'}\hspace{0.16em}u_0(U,V),$
+
+$\displaystyle v=\sqrt{U'}\hspace{0.16em}v_0(U,V).$
 
 Direct substitution removes the background from the matter equations. For equal functions and aligned primitives the symmetry centre stays fixed. On the transformed preparation both normalised rates there equal $m(t,0)$, even for finite amplitude. An ordinary untransformed initial state can ring. [Proof](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.24/cosmology/emergent/extended_clocks.md) · [Preparation counterexample](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.24/cosmology/emergent/extended_controls.md)
 
