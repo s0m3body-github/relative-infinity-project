@@ -1,0 +1,35 @@
+# Can an intervention make a hidden difference useful at a specified precision?
+
+**Relative Infinity™ · Prospective comparisons · 25 December 2026 UTC**
+
+Three independent tests linked by one criterion. For errors bounded by $\epsilon$ per reported coordinate, two histories sharing a record may still differ by $2\epsilon$ at every sample. Require a larger separation in at least one coordinate. Include numerical uncertainty on both sides. A threshold inside the numerical allowance is inconclusive.
+
+The [actuator test](local-forecast.md) and [grid study](grid-forecast.md) have already run. Below are new preparations, a new detector and two different systems. OpenAI Codex contributed to design and derivation. No new test below has run at registration. Laboratory inputs are design assumptions. No physical confirmation is claimed.
+
+## B2. Finite aperture and intervention cost
+
+Keep the previous closed system, sensor side, two endpoint states, couplings, box and $1/8$ sampling through time 6. The source now has peak $A=0.25,0.5,1,2$ and spatial profile $\cos^8(\pi(x+1.5)/2)$ on the old support. Also test the two profiles $\cos^4$ and $\cos^{12}$ normalized to the **same integrated initial oscillator energy** as the eighth power at each nominal $A$. Only the oscillator preparation changes. Report the two simultaneous mean readings $q,s$ over $[0.75,1.25]$ by composite Simpson, and the original point readings separately. The error on each mean is $10^{-6}$.
+
+Predict at least one resolving choice at or below nominal 1 by time 6. Test the perturbation argument that the change in matter is quadratic in weak actuator amplitude and the return signal is cubic. At 0.25 and 0.5, for the eighth power, predict late ($2\le t\le6$) peak detector separation ratios (larger over smaller) between 6 and 10 and peak absolute centroid disturbance ratios between 3 and 5. Take the disturbance over both preparations relative to the stationary centre. At every deadline from 2 through 6 select the lowest-energy tested choice that has already separated the endpoints, with smaller peak absolute centroid shift up to that deadline breaking energy ties. Report the corresponding phase disturbance from the resting clock as well. If a cheaper design straddles the boundary, report it as unresolved. No claim of global optimality over arbitrary controls.
+
+Use Fourier 64 and 128 and the separate difference evolution at 64, two steps per cell. For each trace or contrast use the fine Fourier value and four times the largest absolute deviation over all coordinates and samples from either coarser series plus $10^{-10}$. Apply interval division to the two ratios. Require the previous charge, energy, translation momentum, force, point work and phase-gradient checks below $10^{-6}$ at Fourier 128. Preserve invalid clock gates and silence failures. This aperture is a mathematical average of a physical array. It has no model for the electronics combining outputs.
+
+## C1. A joint phase test of independent recovery
+
+Two contacts start occupied and release at times $T_i$ with unit exponential marginals. Let $U_i=1-\exp(-T_i)$. Divide $[0,1]$ into quartiles. On successive quartiles let $F=(1,-1,0,0)$ and $G=(0,0,1,-1)$. Take joint density $1+\eta(F(u)G(v)+G(u)F(v))$, $\eta=-1,0,1$. Use $L=\log4$, $X_i=\min(T_i,L)$, exposures $W_A=L-\max(X_1,X_2)$, $W_B=L-X_1$. With $\omega L=\pi/2$, predict identical individual coherences $E\exp(-i\omega W_j)$ and identical mean exposures across all three laws to $10^{-10}$ in the continuum. Yet **both** real and imaginary parts of $C=E\exp[i\omega(W_B-W_A)]$ should strictly increase with $\eta$, by more than $10^{-4}$ per unit step.
+
+Check the independent case against $1+i\omega\int_0^L e^{i\omega x}(e^{-x}-e^{-2L+x})\,dx/2$ and $E(W_B-W_A)=9/32$ to $10^{-10}$. Require $|C|\ge\cos(\pi/4)$, conjugation on physical exchange of gates and unit coherence with common gates. Compare quadrature on the two triangles of each quartile cell at orders 16 and 32 with independent sampling of the joint density (eight fixed seeds, $2^{20}$ samples each). Require differences below $10^{-10}$ between quadratures and below 0.0015 between pooled simulation and quadrature for each mean and coherence coordinate. Simulations are consistency checks. Separately explore wrapping at $\omega L=\pi,2\pi$. This tests contact statistics under a specified phase law. A conventional device programmed with the same law predicts the same signal.
+
+## D1. Nonlinear fibre with a fixed intensity receiver
+
+Two coherent pulses at 1550 nm, 2 ns apart, have relative phase $\theta=\pm\pi/3$. Gaussian intensity standard deviation is 100 ps. Use a single 100 m nonlinear fibre, nonlinearity $10\ {\rm W^{-1}km^{-1}}$, power attenuation 1 dB/km and $\beta_2=1\ {\rm ps^2/km}$. These are illustrative inputs. Change the launch powers of the early and late pulses to $(0.60,0.60)$, $(0.58,0.62)$, $(0.30,0.90)$ or a reserved $(0.45,0.75)$ W. Reverse the order as a control. The phase label is withheld from the receiver. The total incident energy is fixed.
+
+With powers in watts, distance in km, time in ps, use $\partial_z A=-\alpha A/2-i\beta_2\partial_t^2 A/2+i\gamma |A|^2A$, with $\alpha=\log(10)/10$ per km. Propagate the isolated pulses separately. Match them in an ideal delay interferometer. The reading is the ratio of integrated $2\operatorname{Re}(A_{\rm late}\bar A_{\rm early})$ to integrated total intensity. First convolve both with a Gaussian impulse response of 15 ps standard deviation and integrate within 25 ps of the peak. Keep the receiver bias at zero. A known phase-shifted reference can already reveal the sign and is an alternative instrument.
+
+Use a per-reading budget 0.05. Predict overlap of the two phase labels for balanced and weak powers, and separation for both stronger settings. For late power larger, predict the positive-phase reading **below** the negative-phase reading by more than 0.50 on the strong setting and 0.25 on the reserved setting. Reverse that sign with the powers. At $\gamma=0$ predict no contrast at any power to $10^{-9}$. Require the point formula
+$$
+\frac{2\sqrt{P_eP_l}}{P_e+P_l}\cos[\theta+\gamma(P_l-P_e)(1-e^{-\alpha z})/\alpha]
+$$
+to agree with each integrated nominal reading within 0.03. Do not fit the reserved readings.
+
+Compare symmetric split steps at 32 and 64 slices with 1 and 0.5 ps samples on $[-1024,1024)$ ps, and the dispersionless analytic solution integrated through the same gate. Use trapezoidal endpoints. Allow four times the coarse-to-fine reading change plus $10^{-8}$ per fine reading. Compare against conventional self-phase modulation, a linear control and a static receiver bias. Explore 0.10 rad bias, a 100 ps detector width, and opposite calibration extremes for nonlinear gain (±5%), power imbalance (±5% of the difference) and attenuation (0.5 or 1.5 dB/km). Report pulse energy, a cost scenario and the error margin. A result here concerns this optical analogue alone. It does not realize the vector wave Hamiltonian or demonstrate new fundamental physics.
