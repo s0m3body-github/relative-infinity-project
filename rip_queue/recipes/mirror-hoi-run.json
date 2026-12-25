@@ -1,0 +1,34 @@
+{
+  "title": "Hoi measured power, complex spectra and filtered photon correlations",
+  "description": "Hoi measured power, complex spectra and filtered photon correlations",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "hoi-coherent-power",
+        "hoi-weak-magnitude",
+        "hoi-weak-phase",
+        "hoi-photon-correlations",
+        "p141",
+        "p129",
+        "p123",
+        "p117",
+        "p110",
+        "correlations",
+        "sensitivity",
+        "tests"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run the specified control",
+      "module": "synthesis.consolidation.world.relational.reflector.microwave",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

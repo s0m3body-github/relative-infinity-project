@@ -1,0 +1,33 @@
+{
+  "title": "Hoi measured power, complex spectra and filtered photon correlations",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "mirror-hoi-run",
+      "grid": {
+        "part": [
+          "hoi-coherent-power",
+          "hoi-weak-magnitude",
+          "hoi-weak-phase",
+          "hoi-photon-correlations",
+          "p141",
+          "p129",
+          "p123",
+          "p117",
+          "p110",
+          "correlations",
+          "sensitivity",
+          "tests"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "mirror-hoi-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

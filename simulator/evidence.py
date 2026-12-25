@@ -1992,6 +1992,12 @@ CASES = (
 
 
 def evaluate(preparation="ideal", case=None):
+    if case is not None and case.startswith("hoi-"):
+        from .hoi import report
+        if preparation not in ("ideal", "stage-survival"):
+            raise ValueError("Unknown preparation")
+        return [report(case)]
+
     from quantum.electron_current.collision_light.response.pair_contact import measurements as pair_contact
     from quantum.electron_current.collision_light.response.separated_pair import measurements as separated_pair
     from quantum.electron_current.collision_light.response.distorted_return import measurements as distorted_return

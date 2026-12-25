@@ -14,6 +14,7 @@ from gravity.static_fields.finite_gravity import rational
 from quantum.electron_current.hajduch_electron_current import ONE, norm
 
 from .evidence import CASES, evaluate
+from .hoi import CASES as MICROWAVE
 from .local import ZERO, exchange
 
 
@@ -68,7 +69,10 @@ def main():
     check.add_argument(
         "--preparation", choices=["ideal", "stage-survival"], default="ideal"
     )
-    check.add_argument("--case", choices=CASES, help="run a single measurement fixture")
+    selection = check.add_mutually_exclusive_group()
+    selection.add_argument("--case", choices=CASES+MICROWAVE, help="run a single measurement fixture")
+    selection.add_argument("--include-supplements", action="store_true",
+                           help="include the microwave supplement alongside the frozen register")
     output = check.add_mutually_exclusive_group()
     output.add_argument(
         "--table",
@@ -116,6 +120,9 @@ def main():
         print(f"Net A to B = {float(sent):.9f} excitation quanta")
         return 0
     reports = evaluate(args.preparation, args.case)
+    if args.include_supplements:
+        for case in MICROWAVE:
+            reports.extend(evaluate(args.preparation, case))
     if args.json:
         print(
             json.dumps(
