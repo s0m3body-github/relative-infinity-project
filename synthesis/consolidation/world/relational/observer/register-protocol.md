@@ -1,0 +1,26 @@
+# Can a material record make a later decision?
+
+**25 December 2026 · Numerical forecast · Distinct finite Hamiltonian control**
+
+[Recoil and memory](protocol.md) · [Motivation](../reflector/README.md)
+
+An isolated storage oscillator has a periodic readout. Use a pair of equal-frequency modes to store a relative orientation that survives arbitrary waits. This is a separate, nonrelativistic Hamiltonian apparatus. It tests a possible physical construction of the counter, readout, action and reset. It does not assert that a wave mirror already supplies these carriers.
+
+## A prepared finite apparatus
+
+Take free particles in one spatial dimension, with kinetic energy p²/(2m). The body mass is 10. Its two unit-frequency modes have complex coordinates a=(q+ip)/√2, free energy N = |a₁|²+|a₂|² and initially a=(1,0). The common phase freely advances. Define C = |a₁|²−|a₂|², S = 2 Re(a₁* a₂) and J = 2 Im(a₁* a₂). Under the Hamiltonian J the two amplitudes rotate by one radian per unit time. A rotation θ advances the (C,S) angle by 2θ. Each carrier has a trajectory and the internal modes it needs. Each local coupling depends on separation through w(r) = cos²(πr/2) on |r| < 1 and zero elsewhere. The area is one. All forces are reciprocal. No externally switched term.
+
+* A unit-mass write carrier initially moving at speed one couples by (π/9) w C_writer J_body. Its C is one for a full pulse and zero for a matched bypass pulse of identical energy in the other polarization basis. Both polarizations are real. With J_body = 0 the force vanishes and each full traversal advances the record by one ninth of the circle. Test nonzero J as a backreaction control.
+* A subsequent mass-two reader at unit speed carries two additional oscillator pairs, each initially at angle π/4 and norm one. The interaction is (π/6) w (C_body J₁ + S_body J₂). The two output population differences (second minus first) should be sin(π C_body/3) and sin(π S_body/3). Infer the nearest ninth from these channels alone. No access to writer labels or expected arrival times.
+* A downstream mass-one target at rest interacts only with the first reader pair by a barrier (2/3) w |a₂|². The relative kinetic energy is 1/3. Above threshold the bodies reverse their relative velocity and the target should leave at speed 4/3. Below it the bodies pass and the target should stay at rest. This tests transfer of momentum and choice of mechanical action by the record. No decision branch in the evolution.
+* A fresh unit-mass blank at speed one can carry away the old record. Couple it by (π/2) w times the sum over corresponding body and blank modes of 2 Im(a_body* a_blank). For matched phases, the interaction exchanges the states up to sign. Count the initial coherent blank, motion, outgoing state, extra carriers and all mechanical energy. This is reversible transfer, with no free erasure. Test a second exposure and decision with the same body, a second reader and a second target. Account for all additional resources. Also test omission of the blank.
+
+All incident times are prepared by initial positions. Storage and decision have no access to a schedule, reference trajectory, global time, or data log. Compare two initially identical bodies with the same train of eight equal-energy carriers differing only in which carry a write polarization. At the quiet comparison cut require identical body position, centre momentum, rest-mode energy and nearby external preparations. Distant outgoing carriers may retain history. Test the causal role of the memory by giving the subsequent reader and target identical initial conditions.
+
+## Tests
+
+Use counts 0–8 and adverse 9, missing and additional pulses, no carriers, bypass, random spacings, independently perturbed amplitudes within 1% in writer **action**, a 1% common endpoint error in either direction and a larger adverse miscalibration. Include a held-out seeded order and signs of changes, an idle interval of at least 1000 time units in a separate check, and disturbance of conjugate momentum. Compare matched data and deliberately unbalanced costs separately.
+
+Expect all nine nominal cases to be recovered with independent bounded errors of 0.01 in each reader output. Test the complete error boxes by inverting the sine on its principal interval and bounding the angle, not just sampling corners. Require the nominal decision for counts 0, 1, 2, 7 and 8 to give target speed 4/3 and for 3 through 6 to give zero. Test the 1% controls with the same decoder. Nine pulses should alias zero. A missing reset should retain the earlier orientation. The first output must have departed before reuse. No recovery of discharged resources is assumed.
+
+Use symmetric Hamiltonian splitting with at least two step sizes. Require relative energy residual below 10⁻⁵ of the initial assembly energy, absolute momentum error below 10⁻⁸, and changes of decoded channel values and final target velocities below 10⁻⁴. Use further refinement for failed numerical checks. Separate imperfect initial state, finite precision, rail selection, degenerate mode symmetry and lack of a bath from the behavior being tested. Record zero input, pulse additions and omissions as physical controls. No permanent stability against arbitrary perturbations or claim of empirical unification follows.
