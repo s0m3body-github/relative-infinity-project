@@ -78,8 +78,8 @@ def solve(energy,L,g,step,windows):
     cursor = np.zeros(2,dtype=np.int64)
     escaped = np.zeros(2)
     emitted = np.zeros(2)
-    sums = np.zeros((2,2))
-    records = np.empty((2,8,4))
+    sums = np.zeros((2,3))
+    records = np.empty((2,8,7))
     field = np.zeros((2,3),dtype=np.complex128)
     spent = np.zeros(2)
     me,mp,margin = 0.,0.,float(L)
@@ -104,6 +104,7 @@ def solve(energy,L,g,step,windows):
         for i in range(2):
             old = state[i]
             z,leak,back,received,moment = advance(old,field[i,0],field[i,1],field[i,2],lam,step)
+            lab = step*(abs(field[i,0])**2+4*abs(field[i,1])**2+abs(field[i,2])**2)/6
             state[i] = z
             q,v,eta,r,t = z
             # Split the integrated receipt at the recording window. Keep
@@ -115,12 +116,18 @@ def solve(energy,L,g,step,windows):
                 records[i,count,1] = sums[i,1]+portion*moment
                 records[i,count,2] = emitted[i]+portion*back
                 records[i,count,3] = escaped[i]+portion*leak
+                records[i,count,4] = sums[i,2]+portion*lab
+                records[i,count,5] = old[2]+portion*(eta-old[2])
+                previous = .5*(abs(old[0])**2+abs(old[1])**2)
+                records[i,count,6] = previous+portion*(.5*(abs(q)**2+abs(v)**2)-previous)
                 numbers[i] += 1
                 sums[i,0] = (1-portion)*received
                 sums[i,1] = (1-portion)*moment
+                sums[i,2] = (1-portion)*lab
             else:
                 sums[i,0] += received
                 sums[i,1] += moment
+                sums[i,2] += lab
             escaped[i] += leak
             emitted[i] += back
             inward = lam*v/(2*exp(eta))
@@ -149,5 +156,5 @@ def propagate(k,length,g,resolution,windows):
     rows,summary = solve(k,float(length),float(g),1./resolution,np.array(windows).reshape(2,8))
     for side in range(2):
         for i in range(8):
-            yield from (side,i,*map(float,rows[side,i]))
+            yield from (side,i,*map(float,rows[side,i,:4]))
     yield from map(float,summary)

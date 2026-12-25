@@ -1,0 +1,33 @@
+{
+  "title": "Refine the oscillator clocks and score both measures of incoming energy",
+  "description": "Refine the oscillator clocks and score both measures of incoming energy",
+  "memory_class": "medium",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "e2-512-g64",
+        "e2-512-g32",
+        "e2-512-g16",
+        "e2-128-g64",
+        "e2-128-g32",
+        "e2-128-g16",
+        "e2-128-g1",
+        "e2-128-g0.25",
+        "e4-128-g16",
+        "e4-512-g16",
+        "tests"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run the specified control",
+      "module": "synthesis.consolidation.world.relational.reflector.flux",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

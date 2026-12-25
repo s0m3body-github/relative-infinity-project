@@ -1,0 +1,32 @@
+{
+  "title": "Refine the oscillator clocks and score both measures of incoming energy",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "mirror-flux-run",
+      "grid": {
+        "part": [
+          "e2-512-g64",
+          "e2-512-g32",
+          "e2-512-g16",
+          "e2-128-g64",
+          "e2-128-g32",
+          "e2-128-g16",
+          "e2-128-g1",
+          "e2-128-g0.25",
+          "e4-128-g16",
+          "e4-512-g16",
+          "tests"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "mirror-flux-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}
