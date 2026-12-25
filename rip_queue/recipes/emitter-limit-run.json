@@ -1,0 +1,79 @@
+{
+  "title": "Test ground radiation, packet speeds and angular transport across four spatial bands",
+  "description": "Test ground radiation, packet speeds and angular transport across four spatial bands",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "ideal",
+        "stage-survival",
+        "control",
+        "tests",
+        "regression",
+        "band-0",
+        "band-1",
+        "band-2",
+        "band-3",
+        "ion-0-0-0",
+        "ion-0-0-1",
+        "ion-0-1-0",
+        "ion-0-1-1",
+        "ion-0-2-0",
+        "ion-0-2-1",
+        "ion-0-3-0",
+        "ion-0-3-1",
+        "ion-0-4-0",
+        "ion-0-4-1",
+        "ion-0-5-0",
+        "ion-0-5-1",
+        "ion-1-0-0",
+        "ion-1-0-1",
+        "ion-1-1-0",
+        "ion-1-1-1",
+        "ion-1-2-0",
+        "ion-1-2-1",
+        "ion-1-3-0",
+        "ion-1-3-1",
+        "ion-1-4-0",
+        "ion-1-4-1",
+        "ion-1-5-0",
+        "ion-1-5-1",
+        "ion-2-0-0",
+        "ion-2-0-1",
+        "ion-2-1-0",
+        "ion-2-1-1",
+        "ion-2-2-0",
+        "ion-2-2-1",
+        "ion-2-3-0",
+        "ion-2-3-1",
+        "ion-2-4-0",
+        "ion-2-4-1",
+        "ion-2-5-0",
+        "ion-2-5-1",
+        "ion-3-0-0",
+        "ion-3-0-1",
+        "ion-3-1-0",
+        "ion-3-1-1",
+        "ion-3-2-0",
+        "ion-3-2-1",
+        "ion-3-3-0",
+        "ion-3-3-1",
+        "ion-3-4-0",
+        "ion-3-4-1",
+        "ion-3-5-0",
+        "ion-3-5-1"
+      ],
+      "default": "ideal"
+    }
+  },
+  "steps": [
+    {
+      "name": "Calculate one registered comparison",
+      "module": "quantum.electron_current.radiation.moving.limit",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

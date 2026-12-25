@@ -1,5 +1,7 @@
 # What would count as recovering QED with Hajduch?
 
+The [moving-emitter study](../electron_current/radiation/moving/README.md) tests one spatial derivative in a moving clock and a regulated one-loop magnetic moment integral. It recovers the leading continuum coefficient using a supplied QED state. The [stress comparison](../electron_current/radiation/moving/derivation.md#virtual-photons-and-stress) also needs the photon contribution. A common microscopic current remains open.
+
 A shielded magnet gives a relative electron phase. An electron trap gives a dimensionless magnetic moment. Hajduch can represent the phase classes exactly with finite local exchanges. Deriving the magnetic moment requires a law for interacting charge and light with the charge fixed independently. The gravitational clock transfer alone supplies neither the current nor its coupling strength. [Electron current and eleven-field covariance](../electron_current/README.md) · [Finite electron-current paper](../electron_current/Hajduch_Finite_Electron_Current.pdf)
 
 Applying the electric dipole twice predicts two-photon decays in metastable atoms and the joint polarization of coincident deuterium photons. The argon discrepancy identifies a measurable limit of that nonrelativistic model. [Rates and coincidence measurements](two_photon/README.md)
