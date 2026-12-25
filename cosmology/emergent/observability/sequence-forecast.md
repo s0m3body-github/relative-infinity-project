@@ -1,0 +1,23 @@
+# Which relations survive a hidden orientation?
+
+**Relative Infinity™ · 25 December 2026 UTC**
+
+Martin Hajduch proposed testing whether a physical pilot can restore predictive ability, including the hidden half-turn control. OpenAI Codex contributed this closing test. The earlier [transfer](transfer-forecast.md) at energy 32 identified individual signs with an anchored pilot. The [pilot-error study](anchor-forecast.md) passed 20 first signs through $22.5^\circ$ and blocked 35 third-use histories on momentum. These records motivate the new comparison. Their reanalysis is retrospective. No new energy-24 histories have been run.
+
+## Primary test
+
+Keep the [three-use apparatus](restore-forecast.md), calibration, deadlines and all physical ledgers. Change the normalized incident controller energy to **24** at unit speed. Begin with either old offset $\pm\pi/2$ plus one installation error $\pm\pi/192$. The pilot starts at zero. Independently choose a common frame shift of zero or $\pi$ for the apparatus and pilot, once for the whole three-shot history. All choices and the eight fresh sign strings are equiprobable. The old scalar calibration is unchanged. Simulate both orientations explicitly. The receiver gets only the use number and the sampled oscillator records. No sign, orientation, energy, arrival or rotor tags.
+
+Run the frozen [timed-only decoder](transfer-forecast.md) separately at each use to get three apparent labels $L_i$. Predict $S_1 S_2=L_1L_2$ and $S_2 S_3=L_2 L_3$. Use the table unchanged and the four original meshes. The error radius per record is $10^{-6}$ plus $10^{-10}$ plus four times the largest discrepancy from fine Fourier across all 49 samples of the two channels. Decode only the 33 late samples. For each constituent decision require a margin greater than twice its radius. For a wrong robust product record a refutation. Unclear margins, a missing reading or a failed fine balance leave full certification open. Give each of 64 histories equal weight. Shared prefixes are dependent.
+
+1. Predict both products robustly correct on every history. Require all four product classes represented and separated across every different-class pair by more than the summed per-shot radii somewhere in the available history. Report signed margins and location of the weakest pair. Also score the first two uses separately.
+2. Predict equality of every paired record for opposite orientation and inverted signs, including the full history, to $10^{-8}$ on each mesh. Check timing, relative excursion and work symmetry. Without an orientation tag, any individual label and the whole string have at most 50% optimal success under equal weights and symmetric noise. A known **first label** should be sufficient and one extra binary label necessary for exact reconstruction when the two products are recovered. This label is side information, not a free physical measurement.
+3. As a control, retain an anchored orientation and compare the true labels to the same frozen rule. Also report the loss of information for a synthetic record channel independently reversed on each use. Keep this last comparison analytical. Independent rotations of the actual retained apparatus need not erase all physical memory.
+
+Preserve the original fine-ledger thresholds of $10^{-6}$ and early silence $10^{-8}$. Include all installation fluxes, energy, recoil and failed branches. The relational prediction concerns this finite ensemble. The bound for $N$ fair signs concerns one shared hidden symmetry and does not guarantee its attainment.
+
+## Separate check and adverse histories
+
+An additional implementation receives equations and observation times without target scores or project solver code. Recompute from the original calibration at 64 and 96 cells per unit on the unshifted half of the new histories. Require the 96-cell peak absolute trace difference from the primary fine solver below $10^{-6}$, consistency of decisions, no missed gates and improvement or an already sub-$10^{-8}$ difference at 64. Keep the main and auxiliary scores separate. AI-internal replication does not substitute for external review.
+
+Reanalyse all 144 old pilot branches for sign products using their actual histories, retaining every original invalid prefix. The endpoint comparison may be incomplete. For the 35 failed third uses and matched controls, replay with increased Fourier resolution, unwrapped phase gradients, spectral tails and a signed momentum budget. A finer calculation cannot retroactively pass a failed mesh. Report any cases still blocked. No fitting or extension of the mechanical law.
