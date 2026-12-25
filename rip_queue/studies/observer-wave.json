@@ -1,0 +1,46 @@
+{
+  "title": "Can a retained polarization route a later wave on one recoiling face?",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observer-wave-run",
+      "grid": {
+        "part": [
+          "main-plus",
+          "main-minus",
+          "wait-plus",
+          "wait-minus",
+          "low-plus",
+          "low-minus",
+          "high-plus",
+          "high-minus",
+          "absent-plus",
+          "repeat-plus",
+          "repeat-minus",
+          "opposite-plus",
+          "opposite-minus",
+          "disabled-plus",
+          "disabled-minus",
+          "dark-plus",
+          "dark-minus",
+          "spin-plus",
+          "spin-minus",
+          "g16-plus",
+          "g16-minus",
+          "g64-plus",
+          "g64-minus",
+          "empty-plus",
+          "tests"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "observer-wave-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

@@ -8,6 +8,8 @@ The central project is to build an executable physical theory. Martin Hajduch as
 
 ## What one simulated world owes its observers
 
+The [observer and observation models](observation.md) separate objective evolution, accessible records and inference. For each new instrument, name the subsystem that carries its record. Test whether two worlds with the same complete observer state and subsequent physical inputs give the same observer behaviour. Keep a second control in which only a displayed reading agrees. An external decoder can audit the simulation. A physical decision must arise within the dynamics.
+
 | Principle | Implementation test |
 |---|---|
 | Objective reality | Specify the initial state, incoming influences and boundary conditions before selecting output. Discarding a log must leave future motion unchanged. Physically adding a detector may change it. |
