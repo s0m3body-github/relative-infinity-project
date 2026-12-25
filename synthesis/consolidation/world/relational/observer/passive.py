@@ -8,7 +8,7 @@ from scipy.integrate import quad, solve_ivp
 from ..reflector.batch import run, tests
 
 HERE = Path(__file__).parent
-FILES = [HERE/s for s in ("protocol.md","protocol-push.json","microwave-protocol.md","test_passive.py",
+FILES = [HERE/s for s in ("protocol.md","protocol-push.json","correction-push.json","microwave-protocol.md","test_passive.py",
                           "../reflector/mirror-hoi.json")]
 PERIOD = 384.
 D = 48.
