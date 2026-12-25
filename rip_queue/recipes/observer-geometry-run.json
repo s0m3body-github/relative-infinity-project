@@ -1,0 +1,50 @@
+{
+  "title": "Test one physical S contact and compare two and seven equal-action histories",
+  "description": "Test one physical S contact and compare two and seven equal-action histories",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "s-0",
+        "matched-0",
+        "fault-0",
+        "s-1",
+        "matched-1",
+        "fault-1",
+        "s-2",
+        "matched-2",
+        "fault-2",
+        "s-3",
+        "matched-3",
+        "fault-3",
+        "s-4",
+        "matched-4",
+        "fault-4",
+        "s-5",
+        "matched-5",
+        "fault-5",
+        "s-6",
+        "matched-6",
+        "fault-6",
+        "s-7",
+        "matched-7",
+        "fault-7",
+        "s-8",
+        "matched-8",
+        "fault-8",
+        "tests"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run the specified control",
+      "module": "synthesis.consolidation.world.relational.observer.geometry",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
