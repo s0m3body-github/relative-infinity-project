@@ -46,7 +46,7 @@ At $4c/5$, the traveling clock accumulates $3/5$ as much elapsed time as the lab
 
 ## What finite means
 
-A finite calculation specifies the observable, the allowed measurement, and the precision it must achieve. The project calls a representation limit a relative infinity when further refinement can be shown to stay below that tolerance for the specified observations. The phrase has precedent in cosmology. [Tavakol and Gironi](https://doi.org/10.1007/s10699-016-9499-2)
+How much detail does a calculation need? Specify the observable, the measurement protocol and the allowed error. Then prove that the chosen finite representation meets that tolerance for every allowed reading. A more sensitive instrument may require a larger representation. [Finite approximations and error bounds](../../foundations/finite_math/relative_infinity_research_notes.md#12-how-much-detail-is-enough)
 
 The physically necessary information can change with the measurement. Once an emitted dipole photon's polarization is known in a selected scattering bin, three bytes suffice to preserve each ideal binary analyzer probability to within 0.00340. Predicting that polarization from the incoming particles requires a collision calculation.
 

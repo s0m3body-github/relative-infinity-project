@@ -1,5 +1,9 @@
 # Release notes
 
+## 25 December 2026 · Relative Infinity™
+
+[Relative Infinity](README.md) names the research programme. Hajduch’s theory is the founding proposal. The [Active Observability guide](cosmology/emergent/observability/README.md) connects the registered protocols to Hidden Phase and Extended Clocks. The [finite mathematics notes](foundations/finite_math/relative_infinity_research_notes.md) now name the bounds by the quantities they describe.
+
 ## 25 December 2026 · Research statement
 
 The [revised formulation](foundations/five_dimensional_model/five_dimensional_process_model.md#current-research-statement) puts physical observability, predictive information and the cost of intervention at the centre of the project. It separates the testable questions from the conjectures about dimensions, time and cosmic reversal. The [original first-person statement](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice) remains in the document and in the 24 December release. The articles, measurement scores and registered forecasts are unchanged.

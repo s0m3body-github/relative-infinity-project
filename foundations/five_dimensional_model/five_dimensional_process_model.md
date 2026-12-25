@@ -2,9 +2,11 @@
 
 ## Current research statement
 
-**25 December 2026 · Physical Observability and Predictive Information**
+**25 December 2026 · Relative Infinity™ · Physical Observability and Predictive Information**
 
 **We propose that the same local exchanges that change matter should also explain what a clock counts, how a body moves and what a detector receives.** A measurement is itself a physical interaction. We ask which differences a particular instrument can reveal, what it must do to reveal them, and how much the answer matters for a later prediction.
+
+A candidate mechanism must account for energy and momentum throughout the interaction, reproduce established measurements within their uncertainties and make a prediction that distinguishes it from a competing explanation. Compare both predictions using the same measurements, independently calibrated inputs and a criterion fixed in advance.
 
 Imagine two wave clocks that tick at the same frequency and show the same brightness. Can we predict where each will be after a change in its surroundings? If their positions could separate, a short pulse might reveal a difference that resting measurements miss. The pulse also changes the clock. To predict the undisturbed motion we would need either a reproducibly prepared copy or a justified way to infer the undisturbed history from the disturbed one.
 
@@ -20,7 +22,9 @@ Martin Hajduch’s [original formulation](https://github.com/s0m3body-github/rel
 | Time as a comparison of changes | Name the two events, the reference process and the count or phase between them. The claim that physics can dispense with an independent time dimension needs a further derivation. |
 | Cosmic contraction and a bounce | The [worked example](#a-mathematical-example) assumes a closed, homogeneous universe filled with pressureless matter and a maximum radius. A high-density correction and a rule for continuing through the turning points produce the bounce. Whether these assumptions describe our universe remains open. |
 
-Even an observable local variable can be a property of matter or a field. Calling it an independent dimension would require a mathematical account of how it transforms, what can vary independently and what physical distinction follows. A bound on the bits a predictor needs concerns the predictor’s task. It supplies no measurement of a clock’s internal capacity.
+**What is the smallest physical state that suffices to predict the readings?** Hold the law, incoming influences and proposed state fixed. If two admissible preparations still give incompatible predictions, identify what the description left out. A field can carry independent initial data. An internal degree of freedom can vary within a body. A derived quantity follows from other variables, a coordinate labels events, and a detector record depends on what the instrument receives.
+
+Even an independently measurable variable would need a further argument to qualify as a spacetime dimension. Specify how it transforms and which observations require that geometry. A bound on the bits a predictor needs concerns the prediction task. It supplies no measurement of a clock’s internal capacity.
 
 ### A test another researcher can make
 

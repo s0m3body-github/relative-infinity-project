@@ -1,8 +1,15 @@
-# Relative Infinity Project · Hajduch’s theory
+# Relative Infinity™
 
-**Martin Hajduch** · Founder of the Relative Infinity Project and originator of the physical proposal
+Relative Infinity is a scientific research programme investigating the relationships between **physical change, time, motion, observation and information**. Martin Hajduch founded the programme and proposed its original physical theory.
 
-**If two clocks tick alike, what else must we know to predict whether they will move alike?** We study what an observer can measure, which physical interactions reveal a hidden difference and how much information is needed to predict a later reading.
+We develop mathematical models, publish predictions that can be proved wrong and seek independent experimental validation. As the evidence changes, we revise or reject individual hypotheses. We keep the original proposals and the tests that challenged them available for others to check.
+
+| Theory and research | Central question |
+|---|---|
+| [Hajduch’s theory](foundations/five_dimensional_model/five_dimensional_process_model.md#current-research-statement) · Founding physical proposal | Can the same local exchanges explain how matter changes, what a clock counts, how a body moves and what a detector receives? |
+| [Hidden Phase](foundations/hidden_phase/README.md) · Predictive information | What must we remember about a wave today to predict what a detector will measure tomorrow? |
+| [Extended Clocks](cosmology/emergent/extended-clocks/README.md) · Physical timekeeping | If two clocks tick alike, must they move alike? |
+| [Active Observability](cosmology/emergent/observability/README.md) · Physical intervention | What can a probe reveal that a resting measurement misses, and what does the probe change in the process? |
 
 Martin Hajduch’s original 5D proposal brought together three spatial dimensions, computational capacity and gravitational potential. The current programme asks which of these ingredients a physical model needs and how to test them. Whether the last two are independent dimensions remains open.
 
@@ -78,7 +85,7 @@ We ask whether the same exchanges between neighbouring regions can explain the t
 2. **Measurement.** Specify the signals, calibration and precision of each receiver. Reading an existing record leaves that history intact. Sending a pulse can change the system. Include the pulse in the dynamics and account for its disturbance, work and momentum transfer.
 3. **Prediction.** Choose the future reading, deadline and allowed error. Can one forecast cover every preparation consistent with the record? [A test using two differently prepared copies](cosmology/emergent/observability/ambiguity-forecast.md)
 
-We call a limit a **relative infinity** when we can show that adding more detail changes the prediction by less than a specified measurement tolerance. [Explore the role of precision](repo/publication/basics.md)
+How much detail does a prediction need? For each allowed measurement, we seek a finite calculation with a checkable bound on its error. A new measurement can change how much detail matters. [Explore the role of precision](repo/publication/basics.md)
 
 One important limit follows immediately. If every local process slows by exactly the same factor, the ratio of two local clock rates stays the same. We need a physical law that tells us which comparison can reveal the proposed limit.
 

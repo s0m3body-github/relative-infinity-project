@@ -1,12 +1,11 @@
-# Relative Infinity
+# Finite mathematics at Relative Infinity™
 
-**Working research document · v0.1 baseline with dated follow-ups**  
-**Last updated:** 3 December 2026  
-**Status:** Exploratory research program and technical notes; **not** a peer-reviewed paper or a completed new foundation for mathematics.
+**Working research notes · v0.1 baseline with dated follow-ups**
+**Terminology updated 25 December 2026**
 
-> **Central idea.** We do not need to assume *absolute mathematical infinity* merely to obtain mathematical predictions that are “infinite enough” for phenomena in the real world. The proposed **relative infinity** is a **finite, explicitly constructible bound**, selected in relation to the physical observations under consideration. The goal is to identify which mathematics requires actual infinity and which can be reconstructed, with certified accuracy, from finite objects and operations.
+Can a finite calculation predict every observation allowed by a specified set of physical resources? This part of the [Relative Infinity research programme](../../README.md) asks when we can replace an infinite mathematical description with a finite construction and prove an error bound for each allowed reading.
 
-These notes define observational equivalence, construct finite examples and identify which physical resource limits remain unknown. It is intended to be editable and should retain unsuccessful attempts and corrections as the project evolves.
+These exploratory notes define observational equivalence, construct finite examples and identify which physical resource limits remain unknown. The general question remains open.
 
 ---
 
@@ -18,13 +17,11 @@ Can we develop a mathematical framework that describes **every physically distin
 
 This asks for more than using finite computers to approximate ordinary mathematics. We want an **internally finitary theory**: mathematical objects, procedures, and accuracy certificates should be expressible and justified by finite constructions. The bounds are not to be arbitrary engineering choices; they should be parameters representing physical limitations on possible observation, even if their actual values are currently unknown.
 
-### 1.2 What “relative infinity” means in this project
+### 1.2 How much detail is enough?
 
-Given an observable or class of observables, an observation protocol, finite resource bounds, and allowable observational discrepancy, a **relative infinity** is a sufficiently large *finite* mathematical bound that makes further enlargement observationally irrelevant within those conditions.
+Fix the observable, the measurement protocol, the available resources and the allowed error. A finite size bound is sufficient if a proof shows that the resulting representation meets the error criterion for every allowed observation.
 
-Example: if one million elements suffice to predict every allowed measurement of a system with error below its physically distinguishable threshold, one million may act as *relative infinity* for that application. For a different application, the bound might be a trillion. Neither number is literally infinite.
-
-This is **not** a general declaration that a large finite number equals the usual mathematical infinity. The adequacy of a bound is a **theorem to prove for each class of observations**, not a convention that makes any big number sufficient.
+For example, a model with a million elements might suffice for one detector. A second detector that resolves finer detail could require a larger model. Each bound needs its own justification. The broader aim is a construction that works for arbitrary admissible finite resource limits.
 
 ### 1.3 The thesis, in two distinct parts
 
@@ -46,7 +43,7 @@ A new stationary clock has an exact stopping rule. One empty-network response is
 - An atomic electric-dipole photon now gives a constructive finite example for every ideal binary polarization analyzer at one selected collision bin. The scattering input to that calculation has an open truncation error. [Protocol, tolerance and proof](../../quantum/electron_current/collision_light/derivation.md#what-can-be-discarded-after-the-collision)
 - We have a **candidate general finite-size bound** for one particular magnetization-threshold observable; its Python implementation passes its included exact-rational checks, but the proof **needs independent mathematical review** before any claim of a verified theorem or novelty.
 - We have **not** shown a complete relative-infinity formulation of a physical theory, all observables, quantum field theory, gravity, or all of physics.
-- Several related mathematical programs already exist. The **exact terminology** “relative infinity” is also not new; what might be distinct is a unification of finitary mathematics with physically resource-bounded observational equivalence.
+- Several mathematical programmes address related questions. Section 12 reviews earlier uses of the phrase “relative infinity” and work on finite constructions and observational equivalence.
 
 ---
 
@@ -565,7 +562,7 @@ Reza Tavakol and Fabio Gironi used the term **relative infinity** in their prepr
 - Preprint: https://arxiv.org/abs/1604.06773
 - Publication record: https://philpapers.org/rec/TAVTIT
 
-**Naming decision:** Retain **Relative Infinity** as the working name because it expresses the research motivation. Do not claim to have coined it; explain the proposed technical meaning and how it differs from the literature.
+**Relative Infinity™** is the name and trademark of the research programme. Earlier uses of the phrase are part of the literature. Here we describe the mathematical quantities directly as model sizes, resource limits or error bounds.
 
 ### 12.2 Especially relevant existing research
 
@@ -645,7 +642,7 @@ Reproducibility note: the four scripts were inspected and their included tests r
 | Term | Working meaning |
 |---|---|
 | **Absolute infinity** | Completed infinite sets/structures or unbounded limits as foundational objects in conventional mathematical descriptions |
-| **Relative infinity** | A sufficiently large but finite bound whose adequacy is established for specified physically admissible observations |
+| **Sufficient model size** | A finite size proved adequate for the specified observations, resources and tolerance |
 | **Certified finite approximation** | A finite computation accompanied by a checkable finite error guarantee |
 | **Observational equivalence** | Inability of allowed physical protocols to distinguish specified predictions beyond a declared criterion |
 | **Physical parameter** | An unknown but assumed finite/positive bound on physically possible observation or resources |
@@ -655,7 +652,7 @@ Reproducibility note: the four scripts were inspected and their included tests r
 
 **Decisions already made**
 
-- Keep the name **Relative Infinity** for now.
+- Use **Relative Infinity** for the programme. Name the quantity being bounded and state the measurement protocol.
 - Do **not** prohibit or declare false the mathematics of actual infinity; aim to identify what physical observation truly requires.
 - Treat unknown physical limits as **symbolic finite parameters** and try to minimize their independent number.
 - Base equivalence on **physically possible distinction**, not merely today's instrument precision.
@@ -668,7 +665,7 @@ Reproducibility note: the four scripts were inspected and their included tests r
 
 ## 16. One-paragraph statement for prospective collaborators
 
-> **Relative Infinity** is an exploratory research program asking whether the physically observable content of mathematical physics can be expressed without completed infinite objects. The proposed approach replaces absolute infinity, where possible, with finite model sizes and finite computations chosen relative to symbolic bounds on observation time, accessible region, energy, and distinguishability. A valid construction must work for arbitrary admissible finite parameter values and return a checkable certificate that the resulting predictions are observationally adequate. We are developing exact-rational numerical tools and testing the idea on the critical Curie–Weiss model. The current work is preliminary: finitary calculations and a candidate single-observable size bound exist, but the underlying formal system, comprehensive observational equivalence, physical parameter reduction, and any claim of novelty remain open.
+> Our finite mathematics research at **Relative Infinity** asks which physical predictions can be made without assuming completed infinite objects. We seek constructions that take finite limits on observation time, accessible region, energy and distinguishability as inputs and return a finite model with a checkable error bound. We are testing exact rational calculations on the critical Curie–Weiss model. We have a candidate size bound for one observable. The general construction, the physical limits it requires and its novelty all remain open.
 
 ---
 
