@@ -1,0 +1,9 @@
+{
+  "title": "Audit both simulator preparations alongside the physical assumptions",
+  "stages": [
+    {"name": "tests", "recipe": "simulator-tests", "grid": {}},
+    {"name": "measure", "recipe": "measurement-replay", "grid": {"case": ["all"], "preparation": ["ideal", "stage-survival"]}},
+    {"name": "parity", "recipe": "parity-register", "grid": {"preparation": ["ideal", "stage-survival"]}},
+    {"name": "audit", "recipe": "world-relational-register", "grid": {}, "after": ["tests", "measure", "parity"]}
+  ]
+}

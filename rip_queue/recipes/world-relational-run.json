@@ -1,0 +1,11 @@
+{
+  "title": "Compare internal clocks and a returning light pulse",
+  "description": "Use the same finite exchange at five boosts and four choices of evolution parameter. Keep stationary and laboratory limits separate.",
+  "memory_class": "light",
+  "parameters": {
+    "part": {"type": "choice", "choices": ["mass1-e6", "mass1-e4", "mass1-e3", "mass1-e2", "mass3-e6", "mass3-e4", "mass3-e3", "mass3-e2", "orbit", "laboratory", "tests"], "default": "tests"}
+  },
+  "steps": [
+    {"name": "Evolve and read the selected controls", "module": "synthesis.consolidation.world.relational.audit", "args": ["{part}"]}
+  ]
+}

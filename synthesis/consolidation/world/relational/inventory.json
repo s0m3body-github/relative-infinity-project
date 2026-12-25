@@ -1,0 +1,44 @@
+{
+  "scope": "First exchange model and its laboratory limits. A row is a named dependency. Grouped inputs retain their multiplicities and source records.",
+  "baseline": "simulator/world.py with synthesis/consolidation/world/readings.py",
+  "dependencies": {
+    "dispersion": ["law", "common", "E=f sqrt(m^2+(p/h)^2) for supported matter and rays. Includes a universal limiting speed."],
+    "transport": ["law", "common", "Canonical Hamilton evolution and conserved stationary energy between contacts."],
+    "vertex": ["law", "common", "Conserve the incoming and outgoing local four-momentum. Excitation adds internal mass."],
+    "action": ["law", "exchange", "Each body carries a linear internal action contribution to rest mass."],
+    "mirror": ["apparatus", "exchange", "Instant re-emission into the opposite direction with the original rest mass. No delay or absorption loss."],
+    "launch": ["initial", "exchange", "Separation 1 and left mass 1 in chosen units. Right mass, boost, launch energy and both initial phases specified per trial. Source mass and right offset derived."],
+    "oscillators": ["calibration", "exchange", "Two nominal rates and two fixed gain factors. Both reads retain the integer cycle count."],
+    "bin": ["correction", "exchange", "1/256 cycle bins. Calibration mismatch and loss of winding are adverse readouts."],
+    "exterior": ["law", "orbit", "Prescribed spherical f and h from Frame. Unit central mass. Recoil and source evolution omitted."],
+    "support": ["apparatus", "orbit", "Support at 8, radial pointing to a predicted meeting, immediate radial return and ideal phase pickup."],
+    "circular": ["initial", "orbit", "Three receiver radii and circular initial data. No eccentricity or detector load."],
+    "line": ["apparatus", "laboratory", "Resonance selects a repeatable rest-frame mass gap. Only line centres and stationary gradients are modelled."],
+    "beams": ["initial", "lithium", "Collinear opposed rays address the same velocity class. No transverse velocity distribution."],
+    "lines": ["calibration", "lithium", "Two external rest lines with uncertainties from Botermann Table I. The conditional calculation also uses the parallel beam."],
+    "selection": ["fit", "lithium", "One velocity nuisance parameter inferred from the frequency ratio. Product invariant cancels it. Conditional version uses only one beam."],
+    "laser-errors": ["correction", "lithium", "Use the earlier rho=0 and two-error criterion. Preserve corrected laser frequencies and quoted systematics."],
+    "fall": ["law", "gradient", "A stationary supported local frame where the drop acceleration fixes the log lapse gradient. First spatial derivative only."],
+    "gravimeters": ["calibration", "gradient", "One measured signed local acceleration per laboratory and the SI value of c. No redshift slope fitted."],
+    "array": ["apparatus", "gradient", "Equal lines, common stationary transfer, fixed supports and published height calibration. No reconstruction of atom preparation."],
+    "site-errors": ["correction", "gradient", "Use each site's two correlated published reductions and total errors. Carry the Madison systematic and original archive separately."],
+    "probe": ["limit", "laboratory", "Ignore cumulative recoil, linewidth selection and inhomogeneity beyond the published corrections."],
+    "zero-load": ["limit", "orbit", "Use infinitesimal signal energy in a static geometry. Circular timing is a mathematical check."]
+  },
+  "uses": {
+    "echo": ["common", "exchange"],
+    "orbit": ["common", "orbit"],
+    "lithium": ["common", "laboratory", "lithium"],
+    "madison-strontium-clock-gradient": ["common", "laboratory", "gradient"],
+    "boulder-strontium-clock-gradient": ["common", "laboratory", "gradient"]
+  },
+  "changes": [
+    ["clock slowdown", "already derived", "Frame.clock already follows from the mass derivative. The new action model makes the rate operational and adds calibration inputs."],
+    ["free reflection coefficient", "avoided", "An elastic return energy follows from the vertex once direction, immediate return and mass restoration are supplied. The old baseline had no finite mirror."],
+    ["independent Doppler correction", "avoided", "The invariant mass gap determines angle-dependent resonance. The old laboratory replay already used relativistic kinematics."],
+    ["fixed light clock period", "challenge", "An unloaded approximation to test against repeated recoil. Removing a failed approximation cannot earn a simplification credit."]
+  ],
+  "retired_assumptions": [],
+  "experiment_specific_law_branches": [],
+  "target_fitted_constants": []
+}
