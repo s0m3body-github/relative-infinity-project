@@ -1,0 +1,32 @@
+{
+  "title": "Count mechanical excitation episodes with only the local material clock",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "mirror-counter-run",
+      "grid": {
+        "part": [
+          "L512-g64",
+          "L512-g16",
+          "L512-g1",
+          "L512-g0.25",
+          "L512-g0",
+          "L128-g64",
+          "L128-g16",
+          "L128-g1",
+          "L128-g0.25",
+          "L128-g0",
+          "tests"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "mirror-counter-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

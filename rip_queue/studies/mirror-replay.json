@@ -1,0 +1,41 @@
+{
+  "title": "Check the reflector studies, preserve the failures and rerun selected records",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "mirror-replay-run",
+      "grid": {
+        "part": [
+          "tests",
+          "audit",
+          "packets_mass1-e2",
+          "packets_mass3-e6",
+          "field_fixed-16-quarter",
+          "field_free-16-dark",
+          "field_free-64-line-wide",
+          "field_fixed-64-low-unit",
+          "hoi_p141",
+          "hoi_p110",
+          "hoi_correlations",
+          "hoi_hoi-coherent-power",
+          "noise_SI-shared",
+          "noise_printed-cold",
+          "returns_e2-128-narrow",
+          "returns_e2-512-wide",
+          "flux_e2-512-g16",
+          "flux_e2-512-g64",
+          "counter_L512-g1",
+          "counter_L512-g64"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "mirror-replay-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

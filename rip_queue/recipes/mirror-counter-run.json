@@ -1,0 +1,33 @@
+{
+  "title": "Count mechanical excitation episodes with only the local material clock",
+  "description": "Count mechanical excitation episodes with only the local material clock",
+  "memory_class": "medium",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "L512-g64",
+        "L512-g16",
+        "L512-g1",
+        "L512-g0.25",
+        "L512-g0",
+        "L128-g64",
+        "L128-g16",
+        "L128-g1",
+        "L128-g0.25",
+        "L128-g0",
+        "tests"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run the specified control",
+      "module": "synthesis.consolidation.world.relational.reflector.counter",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
