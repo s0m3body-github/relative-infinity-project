@@ -1,0 +1,11 @@
+{
+  "title": "Count returns instead of advancing a coordinate clock",
+  "description": "Reconstruct both clock records using rational arithmetic, bound the resolution and link the existing comparisons to their scoped evidence.",
+  "memory_class": "light",
+  "parameters": {
+    "part": {"type": "choice", "choices": ["mass1-e6", "mass1-e4", "mass1-e3", "mass1-e2", "mass3-e6", "mass3-e4", "mass3-e3", "mass3-e2", "levels", "tests"], "default": "tests"}
+  },
+  "steps": [
+    {"name": "Use the registered launch and gains", "module": "synthesis.consolidation.world.relational.count", "args": ["{part}"]}
+  ]
+}
