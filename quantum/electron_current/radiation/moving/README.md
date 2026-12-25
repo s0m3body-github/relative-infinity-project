@@ -47,6 +47,8 @@ One derivative change suppresses a directional lifetime error and the leading lo
 
 The remote clock calculation uses the simulator's [stationary exterior](../../../../simulator/world.py). It tests frequency and lifetime consistency with a supplied gravitational field. Neither the source of that field nor orbital radiation follows from these calculations. The [individual relativity register](../../../../synthesis/relativity/individual/README.md), [QED targets](../../../electromagnetism/hajduch_qed.md) and [microwave discrepancies](../../../../synthesis/consolidation/world/relational/reflector/microwave.md) keep their previous assessments.
 
-## Next discriminating test
+## Does a composite ion follow this rule?
 
-Build a bound charged pair using the same spatial rule for each constituent, the binding energy and the emitted field. Determine its moving energy and current before using any clock data. At fixed energy and charge, vary the mass partition and binding. Check whether the point-ion prediction survives, whether current conservation holds at finite momentum transfer and whether the same stress accounts for recoil and the response to a weak external field. Keep the two failed pitches as controls. A different dispersion for each atom would add independent assumptions to the [simulator inventory](../../../../synthesis/consolidation/world/relational/inventory.json).
+The [first bound-pair test](bound.md) rules out a simple on-site attraction as a derivation of the assumed collective motion. Its inertial mass is too large. Allowing the pair to hop together fixes the rest curvature and forces a corresponding two-body electric current, but the internal rates still disagree in motion.
+
+The next test is to transport binding energy in a dynamical field. Require its stress to account for recoil, both constituent clock shifts, current conservation and the response to a weak external field. Retain the failed pitches and both contact laws as controls. A different dispersion for each atom would add independent assumptions to the [simulator inventory](../../../../synthesis/consolidation/world/relational/inventory.json).

@@ -10,7 +10,7 @@ Our central project is to build an [executable theory of physics](simulator/prog
 
 A simulated state has to evolve consistently whether anyone reads the output or not. A real instrument changes that state through a physical interaction. All observers' compatible records must come from the same history. To report a duration, identify the clock, the two events and the cycles counted between them.
 
-The [moving-ion test](quantum/electron_current/radiation/moving/README.md) asks what changes when light and the matter that emits it follow the same spatial law. Two candidate rules forbid a ground ion from radiating away its motion. The same rules limit the speed and clock rate of a heavy body. Three measured readings constrain those limits. The next test is to construct the moving ion from interacting constituents and derive its collective motion.
+The [moving-ion test](quantum/electron_current/radiation/moving/README.md) asks what changes when light and the matter that emits it follow the same spatial law. Two candidate rules forbid a ground ion from radiating away its motion. Three measured readings constrain the resulting clock rates. A first [bound pair](quantum/electron_current/radiation/moving/bound.md) fails to reproduce that collective motion. The way binding energy travels affects both inertia and the current that carries charge.
 
 **The observer is part of the world.** Our [working foundations](simulator/observation.md) distinguish the physical observer, the record it acquires and what it can infer. A single evolution has to produce the event, the interaction and the stored record. No observer can use information without a physical path by which to acquire it. Whether all objective reality is calculable remains a separate research hypothesis.
 
