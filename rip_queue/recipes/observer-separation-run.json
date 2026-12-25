@@ -1,0 +1,47 @@
+{
+  "title": "Remove retained records before the moving reader arrives",
+  "description": "Remove retained records before the moving reader arrives",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "0-0-0-0",
+        "0-0-1-0",
+        "0-1-0-0",
+        "0-1-1-0",
+        "1-0-0-0",
+        "1-0-1-0",
+        "1-1-0-0",
+        "1-1-1-0",
+        "2-0-0-0",
+        "2-0-1-0",
+        "2-1-0-0",
+        "2-1-1-0",
+        "0-0-0-1",
+        "0-0-1-1",
+        "0-1-0-1",
+        "0-1-1-1",
+        "1-0-0-1",
+        "1-0-1-1",
+        "1-1-0-1",
+        "1-1-1-1",
+        "2-0-0-1",
+        "2-0-1-1",
+        "2-1-0-1",
+        "2-1-1-1"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run one prepared case",
+      "module": "synthesis.consolidation.world.relational.observer.separation",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

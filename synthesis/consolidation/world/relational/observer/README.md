@@ -2,7 +2,9 @@
 
 **Relative Infinity™ · 25 December 2026 · Universal physics simulator**
 
-**[How Much Calibration Information Can Waiting Replace?](calibration/README.md)** The working manuscript covers the cost of obtaining a distributed record, the memory required after calibration and the precision required to make the bank. [PDF](calibration/waiting.pdf) · [Standalone review kit](calibration/review-kit.zip) · [Review questions](calibration/review.md)
+**[How Much Calibration Information Can Waiting Replace?](calibration/README.md)** The working manuscript covers the cost of obtaining a distributed record, the memory required after calibration and the precision required to make the bank. [Paper](calibration/waiting.pdf) · [When Waiting Hides a Distinction](calibration/snapshot.md) · [Review packet](calibration/review-packet.zip) · [Review questions](calibration/review.md)
+
+**[Can an observer remember a signal after it disappears?](snapshot-physical.md)** Three histories produce the same late velocities. Recording early lets a courier move different targets. Exporting the records before pickup removes the distinction for that reader. [Controls, comparator change and evidence](snapshot-runs.md)
 
 **[Can a better reader use the same record earlier?](regeneration.md)** Two fresh contacts recover an interrupted decision. Selecting the program once uses the same imperfect word directly. A compact analog counter and a digital contact network pay different costs. [Evidence, adverse cases and study IDs](regeneration-runs.md)
 

@@ -1,6 +1,6 @@
 # Questions for independent review
 
-Relative Infinity™ · 25 December 2026 · [Manuscript](waiting.pdf) · [Reproduction](README.md)
+Relative Infinity™ · 25 December 2026 · [Manuscript](waiting.pdf) · [Companion proof](snapshot.pdf) · [Reproduction](README.md)
 
 **Decision pending.** This draft has undergone project checks. No external referee, human author sign-off, journal submission or laboratory replication is recorded. Reproduce the results from the equations before inspecting the proposed witness indices if possible. Record reviewer, date, exact file digests, alternative derivation or implementation, discrepancy and resolution. A failed reproduction remains in the record.
 
@@ -12,7 +12,9 @@ Relative Infinity™ · 25 December 2026 · [Manuscript](waiting.pdf) · [Reprod
 | Is the time exponent sharp? | Sections 3–6 derive the uniform exit law, a velocity bound and a slow family of reduced fractions. | Audit the two scales in the density lemma and try moving the slowest relevant gap away from the interval endpoint. |
 | Does fabrication impose a second floor? | Section 5 chooses one adversarial bank for an entire cluster. | Check the quantifiers for a fixed device over all trials. Test independently calibrated or correlated offsets as distinct channels. |
 | Does the early alphabet equal the block size? | The order argument and separate integer checker cover 70 cases. | Recompute with interval integration in physical time. Challenge the order at the first return, the separatrix and the transition to free motion. |
-| Are the manufacturing snapshots conclusive? | Continuous upper enclosures and constructive overlaps at 36 radius/time pairs. The [forecast](https://github.com/s0m3body-github/relative-infinity-project/blob/ba583b47410f5e3383982a37f7a39f722aaa026c/synthesis/consolidation/world/relational/observer/fabrication-protocol.md) predates the new integrations. | At 5 ppm and times 10 and 12 ask whether a single installed bank can also realize the overlap. The published negative test allows unknown settings in different worlds. |
+| Are the manufacturing snapshots conclusive? | Continuous upper enclosures and constructive overlaps at 36 radius/time pairs. The [forecast](https://github.com/s0m3body-github/relative-infinity-project/blob/ba583b47410f5e3383982a37f7a39f722aaa026c/synthesis/consolidation/world/relational/observer/fabrication-protocol.md) predates the integrations. | Audit the supplement's common-setting sweep. At 5 ppm the overlap at 10 and 12 needs two possible banks. At 14 three gains coincide on one fixed bank. Check all 352 exit branches. |
+| Are five permanent device bits necessary? | A five-sign survey works at 12 and a family of 32 incompatible devices supplies the lower bound. | Challenge the use of distinct gains for different pairs, the strict gap following clock errors and the common 4 ppm survey. Keep a device label independent of the trial. |
+| Does retaining all velocity readings change the order? | The supplement gives a uniform cluster argument and a pair of rescaled devices. | Test uniformity near the critical orbit and at exits, common initial placement conventions and the need for pointwise adversarial errors. Require one bank per world throughout the recording. |
 | Does one person or one apparatus acquire this knowledge? | Simultaneous external access to all coordinates is an assumption. | Count stations, speeds, loading, clocks, position correlations, routing, readout, helper production and reset separately. A local collector has a different deadline. |
 
 ## Literature comparison
@@ -31,6 +33,8 @@ This initial search used rotation words and fixed interval length, finite cover 
 Our leading candidate is the matching bound linking the one-use alphabet to a specific noisy Hamiltonian instrument, including unknown static settings. The literature comparison does not establish priority. Search further under interval graphs, dynamical quantization, separatrix scattering, analog computation with noise and physical complexity. A prior equivalent theorem would shift the paper toward realization and certification.
 
 ## Authorship and submission
+
+The supplied technical note and Python check credit OpenAI ChatGPT. The project had access to their answers before repeating the checks. The four-page supplement develops these proposals separately from the original manuscript. The second interval implementation, force integration and physical recorder tests are project work. Human review of both mathematical arguments and any claim of priority remains open.
 
 Martin Hajduch leads the programme and proposed the research objectives, manufacturing challenge, numerical targets and resource comparisons. OpenAI Codex contributed mathematical development, experiment design, software, analysis, literature searches, typesetting and draft text. Human authors should confirm each contribution and assign responsibility by section. No person has been marked as having verified work on their behalf.
 
