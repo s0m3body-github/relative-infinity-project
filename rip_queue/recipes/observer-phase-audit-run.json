@@ -1,0 +1,34 @@
+{
+  "title": "Audit phase records and recheck all detuned invariants before any return",
+  "description": "Audit phase records and recheck all detuned invariants before any return",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "audit",
+        "d-1-w0",
+        "d-1-w128",
+        "d-1-w1024",
+        "d1-w0",
+        "d1-w128",
+        "d1-w1024",
+        "d10-w0",
+        "d10-w128",
+        "d10-w1024"
+      ],
+      "default": "d10-w1024"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run the specified control",
+      "module": "synthesis.consolidation.world.relational.observer.phase_audit",
+      "args": [
+        "--queue",
+        "{part}"
+      ]
+    }
+  ]
+}

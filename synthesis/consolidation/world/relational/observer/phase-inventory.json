@@ -1,0 +1,116 @@
+{
+  "parent": "inventory.json",
+  "scope": "Classical material register. The nine quadratic records and eighteen coherent labels refer to different allowed apparatus. These controls do not establish channel capacity for general continuous inputs.",
+  "inherited": [
+    "oscillator_pair",
+    "transport",
+    "write",
+    "read",
+    "action",
+    "reset",
+    "access"
+  ],
+  "dependencies": {
+    "count": [
+      "preparation",
+      "0 to 17 full writes, 18 as a recurrence control. 18 active or bypass slots with unit nominal action. Action perturbations change the energy of the active inputs. Seed 31927 and explicit slot timing."
+    ],
+    "export": [
+      "apparatus",
+      "Each reset spends a unit-mass opposite-phase blank with unit action and unit speed. It is never deleted. Its body contact persists."
+    ],
+    "reference": [
+      "apparatus",
+      "One extra body with unit mass, velocity -1, action 1 and a prepared phase and orientation. Existing exchange link, new endpoint and initial position. Source of coherence and regeneration outside the model."
+    ],
+    "energy": [
+      "measurement",
+      "One externally sampled reference mode energy. Aligned frequencies and prescribed direction. Independent additive error ±0.01. No external sign tag."
+    ],
+    "bounds": [
+      "calibration",
+      "Independent ±1% active gains and one bounded unknown reference angle. Nominal labels supplied. Directions optimized after the full-sector calculation. Frequency and complex phase errors outside these bounds."
+    ],
+    "repeat": [
+      "initial",
+      "Three writer trains and three blanks. One unrefreshed reference. Second-count ambiguity conditions on the first label and exact nominal action."
+    ],
+    "drift": [
+      "law",
+      "Constant extra frequency term δ N on the reference. Charge energy (1+δ)N, retain recoil and all prior support links. Controls δ=-0.001,+0.001,+0.01."
+    ],
+    "action_match": [
+      "initial",
+      "Two full and seven partial exposures use eight equal-action carriers with different polarizations. All subsequent contacts agree. Distinct outgoing writers cannot return in this geometry."
+    ],
+    "S": [
+      "apparatus",
+      "First C coupling and first target barrier omitted, S retained. Second reader and target unchanged. Broken S and two-channel checks retain calibration."
+    ],
+    "geometry": [
+      "measurement",
+      "First local population or both, component error ±0.01. Compare against the same known future train. Nominal 0–8 and continuous gain intervals scored separately."
+    ],
+    "position": [
+      "measurement",
+      "Quadrature reference with a coherent complex phase difference of π/2. External position gate at elapsed 8 or 4 relative to entry. Known clock and centre. Position tolerance ±0.0005."
+    ],
+    "return": [
+      "control",
+      "Keep all original links and move the initial reference by +32 in a second preparation. Extra elapsed gates at 16 and 32. No switching, no new force."
+    ],
+    "equivalence": [
+      "architecture",
+      "Common phase cancels for the stated interactions and invariant readouts. Relative sign is observable given a coherent recipient. The model stores integrated polarization action, with no amplitude-independent event counter."
+    ]
+  },
+  "uses": {
+    "phase": [
+      "count",
+      "export",
+      "reference",
+      "energy",
+      "repeat",
+      "action_match"
+    ],
+    "geometry": [
+      "S",
+      "geometry",
+      "action_match"
+    ],
+    "alignment": [
+      "count",
+      "energy",
+      "bounds",
+      "geometry"
+    ],
+    "drift": [
+      "count",
+      "reference",
+      "export",
+      "drift"
+    ],
+    "motion": [
+      "count",
+      "reference",
+      "export",
+      "position",
+      "bounds",
+      "energy"
+    ],
+    "revisit": [
+      "count",
+      "reference",
+      "export",
+      "return",
+      "position",
+      "drift"
+    ]
+  },
+  "removal": {
+    "target": "Replace two physical population contacts by S alone for calibrated nine-label identification. Eliminate amplitude sign from the full state only if all admissible interventions factor through the projection.",
+    "outcome": "One contact suffices under the stated calibration. Removing C loses fault information. The amplitude sign cannot be eliminated relative to a coherent body. Added trajectories, orientation preparation and observation resources remain explicit.",
+    "level_5": false,
+    "external_validation": false
+  }
+}

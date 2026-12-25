@@ -4,6 +4,8 @@
 
 [Observer architecture](../../../../../simulator/observation.md) · [Mechanics and work](mechanics.md) · [Microwave limit](microwave.md) · [Assumptions](inventory.json) · [Evidence and reproduction](runs.md)
 
+**Follow-up · [What leaves with a reset memory?](phase.md)** The single-channel result below concerns C. Keeping S alone resolves all nine nominal labels. A coherent reference distinguishes eighteen after reset. The equal-action control shows why these labels require calibrated writers. [Evidence and original failures](phase-runs.md)
+
 **An observer can have enough information for one prediction and too little for the next.** In this model, two different exposures give the same reading on a detector with one physical contact. Both predict the same immediate action. After three more identical writes, one body leaves a later target practically at rest and the other sends it away at speed 1.33333. Adding the missing contact makes the predictions distinguishable before those writes.
 
 This is a numerical and mathematical result for a proposed classical apparatus. Each action follows from the evolving physical state. A separate analyst asks what could have been predicted from an earlier reading. Neither the inference nor the correct answer drives the apparatus.

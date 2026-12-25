@@ -1,5 +1,7 @@
 # Relative Infinity executable theory
 
+**[What leaves with a reset memory?](../synthesis/consolidation/world/relational/observer/phase.md)** One well-oriented channel identifies nine labels. A coherent reference distinguishes eighteen by reusing the existing exchange law. Preserve the [return and fault controls](../synthesis/consolidation/world/relational/observer/phase-runs.md) before simplifying a state description.
+
 **[Observer, observation and inference](observation.md)** · [Working interface](observation.py) · [Physical memory and predictive information](../synthesis/consolidation/world/relational/observer/README.md). Every simulated observer acquires information through a specified physical channel. Keep objective verification data outside its accessible record. Test both identical complete states and identical partial readings when adding an instrument.
 
 **[From an ideal mirror to two moving oscillators](../synthesis/consolidation/world/relational/reflector/README.md)** · [Microwave measurements](../synthesis/consolidation/world/relational/reflector/microwave.md) · [Code and replay](../synthesis/consolidation/world/relational/reflector/runs.md). Use `python3 -S -m simulator check --include-supplements --table` to include four Hoi cases. The default 261 cases and parity scores remain fixed. In the supplement the candidate column scores the linear oscillator.

@@ -68,7 +68,7 @@ Use the same external resources in both worlds. Allow adaptive choices from earl
 
 For an exact dynamical reduction, also show that allowed transitions descend to the reduced state. For instance, if all available observations factor through a projection and every allowed update gives the same projected successor for each representative, induction preserves every deterministic record. For stochastic updates check the joint law of record and projected successor. Bounded-error overlap alone need not be transitive. A finite-precision approximation needs an error bound through the permitted sequences.
 
-The [departing blank experiment](../synthesis/consolidation/world/relational/observer/phase-protocol.md) challenges removal of the register's sign. Multiplying the storage vector alone by −1 preserves its population and coherence. A phase-sensitive exchange with an independently prepared reference may still change that reference's energy. A common rotation of the entire assembly is a different transformation.
+The [departing blank experiment](../synthesis/consolidation/world/relational/observer/phase.md) rules out removal of the register's sign relative to a coherent body. Multiplying the storage vector alone by −1 preserves its population and coherence. An allowed exchange reveals the sign in a prepared reference's energy or, at another phase, in its motion. A common rotation of the entire assembly is a different transformation. When the interrogated blank comes back, it changes the physical inputs to the reset body. This is a concrete reason to check all later interactions.
 
 ## Implementation contract
 

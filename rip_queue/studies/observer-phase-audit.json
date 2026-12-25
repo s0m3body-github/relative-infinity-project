@@ -1,0 +1,32 @@
+{
+  "title": "Audit phase records and recheck all detuned invariants before any return",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observer-phase-audit-run",
+      "grid": {
+        "part": [
+          "tests",
+          "audit",
+          "d-1-w0",
+          "d-1-w128",
+          "d-1-w1024",
+          "d1-w0",
+          "d1-w128",
+          "d1-w1024",
+          "d10-w0",
+          "d10-w128",
+          "d10-w1024"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "observer-phase-audit-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}
