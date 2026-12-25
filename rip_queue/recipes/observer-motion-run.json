@@ -1,0 +1,60 @@
+{
+  "title": "Compare a phase-sensitive force with a blind energy reading and test optimal orientations",
+  "description": "Compare a phase-sensitive force with a blind energy reading and test optimal orientations",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "flight-0",
+        "flight-1",
+        "flight-2",
+        "flight-3",
+        "flight-4",
+        "flight-5",
+        "flight-6",
+        "flight-7",
+        "flight-8",
+        "flight-9",
+        "flight-10",
+        "flight-11",
+        "flight-12",
+        "flight-13",
+        "flight-14",
+        "flight-15",
+        "flight-16",
+        "flight-17",
+        "flight-18",
+        "angle-0",
+        "angle-1",
+        "angle-2",
+        "angle-3",
+        "angle-4",
+        "angle-5",
+        "angle-6",
+        "angle-7",
+        "angle-8",
+        "angle-9",
+        "angle-10",
+        "angle-11",
+        "angle-12",
+        "angle-13",
+        "angle-14",
+        "angle-15",
+        "angle-16",
+        "angle-17",
+        "tests"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run the specified control",
+      "module": "synthesis.consolidation.world.relational.observer.motion",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
