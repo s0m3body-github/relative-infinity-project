@@ -1,0 +1,12 @@
+# Can a longer derivative protect every inertial clock?
+
+**Relative Infinity™ · 25 December 2026 · Before the speed and transport tests**
+
+Keep the [stored-ion kinematics](ring-protocol.md), use a ground mass of 380,000 electron masses and no excitation. Put $s=h k_i/2$ and $f(s)=\sin s(1+c\sin^2s+d\sin^4s)$. Use $K_i=2f(s)/h$ and $\omega=|\mathbf K|$. Compare $(c,d)=(0,0),(1/6,0),(1/3,0)$ and $(1/6,\pi/2-7/6)$. The last choice lifts the axial zone face exactly to unit phase velocity. Long-wave speed is one.
+
+1. For the first three laws predict minimum phase speed $2(1+c)/\pi$, for the fourth one. Only the first two should keep group speed at most one. Challenge both with axial and oblique directions, analytic and differenced velocities. Retain the peak, its location and the residuals. A group-speed excess challenges this propagation convention. A signal front is a different observable.
+2. At unit spacing and the first three laws predict a possible on-axis emission with recoil for speeds in the list 0.60, measured hydrogen-like bismuth speed, 0.80, 0.90, 0.99 and 0.999 above their respective phase floors. For the last law predict none. Repeat at 1/65536, retaining any recoil exclusions. Require a sign change of the unsquared ground-state energy, positive final energy and agreement with the squared shell to $10^{-10}$ in lattice energy units. A finite survey alone cannot prove absence.
+3. For an isolated narrow packet in an oblique direction $(2,-3,5)$ test $\lvert\hat k\times\nabla_k\omega\rvert$. This is a diagnostic of orbital angular momentum transport with translation label $k$. Expect zero on an axis and body diagonal and a factor approaching four on halving $h|k|$ for laws one and three, sixteen for two and four. Use 0.8, 0.4, 0.2, 0.1 and 0.05. Require last ratios within 5% and differenced velocity errors below $10^{-7}$. A full angular momentum budget including matter and support remains open.
+4. Replay the 265 comparisons including the microwave controls for both preparations and check the original noise and power calculations. Keep all earlier gaps. No recalibration or revision of their scores.
+
+A common limitation is at stake. If the axial derivative of a smooth periodic positive-frequency band vanishes at the face, bounding that derivative by one forces the mean slope to the face below one. Test whether any proposed improvement evades the premise. Treat causal completion, dynamics of gravity and a conserved quantum vertex separately.
