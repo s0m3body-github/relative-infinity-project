@@ -52,6 +52,24 @@ Specify the observer boundary, its complete dynamical state, the incoming physic
 * Equality of **records** is weaker. With hidden internal differences, the next physical probe can distinguish previously indistinguishable histories. A failure at equal full state and matched inputs points to an undeclared channel, incomplete state, inconsistent solver or broken comparison.
 * A useful inference test asks whether every preparation compatible with the record predicts the same outcome to the requested tolerance. For a scalar output and absolute error $\varepsilon$, a shared prediction exists exactly when the compatible range has width at most $2\varepsilon$ for a nonempty bounded family. This connects the architecture to [Hidden Phase](https://github.com/s0m3body-github/relative-infinity-project/tree/a14245214ea902ef0c1e330ac873db9f09930732/foundations/hidden_phase).
 
+## Which physical distinctions can we remove?
+
+Martin Hajduch adds a fourth question to Obj, Obs and Infer. **What physical intervention can turn an inaccessible distinction into an accessible record?** Implement that intervention as dynamics within Obj. Include the preparation, alignment, energy, disturbance and possible reuse of the apparatus. Merely granting the decoder more variables cannot establish physical accessibility.
+
+For states $x,y$ and an explicitly declared class of future physical protocols $\mathcal A$, write
+
+$$
+x\sim_{\mathcal A}y \quad\Longleftrightarrow\quad
+\mathcal L(R_{1:T}\mid x,\pi)=\mathcal L(R_{1:T}\mid y,\pi)
+\quad\text{for every allowed }\pi\in\mathcal A\text{ and horizon }T.
+$$
+
+Use the same external resources in both worlds. Allow adaptive choices from earlier accessible records only. Include correlations with other systems, latent phases, fields and available reference frames. One admissible distinguishing protocol refutes equivalence. Failure to find one in a finite search leaves the question open.
+
+For an exact dynamical reduction, also show that allowed transitions descend to the reduced state. For instance, if all available observations factor through a projection and every allowed update gives the same projected successor for each representative, induction preserves every deterministic record. For stochastic updates check the joint law of record and projected successor. Bounded-error overlap alone need not be transitive. A finite-precision approximation needs an error bound through the permitted sequences.
+
+The [departing blank experiment](../synthesis/consolidation/world/relational/observer/phase-protocol.md) challenges removal of the register's sign. Multiplying the storage vector alone by −1 preserves its population and coherence. A phase-sensitive exchange with an independently prepared reference may still change that reference's energy. A common rotation of the entire assembly is a different transformation.
+
 ## Implementation contract
 
 Use immutable snapshots for inspection. Keep inputs to the read step limited to the designated receiver. Give the inference step only the record and declared calibration. Send no answer back to the integrator. A simulated feedback path requires another physical interaction.

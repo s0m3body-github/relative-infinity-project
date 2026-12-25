@@ -37,6 +37,8 @@ Prioritize levels 3–5. A shared implementation may contain several unrelated l
 
 ## How to change the theory
 
+**Before eliminating a physical variable, test future interactions.** Specify the admissible preparations, interventions, references, observers and required precision. Equal records with today's instruments are insufficient. Find a physically allowed interaction that distinguishes the states or show that every allowed continuation preserves their equivalence. If neither is established, keep the distinction open. Record any restricted simplification together with its domain. [Interventions and physical equivalence](observation.md#which-physical-distinctions-can-we-remove)
+
 Run [individual calibrated comparisons](../synthesis/relativity/individual/README.md) and [consolidation](../synthesis/consolidation/README.md) in parallel. Each change should answer **which earlier assumption could this mechanism replace?**
 
 1. Name the mechanism and its competitors, give its range of validity and link to executable tests. Freeze new predictions before running them.
