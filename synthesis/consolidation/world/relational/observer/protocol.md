@@ -8,7 +8,9 @@ The project lead supplied the split, response formula, information bound and cos
 
 ## Fixed inputs
 
-Use c = M = 1 including the blank apparatus. From rest, K = 0.01 gives H = √(1+2K/M). Two equal rapidity steps require first energy K/(1+H) and second energy K minus that first amount. Set the mechanical period to 384, ω = 2π/384. Each positive acceleration lobe has duration 48 and shape sin⁴(πt/48), with integral of the half lobe equal to (log H)/2.
+**Correction before running the loaded receiver.** In the [initial registration](https://github.com/s0m3body-github/relative-infinity-project/commit/93adaf70f837768dcd679dd7262d56a122bac9f0), I halved the one-step rapidity a second time. The [first numerical run](initial-passive.json) recovered the ratios but failed the absolute split. The original proposal specified the correct half-lobe integral. All original comparisons and tolerances remain in force. The corrected passive results are a replay after that failure.
+
+Use c = M = 1 including the blank apparatus. From rest, K = 0.01 gives H = 1+2K/M, the final exponential of rapidity. Two equal rapidity steps require first energy K/(1+√H) and second energy K minus that first amount. Set the mechanical period to 384, ω = 2π/384. Each positive acceleration lobe has duration 48 and shape sin⁴(πt/48), with integral of the half lobe equal to (log H)/2.
 
 In a design proper time u prescribe either twice this lobe or two half lobes at 0 and d. Test d/384 = 1/6, 1/4, 1/3, 1/2, 3/4 and 1. Include empty input. Precompute h₀(u) = exp(∫a du). The incoming label satisfies ds/du = 1/h₀ and the complex derivative f(s(u)) = h₀ √(a/2) exp(−i u). This designs the field, including carrier phase. No velocity from the simulation enters that preparation. The actual elapsed time follows dτ/du = exp(η)/h₀. Read at common τ = 768 and 1152, long after the last drive. Include every tail.
 

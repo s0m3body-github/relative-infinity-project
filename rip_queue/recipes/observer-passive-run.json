@@ -1,0 +1,40 @@
+{
+  "title": "Compare the pulse Fourier prediction and the classical microwave bounds",
+  "description": "Compare the pulse Fourier prediction and the classical microwave bounds",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "d64",
+        "d96",
+        "d128",
+        "d192",
+        "d288",
+        "d384",
+        "split",
+        "cost",
+        "tests",
+        "estimator",
+        "records0",
+        "records1",
+        "records2",
+        "records3",
+        "records4",
+        "records5",
+        "records6",
+        "records7"
+      ],
+      "default": "records7"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run the specified control",
+      "module": "synthesis.consolidation.world.relational.observer.passive",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
