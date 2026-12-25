@@ -1,0 +1,67 @@
+{
+  "title": "Predict how recoil of the support shifts cancellation and verify in proper time",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observer-shift-run",
+      "grid": {
+        "part": [
+          "proper-256-one",
+          "proper-256-half",
+          "proper-256-earlier",
+          "proper-64-one",
+          "proper-64-half",
+          "proper-64-earlier",
+          "256-m1-one",
+          "256-m1-half",
+          "256-m1-full",
+          "256-m1-earlier",
+          "256-m1-cycle",
+          "256-m5-one",
+          "256-m5-half",
+          "256-m5-full",
+          "256-m5-earlier",
+          "256-m5-cycle",
+          "256-m10-one",
+          "256-m10-half",
+          "256-m10-full",
+          "256-m10-earlier",
+          "256-m10-cycle",
+          "256-m20-one",
+          "256-m20-half",
+          "256-m20-full",
+          "256-m20-earlier",
+          "256-m20-cycle",
+          "64-m1-one",
+          "64-m1-half",
+          "64-m1-full",
+          "64-m1-earlier",
+          "64-m1-cycle",
+          "64-m5-one",
+          "64-m5-half",
+          "64-m5-full",
+          "64-m5-earlier",
+          "64-m5-cycle",
+          "64-m10-one",
+          "64-m10-half",
+          "64-m10-full",
+          "64-m10-earlier",
+          "64-m10-cycle",
+          "64-m20-one",
+          "64-m20-half",
+          "64-m20-full",
+          "64-m20-earlier",
+          "64-m20-cycle"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "observer-shift-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}
