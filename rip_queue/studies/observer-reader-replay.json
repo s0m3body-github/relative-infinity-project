@@ -1,0 +1,33 @@
+{
+  "title": "Check the relay between receipt and handoff, with actual seed action and compensated drift",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observer-reader-replay-run",
+      "grid": {
+        "part": [
+          "tests",
+          "loop-0",
+          "loop-1",
+          "loop-9",
+          "loop-18",
+          "equal-0",
+          "equal-1",
+          "neutral-1",
+          "cut-0",
+          "cut-9",
+          "darkloop-0",
+          "darkloop-9"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "observer-reader-replay-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

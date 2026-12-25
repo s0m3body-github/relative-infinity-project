@@ -141,6 +141,8 @@ The [integer implementation](isolation_margin.py) encloses $P(u)=(\pi u-\sin\pi 
 
 ## What paid for the decision?
 
+The [repeated interrogation study](lifetime.md) follows the retained excitation, physical clearing, environmental drift and a supply relay. Its [finite description](finite-reader.md) gives the minimum number of predictive states for a specific binary question.
+
 Nominal initial action is 26. The writers supply 21, the original body, blank and reference one each, and the source two. The initial kinetic energy is $11+v^2$ and momentum is 22. Total energy is $37+v^2$. Charge each actual writing action and remove two units in the empty-source control. The numerical energy monitor includes contact potentials during transit.
 
 In the slow zero-write split history the source, auxiliary and collector finish with actions about 0.002471, 1.938085 and 0.059444. After nine writes the auxiliary holds essentially all two units. In the first history the moving target inherits kinetic energy $1/18$ from the incoming collector. The stored position controls access to that resource. The reader consumes a prepared source, launch geometry and fresh bodies. This run establishes a single use. Reuse, replenishment and tolerance to imperfect auxiliary phases are open.

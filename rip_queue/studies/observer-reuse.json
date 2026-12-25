@@ -1,0 +1,69 @@
+{
+  "title": "Repeat coherent readings and check the fate of the stored excitation",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observer-reuse-run",
+      "grid": {
+        "part": [
+          "tests",
+          "read-0",
+          "read-1",
+          "read-2",
+          "read-3",
+          "read-4",
+          "read-5",
+          "read-6",
+          "read-7",
+          "read-8",
+          "read-9",
+          "read-10",
+          "read-11",
+          "read-12",
+          "read-13",
+          "read-14",
+          "read-15",
+          "read-16",
+          "read-17",
+          "read-18",
+          "dark-0",
+          "dark-1",
+          "dark-9",
+          "dark-17",
+          "reverse-0",
+          "reverse-1",
+          "reverse-9",
+          "reverse-17",
+          "perfect-0",
+          "perfect-1",
+          "perfect-9",
+          "perfect-17",
+          "flip-0",
+          "flip-1",
+          "flip-9",
+          "flip-17",
+          "low-0",
+          "low-1",
+          "low-9",
+          "low-17",
+          "high-0",
+          "high-1",
+          "high-9",
+          "high-17",
+          "alternate-0",
+          "alternate-1",
+          "alternate-9",
+          "alternate-17"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "observer-reuse-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

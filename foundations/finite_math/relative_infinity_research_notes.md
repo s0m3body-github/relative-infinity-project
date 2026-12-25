@@ -7,6 +7,8 @@ Can a finite calculation predict every observation allowed by a specified set of
 
 These exploratory notes define observational equivalence, construct finite examples and identify which physical resource limits remain unknown. The general question remains open.
 
+**25 December 2026 · [A minimal finite reader](../../synthesis/consolidation/world/relational/observer/finite-reader.md).** Three states suffice to predict one binary output for every finite string of reads and clears in a continuous Hamiltonian model under bounded preparation errors. Three are also necessary if all retained label information counts. The linked discussion compares Yosef Akhtman's finite and periodic foundations with this operational question. Changing the allowed disturbances or supplies changes the prediction problem.
+
 ---
 
 ## 1. Executive summary

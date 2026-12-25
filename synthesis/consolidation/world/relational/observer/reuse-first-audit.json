@@ -1,0 +1,925 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "synthesis/consolidation/world/relational/observer/lifetime.py": "e5c1388ea835d0f972677fba434da2ee34adfa5b7c1f040ee1e0a22325af9806",
+    "synthesis/consolidation/world/relational/observer/observer-reuse.json": "cf260c022c4f0457238c9895cec2b98b6df36cd1f45e891cfd4fff240b0fbf7b",
+    "synthesis/consolidation/world/relational/observer/observer-weather.json": "454936be0e732164db99d846a95b9fa54ea00db80d8f64a592d47daf58f8543a",
+    "synthesis/consolidation/world/relational/observer/observer-reuse-world.json": "0b8244d9beead4498766eb882af4883832347597b4421aa382dffba4702a7a03",
+    "synthesis/consolidation/world/relational/observer/observer-reliability.json": "0942a047ec57ca3ba53ad72818e3f4d4c825e68cae8df8f01cfaacfe82494aba",
+    "synthesis/consolidation/world/relational/observer/observer-relay.json": "63df384368f23fa69040e0625c698f83286811ecfb88442defba3a4c2b69744f",
+    "synthesis/consolidation/world/relational/observer/observer-resupply.json": "07eb88acce0b7dca254c53d3dbd39cc9a3a5c87e28ec05cd6c829e34ac53d16e",
+    "synthesis/consolidation/world/relational/observer/observer-relay-bound.json": "44a4dfe490dab55604d2662fd308be3d1931b5678c8b53e3687039040f3cb46a",
+    "synthesis/consolidation/world/relational/observer/observer-finite-reader.json": "bf252b15126ae61d311ae3f481f0913b98b9f280c1b4d0de5180faffb155071d",
+    "rip_queue/studies/observer-reuse.json": "50515e55f749a945aae35a83d54a68a5143cff21826633647b71d8120e016b91",
+    "rip_queue/studies/observer-weather.json": "2730ac60a1c6e4e6e23d3d600df1a653bbc24b2432dcefa5cd0434c5bc1533e4",
+    "rip_queue/studies/observer-reuse-world.json": "65fcd97691ae35caedf86b26dd61c1cce20175d864d341e4d2cb9ad4fdcd27fc",
+    "rip_queue/studies/observer-reliability.json": "729ff1ffba473859841ea2d7ce4e45babe70fa575ef68a427d610b55457b0273",
+    "rip_queue/studies/observer-relay.json": "ec03bfa66899eaae989cbfbae7210c80366c8c209eacd978eb031e3acb45dd8b",
+    "rip_queue/studies/observer-resupply.json": "e8e22ae34c62d5d45590440e4a4e5d6eac8c49f4f85bb3f45028bd90c3f0f1a8",
+    "rip_queue/studies/observer-relay-bound.json": "b6423e162de0cae1d9297065a8dddb7d8dfb8f93a2d0e2b6f05f422288856df2",
+    "rip_queue/studies/observer-finite-reader.json": "c8faa3c8016a694c9c88cab63de15ebca59ca6d65580dcf03227267e0e26eb9a",
+    "rip_queue/studies/observer-reader-replay.json": "2f1d0991c37bd195cd2210fb0093011de5c612ab6e539f2b59b757c878e991ef",
+    "synthesis/consolidation/world/relational/observer/reader_replay.py": "c3e605c2cb6ede1f9d8e194753079aec03f9ff437856eb1c68cebe16f32a0469",
+    "synthesis/consolidation/world/relational/observer/reader_replay_issued.py": "79b1bc9b97cc0b89f1cf3d05b435d53952d0bf30e6db372910a35d50fc2eb772",
+    "synthesis/consolidation/world/relational/observer/test_reader_account.py": "85a866892dfc169ac7de863580e4e80f1f23952b64dfbb2878c958cff1cd7764",
+    "synthesis/consolidation/world/relational/observer/reuse-first-run.json": "8c79cc65be89bc9fbc594993c7504d33a5866372abc8a15be50f9bc2eb95cdae",
+    "synthesis/consolidation/world/relational/observer/reuse-inventory.json": "850b53ca55ef3a56988971b42aabd671e5856a8c8b1cf108d6c4a987d09466a2",
+    "synthesis/consolidation/world/relational/observer/reuse-replay-packets.json": "00cf10fd5a4ccd393fafcfda46f72df3a41b42f63dd6a04286a53cb8325f9284",
+    "synthesis/consolidation/world/relational/observer/observer-isolation-audit.json": "b4f65fde37ccab328e838f2297b28b38b3aa26e57c4f83bf7b6056fc10fc98db",
+    "synthesis/consolidation/world/relational/observer/isolation_audit.py": "13c3e1e86b155cd0702f3c0b08bc36d3740a063373087b45896492925b8fa581"
+  },
+  "inputs": {
+    "01f190c615c241879c6fd5bd53f1be15": "33bd0bbb4244bfe6f001ec435e83493ddcedcb3009dcf934b0119a8bcc5adf26",
+    "0d1d62ec37b74d03b6feb59b947353c5": "7ea107e8466eaea397bf4cdc996807ff8dfc9fca4729b2772ac9df8b1177fed8",
+    "1eba25964bb44fc39187f7962f08211c": "4e91e5ae651804f857a8177bb99cbbcbf13fb2e097f006fa998e197ebe873076",
+    "2732b3883c3d4f6cb186f903dfdfdc5d": "7aa52404355beed750f903bcba78a765c126c0d0b2d55a83e818309778e6756b",
+    "363711c342ed4281ad8b0e410cc4118b": "23fc495f53055b5624b98a8d56d3f39e73af162508ba6238a3d72a900be1d1be",
+    "3a3c6e21a58c413d83c6c7bd13333cf0": "138e1e7b4d597eeaadfd4a4089ffa580fc65b9ba70126bddbeccfadc7c9d4176",
+    "3fc49356af134ba2b0bbd9067f3c6bb4": "5c7f5e1c4a0d3f5a9c5e293987d752f9bf482984779153e80e93ba0854737b84",
+    "40923cca629345d483977b19211a9573": "a99c4423fd5176f949b8c0b82103b600c0d87e3fa280154a4fd4009d2e79c36c",
+    "4228ef10d2ef4824b775382091f46dac": "90e8545083fd84f36536207ff4189ad8fe4fd251cd85416c8c02d15b2f74703c",
+    "44bb9ed1b5d24a039040f43b3aed358c": "1f55370acd1ceed44d2fbfb0c1c111425257273acb05ab9521647ea305bf0a41",
+    "5d08902c96434444bf0d1442b6d5e4de": "fabc61326b3c7edfeafd60b8fcccc60a9a6bb9ae53f80c354ff30d756fea3527",
+    "5d7b374e9a6043fb9082403f49a9c759": "ce775c2df83c3df5b335c138a820aab11a5709cd88bcdfdf19e519fd5688dea5",
+    "6648682b2d8049e89ae2f7196fd000d2": "f6723166c9acf904ee78dd815c74ed9a1347f58e8d6d318bd545502ad85f0d96",
+    "6d5fbee5382e4609a474caef9621823a": "632b6436b04f4e8a29fe4fe8810b38cce0c4ddf68e66f4a5b6f1a03235bd5035",
+    "8161a1eed6674d2fb6fa2ce43ff9eaf3": "c6cea147e66bf36f3038b5a35bd4abac9d2c0f5ae9f30e7efb0a9ef4d759f20c",
+    "8eb71a434ba64228874c5d4e90b76b85": "ec8d416246fd7e4bb73162c062f97cac45435ae2c92cefb9094cfd81f7d3785c",
+    "9ec8050e5f684bf4aa5c4e965bfbdcde": "3e8f6ed8b907c07347a7059931be792756ede47216d76a4a88206ddad0e0cf6e",
+    "be0abb92371d451d8a3d1b6bd0620ec6": "93afe4fe0c74f1c81a47d4734e0e526f8aa3cfa2d3bb878d7b6b9c2db8b8be9f",
+    "cdeb89f2d726409da936c19119788c51": "18d2cc2dc4eeb700bd8cf0820222e7d5af76e3c01fc6957f90e9ecb62362c765",
+    "e4c9a69793fd4845a7dedeb01ba22f0c": "9ea0092a821f0887ab9c294f6004e4d39b8ae1a2e71fc6e7c5d3dc11d765dcf2",
+    "e91bf2ec9b11435295ab564c221e2ae5": "6ba03bf1f98639551475353bb1017d462a40c0cee9232eb18c1cb238fbc99f32",
+    "ebae3aff9f3742a0acb8065defde0b01": "5f2966b8c1acd5dc22fc2c5eda20d20d6198f0564fd87a59608c50a1ac6cf6a9",
+    "fab153d3836b43a2889e1386fdcb4200": "8645b531a1334eb0327096fed12179b22016ea9214bd580ea562dd36c72923d6",
+    "fb985af1b6a54fa79fdaac29e2e6fd76": "6ba4dd18d2ced272657c16349bed18c634b1d39927bf1142c6325f11042f1a09",
+    "ffa98333359f48fa8af68774e6364a80": "d8ac82d112369b941542e714f293d3afb1873d377aca5846c7e2d43e183b936e"
+  },
+  "results": {
+    "tests": {
+      "tests": 39,
+      "flags": []
+    },
+    "check-1": {
+      "upper": [
+        0.036460628326033015,
+        0.036460628326033015,
+        0.036460628326033015,
+        0.036460628326033015,
+        0.036460628326033015,
+        0.036460628326033015,
+        0.036460628326033015,
+        0.036460628326033015,
+        0.036460628326033015,
+        0.036460628326033015,
+        0.036460628326033015,
+        0.036460628326033015,
+        0.036460628326033015,
+        0.036460628326033015,
+        0.036460628326033015,
+        0.036460628326033015
+      ],
+      "method": "first action and contraction",
+      "flags": []
+    },
+    "check-4": {
+      "upper": [
+        8.984326E-12,
+        8.984326E-12,
+        8.984326E-12,
+        8.984326E-12,
+        8.984326E-12,
+        8.984326E-12,
+        8.984326E-12,
+        8.984326E-12,
+        8.984326E-12,
+        8.984326E-12,
+        8.984326E-12,
+        8.984326E-12,
+        8.984326E-12,
+        8.984326E-12,
+        8.984326E-12,
+        8.984326E-12
+      ],
+      "method": "first action and contraction",
+      "flags": []
+    },
+    "check-17": {
+      "upper": [
+        0.02158339546666028,
+        0.02158339546666028,
+        0.02158339546666028,
+        0.02158339546666028,
+        0.02158339546666028,
+        0.02158339546666028,
+        0.02158339546666028,
+        0.02158339546666028,
+        0.02158339546666028,
+        0.02158339546666028,
+        0.02158339546666028,
+        0.02158339546666028,
+        0.02158339546666028,
+        0.02158339546666028,
+        0.02158339546666028,
+        0.02158339546666028
+      ],
+      "method": "first action and contraction",
+      "flags": []
+    },
+    "check-2": {
+      "upper": [
+        0.000876961971705484,
+        0.000876961971705484,
+        0.000876961971705484,
+        0.000876961971705484,
+        0.000876961971705484,
+        0.000876961971705484,
+        0.000876961971705484,
+        0.000876961971705484,
+        0.000876961971705484,
+        0.000876961971705484,
+        0.000876961971705484,
+        0.000876961971705484,
+        0.000876961971705484,
+        0.000876961971705484,
+        0.000876961971705484,
+        0.000876961971705484
+      ],
+      "method": "first action and contraction",
+      "flags": []
+    },
+    "check-13": {
+      "upper": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "method": "first action and contraction",
+      "flags": []
+    },
+    "check-9": {
+      "upper": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "method": "first action and contraction",
+      "flags": []
+    },
+    "check-10": {
+      "upper": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "method": "first action and contraction",
+      "flags": []
+    },
+    "receipts": {
+      "ideal": 7.02218085013584E-7,
+      "balance": 7.596145934485321E-13,
+      "arrival": 1.9917401061775308E-13,
+      "launches": {
+        "loop-0": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "loop-1": [],
+        "loop-9": [],
+        "loop-18": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "equal-0": [
+          1,
+          2
+        ],
+        "equal-1": [
+          1,
+          2
+        ],
+        "neutral-1": [],
+        "cut-0": [
+          1
+        ],
+        "cut-9": [],
+        "darkloop-0": [],
+        "darkloop-9": []
+      },
+      "channels": {
+        "tests": {
+          "ideal": 0.0,
+          "balance": 0.0,
+          "arrival": 0.0,
+          "flags": []
+        },
+        "loop-0": {
+          "ideal": 7.02218085013584E-7,
+          "balance": 5.164757510556228E-13,
+          "arrival": 1.645350522494482E-13,
+          "flags": []
+        },
+        "loop-1": {
+          "ideal": 3.029990858216536E-8,
+          "balance": 5.422329252269265E-13,
+          "arrival": 1.2789769243681803E-13,
+          "flags": []
+        },
+        "loop-9": {
+          "ideal": 2.1667112548584555E-12,
+          "balance": 1.305622276959184E-13,
+          "arrival": 1.199040866595169E-14,
+          "flags": []
+        },
+        "loop-18": {
+          "ideal": 7.02166203847554E-7,
+          "balance": 7.596145934485321E-13,
+          "arrival": 1.9917401061775308E-13,
+          "flags": []
+        },
+        "equal-0": {
+          "ideal": 8.659739592076221E-15,
+          "balance": 8.659739592076221E-15,
+          "arrival": 0.0,
+          "flags": []
+        },
+        "equal-1": {
+          "ideal": 2.398081733190338E-14,
+          "balance": 2.398081733190338E-14,
+          "arrival": 0.0,
+          "flags": []
+        },
+        "neutral-1": {
+          "ideal": 1.0347278589506459E-13,
+          "balance": 1.0347278589506459E-13,
+          "arrival": 0.0,
+          "flags": []
+        },
+        "cut-0": {
+          "ideal": 3.3306690738754696E-14,
+          "balance": 3.3306690738754696E-14,
+          "arrival": 0.0,
+          "flags": []
+        },
+        "cut-9": {
+          "ideal": 8.704148513061227E-14,
+          "balance": 8.704148513061227E-14,
+          "arrival": 0.0,
+          "flags": []
+        },
+        "darkloop-0": {
+          "ideal": 0.0,
+          "balance": 0.0,
+          "arrival": 0.0,
+          "flags": []
+        },
+        "darkloop-9": {
+          "ideal": 0.0,
+          "balance": 0.0,
+          "arrival": 0.0,
+          "flags": []
+        }
+      },
+      "original": {
+        "loop-0": [
+          "channel balance"
+        ],
+        "loop-18": [
+          "channel balance"
+        ]
+      },
+      "flags": []
+    },
+    "check-8": {
+      "upper": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "method": "first action and contraction",
+      "flags": []
+    },
+    "proof": {
+      "cases": 73692,
+      "flags": []
+    },
+    "check-12": {
+      "upper": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "method": "first action and contraction",
+      "flags": []
+    },
+    "supply": {
+      "histories": 11,
+      "peak": [
+        2.3195760689986855E-7,
+        2.2026824808563106E-13,
+        9.478640095039736E-12
+      ],
+      "ode": 0.00004918586827074023,
+      "change": 0.000005498106262068203,
+      "speed": 0.732655474730399,
+      "coarse": 52,
+      "cap": 32768,
+      "corrections": {
+        "equal-1": [
+          2.711728939175373E-7,
+          0.0,
+          2.7117290102296465E-7
+        ],
+        "equal-0": [
+          0.000010000000003174137,
+          0.0,
+          0.000010000000003174137
+        ],
+        "neutral-1": [
+          0.000010000000003174137,
+          0.0,
+          0.000010000000003174137
+        ]
+      },
+      "collision": {
+        "split": [
+          1.579603416956843E-7,
+          4.1572981449716773E-7,
+          0.19090538608645946
+        ],
+        "ode": [
+          8.886953395403907E-10,
+          1.0833513669483708E-9,
+          0.19090551142262951
+        ]
+      },
+      "account": {
+        "ideal": 7.02218085013584E-7,
+        "balance": 7.596145934485321E-13,
+        "arrival": 1.9917401061775308E-13,
+        "launches": {
+          "loop-0": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "loop-1": [],
+          "loop-9": [],
+          "loop-18": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "equal-0": [
+            1,
+            2
+          ],
+          "equal-1": [
+            1,
+            2
+          ],
+          "neutral-1": [],
+          "cut-0": [
+            1
+          ],
+          "cut-9": [],
+          "darkloop-0": [],
+          "darkloop-9": []
+        },
+        "channels": {
+          "tests": {
+            "ideal": 0.0,
+            "balance": 0.0,
+            "arrival": 0.0,
+            "flags": []
+          },
+          "loop-0": {
+            "ideal": 7.02218085013584E-7,
+            "balance": 5.164757510556228E-13,
+            "arrival": 1.645350522494482E-13,
+            "flags": []
+          },
+          "loop-1": {
+            "ideal": 3.029990858216536E-8,
+            "balance": 5.422329252269265E-13,
+            "arrival": 1.2789769243681803E-13,
+            "flags": []
+          },
+          "loop-9": {
+            "ideal": 2.1667112548584555E-12,
+            "balance": 1.305622276959184E-13,
+            "arrival": 1.199040866595169E-14,
+            "flags": []
+          },
+          "loop-18": {
+            "ideal": 7.02166203847554E-7,
+            "balance": 7.596145934485321E-13,
+            "arrival": 1.9917401061775308E-13,
+            "flags": []
+          },
+          "equal-0": {
+            "ideal": 8.659739592076221E-15,
+            "balance": 8.659739592076221E-15,
+            "arrival": 0.0,
+            "flags": []
+          },
+          "equal-1": {
+            "ideal": 2.398081733190338E-14,
+            "balance": 2.398081733190338E-14,
+            "arrival": 0.0,
+            "flags": []
+          },
+          "neutral-1": {
+            "ideal": 1.0347278589506459E-13,
+            "balance": 1.0347278589506459E-13,
+            "arrival": 0.0,
+            "flags": []
+          },
+          "cut-0": {
+            "ideal": 3.3306690738754696E-14,
+            "balance": 3.3306690738754696E-14,
+            "arrival": 0.0,
+            "flags": []
+          },
+          "cut-9": {
+            "ideal": 8.704148513061227E-14,
+            "balance": 8.704148513061227E-14,
+            "arrival": 0.0,
+            "flags": []
+          },
+          "darkloop-0": {
+            "ideal": 0.0,
+            "balance": 0.0,
+            "arrival": 0.0,
+            "flags": []
+          },
+          "darkloop-9": {
+            "ideal": 0.0,
+            "balance": 0.0,
+            "arrival": 0.0,
+            "flags": []
+          }
+        },
+        "original": {
+          "loop-0": [
+            "channel balance"
+          ],
+          "loop-18": [
+            "channel balance"
+          ]
+        },
+        "flags": []
+      },
+      "remainder": 5.653255641391297E-12,
+      "flags": []
+    },
+    "check-7": {
+      "upper": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "method": "first action and contraction",
+      "flags": []
+    },
+    "check-5": {
+      "upper": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "method": "first action and contraction",
+      "flags": []
+    },
+    "check-14": {
+      "upper": [
+        1.1894E-14,
+        1.1894E-14,
+        1.1894E-14,
+        1.1894E-14,
+        1.1894E-14,
+        1.1894E-14,
+        1.1894E-14,
+        1.1894E-14,
+        1.1894E-14,
+        1.1894E-14,
+        1.1894E-14,
+        1.1894E-14,
+        1.1894E-14,
+        1.1894E-14,
+        1.1894E-14,
+        1.1894E-14
+      ],
+      "method": "first action and contraction",
+      "flags": []
+    },
+    "check-0": {
+      "upper": [
+        0.059691319289488794,
+        0.057871215484438784,
+        0.05610661016561072,
+        0.05439581107679132,
+        0.0527371775619331,
+        0.05112911899176551,
+        0.049570093238381734,
+        0.04805860519633824,
+        0.046593205348848955,
+        0.045172488377698855,
+        0.04379509181554404,
+        0.04245969473930581,
+        0.04116501650340559,
+        0.03990981551162606,
+        0.03869288802642059,
+        0.03751306701452911
+      ],
+      "method": "sorted rotations",
+      "flags": [
+        "ordered rotation replay"
+      ]
+    },
+    "histories": {
+      "histories": 154,
+      "peak": [
+        0.0000012801647955029694,
+        1.6058265828178264E-12,
+        9.450218385609332E-13
+      ],
+      "ode": 0.00004756090178759109,
+      "change": 0.000009419928792553378,
+      "speed": 0.7326554747304261,
+      "coarse": 592,
+      "cap": 16384,
+      "moves": [
+        3,
+        4,
+        5
+      ],
+      "errors": [],
+      "replaced": [
+        "left-1",
+        "left-2",
+        "left-3",
+        "left-4",
+        "left-5",
+        "mirror-1",
+        "mirror-2",
+        "mirror-3",
+        "mirror-4",
+        "mirror-5",
+        "tightdown-0",
+        "tightup-0"
+      ],
+      "flags": []
+    },
+    "earlier": {
+      "previous": {
+        "motion": [
+          "flight-0",
+          "flight-1",
+          "flight-15",
+          "flight-16",
+          "flight-17",
+          "flight-18",
+          "flight-2",
+          "flight-3"
+        ]
+      },
+      "tests": 46,
+      "flags": []
+    },
+    "check-3": {
+      "upper": [
+        0.000001122743377623,
+        0.000001122743377623,
+        0.000001122743377623,
+        0.000001122743377623,
+        0.000001122743377623,
+        0.000001122743377623,
+        0.000001122743377623,
+        0.000001122743377623,
+        0.000001122743377623,
+        0.000001122743377623,
+        0.000001122743377623,
+        0.000001122743377623,
+        0.000001122743377623,
+        0.000001122743377623,
+        0.000001122743377623,
+        0.000001122743377623
+      ],
+      "method": "first action and contraction",
+      "flags": []
+    },
+    "check-15": {
+      "upper": [
+        8.7781457038E-8,
+        8.7781457038E-8,
+        8.7781457038E-8,
+        8.7781457038E-8,
+        8.7781457038E-8,
+        8.7781457038E-8,
+        8.7781457038E-8,
+        8.7781457038E-8,
+        8.7781457038E-8,
+        8.7781457038E-8,
+        8.7781457038E-8,
+        8.7781457038E-8,
+        8.7781457038E-8,
+        8.7781457038E-8,
+        8.7781457038E-8,
+        8.7781457038E-8
+      ],
+      "method": "first action and contraction",
+      "flags": []
+    },
+    "reports": {
+      "sources": {
+        "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+        "synthesis/consolidation/world/relational/observer/reuse.py": "7f5d644adb8d42c09308a76fcdbd705831f9d85bc95f6be982df2d436e73f25e",
+        "synthesis/consolidation/world/relational/observer/test_reuse.py": "fbd935343b94fd78989fbf2e2363d3c03688d05fe603c76eb44785ade527ca4b",
+        "synthesis/consolidation/world/relational/observer/reuse-protocol.md": "8378346c481402c9d8d82b7016df1135f54c0a5c0901810b6bb2d9e1053bbe10",
+        "synthesis/consolidation/world/relational/observer/reuse-push.json": "148aefde08b068dc535edd501978bce5aee24f5b089bae7aa1d2b4d06e7158ef",
+        "synthesis/consolidation/world/relational/observer/isolation_bounds.py": "8a4d10f603665dfe473eb1a7711586e22d01f850aaf6813796a4c461cf634701",
+        "synthesis/consolidation/world/relational/observer/alignment.py": "af226c0ce368672f3a82b898b016fd7e1a43c5fb1c9dbf80bf22922823001da9",
+        "synthesis/consolidation/world/relational/observer/weather.py": "b1efe3bb0969003d78c7c4a960eee1519a82e35bdd4083c769cf584a694421cf",
+        "synthesis/consolidation/world/relational/observer/test_weather.py": "44b76f8c723217c0042195b38cd4e8c9d457a166991479318ff438a2ebd2ba9e",
+        "synthesis/consolidation/world/relational/observer/reuse_world.py": "1aaca7c71ac42da4160f8ab908925d7d37af43593b3ce4a2172e14b5c6326e00",
+        "synthesis/consolidation/world/relational/observer/test_reuse_world.py": "8e8a7f78a6821740b229a9639ccb7a56fd635edfcfac9000dd7c6ebe2846dae9",
+        "synthesis/consolidation/world/relational/observer/reuse-failure-protocol.md": "4959799d43e9994b5c7687131120dc94df1f314181634c1b3f8b486d1125f8a3",
+        "synthesis/consolidation/world/relational/observer/reuse-failure-push.json": "9d607f2e1af05a9ba05f9f841c796e290c73f9c817c32672a1f12e645067d878",
+        "synthesis/consolidation/world/relational/observer/isolated_world.py": "25f48921aaefcc1e1b6f19de373707d5061f87ef124cda81d19763036d96d609",
+        "synthesis/consolidation/world/relational/observer/isolation_ode.py": "c6d6635e24b5fe785bd60b2720f2c461fd8d803be4c4133d5c8c197000eaa789",
+        "simulator/observer_register.py": "cf68970ce198ed80812d9ec8998e402e1b5f3931f85f962f50bdf082e11dce4e",
+        "synthesis/consolidation/world/relational/observer/reliability.py": "685d456d2fbed206b2ec9bd1e3476c16e7d78111c92abeb8c71c79b5c268d37d",
+        "synthesis/consolidation/world/relational/observer/test_reliability.py": "f1dbbc2745e996576a1bca28fba23eecd0eb16ba4f760b5e9b1e6e25d1dc85cc",
+        "synthesis/consolidation/world/relational/observer/isolation_margin.py": "225ee59cb0ebea1794306dbd22b0b73e59b6da75f3125fa04fd15276949284b8",
+        "synthesis/consolidation/world/relational/observer/observer-isolation-margin.json": "03598f72d73342e2a231e765e35d5ba649a35eaa66d6c0418abbee73a1212c0d",
+        "synthesis/consolidation/world/relational/observer/relay.py": "b75188518e9cb6c57177c4b9aee096679a3f03cb38f084a4b1ef3a6c410a0f7f",
+        "synthesis/consolidation/world/relational/observer/observer-reuse.json": "cf260c022c4f0457238c9895cec2b98b6df36cd1f45e891cfd4fff240b0fbf7b",
+        "synthesis/consolidation/world/relational/observer/reuse-supply-protocol.md": "de10ee29a52b37385a8ae60557c675eb42364c9a2158912e562a55e01144616d",
+        "synthesis/consolidation/world/relational/observer/reuse-supply-push.json": "452391a3409be50ed92fed5002461e5c1a420396b7bea0ee45659f58629b3324",
+        "synthesis/consolidation/world/relational/observer/test_relay.py": "828e72a01ba39a6e9a9be75cd46f3cae146e26e3c671fa7b1cae9a1976ba3425",
+        "synthesis/consolidation/world/relational/observer/resupply.py": "83beed0573a7607d574ec5c2546e0a1146cf2132ef843575088a56d4b3dfa4be",
+        "synthesis/consolidation/world/relational/observer/test_resupply.py": "67a71d83b32d6b0a8a3bc94597e3721d9448c74458a4408b77b5ce1654acb3a5",
+        "synthesis/consolidation/world/relational/observer/observer-relay.json": "63df384368f23fa69040e0625c698f83286811ecfb88442defba3a4c2b69744f",
+        "synthesis/consolidation/world/relational/observer/observer-reuse-world.json": "0b8244d9beead4498766eb882af4883832347597b4421aa382dffba4702a7a03",
+        "synthesis/consolidation/world/relational/observer/relay_bound.py": "6e35dae7158d5f41fa8e4de8d006ffd31dd8315c66fb6e7d64d5955d8e90c6c7",
+        "synthesis/consolidation/world/relational/observer/test_relay_bound.py": "16578e306140f76bda6fd8822edda25e20114882927f83d4188a8bb978df2024",
+        "synthesis/consolidation/world/relational/observer/finite_reader.py": "a0bc61b419bf21540ff50c0596d76cf64fe7349e0b04145187f491a611fc1748",
+        "synthesis/consolidation/world/relational/observer/finite-reader-protocol.md": "e2de5effad3b817efc19c678b36697cae70425bb64f60765993896f1660523a5",
+        "synthesis/consolidation/world/relational/observer/finite-reader-push.json": "827059905c6851fdaaad1dae9dd07d95289dae659006a599959d7d4c82187158",
+        "synthesis/consolidation/world/relational/observer/test_finite_reader.py": "702dfc1ce1c873e6d56ce00d4eac94ffcfd7f94ed2cf043a6367e33871f736c1",
+        "synthesis/consolidation/world/relational/observer/observer-reliability.json": "0942a047ec57ca3ba53ad72818e3f4d4c825e68cae8df8f01cfaacfe82494aba"
+      },
+      "retained": {
+        "reuse": [],
+        "weather": [],
+        "reuse-world": [
+          "mirror-1",
+          "mirror-2",
+          "left-2",
+          "mirror-3",
+          "tightup-0",
+          "tightdown-0",
+          "mirror-5",
+          "left-1",
+          "left-3",
+          "mirror-4",
+          "left-5",
+          "left-4"
+        ],
+        "reliability": [],
+        "relay": [],
+        "resupply": [
+          "neutral-1",
+          "loop-9",
+          "loop-0",
+          "loop-18",
+          "loop-1",
+          "equal-0",
+          "equal-1"
+        ],
+        "relay-bound": [
+          "label-16",
+          "label-17",
+          "label-1",
+          "label-3",
+          "label-15",
+          "label-2"
+        ],
+        "finite-reader": []
+      },
+      "flags": []
+    },
+    "check-16": {
+      "upper": [
+        0.000202830480467727,
+        0.000202830480467727,
+        0.000202830480467727,
+        0.000202830480467727,
+        0.000202830480467727,
+        0.000202830480467727,
+        0.000202830480467727,
+        0.000202830480467727,
+        0.000202830480467727,
+        0.000202830480467727,
+        0.000202830480467727,
+        0.000202830480467727,
+        0.000202830480467727,
+        0.000202830480467727,
+        0.000202830480467727,
+        0.000202830480467727
+      ],
+      "method": "first action and contraction",
+      "flags": []
+    },
+    "check-6": {
+      "upper": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "method": "first action and contraction",
+      "flags": []
+    },
+    "check-11": {
+      "upper": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "method": "first action and contraction",
+      "flags": []
+    }
+  },
+  "audit": {
+    "other_upper": 0.036460628326033015,
+    "earlier": 46,
+    "tests": 39,
+    "flags": [
+      "check-0"
+    ]
+  },
+  "flags": {
+    "check-0": [
+      "ordered rotation replay"
+    ],
+    "review": [
+      "check-0"
+    ]
+  }
+}

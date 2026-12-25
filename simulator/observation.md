@@ -92,6 +92,22 @@ Use the following classifications when deciding which variables a model may omit
 
 The [stationary record](../synthesis/consolidation/world/relational/observer/isolation.md) gives a constructive example. After the same fresh assignment the first body has the same state in two histories. A second apparatus accelerates a target in only one. Compare the [returning blank](../synthesis/consolidation/world/relational/observer/phase.md), where a return breaks isolation. A claim of erasure throughout the model would require a separate argument about all remaining carriers.
 
+## How long does a physical record remain reliable?
+
+Ask how long the relationship between the observer and the represented history remains useful. Specify the task and allowed future interactions before assigning a lifetime.
+
+| Property | Operational test |
+|---|---|
+| Capacity | Which preparations can leave distinct states under the declared budget? |
+| Fidelity | How far can the state drift before a calibrated reading becomes wrong? |
+| Accessibility | Which physical contacts can reveal the distinction? |
+| Lifetime | At what elapsed clock reading or after which disturbances can the first failure occur? |
+| Repeatability | How many interrogations can use the same record, with what clearing procedure? |
+| Actionability | Which correct consequences can the state bring about, even if full reconstruction fails? |
+| Maintenance cost | What incoming bodies, motion, phase references, work and stored action are required, recovered or exported? |
+
+Separate a damaged record from a loaded reader and an exhausted supply. The [same stationary reference](../synthesis/consolidation/world/relational/observer/lifetime.md) exhibits all three failure mechanisms under different interventions. A [three-state predictor](../synthesis/consolidation/world/relational/observer/finite-reader.md) suffices for one output under two allowed operations. Expanding those operations requires a new equivalence check. Giving an external verifier the predictive state does not install a physical readout.
+
 ## Implementation contract
 
 Use immutable snapshots for inspection. Keep inputs to the read step limited to the designated receiver. Give the inference step only the record and declared calibration. Send no answer back to the integrator. A simulated feedback path requires another physical interaction.

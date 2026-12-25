@@ -1,0 +1,34 @@
+{
+  "title": "Check the relay between receipt and handoff, with actual seed action and compensated drift",
+  "description": "Check the relay between receipt and handoff, with actual seed action and compensated drift",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "loop-0",
+        "loop-1",
+        "loop-9",
+        "loop-18",
+        "equal-0",
+        "equal-1",
+        "neutral-1",
+        "cut-0",
+        "cut-9",
+        "darkloop-0",
+        "darkloop-9"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run one prepared case",
+      "module": "synthesis.consolidation.world.relational.observer.reader_replay",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Feed later sources by physical exchange, match corrupted positions and replay flagged cuts",
+  "description": "Feed later sources by physical exchange, match corrupted positions and replay flagged cuts",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "loop-0",
+        "loop-18",
+        "loop-9",
+        "loop-1",
+        "mirror-5",
+        "tightdown-0",
+        "tightup-0",
+        "cut-0",
+        "cut-9",
+        "darkloop-0",
+        "darkloop-9",
+        "equal-0",
+        "equal-1",
+        "neutral-1",
+        "left-1",
+        "left-2",
+        "left-3",
+        "left-4",
+        "left-5",
+        "mirror-1",
+        "mirror-2",
+        "mirror-3",
+        "mirror-4"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run one prepared case",
+      "module": "synthesis.consolidation.world.relational.observer.resupply",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
