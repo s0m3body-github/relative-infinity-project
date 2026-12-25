@@ -1,0 +1,34 @@
+{
+  "title": "Test power and thermal assumptions against the microwave correlations",
+  "description": "Test power and thermal assumptions against the microwave correlations",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "printed-cold",
+        "printed-atom",
+        "printed-shared",
+        "rounded-cold",
+        "rounded-atom",
+        "rounded-shared",
+        "SI-cold",
+        "SI-atom",
+        "SI-shared",
+        "ideal",
+        "stage-survival",
+        "tests"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run the specified control",
+      "module": "synthesis.consolidation.world.relational.reflector.noise",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

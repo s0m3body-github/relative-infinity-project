@@ -1,0 +1,421 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "synthesis/consolidation/world/relational/reflector/noise.py": "0f54d6412025774bb244e5047db488ed60de06d671c971693e6462e5adf0e676",
+    "synthesis/consolidation/world/relational/reflector/test_noise.py": "9c586f22468937a56826fbc87092cb9eeb39c13db5e6a7ad732df72dbcc76b5f",
+    "synthesis/consolidation/world/relational/reflector/return-push.json": "39cf847adb20e3c4e73e5adc14cee8b1078752b0358edeebdec25c7ad7cbbdec",
+    "synthesis/consolidation/world/relational/reflector/noise-protocol.md": "c1fa8dde529a7fe6907ffab412517f86b304f19a345a6b1dd955863f264c00d3",
+    "synthesis/consolidation/world/relational/reflector/regression.json": "f18d8eef8c1c15667ff7dcbd7600048e52c1b37142c3043496e0b9a441a3794c",
+    "synthesis/consolidation/world/relational/reflector/mirror-hoi.json": "0cc4ee37a6684b7099bf0e5c208889ed8c6b04207aced9afcd8ce25180bed83e",
+    "simulator/hoi.py": "c14c396180adafd4f2361b8a3df9c9a275dce41670501c3718efb1eec1ba6d27",
+    "simulator/__main__.py": "68916d4c5bdce495f9475294712edcf9dc1951bdb7fdc7bfbc35a60c9dd90c47",
+    "simulator/evidence.py": "0d0fd3b8d6cbc8c284a4fd8dbf65e68553acacd71ff6708e62ec715605d14caa"
+  },
+  "inputs": {
+    "02d486689025410f83b3b9bf6686e858": "70d18ab1850a7a3bf794e55ddfbec87298f55177d7eef22b5b68d9d2b0a64180",
+    "12032e0966044010b49c35bc0137a86e": "fb8601883b00c70b7816a75d8a2c8ea7f7415eb54e8061ab308cfd349ce02fb5",
+    "2b8e44806b7f4e99a9d67631b6a52537": "9e67cb28138c7e1d3d7d4f03e9777e2b55bc5de1ef6c4c46d36061d8a37dfc15",
+    "536ba6881c5546a7846107cf32c42216": "4f29402e85b3d6176860c2c13d5541bcdc4a2571a65a3a1b6f14579f97d62f1a",
+    "5af83254920543089d399b227a8814da": "5ecf1832dc0030351d4c1baaea8aa5ef3e91f439e076a7c8e8e2a52b1444f9ab",
+    "861b7eac7b0c44f7b5130061ffcb121d": "25225d15cba50831e9ca5f566683ef3d05371afa7c916d7557ea5048d2bda642",
+    "9ad8380ad4e348c8a275dfcf29c8f748": "90177ba34701cb21ef9cd42b45bc22300e83cc7d6ec49f92326b6674c21cb1fb",
+    "9b3f8e5c899b49e2925940b84fab0bd7": "a4826cd7e569a640858f8ad9bdf24f93b99bb45dc3538f2c031ff94cf5442faf",
+    "a62d11eeee91497385afc49e2d0d6b0e": "dd3ed932bb7acedbfda290971d9e0d7544f8e47a4aff4583a4a6ed72cc99c4db",
+    "cb6ff07815af4f33bb946467f17ae9e2": "6af01c82d7294515cf18f31fad21f60dce3f38c5feae5decb12581ac54405632",
+    "ceff534cb4a44768aa7a2165c61219d3": "a161ac313356a58529f15a65f63456c9d38a2f070bf02d76a564cdfc23730ddc",
+    "e227a9a3b8d749b8bb77b36ae55ccb07": "0a779a756ea01075ade88fb80163c49932013999c26b4738921b0ac2281d484d"
+  },
+  "results": {
+    "SI-atom": {
+      "bath": 0.007394210872872372,
+      "rows": [
+        {
+          "channel": "reflected",
+          "dbm": -132,
+          "N": 0.453617867788967,
+          "observed": 0.51,
+          "error": 0.05,
+          "signed": -0.02343300837018808,
+          "z": -0.4686601674037616,
+          "intensity": 0.0503088467052631,
+          "zero": 0.25937931884462606,
+          "side": 0.6001608280224049,
+          "jitter": 0.48656699162981193,
+          "defect": 2.7755575615628914E-17
+        },
+        {
+          "channel": "transmitted",
+          "dbm": -129,
+          "N": 0.9050866369958593,
+          "observed": 2.31,
+          "error": 0.09,
+          "signed": 0.020930643870532784,
+          "z": 0.2325627096725865,
+          "intensity": 0.04817830438989694,
+          "zero": 3.525058044921906,
+          "side": 1.7338669433448466,
+          "jitter": 2.330930643870533,
+          "defect": 2.7755575615628914E-17
+        }
+      ],
+      "inside": true,
+      "flags": []
+    },
+    "stage-survival": {
+      "counts": {
+        "PASS/PASS": 134,
+        "GAP/GAP": 84,
+        "GAP/PASS": 34,
+        "PASS/GAP": 13
+      },
+      "cases": 265,
+      "flags": []
+    },
+    "SI-cold": {
+      "bath": 0.0,
+      "rows": [
+        {
+          "channel": "reflected",
+          "dbm": -132,
+          "N": 0.453617867788967,
+          "observed": 0.51,
+          "error": 0.05,
+          "signed": -0.04469752714756675,
+          "z": -0.893950542951335,
+          "intensity": 0.05032964599421453,
+          "zero": 0.24148609300553125,
+          "side": 0.5772106627758842,
+          "jitter": 0.46530247285243326,
+          "defect": 1.3877787807814457E-17
+        },
+        {
+          "channel": "transmitted",
+          "dbm": -129,
+          "N": 0.9050866369958593,
+          "observed": 2.31,
+          "error": 0.09,
+          "signed": 0.15080863413409062,
+          "z": 1.6756514903787847,
+          "intensity": 0.04578012171770671,
+          "zero": 3.75629581286953,
+          "side": 1.813065044766371,
+          "jitter": 2.4608086341340907,
+          "defect": 2.7755575615628914E-17
+        }
+      ],
+      "inside": true,
+      "flags": []
+    },
+    "printed-cold": {
+      "bath": 0.0,
+      "rows": [
+        {
+          "channel": "reflected",
+          "dbm": -132,
+          "N": 0.4,
+          "observed": 0.51,
+          "error": 0.05,
+          "signed": -0.0543444345516087,
+          "z": -1.086888691032174,
+          "intensity": 0.045798714065275754,
+          "zero": 0.23557864722362473,
+          "side": 0.5656940245607746,
+          "jitter": 0.4556555654483913,
+          "defect": 2.7755575615628914E-17
+        },
+        {
+          "channel": "transmitted",
+          "dbm": -129,
+          "N": 0.8,
+          "observed": 2.31,
+          "error": 0.09,
+          "signed": 0.4515716637594118,
+          "z": 5.017462930660131,
+          "intensity": 0.037476860166078804,
+          "zero": 4.29280878830809,
+          "side": 1.9959531014850727,
+          "jitter": 2.761571663759412,
+          "defect": 2.7755575615628914E-17
+        }
+      ],
+      "inside": false,
+      "flags": []
+    },
+    "printed-shared": {
+      "bath": 0.007394210872872372,
+      "rows": [
+        {
+          "channel": "reflected",
+          "dbm": -132,
+          "N": 0.4,
+          "observed": 0.51,
+          "error": 0.05,
+          "signed": 0.01717868122038746,
+          "z": 0.3435736244077492,
+          "intensity": 0.04692942660593003,
+          "zero": 0.36883297992082614,
+          "side": 0.6063515318701681,
+          "jitter": 0.5271786812203875,
+          "defect": 2.7755575615628914E-17
+        },
+        {
+          "channel": "transmitted",
+          "dbm": -129,
+          "N": 0.8,
+          "observed": 2.31,
+          "error": 0.09,
+          "signed": 0.23711176738587847,
+          "z": 2.6345751931764276,
+          "intensity": 0.04123643826856019,
+          "zero": 3.922183718247316,
+          "side": 1.8595757919551597,
+          "jitter": 2.5471117673858785,
+          "defect": 2.7755575615628914E-17
+        }
+      ],
+      "inside": false,
+      "flags": []
+    },
+    "printed-atom": {
+      "bath": 0.007394210872872372,
+      "rows": [
+        {
+          "channel": "reflected",
+          "dbm": -132,
+          "N": 0.4,
+          "observed": 0.51,
+          "error": 0.05,
+          "signed": -0.03117310888063546,
+          "z": -0.6234621776127092,
+          "intensity": 0.04593536852614399,
+          "zero": 0.2549309342149058,
+          "side": 0.590774869571594,
+          "jitter": 0.47882689111936455,
+          "defect": 2.7755575615628914E-17
+        },
+        {
+          "channel": "transmitted",
+          "dbm": -129,
+          "N": 0.8,
+          "observed": 2.31,
+          "error": 0.09,
+          "signed": 0.2668306750349103,
+          "z": 2.96478527816567,
+          "intensity": 0.03988601312255659,
+          "zero": 3.965988149150611,
+          "side": 1.88225193797706,
+          "jitter": 2.5768306750349104,
+          "defect": 2.7755575615628914E-17
+        }
+      ],
+      "inside": false,
+      "flags": []
+    },
+    "ideal": {
+      "counts": {
+        "PASS/PASS": 134,
+        "GAP/GAP": 84,
+        "GAP/PASS": 34,
+        "PASS/GAP": 13
+      },
+      "cases": 265,
+      "flags": []
+    },
+    "rounded-cold": {
+      "bath": 0.0,
+      "rows": [
+        {
+          "channel": "reflected",
+          "dbm": -132,
+          "N": 0.3981071705534972,
+          "observed": 0.51,
+          "error": 0.05,
+          "signed": -0.05468714821694243,
+          "z": -1.0937429643388485,
+          "intensity": 0.04563324184629537,
+          "zero": 0.23536971743229668,
+          "side": 0.5652844189584381,
+          "jitter": 0.4553128517830576,
+          "defect": 2.0816681711721685E-17
+        },
+        {
+          "channel": "transmitted",
+          "dbm": -129,
+          "N": 0.7943282347242815,
+          "observed": 2.31,
+          "error": 0.09,
+          "signed": 0.4706268314335027,
+          "z": 5.229187015927808,
+          "intensity": 0.03704440199972506,
+          "zero": 4.326801452788518,
+          "side": 2.0075395207559947,
+          "jitter": 2.7806268314335028,
+          "defect": 5.551115123125783E-17
+        }
+      ],
+      "inside": false,
+      "flags": []
+    },
+    "SI-shared": {
+      "bath": 0.007394210872872372,
+      "rows": [
+        {
+          "channel": "reflected",
+          "dbm": -132,
+          "N": 0.453617867788967,
+          "observed": 0.51,
+          "error": 0.05,
+          "signed": 0.0208468625726419,
+          "z": 0.416937251452838,
+          "intensity": 0.0513593078877686,
+          "zero": 0.36362776209846054,
+          "side": 0.6144564128097326,
+          "jitter": 0.5308468625726419,
+          "defect": 2.7755575615628914E-17
+        },
+        {
+          "channel": "transmitted",
+          "dbm": -129,
+          "N": 0.9050866369958593,
+          "observed": 2.31,
+          "error": 0.09,
+          "signed": 0.0047437953083862006,
+          "z": 0.052708836759846674,
+          "intensity": 0.049602098798779956,
+          "zero": 3.5042450341551152,
+          "side": 1.7199931758850218,
+          "jitter": 2.3147437953083863,
+          "defect": 4.163336342344337E-17
+        }
+      ],
+      "inside": true,
+      "flags": []
+    },
+    "rounded-atom": {
+      "bath": 0.007394210872872372,
+      "rows": [
+        {
+          "channel": "reflected",
+          "dbm": -132,
+          "N": 0.3981071705534972,
+          "observed": 0.51,
+          "error": 0.05,
+          "signed": -0.031440405875329425,
+          "z": -0.6288081175065885,
+          "intensity": 0.045775757245289594,
+          "zero": 0.25478008778735806,
+          "side": 0.5904493472933269,
+          "jitter": 0.4785595941246706,
+          "defect": 2.7755575615628914E-17
+        },
+        {
+          "channel": "transmitted",
+          "dbm": -129,
+          "N": 0.7943282347242815,
+          "observed": 2.31,
+          "error": 0.09,
+          "signed": 0.2821018906674717,
+          "z": 3.134465451860797,
+          "intensity": 0.039453980096979285,
+          "zero": 3.9933789386542786,
+          "side": 1.8914633666740683,
+          "jitter": 2.5921018906674718,
+          "defect": 2.7755575615628914E-17
+        }
+      ],
+      "inside": false,
+      "flags": []
+    },
+    "tests": {
+      "tests": 2,
+      "flags": []
+    },
+    "rounded-shared": {
+      "bath": 0.007394210872872372,
+      "rows": [
+        {
+          "channel": "reflected",
+          "dbm": -132,
+          "N": 0.3981071705534972,
+          "observed": 0.51,
+          "error": 0.05,
+          "signed": 0.017074249962110266,
+          "z": 0.3414849992422053,
+          "intensity": 0.046767765624321674,
+          "zero": 0.3690684204934967,
+          "side": 0.6060771646964171,
+          "jitter": 0.5270742499621103,
+          "defect": 2.0816681711721685E-17
+        },
+        {
+          "channel": "transmitted",
+          "dbm": -129,
+          "N": 0.7943282347242815,
+          "observed": 2.31,
+          "error": 0.09,
+          "signed": 0.25143949308972235,
+          "z": 2.7937721454413595,
+          "intensity": 0.040800244996128374,
+          "zero": 3.9479617284854105,
+          "side": 1.8681783753918788,
+          "jitter": 2.5614394930897224,
+          "defect": 4.163336342344337E-17
+        }
+      ],
+      "inside": false,
+      "flags": []
+    }
+  },
+  "audit": {
+    "order": [
+      "reflected",
+      "transmitted"
+    ],
+    "primary_check": 2.220446049250313E-15,
+    "signed_errors": {
+      "printed-cold": [
+        -1.086888691032174,
+        5.017462930660131
+      ],
+      "printed-atom": [
+        -0.6234621776127092,
+        2.96478527816567
+      ],
+      "printed-shared": [
+        0.3435736244077492,
+        2.6345751931764276
+      ],
+      "rounded-cold": [
+        -1.0937429643388485,
+        5.229187015927808
+      ],
+      "rounded-atom": [
+        -0.6288081175065885,
+        3.134465451860797
+      ],
+      "rounded-shared": [
+        0.3414849992422053,
+        2.7937721454413595
+      ],
+      "SI-cold": [
+        -0.893950542951335,
+        1.6756514903787847
+      ],
+      "SI-atom": [
+        -0.4686601674037616,
+        0.2325627096725865
+      ],
+      "SI-shared": [
+        0.416937251452838,
+        0.052708836759846674
+      ]
+    },
+    "inside": [
+      "SI-cold",
+      "SI-atom",
+      "SI-shared"
+    ],
+    "flags": []
+  },
+  "flags": {}
+}

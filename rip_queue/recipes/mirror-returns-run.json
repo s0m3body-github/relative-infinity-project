@@ -1,0 +1,43 @@
+{
+  "title": "Propagate a pulse between two moving oscillators through eight returns",
+  "description": "Propagate a pulse between two moving oscillators through eight returns",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "e2-128-off",
+        "e2-128-narrow",
+        "e2-128-unit",
+        "e2-128-four",
+        "e2-128-wide",
+        "e2-512-off",
+        "e2-512-narrow",
+        "e2-512-unit",
+        "e2-512-four",
+        "e2-512-wide",
+        "e4-128-off",
+        "e4-128-narrow",
+        "e4-128-unit",
+        "e4-128-four",
+        "e4-128-wide",
+        "e4-512-off",
+        "e4-512-narrow",
+        "e4-512-unit",
+        "e4-512-four",
+        "e4-512-wide",
+        "tests"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run the specified control",
+      "module": "synthesis.consolidation.world.relational.reflector.returns",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Propagate a pulse between two moving oscillators through eight returns",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "mirror-returns-run",
+      "grid": {
+        "part": [
+          "e2-128-off",
+          "e2-128-narrow",
+          "e2-128-unit",
+          "e2-128-four",
+          "e2-128-wide",
+          "e2-512-off",
+          "e2-512-narrow",
+          "e2-512-unit",
+          "e2-512-four",
+          "e2-512-wide",
+          "e4-128-off",
+          "e4-128-narrow",
+          "e4-128-unit",
+          "e4-128-four",
+          "e4-128-wide",
+          "e4-512-off",
+          "e4-512-narrow",
+          "e4-512-unit",
+          "e4-512-four",
+          "e4-512-wide",
+          "tests"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "mirror-returns-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Test power and thermal assumptions against the microwave correlations",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "mirror-noise-run",
+      "grid": {
+        "part": [
+          "printed-cold",
+          "printed-atom",
+          "printed-shared",
+          "rounded-cold",
+          "rounded-atom",
+          "rounded-shared",
+          "SI-cold",
+          "SI-atom",
+          "SI-shared",
+          "ideal",
+          "stage-survival",
+          "tests"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "mirror-noise-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}
