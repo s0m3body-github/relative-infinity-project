@@ -52,6 +52,21 @@ Specify the observer boundary, its complete dynamical state, the incoming physic
 * Equality of **records** is weaker. With hidden internal differences, the next physical probe can distinguish previously indistinguishable histories. A failure at equal full state and matched inputs points to an undeclared channel, incomplete state, inconsistent solver or broken comparison.
 * A useful inference test asks whether every preparation compatible with the record predicts the same outcome to the requested tolerance. For a scalar output and absolute error $\varepsilon$, a shared prediction exists exactly when the compatible range has width at most $2\varepsilon$ for a nonempty bounded family. This connects the architecture to [Hidden Phase](https://github.com/s0m3body-github/relative-infinity-project/tree/a14245214ea902ef0c1e330ac873db9f09930732/foundations/hidden_phase).
 
+## When does one observer have enough information?
+
+Martin Hajduch proposes an operational test. Specify the boundary of the observer, the task, permitted future inputs, deadline and error criterion. At a candidate time isolate the observer from **all** later calibration influences, including returning fields. Keep its actual state. The intervention must carry no answer, timing hint or replacement state. Supply the same allowed continuation across preparations and check the physical response. Repeat for every allowed continuation and preparation.
+
+| Time | Event |
+|---|---|
+| $T_{\rm available}$ | The distributed records jointly suffice under a specified reading rule. |
+| $T_{\rm possess}$ | The infimum of times when the isolated observer can still complete the task. |
+| $T_{\rm decide}$ | The apparatus physically establishes the specified answer. |
+| $T_{\rm act}$ | The answer produces the required external event. |
+
+Use the infimum of the empty set as infinity. State whether the boundary time works, whether success persists, which clock marks the events and whether isolation occurs naturally or by an imposed change. For stochastic models fix the success probability and conditioning. These times depend on the protocol. A remote record might never reach the observer, and a perishable local memory can later fail.
+
+In the [moving collector](../synthesis/consolidation/world/relational/observer/collection.md) the same partially rotated modes suffice to output a binary identity before they suffice for all future mechanical predictions through the [prepared program](../synthesis/consolidation/world/relational/observer/collection-program.md). Specify which future interactions use a record before treating it as a digital state.
+
 ## What must an observer know at the start?
 
 Move the start of prediction back through the preparation. Identify what initializes the predictor and how that information reaches it. Record [five separate costs](predictive-states.md#five-quantities-to-record-separately) and the minimum predictive state count under the declared input contract. A common observed history that requires conflicting answers is evidence of missing input. Increasing memory alone cannot resolve it. The [first-writer and whole-train comparison](../synthesis/consolidation/world/relational/observer/writer.md) gives both a physical remedy under constant gain and a drift control that defeats it.

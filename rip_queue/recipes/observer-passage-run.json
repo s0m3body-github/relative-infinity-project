@@ -1,0 +1,72 @@
+{
+  "title": "Physical parity transfer and isolated decisions in the compact world",
+  "description": "Physical parity transfer and isolated decisions in the compact world",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "isolate",
+        "ode-below3",
+        "flow-below3",
+        "ode-above3",
+        "flow-above3",
+        "ode-below8",
+        "flow-below8",
+        "ode-above8",
+        "flow-above8",
+        "ode-below108",
+        "flow-below108",
+        "ode-above108",
+        "flow-above108",
+        "ode-below113",
+        "flow-below113",
+        "ode-above113",
+        "flow-above113",
+        "ode-below202",
+        "flow-below202",
+        "ode-above202",
+        "flow-above202",
+        "ode-below211",
+        "flow-below211",
+        "ode-above211",
+        "flow-above211",
+        "ode-below312",
+        "flow-below312",
+        "ode-above312",
+        "flow-above312",
+        "ode-below318",
+        "flow-below318",
+        "ode-above318",
+        "flow-above318",
+        "ode-positive",
+        "flow-positive",
+        "ode-plus5",
+        "flow-plus5",
+        "ode-plus6",
+        "flow-plus6",
+        "ode-alt6",
+        "flow-alt6",
+        "ode-aligned",
+        "flow-aligned",
+        "ode-missing",
+        "flow-missing",
+        "ode-silent",
+        "flow-silent",
+        "ode-unplug",
+        "flow-unplug"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run one prepared case",
+      "module": "synthesis.consolidation.world.relational.observer.passage",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

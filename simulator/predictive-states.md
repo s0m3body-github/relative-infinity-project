@@ -8,6 +8,8 @@
 
 ## Specify the experiment before counting
 
+Record when the question is supplied. For ordered threshold bits, a fixed selection must include precisely the union of adjacent changes in the answers to the permitted questions. In the [separated experiment](../synthesis/consolidation/world/relational/observer/collection-math.md), the worst and mean sizes for one known stop scale as $\Theta(Q)$ and the union for a later choice as $\Theta(Q^2)$. Adaptive comparisons have a different cost. Include [physical delivery and isolation](observation.md#when-does-one-observer-have-enough-information) when the observer has to acquire its own initial class.
+
 The [calibration study](../synthesis/consolidation/world/relational/observer/cost.md) distinguishes three counts. $K$ indexes distinct prediction strings at initialization, $S$ prices any extra message needed alongside a finite-time physical reading, and $M$ counts the shared states needed after those inputs are withdrawn. Give the acquisition duration $T$ separately from the future horizon $H$. A change of measurement duration can change $S$ while leaving $M$ fixed. The [joint bound](../synthesis/consolidation/world/relational/observer/cost-time.md) states the resources and errors for one apparatus.
 
 For fixed dynamics, target, loss and order of information, write
