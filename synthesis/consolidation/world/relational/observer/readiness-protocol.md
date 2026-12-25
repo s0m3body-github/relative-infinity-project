@@ -1,0 +1,7 @@
+# Timing the four events
+
+**Relative Infinity™ · 25 December 2026 · After the [interruption search](cut-protocol.md)**
+
+The collected evidence already gives floating times for exit, transfer and isolation. Enclose those same results outwards. Check whether an isolated body with the programmed hardware becomes sufficient between 11293.89465 and 11293.89469 on the laboratory markers. Use the same adverse preparation, angle margin and deadline. Also bound the response time at the smallest guaranteed population margins and distinguish a separated output from a critical orbit.
+
+Test a second definition of distributed availability. Allow a station to report its velocity early, with any additive error up to 0.1. Report high above 0.5 and low below 0.5. Require all assigned stations correct at once for every permitted input, including both quarter-gap endpoints. No sampling or transmission of these velocities drives the collector. Predict the infimum of reliable read times occurs before the last complete mechanical separation and after the midpoint of the hardest reflection. Check each pass on its returning branch and each reflection on its outgoing branch. Compare an outward integration with the floating incomplete elliptic formula. Retain all unresolved comparisons. This is a fixed comparator at each site. A central decoder with the entire continuous velocity vector would have a different task.
