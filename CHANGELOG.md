@@ -1,5 +1,9 @@
 # Release notes
 
+## 25 December 2026 · Research statement
+
+The [revised formulation](foundations/five_dimensional_model/five_dimensional_process_model.md#current-research-statement) puts physical observability, predictive information and the cost of intervention at the centre of the project. It separates the testable questions from the conjectures about dimensions, time and cosmic reversal. The [original first-person statement](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice) remains in the document and in the 24 December release. The articles, measurement scores and registered forecasts are unchanged.
+
 ## v2026.12.24 · How Extended Clocks Measure Spacetime
 
 An [illustrated article](cosmology/emergent/extended-clocks/README.md) follows two calibrated wave clocks from a failed slowdown forecast to a relation between the energy derivative of a spatial moment and the leading clock response. The [mathematical manuscript](cosmology/emergent/extended_clocks.md) gives the assumptions, the matched-pair theorem and the limits of the linear-response construction.

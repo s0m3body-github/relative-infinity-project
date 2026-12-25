@@ -1,6 +1,43 @@
 # A universe measured by what changes
 
+## Current research statement
+
+**25 December 2026 · Physical Observability and Predictive Information**
+
+**We propose that the same local exchanges that change matter should also explain what a clock counts, how a body moves and what a detector receives.** A measurement is itself a physical interaction. We ask which differences a particular instrument can reveal, what it must do to reveal them, and how much the answer matters for a later prediction.
+
+Imagine two wave clocks that tick at the same frequency and show the same brightness. Can we predict where each will be after a change in its surroundings? If their positions could separate, a short pulse might reveal a difference that resting measurements miss. The pulse also changes the clock. To predict the undisturbed motion we would need either a reproducibly prepared copy or a justified way to infer the undisturbed history from the disturbed one.
+
+### What changes in the 5D proposal
+
+Martin Hajduch’s [original formulation](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice) starts with three spatial dimensions, a fourth **computational** dimension and a fifth called **gravitational potential**. We keep the question of what sets the rate of physical change open. We can test a proposed mechanism without first settling how many dimensions nature has.
+
+| Starting idea | What the current programme asks of a model |
+|---|---|
+| Three spatial dimensions | Specify a local frame, what each region contains, what it exchanges with its neighbours and how a signal gets to the receiver. |
+| Computational capacity | Treat a limit on local change as a hypothesis. Specify what draws on the capacity, how it recovers and which measurable ratio should change. A positive factor common to every local rate cancels from their ratios. |
+| Gravitational potential | Give a physical reference for a potential difference in a stationary comparison. Derive clock shifts, forces, signal propagation and field energy and momentum from compatible dynamics. Test whether the potential follows from those dynamics or needs an independent variable. |
+| Time as a comparison of changes | Name the two events, the reference process and the count or phase between them. The claim that physics can dispense with an independent time dimension needs a further derivation. |
+| Cosmic contraction and a bounce | The [worked example](#a-mathematical-example) assumes a closed, homogeneous universe filled with pressureless matter and a maximum radius. A high-density correction and a rule for continuing through the turning points produce the bounce. Whether these assumptions describe our universe remains open. |
+
+Even an observable local variable can be a property of matter or a field. Calling it an independent dimension would require a mathematical account of how it transforms, what can vary independently and what physical distinction follows. A bound on the bits a predictor needs concerns the predictor’s task. It supplies no measurement of a clock’s internal capacity.
+
+### A test another researcher can make
+
+1. **Fix the question.** Specify the allowed preparations, interaction law, incoming fields, detector, calibration, observation error, future intervention, prediction deadline and allowed error. Vary a hidden preparation under one law separately from uncertainty about a coupling or the law itself.
+2. **Look for an ambiguous record.** Suppose two inputs can give the same recorded data. If their later positions differ by more than twice the allowed absolute error, no single number can predict both. For just those two possibilities, one extra bit identifying the input suffices. At equality the midpoint still works. A different receiver or a different future intervention can change the answer.
+3. **Account for the intervention.** Record the time to acquire the information, the disturbance, the signed work and the momentum exchanged. Separate the change in the system’s energy from the cost of operating the apparatus.
+4. **Predict a different experiment.** Publish the prediction, inputs and failure criterion before testing. Compare the signed readings with an independently calibrated conventional calculation on the same data. Preserve misses and invite an independent derivation and implementation.
+
+[Hidden Phase](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/hidden_phase/README.md) asks what an intensity measurement misses. [Extended Clocks](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/cosmology/emergent/extended-clocks/README.md) asks when agreement in ticking can coexist with different motion. The [blind inference protocol](../../cosmology/emergent/observability/inference-forecast.md) and [three proposed pairs](../../cosmology/emergent/observability/ambiguity-forecast.md) turn the question above into specific numerical tests. A successful test inside a wave equation would establish a property of that model and receiver. Evidence for new physics would require a measurement that distinguishes competing explanations.
+
+*Martin Hajduch originated the physical proposal. OpenAI Codex helped prepare this project statement. The earlier first-person account appears below unchanged.*
+
+---
+
 ## The idea in the author's voice
+
+*Original 5D proposal · [Unchanged text and accompanying notes in the 24 December edition](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice) · [Current research statement](#current-research-statement)*
 
 I propose that physical change is fundamental. A clock is one example of it. Put an atom and a clock beside each other. The atom completes a transition while the clock completes a certain number of cycles. What we can observe is a relationship between two processes. I call that relationship a **rate**. What we usually call time is how we keep track of such changes. My proposal takes the further step that the universe needs no independent time dimension and no master clock.
 

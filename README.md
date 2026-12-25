@@ -2,7 +2,11 @@
 
 **Martin Hajduch** · Founder of the Relative Infinity Project and originator of the physical proposal
 
-**Could a limit on how fast a region of space can change explain how clocks tick, how matter moves and what a detector sees?** Hajduch proposes that matter and light follow one physical history. Each observer encounters a different part of it through signals, instruments and local clocks.
+**If two clocks tick alike, what else must we know to predict whether they will move alike?** We study what an observer can measure, which physical interactions reveal a hidden difference and how much information is needed to predict a later reading.
+
+Martin Hajduch’s original 5D proposal brought together three spatial dimensions, computational capacity and gravitational potential. The current programme asks which of these ingredients a physical model needs and how to test them. Whether the last two are independent dimensions remains open.
+
+[**Current research statement**](foundations/five_dimensional_model/five_dimensional_process_model.md#current-research-statement) · [What changed in the 5D proposal](foundations/five_dimensional_model/README.md) · [Original statement, preserved in the 24 December edition](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice)
 
 Our first goal is to reproduce the measurements explained by general and special relativity using one consistent set of rules. **That goal remains open.** Our studies test competing versions. We have yet to demonstrate a robust advantage over the best applicable conventional calculation or obtain independent validation of a unified model.
 
@@ -68,12 +72,13 @@ We replayed over two million simulated particle pairs, switching which detector 
 
 ## The hypothesis
 
-Hajduch proposes that each region of space has a limited capacity for physical change and exchanges energy with its neighbours. We split each prediction into two parts.
+We ask whether the same exchanges between neighbouring regions can explain the ticking of a clock, the motion of matter and the signal reaching a detector. A limit on local change is one candidate mechanism.
 
-1. **The objective model** describes how matter and light evolve, whether anyone observes them or not. It supplies one physical history.
-2. **The observation model** follows the signals to each instrument and predicts its readings. The instrument settings can change. The physical history stays fixed.
+1. **Physical evolution.** Specify the matter, fields and incoming influences. For a fixed experiment, different observers can receive different records of the same history.
+2. **Measurement.** Specify the signals, calibration and precision of each receiver. Reading an existing record leaves that history intact. Sending a pulse can change the system. Include the pulse in the dynamics and account for its disturbance, work and momentum transfer.
+3. **Prediction.** Choose the future reading, deadline and allowed error. Can one forecast cover every preparation consistent with the record? [A test using two differently prepared copies](cosmology/emergent/observability/ambiguity-forecast.md)
 
-We call a limit a **relative infinity** when we can show that adding more detail changes the prediction by less than a specified measurement tolerance. [Explore the five proposed dimensions and the role of precision](repo/publication/basics.md)
+We call a limit a **relative infinity** when we can show that adding more detail changes the prediction by less than a specified measurement tolerance. [Explore the role of precision](repo/publication/basics.md)
 
 One important limit follows immediately. If every local process slows by exactly the same factor, the ratio of two local clock rates stays the same. We need a physical law that tells us which comparison can reveal the proposed limit.
 
@@ -83,7 +88,7 @@ A telescope tracks the star S2 across the sky. A spectrograph records the shifti
 
 [![Schematic of the same S2 orbit predicting five pairs of sky coordinates and nineteen velocities inferred from spectra](repo/publication/figures/orbit.svg)](gravity/orbits/s2_redshift/README.md)
 
-[**Follow the S2 experiment**](gravity/orbits/s2_redshift/README.md) · [The idea in plain language (PDF)](foundations/five_dimensional_model/Hajduch_in_Plain_Words.pdf) · [All 261 comparisons](simulator/measurement-results.md)
+[**Follow the S2 experiment**](gravity/orbits/s2_redshift/README.md) · [Earlier 5D introduction (PDF)](foundations/five_dimensional_model/Hajduch_in_Plain_Words.pdf) · [All 261 comparisons](simulator/measurement-results.md)
 
 ## If a clock counts changes, how can a measurement give a negative time?
 

@@ -1,6 +1,10 @@
 # Research notes and next steps
 
-[The question behind the project](../../README.md) · [Five proposed dimensions](basics.md) · [How measurements are scored](how-we-test.md) · [Version history](../../CHANGELOG.md)
+[Current research statement](../../foundations/five_dimensional_model/five_dimensional_process_model.md#current-research-statement) · [Original 5D proposal](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice) · [Space, clocks and precision](basics.md) · [How measurements are scored](how-we-test.md) · [Version history](../../CHANGELOG.md)
+
+## What can a physical observer learn?
+
+Start with the [guide to the revised proposal](../../foundations/five_dimensional_model/README.md). For a specific challenge, compare the [resting wave preparations](../../cosmology/emergent/observability/hidden-state.md) with an [active pulse](../../cosmology/emergent/observability/pulse-forecast.md). State what the observer receives and what the intervention changes. Then ask whether the record suffices to predict [motion under a different drive](../../cosmology/emergent/observability/inference-forecast.md). These are tests of a specified model and receiver. The dimensional interpretation needs independent evidence.
 
 ## Why should different clocks agree?
 
@@ -44,6 +48,7 @@ If an observation is disputed, look for independent evidence about the instrumen
 
 | December 2026 | Question |
 | --- | --- |
+| 25 | [What has changed in the 5D proposal, and what would distinguish the mechanisms?](../../foundations/five_dimensional_model/five_dimensional_process_model.md#what-changes-in-the-5d-proposal) |
 | 19 | [How far can phase alone move a returning caesium atom?](../../quantum/energy_exchange/caesium_return/README.md) |
 | 18 | [How can a weak measurement give a negative time?](../../quantum/energy_exchange/excitation_time/README.md) |
 | 17 | [Why does one pulsar give three clock estimates?](../../relativity/README.md) |
