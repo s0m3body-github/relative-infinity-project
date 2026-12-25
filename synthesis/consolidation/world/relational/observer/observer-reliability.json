@@ -1,0 +1,637 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "synthesis/consolidation/world/relational/observer/reliability.py": "685d456d2fbed206b2ec9bd1e3476c16e7d78111c92abeb8c71c79b5c268d37d",
+    "synthesis/consolidation/world/relational/observer/test_reliability.py": "f1dbbc2745e996576a1bca28fba23eecd0eb16ba4f760b5e9b1e6e25d1dc85cc",
+    "synthesis/consolidation/world/relational/observer/reuse-protocol.md": "8378346c481402c9d8d82b7016df1135f54c0a5c0901810b6bb2d9e1053bbe10",
+    "synthesis/consolidation/world/relational/observer/reuse-push.json": "148aefde08b068dc535edd501978bce5aee24f5b089bae7aa1d2b4d06e7158ef",
+    "synthesis/consolidation/world/relational/observer/reuse-failure-protocol.md": "4959799d43e9994b5c7687131120dc94df1f314181634c1b3f8b486d1125f8a3",
+    "synthesis/consolidation/world/relational/observer/reuse-failure-push.json": "9d607f2e1af05a9ba05f9f841c796e290c73f9c817c32672a1f12e645067d878",
+    "synthesis/consolidation/world/relational/observer/isolation_bounds.py": "8a4d10f603665dfe473eb1a7711586e22d01f850aaf6813796a4c461cf634701",
+    "synthesis/consolidation/world/relational/observer/isolation_margin.py": "225ee59cb0ebea1794306dbd22b0b73e59b6da75f3125fa04fd15276949284b8",
+    "synthesis/consolidation/world/relational/observer/alignment.py": "af226c0ce368672f3a82b898b016fd7e1a43c5fb1c9dbf80bf22922823001da9",
+    "synthesis/consolidation/world/relational/observer/observer-isolation-margin.json": "03598f72d73342e2a231e765e35d5ba649a35eaa66d6c0418abbee73a1212c0d"
+  },
+  "inputs": {
+    "0840e1d9e638499fbe9cc6dd11becef0": "5913f575149656b3e9bf939299dbed36a80a92b25cc8b1daa826ed262276c971",
+    "23086d5192b34036a2b00d8394ed9c3b": "bd2020e0f825e68b85659b3cfbefb77d7c9a94f94035f2d1ac0c7fa3ef1dcfc8",
+    "2d148d1ef4824de4bd0f053aed6dd8eb": "c45523b1402197c5199e6ac41a6c354570490282bb21ed61624e0c5a503a57cb",
+    "4e5a7f066fb74dc7a93db7ae1ef2d561": "4f098b877425514c649e0bb8af89ed42197177cd9ffdc3b8c1304b9d0d9c1ed9",
+    "53e7c14dd77140cc8fafe6bf9dccd224": "7b1c799e459b3051d35a8f4786d0e9c4cf25e1edb234479919661d89243f3944",
+    "630a2f0080c14ec693130e2ea1a1a213": "6c1f95c963829b003bf227e15e2ddccc40a2f70c9de8edc88e4581a23bbf39e4",
+    "6c4bae0d1b4549ab8a0afdba2f8e23b6": "caa82461c8c6f3e3f9d3315a8bbe3cd756682a77aba2fc1fa6bd6bb47b8caffe",
+    "7d778ff956de4be6a07ac979afa43d7a": "6cc1da02c0cc903a07b45d966f17dffac517851d294c53b0eb2663ac1c6d42c6",
+    "935775c5ca424103adddcae865f2d7da": "bed5369d4d80c39f50f3d3115c7fec2fe5e5bd9ee6ec547d83d6871a97f8101d",
+    "a0cd65a4010c458ca9e498ae7ee1e365": "ec7c310351ba4b0f53aa155d0c9337663ff949ba974994fcb6455e795f4a9ebe",
+    "a232bc0ba6b44006a0aa0ba83f392509": "0abd1529f94a8972c1b3f5dd8967f2eb387a86391324dec01d2d5e24e4c8a325",
+    "a92e3eb9c96049c3bce2904310113165": "38b1ebb4b44e44051ce331ce3a01301abfd49356c825c9cbb2a2f0a1ddcbcd5f",
+    "a95f24fee8ae4d6fb61889729a8925bb": "b5f0a0d053e7de8255882a2f0e4b9f1a1159f687edede0a2ab5d6c5fc0e71986",
+    "cc668a5d88f2492dbc1b4ed67dbcc27d": "a8d0c5e57e2086db5bdfa66dacb063c75887d968d55f92104a333f8497f8b66d",
+    "d86ea7db50f445b5a2c77358fd6dbd5a": "ad0e087c8e33e6297ccad65708ccf28332db2256f0bcca3aa27681a96c247677",
+    "defde76bfdee4e60ae5f29fcf748984f": "1b45bcf739255db69edaed463adf75e32c78d29b6c1d54838f27618f9f861c51",
+    "e01dfc65a3724610b547ea046b084ebd": "28cab87df0cccb67f47d0c10aa7f441b3c29732d5c8246c5c029b824a9c651ff",
+    "e14c6f9a94ac4623ab91b745d1971744": "b0267c9e0bcb1b2138bed212b0a353ccb6712c3615f6c200934f8fbe57647e04",
+    "ebd6b7e9946442b1a0bfae1589d22882": "e353e245b3b9c5d531fe61b65985c5a998c63cf2127456ffa8e49d0774a57fc6",
+    "f4275088ea744bb3bbb6085eb47dcc91": "6fc0be406758239132e985798b0749013f58bc83789e85b8846ca989fe7604ca",
+    "fe756d31ed734cb5a183a36f10708e9b": "4380829147c2e764524300105c12dc37b96d5b16df06e088f6ddeaad088e3f03",
+    "ff60fafebbe64d8cb5ee4f11e2d781e4": "8f75b34202141850fcd9eba419e5bd2667f46020795f75c8697dff5da3328640"
+  },
+  "results": {
+    "bound-17": {
+      "label": 17,
+      "interval": [
+        309681594666421975,
+        367567496214998538
+      ],
+      "scale": 1000000000000000000,
+      "attempts": [
+        [
+          309681594666421975,
+          367567496214998538,
+          32,
+          2127717720965550,
+          21583395466660283,
+          true
+        ]
+      ],
+      "lower": 2127717720965550,
+      "upper": 21583395466660283,
+      "strong": true,
+      "decision": true,
+      "flags": []
+    },
+    "bound-7": {
+      "label": 7,
+      "interval": [
+        -112765549015763163,
+        -104627628569753467
+      ],
+      "scale": 1000000000000000000,
+      "attempts": [
+        [
+          -112765549015763163,
+          -104627628569753467,
+          32,
+          0,
+          0,
+          true
+        ]
+      ],
+      "lower": 0,
+      "upper": 0,
+      "strong": true,
+      "decision": true,
+      "flags": []
+    },
+    "bound-5": {
+      "label": 5,
+      "interval": [
+        -23991015001420827,
+        -15284538377494988
+      ],
+      "scale": 1000000000000000000,
+      "attempts": [
+        [
+          -23991015001420827,
+          -15284538377494988,
+          32,
+          0,
+          0,
+          true
+        ]
+      ],
+      "lower": 0,
+      "upper": 0,
+      "strong": true,
+      "decision": true,
+      "flags": []
+    },
+    "bound-3": {
+      "label": 3,
+      "interval": [
+        142794119543999081,
+        156521634620576508
+      ],
+      "scale": 1000000000000000000,
+      "attempts": [
+        [
+          142794119543999081,
+          156521634620576508,
+          32,
+          260489701642,
+          1122743377623,
+          true
+        ]
+      ],
+      "lower": 260489701642,
+      "upper": 1122743377623,
+      "strong": true,
+      "decision": true,
+      "flags": []
+    },
+    "bound-0": {
+      "label": 0,
+      "interval": [
+        400325558303011100,
+        428474300615911322
+      ],
+      "scale": 1000000000000000000,
+      "attempts": [
+        [
+          400325558303011100,
+          428474300615911322,
+          32,
+          34117541463314807,
+          109891529026034149,
+          false
+        ],
+        [
+          400325558303011100,
+          414399929459461211,
+          128,
+          39606681845897236,
+          68754457164430018,
+          false
+        ],
+        [
+          414399929459461211,
+          428474300615911322,
+          128,
+          55988404794975949,
+          97366898926309839,
+          true
+        ],
+        [
+          400325558303011100,
+          407362743881236155,
+          512,
+          41265807651368279,
+          55652505362790208,
+          false
+        ],
+        [
+          407362743881236155,
+          414399929459461211,
+          512,
+          49214684864608482,
+          66669903506408794,
+          true
+        ],
+        [
+          400325558303011100,
+          403844151092123627,
+          2048,
+          41773408861711860,
+          50369514275033274,
+          false
+        ],
+        [
+          403844151092123627,
+          407362743881236155,
+          2048,
+          45655160247811057,
+          55222672078041023,
+          true
+        ],
+        [
+          400325558303011100,
+          402084854697567363,
+          4096,
+          41915012197991623,
+          48022812369304410,
+          true
+        ],
+        [
+          402084854697567363,
+          403844151092123627,
+          4096,
+          43827813263080416,
+          50304243481663140,
+          true
+        ]
+      ],
+      "lower": 41915012197991623,
+      "upper": 97366898926309839,
+      "strong": true,
+      "decision": true,
+      "flags": []
+    },
+    "bound-14": {
+      "label": 14,
+      "interval": [
+        10094816524108690,
+        33690937276004090
+      ],
+      "scale": 1000000000000000000,
+      "attempts": [
+        [
+          10094816524108690,
+          33690937276004090,
+          32,
+          0,
+          11894,
+          true
+        ]
+      ],
+      "lower": 0,
+      "upper": 11894,
+      "strong": true,
+      "decision": true,
+      "flags": []
+    },
+    "bound-15": {
+      "label": 15,
+      "interval": [
+        91227014699331645,
+        126305045611773742
+      ],
+      "scale": 1000000000000000000,
+      "attempts": [
+        [
+          91227014699331645,
+          126305045611773742,
+          32,
+          1245438911,
+          87781457038,
+          true
+        ]
+      ],
+      "lower": 1245438911,
+      "upper": 87781457038,
+      "strong": true,
+      "decision": true,
+      "flags": []
+    },
+    "bound-1": {
+      "label": 1,
+      "interval": [
+        365961914794165271,
+        391808952547841344
+      ],
+      "scale": 1000000000000000000,
+      "attempts": [
+        [
+          365961914794165271,
+          391808952547841344,
+          32,
+          13501882790516983,
+          43006268468747753,
+          false
+        ],
+        [
+          365961914794165271,
+          378885433671003307,
+          128,
+          15586655827027452,
+          26412028732439457,
+          true
+        ],
+        [
+          378885433671003307,
+          391808952547841344,
+          128,
+          22484568428402840,
+          37923135832164852,
+          false
+        ],
+        [
+          378885433671003307,
+          385347193109422325,
+          512,
+          23377682404121397,
+          30724579214561532,
+          true
+        ],
+        [
+          385347193109422325,
+          391808952547841344,
+          512,
+          27894471338929458,
+          36748554176300845,
+          false
+        ],
+        [
+          385347193109422325,
+          388578072828631834,
+          2048,
+          28213384377174272,
+          33354381943197182,
+          true
+        ],
+        [
+          388578072828631834,
+          391808952547841344,
+          2048,
+          30769771066456028,
+          36460628326033012,
+          true
+        ]
+      ],
+      "lower": 15586655827027452,
+      "upper": 36460628326033012,
+      "strong": true,
+      "decision": true,
+      "flags": []
+    },
+    "bound-8": {
+      "label": 8,
+      "interval": [
+        -133833185014978208,
+        -126991954349543168
+      ],
+      "scale": 1000000000000000000,
+      "attempts": [
+        [
+          -133833185014978208,
+          -126991954349543168,
+          32,
+          0,
+          0,
+          true
+        ]
+      ],
+      "lower": 0,
+      "upper": 0,
+      "strong": true,
+      "decision": true,
+      "flags": []
+    },
+    "bound-16": {
+      "label": 16,
+      "interval": [
+        194315051368799800,
+        243512046493131680
+      ],
+      "scale": 1000000000000000000,
+      "attempts": [
+        [
+          194315051368799800,
+          243512046493131680,
+          32,
+          9952690898198,
+          202830480467727,
+          true
+        ]
+      ],
+      "lower": 9952690898198,
+      "upper": 202830480467727,
+      "strong": true,
+      "decision": true,
+      "flags": []
+    },
+    "bound-11": {
+      "label": 11,
+      "interval": [
+        -123646690746757737,
+        -114302743172667115
+      ],
+      "scale": 1000000000000000000,
+      "attempts": [
+        [
+          -123646690746757737,
+          -114302743172667115,
+          32,
+          0,
+          0,
+          true
+        ]
+      ],
+      "lower": 0,
+      "upper": 0,
+      "strong": true,
+      "decision": true,
+      "flags": []
+    },
+    "bound-13": {
+      "label": 13,
+      "interval": [
+        -51516500509667778,
+        -34333704146952524
+      ],
+      "scale": 1000000000000000000,
+      "attempts": [
+        [
+          -51516500509667778,
+          -34333704146952524,
+          32,
+          0,
+          0,
+          true
+        ]
+      ],
+      "lower": 0,
+      "upper": 0,
+      "strong": true,
+      "decision": true,
+      "flags": []
+    },
+    "bound-12": {
+      "label": 12,
+      "interval": [
+        -95233500131210331,
+        -82386830130221397
+      ],
+      "scale": 1000000000000000000,
+      "attempts": [
+        [
+          -95233500131210331,
+          -82386830130221397,
+          32,
+          0,
+          0,
+          true
+        ]
+      ],
+      "lower": 0,
+      "upper": 0,
+      "strong": true,
+      "decision": true,
+      "flags": []
+    },
+    "bound-9": {
+      "label": 9,
+      "interval": [
+        -141613278924512902,
+        -136626390695489264
+      ],
+      "scale": 1000000000000000000,
+      "attempts": [
+        [
+          -141613278924512902,
+          -136626390695489264,
+          32,
+          0,
+          0,
+          true
+        ]
+      ],
+      "lower": 0,
+      "upper": 0,
+      "strong": true,
+      "decision": true,
+      "flags": []
+    },
+    "alias": {
+      "angle": 0.044887023717905164,
+      "bracket": true,
+      "signs": [
+        [
+          4.329697584629777E-12,
+          4.329713291394449E-12
+        ],
+        [
+          -6.624463788226869E-12,
+          -6.624448081462197E-12
+        ]
+      ],
+      "degrees": [
+        "4488702371/100000000000",
+        "4488702373/100000000000"
+      ],
+      "positions": [
+        -0.13762959808537606,
+        -0.13762959808537606
+      ],
+      "flags": []
+    },
+    "uncleared": {
+      "upper_d": 428474300615911322,
+      "scale": 1000000000000000000,
+      "norm_bound": 0.3038645061987419,
+      "normalized_tail": 0.1685211213405797,
+      "collector_lower": 0.05679873667577278,
+      "flags": []
+    },
+    "bound-10": {
+      "label": 10,
+      "interval": [
+        -138632725859136048,
+        -132146152750478207
+      ],
+      "scale": 1000000000000000000,
+      "attempts": [
+        [
+          -138632725859136048,
+          -132146152750478207,
+          32,
+          0,
+          0,
+          true
+        ]
+      ],
+      "lower": 0,
+      "upper": 0,
+      "strong": true,
+      "decision": true,
+      "flags": []
+    },
+    "bound-6": {
+      "label": 6,
+      "interval": [
+        -76974942931874701,
+        -68142843026121052
+      ],
+      "scale": 1000000000000000000,
+      "attempts": [
+        [
+          -76974942931874701,
+          -68142843026121052,
+          32,
+          0,
+          0,
+          true
+        ]
+      ],
+      "lower": 0,
+      "upper": 0,
+      "strong": true,
+      "decision": true,
+      "flags": []
+    },
+    "induction": {
+      "exact": {
+        "tolerance_lower": 7759966685082901,
+        "scale": 1000000000000000000,
+        "invariant_upper": 6684452206697444,
+        "speed_error": "3/1000",
+        "safe": true
+      },
+      "rounded": {
+        "tolerance_lower": 7759950443038867,
+        "scale": 1000000000000000000,
+        "invariant_upper": 6684452206697444,
+        "speed_error": "3/1000",
+        "safe": true
+      },
+      "flags": []
+    },
+    "tests": {
+      "tests": 6,
+      "flags": []
+    },
+    "bound-4": {
+      "label": 4,
+      "interval": [
+        48313080042444777,
+        58560146587079985
+      ],
+      "scale": 1000000000000000000,
+      "attempts": [
+        [
+          48313080042444777,
+          58560146587079985,
+          32,
+          616300,
+          8984326,
+          true
+        ]
+      ],
+      "lower": 616300,
+      "upper": 8984326,
+      "strong": true,
+      "decision": true,
+      "flags": []
+    },
+    "bound-2": {
+      "label": 2,
+      "interval": [
+        257373226164012787,
+        276401947831222792
+      ],
+      "scale": 1000000000000000000,
+      "attempts": [
+        [
+          257373226164012787,
+          276401947831222792,
+          32,
+          265322495132986,
+          876961971705484,
+          true
+        ]
+      ],
+      "lower": 265322495132986,
+      "upper": 876961971705484,
+      "strong": true,
+      "decision": true,
+      "flags": []
+    }
+  },
+  "audit": {
+    "lower": 41915012197991623,
+    "upper": 36460628326033012,
+    "scale": 1000000000000000000,
+    "tight": {
+      "tolerance_lower": 607416081881616,
+      "scale": 1000000000000000000,
+      "invariant_upper": 444377191187597,
+      "speed_error": "1/5000",
+      "safe": true
+    },
+    "other": [
+      1
+    ],
+    "coarse": 7,
+    "flags": []
+  },
+  "flags": {}
+}
