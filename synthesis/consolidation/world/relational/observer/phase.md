@@ -131,6 +131,8 @@ We then [predicted the return](return-protocol.md) and [followed all links](obse
 
 Resetting a subsystem therefore need not isolate it from its old record. The earlier theorem about matched observers assumes identical future inputs. A returning carrier changes those inputs.
 
+The [stationary reference experiment](isolation.md) keeps the blank–body contact live. A different preparation guarantees that the blank crosses the reference and escapes. The original body completes a fresh assignment while the exported distinction determines a later target's motion. [Evidence, budgets and adverse controls](isolation-runs.md)
+
 ## What this permits us to simplify
 
 The operation that distinguishes a local sign was already present in the reset Hamiltonian. We supplied a new reference, trajectory, connection and verification instrument. The [simulator rule](../../../../../simulator/observation.md#which-physical-distinctions-can-we-remove) now asks which distinctions survive **all admissible interventions**. The common phase of this closed assembly factors out of its invariant records. A sign relative to another prepared body cannot be discarded.

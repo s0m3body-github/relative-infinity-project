@@ -1,0 +1,50 @@
+{
+  "parent": "phase-inventory.json",
+  "scope": "Finite classical Hamiltonian example. All durations and positions use model units. Only labels 0 to 17 are calibrated. Label 18 tests recurrence.",
+  "inherited": [
+    "unit-frequency oscillator pairs",
+    "nonrelativistic free transport",
+    "polarization-dependent writing",
+    "exchange between matched pairs",
+    "population-dependent target barrier",
+    "compact cosine-squared contacts",
+    "access through declared interaction lanes"
+  ],
+  "dependencies": {
+    "preparations": [
+      "initial",
+      "21 writer slots, one blank, storage mass 10, all other masses one. The first 18 slots are active or bypass and the last three active. Equal nominal energy, seeded timing and ordering. The active gain is independently bounded by 1 percent."
+    ],
+    "export": [
+      "apparatus",
+      "The blank starts at unit action with opposite phase and unit speed. It stays connected to the body and to the stationary reference."
+    ],
+    "stationary": [
+      "initial",
+      "Reference starts at rest 12 units from the body, with unit primary action, orientation 4 degrees, and a small positive imaginary component equal to 1/16. Zero initial velocity and free motion after separation matter."
+    ],
+    "read": [
+      "apparatus",
+      "The same reference carries a second, initially empty oscillator pair. Two independent unit masses approach at opposite speeds of magnitude 1 or 1/3. The second component of the source carries two action units. The collector starts empty."
+    ],
+    "geometry": [
+      "calibration",
+      "The two probe launch paths cross one contact radius to the right of the original reference. The second protocol includes a common offset bounded by 0.001. It fixes speeds, timing, frequency matching and interaction profiles."
+    ],
+    "decision": [
+      "apparatus",
+      "Unit target at rest ten units downstream of the reference. The old barrier sees the second collector component. The cost of the probe kinetic energy, source action and the changed auxiliary modes is included. No second use or replenishment."
+    ],
+    "access": [
+      "measurement",
+      "Position relative to the original centre and energy diagnostics are external. Independent bounded position errors of 0.0005. The physical decision uses a transfer into target motion without access to any label or numerical cut."
+    ],
+    "isolation": [
+      "scope",
+      "No unmodelled forces, redirection or new contacts. Later identical writes finish before either probe touches the stationary reference. The free departing carrier cannot turn around on this fixed graph."
+    ]
+  },
+  "new_interaction_kernels": 0,
+  "simplification_credit": false,
+  "empirical_claim": false
+}

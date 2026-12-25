@@ -70,6 +70,28 @@ For an exact dynamical reduction, also show that allowed transitions descend to 
 
 The [departing blank experiment](../synthesis/consolidation/world/relational/observer/phase.md) rules out removal of the register's sign relative to a coherent body. Multiplying the storage vector alone by −1 preserves its population and coherence. An allowed exchange reveals the sign in a prepared reference's energy or, at another phase, in its motion. A common rotation of the entire assembly is a different transformation. When the interrogated blank comes back, it changes the physical inputs to the reset body. This is a concrete reason to check all later interactions.
 
+## What does it mean for an observer to forget?
+
+Martin Hajduch proposes a permanent test for the simulator. **Can a physical record cause an event elsewhere after every trace of it has left the original observer?** Declare the observer boundary, admissible interventions, calibration, precision, duration and resources. Follow the carriers through the rest of the history.
+
+| Operation | Evidence required |
+|---|---|
+| Reset | Specify the state to be restored. Compare the whole relevant subsystem, including motion, conjugate variables and phases. |
+| Export | Identify the physical recipient and how it retains a distinction. Account for what leaves with it. |
+| Isolation | Show why the exported distinction cannot influence the subsystem again for the stated future inputs and duration. |
+| Erasure | Specify the class of recovery protocols and establish why every member fails the stated recovery task. |
+
+Use the following classifications when deciding which variables a model may omit. They can apply simultaneously at different boundaries.
+
+* **Preserved** means the original instrument still has access.
+* **Hidden** means the chosen instrument cannot distinguish the alternatives even though the world states differ.
+* **Exported** identifies a transfer to another subsystem.
+* **Recoverable** requires an allowed intervention that exposes a distinction.
+* **Operationally lost** requires an impossibility bound for the specified access, accuracy, time and other resources.
+* **Physically redundant** requires equivalence for every admissible future interaction and a consistent reduced evolution.
+
+The [stationary record](../synthesis/consolidation/world/relational/observer/isolation.md) gives a constructive example. After the same fresh assignment the first body has the same state in two histories. A second apparatus accelerates a target in only one. Compare the [returning blank](../synthesis/consolidation/world/relational/observer/phase.md), where a return breaks isolation. A claim of erasure throughout the model would require a separate argument about all remaining carriers.
+
 ## Implementation contract
 
 Use immutable snapshots for inspection. Keep inputs to the read step limited to the designated receiver. Give the inference step only the record and declared calibration. Send no answer back to the integrator. A simulated feedback path requires another physical interaction.

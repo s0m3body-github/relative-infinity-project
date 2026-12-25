@@ -2,6 +2,8 @@
 
 **Relative Infinity™ · 25 December 2026 · Universal physics simulator**
 
+**[Can an observer forget while its history still moves another body?](isolation.md)** A blank that cannot return displaces a stationary reference. A second apparatus uses the displacement to move a target. Its binary decision survives errors large enough to prevent recovery of the full label. [Protocols and evidence](isolation-runs.md)
+
 [Observer architecture](../../../../../simulator/observation.md) · [Mechanics and work](mechanics.md) · [Microwave limit](microwave.md) · [Assumptions](inventory.json) · [Evidence and reproduction](runs.md)
 
 **Follow-up · [What leaves with a reset memory?](phase.md)** The single-channel result below concerns C. Keeping S alone resolves all nine nominal labels. A coherent reference distinguishes eighteen after reset. The equal-action control shows why these labels require calibrated writers. [Evidence and original failures](phase-runs.md)
