@@ -1,0 +1,9 @@
+# Can greater controller inertia recover the missed deadline?
+
+**Relative Infinity™ · 25 December 2026 UTC**
+
+A positive-positive prefix with the energy-4 moving pilot in the [three-use study](restore-forecast.md) missed the third station's required free window on the Fourier 64 time refinement. The original score and all affected histories stay in the record. This follow-up by OpenAI Codex with Martin Hajduch's physical pilot addresses whether timing or reading limits reuse. No new controller energies have been tried on that wave task.
+
+Repeat the moving arm only at normalized incident energies 16 and 64, at unchanged unit incident speed. The incident kinetic energy per unit length is $\mu E$ and the mass is $2\mu E$. Use the four existing post-calibration fields, both old offsets, all three unknown signs and unchanged station and read times. Keep all free and prescribed controls from the first study. The known opposite pilot follows by the same exact half-turn symmetry. No clock adjustment or additional signal. Compare changes in the budget for arrival to each gate, transit and required clearance. Also replay only affected prefixes at 4 to recover the missing timing components.
+
+Predict that the 64 controller clears all three stations in time on all branches on fine Fourier with the same conclusion across all refinements. Test 16 as an intermediate case. Require the registered first-reading advantage to persist. Explore whether later signs are identified by the original threshold, by all current samples, and by all oscillator samples up to each use. Never reveal earlier signs to the observer. Count a missed appointment as a failed use in service fractions. Report incomplete identification, numerical gate failures and their range of possible impact separately. Maintain the same physical gates. More kinetic energy stored is a different resource from more net work expended.
