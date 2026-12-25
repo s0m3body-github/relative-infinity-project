@@ -1,0 +1,36 @@
+{
+  "title": "Test whether equal separate phase readings can hide a changed joint coherence",
+  "description": "Test whether equal separate phase readings can hide a changed joint coherence",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "draw0",
+        "draw1",
+        "draw2",
+        "draw3",
+        "draw4",
+        "draw5",
+        "draw6",
+        "draw7",
+        "quad_0_16",
+        "quad_0_32",
+        "quad_1_16",
+        "quad_1_32",
+        "quad_2_16",
+        "quad_2_32"
+      ],
+      "default": "draw0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Test whether equal separate phase readings can hide a changed joint coherence",
+      "module": "cosmology.emergent.observability.recovery",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

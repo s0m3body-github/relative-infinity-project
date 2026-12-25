@@ -1,0 +1,62 @@
+{
+  "title": "Locate late arrivals and test inertia at identical measurement times",
+  "description": "Locate late arrivals and test inertia at identical measurement times",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "64_a_p_fine",
+        "64_a_n_fine",
+        "16_a_p_fine",
+        "16_a_n_fine",
+        "4_a_p_fine",
+        "64_b_p_fine",
+        "64_b_n_fine",
+        "16_b_p_fine",
+        "16_b_n_fine",
+        "4_b_p_fine",
+        "64_a_p_time",
+        "64_a_n_time",
+        "16_a_p_time",
+        "16_a_n_time",
+        "4_a_p_time",
+        "64_b_p_time",
+        "64_b_n_time",
+        "16_b_p_time",
+        "16_b_n_time",
+        "4_b_p_time",
+        "64_a_p_fd",
+        "64_a_n_fd",
+        "16_a_p_fd",
+        "16_a_n_fd",
+        "4_a_p_fd",
+        "64_b_p_fd",
+        "64_b_n_fd",
+        "16_b_p_fd",
+        "16_b_n_fd",
+        "4_b_p_fd",
+        "64_a_p_space",
+        "64_a_n_space",
+        "16_a_p_space",
+        "16_a_n_space",
+        "4_a_p_space",
+        "64_b_p_space",
+        "64_b_n_space",
+        "16_b_p_space",
+        "16_b_n_space",
+        "4_b_p_space"
+      ],
+      "default": "64_a_p_fine"
+    }
+  },
+  "steps": [
+    {
+      "name": "Locate late arrivals and test inertia at identical measurement times",
+      "module": "cosmology.emergent.observability.deadline",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

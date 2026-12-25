@@ -1,0 +1,35 @@
+{
+  "title": "Recheck unresolved rate channels and bound errors of the blinded inverse",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observability-robustness-run",
+      "grid": {
+        "part": [
+          "precision",
+          "base",
+          "low",
+          "high",
+          "minus",
+          "plus",
+          "lower",
+          "higher",
+          "short",
+          "long",
+          "weak",
+          "strong",
+          "chirp",
+          "lag"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "observability-robustness-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

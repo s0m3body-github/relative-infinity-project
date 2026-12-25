@@ -1,0 +1,27 @@
+{
+  "title": "Score the publicly frozen motion and rate forecasts on a different drive",
+  "description": "Score the publicly frozen motion and rate forecasts on a different drive",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "s0",
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "default": "s0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Score the publicly frozen motion and rate forecasts on a different drive",
+      "module": "cosmology.emergent.observability.reveal",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

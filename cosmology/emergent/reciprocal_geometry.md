@@ -2,7 +2,7 @@
 
 The mechanical equalities in this draft require explicit assumptions about the environmental source and the limits taken. The separate [experimental paper on expansion and binding](operational_binding.md) tests the two-body motion, including failures of a description by a single separation.
 
-Private research draft II · 24 December 2026 · [Paper I](extended_clocks.md) · [Initial tests](common_scale_forecast.md) · [Collective predictions](collective_forecast.md) · [Numerical record](runs.md#collective-screening-and-dynamical-scale)
+Research draft II · 24 December 2026 · [Paper I](extended_clocks.md) · [Initial tests](common_scale_forecast.md) · [Collective predictions](collective_forecast.md) · [Numerical record](runs.md#collective-screening-and-dynamical-scale)
 
 ## Abstract
 

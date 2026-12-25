@@ -1,0 +1,72 @@
+{
+  "title": "Trace translation drift to the nonlinear terms of the rotor energy",
+  "stages": [
+    {
+      "name": "calibration",
+      "recipe": "observability-rotor-balance-start",
+      "grid": {
+        "part": [
+          "256_256_4",
+          "256_256_12",
+          "256_128_4",
+          "256_128_12",
+          "256_64_4",
+          "256_64_12",
+          "16_128_4",
+          "16_128_12"
+        ]
+      }
+    },
+    {
+      "name": "trials",
+      "recipe": "observability-rotor-balance-run",
+      "grid": {
+        "part": [
+          "256_256_4_0_plus",
+          "256_256_4_0_minus",
+          "256_256_4_24_plus",
+          "256_256_4_24_minus",
+          "256_256_12_0_plus",
+          "256_256_12_0_minus",
+          "256_256_12_24_plus",
+          "256_256_12_24_minus",
+          "256_128_4_0_plus",
+          "256_128_4_0_minus",
+          "256_128_4_24_plus",
+          "256_128_4_24_minus",
+          "256_128_12_0_plus",
+          "256_128_12_0_minus",
+          "256_128_12_24_plus",
+          "256_128_12_24_minus",
+          "256_64_4_0_plus",
+          "256_64_4_0_minus",
+          "256_64_4_24_plus",
+          "256_64_4_24_minus",
+          "256_64_12_0_plus",
+          "256_64_12_0_minus",
+          "256_64_12_24_plus",
+          "256_64_12_24_minus",
+          "16_128_4_0_plus",
+          "16_128_4_0_minus",
+          "16_128_4_24_plus",
+          "16_128_4_24_minus",
+          "16_128_12_0_plus",
+          "16_128_12_0_minus",
+          "16_128_12_24_plus",
+          "16_128_12_24_minus"
+        ]
+      },
+      "after": [
+        "calibration"
+      ]
+    },
+    {
+      "name": "comparison",
+      "recipe": "observability-rotor-balance-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

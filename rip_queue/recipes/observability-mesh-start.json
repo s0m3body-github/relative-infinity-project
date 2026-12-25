@@ -1,0 +1,25 @@
+{
+  "title": "Compare signed third-shot translation drift at three Fourier resolutions",
+  "description": "Compare signed third-shot translation drift at three Fourier resolutions",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "256",
+        "192",
+        "128"
+      ],
+      "default": "256"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare signed third-shot translation drift at three Fourier resolutions",
+      "module": "cosmology.emergent.observability.mesh",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

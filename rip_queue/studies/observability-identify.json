@@ -1,0 +1,56 @@
+{
+  "title": "Recover occupation, branch and coupling from a blinded active measurement",
+  "stages": [
+    {
+      "name": "draw",
+      "recipe": "observability-identify",
+      "grid": {
+        "role": [
+          "states",
+          "laws"
+        ]
+      },
+      "after": []
+    },
+    {
+      "name": "sensor",
+      "recipe": "observability-identify",
+      "grid": {
+        "role": [
+          "sensor"
+        ]
+      },
+      "after": [
+        "draw"
+      ]
+    },
+    {
+      "name": "observer",
+      "recipe": "observability-identify",
+      "grid": {
+        "role": [
+          "predict0",
+          "predict1",
+          "predict2",
+          "predict3",
+          "predict4"
+        ]
+      },
+      "after": [
+        "sensor"
+      ]
+    },
+    {
+      "name": "freeze",
+      "recipe": "observability-identify",
+      "grid": {
+        "role": [
+          "freeze"
+        ]
+      },
+      "after": [
+        "observer"
+      ]
+    }
+  ]
+}

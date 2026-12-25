@@ -1,5 +1,7 @@
 # Collect the individual GR/SR comparisons
 
+[23 December review on common inputs](../../synthesis/consolidation/world/status.md) · [24 December full simulator replay](../../cosmology/emergent/turn_regression.json) · [Current session handoff](README.md#current-research). The clock publication leaves both measurement preparations unchanged. The selected 62 whole cases and 19 components are a subset of the full register. The extra J0651 calibration remains conditional.
+
 22 December 2026 · [Current assessment](../../synthesis/relativity/individual/README.md) · [Frozen choices](../../synthesis/relativity/individual/protocol.md) · [Queue](../../ansible/README.md#queue-a-whole-study)
 
 Prioritize calibrated experiments one at a time. Preserve failures, repeated measurements and the assumptions behind each recovery. Integration comes after these individual checks. All calculations go to the shared scheduler.

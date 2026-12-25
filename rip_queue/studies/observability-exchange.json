@@ -1,0 +1,37 @@
+{
+  "title": "Check equal currents, opposite offsets, rest, box and arithmetic",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observability-exchange-run",
+      "grid": {
+        "part": [
+          "wide0",
+          "wide1",
+          "box0",
+          "box1",
+          "rest0",
+          "rest1",
+          "plus1",
+          "minus1",
+          "half0_fine",
+          "half1_fine",
+          "half0_space",
+          "half1_space",
+          "half0_time",
+          "half1_time",
+          "half0_fd",
+          "half1_fd"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "observability-exchange-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

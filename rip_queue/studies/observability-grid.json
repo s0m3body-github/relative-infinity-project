@@ -1,0 +1,69 @@
+{
+  "title": "Compare response radius spacing and two-copy measurement of preparation and coupling",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observability-grid-run",
+      "grid": {
+        "part": [
+          "radius_up_fd",
+          "radius_down_fd",
+          "uniform_up_fd",
+          "uniform_down_fd",
+          "weak_up_fd",
+          "weak_down_fd",
+          "angle_up_fd",
+          "angle_down_fd",
+          "strong_up_fd",
+          "strong_down_fd",
+          "null_up_fd",
+          "null_down_fd",
+          "radius_up_fine",
+          "radius_down_fine",
+          "uniform_up_fine",
+          "uniform_down_fine",
+          "weak_up_fine",
+          "weak_down_fine",
+          "angle_up_fine",
+          "angle_down_fine",
+          "strong_up_fine",
+          "strong_down_fine",
+          "null_up_fine",
+          "null_down_fine",
+          "radius_up_fft64",
+          "radius_down_fft64",
+          "uniform_up_fft64",
+          "uniform_down_fft64",
+          "weak_up_fft64",
+          "weak_down_fft64",
+          "angle_up_fft64",
+          "angle_down_fft64",
+          "strong_up_fft64",
+          "strong_down_fft64",
+          "null_up_fft64",
+          "null_down_fft64",
+          "radius_up_fft32",
+          "radius_down_fft32",
+          "uniform_up_fft32",
+          "uniform_down_fft32",
+          "weak_up_fft32",
+          "weak_down_fft32",
+          "angle_up_fft32",
+          "angle_down_fft32",
+          "strong_up_fft32",
+          "strong_down_fft32",
+          "null_up_fft32",
+          "null_down_fft32"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "observability-grid-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

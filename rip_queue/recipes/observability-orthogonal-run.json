@@ -1,0 +1,48 @@
+{
+  "title": "Separate projected current from angular motion at one fixed right angle",
+  "description": "Separate projected current from angular motion at one fixed right angle",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "0_off_4_fine",
+        "0_off_12_fine",
+        "0_on_4_fine",
+        "0_on_12_fine",
+        "1_off_4_fine",
+        "1_off_12_fine",
+        "0_off_4_space",
+        "0_off_12_space",
+        "0_on_4_space",
+        "0_on_12_space",
+        "1_off_4_space",
+        "1_off_12_space",
+        "0_off_4_fd",
+        "0_off_12_fd",
+        "0_on_4_fd",
+        "0_on_12_fd",
+        "1_off_4_fd",
+        "1_off_12_fd",
+        "0_off_4_time",
+        "0_off_12_time",
+        "0_on_4_time",
+        "0_on_12_time",
+        "1_off_4_time",
+        "1_off_12_time",
+        "1_on_4_time",
+        "1_on_12_time"
+      ],
+      "default": "0_off_4_fine"
+    }
+  },
+  "steps": [
+    {
+      "name": "Separate projected current from angular motion at one fixed right angle",
+      "module": "cosmology.emergent.observability.orthogonal",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

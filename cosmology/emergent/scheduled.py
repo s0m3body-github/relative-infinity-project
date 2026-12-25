@@ -11,12 +11,12 @@ AREA = Path(__file__).parent
 ROOT = AREA.parents[1]
 
 
-def study(name,mod,depends,trial,reduce):
+def study(name,mod,depends,trial,reduce,*,protocol=None):
     recipe = "recurring-cosmos-"+name+"-run"
     path = ROOT/"rip_queue"/"recipes"/(recipe+".json")
     grid = dict(part=json.loads(path.read_bytes())["parameters"]["part"]["choices"])
     sources = {**depends,"study_recipe":sha(path),**{k:sha(AREA/k) for k in (
-        "speed_forecast.md","scheduled.py",mod+".md",mod+".py","test_"+mod+".py")}}
+        "speed_forecast.md","scheduled.py",protocol or mod+".md",mod+".py","test_"+mod+".py")}}
     if len(sys.argv)>1:
         key = sys.argv[1]
         try:

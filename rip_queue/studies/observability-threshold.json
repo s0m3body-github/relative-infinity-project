@@ -1,0 +1,28 @@
+{
+  "title": "Test finite recognition thresholds and the work of spatially confined rotations",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observability-threshold-run",
+      "grid": {
+        "part": [
+          "time4",
+          "time8",
+          "time16",
+          "angle4",
+          "angle8",
+          "angle16",
+          "cost"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "observability-threshold-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

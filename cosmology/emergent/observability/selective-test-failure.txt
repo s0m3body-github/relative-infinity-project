@@ -1,0 +1,29 @@
+FAIL: test_reaction (cosmology.emergent.observability.test_selective.Transducer.test_reaction)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/project/cosmology/emergent/observability/test_selective.py", line 27, in test_reaction
+    np.testing.assert_allclose(r[...,4:-4],d[...,4:-4],atol=2e-8)
+  File "/opt/rip-queue/envs/b0abb8a79d9550a0507c0c710527b5502eab050157d2ba69f49e64141154db55/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1504, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/opt/rip-satellite/python-3.12.16/lib/python3.12/contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/rip-queue/envs/b0abb8a79d9550a0507c0c710527b5502eab050157d2ba69f49e64141154db55/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError:
+Not equal to tolerance rtol=1e-07, atol=2e-08
+
+Mismatched elements: 2032 / 2032 (100%)
+Max absolute difference: 0.01510833
+Max relative difference: 8.68348874
+ x: array([[ 0.009228+0.009863j, -0.010523-0.009323j,  0.005897+0.006654j,
+        ...,  0.006901+0.005519j, -0.009496-0.010478j,
+         0.010193+0.00877j ],...
+ y: array([[-0.001607-0.000666j, -0.001626-0.000674j, -0.001646-0.000682j,
+        ..., -0.000627-0.001831j, -0.00062 -0.001809j,
+        -0.000613-0.001788j],...
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.094s
+
+FAILED (failures=1)

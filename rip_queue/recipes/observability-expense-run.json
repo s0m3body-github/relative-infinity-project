@@ -1,0 +1,38 @@
+{
+  "title": "Count late work and independently check every sign margin and external balance",
+  "description": "Count late work and independently check every sign margin and external balance",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "late_a_moving_fine",
+        "late_a_opposite_fine",
+        "late_a_moving_space",
+        "late_a_opposite_space",
+        "audit_a_inc_p",
+        "audit_a_inc_n",
+        "audit_a_dec_p",
+        "audit_a_dec_n",
+        "late_b_moving_fine",
+        "late_b_opposite_fine",
+        "late_b_moving_space",
+        "late_b_opposite_space",
+        "audit_b_inc_p",
+        "audit_b_inc_n",
+        "audit_b_dec_p",
+        "audit_b_dec_n"
+      ],
+      "default": "late_a_moving_fine"
+    }
+  },
+  "steps": [
+    {
+      "name": "Count late work and independently check every sign margin and external balance",
+      "module": "cosmology.emergent.observability.expense",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

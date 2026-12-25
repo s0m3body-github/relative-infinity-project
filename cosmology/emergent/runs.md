@@ -1,6 +1,6 @@
 # Emergent Cosmology · Calculations on Brain, D1 and D2
 
-24 December 2026 · [First findings](README.md) · [Scheduler](../../ansible/README.md#queue-a-whole-study)
+25 December 2026 · [First findings](README.md) · [Observability ledger](observability/runs.md) · [Paper I prediction record](extended-clocks/record.md)
 
 Collected the [earlier cosmic standards tests](../../synthesis/consolidation/world/expansion/standards/runs.md) first. The new studies are independent of the public Hidden Phase packet. All computational work used the shared scheduler and each revision is on its private source repository.
 
@@ -11,9 +11,51 @@ Collected the [earlier cosmic standards tests](../../synthesis/consolidation/wor
 | `recurring-cosmos-radar` | `f73fa846a83fcdd01f6fc074822b28ece519ecce` | [`ed08d8d5781849cc83e926f975f39d41`](https://scheduler.invalid/?study=ed08d8d5781849cc83e926f975f39d41#studies) | `840697ee27af464b958218a1811dccbc` | 178 jobs, [three-grid report](radar_results.json) |
 | `recurring-cosmos-history` | `1065e9f2f304c9ae5a4b920b6ed5c50ad1d9b50c` | [`f5f505cf4c0542cd9068215eb6381f82`](https://scheduler.invalid/?study=f5f505cf4c0542cd9068215eb6381f82#studies) | `0fe393c2dd6b412c800448c8419afc7c` | 406 jobs including reduction, [protocol](history.md) |
 
+## Reversals, energy and independent clock forecasts
+
+**24 December 2026 · Collected.** The [protocol](turn_interventions.json) was frozen at `1940d8ab43497f2b123f418fe1cff502336df0b4` against `6b8dd11`. The [manifest](turn_studies.json) has the full pinned revisions, filenames and exact recovery commands. The checkpoints entered the private trunk at `c4d2537`, the memory results at `7f34a9e` and the flux and clock records at `138e234`. These follow the [withheld turn comparison](#reconstructing-the-force-from-first-turns). They are separate from the public clock article.
+
+| Study or single recipe | Revision | Study ID and assignments | Result job | Returned evidence |
+|---|---|---|---|---|
+| recurring-cosmos-turn-reverse | `c259164` | [`066e1afe81a74bf5a955fe012342be51`](turn_reverse_assignments.csv) | `6646ad8e1d5d432f90bec038f32b1d20` | [73 jobs, five tests, no flags](turn_reverse_results.json) |
+| recurring-cosmos-turn-memory | `c4d2537` | Single recipe | `d58fadb8f09e448cb610d1ec1e4e1289` | [Exploratory held-out errors](turn_memory_results.json) |
+| recurring-cosmos-turn-flux | `7b1721d` | [`6126d519838e460897dfa7801acbcb0d`](turn_flux_assignments.csv) | `582aa58e6e6244528deb3ce783886f89` | [62 jobs, five tests, six flags, verdict `gap`](turn_flux_results.json) |
+| recurring-cosmos-clock-forecast | `9fcfebe` | [`53dbece0c2b4441b886568222b4f6444`](clock_forecast_assignments.csv) | `6ca89d9b36c84ae5b664790c8887fe4e` | [163 jobs, five tests, no reduction flags](clock_forecast_results.json) |
+
+### What the checkpoint determines
+
+The [reversal code](turn_reverse.py) saves the complete light AB state at the sampled maximum on the 192-unit ring, initial gap 20 and individual speed 0.05. [8](turn_checkpoint_8.json), [16](turn_checkpoint_16.json) and [32 cells per unit](turn_checkpoint_32.json) have separate states. Read `panels.AB_light_192_500_32` and the corresponding `rows` entry. Intervention A continues from 696.75. B interchanges and conjugates the chiral components and reverses both scalar momenta. C reverses environmental momentum, D binding momentum and E matter alone.
+
+| Intervention | First interpolated inward crossing of gap 20, from launch |
+|---|---:|
+| A, unchanged | 1372.783040 |
+| B, full reversal | 1393.500000 |
+| C, environment only | 1392.168895 |
+| D, binding field only | 1372.594869 |
+| Reverse the spatial mean of the environmental momentum | 1423.883002 |
+| Reverse the fluctuations about that mean | 1364.111775 |
+
+Use the crossing for both legs. The older 1373.50 stop used a different event. At gap 33.97147 the inward relative velocities are −0.06344466 for A and −0.05696242 for B. At the checkpoint the A and B relative velocities have opposite signs, about ±0.000002465. A predictor using the gap and either recorded velocity bin (0.0001 or 0.001) has a worst-case timing error bounded below by half the delay, approximately 10.35848 on this pair. Exact velocity distinguishes them.
+
+The stronger control fixes the matter fields and currents. Across A, C, D, CD, mean and fluctuation interventions the half-span of arrival times is **29.88561**. This bound applies to a predictor given only their identical material state over this set of interventions. Inspect `delta_E`, `delta_P` and the individual branches before attributing the difference. Suppressing distant fields also modifies their static tails.
+
+The [memory comparison](turn_memory.py) has two targets. At 32 cells per unit, predicting time to peak from the gap and its recent rate at 128 gave a held-out mean absolute error of 10.803. Adding the mean environmental rate gave 9.322 and adding squared gap gave 9.307. For the separate paired arrival differences the mean-rate correction reduced error from 30.477 to 29.936. These exploratory fits leave the choice of a sufficient local measurement open.
+
+### First issue to resolve
+
+The [moving-boundary calculation](turn_flux.py) flagged **all six** `AB_off_192_{300,500}_{8,16,32}_4` controls. They have a prescribed rolling environment and an active binding field. All six exceed the 1% energy-drift gate after the explicit work correction. The two coarsest also stop for dispersion. The finest fractional drifts are 0.23853 and 0.23905. Preserve the passing 0.02 control, the flagged rows and the original tests. Locate the first failing interval by checking explicit work, field resolution and quadrature separately before using these controls for an energy comparison.
+
+At the fixed coordinate gap on `AB_light_192_500_32_4`, the apparent kinetic gain per unit reduced mass is 0.000390254. In energy units the estimated gain is 0.00047249, below both the global energy residual (0.0085764) and the largest per-body residual at each radius 5, 7 and 9 (about 0.005). **The energy source is unresolved.** The 1792-unit case passes the no-wrap check and still has positive excess. Changing the ring also changes the environment. Compare the physical-gap records separately, including the clock and field estimates at both smoothing widths. The forecast for a minimum acceleration drop assumed matched physical units.
+
+### Independent signal forecasts
+
+The [forecast](clock_forecast.py) uses a separate passive 0.60 station, excluding both endpoints. Preserve 1,139 station histories reaching the horizon and 157 speed stops, the far-site and donor masks, direction and counts per path. In `aggregates.light_96_0_32_lap` the 78 scored paths give RMS residuals of 0.022799 in redshift, 0.022595 in pulse ratio, 2.17509 in duration and 0.00054640 in drift. Using the measured arrival coordinates reduces the redshift residual to 0.004420. This second calculation conditions on the measured trajectory. Keep it separate from the fixed-path forecast. A clean reduction does not establish a common geometry.
+
+The [manifest](turn_studies.json) identifies the computation and result packets. Its retrieval commands are for the project scheduler. The linked reports above contain the returned measurements, flags and assignments.
+
 ## Reconstructing the force from first turns
 
-24 December 2026 · [Private experimental paper](operational_binding.md) · [Charge theorem](extended_clocks.md#32-a-preparation-limit-for-every-distinct-matched-pair) · [Forecast](turning_forecast.md) committed at `d3c69e12d5e5dbee960bf4b451fd0d108046b456`. At entry all 385 [previous jobs](#clock-moments-and-crossed-returns) had finished. The forecast preceded collecting their full comparison and running the new interleaved speeds. All rows below have been collected. Retain the comparison against the archived turns separately from the prospective tests.
+24 December 2026 · [Experimental draft](operational_binding.md) · [Charge theorem](extended_clocks.md#32-a-preparation-limit-for-every-distinct-matched-pair) · [Forecast](turning_forecast.md) committed at `d3c69e12d5e5dbee960bf4b451fd0d108046b456`. At entry all 385 [previous jobs](#clock-moments-and-crossed-returns) had finished. The forecast preceded collecting their full comparison and running the new interleaved speeds. All rows below have been collected. Retain the comparison against the archived turns separately from the prospective tests.
 
 | Study or recipe | Private revision | Study ID | Summary job | Evidence |
 |---|---|---|---|---|

@@ -170,7 +170,7 @@ def distance(x,y,L):
     return abs((x-y+L/2)%L-L/2)
 
 
-def trial(key):
+def trial(key,*,retain_paths=False):
     case,size,letter,eps,grid = key.split("_")
     angle,L,n = ANGLES[letter],int(size),int(grid)
     a,w,sites = prepare(case,L,n,angle,int(eps)/10000)
@@ -234,6 +234,8 @@ def trial(key):
         clocks.append(record(rec[:,0],rec[:,1],phase/np.cos(angle)))
         aux.append(rec)
     out = dict(drift=drift if E else None,loss=loss,invalid=bool(loss>1.e-7 or drift>.01),stations=[])
+    if retain_paths:
+        return clocks,pair,bad,out
     for j,z in enumerate(clocks):
         readings = []
         rec = aux[j]

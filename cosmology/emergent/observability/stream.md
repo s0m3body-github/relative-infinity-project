@@ -1,0 +1,7 @@
+# Resolution and detector sensitivity
+
+Secondary analysis of the already registered [one-law test](hidden-state.md), after reading vector_results.json. Retain all original fine-grid contrasts and gaps, including the two earlier failed scalar rate forecasts. No new prospective claim or adjusted primary tolerance.
+
+Use direct unitary transport on the characteristics and two orderings of exact mass and phase rotations. Neither the Fourier derivatives nor the earlier RK time integration enter this evolution. Measure the full-centre displacement and the phase derivative of the sum with a local sixth-order derivative. Compare 128 through 2048 sites per unit, larger boxes and reversed factor order. Keep the two gradient signs and all nine preparations, the conjugate branch and the null interaction. Use 129 sample times, also comparing the 65 registered times. Under a second-order truncation model, compare successive Richardson estimates, both orderings and the box change. Report all differences as diagnostics. First crossings on a denser schedule are separate questions.
+
+For preparation leakage, measure the complex difference port in units of its initial magnitude. Give the predictor a noisy value with simultaneous bounded errors on both quadratures. Intersect the boxes consistent with that value. Report the worst number of labels over every consistent set and compare with no access and with exact access. This is a sensitivity study of a different instrument. No noise distribution is assumed.

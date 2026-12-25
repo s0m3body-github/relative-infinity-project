@@ -1,0 +1,82 @@
+{
+  "title": "Balance both moving boundaries and test acceleration on matched physical legs",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "recurring-cosmos-turn-flux-run",
+      "grid": {
+        "part": [
+          "AB_light_192_500_8_4",
+          "AB_light_192_500_16_4",
+          "AB_light_192_500_32_4",
+          "AB_light_192_430_8_4",
+          "AB_light_192_430_16_4",
+          "AB_light_192_430_32_4",
+          "AB_light_384_500_8_4",
+          "AB_light_384_500_16_4",
+          "AB_light_384_500_32_4",
+          "AB_light_384_430_8_4",
+          "AB_light_384_430_16_4",
+          "AB_light_384_430_32_4",
+          "AB_light_768_500_8_4",
+          "AB_light_768_500_16_4",
+          "AB_light_768_500_32_4",
+          "AB_light_768_430_8_4",
+          "AB_light_768_430_16_4",
+          "AB_light_768_430_32_4",
+          "AB_light_1792_500_8_4",
+          "AB_light_1792_500_16_4",
+          "AB_light_1792_500_32_4",
+          "AB_light_1792_430_8_4",
+          "AB_light_1792_430_16_4",
+          "AB_light_1792_430_32_4",
+          "AB_light_192_300_8_4",
+          "AB_light_192_300_16_4",
+          "AB_light_192_300_32_4",
+          "AB_light_192_350_8_4",
+          "AB_light_192_350_16_4",
+          "AB_light_192_350_32_4",
+          "AB_light_192_410_8_4",
+          "AB_light_192_410_16_4",
+          "AB_light_192_410_32_4",
+          "AB_light_192_470_8_4",
+          "AB_light_192_470_16_4",
+          "AB_light_192_470_32_4",
+          "AB_off_192_200_8_4",
+          "AB_off_192_200_16_4",
+          "AB_off_192_200_32_4",
+          "AB_off_192_300_8_4",
+          "AB_off_192_300_16_4",
+          "AB_off_192_300_32_4",
+          "AB_off_192_500_8_4",
+          "AB_off_192_500_16_4",
+          "AB_off_192_500_32_4",
+          "AB_static_192_200_8_4",
+          "AB_static_192_200_16_4",
+          "AB_static_192_200_32_4",
+          "AB_static_192_300_8_4",
+          "AB_static_192_300_16_4",
+          "AB_static_192_300_32_4",
+          "AA_static_192_200_8_4",
+          "AA_static_192_200_16_4",
+          "AA_static_192_200_32_4",
+          "AA_static_192_300_8_4",
+          "AA_static_192_300_16_4",
+          "AA_static_192_300_32_4",
+          "AB_light_192_430_16_8",
+          "AB_light_192_430_32_8",
+          "AB_light_192_500_16_8",
+          "AB_light_192_500_32_8"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "recurring-cosmos-turn-flux-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

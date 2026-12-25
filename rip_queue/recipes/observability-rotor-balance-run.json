@@ -1,0 +1,54 @@
+{
+  "title": "Trace translation drift to the nonlinear terms of the rotor energy",
+  "description": "Trace translation drift to the nonlinear terms of the rotor energy",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "256_256_4_0_plus",
+        "256_256_4_0_minus",
+        "256_256_4_24_plus",
+        "256_256_4_24_minus",
+        "256_256_12_0_plus",
+        "256_256_12_0_minus",
+        "256_256_12_24_plus",
+        "256_256_12_24_minus",
+        "256_128_4_0_plus",
+        "256_128_4_0_minus",
+        "256_128_4_24_plus",
+        "256_128_4_24_minus",
+        "256_128_12_0_plus",
+        "256_128_12_0_minus",
+        "256_128_12_24_plus",
+        "256_128_12_24_minus",
+        "256_64_4_0_plus",
+        "256_64_4_0_minus",
+        "256_64_4_24_plus",
+        "256_64_4_24_minus",
+        "256_64_12_0_plus",
+        "256_64_12_0_minus",
+        "256_64_12_24_plus",
+        "256_64_12_24_minus",
+        "16_128_4_0_plus",
+        "16_128_4_0_minus",
+        "16_128_4_24_plus",
+        "16_128_4_24_minus",
+        "16_128_12_0_plus",
+        "16_128_12_0_minus",
+        "16_128_12_24_plus",
+        "16_128_12_24_minus"
+      ],
+      "default": "256_256_4_0_plus"
+    }
+  },
+  "steps": [
+    {
+      "name": "Trace translation drift to the nonlinear terms of the rotor energy",
+      "module": "cosmology.emergent.observability.rotor_balance",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Resolve hidden phase with a nonlinear fibre and fixed balanced receiver",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observability-fibre-run",
+      "grid": {
+        "part": [
+          "nominal_rk",
+          "nominal_fine",
+          "nominal_coarse",
+          "linear_rk",
+          "linear_fine",
+          "linear_coarse",
+          "bias_rk",
+          "bias_fine",
+          "bias_coarse",
+          "slow_rk",
+          "slow_fine",
+          "slow_coarse",
+          "low_rk",
+          "low_fine",
+          "low_coarse",
+          "high_rk",
+          "high_fine",
+          "high_coarse",
+          "reference_rk",
+          "reference_fine",
+          "reference_coarse"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "observability-fibre-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

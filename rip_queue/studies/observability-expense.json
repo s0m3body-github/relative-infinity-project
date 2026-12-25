@@ -1,0 +1,37 @@
+{
+  "title": "Count late work and independently check every sign margin and external balance",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observability-expense-run",
+      "grid": {
+        "part": [
+          "late_a_moving_fine",
+          "late_a_opposite_fine",
+          "late_a_moving_space",
+          "late_a_opposite_space",
+          "audit_a_inc_p",
+          "audit_a_inc_n",
+          "audit_a_dec_p",
+          "audit_a_dec_n",
+          "late_b_moving_fine",
+          "late_b_opposite_fine",
+          "late_b_moving_space",
+          "late_b_opposite_space",
+          "audit_b_inc_p",
+          "audit_b_inc_n",
+          "audit_b_dec_p",
+          "audit_b_dec_n"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "observability-expense-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

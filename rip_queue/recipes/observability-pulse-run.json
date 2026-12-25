@@ -1,0 +1,37 @@
+{
+  "title": "Test the active directional probe against all sixteen phases and both signed pulses",
+  "description": "Test the active directional probe against all sixteen phases and both signed pulses",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "plus_a512",
+        "plus_a1024",
+        "plus_a2048",
+        "plus_w2048",
+        "plus_f128",
+        "minus_a512",
+        "minus_a1024",
+        "minus_a2048",
+        "minus_w2048",
+        "minus_f128",
+        "zero_a512",
+        "zero_a1024",
+        "zero_a2048",
+        "zero_w2048",
+        "zero_f128"
+      ],
+      "default": "plus_a512"
+    }
+  },
+  "steps": [
+    {
+      "name": "Test the active directional probe against all sixteen phases and both signed pulses",
+      "module": "cosmology.emergent.observability.pulse",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

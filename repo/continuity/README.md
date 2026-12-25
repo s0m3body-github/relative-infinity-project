@@ -1,6 +1,6 @@
 # Relative Infinity Project handoff
 
-The author’s current priority is to build a Hajduch option from its own local laws. Start with one region, one physical exchange and one instrument reading. [Author’s account](../../foundations/five_dimensional_model/five_dimensional_process_model.md) · [Public snapshot and release handoff](github.md)
+The author’s current priority is to build a Hajduch option from its own local laws. Start with one region, one physical exchange and one instrument reading. [Author’s account](../../foundations/five_dimensional_model/five_dimensional_process_model.md) · [Current research statement](../../research.md)
 
 ## The idea behind the work
 
@@ -9,6 +9,8 @@ Each piece of matter can undergo changes and carry a record of them. A tick, a r
 For distant bodies name the worldlines, release or support, emission and return events, and the signal model. A round trip yields the emitter’s proper time. A same-time spatial length also requires a slice and spatial path. For each comparison, identify the matter and field laws supplied, what the proposed exchanges actually derive, and which change of physical preparation would alter the reading. The distorted ring and the measured tungsten phase give two worked cases. [Measurement protocols](../publication/basics.md#space-gives-events-a-place) · [Assumptions, controls and apparatus uncertainty](../publication/how-we-test.md#what-goes-into-a-prediction)
 
 ## Current research
+
+**25 December 2026 · [Active Observability checkpoint](../../cosmology/emergent/observability/README.md)** · [Source verification and run ledger](../../cosmology/emergent/observability/runs.md) · [Field and clock controls](../../cosmology/emergent/runs.md#reversals-energy-and-independent-clock-forecasts). Keep the original missed forecasts and signed residuals alongside their refinements. The [review brief](../../cosmology/emergent/observability/review-decision.md) distinguishes the model results from physical validation.
 
 **24 December 2026 · [Can peak distances predict the times?](../../cosmology/emergent/operational_binding.md)** The previous 385 jobs and all new simulations, follow-ups and regressions are collected. [IDs, pinned source, original failures and collection](../../cosmology/emergent/runs.md#reconstructing-the-force-from-first-turns). Do not duplicate them. On the 192-unit ring light AB at d=20 has ten new higher speed turns. The distance interpolation missed by at most .0191 but all ten predicted times were 7.80% to 12.75% early on the finest grid. The reverse Abel calculation overpredicts all ten peaks. Both signs recur across meshes. The .05 inward leg was faster than the outward leg at the same half gap. Keep both local marks and charge centres, the 20 versus 19.95 return distinction and the eight flagged controls. The 24 returns after crossing 40 include grid repeats. The independent static AA stress prediction is for a finite cut.
 

@@ -1,0 +1,34 @@
+{
+  "title": "Resolve the shrinking profiles and compare later fixed-momentum returns",
+  "description": "Resolve the shrinking profiles and compare later fixed-momentum returns",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "new_all_48",
+        "new_all_64",
+        "off_300_192",
+        "off_500_192",
+        "off_300_128",
+        "off_500_128",
+        "off_300_64",
+        "off_500_64",
+        "extend_200_8",
+        "extend_200_16",
+        "extend_200_32",
+        "extend_200_64"
+      ],
+      "default": "new_all_48"
+    }
+  },
+  "steps": [
+    {
+      "name": "Resolve the shrinking profiles and compare later fixed-momentum returns",
+      "module": "cosmology.emergent.observability.resolution",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

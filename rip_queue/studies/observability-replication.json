@@ -1,0 +1,50 @@
+{
+  "title": "Compare an equation-only finite difference implementation with all three receiver traces",
+  "stages": [
+    {
+      "name": "calibration",
+      "recipe": "observability-replication-start",
+      "grid": {
+        "part": [
+          "96",
+          "64"
+        ]
+      }
+    },
+    {
+      "name": "trials",
+      "recipe": "observability-replication-run",
+      "grid": {
+        "part": [
+          "96_a_i_p",
+          "96_a_i_n",
+          "96_a_d_p",
+          "96_a_d_n",
+          "96_b_i_p",
+          "96_b_i_n",
+          "96_b_d_p",
+          "96_b_d_n",
+          "64_a_i_p",
+          "64_a_i_n",
+          "64_a_d_p",
+          "64_a_d_n",
+          "64_b_i_p",
+          "64_b_i_n",
+          "64_b_d_p",
+          "64_b_d_n"
+        ]
+      },
+      "after": [
+        "calibration"
+      ]
+    },
+    {
+      "name": "comparison",
+      "recipe": "observability-replication-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,12 @@
 # Active Observability
 
-**Relative Infinity™ · Research protocols**
+**Relative Infinity™ · Research protocols and evidence**
+
+[Study record](findings.md) · [24 dated forecasts and run ledger](runs.md) · [Validation register](validation.md) · [Source and test checks](runs.md#evidence-checkpoint)
+
+The 25 December checkpoint includes model calculations, source code and failed controls. The [reference manuscript](physical-references.md) describes the mathematical assumptions. The [single-reading transfer](memory-record.md) used a frozen rule. The [wider pilot comparison](numerical-review.md#how-many-coordinates-are-needed) selected its readings after seeing the results. External replication and laboratory tests remain open.
+
+## Initial protocols
 
 Two waves look equally bright and tick at the same rate. A pulse might reveal a difference, but the wave that receives it will have changed. What can we learn about an untouched copy, and how much must the probe disturb the first one?
 

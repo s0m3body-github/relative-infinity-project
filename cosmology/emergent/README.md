@@ -4,7 +4,9 @@
 
 The first article studies a prescribed field and the structure of the instrument. The later studies below investigate reciprocal dynamics and binding.
 
-24 December 2026 · [Equations and observer protocol](protocol.md) · [Finite-state result](finite.md) · [Long histories and separated profiles](history.md) · [Scheduled runs](runs.md)
+**[What the turning state remembers](runs.md#what-the-checkpoint-determines)** The full reversal retraces the launch. Changing only the surrounding field momentum can give different return times even with identical matter and currents. [Six failed energy controls](runs.md#first-issue-to-resolve) still prevent a quantitative attribution of the kinetic gain. The [independent signal forecasts](runs.md#independent-signal-forecasts) keep observed arrival times separate from predictions using only the donor clock and fixed paths. [Collected job IDs](turn_studies.json)
+
+[Observability evidence](observability/README.md) · [Equations and observer protocol](protocol.md) · [Finite-state result](finite.md) · [Long histories and separated profiles](history.md) · [Scheduled runs](runs.md)
 
 **Can the same local exchanges bind matter and change what that matter measures as distance?** In a first one-dimensional test, recurring patterns become narrower, a signal arrives redshifted, and a round trip takes progressively more material ticks. The early distance increase accelerates. The effect depends on the initial background, its acceleration reverses, and two clocks drift relative to one another. We have no prediction yet of a sustained cosmological expansion rate.
 

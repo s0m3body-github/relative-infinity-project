@@ -1,0 +1,30 @@
+{
+  "title": "Trace translation drift to the nonlinear terms of the rotor energy",
+  "description": "Trace translation drift to the nonlinear terms of the rotor energy",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "256_256_4",
+        "256_256_12",
+        "256_128_4",
+        "256_128_12",
+        "256_64_4",
+        "256_64_12",
+        "16_128_4",
+        "16_128_12"
+      ],
+      "default": "256_256_4"
+    }
+  },
+  "steps": [
+    {
+      "name": "Keep the first-shot angular fields for every subsequent branch",
+      "module": "cosmology.emergent.observability.rotor_balance",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

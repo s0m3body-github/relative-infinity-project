@@ -1,0 +1,33 @@
+{
+  "title": "Test whether equal pulse records can force conflicting predictions for every decoder",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observability-ambiguity-run",
+      "grid": {
+        "part": [
+          "joint_0_char",
+          "joint_0_fourier",
+          "joint_1_char",
+          "joint_1_fourier",
+          "law_0_char",
+          "law_0_fourier",
+          "law_1_char",
+          "law_1_fourier",
+          "state_0_char",
+          "state_0_fourier",
+          "state_1_char",
+          "state_1_fourier"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "observability-ambiguity-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Score the publicly frozen motion and rate forecasts on a different drive",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observability-reveal-run",
+      "grid": {
+        "part": [
+          "s0",
+          "s1",
+          "s2",
+          "s3",
+          "s4"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "observability-reveal-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Recover occupation, branch and coupling from a blinded active measurement",
+  "description": "Recover occupation, branch and coupling from a blinded active measurement",
+  "memory_class": "light",
+  "parameters": {
+    "role": {
+      "type": "choice",
+      "choices": [
+        "states",
+        "laws",
+        "sensor",
+        "predict0",
+        "predict1",
+        "predict2",
+        "predict3",
+        "predict4",
+        "freeze"
+      ],
+      "default": "states"
+    }
+  },
+  "steps": [
+    {
+      "name": "Recover occupation, branch and coupling from a blinded active measurement",
+      "module": "cosmology.emergent.observability.intervention",
+      "args": [
+        "{role}"
+      ]
+    }
+  ]
+}

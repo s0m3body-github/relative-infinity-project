@@ -1,0 +1,34 @@
+{
+  "title": "Test whether equal pulse records can force conflicting predictions for every decoder",
+  "description": "Test whether equal pulse records can force conflicting predictions for every decoder",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "joint_0_char",
+        "joint_0_fourier",
+        "joint_1_char",
+        "joint_1_fourier",
+        "law_0_char",
+        "law_0_fourier",
+        "law_1_char",
+        "law_1_fourier",
+        "state_0_char",
+        "state_0_fourier",
+        "state_1_char",
+        "state_1_fourier"
+      ],
+      "default": "joint_0_char"
+    }
+  },
+  "steps": [
+    {
+      "name": "Test whether equal pulse records can force conflicting predictions for every decoder",
+      "module": "cosmology.emergent.observability.ambiguity",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

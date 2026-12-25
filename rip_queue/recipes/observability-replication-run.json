@@ -1,0 +1,38 @@
+{
+  "title": "Compare an equation-only finite difference implementation with all three receiver traces",
+  "description": "Compare an equation-only finite difference implementation with all three receiver traces",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "96_a_i_p",
+        "96_a_i_n",
+        "96_a_d_p",
+        "96_a_d_n",
+        "96_b_i_p",
+        "96_b_i_n",
+        "96_b_d_p",
+        "96_b_d_n",
+        "64_a_i_p",
+        "64_a_i_n",
+        "64_a_d_p",
+        "64_a_d_n",
+        "64_b_i_p",
+        "64_b_i_n",
+        "64_b_d_p",
+        "64_b_d_n"
+      ],
+      "default": "96_a_i_p"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare an equation-only finite difference implementation with all three receiver traces",
+      "module": "cosmology.emergent.observability.replication",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Check equal currents, opposite offsets, rest, box and arithmetic",
+  "description": "Check equal currents, opposite offsets, rest, box and arithmetic",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "wide0",
+        "wide1",
+        "box0",
+        "box1",
+        "rest0",
+        "rest1",
+        "plus1",
+        "minus1",
+        "half0_fine",
+        "half1_fine",
+        "half0_space",
+        "half1_space",
+        "half0_time",
+        "half1_time",
+        "half0_fd",
+        "half1_fd"
+      ],
+      "default": "wide0"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check equal currents, opposite offsets, rest, box and arithmetic",
+      "module": "cosmology.emergent.observability.exchange",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

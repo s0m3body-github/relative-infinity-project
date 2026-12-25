@@ -1,0 +1,63 @@
+{
+  "protocol": "turn_interventions.json",
+  "frozen_at": "1940d8ab43497f2b123f418fe1cff502336df0b4",
+  "collected": [
+    {
+      "study": "recurring-cosmos-turn-reverse",
+      "id": "066e1afe81a74bf5a955fe012342be51",
+      "revision": "c259164b8c179bf462f043671658e5877195386c",
+      "score": "6646ad8e1d5d432f90bec038f32b1d20",
+      "check": "python3 -S -m rip_queue.client --replica brain-d1 studies 066e1afe81a74bf5a955fe012342be51 --json",
+      "collect": "python3 -S -m rip_queue.client --replica brain-d1 fetch 6646ad8e1d5d432f90bec038f32b1d20",
+      "files": [
+        "turn_reverse_results.json",
+        "turn_reverse_assignments.csv",
+        "turn_checkpoint_8.json",
+        "turn_checkpoint_16.json",
+        "turn_checkpoint_32.json"
+      ],
+      "distinction": "The archived quarter-step maximum has a small measured residual velocity. A versus B needs the stated bins. The matter fields and current are identical in A versus mean. Arrival is the interpolated inward crossing, separate from the run stop."
+    },
+    {
+      "recipe": "recurring-cosmos-turn-memory",
+      "id": "d58fadb8f09e448cb610d1ec1e4e1289",
+      "revision": "c4d253739212d063ad7f402cd3fcc9440dadcb3a",
+      "collect": "python3 -S -m rip_queue.client --replica brain-d1 fetch d58fadb8f09e448cb610d1ec1e4e1289",
+      "files": [
+        "turn_memory_results.json"
+      ],
+      "scope": "Exploratory linear predictors on the frozen speed split. The mean reading improves the timing error over a linear separation and velocity model. Squared separation alone as the extra input does as well. The one-variable correction leaves substantial paired delays."
+    },
+    {
+      "study": "recurring-cosmos-turn-flux",
+      "id": "6126d519838e460897dfa7801acbcb0d",
+      "revision": "7b1721d2c616e819ece49b455a31430a8bf3c4b1",
+      "score": "582aa58e6e6244528deb3ce783886f89",
+      "check": "python3 -S -m rip_queue.client --replica brain-d1 studies 6126d519838e460897dfa7801acbcb0d --json",
+      "collect": "python3 -S -m rip_queue.client --replica brain-d1 fetch 582aa58e6e6244528deb3ce783886f89",
+      "files": [
+        "turn_flux_results.json",
+        "turn_flux_assignments.csv"
+      ],
+      "tests": 5,
+      "scope": "Retain all six accuracy flags on the feedback-off runs. Exclude these from conclusions requiring valid trajectories."
+    },
+    {
+      "study": "recurring-cosmos-clock-forecast",
+      "id": "53dbece0c2b4441b886568222b4f6444",
+      "revision": "9fcfebeef8f61f8b12424ce34bf1330f210f268e",
+      "score": "6ca89d9b36c84ae5b664790c8887fe4e",
+      "check": "python3 -S -m rip_queue.client --replica brain-d1 studies 53dbece0c2b4441b886568222b4f6444 --json",
+      "collect": "python3 -S -m rip_queue.client --replica brain-d1 fetch 6ca89d9b36c84ae5b664790c8887fe4e",
+      "files": [
+        "clock_forecast_results.json",
+        "clock_forecast_assignments.csv"
+      ],
+      "tests": 5,
+      "scope": "Retain the station and speed masks. No reduction flags."
+    }
+  ],
+  "pending": [],
+  "result_key": ".files[\"summary.json\"].data",
+  "next": "All returned. Investigate the six off controls before interpreting energy transfer."
+}

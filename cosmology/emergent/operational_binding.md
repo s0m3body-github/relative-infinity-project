@@ -1,6 +1,6 @@
 # Operational Expansion and Binding in a Reversible Field Universe
 
-Private experimental draft III · 24 December 2026 · [Paper I](extended_clocks.md) · [Paper II](reciprocal_geometry.md) · [Predictions and withheld speeds](turning_forecast.md) · [Reproduction and exceptions](runs.md#reconstructing-the-force-from-first-turns)
+Experimental draft III · 24 December 2026 · [Paper I](extended_clocks.md) · [Paper II](reciprocal_geometry.md) · [Predictions and withheld speeds](turning_forecast.md) · [Reproduction and exceptions](runs.md#reconstructing-the-force-from-first-turns)
 
 **Question.** How much of the surrounding field must an observer keep to predict a pair's motion? In a one-dimensional ring we can predict the first maximum separation of a rolling pair very closely from neighbouring speeds. The same data predict every one of ten new higher-speed turns too early. Measurements on the two legs of a single orbit also conflict with a conservative description using this separation alone.
 
@@ -126,4 +126,4 @@ This decomposition uses additional information unavailable from the emitting clo
 
 Six earlier local passages survived an unwrapping check. The new data show broadly shared growth on distant circuits for the same initial conditions with passive probes. We have no demonstration of permanent binding, a unique physical geometry, matter causing the expansion, or observational GR/SR parity. The rolling potential already changes the large-scale rate with its matter source switched off. Finite ring size changes the feedback and the time sampled by each path.
 
-A stronger test would estimate the relative force from stress and momentum at moving boundaries on both legs at a common separation. Compare the same launches in physical and charge coordinates with matched background and local-field controls, then withhold the intermediate speeds again. This would test whether the missing information is captured by a local environmental rate or requires more of the prior field history.
+The [checkpoint and moving-boundary follow-up](runs.md#reversals-energy-and-independent-clock-forecasts) now compares partial reversals, signed fluxes and timing on withheld launches. The [six flagged controls](runs.md#first-issue-to-resolve) and residuals larger than the apparent kinetic gain leave the source of the transfer open. The [station comparison](runs.md#independent-signal-forecasts) tests the fixed-path prediction separately from motion inferred using measured arrivals.

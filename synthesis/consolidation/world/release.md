@@ -2,7 +2,7 @@
 
 **Published on 23 December 2026** as [`v2026.12.23-preview.1`](https://github.com/s0m3body-github/relative-infinity-project/releases/tag/v2026.12.23-preview.1). [Download the Python replay](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.23-preview.1/Hajduch-world-replay-preview.zip) · [Read the evidence](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.23-preview.1/synthesis/consolidation/world/README.md) · [Verification and handoff](../../../repo/continuity/github-20261223-preview.md)
 
-The evidence and tooling prerelease retains the historical 261-case register. Hidden Phase remains the latest stable edition. The [clean checkout and ZIP checks](publication.json) cover the published source.
+The evidence and tooling prerelease retains the historical 261-case register. Hidden Phase was the stable edition on 23 December. See the [GitHub releases](https://github.com/s0m3body-github/relative-infinity-project/releases) for subsequent editions. The [clean checkout and ZIP checks](publication.json) cover the published source.
 
 ## Assessment before approval on 22 December 2026
 

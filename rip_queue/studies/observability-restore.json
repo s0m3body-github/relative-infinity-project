@@ -1,0 +1,100 @@
+{
+  "title": "Recover three successive fresh signs with one persistent pilot and controller",
+  "stages": [
+    {
+      "name": "calibration",
+      "recipe": "observability-restore-start",
+      "grid": {
+        "part": [
+          "fine",
+          "time",
+          "fd",
+          "space"
+        ]
+      }
+    },
+    {
+      "name": "trials",
+      "recipe": "observability-restore-run",
+      "grid": {
+        "part": [
+          "moving_a_p_fine",
+          "moving_a_n_fine",
+          "moving_b_p_fine",
+          "moving_b_n_fine",
+          "timed_a_p_fine",
+          "timed_a_n_fine",
+          "timed_b_p_fine",
+          "timed_b_n_fine",
+          "free_a_p_fine",
+          "free_a_n_fine",
+          "free_b_p_fine",
+          "free_b_n_fine",
+          "opposite_a_p_fine",
+          "opposite_a_n_fine",
+          "opposite_b_p_fine",
+          "opposite_b_n_fine",
+          "moving_a_p_time",
+          "moving_a_n_time",
+          "moving_b_p_time",
+          "moving_b_n_time",
+          "timed_a_p_time",
+          "timed_a_n_time",
+          "timed_b_p_time",
+          "timed_b_n_time",
+          "free_a_p_time",
+          "free_a_n_time",
+          "free_b_p_time",
+          "free_b_n_time",
+          "opposite_a_p_time",
+          "opposite_a_n_time",
+          "opposite_b_p_time",
+          "opposite_b_n_time",
+          "moving_a_p_fd",
+          "moving_a_n_fd",
+          "moving_b_p_fd",
+          "moving_b_n_fd",
+          "timed_a_p_fd",
+          "timed_a_n_fd",
+          "timed_b_p_fd",
+          "timed_b_n_fd",
+          "free_a_p_fd",
+          "free_a_n_fd",
+          "free_b_p_fd",
+          "free_b_n_fd",
+          "opposite_a_p_fd",
+          "opposite_a_n_fd",
+          "opposite_b_p_fd",
+          "opposite_b_n_fd",
+          "moving_a_p_space",
+          "moving_a_n_space",
+          "moving_b_p_space",
+          "moving_b_n_space",
+          "timed_a_p_space",
+          "timed_a_n_space",
+          "timed_b_p_space",
+          "timed_b_n_space",
+          "free_a_p_space",
+          "free_a_n_space",
+          "free_b_p_space",
+          "free_b_n_space",
+          "opposite_a_p_space",
+          "opposite_a_n_space",
+          "opposite_b_p_space",
+          "opposite_b_n_space"
+        ]
+      },
+      "after": [
+        "calibration"
+      ]
+    },
+    {
+      "name": "comparison",
+      "recipe": "observability-restore-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

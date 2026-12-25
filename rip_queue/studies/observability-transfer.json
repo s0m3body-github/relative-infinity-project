@@ -1,0 +1,53 @@
+{
+  "title": "Test a frozen timed decoder on a recoiling pilot and registration errors",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observability-transfer-run",
+      "grid": {
+        "part": [
+          "a_inc_p_fine",
+          "a_inc_n_fine",
+          "a_dec_p_fine",
+          "a_dec_n_fine",
+          "b_inc_p_fine",
+          "b_inc_n_fine",
+          "b_dec_p_fine",
+          "b_dec_n_fine",
+          "a_inc_p_time",
+          "a_inc_n_time",
+          "a_dec_p_time",
+          "a_dec_n_time",
+          "b_inc_p_time",
+          "b_inc_n_time",
+          "b_dec_p_time",
+          "b_dec_n_time",
+          "a_inc_p_fd",
+          "a_inc_n_fd",
+          "a_dec_p_fd",
+          "a_dec_n_fd",
+          "b_inc_p_fd",
+          "b_inc_n_fd",
+          "b_dec_p_fd",
+          "b_dec_n_fd",
+          "a_inc_p_space",
+          "a_inc_n_space",
+          "a_dec_p_space",
+          "a_dec_n_space",
+          "b_inc_p_space",
+          "b_inc_n_space",
+          "b_dec_p_space",
+          "b_dec_n_space"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "observability-transfer-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

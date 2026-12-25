@@ -1,0 +1,36 @@
+{
+  "title": "Test the active directional probe against all sixteen phases and both signed pulses",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observability-pulse-run",
+      "grid": {
+        "part": [
+          "plus_a512",
+          "plus_a1024",
+          "plus_a2048",
+          "plus_w2048",
+          "plus_f128",
+          "minus_a512",
+          "minus_a1024",
+          "minus_a2048",
+          "minus_w2048",
+          "minus_f128",
+          "zero_a512",
+          "zero_a1024",
+          "zero_a2048",
+          "zero_w2048",
+          "zero_f128"
+        ]
+      }
+    },
+    {
+      "name": "comparison",
+      "recipe": "observability-pulse-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}
