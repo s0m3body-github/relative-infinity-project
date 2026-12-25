@@ -52,6 +52,10 @@ Specify the observer boundary, its complete dynamical state, the incoming physic
 * Equality of **records** is weaker. With hidden internal differences, the next physical probe can distinguish previously indistinguishable histories. A failure at equal full state and matched inputs points to an undeclared channel, incomplete state, inconsistent solver or broken comparison.
 * A useful inference test asks whether every preparation compatible with the record predicts the same outcome to the requested tolerance. For a scalar output and absolute error $\varepsilon$, a shared prediction exists exactly when the compatible range has width at most $2\varepsilon$ for a nonempty bounded family. This connects the architecture to [Hidden Phase](https://github.com/s0m3body-github/relative-infinity-project/tree/a14245214ea902ef0c1e330ac873db9f09930732/foundations/hidden_phase).
 
+## What must an observer know at the start?
+
+Move the start of prediction back through the preparation. Identify what initializes the predictor and how that information reaches it. Record [five separate costs](predictive-states.md#five-quantities-to-record-separately) and the minimum predictive state count under the declared input contract. A common observed history that requires conflicting answers is evidence of missing input. Increasing memory alone cannot resolve it. The [first-writer and whole-train comparison](../synthesis/consolidation/world/relational/observer/writer.md) gives both a physical remedy under constant gain and a drift control that defeats it.
+
 ## Which physical distinctions can we remove?
 
 Martin Hajduch adds a fourth question to Obj, Obs and Infer. **What physical intervention can turn an inaccessible distinction into an accessible record?** Implement that intervention as dynamics within Obj. Include the preparation, alignment, energy, disturbance and possible reuse of the apparatus. Merely granting the decoder more variables cannot establish physical accessibility.

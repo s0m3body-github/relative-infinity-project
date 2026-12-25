@@ -1,0 +1,77 @@
+{
+  "title": "Acquire calibration through contacts and minimize memory for all stopping counts",
+  "description": "Acquire calibration through contacts and minimize memory for all stopping counts",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "table",
+        "checks",
+        "flow-0",
+        "flow-1",
+        "flow-2",
+        "flow-3",
+        "flow-4",
+        "flow-5",
+        "flow-6",
+        "flow-7",
+        "flow-8",
+        "flow-9",
+        "flow-10",
+        "flow-11",
+        "flow-12",
+        "flow-13",
+        "flow-14",
+        "flow-15",
+        "ode-0",
+        "ode-1",
+        "ode-2",
+        "ode-3",
+        "ode-4",
+        "ode-5",
+        "ode-6",
+        "ode-7",
+        "ode-8",
+        "ode-9",
+        "ode-10",
+        "ode-11",
+        "ode-12",
+        "ode-13",
+        "ode-14",
+        "ode-15",
+        "irr-4",
+        "irr-5",
+        "irr-6",
+        "irr-7",
+        "irr-8",
+        "irr-9",
+        "irr-10",
+        "irr-11",
+        "irr-12",
+        "irr-13",
+        "wave-4",
+        "wave-5",
+        "wave-6",
+        "wave-7",
+        "wave-8",
+        "wave-9",
+        "wave-10",
+        "wave-11",
+        "wave-12",
+        "wave-13"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run one prepared case",
+      "module": "synthesis.consolidation.world.relational.observer.writer_code",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

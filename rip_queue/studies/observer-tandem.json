@@ -1,0 +1,70 @@
+{
+  "title": "Two physical registers and a first-writer calibration barrier",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observer-tandem-run",
+      "grid": {
+        "part": [
+          "tests",
+          "flow-empty",
+          "ode-empty",
+          "flow-full",
+          "ode-full",
+          "flow-low",
+          "ode-low",
+          "flow-drift",
+          "ode-drift",
+          "flow-unseen",
+          "ode-unseen",
+          "flow-disconnect",
+          "ode-disconnect",
+          "flow-miss",
+          "ode-miss",
+          "flow-nine",
+          "ode-nine",
+          "flow-turn",
+          "ode-turn",
+          "flow-pre",
+          "ode-pre",
+          "flow-post",
+          "ode-post",
+          "flow-half",
+          "ode-half",
+          "flow-quarter",
+          "ode-quarter",
+          "flow-eighth",
+          "ode-eighth",
+          "flow-fine",
+          "ode-fine",
+          "flow-start",
+          "ode-start",
+          "flow-left",
+          "ode-left",
+          "flow-right",
+          "ode-right",
+          "flow-later",
+          "ode-later",
+          "flow-repeat",
+          "ode-repeat",
+          "flow-zero-action",
+          "ode-zero-action",
+          "flow-full-late",
+          "ode-full-late",
+          "flow-low-late",
+          "ode-low-late",
+          "flow-low-energy",
+          "ode-low-energy"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "observer-tandem-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

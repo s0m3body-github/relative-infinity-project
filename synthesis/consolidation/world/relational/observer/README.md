@@ -2,6 +2,8 @@
 
 **Relative Infinity™ · 25 December 2026 · Universal physics simulator**
 
+**[What changes when prediction begins before writing?](writer.md)** One binary decision can require 18 states, arbitrarily many states or a calibration record missing from the input. The first ambiguity at ±1% occurs at 36 writes. For all stops through 108 we test physical acquisition, a [minimal table](../../../../../simulator/predictive-states.md) and [1,635 terminal replays](writer-runs.md).
+
 **[How long does a reader remain reliable?](lifetime.md)** A second read can give a false positive, and a fresh reader can give the same wrong answer if a disturbance moved the record. A relay reuses the initial excitation for twelve launches at nominal zero. [Three states predict arbitrary read and clear strings](finite-reader.md) under a specified supply and intervention model. [Evidence and limitations](lifetime-runs.md)
 
 **[Can an observer forget while its history still moves another body?](isolation.md)** A blank that cannot return displaces a stationary reference. A second apparatus uses the displacement to move a target. Its binary decision survives errors large enough to prevent recovery of the full label. [Protocols and evidence](isolation-runs.md)

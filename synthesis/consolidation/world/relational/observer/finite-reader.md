@@ -80,6 +80,8 @@ The [computation](finite_reader.py) checks the scalar inequalities with rational
 
 ## Relation to finite mathematics
 
+**Follow-up.** The [preparation-inclusive experiment](writer.md) starts before the initial class is known. The [updated comparison with version 2, §§3.3–3.4](../../../../../simulator/predictive-states.md#a-point-of-contact-with-finite-mathematics) distinguishes storage for individual certificates, reusable rules and deterministic simulation. The original comparison below records what was available at the earlier checkpoint.
+
 Yosef Akhtman's [*Paradoxes of Infinity as Reductio ad Absurdum*, v1, sections 5–6](https://www.preprints.org/frontend/manuscript/9b95ce3a78fabc054de32b654ac82b80/download_pub#page=8) motivates finite and periodic foundations and discusses the limits on a bounded observer. There is a concrete affinity with [our finite mathematics question](../../../../../foundations/finite_math/relative_infinity_research_notes.md). Both ask what remains available inside a specified frame. The distinction here is that we explicitly give the interventions, reachable histories and output whose predictions survive the reduction.
 
 A finite rule for an observable is compatible with continuous underlying dynamics, as the example above shows. Establishing that all physical states are finite would require a further argument. Even the intermediate proof here uses ordinary real analysis. A finite table with some rational checks is only one part of a fully finitary foundation.

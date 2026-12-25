@@ -6,6 +6,12 @@
 
 The central project is to build an executable physical theory. Martin Hajduch asks whether a common set of exchanges can generate matter, clocks, motion, signals and observation. The strongest test is to remove a rule, keep the same independently calibrated experiments and find out whether every reading survives.
 
+## Prediction is a central simulator test
+
+For each candidate mechanism ask **what is the smallest description that predicts the permitted observations?** Begin before preparation or charge for the information used to initialize the predictor. Specify the dynamics, physical interventions, observer access, error and stopping horizon. Keep the physical distinctions, predictive states, retained bits, computational work and cost of obtaining inputs separate. Use the [prediction contract and compiler](predictive-states.md) alongside the measurement scores and assumption inventory.
+
+The [writer and reader](../synthesis/consolidation/world/relational/observer/writer.md) illustrate why. Starting after initialization costs three states for the registered reads and clears. Starting before writing can require arbitrarily many states for a single binary question. Unknown calibration can make even one answer inaccessible. Try to simplify a model by preserving its required records over the whole permitted class. Any proposed replacement must also retain the relevant measurements.
+
 ## What one simulated world owes its observers
 
 The [observer and observation models](observation.md) separate objective evolution, accessible records and inference. For each new instrument, name the subsystem that carries its record. Test whether two worlds with the same complete observer state and subsequent physical inputs give the same observer behaviour. Keep a second control in which only a displayed reading agrees. An external decoder can audit the simulation. A physical decision must arise within the dynamics.

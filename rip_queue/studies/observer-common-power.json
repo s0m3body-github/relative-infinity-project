@@ -1,0 +1,49 @@
+{
+  "title": "Require a common microwave power calibration for saturation and both correlations",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observer-common-power-run",
+      "grid": {
+        "part": [
+          "tests",
+          "control",
+          "ideal",
+          "stage-survival",
+          "band-0",
+          "band-1",
+          "band-2",
+          "band-3",
+          "band-4",
+          "band-5",
+          "band-6",
+          "band-7",
+          "band-8",
+          "band-9",
+          "band-10",
+          "band-11",
+          "band-12",
+          "band-13",
+          "band-14",
+          "band-15",
+          "band-16",
+          "band-17",
+          "band-18",
+          "band-19",
+          "band-20",
+          "band-21",
+          "band-22",
+          "band-23"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "observer-common-power-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}
