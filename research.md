@@ -22,6 +22,14 @@ We keep every [experimental comparison](simulator/measurement-results.md), inclu
 
 The [first two-clock test](synthesis/consolidation/world/relational/README.md) follows two moving bodies exchanging a light pulse. The pulse itself changes the interval to the next return. This provides a concrete way to separate physical disagreement between clocks from a change of mathematical parameter.
 
+## Publication objective — Physical resources of prediction
+
+We are preparing [How Much Calibration Information Can Waiting Replace?](synthesis/consolidation/world/relational/observer/calibration/README.md) for independent mathematical review. Its question is how the dynamics of a specified instrument change the extra information needed to initialize a predictor, and how much memory that predictor must retain. Test whether waiting transfers a precision requirement into manufacture, synchronization or another preparation.
+
+Treat writing as part of the investigation. For each principal claim, state assumptions, give a derivation or reproducible certificate, preserve failed controls, and identify a way to challenge the result. Compare established mathematics with the contribution of the particular physical construction. Record independent reproduction, human verification, contributions and unresolved objections in the [review record](synthesis/consolidation/world/relational/observer/calibration/review.md). Scientific completeness and independent scrutiny determine readiness for submission.
+
+We give consolidation and publication about 40% of research attention, [autonomous observation and reuse](synthesis/consolidation/world/relational/observer/regeneration.md) 35%, and the simulator's experimental comparisons and simplification 25%. These are initial priorities for scientific work. Queue allocation follows the useful experiments available. The present paper ends at the distributed measurement record. A subsequent study can address how a physical observer collects and uses it.
+
 ## Observability and predictive information
 
 [Hidden Phase](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/hidden_phase/README.md), [Extended Clocks](cosmology/emergent/extended_clocks.md) and [Active Observability](cosmology/emergent/observability/README.md) investigate what an instrument can learn, what the intervention costs and how much information a future prediction requires. They remain an important research programme and a way to challenge the simulator's models of measurement.

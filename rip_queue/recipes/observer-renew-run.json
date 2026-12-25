@@ -1,0 +1,74 @@
+{
+  "title": "Renew a population by reciprocal contact and test the interrupted program",
+  "description": "Renew a population by reciprocal contact and test the interrupted program",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "budget",
+        "reuse",
+        "disturb",
+        "delay-10",
+        "delay-25",
+        "delay-50",
+        "delay-100",
+        "delay-140",
+        "delay-175",
+        "sample--7",
+        "sample--6",
+        "sample--5",
+        "sample--4",
+        "sample--3",
+        "sample--2",
+        "sample--1",
+        "sample-0",
+        "sample-1",
+        "sample-2",
+        "sample-3",
+        "sample-4",
+        "sample-5",
+        "sample-6",
+        "sample-7",
+        "stop-10-0",
+        "stop-10-1",
+        "stop-10-2",
+        "stop-10-3",
+        "stop-10-4",
+        "stop-10-5",
+        "stop-10-6",
+        "stop-10-7",
+        "stop-10-8",
+        "stop-25-0",
+        "stop-25-1",
+        "stop-25-2",
+        "stop-25-3",
+        "stop-25-4",
+        "stop-25-5",
+        "stop-25-6",
+        "stop-50-0",
+        "stop-50-1",
+        "stop-50-2",
+        "stop-50-3",
+        "stop-50-4",
+        "stop-100-0",
+        "stop-100-1",
+        "stop-100-2",
+        "stop-140-0",
+        "stop-140-1",
+        "stop-175-0"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run one prepared case",
+      "module": "synthesis.consolidation.world.relational.observer.renew",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

@@ -2,6 +2,10 @@
 
 **Relative Infinity™ · 25 December 2026 · Universal physics simulator**
 
+**[How Much Calibration Information Can Waiting Replace?](calibration/README.md)** The working manuscript covers the cost of obtaining a distributed record, the memory required after calibration and the precision required to make the bank. [PDF](calibration/waiting.pdf) · [Standalone review kit](calibration/review-kit.zip) · [Review questions](calibration/review.md)
+
+**[Can a better reader use the same record earlier?](regeneration.md)** Two fresh contacts recover an interrupted decision. Selecting the program once uses the same imperfect word directly. A compact analog counter and a digital contact network pay different costs. [Evidence, adverse cases and study IDs](regeneration-runs.md)
+
 **[When does one observer have the answer?](collection.md)** Eight separated stations suffice for a fixed question. Nine mode pairs on one moving body collect all 353 identities. An [interruption test](collection-program.md) finds a delay between the ability to export the correct bits and the ability to use the acquired modes for every later stop. [Time bounds](collection-math.md) · [Evidence](collection-runs.md)
 
 **[How long must an observer measure before it can predict?](cost.md)** With one calibration message and a constant unknown gain, predictive state grows cubically in the stopping horizon. A physical chain chooses its own comparisons. A parallel bank can distinguish 353 preparations while the closest contacts are still in progress. [State proof](cost-math.md) · [Time and information](cost-time.md) · [Evidence](cost-runs.md)

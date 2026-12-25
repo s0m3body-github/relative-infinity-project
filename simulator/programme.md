@@ -6,6 +6,12 @@
 
 The central project is to build an executable physical theory. Martin Hajduch asks whether a common set of exchanges can generate matter, clocks, motion, signals and observation. The strongest test is to remove a rule, keep the same independently calibrated experiments and find out whether every reading survives.
 
+## Simplification must preserve robustness
+
+Use the same predictions, error contract and adverse controls before and after each proposed simplification. Compare **components, preparation, precision, energy and momentum, duration, robustness and reuse**. Include discarded records, prepared links, references, clocks, position correlations, lookup costs and replacement supplies. Report what must be accurate independently and where the cost moves. A shorter description or smaller live register can increase the precision or material consumed on every operation.
+
+For near-critical events preserve signed decision margins alongside conservation diagnostics. Require independent evidence for the branch and enough time to finish. Keep unresolved intervals and every wrong coarse branch. A change to the physical reader may alter the earliest usable isolation time even when acquisition is held fixed. The [regeneration and single-counter study](../synthesis/consolidation/world/relational/observer/regeneration.md) and [instrument manufacturing checks](../synthesis/consolidation/world/relational/observer/regeneration-runs.md) test these criteria.
+
 ## Prediction is a central simulator test
 
 **Working hypothesis.** The physical cost of prediction depends jointly on the evolution of the world, the interventions available to the observer, how accurately it acquires its inputs and how far ahead it must predict. Charge for the time, physical channels and prepared supplies used to obtain each record. Report the moment a decision becomes reliable separately from the end of the interaction. The [calibrated observer](../synthesis/consolidation/world/relational/observer/cost.md) demonstrates why those two times can differ.
