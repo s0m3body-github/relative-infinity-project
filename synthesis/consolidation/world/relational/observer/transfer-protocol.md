@@ -1,0 +1,7 @@
+# Correct the loading event and test both supply orientations
+
+**25 December 2026 · Follow-up during the [recorder investigation](capture-protocol.md)**
+
+The first recorder run shows zero probe velocities in cases that must recoil. The writer was placed at −14 when integration starts ten time units before entry. It reaches zero at +4, after the empty barriers have been traversed. The [existing preparation](deadline-protocol.md) places it four units behind the probes at initialization. Restore position −4 at time −10. Check complete loading at −6 before scoring a recorder. Preserve the failed late-writer packet.
+
+The proposed response also needs a definite ordering of the supply ports. With the specified memory angle, a velocity below the cut gives negative population difference, while an ordinary positive link into the courier would launch for the high side. Use the existing reversed order of the supplying pair to implement low-side launch. Keep the unflipped loaded control, predicting 00, 10 and 11. No sample-dependent wiring. All geometry, clocks, timing, samples, limits, target assignments and negative controls are as registered. Also compare physical velocity with canonical momentum through the recording window, sampler-off position changes, loaded action and amplitude export. At nominal preparation the recorder must not change the bank's late branches. A disturbed complex phase is an adverse test, without a promised answer.
