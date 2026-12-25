@@ -1,19 +1,19 @@
 # Relative Infinity™
 
-Relative Infinity is a scientific research programme investigating the relationships between **physical change, time, motion, observation and information**. Martin Hajduch founded the programme and proposed its original physical theory.
+Relative Infinity is a scientific research programme investigating the relationships between **physical change, time, motion, observation and information**.
+
+**Martin Hajduch founded Relative Infinity and remains the principal source of its scientific ideas.** He frames the physical questions, proposes mechanisms and designs tests that can challenge them.
 
 We develop mathematical models, publish predictions that can be proved wrong and seek independent experimental validation. As the evidence changes, we revise or reject individual hypotheses. We keep the original proposals and the tests that challenged them available for others to check.
 
 | Theory and research | Central question |
 |---|---|
-| [Hajduch’s theory](foundations/five_dimensional_model/five_dimensional_process_model.md#current-research-statement) · Founding physical proposal | Can the same local exchanges explain how matter changes, what a clock counts, how a body moves and what a detector receives? |
+| [Hajduch’s theory](research.md) · Evolving physical proposal | Can the same local exchanges explain how matter changes, what a clock counts, how a body moves and what a detector receives? |
 | [Hidden Phase](foundations/hidden_phase/README.md) · Predictive information | What must we remember about a wave today to predict what a detector will measure tomorrow? |
 | [Extended Clocks](cosmology/emergent/extended-clocks/README.md) · Physical timekeeping | If two clocks tick alike, must they move alike? |
 | [Active Observability](cosmology/emergent/observability/README.md) · Physical intervention | What can a probe reveal that a resting measurement misses, and what does the probe change in the process? |
 
-Martin Hajduch’s original 5D proposal brought together three spatial dimensions, computational capacity and gravitational potential. The current programme asks which of these ingredients a physical model needs and how to test them. Whether the last two are independent dimensions remains open.
-
-[**Current research statement**](foundations/five_dimensional_model/five_dimensional_process_model.md#current-research-statement) · [What changed in the 5D proposal](foundations/five_dimensional_model/README.md) · [Original statement, preserved in the 24 December edition](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice)
+[**Current research statement**](research.md) · [A test with a physical detector](cosmology/emergent/observability/local-forecast.md) · [Research contributions](repo/publication/evidence/contributions.md)
 
 Our first goal is to reproduce the measurements explained by general and special relativity using one consistent set of rules. **That goal remains open.** Our studies test competing versions. We have yet to demonstrate a robust advantage over the best applicable conventional calculation or obtain independent validation of a unified model.
 
@@ -95,7 +95,7 @@ A telescope tracks the star S2 across the sky. A spectrograph records the shifti
 
 [![Schematic of the same S2 orbit predicting five pairs of sky coordinates and nineteen velocities inferred from spectra](repo/publication/figures/orbit.svg)](gravity/orbits/s2_redshift/README.md)
 
-[**Follow the S2 experiment**](gravity/orbits/s2_redshift/README.md) · [Earlier 5D introduction (PDF)](foundations/five_dimensional_model/Hajduch_in_Plain_Words.pdf) · [All 261 comparisons](simulator/measurement-results.md)
+[**Follow the S2 experiment**](gravity/orbits/s2_redshift/README.md) · [Earlier models and their assumptions](foundations/five_dimensional_model/README.md) · [All 261 comparisons](simulator/measurement-results.md)
 
 ## If a clock counts changes, how can a measurement give a negative time?
 

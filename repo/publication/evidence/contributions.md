@@ -8,7 +8,7 @@ The cover is AI-generated artwork. The six [scientific illustrations](../../../c
 
 ## Across the project
 
-**Martin Hajduch** founded the Relative Infinity Project, originated the physical proposal and directs the research questions. Those include separating physical evolution from observation, interpreting clocks as comparisons of local change and treating limited local capacity as a hypothesis. The [Relative Infinity Project](../../../CITATION.cff) also receives collective credit for this software edition. Citation of the software does not confer authorship of the underlying measurements or algorithms.
+**Martin Hajduch founded Relative Infinity and remains the principal source of its scientific ideas.** He frames the physical questions, proposes mechanisms and designs tests that can challenge them. His questions include how to distinguish a physical event from its observation, how clocks compare local changes and how a probe affects what it measures. The [Relative Infinity Project](../../../CITATION.cff) also receives collective credit for this software edition. Citation of the software does not confer authorship of the underlying measurements or algorithms.
 
 **AI assistance was extensive.** OpenAI Codex assisted with literature searches, mathematics, alternative hypotheses, experiment design, implementation, automated runs, analysis, technical editing and preparation of this edition. The project also uses AI-generated illustrations. The numerical figure for the [clock study](../../../gravity/orbits/clock_case/README.md) represents stated formulas and published intervals. Narrative illustrations are explanatory. No reliable percentage of the intellectual work can be assigned from the record.
 

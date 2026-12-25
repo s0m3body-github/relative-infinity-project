@@ -12,7 +12,7 @@ Imagine two wave clocks that tick at the same frequency and show the same bright
 
 ### What changes in the 5D proposal
 
-Martin Hajduch’s [original formulation](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice) starts with three spatial dimensions, a fourth **computational** dimension and a fifth called **gravitational potential**. We keep the question of what sets the rate of physical change open. We can test a proposed mechanism without first settling how many dimensions nature has.
+The [earlier 5D model](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice) starts with three spatial dimensions, a fourth **computational** dimension and a fifth called **gravitational potential**. We keep the question of what sets the rate of physical change open. We can test a proposed mechanism without first settling how many dimensions nature has.
 
 | Starting idea | What the current programme asks of a model |
 |---|---|
@@ -35,7 +35,7 @@ Even an independently measurable variable would need a further argument to quali
 
 [Hidden Phase](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/hidden_phase/README.md) asks what an intensity measurement misses. [Extended Clocks](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/cosmology/emergent/extended-clocks/README.md) asks when agreement in ticking can coexist with different motion. The [blind inference protocol](../../cosmology/emergent/observability/inference-forecast.md) and [three proposed pairs](../../cosmology/emergent/observability/ambiguity-forecast.md) turn the question above into specific numerical tests. A successful test inside a wave equation would establish a property of that model and receiver. Evidence for new physics would require a measurement that distinguishes competing explanations.
 
-*Martin Hajduch originated the physical proposal. OpenAI Codex helped prepare this project statement. The earlier first-person account appears below unchanged.*
+*OpenAI Codex helped prepare this comparison. The earlier first-person account appears below unchanged. [Current research programme](../../research.md)*
 
 ---
 

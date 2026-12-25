@@ -1,8 +1,8 @@
 # Space, change, and the speed limit
 
-## Hajduch’s five proposed dimensions
+## The earlier five-dimensional model
 
-This diagram describes the [original proposal](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice). The [current formulation](../../foundations/five_dimensional_model/five_dimensional_process_model.md#current-research-statement) asks which quantities can be varied independently and which measured comparisons could establish their physical role.
+This diagram describes the [original proposal](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice). The [current formulation](../../research.md) asks which quantities can be varied independently and which measured comparisons could establish their physical role.
 
 ![Three spatial directions locate an event. Computational capacity limits local change. Gravitational potential is measured from a reference.](figures/dimensions.svg)
 
@@ -22,9 +22,9 @@ LIGO compares light returning along two arms. The photodetector records interfer
 
 Start a process and a reference clock at the same event. When the process ends, read the clock. If it counted 100 cycles, the process took 100 reference cycles. Calibrate that reference in seconds and you can report a duration or a rate. Two clocks that travel different paths can meet again and show different totals. Each total is a physical record carried by its clock.
 
-General relativity predicts an ideal clock’s reading from the proper time along its path. Hajduch’s [original proposal](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice) goes further and asks whether physical laws can dispense with an independent time dimension. Counting cycles alone leaves that question open.
+General relativity predicts an ideal clock’s reading from the proper time along its path. The [earlier model](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice) goes further and asks whether physical laws can dispense with an independent time dimension. Counting cycles alone leaves that question open.
 
-Now imagine changing the experiment. Two clocks agree at rest, and we send a pulse to one of them. The pulse may reveal a difference, but it can also change the clock’s subsequent motion. What would let us predict how the clock would have moved without the pulse? The answer depends on the preparation, the receiver and how accurately we need to predict the motion. [Current research statement](../../foundations/five_dimensional_model/five_dimensional_process_model.md#current-research-statement) · [Earlier introduction (PDF)](../../foundations/five_dimensional_model/Hajduch_in_Plain_Words.pdf)
+Now imagine changing the experiment. Two clocks agree at rest, and we send a pulse to one of them. The pulse may reveal a difference, but it can also change the clock’s subsequent motion. What would let us predict how the clock would have moved without the pulse? The answer depends on the preparation, the receiver and how accurately we need to predict the motion. [Current research statement](../../research.md) · [Earlier model](../../foundations/five_dimensional_model/README.md)
 
 ## A reading in seconds can have a sign
 

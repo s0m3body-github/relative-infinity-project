@@ -2,7 +2,7 @@
 
 ## 25 December 2026 · Relative Infinity™
 
-[Relative Infinity](README.md) names the research programme. Hajduch’s theory is the founding proposal. The [Active Observability guide](cosmology/emergent/observability/README.md) connects the registered protocols to Hidden Phase and Extended Clocks. The [finite mathematics notes](foundations/finite_math/relative_infinity_research_notes.md) now name the bounds by the quantities they describe.
+[Relative Infinity](README.md) names the research programme. [Martin Hajduch](research.md) founded the programme and continues to shape its scientific direction. The [Active Observability guide](cosmology/emergent/observability/README.md) connects the registered protocols to Hidden Phase and Extended Clocks. The [finite mathematics notes](foundations/finite_math/relative_infinity_research_notes.md) now name the bounds by the quantities they describe.
 
 ## 25 December 2026 · Research statement
 

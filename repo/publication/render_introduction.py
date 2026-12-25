@@ -54,7 +54,7 @@ def main():
         [args.pandoc, "--from=markdown", "--to=typst", "--wrap=none"],
         input=markdown, text=True, capture_output=True, check=True,
     ).stdout
-    header = f"""#set document(title: "Hajduch's five-dimensional universe", author: "Relative Infinity Project", date: datetime(year: {args.date.year}, month: {args.date.month}, day: {args.date.day}))
+    header = f"""#set document(title: "An earlier five-dimensional model", author: "Relative Infinity Project", date: datetime(year: {args.date.year}, month: {args.date.month}, day: {args.date.day}))
 #set page(paper: "a4", margin: (x: 20mm, top: 17mm, bottom: 17mm), footer: context text(size: 8.5pt, fill: rgb("#48616a"))[Relative Infinity Project #h(1fr) {args.date.isoformat()} #h(12pt) #counter(page).display()])
 #set text(font: "Libertinus Serif", size: 12pt, fill: rgb("#1e3036"), lang: "en")
 #set par(leading: 0.4em, spacing: 0.54em)

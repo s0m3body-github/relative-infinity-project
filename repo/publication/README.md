@@ -1,6 +1,6 @@
 # Research notes and next steps
 
-[Current research statement](../../foundations/five_dimensional_model/five_dimensional_process_model.md#current-research-statement) · [Original 5D proposal](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice) · [Space, clocks and precision](basics.md) · [How measurements are scored](how-we-test.md) · [Version history](../../CHANGELOG.md)
+[Current research statement](../../research.md) · [Original 5D proposal](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice) · [Space, clocks and precision](basics.md) · [How measurements are scored](how-we-test.md) · [Version history](../../CHANGELOG.md)
 
 ## What can a physical observer learn?
 

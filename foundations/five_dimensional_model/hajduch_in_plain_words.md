@@ -1,14 +1,16 @@
-# Hajduch’s five-dimensional universe
+# An earlier five-dimensional model
+
+This introduction describes a model explored by the programme. [Read the current research statement](../../research.md) or [consult the archived edition](editions/2026-12-03-public.md).
 
 ## What a clock counts
 
 Leave one clock at home, take another on a journey and bring it back. Each has counted changes inside itself. Both numbers are there to read at the door, even if nobody looked along the way. In 1971 four atomic clocks travelled around the world on airliners. They came home behind the ground clocks after flying east and ahead after flying west. Changing the map of the flight leaves those readings intact. Changing the flight can change them. [The clock measurements](https://doi.org/10.1126/science.177.4044.168)
 
-General relativity already predicts what each clock records on its journey. Hajduch asks whether the changes inside matter can supply the clock law itself. One process can mark the duration of another. To get the number of ticks between leaving and coming home, the proposed exchanges must say how fast the clock ticks and how it moves. [The proposal in the author’s voice](five_dimensional_process_model.md#the-idea-in-the-authors-voice)
+General relativity already predicts what each clock records on its journey. The model asks whether the changes inside matter can supply the clock law itself. One process can mark the duration of another. To get the number of ticks between leaving and coming home, the proposed exchanges must say how fast the clock ticks and how it moves. [Earlier formulation](five_dimensional_process_model.md#the-idea-in-the-authors-voice)
 
 ## One budget for motion, gravity and change
 
-Three spatial directions describe positions relative to a local frame. Hajduch calls the fourth dimension **computational**. It is the capacity of a piece of matter to do something, such as an atom changing state. The fifth is **gravitational potential**. In a stationary weak field two clocks held at different heights can compare the effect of a potential difference by exchanging light.
+Three spatial directions describe positions relative to a local frame. The model calls the fourth dimension **computational**. It is the capacity of a piece of matter to do something, such as an atom changing state. The fifth is **gravitational potential**. In a stationary weak field two clocks held at different heights can compare the effect of a potential difference by exchanging light.
 
 Here is one possible way those last two might work together. Imagine a clock that can be supplied with 100 small transfers during a certain interval and needs 100 transfers to complete a tick. A nearby mass puts a load on it. Suppose five transfers move from the supply side to the work side. Now 95 are available in that interval and each tick takes 105. After 105 such intervals the clock has made 95 ticks. We have specified a rule one could prove wrong. What in nature makes a transfer of this kind is still unknown. [The material clock and its predictions](../local_dynamics/contact_clock/README.md)
 
