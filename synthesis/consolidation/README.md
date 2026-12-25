@@ -1,5 +1,7 @@
 # Can one physical law carry all the measurements?
 
+**25 December 2026 · [Universal simulator programme](../../simulator/programme.md)** Compare the [two-clock history](world/relational/README.md) with its [physical dependencies](world/relational/inventory.json). Check coverage and simplification together. Retain the original case decisions through every consolidation.
+
 **23 December 2026 · [Motion, gravitational stress and recoil](world/reaction/README.md)** The simplest leading binary calculation needs no internal source delay. Retain the delayed version as a control with different torque. A [finite exchange study](world/reaction/propagation.md) tests the static force and time-dependent response using common weights. The connection to locally generated moving stress is open.
 
 22 December 2026 · [The proposed rule and proof](derivation.md) · [Both GR/SR registers](ledger.json) · [Joint comparison](results.json) · [Runs and limitations](runs.md)

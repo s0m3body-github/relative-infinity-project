@@ -1,5 +1,7 @@
 # One energy account
 
+**25 December 2026 · [Two clocks and one exchange history](relational/README.md)** A finite source and a returning signal test how recoil changes a clock. The [simulator programme](../../../simulator/programme.md) keeps the common-law assessment beside the experimental register.
+
 **Evidence and tooling preview · 23 December 2026**
 
 What happens if you use the same energy to set a clock’s rate, carry a signal and charge the orbit that emitted it? For a steady circular orbit, an entire family of delay models gives the same answer. Change the masses and the same calculation can move outside the measured interval.

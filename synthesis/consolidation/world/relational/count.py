@@ -83,7 +83,7 @@ def levels():
         raise ValueError("resolve flagged input before promotion")
     for d in (baseline, exchange):
         for filename, digest in d["sources"].items():
-            if sha(Path(filename)) != digest:
+            if sha(Path(filename.removeprefix("/project/"))) != digest:
                 raise ValueError("changed input " + filename)
     if {tuple(z) for z in previous["review"]["shared"]} != {
             (row["case"], row["scope"], row["setting"]) for row in coverage}:

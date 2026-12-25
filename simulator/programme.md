@@ -1,0 +1,52 @@
+# The universal physics simulator
+
+**Relative Infinity™ · Research direction · 25 December 2026**
+
+[Research statement](../research.md) · [Experimental scores](measurement-results.md) · [First common-history test](../synthesis/consolidation/world/relational/README.md) · [Dependency inventory](../synthesis/consolidation/world/relational/inventory.json)
+
+The central project is to build an executable physical theory. Martin Hajduch asks whether a common set of exchanges can generate matter, clocks, motion, signals and observation. The strongest test is to remove a rule, keep the same independently calibrated experiments and find out whether every reading survives.
+
+## What one simulated world owes its observers
+
+| Principle | Implementation test |
+|---|---|
+| Objective reality | Specify the initial state, incoming influences and boundary conditions before selecting output. Discarding a log must leave future motion unchanged. Physically adding a detector may change it. |
+| Physical change | Specify the local state, evolution, allowed interactions and conserved quantities. Identify every source, sink and externally maintained support. |
+| Relational time | Identify two physical events and the count or phase accumulated by a named clock. Carry its calibration error, resolution and cycle ambiguity. Change the integration parameter and recover the same event records. |
+| Physical observation | Transfer energy and momentum to the receiver under the same dynamics. Identify which part of the readout is still idealized. |
+| Predictive consistency | Generate all observers' records from one history per preparation. Compare only shared events or specify how observations are transmitted. No observer-specific fit may rewrite the history. |
+
+A coordinate may be useful for advancing an equation. To give it an independent physical interpretation, specify a measurement that distinguishes its proposed influence from a common reparameterization. Two models may give identical records throughout a domain. Calculation alone cannot select one as the unique underlying reality.
+
+## Keep two assessments
+
+The [historical register](../synthesis/consolidation/world/relational/register-results.json) preserves both preparations, the candidate and reference verdicts and unresolved components. The [second assessment](../synthesis/consolidation/world/relational/count-results.json) records the scope of the common mechanism. Its case entries are under `results.levels.cases`. Each level attaches to a specific claim, model revision and set of inputs. Use the highest documented level within that scope. Retain the evidence for each achievement separately.
+
+| Level | Evidence required |
+|---|---|
+| 1 | Reproduce an observation within the original criterion using the established equations and the same calibration. |
+| 2 | Derive the reading using a specified alternative formulation. State which equations or limits are mathematically equivalent. |
+| **3** | One fixed mechanism serves independent experiments. Name the shared inputs, permitted apparatus differences and measured quantities. Repeated reductions and alternative analyses of one sample count once. |
+| **4** | Freeze the mechanism, inputs, uncertainties, scoring and holdout before seeing the target. Reproduce the withheld measurements without recalibration. |
+| **5** | Remove an independent assumption. Retain the previous comparisons and accuracy on matched inputs, including held-out tests. Show where the information went and rule out compensating changes. |
+| 6 | Obtain an independently verified successful prediction where the candidate and established account differed measurably in advance. |
+
+Prioritize levels 3–5. A shared implementation may contain several unrelated laws. A favourable point selected using the target demonstrates feasibility. A failed physical test stays visible even when its successor passes. Keep mathematical proof, numerical agreement and external measurement distinct.
+
+## How to change the theory
+
+Run [individual calibrated comparisons](../synthesis/relativity/individual/README.md) and [consolidation](../synthesis/consolidation/README.md) in parallel. Each change should answer **which earlier assumption could this mechanism replace?**
+
+1. Name the mechanism and its competitors, give its range of validity and link to executable tests. Freeze new predictions before running them.
+2. Enter each independent law, constant, fit, special case, choice of initial state, support, calibration, detector rule and correction in the inventory. Give its provenance and multiplicity. Distinguish shared information from per-run choices. Record any target used to select inputs.
+3. Run the old, proposed and removal versions on identical observations. Preserve signed residuals, failures, sensitivities and the two simulator preparations. Retain joint passes as controls. Inspect accuracy changes even when both verdicts pass.
+4. Save the before and after inventories with the program revisions and case links. Report costs by category. A lookup table, an elaborate initial state or a detector correction may reintroduce a removed law. Grouped entries are an audit index. Their count alone cannot measure physical simplicity.
+5. Keep an explicit outcome for each proposed removal. It may be supported, refuted, redundant with earlier work or still untested. Cases without a dependency review remain unassessed.
+
+The [first inventory](../synthesis/consolidation/world/relational/inventory.json) is deliberately local to the two-clock study. Its `uses` maps each test to shared and specific dependencies. The [first regression](../synthesis/consolidation/world/relational/register-results.json) records those groupings and counts. Keep this snapshot immutable and link the next version to it. Earlier joint work, including [49 direct implementations](../synthesis/consolidation/world/status.md), retains its own evidence.
+
+## What to try to remove next
+
+In the [finite exchange](../synthesis/consolidation/world/relational/README.md) the first clock counts internal cycles. The second counts reflected pulses. Conservation fixes the outgoing energy once the body immediately returns a pulse in the opposite direction and restores its mass. **What makes it return that pulse?** Replace the ideal reflection rule with an internal excitation that stores and emits the energy. Use an independently set lifetime, account for the waiting body's motion, and predict the resulting clock discrepancy before simulating it. A fitted delay for each encounter would add information.
+
+The [observability programme](../cosmology/emergent/observability/README.md) supplies the complementary test. Give the observer only the detector states it can physically acquire and ask when it can distinguish two candidate mechanisms. Carry the original adverse cases and the costs of preparation and observation forward.

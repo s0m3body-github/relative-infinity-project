@@ -4,7 +4,7 @@
 
 22 December 2026 · [Current assessment](../../synthesis/relativity/individual/README.md) · [Frozen choices](../../synthesis/relativity/individual/protocol.md) · [Queue](../../ansible/README.md#queue-a-whole-study)
 
-Prioritize calibrated experiments one at a time. Preserve failures, repeated measurements and the assumptions behind each recovery. Integration comes after these individual checks. All calculations go to the shared scheduler.
+Keep each calibrated experiment as a regression test while simplifying [the common simulator](../../simulator/programme.md). Preserve failures, repeated measurements and the assumptions behind each recovery. Compare each change against the complete set of affected observations. All calculations go to the shared scheduler.
 
 | Study | Private revision | Study ID | Final job |
 |---|---|---|---|

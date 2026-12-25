@@ -4,23 +4,24 @@
 
 **Martin Hajduch founded Relative Infinity and remains the principal source of its scientific ideas.** He frames the physical questions, proposes mechanisms and designs tests that can challenge them.
 
-## Hajduch’s theory
+## The universal physics simulator
 
-**Can the local exchanges that change matter also explain what a clock counts, how a body moves and what a detector receives?** This question guides the theory as it develops. We evaluate each proposed mechanism on the predictions it makes.
+Our central project is to build an [executable theory of physics](simulator/programme.md). We propose that the same local exchanges that change matter should also explain what a clock counts, how a body moves and what a detector receives. A candidate mechanism must account for conserved quantities, reproduce established measurements and make predictions that can distinguish it from alternative explanations.
 
-Consider two waves with the same brightness and the same resting clock frequency. If we change their surroundings in exactly the same way, will they move together? If they can separate, a pulse might reveal the difference in advance. But the pulse changes the system too. To predict undisturbed motion, we would need either an identically prepared copy or a way to infer the undisturbed motion from the response.
+A simulated state has to evolve consistently whether anyone reads the output or not. A real instrument changes that state through a physical interaction. All observers' compatible records must come from the same history. To report a duration, identify the clock, the two events and the cycles counted between them.
 
-## What would settle the question?
+**Can this work without an independently observable universal time?** We can use a parameter to advance the equations and then change that parameter or use a different clock. The test is whether the same physical records follow once calibration, missed cycles and the disturbance caused by measurement are accounted for. A hidden variable earns empirical support when it has a distinguishable consequence.
 
-1. **Specify what can vary.** Give the initial state, interaction law and incoming fields. Vary an unobserved preparation under a fixed law separately from uncertainty about a coupling or the law itself.
-2. **Build the observer into the experiment.** Describe what powers the actuator, how a signal propagates and what physical state changes in the detector. Account for energy and momentum through the whole interaction.
-3. **Quantify what the observer learns.** Give the allowed measurements, their precision and the prediction deadline. If the record permits two future positions more than twice the permitted error apart, a common prediction fails. At equality their midpoint still works.
-4. **Risk a prediction.** Record the readings, independent calibrations, uncertainties and failure criterion before testing. A candidate mechanism must reproduce established measurements and predict an observable difference from a competing explanation. Compare them on the same inputs and retain the misses.
+## Expand coverage and simplify together
 
-## A test in progress
+We keep every [experimental comparison](simulator/measurement-results.md), including the discrepancies. Alongside it we ask which observations share one physical mechanism, what it predicted on withheld measurements and which independent assumptions it can remove. Every proposed addition must identify a possible simplification and account for any new information in the preparation, apparatus or fitted inputs. [Evidence levels and working rules](simulator/programme.md#keep-two-assessments)
 
-The [active pulse](cosmology/emergent/observability/pulse-forecast.md) asks what an ideal receiver could learn about the preparation. The [blind inference protocol](cosmology/emergent/observability/inference-forecast.md) asks whether that knowledge transfers to a different experiment. The [physical detector protocol](cosmology/emergent/observability/local-forecast.md) asks whether a receiver that participates in the dynamics can acquire the information itself.
+The [first two-clock test](synthesis/consolidation/world/relational/README.md) follows two moving bodies exchanging a light pulse. The pulse itself changes the interval to the next return. This provides a concrete way to separate physical disagreement between clocks from a change of mathematical parameter.
 
-These are mathematical experiments. Independent review, a calibrated laboratory implementation and evidence that selects a new physical mechanism remain open.
+## Observability and predictive information
+
+[Hidden Phase](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/hidden_phase/README.md), [Extended Clocks](cosmology/emergent/extended_clocks.md) and [Active Observability](cosmology/emergent/observability/README.md) investigate what an instrument can learn, what the intervention costs and how much information a future prediction requires. They remain an important research programme and a way to challenge the simulator's models of measurement.
+
+We distinguish uncertainty about a preparation from uncertainty about a law. We record new predictions, calibration, tolerance and failure criteria before testing. Independent review, a complete physical model of the apparatus and measurements that select a new fundamental interaction remain open.
 
 OpenAI Codex contributes to derivations, numerical implementations, experimental design and writing.

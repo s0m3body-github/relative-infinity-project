@@ -1,5 +1,7 @@
 # Relative Infinity executable theory
 
+**[Universal simulator programme](programme.md)** · [Two clocks and a returning signal](../synthesis/consolidation/world/relational/README.md) · [Physical assumptions](../synthesis/consolidation/world/relational/inventory.json). Track experimental coverage and simplification together. Preserve the historical score below.
+
 Each test starts with events the instrument can distinguish. The code applies a local rule to a stated preparation, predicts the record, and compares it with a published measurement and a reference on identical inputs. The 261 cases include 132 joint passes and 83 joint gaps in each preparation. The reference alone passes 33 cases and Hajduch alone passes 13. [Measured records](measurement-results.md) · [Research handoff](../repo/continuity/README.md)
 
 One response time per star reproduces J1539’s spectral gravity within the original tolerance. On J0651 the tighter Brown masses exclude the fixed-quarter rule and permit the mass-ratio rule used for J1539. Run `simulator.test_eclipse_shape`. [Study, inputs and reproduction](../gravity/compact_binary/strong_fall/moving_shell/stress/delay/structure/overlap/eclipse/README.md)
