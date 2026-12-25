@@ -1,0 +1,35 @@
+{
+  "title": "Retain strict replay differences and refine wave decisions a third time",
+  "description": "Retain strict replay differences and refine wave decisions a third time",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "audit",
+        "main-plus",
+        "main-minus",
+        "disabled-plus",
+        "disabled-minus",
+        "spin-minus",
+        "wait-plus",
+        "wait-minus",
+        "low-plus",
+        "high-minus",
+        "g64-plus",
+        "g64-minus"
+      ],
+      "default": "g64-minus"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run the specified control",
+      "module": "synthesis.consolidation.world.relational.observer.verify",
+      "args": [
+        "--queue",
+        "{part}"
+      ]
+    }
+  ]
+}

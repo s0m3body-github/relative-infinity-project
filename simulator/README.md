@@ -1,5 +1,7 @@
 # Relative Infinity executable theory
 
+**[Observer, observation and inference](observation.md)** · [Working interface](observation.py) · [Physical memory and predictive information](../synthesis/consolidation/world/relational/observer/README.md). Every simulated observer acquires information through a specified physical channel. Keep objective verification data outside its accessible record. Test both identical complete states and identical partial readings when adding an instrument.
+
 **[From an ideal mirror to two moving oscillators](../synthesis/consolidation/world/relational/reflector/README.md)** · [Microwave measurements](../synthesis/consolidation/world/relational/reflector/microwave.md) · [Code and replay](../synthesis/consolidation/world/relational/reflector/runs.md). Use `python3 -S -m simulator check --include-supplements --table` to include four Hoi cases. The default 261 cases and parity scores remain fixed. In the supplement the candidate column scores the linear oscillator.
 
 **[Universal simulator programme](programme.md)** · [Two clocks and a returning signal](../synthesis/consolidation/world/relational/README.md) · [Physical assumptions](../synthesis/consolidation/world/relational/inventory.json). Track experimental coverage and simplification together. Preserve the historical score below.

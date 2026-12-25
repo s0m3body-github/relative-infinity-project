@@ -1,5 +1,7 @@
 # Can one physical law carry all the measurements?
 
+**25 December 2026 · [Physical formation of an observer](world/relational/observer/README.md)** The [observer model](../../simulator/observation.md) separates objective dynamics, available records and inference. Removing one contact changes what a reader can predict about a later target. Retain the [two distinct apparatus models](world/relational/observer/inventory.json) and their separate costs.
+
 **25 December 2026 · [Radiating matter and the returning clock](world/relational/reflector/README.md)** Two freely moving oscillators return a pulse through radiation. The [comparison with microwave data](world/relational/reflector/microwave.md) keeps both candidate and conventional failures. [Inputs and assumptions](world/relational/reflector/inventory.json)
 
 **25 December 2026 · [Universal simulator programme](../../simulator/programme.md)** Compare the [two-clock history](world/relational/README.md) with its [physical dependencies](world/relational/inventory.json). Check coverage and simplification together. Retain the original case decisions through every consolidation.

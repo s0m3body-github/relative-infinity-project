@@ -1,0 +1,50 @@
+{
+  "title": "Check both observer interfaces, physical histories and matched wave decisions",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observer-replay-run",
+      "grid": {
+        "part": [
+          "tests",
+          "audit",
+          "proper-plus",
+          "proper-minus",
+          "passive_d192",
+          "passive_d384",
+          "passive_estimator",
+          "passive_split",
+          "loaded_256-both-one",
+          "loaded_64-spring-missing",
+          "loaded_256-spring-192",
+          "shift_256-m10-earlier",
+          "shift_proper-256-earlier",
+          "decision_matched-0",
+          "decision_matched-4",
+          "decision_extra",
+          "decision_phase",
+          "wave_main-plus",
+          "wave_main-minus",
+          "wave_disabled-plus",
+          "wave_spin-minus",
+          "access_4-256",
+          "access_alias-256",
+          "access_disconnect-256",
+          "access_reset-128",
+          "prediction_2-3",
+          "prediction_7-3",
+          "prediction_4-2",
+          "prediction_0-0"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "observer-replay-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

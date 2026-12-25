@@ -1,0 +1,33 @@
+{
+  "title": "Retain strict replay differences and refine wave decisions a third time",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observer-verify-run",
+      "grid": {
+        "part": [
+          "audit",
+          "main-plus",
+          "main-minus",
+          "disabled-plus",
+          "disabled-minus",
+          "spin-minus",
+          "wait-plus",
+          "wait-minus",
+          "low-plus",
+          "high-minus",
+          "g64-plus",
+          "g64-minus"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "observer-verify-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

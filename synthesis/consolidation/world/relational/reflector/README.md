@@ -2,6 +2,8 @@
 
 **Relative Infinity™ · 25 December 2026 · Universal physics simulator**
 
+**Follow-up · [What does the receiver remember?](../observer/README.md)** A physical memory can influence the next encounter. The [excitation and recoil comparison](../observer/mechanics.md) and [microwave estimator audit](../observer/microwave.md) preserve this study's original controls.
+
 [Original two clocks](../README.md) · [Derivations and limits](mechanics.md) · [Microwave comparison](microwave.md) · [Assumption inventory](inventory.json) · [Protocols, runs and replay](runs.md)
 
 **Yes, for a clock that marks a tick when an internal excitation exceeds a fixed threshold.** In this model, two free bodies exchanged a pulse eight times through their own radiation. Increasing the coupling improved the return energy but weakened the signal inside the receiving body. A sensitive counter kept ticking after a less sensitive reader fell silent.

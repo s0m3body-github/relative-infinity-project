@@ -66,3 +66,9 @@ compatible_counts = infer(record, error=0.01)
 In this interface the caller reuses the result of Obj. The function named `obs` implements the last, read-only part of the composition. The complete observation includes the preceding dynamics and projection. The external analyst can change the decoder without producing a new world.
 
 This is a design constraint for the programme. Existing comparisons using prescribed instruments or ideal diagnostic readouts must continue to identify them. A successful test of one apparatus cannot certify every historical implementation.
+
+## Executable example
+
+The [implementation](observation.py) uses the [same physical contacts](observer_register.py) as the two-round experiment. The [regression tests](test_observation.py) change remote histories, check the observer's complete state, exercise read-only projection and reject forced conclusions from incompatible readings. The [paired trials](../synthesis/consolidation/world/relational/observer/observer-access.json) include physical reset and an isolated reader.
+
+In the [measurement study](../synthesis/consolidation/world/relational/observer/README.md), two or seven writes give the same first-channel reading to the stated precision. With three more active inputs the later target moves differently. The [predictive comparison](../synthesis/consolidation/world/relational/observer/observer-prediction.json) physically removes one contact and checks all 81 combinations. This is the distinction between the physical memory, the accessible record and the set of histories compatible with it.

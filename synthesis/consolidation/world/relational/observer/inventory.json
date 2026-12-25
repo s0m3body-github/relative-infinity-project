@@ -1,0 +1,150 @@
+{
+  "parent": "../reflector/inventory.json",
+  "baseline": "../reflector/mirror-counter.json",
+  "scope": "Two distinct classical apparatus constructions. Each comparison uses one law and a fixed preparation family within that construction. Neither has replaced the original counter in the returning clock.",
+  "dependencies": {
+    "mirror": [
+      "inherited",
+      "Proper time, relativistic dispersion, outgoing one-dimensional fields with two quadratures, local derivative coupling, recoil from momentum flux, oscillator inertia and prepared incident waves."
+    ],
+    "waveform": [
+      "initial",
+      "One pulse or two lobes in design proper time. M=1, K=0.01, width 48, sin^4 acceleration, carrier 1. Six separations and independent perturbations are archived. The emitter is outside the experiment."
+    ],
+    "smooth": [
+      "analysis",
+      "Fixed finite horizon, bounded input with positive bare mass, regular solutions, uniform Lipschitz bounds for the state and signal. Specify the norm, readout and resolution."
+    ],
+    "load": [
+      "law",
+      "One internal proof mass in relative rapidity, spring potential on the face, lumped stress and reciprocal force. The mass-zero probe cannot store a physical energy."
+    ],
+    "excitation": [
+      "law",
+      "Unit inertia coordinate with b=exp(-βz) modulates the wave oscillator. Reciprocal force βU. Reader β=0 or 1."
+    ],
+    "response": [
+      "calibration",
+      "Period 384. g in 16,64,256. m=0,0.001 or 0.01. Follow-up adds 0.005 and 0.02. Timing correction derived after inspecting the nominal cancellation residual."
+    ],
+    "oscillator_pair": [
+      "law",
+      "Two equal-frequency complex modes. Fixed norm when isolated. No thermal bath, dissipation, environmental decoherence or noise floor from first principles."
+    ],
+    "transport": [
+      "law",
+      "Nonrelativistic kinetic energies. Compact cos² contact within unit radius and reciprocal impulses. Fixed species-specific interaction graph with a different downstream lane for each reader. No ambient scattering."
+    ],
+    "write": [
+      "apparatus",
+      "One 10-unit body, two prepared trains with individual unit-mass writers. Polarization controls action. Speed 1. Coupling π/9. Eight slots in the normal train, ninth carrier for overrun. Input order and initial positions are resources."
+    ],
+    "read": [
+      "apparatus",
+      "Two mass-two readers, two population pairs per reader prepared at π/4. π/6 couplings to C and S. The first S coupling or both first couplings can be removed at initialization."
+    ],
+    "action": [
+      "apparatus",
+      "Two mass-one targets, one per reader, each 10 units downstream. Potential (2/3) times population and contact profile. A balanced reader places the barrier at threshold. No robust mechanical prediction at equality."
+    ],
+    "reset": [
+      "initial",
+      "One fresh unit-mass blank with unit action and matched opposite phase. A π/2 transfer exports the old state. Its regeneration is outside the model. The two-train prediction control omits the blank."
+    ],
+    "decoder": [
+      "measurement",
+      "External idealized mode sampling. Bounded component errors 0.01. Angular cells for action perturbations. Nominal inference enumerates counts 0–8. Additional writes alias. No on-board numerical inference."
+    ],
+    "future": [
+      "analysis",
+      "Condition on fixed future exposure k=0–8 and no reset. Use all nine old counts and closed error boxes. Absolute speed tolerance 0.01. No count or k fed into the dynamics."
+    ],
+    "ports": [
+      "law",
+      "Two independent write ports and one read port on the same face. Each uses a pair of quadratures. Coherent storage norm 0.01 included in unit rest mass. Interaction 40J(U+−U−)+50C Ur changes both the memory and the oscillators."
+    ],
+    "probe": [
+      "initial",
+      "Write energy 0.01 at frequency 1, duration 48. A separate probe brings 0.001 at 0.51 for 384 units. g=1 on both write lines, 0.15 on read. Storage and pulse tuning supplied. Controls vary gain, count, polarization, delay, strength and read coupling."
+    ],
+    "flux": [
+      "measurement",
+      "Compare total returned, transmitted and stored energy, momentum and proper clock from external diagnostics. Physical routing is present. A third instrument measuring that routing is absent."
+    ],
+    "jitter": [
+      "measurement",
+      "Retrospective Hoi estimate with common stationary normalized nonnegative filtered intensity, unbiased uncorrelated chains, correct off-levels and independent lag weights. No raw channels or measured jitter probabilities."
+    ],
+    "access": [
+      "architecture",
+      "All motion occurs before external decoding. Project immutable local modes, read population differences, infer compatible preparations. The simulator still supplies cut times and identities for verification."
+    ]
+  },
+  "uses": {
+    "passive": [
+      "mirror",
+      "waveform",
+      "smooth",
+      "response",
+      "jitter"
+    ],
+    "loaded": [
+      "mirror",
+      "waveform",
+      "load",
+      "excitation",
+      "response",
+      "flux"
+    ],
+    "shift": [
+      "mirror",
+      "waveform",
+      "load",
+      "response",
+      "flux"
+    ],
+    "decision": [
+      "oscillator_pair",
+      "transport",
+      "write",
+      "read",
+      "action",
+      "reset",
+      "decoder"
+    ],
+    "access": [
+      "oscillator_pair",
+      "transport",
+      "write",
+      "read",
+      "action",
+      "reset",
+      "decoder",
+      "access"
+    ],
+    "prediction": [
+      "oscillator_pair",
+      "transport",
+      "write",
+      "read",
+      "action",
+      "decoder",
+      "future",
+      "access"
+    ],
+    "wave": [
+      "mirror",
+      "oscillator_pair",
+      "ports",
+      "probe",
+      "flux"
+    ]
+  },
+  "removal": {
+    "target": "Prescribed event counters, ideal persistent storage and a software branch on the true event count.",
+    "demonstrated": "Local counting modulo nine and decision within the prepared particle assembly. Binary physical routing in a separate wave model.",
+    "unresolved": "Derive both from one interaction, reuse a radiating receiver, supply the clock, restore depleted resources and retain all calibrated comparisons.",
+    "level_5": false,
+    "external_validation": false
+  }
+}
