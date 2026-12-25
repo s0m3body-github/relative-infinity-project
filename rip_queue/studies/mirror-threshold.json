@@ -1,0 +1,29 @@
+{
+  "title": "Compare better reflection with loss of a fixed excitation signal",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "mirror-threshold-run",
+      "grid": {
+        "part": [
+          "counter-24-192",
+          "counter-24-384",
+          "counter-48-384",
+          "counter-48-768",
+          "flux-24-192",
+          "flux-24-384",
+          "flux-48-384",
+          "flux-48-768"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "mirror-threshold-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Compare better reflection with loss of a fixed excitation signal",
+  "description": "Compare better reflection with loss of a fixed excitation signal",
+  "memory_class": "medium",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "counter-24-192",
+        "counter-24-384",
+        "counter-48-384",
+        "counter-48-768",
+        "flux-24-192",
+        "flux-24-384",
+        "flux-48-384",
+        "flux-48-768"
+      ],
+      "default": "flux-48-768"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run the specified control",
+      "module": "synthesis.consolidation.world.relational.reflector.threshold",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

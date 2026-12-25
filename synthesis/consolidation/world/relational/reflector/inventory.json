@@ -1,0 +1,125 @@
+{
+  "parent": "../inventory.json",
+  "baseline": "../exchange-results.json",
+  "scope": "Successor to the flat two-body exchange. Historical empirical, orbit and regional comparisons retain their own inventories.",
+  "dependencies": {
+    "shared": [
+      "law",
+      "Flat relativistic dispersion, light propagation at c=1, proper time, energy and momentum conservation. Two calibrated local clocks."
+    ],
+    "packet": [
+      "control",
+      "Original elastic reversal, instantaneous rest-mass restoration and complete noiseless event record."
+    ],
+    "storage": [
+      "apparatus",
+      "One variable excitation mass fixed by absorption, retained incident sign, nonnegative prescribed proper wait, unchanged oscillator calibration, prescribed opposite emission without leakage."
+    ],
+    "continuous": [
+      "law",
+      "Two real massless fields, two real oscillator components per element, derivative point coupling and symmetric gradient. Outgoing boundary conditions, no returning radiation from the exterior."
+    ],
+    "recoil": [
+      "law",
+      "Bare inertia plus oscillator energy, with force from momentum flux. One mount impulse for the supported comparison only."
+    ],
+    "constants": [
+      "calibration",
+      "Unit frequency and bare mass, c=1. One common g per trajectory. Couplings explore specified models, with no fitting to clock contacts."
+    ],
+    "launches": [
+      "initial",
+      "Packet test uses the former eight launches and five boosts. Field starts with a prescribed sin-squared derivative envelope, carrier, two quadratures and energy. The two-sided test specifies amplitude ratio and phase."
+    ],
+    "circulation": [
+      "initial",
+      "Two quiet unit masses at rest, separation 128 or 512. The 16 pi pulse is already centred in the gap. Source and any energy used for its preparation are outside the model."
+    ],
+    "windows": [
+      "measurement",
+      "Compare with ideal packet contacts after evolution. Add half the separation for a virtual launch, use eight predefined windows per side, the 1e-8 k energy gate and a calibrated centroid. No detector load."
+    ],
+    "counter": [
+      "measurement",
+      "Ideal exposure to left oscillator energy and elapsed clock time, one threshold pair, ideal storage of count, no measurement reaction. Duration 38L. No access to arrival schedule. The high switch inspects the sampled peak only."
+    ],
+    "transmission": [
+      "apparatus",
+      "Fixed element, two line directions, one mode per direction and dephasing treated as linear coherent loss. No account of all incoherent power in this limit."
+    ],
+    "reference": [
+      "law",
+      "Saturable two-level Markov source with equal directional rates, coherent drive, pure dephasing. Not a new classical mechanism."
+    ],
+    "spectra": [
+      "calibration",
+      "Two separate Hoi devices. Three printed line parameters per device inferred from transmission. Five powers for the second. Optional three-parameter fit to one weak magnitude curve. No extra phase or per-power fit."
+    ],
+    "filter": [
+      "measurement",
+      "55 MHz single-pole filter, equal-weight jitter at three delays, two published powers and quoted errors. Thermal and drive-conversion alternatives are sensitivity checks. Temperature was inferred using correlation data."
+    ],
+    "graph": [
+      "correction",
+      "Printed axes and raw vector marker centres, no clipping. Descriptive RMS and separate plotting tolerance. No supplied point covariance."
+    ]
+  },
+  "uses": {
+    "stored": [
+      "shared",
+      "packet",
+      "storage",
+      "launches"
+    ],
+    "encounter": [
+      "shared",
+      "continuous",
+      "recoil",
+      "constants",
+      "launches"
+    ],
+    "circulating": [
+      "shared",
+      "continuous",
+      "recoil",
+      "constants",
+      "launches",
+      "circulation",
+      "windows"
+    ],
+    "local_ticks": [
+      "shared",
+      "continuous",
+      "recoil",
+      "constants",
+      "launches",
+      "circulation",
+      "counter"
+    ],
+    "microwave_linear": [
+      "continuous",
+      "transmission",
+      "spectra",
+      "graph",
+      "filter"
+    ],
+    "microwave_reference": [
+      "reference",
+      "spectra",
+      "graph",
+      "filter"
+    ]
+  },
+  "choices_after_inspection": [
+    "Three higher-resolution comparisons following numerical failures, including the two new couplings 32 and 64 after 16.",
+    "The 3e-5 switch and approximate 0.00104/g peak after viewing g=16 and 64. Tested separately at 24 and 48.",
+    "SI and noise variants after the transmitted correlation missed at the printed N."
+  ],
+  "changes": [
+    "Direction is assigned for stored packets. In the field model outgoing amplitudes follow from local radiation and interference.",
+    "The latter requires explicit extra material and field degrees of freedom. Neither the old exact histories nor all experiments have been recovered with fewer inputs."
+  ],
+  "retired_assumptions": [],
+  "level_5": false,
+  "external_replication": false
+}

@@ -1,5 +1,7 @@
 # Relative Infinity executable theory
 
+**[From an ideal mirror to two moving oscillators](../synthesis/consolidation/world/relational/reflector/README.md)** · [Microwave measurements](../synthesis/consolidation/world/relational/reflector/microwave.md) · [Code and replay](../synthesis/consolidation/world/relational/reflector/runs.md). Use `python3 -S -m simulator check --include-supplements --table` to include four Hoi cases. The default 261 cases and parity scores remain fixed. In the supplement the candidate column scores the linear oscillator.
+
 **[Universal simulator programme](programme.md)** · [Two clocks and a returning signal](../synthesis/consolidation/world/relational/README.md) · [Physical assumptions](../synthesis/consolidation/world/relational/inventory.json). Track experimental coverage and simplification together. Preserve the historical score below.
 
 Each test starts with events the instrument can distinguish. The code applies a local rule to a stated preparation, predicts the record, and compares it with a published measurement and a reference on identical inputs. The 261 cases include 132 joint passes and 83 joint gaps in each preparation. The reference alone passes 33 cases and Hajduch alone passes 13. [Measured records](measurement-results.md) · [Research handoff](../repo/continuity/README.md)
