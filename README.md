@@ -13,6 +13,8 @@ We develop mathematical models, publish predictions that can be proved wrong and
 | [Extended Clocks](cosmology/emergent/extended-clocks/README.md) · Physical timekeeping | If two clocks tick alike, must they move alike? |
 | [Active Observability](cosmology/emergent/observability/README.md) · Physical intervention | What can a probe reveal that a resting measurement misses, and what does the probe change in the process? |
 
+**Open calculation · [How does binding energy travel?](quantum/electron_current/radiation/moving/transport/README.md)** A simulated pair passed a charge test while hiding an unstable mode. A failed control then helped us predict how the charge calculation changes between two reference frames. [Reproduce the two-frame calculation](quantum/electron_current/radiation/moving/transport/README.md#try-the-test) and challenge the stability argument.
+
 [**Current research statement**](research.md) · [A test with a physical detector](cosmology/emergent/observability/local-forecast.md) · [Research contributions](repo/publication/evidence/contributions.md)
 
 Our first goal is to reproduce the measurements explained by general and special relativity using one consistent set of rules. **That goal remains open.** Our studies test competing versions. We have yet to demonstrate a robust advantage over the best applicable conventional calculation or obtain independent validation of a unified model.

@@ -1,0 +1,37 @@
+{
+  "title": "Can the charge correction survive a stability test?",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "emitter-stability-run",
+      "grid": {
+        "part": [
+          "tests",
+          "light",
+          "exchange",
+          "equal",
+          "charge",
+          "pitch-2",
+          "pitch-3",
+          "pitch-4",
+          "pitch-5",
+          "pitch-6",
+          "grid-0-0",
+          "grid-0-1",
+          "grid-1-0",
+          "grid-1-1",
+          "grid-2-0",
+          "grid-2-1"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "emitter-stability-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

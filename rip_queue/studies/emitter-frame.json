@@ -1,0 +1,28 @@
+{
+  "title": "Can the shifted pole predict the difference between two charge readings?",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "emitter-frame-run",
+      "grid": {
+        "part": [
+          "tests",
+          "original",
+          "higher",
+          "light-low",
+          "light-high",
+          "heavy-low",
+          "heavy-high"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "emitter-frame-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

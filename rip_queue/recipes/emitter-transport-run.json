@@ -1,0 +1,65 @@
+{
+  "title": "Does sixth-order particle motion leave a fourth-order bound-state error?",
+  "description": "Does sixth-order particle motion leave a fourth-order bound-state error?",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "replay",
+        "four-low",
+        "four-high",
+        "six-low",
+        "six-high",
+        "equal",
+        "charge",
+        "grid-0-0-2",
+        "grid-0-0-3",
+        "grid-0-0-4",
+        "grid-0-0-5",
+        "grid-0-0-6",
+        "grid-0-1-2",
+        "grid-0-1-3",
+        "grid-0-1-4",
+        "grid-0-1-5",
+        "grid-0-1-6",
+        "grid-1-0-2",
+        "grid-1-0-3",
+        "grid-1-0-4",
+        "grid-1-0-5",
+        "grid-1-0-6",
+        "grid-1-1-2",
+        "grid-1-1-3",
+        "grid-1-1-4",
+        "grid-1-1-5",
+        "grid-1-1-6",
+        "grid-2-0-2",
+        "grid-2-0-3",
+        "grid-2-0-4",
+        "grid-2-0-5",
+        "grid-2-0-6",
+        "grid-2-1-2",
+        "grid-2-1-3",
+        "grid-2-1-4",
+        "grid-2-1-5",
+        "grid-2-1-6",
+        "current-2",
+        "current-3",
+        "current-4",
+        "current-5",
+        "current-6"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Test one transport prediction",
+      "module": "quantum.electron_current.radiation.moving.transport.study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

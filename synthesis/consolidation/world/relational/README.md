@@ -2,7 +2,7 @@
 
 **Relative Infinity™ · 25 December 2026 · Mathematical study and retrospective comparisons**
 
-[Simulator programme](../../../../simulator/programme.md) · [Frozen control](protocol.md) · [Count calculation](count-protocol.md) · [Assumptions](inventory.json) · [Runs and reproduction](runs.md)
+[Simulator programme](../../../../simulator/programme.md) · [Frozen control](protocol.md) · [Count calculation](count-protocol.md) · [Assumptions](inventory.json) · [Binding transport assumptions](../../../../quantum/electron_current/radiation/moving/transport/derivation.md#dependency-inventory) · [Runs and reproduction](runs.md)
 
 **A returning light pulse can label a sequence of events even as its period changes.** In this model, given the launch and calibrations, counting the exchanges suffices to reconstruct what both bodies' oscillators read at the contacts. Removing the continuous time variable from that calculation leaves the physical assumptions in place.
 

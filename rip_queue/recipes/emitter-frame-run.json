@@ -1,0 +1,29 @@
+{
+  "title": "Can the shifted pole predict the difference between two charge readings?",
+  "description": "Can the shifted pole predict the difference between two charge readings?",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "original",
+        "higher",
+        "light-low",
+        "light-high",
+        "heavy-low",
+        "heavy-high"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare two frames and isolate the longitudinal current",
+      "module": "quantum.electron_current.radiation.moving.transport.transfer",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Can the charge correction survive a stability test?",
+  "description": "Can the charge correction survive a stability test?",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "light",
+        "exchange",
+        "equal",
+        "charge",
+        "pitch-2",
+        "pitch-3",
+        "pitch-4",
+        "pitch-5",
+        "pitch-6",
+        "grid-0-0",
+        "grid-0-1",
+        "grid-1-0",
+        "grid-1-1",
+        "grid-2-0",
+        "grid-2-1"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Challenge one stability or transport condition",
+      "module": "quantum.electron_current.radiation.moving.transport.stability",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
