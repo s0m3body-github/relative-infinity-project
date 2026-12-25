@@ -2,6 +2,8 @@
 
 **Relative Infinity™ · 25 December 2026 · Universal physics simulator**
 
+**[How long must an observer measure before it can predict?](cost.md)** With one calibration message and a constant unknown gain, predictive state grows cubically in the stopping horizon. A physical chain chooses its own comparisons. A parallel bank can distinguish 353 preparations while the closest contacts are still in progress. [State proof](cost-math.md) · [Time and information](cost-time.md) · [Evidence](cost-runs.md)
+
 **[What changes when prediction begins before writing?](writer.md)** One binary decision can require 18 states, arbitrarily many states or a calibration record missing from the input. The first ambiguity at ±1% occurs at 36 writes. For all stops through 108 we test physical acquisition, a [minimal table](../../../../../simulator/predictive-states.md) and [1,635 terminal replays](writer-runs.md).
 
 **[How long does a reader remain reliable?](lifetime.md)** A second read can give a false positive, and a fresh reader can give the same wrong answer if a disturbance moved the record. A relay reuses the initial excitation for twelve launches at nominal zero. [Three states predict arbitrary read and clear strings](finite-reader.md) under a specified supply and intervention model. [Evidence and limitations](lifetime-runs.md)

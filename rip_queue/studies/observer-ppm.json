@@ -1,0 +1,56 @@
+{
+  "title": "Decisions across the close cuts and fixed microwave calibration",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observer-ppm-run",
+      "grid": {
+        "part": [
+          "tests",
+          "control",
+          "jitter",
+          "ideal",
+          "stage-survival",
+          "flow-0-91",
+          "flow-0-108",
+          "flow-1-91",
+          "flow-1-108",
+          "flow-2-91",
+          "flow-2-108",
+          "flow-3-91",
+          "flow-3-108",
+          "flow-4-91",
+          "flow-4-108",
+          "ode-0-91",
+          "ode-0-108",
+          "ode-1-91",
+          "ode-1-108",
+          "ode-2-91",
+          "ode-2-108",
+          "ode-3-91",
+          "ode-3-108",
+          "ode-4-91",
+          "ode-4-108",
+          "contact-0-91",
+          "contact-0-108",
+          "contact-1-91",
+          "contact-1-108",
+          "contact-2-91",
+          "contact-2-108",
+          "contact-3-91",
+          "contact-3-108",
+          "contact-4-91",
+          "contact-4-108"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "observer-ppm-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

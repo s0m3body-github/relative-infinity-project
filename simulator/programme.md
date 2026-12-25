@@ -8,6 +8,8 @@ The central project is to build an executable physical theory. Martin Hajduch as
 
 ## Prediction is a central simulator test
 
+**Working hypothesis.** The physical cost of prediction depends jointly on the evolution of the world, the interventions available to the observer, how accurately it acquires its inputs and how far ahead it must predict. Charge for the time, physical channels and prepared supplies used to obtain each record. Report the moment a decision becomes reliable separately from the end of the interaction. The [calibrated observer](../synthesis/consolidation/world/relational/observer/cost.md) demonstrates why those two times can differ.
+
 For each candidate mechanism ask **what is the smallest description that predicts the permitted observations?** Begin before preparation or charge for the information used to initialize the predictor. Specify the dynamics, physical interventions, observer access, error and stopping horizon. Keep the physical distinctions, predictive states, retained bits, computational work and cost of obtaining inputs separate. Use the [prediction contract and compiler](predictive-states.md) alongside the measurement scores and assumption inventory.
 
 The [writer and reader](../synthesis/consolidation/world/relational/observer/writer.md) illustrate why. Starting after initialization costs three states for the registered reads and clears. Starting before writing can require arbitrarily many states for a single binary question. Unknown calibration can make even one answer inaccessible. Try to simplify a model by preserving its required records over the whole permitted class. Any proposed replacement must also retain the relevant measurements.

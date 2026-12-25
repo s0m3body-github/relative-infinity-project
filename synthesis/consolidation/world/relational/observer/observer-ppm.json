@@ -1,0 +1,3581 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "synthesis/consolidation/world/relational/observer/ppm.py": "6a9bbd273ef68985cfd4a9119571cd9b0754156320d792e39c8901e832d7fb4b",
+    "synthesis/consolidation/world/relational/observer/writer-protocol.md": "f527a5129d90782c92782ec1e85455afef41747e1bd6c3d99a23f651d16d249c",
+    "synthesis/consolidation/world/relational/observer/writer-push.json": "52295d80b04fd01932922f698e48756430f8d8ca6da73fd49382d897e7e3ee5e",
+    "synthesis/consolidation/world/relational/observer/test_writer.py": "8ccdac5b16f8d0c56999b99f824676f7921ec5ae8baca652348fbac4eabb6571",
+    "synthesis/consolidation/world/relational/observer/isolation_bounds.py": "8a4d10f603665dfe473eb1a7711586e22d01f850aaf6813796a4c461cf634701",
+    "synthesis/consolidation/world/relational/observer/alignment.py": "af226c0ce368672f3a82b898b016fd7e1a43c5fb1c9dbf80bf22922823001da9",
+    "simulator/observer_register.py": "cf68970ce198ed80812d9ec8998e402e1b5f3931f85f962f50bdf082e11dce4e",
+    "synthesis/consolidation/world/relational/observer/writer.py": "93f82314bdcf5af36e6a31e44e62c0447844be295e2fcd1020b6121ea9b903b2",
+    "synthesis/consolidation/world/relational/observer/test_catalogue.py": "19c11363da995e678d9dd10f9f99704f4501051dde1a1704d8e21996b49c54b0",
+    "synthesis/consolidation/world/relational/observer/cost-protocol.md": "41e752e99049bd8777852f6771dbf7e5638bf499ae9b809c7d03062f7c973dd9",
+    "synthesis/consolidation/world/relational/observer/cost-push.json": "3c9a23d0293ac7466719c5f9b91143081f86c2d3367c207932942c5d1feeb592",
+    "synthesis/consolidation/world/relational/observer/observer-writer-window.json": "b36d75f284dbf6d16302ebd6e7e36d322bdb7ee78b3a0b94c23775e29a79cf59",
+    "synthesis/consolidation/world/relational/observer/writer_bounds.py": "adb1ac1b22331a29cbf0f062bb536df7833c4bd15d1433669a6ffc11158cef1e",
+    "synthesis/consolidation/world/relational/observer/isolation_margin.py": "225ee59cb0ebea1794306dbd22b0b73e59b6da75f3125fa04fd15276949284b8",
+    "synthesis/consolidation/world/relational/observer/reliability.py": "685d456d2fbed206b2ec9bd1e3476c16e7d78111c92abeb8c71c79b5c268d37d",
+    "simulator/predictive_states.py": "ab54de2f228a41198dc324ff4d44e7bdf2884bf4c37d5d4acd19b633db57e238",
+    "simulator/test_predictive_states.py": "1f96cfdb7212ec0c12ffa877124077aa7cb3667c13fb70632350c50d96876c8a",
+    "synthesis/consolidation/world/relational/observer/tandem.py": "0ceeedeef79f1bbbc0a97bd2249821eb2d2397666a52cdd13e105eb754ad3f86",
+    "synthesis/consolidation/world/relational/observer/test_tandem.py": "e5f32708c70f41546093b650c697f1002d872f8fed434f423215f857edeacc01",
+    "synthesis/consolidation/world/relational/observer/isolated_world.py": "25f48921aaefcc1e1b6f19de373707d5061f87ef124cda81d19763036d96d609",
+    "synthesis/consolidation/world/relational/observer/isolation_ode.py": "c6d6635e24b5fe785bd60b2720f2c461fd8d803be4c4133d5c8c197000eaa789",
+    "synthesis/consolidation/world/relational/observer/writer-code-protocol.md": "0e023395dbd8b010c5f3c11e19bf15a63e249cb7b90d2d33b57f24691b16500f",
+    "synthesis/consolidation/world/relational/observer/writer-code-push.json": "8d3a3fd393f12ab30ade2beaa7671927f9d0dc14ee55fecc78bf9221aa480cbf",
+    "synthesis/consolidation/world/relational/observer/test_writer_code.py": "57b8549bb2ef55817ee26d1fef4fdf8da28843061618dbf8ad02aa5b012c4f8b",
+    "synthesis/consolidation/world/relational/observer/observer-writer.json": "7f6a99da4393c20d4da1433f5d92034e37bfe864a43bcc1c457e073ca85389c6",
+    "synthesis/consolidation/world/relational/observer/observer-writer-bounds.json": "859a319543f45cfa80920ec49b1a6dd8dbf0c509fc06c43bf884abe8ccdd49a1",
+    "synthesis/consolidation/world/relational/observer/observer-common-power.json": "a69139fbf2eb0f67f25a5d22c1abde8033114d5f382e07c7d328a3b7371cbe0f",
+    "synthesis/consolidation/world/relational/observer/observer-tandem.json": "876970306aa1d3ae0fb5b24e4d0e5ebf9039b138f2b372d44c80a9c037326307",
+    "synthesis/consolidation/world/relational/observer/writer-window-protocol.md": "aea571694440c2df421992c531347a0a8432e11fb879e11ed239a8bbddb85bb7",
+    "synthesis/consolidation/world/relational/observer/writer-window-push.json": "9c14f3544746cb24f613a8f4e98db69745a5bab4b73422b4afcec35a527db514",
+    "synthesis/consolidation/world/relational/observer/test_writer_window.py": "86544e9c0dcd2e77d430fd1dc3512a122221d4a1c311ded08a35e77e78dce111",
+    "synthesis/consolidation/world/relational/exchange-results.json": "9492cbc9919ca14d7bc3b5b347a2efbc7f450e4c6ae2ec25a0c07633fba38a06",
+    "synthesis/consolidation/world/relational/observer/writer_code.py": "24a172046ea3d36ac8a01ae1f13d2d94a8b1118b43c79c7227e5012e2925ee46",
+    "synthesis/consolidation/world/relational/observer/writer_window.py": "ae9425c7d2a6c7e017f7495d2cb6734d19b7727da74e50392807c9693872cc59",
+    "synthesis/consolidation/world/relational/observer/test_writer_check.py": "759d3a2ed89a6b83e4f5382f747ee1a1c72435af22521da3a66515c096413627",
+    "synthesis/consolidation/world/relational/observer/observer-writer-code.json": "b8649305e2d373926856f113796c0ed18eb83b300f0544592773515b92083d5c",
+    "synthesis/consolidation/world/relational/observer/writer-check-protocol.md": "b5a2e17585caad0f1308491ba434db195123f030a4a01bea3be00dc56e5920a4",
+    "synthesis/consolidation/world/relational/observer/writer-check-push.json": "fff3c251f8eaab26541f9c7bbab5deaa2a473fae4d0cb916c7ac96c43b1a8a74",
+    "synthesis/consolidation/world/relational/observer/test_common_power.py": "055142210a414c85c59198c7a591afad9b6d398bce12b60100aa8b8dc6267dd8",
+    "synthesis/consolidation/world/relational/reflector/noise.py": "0f54d6412025774bb244e5047db488ed60de06d671c971693e6462e5adf0e676",
+    "synthesis/consolidation/world/relational/reflector/mirror-noise.json": "f53d38175f3e76afb18b283dddf918f1d1e6307a3b7e90c1744a85c5e7fc1c2b",
+    "synthesis/consolidation/world/relational/reflector/mirror-hoi.json": "0cc4ee37a6684b7099bf0e5c208889ed8c6b04207aced9afcd8ce25180bed83e",
+    "synthesis/consolidation/world/relational/reflector/regression.json": "f18d8eef8c1c15667ff7dcbd7600048e52c1b37142c3043496e0b9a441a3794c",
+    "synthesis/consolidation/world/relational/reflector/hoi-fig1c.csv": "9401c95c8a271900d54063c2841a20a6e33f834338c9e1ee83e0c1e674c3577c",
+    "synthesis/consolidation/world/relational/reflector/hoi-fig2.csv": "fdd57af40d5fb0c23bbf4ac25452113ddb215affc2965bef4632319a05454f8c",
+    "synthesis/consolidation/world/relational/reflector/hoi-protocol.md": "cab0866b03ede868b3ad9b97a6a34745d9316d228f649355e197813567963d01",
+    "synthesis/consolidation/world/relational/reflector/test_noise.py": "9c586f22468937a56826fbc87092cb9eeb39c13db5e6a7ad732df72dbcc76b5f",
+    "simulator/hoi.py": "c14c396180adafd4f2361b8a3df9c9a275dce41670501c3718efb1eec1ba6d27",
+    "simulator/test_hoi.py": "e37968db5aa526aa7bfdf167b2dae934f76469770379bd9d221fc3b433150e2b",
+    "simulator/comparison.py": "7b98f1d337fb15a9ac66c461808db908133c2e5c24e1d735a7e637ae892f61aa",
+    "simulator/__main__.py": "68916d4c5bdce495f9475294712edcf9dc1951bdb7fdc7bfbc35a60c9dd90c47",
+    "simulator/evidence.py": "0d0fd3b8d6cbc8c284a4fd8dbf65e68553acacd71ff6708e62ec715605d14caa",
+    "synthesis/consolidation/world/relational/observer/catalogue.py": "12ed2510744e1be0b91a1052db16d907560c9a466e896a11de14e94a55954c29",
+    "synthesis/consolidation/world/relational/observer/writer_check.py": "e85622b0bab180635b3db28f749db75a14c87962a360e665345622e4a5d22ccf",
+    "synthesis/consolidation/world/relational/observer/common_power.py": "e8cdd9c3ad5838c5db4b1c981086c0a50a9080e3678396ff41a239f1510bad56",
+    "synthesis/consolidation/world/relational/observer/test_ppm.py": "2286acdbea2114dd029c002db547dddc2eb237318ccb8c7ee831a9102aa88be7",
+    "synthesis/consolidation/world/relational/observer/observer-catalogue.json": "508e6c100344712a3dae9069417caf497fd51a82328819caa0fd5be9a4552984"
+  },
+  "inputs": {
+    "06326770687d43b5abe81b2b1dbbfc58": "f612406e04a98de78526ca80083ab5795be948fa31bec979b7771e2fe0a7175f",
+    "0c3f3dcb1bea4417921ef901a11bea85": "ce093df59493a5407cae6a47dff0545d1fb7b5f58f8da23443dd0304527801e6",
+    "10c4e86933fd445fa2b33546db6a075c": "026c946c6962a2b18f2c758b99db01e176c131b869391d5680656fe78bd32ce7",
+    "126910029ec145d891c679687365def5": "dbe93f75e30a1d9d8826cc58d36002873b3b33e772cc266bc23a2c64df1ba2dd",
+    "1751bc28cacd44d096710d21c2bf3165": "20602c18ec5f1fee894a2d8adf4d469b2f148bcdec4fd489f60de380d7116321",
+    "2064ffa630b74e1e8fb806cc7635b204": "7b8c593928680c6f5d6b4723a068773b479e95ec1c1b5febe48153e7a1b15e44",
+    "244790761d8e4bb391f6d4466130111d": "20b311e7a69ed3fdedd20114ca46c98f4af06e0371f152b8cda53971610e018a",
+    "28d66625417e4d449a1de5ce32087e20": "b9bfca2df0c6111285b97757beae7d147181fca4b2b048c25211a3f425ae4530",
+    "2a4ef59b0b794d21ba71b7dfb8f79c11": "8c58646b78601ba7283260d4e8e9e4dd4c6d2196b7a851433486eac68427f988",
+    "2ef81e9bbfcb42e5a76a661b67620677": "eaba6c3c1c74f578c56067f2f8d6f11ac47869943323944fb6fe42cd7e79dc2c",
+    "5380dc5d02c1444f896131071639ae6e": "5e5b7c6a8521b6b7bd09698a889cc271fc823a5f08fc1496c3a7e80b52017985",
+    "68b0e6d944f4404fa95b82c1fc3f3736": "e9353bfa95169fd227eda7d72cb611d915c4611bb6c461c9358acb545fc86de6",
+    "6a5d74550ede4502a57351df2f86e19b": "49ce1beb6e7bc9ad7d8da9b5499b12640c3ce17a8c297c087b00fbcf9eddd74d",
+    "739f13429dc04ae990b2c7c2b563860c": "85aac56be5eb155bf983cfd356e696258e6ac9d0b64f23eac07db856f2c8070f",
+    "73fdef98461c431ebbb17c8bb3486c63": "5fa79cb7680d58ab5840e527ea96b759b9ac60cb46b5381c7082eb93612c2c47",
+    "80275a712ade4112b89b1ccf118744a5": "cc7502c80cae5b08cf28153544d2fb0a2280a9ae1b6d907da38a2272985b3719",
+    "866c03b9f41a418eb0cd24152b61ca28": "c757e87e1f1f9f323548ba310535eeae11f3f955b2529d03d706f9157ebf0460",
+    "8a0f1b488b0d4a019ede53711b573570": "5fc444f2964ec396bcf571bfdadbcc7691962016caa5823e95cf1f55791919d6",
+    "8c56ff894b4f452bb57131f6de494a21": "48998d5a6197d03e7edf138efeae121bfc0bfbf2223621d1f83e7d854e8093c6",
+    "8d0c3c3aeba24599ae352b31e565dfca": "028247277d090d9a2b78c92aba17644dd5494460f713d3ceee9c77fe02ed1372",
+    "8e3601812a1742918599e72307c75ecb": "9d59347ead5f7cfe8ff65bef44c9c141d32de2d60d1a4d2bf1e21480ab46f447",
+    "913ca041ef654c729dc04144e2ea126c": "0e69234fadc01e8e51bdbe18630bb9f90db72507d12765eee09ab4b9db04758a",
+    "92fe06d3981749889858fa71c6146f37": "b749f396a9ca15795f3f40e0048dc742f1a24ef4cb10bb824964b37e31d4eed7",
+    "a0941d2d55ec4f01aeb0b15a4ae98adf": "37c1af48fac255171bc1cf28a954a4e3b0c0fe965b7746e392f5f55347bff7f1",
+    "b0387723ac7047b492dd307c16d8c5cd": "fc2c1b25211f3b8f2e5018cf5e6bbd4e51bba3b1794010dc83e44c962ac8a912",
+    "b88d8ad440044220a58bb316bd09605a": "997049bff6f7b10e12a40a2eccf13946a29843764c6b4baaefdfe53bd9f681d4",
+    "bfb18d00e29f433786f8146734edb6c7": "cf88bb02bce959445dc2ad5e8af293879ecc273f48e326eba1be6de0e5f1b9ca",
+    "c3c7109d806f4ffdb67277b3cc81e5cf": "d0db1dfe0694fab6850ce15063a88e71fd5967c66b1dc639af5926c2d0499dee",
+    "d2be779377a04392bbcfac7c1b9b76c0": "227b3fecaf6ad640f32364022304204b31ab6075fc73f2b238388fac15b91aac",
+    "d3175ce202ed405c946b502e3f5c3de8": "e4926dfe63e3ca78cab01080a6283f52518e51bf784b0175b40b1e168ae86a14",
+    "d9e66a255ba54d0bba843f00b17093fb": "ca29d95a2198e07a18e44fc0833ec18bed9a7d8619160bc2e570c22a9813107b",
+    "df151682bc734100a4dcad8792f3e4b4": "41102d52ce29dfa561c61008a6981c65503c3f7c9789516e7be852973eeaa894",
+    "f01b650241e64dfb9fc5d29143f2e887": "f4d47a217e9b678a57a2033d3ead2d58e7c145f941f0edc1bd2b7159ba0ce744",
+    "f95eadfd745e4c5a94bc7809086e13bf": "493bbfe6b2f650a80b0d0c501d67493cf5d802920933791cd472d3c74c81ca3a",
+    "ffe4dd3dfe74405da2ad66902954bb50": "3a1fb1f363511252b7057dc3baee84888cb3c20994776870d4bee0b0de23413d"
+  },
+  "results": {
+    "flow-4-108": {
+      "gain": 0.99703252,
+      "times": [
+        12,
+        458,
+        468,
+        492,
+        528,
+        616,
+        658,
+        668,
+        692,
+        728,
+        816
+      ],
+      "bodies": 122,
+      "links": 228,
+      "levels": [
+        {
+          "resolution": 128,
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            0.0000069171009897672775,
+            1.4210854715202004E-14,
+            3.126388037344441E-13
+          ],
+          "endpoint": [
+            -0.0000068575275520288415,
+            1.4210854715202004E-14,
+            3.126388037344441E-13
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9937489228988432,
+                -0.11163815762342477
+              ],
+              "memory_error": 8.171241461241152E-14,
+              "position": 0.3998946906680416,
+              "position_error": 0.0012878789567883353,
+              "collector": 0.04185963896544846,
+              "target": 0.33333332916011293,
+              "decision": 1,
+              "time": 616
+            },
+            {
+              "written": [
+                0.9937489228988432,
+                -0.11163815762342477
+              ],
+              "memory_error": 8.171241461241152E-14,
+              "position": 0.3998946906801564,
+              "position_error": 0.00053658861859468,
+              "collector": 0.041859637308535355,
+              "target": 0.33333332947659844,
+              "decision": 1,
+              "time": 816
+            }
+          ],
+          "probe": 0.2486556059292723,
+          "probe_speed": 0.8130668442726285,
+          "flags": [
+            "position",
+            "collector",
+            "position",
+            "collector"
+          ]
+        },
+        {
+          "resolution": 512,
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            6.031026487107738E-7,
+            1.4210854715202004E-14,
+            1.1226575225009583E-12
+          ],
+          "endpoint": [
+            -5.993233003209752E-7,
+            1.4210854715202004E-14,
+            1.0942358130705543E-12
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.993748922899037,
+                -0.11163815762342487
+              ],
+              "memory_error": 2.7700064464397656E-13,
+              "position": 0.3998295633369917,
+              "position_error": 0.00010994170805261883,
+              "collector": 0.04168570483411408,
+              "target": 0.33333332431871177,
+              "decision": 1,
+              "time": 616
+            },
+            {
+              "written": [
+                0.993748922899037,
+                -0.11163815762342487
+              ],
+              "memory_error": 2.7700064464397656E-13,
+              "position": 0.39982956341467,
+              "position_error": 0.000045571701584423696,
+              "collector": 0.0416856983151738,
+              "target": 0.33333333331730036,
+              "decision": 1,
+              "time": 816
+            }
+          ],
+          "probe": 0.24865560592927474,
+          "probe_speed": 0.8130660932514449,
+          "flags": [
+            "position",
+            "collector",
+            "position",
+            "collector",
+            "refinement"
+          ],
+          "change": 0.00017393899336155816
+        },
+        {
+          "resolution": 1024,
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            6.652567208220717E-8,
+            1.4210854715202004E-14,
+            2.4300561562995426E-12
+          ],
+          "endpoint": [
+            -2.1510913938982412E-8,
+            0.0,
+            -2.3732127374387346E-12
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9937489228981556,
+                -0.11163815762332235
+              ],
+              "memory_error": 6.058487045379479E-13,
+              "position": 0.39982434031416325,
+              "position_error": 0.000004211087843375427,
+              "collector": 0.04167078243095837,
+              "target": 0.3333333331526933,
+              "decision": 1,
+              "time": 616
+            },
+            {
+              "written": [
+                0.9937489228981556,
+                -0.11163815762332235
+              ],
+              "memory_error": 6.058487045379479E-13,
+              "position": 0.3998243402648427,
+              "position_error": 0.0000018815533811555873,
+              "collector": 0.0416707957956488,
+              "target": 0.33333333198069764,
+              "decision": 1,
+              "time": 816
+            }
+          ],
+          "probe": 0.24865560592927308,
+          "probe_speed": 0.8130660377833717,
+          "flags": [
+            "refinement"
+          ],
+          "change": 0.00001492240315571075
+        },
+        {
+          "resolution": 2048,
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            2.9005661872361088E-8,
+            4.263256414560601E-14,
+            3.055333763768431E-12
+          ],
+          "endpoint": [
+            -2.6435571953697945E-8,
+            4.263256414560601E-14,
+            -3.0127011996228248E-12
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.993748922898015,
+                -0.11163815762329046
+              ],
+              "memory_error": 7.465139617579553E-13,
+              "position": 0.3998241366756705,
+              "position_error": 0.0000040274873379098075,
+              "collector": 0.041670552250330894,
+              "target": 0.33333333332858617,
+              "decision": 1,
+              "time": 616
+            },
+            {
+              "written": [
+                0.993748922898015,
+                -0.11163815762329046
+              ],
+              "memory_error": 7.465139617579553E-13,
+              "position": 0.39982413739781464,
+              "position_error": 0.0000016931218529969705,
+              "collector": 0.041670527491974585,
+              "target": 0.33333333333044446,
+              "decision": 1,
+              "time": 816
+            }
+          ],
+          "probe": 0.24865560592926755,
+          "probe_speed": 0.813066031251251,
+          "flags": [],
+          "change": 2.68303674215431E-7
+        }
+      ],
+      "flags": []
+    },
+    "stage-survival": {
+      "counts": {
+        "PASS/PASS": 134,
+        "GAP/GAP": 84,
+        "GAP/PASS": 34,
+        "PASS/GAP": 13
+      },
+      "cases": 265,
+      "flags": []
+    },
+    "flow-4-91": {
+      "gain": 0.99703252,
+      "times": [
+        12,
+        390,
+        400,
+        424,
+        460,
+        548,
+        590,
+        600,
+        624,
+        660,
+        748
+      ],
+      "bodies": 105,
+      "links": 194,
+      "levels": [
+        {
+          "resolution": 128,
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            0.00000423667728455257,
+            1.4210854715202004E-14,
+            2.4158453015843406E-13
+          ],
+          "endpoint": [
+            -0.000001825741776428913,
+            1.4210854715202004E-14,
+            2.1316282072803006E-13
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.967712749769053,
+                0.2520556167486631
+              ],
+              "memory_error": 6.23945339839338E-14,
+              "position": 0.39926254615629375,
+              "position_error": 0.0004373950154418771,
+              "collector": 0.04111233694740491,
+              "target": 1.3014009424201743E-10,
+              "decision": 0,
+              "time": 548
+            },
+            {
+              "written": [
+                0.967712749769053,
+                0.2520556167486631
+              ],
+              "memory_error": 6.23945339839338E-14,
+              "position": 0.3992625461582122,
+              "position_error": 0.00018902729381714556,
+              "collector": 0.041112335448158184,
+              "target": 1.482320904811747E-10,
+              "decision": 0,
+              "time": 748
+            }
+          ],
+          "probe": 0.2486556059292723,
+          "probe_speed": 0.8130668442726285,
+          "flags": [
+            "position",
+            "collector",
+            "position",
+            "collector"
+          ]
+        },
+        {
+          "resolution": 512,
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            2.4718389113331796E-7,
+            1.4210854715202004E-14,
+            9.663381206337363E-13
+          ],
+          "endpoint": [
+            -8.52646451221517E-8,
+            0.0,
+            9.237055564881302E-13
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9677127497692064,
+                0.25205561674872645
+              ],
+              "memory_error": 2.169375790117556E-13,
+              "position": 0.3992295255496714,
+              "position_error": 0.000023248354838967256,
+              "collector": 0.04104141339892012,
+              "target": 2.278674074355049E-9,
+              "decision": 0,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9677127497692064,
+                0.25205561674872645
+              ],
+              "memory_error": 2.169375790117556E-13,
+              "position": 0.3992295253950999,
+              "position_error": 0.000010142119680478512,
+              "collector": 0.04104140691749237,
+              "target": 2.5666233178918205E-9,
+              "decision": 0,
+              "time": 748
+            }
+          ],
+          "probe": 0.24865560592927474,
+          "probe_speed": 0.8130660932514449,
+          "flags": [
+            "position",
+            "position",
+            "refinement"
+          ],
+          "change": 0.00007092853066581473
+        },
+        {
+          "resolution": 1024,
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            1.3092991935081955E-7,
+            0.0,
+            2.1174173525650986E-12
+          ],
+          "endpoint": [
+            -1.3004063248445163E-7,
+            0.0,
+            -2.0463630789890885E-12
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9677127497684805,
+                0.2520556167485343
+              ],
+              "memory_error": 5.100364575127969E-13,
+              "position": 0.39922871763112866,
+              "position_error": 0.00002262785041245996,
+              "collector": 0.0410405104179521,
+              "target": 2.7961563827867926E-10,
+              "decision": 0,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9677127497684805,
+                0.2520556167485343
+              ],
+              "memory_error": 5.100364575127969E-13,
+              "position": 0.3992287179427194,
+              "position_error": 0.00000941045367447435,
+              "collector": 0.04104052338309663,
+              "target": 1.1834459707573005E-10,
+              "decision": 0,
+              "time": 748
+            }
+          ],
+          "probe": 0.24865560592927308,
+          "probe_speed": 0.8130660377833717,
+          "flags": [
+            "position"
+          ],
+          "change": 9.029809680191625E-7
+        },
+        {
+          "resolution": 2048,
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            2.3620714273420162E-8,
+            2.842170943040401E-14,
+            2.5437429940211587E-12
+          ],
+          "endpoint": [
+            -1.5708508271927712E-8,
+            1.4210854715202004E-14,
+            -2.4584778657299466E-12
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9677127497683506,
+                0.25205561674851884
+              ],
+              "memory_error": 6.399325513939402E-13,
+              "position": 0.3992276647511588,
+              "position_error": 0.000002208845099216372,
+              "collector": 0.04103762214894644,
+              "target": 8.846275284862471E-12,
+              "decision": 0,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9677127497683506,
+                0.25205561674851884
+              ],
+              "memory_error": 6.399325513939402E-13,
+              "position": 0.39922766412871624,
+              "position_error": 9.367927193415504E-7,
+              "collector": 0.04103759622093007,
+              "target": 7.510962252342253E-11,
+              "decision": 0,
+              "time": 748
+            }
+          ],
+          "probe": 0.24865560592926755,
+          "probe_speed": 0.813066031251251,
+          "flags": [],
+          "change": 0.0000029271621665646896
+        }
+      ],
+      "flags": []
+    },
+    "ode-0-91": {
+      "gain": 0.99692852,
+      "times": [
+        12,
+        390,
+        400,
+        424,
+        460,
+        548,
+        590,
+        600,
+        624,
+        660,
+        748
+      ],
+      "bodies": 105,
+      "links": 194,
+      "levels": [
+        {
+          "resolution": "DOP853",
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            4.405364961712621E-12,
+            0.0,
+            3.907985046680551E-12
+          ],
+          "endpoint": [
+            -4.405364961712621E-12,
+            0.0,
+            -3.907985046680551E-12
+          ],
+          "writer_error": 2.2737367544323206E-11,
+          "records": [
+            {
+              "written": [
+                0.9685401488725397,
+                0.24885734873954254
+              ],
+              "memory_error": 2.0550439128186326E-9,
+              "position": 0.3998234353331238,
+              "position_error": 5.974940542330387E-10,
+              "collector": 0.04166944601683652,
+              "target": 0.3333333333268508,
+              "decision": 1,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9685401488696049,
+                0.24885734875096974
+              ],
+              "memory_error": 2.0436168035598E-9,
+              "position": 0.39982343532838627,
+              "position_error": 4.280047427585032E-10,
+              "collector": 0.04166944614916874,
+              "target": 0.3333333333327802,
+              "decision": 1,
+              "time": 748
+            }
+          ],
+          "probe": 0.24860853347200762,
+          "probe_speed": 0.8130660349634584,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "flow-0-91": {
+      "gain": 0.99692852,
+      "times": [
+        12,
+        390,
+        400,
+        424,
+        460,
+        548,
+        590,
+        600,
+        624,
+        660,
+        748
+      ],
+      "bodies": 105,
+      "links": 194,
+      "levels": [
+        {
+          "resolution": 128,
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            0.000004711859901362914,
+            0.0,
+            6.394884621840902E-13
+          ],
+          "endpoint": [
+            -0.000004684812552113726,
+            0.0,
+            -6.394884621840902E-13
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9685401483445446,
+                0.2488573507944489
+              ],
+              "memory_error": 1.4377388168895777E-13,
+              "position": 0.39989418778266916,
+              "position_error": 0.0012870325867528898,
+              "collector": 0.04185902486791814,
+              "target": 0.3333332304469607,
+              "decision": 1,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9685401483445446,
+                0.2488573507944489
+              ],
+              "memory_error": 1.4377388168895777E-13,
+              "position": 0.39989418778841923,
+              "position_error": 0.000536242680740262,
+              "collector": 0.04185902336343886,
+              "target": 0.3333332319014946,
+              "decision": 1,
+              "time": 748
+            }
+          ],
+          "probe": 0.2486085334734241,
+          "probe_speed": 0.8130695908255843,
+          "flags": [
+            "position",
+            "collector",
+            "position",
+            "collector"
+          ]
+        },
+        {
+          "resolution": 512,
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            6.123969740201574E-7,
+            0.0,
+            1.3216094885137863E-12
+          ],
+          "endpoint": [
+            -6.10984329796338E-7,
+            0.0,
+            -1.3073986337985843E-12
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9685401483443743,
+                0.24885735079443166
+              ],
+              "memory_error": 3.1163960301228144E-13,
+              "position": 0.39982908563346164,
+              "position_error": 0.00010969440192143409,
+              "collector": 0.04168517275193153,
+              "target": 0.33333331834064717,
+              "decision": 1,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9685401483443743,
+                0.24885735079443166
+              ],
+              "memory_error": 3.1163960301228144E-13,
+              "position": 0.39982908576217824,
+              "position_error": 0.00004547114434894084,
+              "collector": 0.04168516708554747,
+              "target": 0.3333333262174172,
+              "decision": 1,
+              "time": 748
+            }
+          ],
+          "probe": 0.24860853347342501,
+          "probe_speed": 0.8130660824734793,
+          "flags": [
+            "position",
+            "collector",
+            "position",
+            "collector",
+            "refinement"
+          ],
+          "change": 0.00017385627789139046
+        },
+        {
+          "resolution": 1024,
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            7.810820079612313E-8,
+            1.4210854715202004E-14,
+            1.3926637620897964E-12
+          ],
+          "endpoint": [
+            -3.433052597756614E-8,
+            0.0,
+            -1.3784529073745944E-12
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9685401483443593,
+                0.24885735079441912
+              ],
+              "memory_error": 3.2662761384472105E-13,
+              "position": 0.3998238750113714,
+              "position_error": 0.000004259071682444215,
+              "collector": 0.04167028985340898,
+              "target": 0.3333333302119575,
+              "decision": 1,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9685401483443593,
+                0.24885735079441912
+              ],
+              "memory_error": 3.2662761384472105E-13,
+              "position": 0.39982387459775737,
+              "position_error": 0.0000018976389264402371,
+              "collector": 0.04167030068966382,
+              "target": 0.3333333286898824,
+              "decision": 1,
+              "time": 748
+            }
+          ],
+          "probe": 0.24860853347342138,
+          "probe_speed": 0.8130660249135889,
+          "flags": [
+            "refinement"
+          ],
+          "change": 0.000014882898522548815
+        },
+        {
+          "resolution": 2048,
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            2.7143471470481018E-8,
+            1.4210854715202004E-14,
+            1.9326762412674725E-12
+          ],
+          "endpoint": [
+            -2.4714353230592678E-8,
+            0.0,
+            -1.8758328224066645E-12
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.968540148344219,
+                0.24885735079434781
+              ],
+              "memory_error": 4.669598041573408E-13,
+              "position": 0.3998236713215775,
+              "position_error": 0.000004074241170659576,
+              "collector": 0.041670059511537176,
+              "target": 0.33333333225498774,
+              "decision": 1,
+              "time": 548
+            },
+            {
+              "written": [
+                0.968540148344219,
+                0.24885735079434781
+              ],
+              "memory_error": 4.669598041573408E-13,
+              "position": 0.39982367173666944,
+              "position_error": 0.0000017092133384188912,
+              "collector": 0.0416700365289412,
+              "target": 0.33333333332732895,
+              "decision": 1,
+              "time": 748
+            }
+          ],
+          "probe": 0.24860853347342,
+          "probe_speed": 0.8130660341523063,
+          "flags": [],
+          "change": 2.6416072262253065E-7
+        }
+      ],
+      "flags": []
+    },
+    "flow-0-108": {
+      "gain": 0.99692852,
+      "times": [
+        12,
+        458,
+        468,
+        492,
+        528,
+        616,
+        658,
+        668,
+        692,
+        728,
+        816
+      ],
+      "bodies": 122,
+      "links": 228,
+      "levels": [
+        {
+          "resolution": 128,
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            0.0000030337354246512405,
+            0.0,
+            6.821210263296962E-13
+          ],
+          "endpoint": [
+            8.367134114450892E-7,
+            0.0,
+            -6.679101716144942E-13
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9933035855246274,
+                -0.11553348858047525
+              ],
+              "memory_error": 1.7330581414398694E-13,
+              "position": 0.3991461080545289,
+              "position_error": 0.00032901613217745096,
+              "collector": 0.040980132182749984,
+              "target": 3.1783302858045824E-7,
+              "decision": 0,
+              "time": 616
+            },
+            {
+              "written": [
+                0.9933035855246274,
+                -0.11553348858047525
+              ],
+              "memory_error": 1.7330581414398694E-13,
+              "position": 0.39914610808645534,
+              "position_error": 0.00014473581191715157,
+              "collector": 0.04098013061638102,
+              "target": 3.17108657066943E-7,
+              "decision": 0,
+              "time": 816
+            }
+          ],
+          "probe": 0.2486085334734241,
+          "probe_speed": 0.8130695908255843,
+          "flags": [
+            "position",
+            "collector",
+            "position",
+            "collector"
+          ]
+        },
+        {
+          "resolution": 512,
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            3.602247886647092E-7,
+            1.4210854715202004E-14,
+            1.4637180356658064E-12
+          ],
+          "endpoint": [
+            -3.0268444106695824E-7,
+            0.0,
+            -1.4637180356658064E-12
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9933035855244371,
+                -0.11553348858042187
+              ],
+              "memory_error": 3.6270986214503864E-13,
+              "position": 0.39911910578453913,
+              "position_error": 0.000058040316821383886,
+              "collector": 0.04092819056037898,
+              "target": 6.562749750512719E-9,
+              "decision": 0,
+              "time": 616
+            },
+            {
+              "written": [
+                0.9933035855244371,
+                -0.11553348858042187
+              ],
+              "memory_error": 3.6270986214503864E-13,
+              "position": 0.39911910573329124,
+              "position_error": 0.00002436013426382333,
+              "collector": 0.0409281837384063,
+              "target": 6.990680696308738E-9,
+              "decision": 0,
+              "time": 816
+            }
+          ],
+          "probe": 0.24860853347342501,
+          "probe_speed": 0.8130660824734793,
+          "flags": [
+            "position",
+            "position",
+            "refinement"
+          ],
+          "change": 0.000051946877974717864
+        },
+        {
+          "resolution": 1024,
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            1.4815913118582102E-7,
+            1.4210854715202004E-14,
+            1.6342482922482304E-12
+          ],
+          "endpoint": [
+            -1.4815913118582102E-7,
+            1.4210854715202004E-14,
+            -1.6200374375330284E-12
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9933035855244018,
+                -0.11553348858043563
+              ],
+              "memory_error": 3.980149543281186E-13,
+              "position": 0.3991168760998054,
+              "position_error": 0.000023554187404351,
+              "collector": 0.040922846290835924,
+              "target": 3.773276648234077E-9,
+              "decision": 0,
+              "time": 616
+            },
+            {
+              "written": [
+                0.9933035855244018,
+                -0.11553348858043563
+              ],
+              "memory_error": 3.980149543281186E-13,
+              "position": 0.3991168763596704,
+              "position_error": 0.000009788408222910494,
+              "collector": 0.040922860420081385,
+              "target": 3.145623877030937E-9,
+              "decision": 0,
+              "time": 816
+            }
+          ],
+          "probe": 0.24860853347342138,
+          "probe_speed": 0.8130660249135889,
+          "flags": [
+            "position"
+          ],
+          "change": 0.000005344269543058888
+        },
+        {
+          "resolution": 2048,
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            2.096271600748878E-8,
+            1.4210854715202004E-14,
+            2.4016344468691386E-12
+          ],
+          "endpoint": [
+            -1.2534599136415636E-8,
+            1.4210854715202004E-14,
+            -2.3590018827235326E-12
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9933035855242106,
+                -0.1155334885804278
+              ],
+              "memory_error": 5.891953591685706E-13,
+              "position": 0.3991157740889406,
+              "position_error": 0.0000019627452039761017,
+              "collector": 0.04091981129486565,
+              "target": 1.3079292308956279E-9,
+              "decision": 0,
+              "time": 616
+            },
+            {
+              "written": [
+                0.9933035855242106,
+                -0.1155334885804278
+              ],
+              "memory_error": 5.891953591685706E-13,
+              "position": 0.3991157738790321,
+              "position_error": 8.402333853685384E-7,
+              "collector": 0.04091978400653245,
+              "target": 7.128629918051586E-10,
+              "decision": 0,
+              "time": 816
+            }
+          ],
+          "probe": 0.24860853347342,
+          "probe_speed": 0.8130660341523063,
+          "flags": [],
+          "change": 0.0000030764135489358413
+        }
+      ],
+      "flags": []
+    },
+    "ode-2-108": {
+      "gain": 0.99698052,
+      "times": [
+        12,
+        458,
+        468,
+        492,
+        528,
+        616,
+        658,
+        668,
+        692,
+        728,
+        816
+      ],
+      "bodies": 122,
+      "links": 228,
+      "levels": [
+        {
+          "resolution": "DOP853",
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            7.30437932361383E-10,
+            1.4210854715202004E-14,
+            3.936406756110955E-12
+          ],
+          "endpoint": [
+            7.30437932361383E-10,
+            0.0,
+            -3.936406756110955E-12
+          ],
+          "writer_error": 2.2282620193436742E-11,
+          "records": [
+            {
+              "written": [
+                0.9935281631226975,
+                -0.11358604263594319
+              ],
+              "memory_error": 1.2792096965030808E-9,
+              "position": 0.39947140044965046,
+              "position_error": 1.7627558857036263E-9,
+              "collector": 0.04129500594482847,
+              "target": -9.111822831225435E-13,
+              "decision": 0,
+              "time": 616
+            },
+            {
+              "written": [
+                0.993528163501432,
+                -0.11358603932353502
+              ],
+              "memory_error": 2.0332407840717437E-9,
+              "position": 0.39947140094619726,
+              "position_error": 3.527957370685897E-10,
+              "collector": 0.04129500613799873,
+              "target": -2.220172173716262E-9,
+              "decision": 0,
+              "time": 816
+            }
+          ],
+          "probe": 0.2486320693601486,
+          "probe_speed": 0.8130660349601626,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "ode-4-91": {
+      "gain": 0.99703252,
+      "times": [
+        12,
+        390,
+        400,
+        424,
+        460,
+        548,
+        590,
+        600,
+        624,
+        660,
+        748
+      ],
+      "bodies": 105,
+      "links": 194,
+      "levels": [
+        {
+          "resolution": "DOP853",
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            7.219114195322618E-12,
+            1.4210854715202004E-14,
+            3.666400516522117E-12
+          ],
+          "endpoint": [
+            -6.366462912410498E-12,
+            0.0,
+            -3.666400516522117E-12
+          ],
+          "writer_error": 2.2737367544323206E-11,
+          "records": [
+            {
+              "written": [
+                0.9677127497981631,
+                0.25205561663636955
+              ],
+              "memory_error": 1.1236644947842933E-10,
+              "position": 0.39922750690224795,
+              "position_error": 4.522013319352425E-10,
+              "collector": 0.04103726183096495,
+              "target": 5.630318603190553E-13,
+              "decision": 0,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9677127504431255,
+                0.25205561416002914
+              ],
+              "memory_error": 2.5887081922526534E-9,
+              "position": 0.3992275073138103,
+              "position_error": 4.608184389631731E-10,
+              "collector": 0.0410372621584588,
+              "target": -2.929437018490874E-13,
+              "decision": 0,
+              "time": 748
+            }
+          ],
+          "probe": 0.24865560592800254,
+          "probe_speed": 0.8130660349572805,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "flow-3-91": {
+      "gain": 0.99703052,
+      "times": [
+        12,
+        390,
+        400,
+        424,
+        460,
+        548,
+        590,
+        600,
+        624,
+        660,
+        748
+      ],
+      "bodies": 105,
+      "links": 194,
+      "levels": [
+        {
+          "resolution": 128,
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            0.000006005900274885789,
+            1.4210854715202004E-14,
+            4.263256414560601E-13
+          ],
+          "endpoint": [
+            -0.0000036324839243206952,
+            1.4210854715202004E-14,
+            -4.121147867408581E-13
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9677287609055107,
+                0.2519941374637511
+              ],
+              "memory_error": 9.170442183403793E-14,
+              "position": 0.39927460296389405,
+              "position_error": 0.00044950120759157386,
+              "collector": 0.041126124188455015,
+              "target": 5.594905967297482E-9,
+              "decision": 0,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9677287609055107,
+                0.2519941374637511
+              ],
+              "memory_error": 9.170442183403793E-14,
+              "position": 0.3992746029173304,
+              "position_error": 0.00019397431901690965,
+              "collector": 0.041126122543476584,
+              "target": 5.466744174201064E-9,
+              "decision": 0,
+              "time": 748
+            }
+          ],
+          "probe": 0.2486547006616216,
+          "probe_speed": 0.8130647146033576,
+          "flags": [
+            "position",
+            "collector",
+            "position",
+            "collector"
+          ]
+        },
+        {
+          "resolution": 512,
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            3.1424559665538254E-7,
+            1.4210854715202004E-14,
+            2.8421709430404007E-13
+          ],
+          "endpoint": [
+            -1.4486363397736568E-7,
+            0.0,
+            2.4158453015843406E-13
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9677287609056642,
+                0.2519941374638167
+              ],
+              "memory_error": 6.45039577307216E-14,
+              "position": 0.399240961075197,
+              "position_error": 0.000020574806188555783,
+              "collector": 0.04105323549870043,
+              "target": 4.2328136797596025E-9,
+              "decision": 0,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9677287609056642,
+                0.2519941374638167
+              ],
+              "memory_error": 6.45039577307216E-14,
+              "position": 0.3992409611785206,
+              "position_error": 0.000009052150061528152,
+              "collector": 0.04105322982459377,
+              "target": 3.899809093550498E-9,
+              "decision": 0,
+              "time": 748
+            }
+          ],
+          "probe": 0.24865470066162043,
+          "probe_speed": 0.8130660018550823,
+          "flags": [
+            "position",
+            "refinement"
+          ],
+          "change": 0.0000728927188828124
+        },
+        {
+          "resolution": 1024,
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            1.0988924259436317E-7,
+            1.4210854715202004E-14,
+            8.526512829121202E-14
+          ],
+          "endpoint": [
+            -1.0988924259436317E-7,
+            0.0,
+            7.105427357601002E-14
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9677287609055792,
+                0.25199413746380694
+              ],
+              "memory_error": 3.347322419244847E-14,
+              "position": 0.39924015260749535,
+              "position_error": 0.000019941965551772967,
+              "collector": 0.04105233064469626,
+              "target": 3.5115983914585806E-9,
+              "decision": 0,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9677287609055792,
+                0.25199413746380694
+              ],
+              "memory_error": 3.347322419244847E-14,
+              "position": 0.3992401524587592,
+              "position_error": 0.000008308390049727166,
+              "collector": 0.041052342161099584,
+              "target": 2.9124982119752594E-9,
+              "decision": 0,
+              "time": 748
+            }
+          ],
+          "probe": 0.24865470066162354,
+          "probe_speed": 0.8130660455035993,
+          "flags": [
+            "position"
+          ],
+          "change": 9.048540041689535E-7
+        },
+        {
+          "resolution": 2048,
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            2.865542114705022E-8,
+            0.0,
+            4.547473508864641E-13
+          ],
+          "endpoint": [
+            -2.3516122382716276E-8,
+            0.0,
+            -2.8421709430404007E-13
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9677287609054852,
+                0.25199413746378313
+              ],
+              "memory_error": 1.1446399383885364E-13,
+              "position": 0.3992392521812178,
+              "position_error": 0.000003153772779818098,
+              "collector": 0.04104991931101998,
+              "target": 4.7092606369175006E-11,
+              "decision": 0,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9677287609054852,
+                0.25199413746378313
+              ],
+              "memory_error": 1.1446399383885364E-13,
+              "position": 0.3992392515661436,
+              "position_error": 0.000001322934223502159,
+              "collector": 0.04104989338419803,
+              "target": 2.4846443308834362E-11,
+              "decision": 0,
+              "time": 748
+            }
+          ],
+          "probe": 0.24865470066162265,
+          "probe_speed": 0.8130660285050446,
+          "flags": [],
+          "change": 0.000002448776901552152
+        }
+      ],
+      "flags": []
+    },
+    "contact-1-91": {
+      "gain": 0.99693052,
+      "n": 91,
+      "decision": 0,
+      "velocity": -5.893359475869838E-14,
+      "collector": 0.04165730488076797,
+      "errors": {
+        "energy": 4.840572387365683E-13,
+        "momentum": 4.440892098500626E-16,
+        "action": 4.973799150320701E-13,
+        "memory": 1.1091128016005314E-13,
+        "displacement": 2.986499936241671E-12,
+        "collector": 3.4586430941452306E-12,
+        "speed": 5.893359475869838E-14
+      },
+      "flags": []
+    },
+    "contact-2-108": {
+      "gain": 0.99698052,
+      "n": 108,
+      "decision": 0,
+      "velocity": -1.342032528671282E-13,
+      "collector": 0.04129500593026997,
+      "errors": {
+        "energy": 6.110667527536862E-13,
+        "momentum": 6.661338147750939E-16,
+        "action": 5.924150059399835E-13,
+        "memory": 4.0953906932372774E-12,
+        "displacement": 7.091827125549344E-12,
+        "collector": 5.513541012636125E-12,
+        "speed": 1.342032528671282E-13
+      },
+      "flags": []
+    },
+    "contact-3-91": {
+      "gain": 0.99703052,
+      "n": 91,
+      "decision": 0,
+      "velocity": 7.484345330015836E-14,
+      "collector": 0.04104943451613359,
+      "errors": {
+        "energy": 8.36664071357518E-13,
+        "momentum": 0.0,
+        "action": 5.293543381412746E-13,
+        "memory": 2.0938806244430452E-13,
+        "displacement": 3.98914234978065E-11,
+        "collector": 1.3031034584720658E-11,
+        "speed": 7.484345330015836E-14
+      },
+      "flags": []
+    },
+    "ode-1-108": {
+      "gain": 0.99693052,
+      "times": [
+        12,
+        458,
+        468,
+        492,
+        528,
+        616,
+        658,
+        668,
+        692,
+        728,
+        816
+      ],
+      "bodies": 122,
+      "links": 228,
+      "levels": [
+        {
+          "resolution": "DOP853",
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            2.3874235921539366E-12,
+            1.4210854715202004E-14,
+            3.808509063674137E-12
+          ],
+          "endpoint": [
+            1.2505552149377763E-12,
+            1.4210854715202004E-14,
+            -3.808509063674137E-12
+          ],
+          "writer_error": 2.2851054382044822E-11,
+          "records": [
+            {
+              "written": [
+                0.9933122930280152,
+                -0.11545860088883869
+              ],
+              "memory_error": 5.9626110854305026E-9,
+              "position": 0.39912936938452503,
+              "position_error": 1.3415298871777281E-9,
+              "collector": 0.04093393589935628,
+              "target": 1.6928916719485984E-12,
+              "decision": 0,
+              "time": 616
+            },
+            {
+              "written": [
+                0.9933122935377635,
+                -0.11545859650337191
+              ],
+              "memory_error": 1.5771443040435429E-9,
+              "position": 0.39912937004251603,
+              "position_error": 8.937405260311948E-10,
+              "collector": 0.04093393647355357,
+              "target": -8.341154362560776E-13,
+              "decision": 0,
+              "time": 816
+            }
+          ],
+          "probe": 0.24860943875589506,
+          "probe_speed": 0.8130660349614777,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "jitter": {
+      "common": {
+        "radius": 38,
+        "limits": [
+          0.24753071930933251,
+          0.2517936931132534
+        ],
+        "centidB": [
+          38,
+          -38
+        ],
+        "range": [
+          0.24753071930933251,
+          0.2517936931132534
+        ]
+      },
+      "adverse": [
+        {
+          "radius": 39,
+          "limits": [
+            0.24987445140682163,
+            0.2493914433754746
+          ],
+          "centidB": [
+            39,
+            -39
+          ],
+          "range": null
+        }
+      ],
+      "equal": 5,
+      "order": "hundredths of a dB",
+      "flags": []
+    },
+    "ode-2-91": {
+      "gain": 0.99698052,
+      "times": [
+        12,
+        390,
+        400,
+        424,
+        460,
+        548,
+        590,
+        600,
+        624,
+        660,
+        748
+      ],
+      "bodies": 105,
+      "links": 194,
+      "levels": [
+        {
+          "resolution": "DOP853",
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            4.888534022029489E-12,
+            0.0,
+            3.879563337250147E-12
+          ],
+          "endpoint": [
+            -3.808509063674137E-12,
+            0.0,
+            -3.879563337250147E-12
+          ],
+          "writer_error": 2.2737367544323206E-11,
+          "records": [
+            {
+              "written": [
+                0.9681277708919716,
+                0.2504568210839063
+              ],
+              "memory_error": 4.357857907866247E-9,
+              "position": 0.3995266341756665,
+              "position_error": 8.682565777462514E-10,
+              "collector": 0.04135356591426872,
+              "target": 3.4894376583599356E-12,
+              "decision": 0,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9681277699796372,
+                0.25045682461055324
+              ],
+              "memory_error": 8.312110444386178E-10,
+              "position": 0.3995266334944745,
+              "position_error": 1.3670486964656448E-10,
+              "collector": 0.04135356518300429,
+              "target": -6.690231791567103E-13,
+              "decision": 0,
+              "time": 748
+            }
+          ],
+          "probe": 0.24863206932731854,
+          "probe_speed": 0.8130660349602791,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "contact-0-91": {
+      "gain": 0.99692852,
+      "n": 91,
+      "decision": 1,
+      "velocity": 0.3333333333333183,
+      "collector": 0.041669445758080785,
+      "errors": {
+        "energy": 6.17284001691587E-13,
+        "momentum": 2.220446049250313E-16,
+        "action": 5.195843755245733E-13,
+        "memory": 6.861178292183467E-14,
+        "displacement": 1.2291057061020183E-11,
+        "collector": 2.657256359395177E-12,
+        "speed": 1.4988010832439613E-14
+      },
+      "flags": []
+    },
+    "contact-1-108": {
+      "gain": 0.99693052,
+      "n": 108,
+      "decision": 0,
+      "velocity": -2.344253650602892E-13,
+      "collector": 0.04093393705511221,
+      "errors": {
+        "energy": 5.924150059399835E-13,
+        "momentum": 2.220446049250313E-16,
+        "action": 5.924150059399835E-13,
+        "memory": 2.1932455851469967E-12,
+        "displacement": 1.9501067427540875E-12,
+        "collector": 2.140038146691836E-12,
+        "speed": 2.344253650602892E-13
+      },
+      "flags": []
+    },
+    "flow-3-108": {
+      "gain": 0.99703052,
+      "times": [
+        12,
+        458,
+        468,
+        492,
+        528,
+        616,
+        658,
+        668,
+        692,
+        728,
+        816
+      ],
+      "bodies": 122,
+      "links": 228,
+      "levels": [
+        {
+          "resolution": 128,
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            0.000008579252693152739,
+            1.4210854715202004E-14,
+            4.263256414560601E-13
+          ],
+          "endpoint": [
+            -0.000008579252693152739,
+            0.0,
+            -4.121147867408581E-13
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9937405027552074,
+                -0.11171308420959097
+              ],
+              "memory_error": 1.0724754417879012E-13,
+              "position": 0.39988017110539964,
+              "position_error": 0.0012635480084913775,
+              "collector": 0.04184192088855575,
+              "target": 0.3333331270885773,
+              "decision": 1,
+              "time": 616
+            },
+            {
+              "written": [
+                0.9937405027552074,
+                -0.11171308420959097
+              ],
+              "memory_error": 1.0724754417879012E-13,
+              "position": 0.3998801711500164,
+              "position_error": 0.000526645918076718,
+              "collector": 0.04184191933527156,
+              "target": 0.33333312942232485,
+              "decision": 1,
+              "time": 816
+            }
+          ],
+          "probe": 0.2486547006616216,
+          "probe_speed": 0.8130647146033576,
+          "flags": [
+            "position",
+            "collector",
+            "speed",
+            "position",
+            "collector",
+            "speed"
+          ]
+        },
+        {
+          "resolution": 512,
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            6.339473088701197E-7,
+            1.4210854715202004E-14,
+            3.836930773104541E-13
+          ],
+          "endpoint": [
+            -6.334917088679504E-7,
+            0.0,
+            3.552713678800501E-13
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9937405027554168,
+                -0.11171308420957606
+              ],
+              "memory_error": 1.0935696792557792E-13,
+              "position": 0.39981577086655484,
+              "position_error": 0.00010290764671305741,
+              "collector": 0.041670354022119306,
+              "target": 0.3333333299154637,
+              "decision": 1,
+              "time": 616
+            },
+            {
+              "written": [
+                0.9937405027554168,
+                -0.11171308420957606
+              ],
+              "memory_error": 1.0935696792557792E-13,
+              "position": 0.39981577078691544,
+              "position_error": 0.0000426957945670603,
+              "collector": 0.04167034701094874,
+              "target": 0.3333333233510643,
+              "decision": 1,
+              "time": 816
+            }
+          ],
+          "probe": 0.24865470066162043,
+          "probe_speed": 0.8130660018550823,
+          "flags": [
+            "position",
+            "collector",
+            "speed",
+            "position",
+            "collector",
+            "speed",
+            "refinement"
+          ],
+          "change": 0.00017157232432282038
+        },
+        {
+          "resolution": 1024,
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            6.502514793282899E-8,
+            1.4210854715202004E-14,
+            2.5579538487363607E-13
+          ],
+          "endpoint": [
+            -2.4187215785786975E-8,
+            0.0,
+            -2.2737367544323206E-13
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9937405027552803,
+                -0.11171308420956316
+              ],
+              "memory_error": 3.597122599785507E-14,
+              "position": 0.3998109052793879,
+              "position_error": 0.000005688744278864455,
+              "collector": 0.04165656999933596,
+              "target": 1.4144878961605753E-9,
+              "decision": 0,
+              "time": 616
+            },
+            {
+              "written": [
+                0.9937405027552803,
+                -0.11171308420956316
+              ],
+              "memory_error": 3.597122599785507E-14,
+              "position": 0.39981090517747475,
+              "position_error": 0.000002484863605212162,
+              "collector": 0.041656583195302535,
+              "target": 7.740854075107577E-10,
+              "decision": 0,
+              "time": 816
+            }
+          ],
+          "probe": 0.24865470066162354,
+          "probe_speed": 0.8130660455035993,
+          "flags": [
+            "refinement"
+          ],
+          "change": 0.3333333285009758
+        },
+        {
+          "resolution": 2048,
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            3.786050228882232E-8,
+            0.0,
+            4.831690603168681E-13
+          ],
+          "endpoint": [
+            -3.775218715418305E-8,
+            0.0,
+            -4.263256414560601E-13
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9937405027552164,
+                -0.11171308420956277
+              ],
+              "memory_error": 9.581224702515101E-14,
+              "position": 0.39981070180567535,
+              "position_error": 0.0000055088446689888215,
+              "collector": 0.041656340387161976,
+              "target": 6.04024758315212E-10,
+              "decision": 0,
+              "time": 616
+            },
+            {
+              "written": [
+                0.9937405027552164,
+                -0.11171308420956277
+              ],
+              "memory_error": 9.581224702515101E-14,
+              "position": 0.399810701491333,
+              "position_error": 0.000002288395213434491,
+              "collector": 0.04165631235494461,
+              "target": 3.841989052766989E-10,
+              "decision": 0,
+              "time": 816
+            }
+          ],
+          "probe": 0.24865470066162265,
+          "probe_speed": 0.8130660285050446,
+          "flags": [],
+          "change": 2.70840357925739E-7
+        }
+      ],
+      "flags": []
+    },
+    "contact-4-108": {
+      "gain": 0.99703252,
+      "n": 108,
+      "decision": 1,
+      "velocity": 0.3333333333332982,
+      "collector": 0.0416699447261379,
+      "errors": {
+        "energy": 6.785683126508957E-13,
+        "momentum": 4.440892098500626E-16,
+        "action": 5.755396159656812E-13,
+        "memory": 4.683142762473835E-12,
+        "displacement": 1.6765422383713258E-11,
+        "collector": 9.10289899014316E-12,
+        "speed": 3.5138558729386205E-14
+      },
+      "flags": []
+    },
+    "ideal": {
+      "counts": {
+        "PASS/PASS": 134,
+        "GAP/GAP": 84,
+        "GAP/PASS": 34,
+        "PASS/GAP": 13
+      },
+      "cases": 265,
+      "flags": []
+    },
+    "ode-1-91": {
+      "gain": 0.99693052,
+      "times": [
+        12,
+        390,
+        400,
+        424,
+        460,
+        548,
+        590,
+        600,
+        624,
+        660,
+        748
+      ],
+      "bodies": 105,
+      "links": 194,
+      "levels": [
+        {
+          "resolution": "DOP853",
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            3.865352482534945E-12,
+            1.4210854715202004E-14,
+            3.907985046680551E-12
+          ],
+          "endpoint": [
+            -3.865352482534945E-12,
+            0.0,
+            -3.907985046680551E-12
+          ],
+          "writer_error": 2.2851054382044822E-11,
+          "records": [
+            {
+              "written": [
+                0.9685243373739527,
+                0.2489188781793455
+              ],
+              "memory_error": 3.453875296877129E-9,
+              "position": 0.39981206330401164,
+              "position_error": 7.072507024474817E-10,
+              "collector": 0.04165730555933839,
+              "target": 5.033353872766095E-13,
+              "decision": 0,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9685243367855768,
+                0.24891888046866528
+              ],
+              "memory_error": 1.1645560349382578E-9,
+              "position": 0.3998120628224626,
+              "position_error": 3.13666870255247E-10,
+              "collector": 0.0416573050978881,
+              "target": 2.408505095051716E-13,
+              "decision": 0,
+              "time": 748
+            }
+          ],
+          "probe": 0.24860943868342836,
+          "probe_speed": 0.8130660349609975,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "flow-1-108": {
+      "gain": 0.99693052,
+      "times": [
+        12,
+        458,
+        468,
+        492,
+        528,
+        616,
+        658,
+        668,
+        692,
+        728,
+        816
+      ],
+      "bodies": 122,
+      "links": 228,
+      "levels": [
+        {
+          "resolution": 128,
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            0.0000030337465091179183,
+            1.4210854715202004E-14,
+            7.673861546209082E-13
+          ],
+          "endpoint": [
+            2.663811926595372E-7,
+            1.4210854715202004E-14,
+            -7.531752999057062E-13
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9933122937210209,
+                -0.11545859492619533
+              ],
+              "memory_error": 1.773026170326375E-13,
+              "position": 0.3991603753622375,
+              "position_error": 0.0003414597386811602,
+              "collector": 0.040996239148440375,
+              "target": 5.0551103031879213E-8,
+              "decision": 0,
+              "time": 616
+            },
+            {
+              "written": [
+                0.9933122937210209,
+                -0.11545859492619533
+              ],
+              "memory_error": 1.773026170326375E-13,
+              "position": 0.3991603753430297,
+              "position_error": 0.00014982074024205705,
+              "collector": 0.04099623742043002,
+              "target": 5.0225054323165515E-8,
+              "decision": 0,
+              "time": 816
+            }
+          ],
+          "probe": 0.24860943868484373,
+          "probe_speed": 0.8130687608792194,
+          "flags": [
+            "position",
+            "collector",
+            "position",
+            "collector"
+          ]
+        },
+        {
+          "resolution": 512,
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            3.9617057723262405E-7,
+            1.4210854715202004E-14,
+            1.4352963262354024E-12
+          ],
+          "endpoint": [
+            -3.220165467610059E-7,
+            0.0,
+            -1.4068746168049984E-12
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.993312293720855,
+                -0.11545859492618234
+              ],
+              "memory_error": 3.4283687000424834E-13,
+              "position": 0.3991326338510941,
+              "position_error": 0.00005289803905095258,
+              "collector": 0.040941971206976485,
+              "target": 2.5260751993090095E-9,
+              "decision": 0,
+              "time": 616
+            },
+            {
+              "written": [
+                0.993312293720855,
+                -0.11545859492618234
+              ],
+              "memory_error": 3.4283687000424834E-13,
+              "position": 0.3991326339768193,
+              "position_error": 0.000022260598834145107,
+              "collector": 0.040941964944254186,
+              "target": 2.7763102763605504E-9,
+              "decision": 0,
+              "time": 816
+            }
+          ],
+          "probe": 0.24860943868484311,
+          "probe_speed": 0.8130660179108998,
+          "flags": [
+            "position",
+            "position",
+            "refinement"
+          ],
+          "change": 0.000054272476175835915
+        },
+        {
+          "resolution": 1024,
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            1.620566081328434E-7,
+            0.0,
+            1.5631940186722204E-13
+          ],
+          "endpoint": [
+            -1.620566081328434E-7,
+            0.0,
+            9.947598300641403E-14
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9933122937212031,
+                -0.11545859492621319
+              ],
+              "memory_error": 1.441902153231922E-14,
+              "position": 0.3991307665340962,
+              "position_error": 0.00002704230452865719,
+              "collector": 0.040937758104241447,
+              "target": 5.244909506792899E-9,
+              "decision": 0,
+              "time": 616
+            },
+            {
+              "written": [
+                0.9933122937212031,
+                -0.11545859492621319
+              ],
+              "memory_error": 1.441902153231922E-14,
+              "position": 0.39913076664106484,
+              "position_error": 0.000011212285139117206,
+              "collector": 0.04093777175559364,
+              "target": 4.509628339537974E-9,
+              "decision": 0,
+              "time": 816
+            }
+          ],
+          "probe": 0.2486094386848346,
+          "probe_speed": 0.8130660343518213,
+          "flags": [
+            "position",
+            "position"
+          ],
+          "change": 0.000004213102735038665
+        },
+        {
+          "resolution": 2048,
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            1.9804588191618677E-8,
+            1.4210854715202004E-14,
+            5.8122395785176195E-12
+          ],
+          "endpoint": [
+            -8.673566753714113E-9,
+            0.0,
+            -5.7980287238024175E-12
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9933122937197639,
+                -0.11545859492607738
+              ],
+              "memory_error": 1.4315215679516768E-12,
+              "position": 0.39912948280163896,
+              "position_error": 0.0000011236347813303738,
+              "collector": 0.04093415424988892,
+              "target": 1.069672928337506E-11,
+              "decision": 0,
+              "time": 616
+            },
+            {
+              "written": [
+                0.9933122937197639,
+                -0.11545859492607738
+              ],
+              "memory_error": 1.4315215679516768E-12,
+              "position": 0.3991294831123753,
+              "position_error": 5.023750105914715E-7,
+              "collector": 0.04093412857239899,
+              "target": 4.362156644647269E-11,
+              "decision": 0,
+              "time": 816
+            }
+          ],
+          "probe": 0.24860943868483873,
+          "probe_speed": 0.8130660320003872,
+          "flags": [],
+          "change": 0.0000036431831946515114
+        }
+      ],
+      "flags": []
+    },
+    "contact-3-108": {
+      "gain": 0.99703052,
+      "n": 108,
+      "decision": 0,
+      "velocity": 1.490406863963439E-14,
+      "collector": 0.04165553575091467,
+      "errors": {
+        "energy": 9.769962616701378E-13,
+        "momentum": 2.220446049250313E-16,
+        "action": 5.808686864838819E-13,
+        "memory": 4.398370556657483E-12,
+        "displacement": 5.960532067916802E-11,
+        "collector": 2.29200963763887E-11,
+        "speed": 1.490406863963439E-14
+      },
+      "flags": []
+    },
+    "flow-2-91": {
+      "gain": 0.99698052,
+      "times": [
+        12,
+        390,
+        400,
+        424,
+        460,
+        548,
+        590,
+        600,
+        624,
+        660,
+        748
+      ],
+      "bodies": 105,
+      "links": 194,
+      "levels": [
+        {
+          "resolution": 128,
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            0.000005737315035503343,
+            1.4210854715202004E-14,
+            1.7053025658242404E-13
+          ],
+          "endpoint": [
+            -0.000004433597581510185,
+            0.0,
+            1.7053025658242404E-13
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9681277697647979,
+                0.25045682544169023
+              ],
+              "memory_error": 4.18554080283684E-14,
+              "position": 0.3995771909784622,
+              "position_error": 0.0008065210420902247,
+              "collector": 0.041478105894222614,
+              "target": 5.244686109001585E-8,
+              "decision": 0,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9681277697647979,
+                0.25045682544169023
+              ],
+              "memory_error": 4.18554080283684E-14,
+              "position": 0.3995771909411303,
+              "position_error": 0.0003398765791438052,
+              "collector": 0.041478104260718976,
+              "target": 5.1316321052252676E-8,
+              "decision": 0,
+              "time": 748
+            }
+          ],
+          "probe": 0.24863206932866266,
+          "probe_speed": 0.8130663638633202,
+          "flags": [
+            "position",
+            "collector",
+            "position",
+            "collector"
+          ]
+        },
+        {
+          "resolution": 512,
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            1.76396270035184E-7,
+            0.0,
+            1.8474111129762605E-13
+          ],
+          "endpoint": [
+            2.042094138232642E-8,
+            0.0,
+            1.8474111129762605E-13
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9681277697647757,
+                0.2504568254417246
+              ],
+              "memory_error": 5.362377208939506E-14,
+              "position": 0.39952807223362896,
+              "position_error": 0.000009413994792595304,
+              "collector": 0.041355913146002364,
+              "target": 2.0905548268431666E-8,
+              "decision": 0,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9681277697647757,
+                0.2504568254417246
+              ],
+              "memory_error": 5.362377208939506E-14,
+              "position": 0.3995280723383985,
+              "position_error": 0.000004492088859109344,
+              "collector": 0.04135590743805717,
+              "target": 2.081884639546549E-8,
+              "decision": 0,
+              "time": 748
+            }
+          ],
+          "probe": 0.24863206932866144,
+          "probe_speed": 0.8130661377320245,
+          "flags": [
+            "refinement"
+          ],
+          "change": 0.00012219682266180476
+        },
+        {
+          "resolution": 1024,
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            4.774184958478145E-8,
+            0.0,
+            1.1368683772161603E-13
+          ],
+          "endpoint": [
+            -1.1410463685024297E-9,
+            0.0,
+            -8.526512829121202E-14
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9681277697647265,
+                0.2504568254416808
+              ],
+              "memory_error": 3.4638958368304884E-14,
+              "position": 0.399527250230312,
+              "position_error": 0.000008477657077676781,
+              "collector": 0.04135496192186659,
+              "target": 1.2031304489153614E-10,
+              "decision": 0,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9681277697647265,
+                0.2504568254416808
+              ],
+              "memory_error": 3.4638958368304884E-14,
+              "position": 0.3995272503856597,
+              "position_error": 0.0000036268296206287687,
+              "collector": 0.04135497448105355,
+              "target": 5.044504700568034E-10,
+              "decision": 0,
+              "time": 748
+            }
+          ],
+          "probe": 0.24863206932865942,
+          "probe_speed": 0.8130660934949416,
+          "flags": [],
+          "change": 9.512241357714779E-7
+        }
+      ],
+      "flags": []
+    },
+    "ode-3-108": {
+      "gain": 0.99703052,
+      "times": [
+        12,
+        458,
+        468,
+        492,
+        528,
+        616,
+        658,
+        668,
+        692,
+        728,
+        816
+      ],
+      "bodies": 122,
+      "links": 228,
+      "levels": [
+        {
+          "resolution": "DOP853",
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            4.263256414560601E-12,
+            1.4210854715202004E-14,
+            4.050093593832571E-12
+          ],
+          "endpoint": [
+            -4.121147867408581E-12,
+            0.0,
+            -4.050093593832571E-12
+          ],
+          "writer_error": 2.2964741219766438E-11,
+          "records": [
+            {
+              "written": [
+                0.9937405028326415,
+                -0.11171308352016156
+              ],
+              "memory_error": 6.894716741978613E-10,
+              "position": 0.39981040530325274,
+              "position_error": 3.163979078735224E-10,
+              "collector": 0.04165553575831248,
+              "target": -9.437012101820068E-12,
+              "decision": 0,
+              "time": 616
+            },
+            {
+              "written": [
+                0.9937405035603631,
+                -0.11171307704675383
+              ],
+              "memory_error": 7.162879719913029E-9,
+              "position": 0.3998104065506425,
+              "position_error": 1.8400690970921119E-9,
+              "collector": 0.04165553726465461,
+              "target": -3.909970408069394E-13,
+              "decision": 0,
+              "time": 816
+            }
+          ],
+          "probe": 0.24865470065658446,
+          "probe_speed": 0.8130660349590942,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "ode-3-91": {
+      "gain": 0.99703052,
+      "times": [
+        12,
+        390,
+        400,
+        424,
+        460,
+        548,
+        590,
+        600,
+        624,
+        660,
+        748
+      ],
+      "bodies": 105,
+      "links": 194,
+      "levels": [
+        {
+          "resolution": "DOP853",
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            9.873701856122352E-11,
+            1.4210854715202004E-14,
+            9.990230864787009E-11
+          ],
+          "endpoint": [
+            -9.282530299969949E-11,
+            0.0,
+            -9.990230864787009E-11
+          ],
+          "writer_error": 2.2737367544323206E-11,
+          "records": [
+            {
+              "written": [
+                0.9677287602205195,
+                0.25199413990365005
+              ],
+              "memory_error": 2.439873636461698E-9,
+              "position": 0.39923905409416527,
+              "position_error": 5.353824050757794E-10,
+              "collector": 0.041049433826662464,
+              "target": 2.3806072059514965E-13,
+              "decision": 0,
+              "time": 548
+            },
+            {
+              "written": [
+                0.967728760016077,
+                0.2519941408792363
+              ],
+              "memory_error": 3.4154598593794105E-9,
+              "position": 0.3992390538670634,
+              "position_error": 1.5267582753608622E-9,
+              "collector": 0.04104943335595584,
+              "target": 5.23656416535385E-13,
+              "decision": 0,
+              "time": 748
+            }
+          ],
+          "probe": 0.24865470066034795,
+          "probe_speed": 0.81306603496133,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "contact-2-91": {
+      "gain": 0.99698052,
+      "n": 91,
+      "decision": 0,
+      "velocity": 8.268692532360429E-15,
+      "collector": 0.04135356507918714,
+      "errors": {
+        "energy": 5.373479439185758E-13,
+        "momentum": 2.220446049250313E-16,
+        "action": 5.302425165609748E-13,
+        "memory": 8.304468224196171E-14,
+        "displacement": 4.263256414560601E-14,
+        "collector": 1.0032946695659462E-13,
+        "speed": 8.268692532360429E-15
+      },
+      "flags": []
+    },
+    "control": {
+      "archive_defect": 4.440892098500626E-16,
+      "weak": 0.0021633315305570554,
+      "linear": {
+        "power_residuals": [
+          -0.01880154783245919,
+          -0.006492029177628386,
+          -0.012881723916749351,
+          -0.014197232324052551,
+          -0.03881624557848478,
+          -0.006492029177628386,
+          -0.025848984747617064,
+          -0.023217943877779916,
+          -0.03364814762558555,
+          -0.0466154084564519,
+          -0.07762411645000644,
+          -0.09444396682647019,
+          -0.14490359012155637,
+          -0.19536318936141045,
+          -0.2548435001549919,
+          -0.32597556337213923,
+          -0.3829188170826586,
+          -0.4450301687460772,
+          -0.5175717241573015,
+          -0.5822201569590142,
+          -0.6378478782069996,
+          -0.6824816132626882,
+          -0.7426196902875373,
+          -0.783964618242121,
+          -0.8286923130293525,
+          -0.8538751327835081,
+          -0.8836622680460703,
+          -0.9017976508850694,
+          -0.9186175253167639,
+          -0.9328063588786225,
+          -0.9469951924404812,
+          -0.9547943553184484,
+          -0.9651305752794789,
+          -0.9716142056949121,
+          -0.9780978601655774,
+          -0.9807288769801837,
+          -0.9858969989883137,
+          -0.9904073547651775,
+          -0.9936022021347393,
+          -0.9987703000876386,
+          -1.0000858325501722
+        ],
+        "rms": 0.6718488863676995,
+        "z": [
+          9.799999999999999,
+          -14.555555555555557
+        ]
+      },
+      "printed": {
+        "centidB": "printed",
+        "power_residuals": [
+          -0.015383414437263439,
+          -0.001996374524922618,
+          -0.006882859319733724,
+          -0.006132162561088065,
+          -0.027895775567709835,
+          0.008270900644470742,
+          -0.00564117652726312,
+          0.004518092529236288,
+          0.004424360581299344,
+          0.0050841748225049985,
+          -0.0073056608387068595,
+          0.000260439326628531,
+          -0.0199205443190954,
+          -0.03192802303940809,
+          -0.0465715025776563,
+          -0.06353361235266913,
+          -0.061400202488461675,
+          -0.05920554823010615,
+          -0.0668928867569718,
+          -0.06478726203586915,
+          -0.05563696402523688,
+          -0.0411933150793814,
+          -0.045756284458006835,
+          -0.03751763526222862,
+          -0.03891944126268476,
+          -0.027770074284155677,
+          -0.02595981833571026,
+          -0.017688915106769176,
+          -0.012664340112170103,
+          -0.00933919465847699,
+          -0.008848480958809968,
+          -0.005042785705300812,
+          -0.00570095290601913,
+          -0.0044216519681336,
+          -0.004833278931803742,
+          -0.002453650377061689,
+          -0.003612103906214137,
+          -0.004933144469551731,
+          -0.005649828491155029,
+          -0.008783703930576037,
+          -0.008478337372320177
+        ],
+        "rms": 0.030085107103533647,
+        "channels": [
+          {
+            "dbm": -132,
+            "N": 0.4,
+            "zero": 0.23557864722362445,
+            "side": 0.5656940245607741,
+            "signed": -0.05434443455160909,
+            "z": -1.0868886910321818
+          },
+          {
+            "dbm": -129,
+            "N": 0.8,
+            "zero": 4.292808788308095,
+            "side": 1.9959531014850742,
+            "signed": 0.45157166375941404,
+            "z": 5.017462930660156
+          }
+        ],
+        "weights": [
+          0.058361045181875355,
+          0.2150970569675994
+        ],
+        "check": 5.329070518200751E-15,
+        "equal": false,
+        "joint": false,
+        "flags": []
+      },
+      "flags": []
+    },
+    "flow-2-108": {
+      "gain": 0.99698052,
+      "times": [
+        12,
+        458,
+        468,
+        492,
+        528,
+        616,
+        658,
+        668,
+        692,
+        728,
+        816
+      ],
+      "bodies": 122,
+      "links": 228,
+      "levels": [
+        {
+          "resolution": 128,
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            0.0000055862870453893265,
+            0.0,
+            1.9895196601282805E-13
+          ],
+          "endpoint": [
+            -0.000004132980080839843,
+            0.0,
+            1.9895196601282805E-13
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9935281632691697,
+                -0.11358604135672291
+              ],
+              "memory_error": 5.206945985491984E-14,
+              "position": 0.3995187275413876,
+              "position_error": 0.0007296643212774678,
+              "collector": 0.04140920882859783,
+              "target": 2.8175521820348545E-7,
+              "decision": 0,
+              "time": 616
+            },
+            {
+              "written": [
+                0.9935281632691697,
+                -0.11358604135672291
+              ],
+              "memory_error": 5.206945985491984E-14,
+              "position": 0.3995187275800163,
+              "position_error": 0.0003084687887990323,
+              "collector": 0.04140920726902426,
+              "target": 2.8359560311532355E-7,
+              "decision": 0,
+              "time": 816
+            }
+          ],
+          "probe": 0.24863206932866266,
+          "probe_speed": 0.8130663638633202,
+          "flags": [
+            "position",
+            "collector",
+            "position",
+            "collector"
+          ]
+        },
+        {
+          "resolution": 512,
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            1.5193865010587615E-7,
+            1.4210854715202004E-14,
+            1.2789769243681803E-13
+          ],
+          "endpoint": [
+            6.943332664377522E-8,
+            1.4210854715202004E-14,
+            5.684341886080802E-14
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9935281632691481,
+                -0.11358604135667345
+              ],
+              "memory_error": 6.003531005660534E-14,
+              "position": 0.39947258207791947,
+              "position_error": 0.000003289009296636447,
+              "collector": 0.041296541166488086,
+              "target": 1.909368729988458E-9,
+              "decision": 0,
+              "time": 616
+            },
+            {
+              "written": [
+                0.9935281632691481,
+                -0.11358604135667345
+              ],
+              "memory_error": 6.003531005660534E-14,
+              "position": 0.3994725818716631,
+              "position_error": 0.0000019860573813867965,
+              "collector": 0.041296533804546585,
+              "target": 1.446731812077178E-9,
+              "decision": 0,
+              "time": 816
+            }
+          ],
+          "probe": 0.24863206932866144,
+          "probe_speed": 0.8130661377320245,
+          "flags": [
+            "refinement"
+          ],
+          "change": 0.00011267346447767224
+        },
+        {
+          "resolution": 1024,
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            4.774184958478145E-8,
+            0.0,
+            1.1368683772161603E-13
+          ],
+          "endpoint": [
+            3.2646823910909006E-8,
+            0.0,
+            -4.263256414560601E-14
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9935281632691014,
+                -0.11358604135670795
+              ],
+              "memory_error": 2.55351295663786E-14,
+              "position": 0.3994717626614772,
+              "position_error": 0.0000024106575977067557,
+              "collector": 0.04129559887556406,
+              "target": 2.8024928452279686E-9,
+              "decision": 0,
+              "time": 616
+            },
+            {
+              "written": [
+                0.9935281632691014,
+                -0.11358604135670795
+              ],
+              "memory_error": 2.55351295663786E-14,
+              "position": 0.39947176297388864,
+              "position_error": 0.0000011491152320242115,
+              "collector": 0.04129561327724376,
+              "target": 4.093472741588165E-9,
+              "decision": 0,
+              "time": 816
+            }
+          ],
+          "probe": 0.24863206932865942,
+          "probe_speed": 0.8130660934949416,
+          "flags": [],
+          "change": 9.422909240247579E-7
+        }
+      ],
+      "flags": []
+    },
+    "flow-1-91": {
+      "gain": 0.99693052,
+      "times": [
+        12,
+        390,
+        400,
+        424,
+        460,
+        548,
+        590,
+        600,
+        624,
+        660,
+        748
+      ],
+      "bodies": 105,
+      "links": 194,
+      "levels": [
+        {
+          "resolution": 128,
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            0.000005328621057287819,
+            1.4210854715202004E-14,
+            6.394884621840902E-13
+          ],
+          "endpoint": [
+            -0.000005328621057287819,
+            0.0,
+            -6.394884621840902E-13
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9685243364863015,
+                0.2489188816330979
+              ],
+              "memory_error": 1.4632739464559563E-13,
+              "position": 0.39988195353623546,
+              "position_error": 0.0012665231466857385,
+              "collector": 0.041844094587315236,
+              "target": 0.3333330946488893,
+              "decision": 1,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9685243364863015,
+                0.2489188816330979
+              ],
+              "memory_error": 1.4632739464559563E-13,
+              "position": 0.39988195358270673,
+              "position_error": 0.000527861731574486,
+              "collector": 0.041844093208780214,
+              "target": 0.3333330968511651,
+              "decision": 1,
+              "time": 748
+            }
+          ],
+          "probe": 0.24860943868484373,
+          "probe_speed": 0.8130687608792194,
+          "flags": [
+            "position",
+            "collector",
+            "speed",
+            "position",
+            "collector",
+            "speed"
+          ]
+        },
+        {
+          "resolution": 512,
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            6.303263830886863E-7,
+            1.4210854715202004E-14,
+            1.1652900866465643E-12
+          ],
+          "endpoint": [
+            -6.303263830886863E-7,
+            0.0,
+            -1.1652900866465643E-12
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9685243364861722,
+                0.2489188816330646
+              ],
+              "memory_error": 2.7544633240950134E-13,
+              "position": 0.39981746399858054,
+              "position_error": 0.00010375845168431042,
+              "collector": 0.04167223707425596,
+              "target": 0.33333332003339317,
+              "decision": 1,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9685243364861722,
+                0.2489188816330646
+              ],
+              "memory_error": 2.7544633240950134E-13,
+              "position": 0.3998174641514822,
+              "position_error": 0.000043045729602564364,
+              "collector": 0.041672231489565593,
+              "target": 0.333333318671389,
+              "decision": 1,
+              "time": 748
+            }
+          ],
+          "probe": 0.24860943868484311,
+          "probe_speed": 0.8130660179108998,
+          "flags": [
+            "position",
+            "collector",
+            "speed",
+            "position",
+            "collector",
+            "speed",
+            "refinement"
+          ],
+          "change": 0.00017186171921462073
+        },
+        {
+          "resolution": 1024,
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            7.331371421059885E-8,
+            0.0,
+            1.1368683772161603E-13
+          ],
+          "endpoint": [
+            -3.344774768265779E-8,
+            0.0,
+            -5.684341886080802E-14
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9685243364864273,
+                0.24891888163313775
+              ],
+              "memory_error": 1.9539925233402755E-14,
+              "position": 0.39981255452041253,
+              "position_error": 0.000005494348238155311,
+              "collector": 0.041658313301096615,
+              "target": 8.00636385992966E-10,
+              "decision": 0,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9685243364864273,
+                0.24891888163313775
+              ],
+              "memory_error": 1.9539925233402755E-14,
+              "position": 0.3998125543104436,
+              "position_error": 0.000002404417420276417,
+              "collector": 0.041658324787047424,
+              "target": 5.411334066870427E-9,
+              "decision": 0,
+              "time": 748
+            }
+          ],
+          "probe": 0.2486094386848346,
+          "probe_speed": 0.8130660343518213,
+          "flags": [
+            "refinement"
+          ],
+          "change": 0.3333333192327568
+        },
+        {
+          "resolution": 2048,
+          "initial": [
+            149.0527604108251,
+            93.81306603496012,
+            102.0
+          ],
+          "residual": [
+            3.3818650990724564E-8,
+            1.4210854715202004E-14,
+            4.845901457883883E-12
+          ],
+          "endpoint": [
+            -3.3818650990724564E-8,
+            0.0,
+            -4.746425474877469E-12
+          ],
+          "writer_error": 0.0,
+          "records": [
+            {
+              "written": [
+                0.9685243364852808,
+                0.24891888163280787
+              ],
+              "memory_error": 1.166067242763802E-12,
+              "position": 0.3998123510443996,
+              "position_error": 0.000005314446327897571,
+              "collector": 0.041658083678341,
+              "target": 4.0150905427265825E-10,
+              "decision": 0,
+              "time": 548
+            },
+            {
+              "written": [
+                0.9685243364852808,
+                0.24891888163280787
+              ],
+              "memory_error": 1.166067242763802E-12,
+              "position": 0.3998123506353011,
+              "position_error": 0.0000022079600277002953,
+              "collector": 0.041658058081770324,
+              "target": 7.50699026008569E-10,
+              "decision": 0,
+              "time": 748
+            }
+          ],
+          "probe": 0.24860943868483873,
+          "probe_speed": 0.8130660320003872,
+          "flags": [],
+          "change": 2.667052770993772E-7
+        }
+      ],
+      "flags": []
+    },
+    "contact-0-108": {
+      "gain": 0.99692852,
+      "n": 108,
+      "decision": 0,
+      "velocity": 1.5759430638075653E-13,
+      "collector": 0.04091948406999084,
+      "errors": {
+        "energy": 5.719869022868806E-13,
+        "momentum": 2.220446049250313E-16,
+        "action": 5.879741138414829E-13,
+        "memory": 2.1109780590222726E-12,
+        "displacement": 7.529699086461505E-12,
+        "collector": 2.5381571844285133E-12,
+        "speed": 1.5759430638075653E-13
+      },
+      "flags": []
+    },
+    "tests": {
+      "tests": 17,
+      "flags": []
+    },
+    "contact-4-91": {
+      "gain": 0.99703252,
+      "n": 91,
+      "decision": 0,
+      "velocity": 4.869917031159609E-14,
+      "collector": 0.04103726174415819,
+      "errors": {
+        "energy": 5.329070518200751E-13,
+        "momentum": 2.220446049250313E-16,
+        "action": 4.929390229335695E-13,
+        "memory": 2.0627943797535409E-13,
+        "displacement": 2.7630675525358583E-12,
+        "collector": 8.575640197960865E-13,
+        "speed": 4.869917031159609E-14
+      },
+      "flags": []
+    },
+    "ode-0-108": {
+      "gain": 0.99692852,
+      "times": [
+        12,
+        458,
+        468,
+        492,
+        528,
+        616,
+        658,
+        668,
+        692,
+        728,
+        816
+      ],
+      "bodies": 122,
+      "links": 228,
+      "levels": [
+        {
+          "resolution": "DOP853",
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            8.213874025386758E-12,
+            1.4210854715202004E-14,
+            4.007461029686965E-12
+          ],
+          "endpoint": [
+            7.702283255639486E-12,
+            0.0,
+            -4.007461029686965E-12
+          ],
+          "writer_error": 2.2851054382044822E-11,
+          "records": [
+            {
+              "written": [
+                0.993303585555901,
+                -0.11553348831156121
+              ],
+              "memory_error": 2.689652667253739E-10,
+              "position": 0.39911562657800914,
+              "position_error": 3.3129204934922996E-10,
+              "collector": 0.04091948404986388,
+              "target": -1.6750129501127713E-11,
+              "decision": 0,
+              "time": 616
+            },
+            {
+              "written": [
+                0.9933035853304798,
+                -0.11553349024969364
+              ],
+              "memory_error": 1.6692099230608548E-9,
+              "position": 0.3991156262269726,
+              "position_error": 4.5480214039272937E-10,
+              "collector": 0.04091948371066586,
+              "target": -1.8886447898766267E-15,
+              "decision": 0,
+              "time": 816
+            }
+          ],
+          "probe": 0.24860853354604942,
+          "probe_speed": 0.813066034964862,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "ode-4-108": {
+      "gain": 0.99703252,
+      "times": [
+        12,
+        458,
+        468,
+        492,
+        528,
+        616,
+        658,
+        668,
+        692,
+        728,
+        816
+      ],
+      "bodies": 122,
+      "links": 228,
+      "levels": [
+        {
+          "resolution": "DOP853",
+          "initial": [
+            174.5527604108251,
+            110.81306603496012,
+            119.0
+          ],
+          "residual": [
+            1.014655026665423E-11,
+            1.4210854715202004E-14,
+            4.277467269275803E-12
+          ],
+          "endpoint": [
+            -1.014655026665423E-11,
+            0.0,
+            -4.277467269275803E-12
+          ],
+          "writer_error": 2.2964741219766438E-11,
+          "records": [
+            {
+              "written": [
+                0.9937489228803008,
+                -0.11163815778622582
+              ],
+              "memory_error": 1.6280665704471176E-10,
+              "position": 0.3998239022950578,
+              "position_error": 1.2493975298788484E-9,
+              "collector": 0.04166994486619457,
+              "target": 0.33333333333379556,
+              "decision": 1,
+              "time": 616
+            },
+            {
+              "written": [
+                0.9937489219785093,
+                -0.11163816581231298
+              ],
+              "memory_error": 8.188893813043663E-9,
+              "position": 0.3998239007950133,
+              "position_error": 1.4664389147434065E-9,
+              "collector": 0.04166994317832188,
+              "target": 0.3333333333330535,
+              "decision": 1,
+              "time": 816
+            }
+          ],
+          "probe": 0.24865560592284583,
+          "probe_speed": 0.8130660349593554,
+          "flags": []
+        }
+      ],
+      "flags": []
+    }
+  },
+  "audit": {
+    "cases": {
+      "0-91": {
+        "bits": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "expected": 1,
+        "difference": 6.137534563910307E-7,
+        "rejected": 3,
+        "steps": 2048,
+        "margin": 0.0000027790914141206935,
+        "target": 0.3333333333333183
+      },
+      "0-108": {
+        "bits": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": 0,
+        "difference": 3.2724500177022664E-7,
+        "rejected": 3,
+        "steps": 2048,
+        "margin": -0.0007471825966758258,
+        "target": 1.5759430638075653E-13
+      },
+      "1-91": {
+        "bits": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": 0,
+        "difference": 7.787975730283447E-7,
+        "rejected": 3,
+        "steps": 2048,
+        "margin": -0.000009361785898692743,
+        "target": -5.893359475869838E-14
+      },
+      "1-108": {
+        "bits": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": 0,
+        "difference": 2.1835053264085413E-7,
+        "rejected": 3,
+        "steps": 2048,
+        "margin": -0.0007327296115544543,
+        "target": -2.344253650602892E-13
+      },
+      "2-91": {
+        "bits": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": 0,
+        "difference": 0.0000014094018664090324,
+        "rejected": 2,
+        "steps": 1024,
+        "margin": -0.0003131015874795265,
+        "target": 8.268692532360429E-15
+      },
+      "2-108": {
+        "bits": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": 0,
+        "difference": 6.073469737896686E-7,
+        "rejected": 2,
+        "steps": 1024,
+        "margin": -0.00037166073639669645,
+        "target": -1.342032528671282E-13
+      },
+      "3-91": {
+        "bits": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": 0,
+        "difference": 4.854843575138879E-7,
+        "rejected": 3,
+        "steps": 2048,
+        "margin": -0.0006172321505330744,
+        "target": 7.484345330015836E-14
+      },
+      "3-108": {
+        "bits": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": 0,
+        "difference": 8.04636247304924E-7,
+        "rejected": 3,
+        "steps": 2048,
+        "margin": -0.000011130915751993153,
+        "target": 1.490406863963439E-14
+      },
+      "4-91": {
+        "bits": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected": 0,
+        "difference": 3.6040478824939104E-7,
+        "rejected": 3,
+        "steps": 2048,
+        "margin": -0.0006294049225084725,
+        "target": 4.869917031159609E-14
+      },
+      "4-108": {
+        "bits": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "expected": 1,
+        "difference": 6.075241929942576E-7,
+        "rejected": 3,
+        "steps": 2048,
+        "margin": 0.0000032780594712358835,
+        "target": 0.3333333333332982
+      }
+    },
+    "max_difference": 0.0000014094018664090324,
+    "rejected": 28,
+    "flags": []
+  },
+  "flags": {}
+}

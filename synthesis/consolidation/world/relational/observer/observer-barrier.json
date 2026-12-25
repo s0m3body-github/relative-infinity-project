@@ -1,0 +1,5281 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "synthesis/consolidation/world/relational/observer/barrier.py": "d80ceddfaa7f8c2b6583f7b73a1289011eb23d07569d78aaa3b951310bce94b9",
+    "synthesis/consolidation/world/relational/observer/writer-protocol.md": "f527a5129d90782c92782ec1e85455afef41747e1bd6c3d99a23f651d16d249c",
+    "synthesis/consolidation/world/relational/observer/writer-push.json": "52295d80b04fd01932922f698e48756430f8d8ca6da73fd49382d897e7e3ee5e",
+    "synthesis/consolidation/world/relational/observer/test_writer.py": "8ccdac5b16f8d0c56999b99f824676f7921ec5ae8baca652348fbac4eabb6571",
+    "synthesis/consolidation/world/relational/observer/isolation_bounds.py": "8a4d10f603665dfe473eb1a7711586e22d01f850aaf6813796a4c461cf634701",
+    "synthesis/consolidation/world/relational/observer/alignment.py": "af226c0ce368672f3a82b898b016fd7e1a43c5fb1c9dbf80bf22922823001da9",
+    "simulator/observer_register.py": "cf68970ce198ed80812d9ec8998e402e1b5f3931f85f962f50bdf082e11dce4e",
+    "synthesis/consolidation/world/relational/observer/writer.py": "93f82314bdcf5af36e6a31e44e62c0447844be295e2fcd1020b6121ea9b903b2",
+    "synthesis/consolidation/world/relational/observer/test_catalogue.py": "19c11363da995e678d9dd10f9f99704f4501051dde1a1704d8e21996b49c54b0",
+    "synthesis/consolidation/world/relational/observer/cost-protocol.md": "41e752e99049bd8777852f6771dbf7e5638bf499ae9b809c7d03062f7c973dd9",
+    "synthesis/consolidation/world/relational/observer/cost-push.json": "3c9a23d0293ac7466719c5f9b91143081f86c2d3367c207932942c5d1feeb592",
+    "synthesis/consolidation/world/relational/observer/observer-writer-window.json": "b36d75f284dbf6d16302ebd6e7e36d322bdb7ee78b3a0b94c23775e29a79cf59",
+    "synthesis/consolidation/world/relational/observer/writer_bounds.py": "adb1ac1b22331a29cbf0f062bb536df7833c4bd15d1433669a6ffc11158cef1e",
+    "synthesis/consolidation/world/relational/observer/isolation_margin.py": "225ee59cb0ebea1794306dbd22b0b73e59b6da75f3125fa04fd15276949284b8",
+    "synthesis/consolidation/world/relational/observer/reliability.py": "685d456d2fbed206b2ec9bd1e3476c16e7d78111c92abeb8c71c79b5c268d37d",
+    "simulator/predictive_states.py": "ab54de2f228a41198dc324ff4d44e7bdf2884bf4c37d5d4acd19b633db57e238",
+    "simulator/test_predictive_states.py": "1f96cfdb7212ec0c12ffa877124077aa7cb3667c13fb70632350c50d96876c8a",
+    "synthesis/consolidation/world/relational/observer/tandem.py": "0ceeedeef79f1bbbc0a97bd2249821eb2d2397666a52cdd13e105eb754ad3f86",
+    "synthesis/consolidation/world/relational/observer/test_tandem.py": "e5f32708c70f41546093b650c697f1002d872f8fed434f423215f857edeacc01",
+    "synthesis/consolidation/world/relational/observer/isolated_world.py": "25f48921aaefcc1e1b6f19de373707d5061f87ef124cda81d19763036d96d609",
+    "synthesis/consolidation/world/relational/observer/isolation_ode.py": "c6d6635e24b5fe785bd60b2720f2c461fd8d803be4c4133d5c8c197000eaa789",
+    "synthesis/consolidation/world/relational/observer/writer-code-protocol.md": "0e023395dbd8b010c5f3c11e19bf15a63e249cb7b90d2d33b57f24691b16500f",
+    "synthesis/consolidation/world/relational/observer/writer-code-push.json": "8d3a3fd393f12ab30ade2beaa7671927f9d0dc14ee55fecc78bf9221aa480cbf",
+    "synthesis/consolidation/world/relational/observer/test_writer_code.py": "57b8549bb2ef55817ee26d1fef4fdf8da28843061618dbf8ad02aa5b012c4f8b",
+    "synthesis/consolidation/world/relational/observer/observer-writer.json": "7f6a99da4393c20d4da1433f5d92034e37bfe864a43bcc1c457e073ca85389c6",
+    "synthesis/consolidation/world/relational/observer/observer-writer-bounds.json": "859a319543f45cfa80920ec49b1a6dd8dbf0c509fc06c43bf884abe8ccdd49a1",
+    "synthesis/consolidation/world/relational/observer/observer-common-power.json": "a69139fbf2eb0f67f25a5d22c1abde8033114d5f382e07c7d328a3b7371cbe0f",
+    "synthesis/consolidation/world/relational/observer/observer-tandem.json": "876970306aa1d3ae0fb5b24e4d0e5ebf9039b138f2b372d44c80a9c037326307",
+    "synthesis/consolidation/world/relational/observer/writer_code.py": "24a172046ea3d36ac8a01ae1f13d2d94a8b1118b43c79c7227e5012e2925ee46",
+    "synthesis/consolidation/world/relational/observer/catalogue.py": "12ed2510744e1be0b91a1052db16d907560c9a466e896a11de14e94a55954c29",
+    "synthesis/consolidation/world/relational/observer/test_barrier.py": "d1434f01886bc46db3da5fa558881a02360422abd7ddde2c79636df8d68b8fde"
+  },
+  "inputs": {
+    "034112ed46504b7aa267195aae022d95": "418b86383b0ebb5457158e68898bce597242ba7ee5261b39b215b9d2a28c22cb",
+    "0393df5b0d1745b6b92e329ab9d899f9": "68b70bb530a40f4007b22ca1530a0ed9e668d4204dcf0e5a55247da88046a28f",
+    "08ed471e1a844e0885d7b3b12c442b2a": "4eb6931a56a98505cc8f174a6aa7607058a03cfe4bf2d049f7b680bed7ad9495",
+    "127d0fa40b1146a5b890eda609b994d3": "6c9bf7a9e48ed9e0254ba32a043b28b09a87fa6b0e2a89ca6af8fa92aaf0b2a4",
+    "1f4663a7427342a0a555e515d2cf8d80": "575857fa9beef95f51044439d9616f369e4253499ebc78bf8f9d01e3c6b4e8e4",
+    "259968ad34494439b8e94438739146ac": "40dbaea7eca7f87f2f053fa4f1fc20373941d9a6ba2b1e1d95d008c4981b4b84",
+    "2b99d15be07f4d50b9923b4af014bdc9": "d352bbd9c8012fccbd7c2215b9e1a56741081eed9ccf25f4c5f92a1b355b1316",
+    "36849871802f40c08b8be794f90434b0": "f464957e702becf19c8e3308462f1dc64ff609707cebabd328e75e6909aec22d",
+    "3a86f67805dc440eb1df69029e4f2d22": "fe4850ed03e88446d8cdca0262033cc027cd8df3f77113f34d3c7b7894e9cb0f",
+    "430d5c1e9fbd4d6693415f726b446f96": "89c8afb4671049f6418d3b8aff74f4fa2a2a6a9f8eaeadb4207b370589b72fb8",
+    "469f4d5d0e604bdb9711f85529616251": "e7ffbb3abba5fbc6ceb013058a0d1f943bb8bd07fd2ebbb3748ca009bcccecfb",
+    "4a3e1a241d9a4444894e1d5867c512f6": "29235c2de171a57bf8083db097cd72f219c7eae052f7d9f6b721e86a3f60d3c6",
+    "4eb8f834a3bb4382bd8a48f9839bcbf9": "5f908c4e32913178a7d184fc177368fff6cd1aa0b56f4161db4eca56434b9900",
+    "68a4d565183a4b87809182f83647f8d4": "bcbaacf40f143194321952a3b9a09e67d657ac9a12c5350b8987e3fa8486d636",
+    "6f1546d3071d4cbeaff6ae6e7470d5e8": "888f1eb67b271182064a9e5d7271ac9846f27aa2a38fa82975ee10e58d8e5836",
+    "76a5022f21734f6ea3e5376036498c35": "18e6a0aaa15f7b393f9b9e36a4287d271bda9f0221ff20158495fbcd397eb953",
+    "86067d9d977d48e9bfcafe670839b521": "3992d180c99d62c485de8a27596804cdaee6bb6f7dae29c3d2cda0f9d276c7d8",
+    "924b49f12f374095890401f81aa88a7c": "5c4b931517f9b37c1dacfe70827679c9b47f589b0dd6cb8078411203f3be5ab9",
+    "a7c352b175f74eaba7f50a5bae1a12b3": "c6ff5470a43f6a39a678700faceebbd710f162a27fbe16b270630bdec69b06e5",
+    "aa1ea9160f414b38a293da1717c31e13": "d95e25f5e8c5303b1b209a93d6280dbcde504408ecfba7df3dd981da2678fba5",
+    "aa70309a5f704abba1e9827c85bc41d4": "3780ff9efe1f9c354ef00316bb2faa6f0e316ec9c769b66914cbc70b718a271d",
+    "abfb03cf361045c4b34e09f8e83a396b": "8703bb9fff8d24ea67d0e9f5af52a68ff5fb652223dc262f05153b7a5c0b95ca",
+    "b9d701be9dd64dde8d9e80f6d88b40a4": "a99e5e01ecf337f9fceafa88dd295794cf41d29322bfcf0b730c37fd2c5292be",
+    "cb0fadd1f1ce4dd79ee471c9f4396378": "6c82114d509a06fa2838a4f941041c22f9889018602e6048655508d27e8377b8",
+    "cbee2169873b44f190a5f4d2b9803a69": "3a62b93f4e5763c01ec0a1792b662d491d2507a04fd5fbce3a5e91b7964d9624",
+    "d4ada543b1a6420087546f58759b9267": "68e623650d8f85a34fcaf9b0ba33c28d62e4cf6560a3498aaab6bba9e337c898",
+    "e20b9c1e61ea483c8aee9853ba84024b": "8b09e6d2a3eca1306f847b9b361edd3991f92304555c1fb4a8540d8d2f58738e",
+    "f2c73a75ba724315a103909c12c8777f": "d573f8fffd1da27e44f9d2bb8eace9fb5ea5d2c9215c4ddb4bf200b6e5aed43a",
+    "fa62d485e9c24211abcb60f29a4a3d66": "7ca034db384dd692cc0ff32523503c74020d83654fa66b844b4340f238bcaa8f"
+  },
+  "results": {
+    "turn-13": {
+      "series": [
+        {
+          "threshold": 1.0095699014084507,
+          "speed": 0.8235726262772414,
+          "offset": 0.001,
+          "inside": false,
+          "exact": 7.028856926035358,
+          "rate": 1.293664856205117,
+          "limit": 1.7798930549512892,
+          "coarse": {
+            "edge": 1,
+            "time": 7.028856926032048,
+            "steps": 74,
+            "energy": 6.944445019030354E-14,
+            "error": -3.3102409702223667E-12
+          },
+          "fine": {
+            "edge": 1,
+            "time": 7.028856926035668,
+            "steps": 391,
+            "energy": 1.6653345369377348E-16,
+            "error": 3.099742684753437E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 1.0095699014084507,
+          "speed": 0.8235726262772414,
+          "offset": 0.0001,
+          "inside": true,
+          "exact": 8.81108677423075,
+          "rate": 1.293664856205117,
+          "limit": 1.7798930549512892,
+          "coarse": {
+            "edge": 1,
+            "time": 8.811086774197346,
+            "steps": 89,
+            "energy": 3.097522238704187E-14,
+            "error": -3.340439036492171E-11
+          },
+          "fine": {
+            "edge": 1,
+            "time": 8.811086774231534,
+            "steps": 490,
+            "energy": 3.3306690738754696E-16,
+            "error": 7.833733661755105E-13
+          },
+          "flags": [],
+          "increment": 1.7822298481958656,
+          "departure": 0.002336793244576363
+        },
+        {
+          "threshold": 1.0095699014084507,
+          "speed": 0.8235726262772414,
+          "offset": 0.00001,
+          "inside": true,
+          "exact": 10.59128547778855,
+          "rate": 1.293664856205117,
+          "limit": 1.7798930549512892,
+          "coarse": {
+            "edge": 1,
+            "time": 10.59128547743479,
+            "steps": 104,
+            "energy": 8.826273045769994E-15,
+            "error": -3.537596882097205E-10
+          },
+          "fine": {
+            "edge": 1,
+            "time": 10.591285477775878,
+            "steps": 589,
+            "energy": 1.6653345369377348E-16,
+            "error": -1.2670753335441987E-11
+          },
+          "flags": [],
+          "increment": 1.780198703544345,
+          "departure": 0.00030564859305570735
+        },
+        {
+          "threshold": 1.0095699014084507,
+          "speed": 0.8235726262772414,
+          "offset": 0.000001,
+          "inside": true,
+          "exact": 12.37121628024784,
+          "rate": 1.293664856205117,
+          "limit": 1.7798930549512892,
+          "coarse": {
+            "edge": 1,
+            "time": 12.371216276879844,
+            "steps": 119,
+            "energy": 7.93809462606987E-15,
+            "error": -3.367995660141787E-9
+          },
+          "fine": {
+            "edge": 1,
+            "time": 12.37121628048439,
+            "steps": 688,
+            "energy": 2.220446049250313E-16,
+            "error": 2.3655033487557375E-10
+          },
+          "flags": [],
+          "increment": 1.7799308027085115,
+          "departure": 0.000037747757222206246
+        },
+        {
+          "threshold": 1.0095699014084507,
+          "speed": 0.8235726262772414,
+          "offset": 1E-7,
+          "inside": true,
+          "exact": 14.151113828026123,
+          "rate": 1.293664856205117,
+          "limit": 1.7798930549512892,
+          "coarse": {
+            "edge": 1,
+            "time": 14.151113794548587,
+            "steps": 134,
+            "energy": 7.438494264988549E-15,
+            "error": -3.3477535410497694E-8
+          },
+          "fine": {
+            "edge": 1,
+            "time": 14.1511138221382,
+            "steps": 787,
+            "energy": 1.942890293094024E-16,
+            "error": -5.887923038017107E-9
+          },
+          "flags": [],
+          "increment": 1.7798975416538099,
+          "departure": 0.000004486702520622998
+        },
+        {
+          "threshold": 1.0095699014084507,
+          "speed": 0.8235726262772414,
+          "offset": 1E-8,
+          "inside": true,
+          "exact": 15.931007404065388,
+          "rate": 1.293664856205117,
+          "limit": 1.7798930549512892,
+          "coarse": {
+            "edge": 1,
+            "time": 15.93100709075251,
+            "steps": 149,
+            "energy": 6.938893903907228E-15,
+            "error": -3.133128778642913E-7
+          },
+          "fine": {
+            "edge": 1,
+            "time": 15.931007437989482,
+            "steps": 886,
+            "energy": 1.1102230246251565E-16,
+            "error": 3.392409375635452E-8
+          },
+          "flags": [],
+          "increment": 1.7798936158512824,
+          "departure": 5.608999931183689E-7
+        },
+        {
+          "threshold": 1.0095699014084507,
+          "speed": 0.8235726262772414,
+          "offset": 1E-9,
+          "inside": true,
+          "exact": 17.710900518305976,
+          "rate": 1.293664856205117,
+          "limit": 1.7798930549512892,
+          "coarse": {
+            "edge": 1,
+            "time": 17.710897111721543,
+            "steps": 163,
+            "energy": 6.644684802381562E-14,
+            "error": -0.0000034065844332076267
+          },
+          "fine": {
+            "edge": 1,
+            "time": 17.710900277523216,
+            "steps": 985,
+            "energy": 1.942890293094024E-16,
+            "error": -2.407827608408297E-7
+          },
+          "flags": [],
+          "increment": 1.7798928395337335,
+          "departure": -2.154175557933513E-7
+        }
+      ],
+      "flags": []
+    },
+    "turn-0": {
+      "series": [
+        {
+          "threshold": 0.9910961944444444,
+          "speed": 0.8098946374782273,
+          "offset": 0.001,
+          "inside": true,
+          "exact": 7.129949444411921,
+          "rate": 1.2721795216416838,
+          "limit": 1.8099529616878878,
+          "coarse": {
+            "edge": 1,
+            "time": 7.129949444408008,
+            "steps": 75,
+            "energy": 6.966649479522857E-15,
+            "error": -3.913314117198752E-12
+          },
+          "fine": {
+            "edge": 1,
+            "time": 7.1299494444118,
+            "steps": 397,
+            "energy": 8.326672684688674E-17,
+            "error": -1.2168044349891716E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 0.9910961944444444,
+          "speed": 0.8098946374782273,
+          "offset": 0.0001,
+          "inside": true,
+          "exact": 8.942329905043213,
+          "rate": 1.2721795216416838,
+          "limit": 1.8099529616878878,
+          "coarse": {
+            "edge": 1,
+            "time": 8.942329905013356,
+            "steps": 90,
+            "energy": 6.8833827526759706E-15,
+            "error": -2.985700575663941E-11
+          },
+          "fine": {
+            "edge": 1,
+            "time": 8.942329905043461,
+            "steps": 498,
+            "energy": 1.942890293094024E-16,
+            "error": 2.4868995751603507E-13
+          },
+          "flags": [],
+          "increment": 1.8123804606316618,
+          "departure": 0.0024274989437740313
+        },
+        {
+          "threshold": 0.9910961944444444,
+          "speed": 0.8098946374782273,
+          "offset": 0.00001,
+          "inside": true,
+          "exact": 10.75260045592736,
+          "rate": 1.2721795216416838,
+          "limit": 1.8099529616878878,
+          "coarse": {
+            "edge": 1,
+            "time": 10.752600455645208,
+            "steps": 105,
+            "energy": 7.105427357601002E-15,
+            "error": -2.821511912998176E-10
+          },
+          "fine": {
+            "edge": 1,
+            "time": 10.752600455931947,
+            "steps": 598,
+            "energy": 1.1102230246251565E-16,
+            "error": 4.588329716170847E-12
+          },
+          "flags": [],
+          "increment": 1.810270550888486,
+          "departure": 0.0003175892005982117
+        },
+        {
+          "threshold": 0.9910961944444444,
+          "speed": 0.8098946374782273,
+          "offset": 0.000001,
+          "inside": true,
+          "exact": 12.562592645475595,
+          "rate": 1.2721795216416838,
+          "limit": 1.8099529616878878,
+          "coarse": {
+            "edge": 1,
+            "time": 12.562592642181343,
+            "steps": 120,
+            "energy": 7.466249840604178E-15,
+            "error": -3.294251982310925E-9
+          },
+          "fine": {
+            "edge": 1,
+            "time": 12.56259264528152,
+            "steps": 699,
+            "energy": 1.6653345369377348E-16,
+            "error": -1.9407586648867436E-10
+          },
+          "flags": [],
+          "increment": 1.8099921893495718,
+          "departure": 0.000039227661684071435
+        },
+        {
+          "threshold": 0.9910961944444444,
+          "speed": 0.8098946374782273,
+          "offset": 1E-7,
+          "inside": true,
+          "exact": 14.372550276645518,
+          "rate": 1.2721795216416838,
+          "limit": 1.8099529616878878,
+          "coarse": {
+            "edge": 1,
+            "time": 14.372550238542882,
+            "steps": 135,
+            "energy": 7.965850201685498E-15,
+            "error": -3.8102635713244126E-8
+          },
+          "fine": {
+            "edge": 1,
+            "time": 14.372550278670527,
+            "steps": 799,
+            "energy": 1.1102230246251565E-16,
+            "error": 2.025009493422658E-9
+          },
+          "flags": [],
+          "increment": 1.8099576333890077,
+          "departure": 0.000004671701119951521
+        },
+        {
+          "threshold": 0.9910961944444444,
+          "speed": 0.8098946374782273,
+          "offset": 1E-8,
+          "inside": true,
+          "exact": 16.182503779948753,
+          "rate": 1.2721795216416838,
+          "limit": 1.8099529616878878,
+          "coarse": {
+            "edge": 1,
+            "time": 16.182503440152722,
+            "steps": 150,
+            "energy": 8.076872504148014E-15,
+            "error": -3.397960313122894E-7
+          },
+          "fine": {
+            "edge": 1,
+            "time": 16.18250378680876,
+            "steps": 900,
+            "energy": 1.3877787807814457E-16,
+            "error": 6.860005896669463E-9
+          },
+          "flags": [],
+          "increment": 1.809953508138232,
+          "departure": 5.464503443075586E-7
+        },
+        {
+          "threshold": 0.9910961944444444,
+          "speed": 0.8098946374782273,
+          "offset": 1E-9,
+          "inside": true,
+          "exact": 17.992456803264854,
+          "rate": 1.2721795216416838,
+          "limit": 1.8099529616878878,
+          "coarse": {
+            "edge": 1,
+            "time": 17.992453517935093,
+            "steps": 165,
+            "energy": 8.354428260304303E-15,
+            "error": -0.0000032853297611268317
+          },
+          "fine": {
+            "edge": 1,
+            "time": 17.992456685499278,
+            "steps": 1000,
+            "energy": 1.3877787807814457E-16,
+            "error": -1.1776557684584077E-7
+          },
+          "flags": [],
+          "increment": 1.8099528986905185,
+          "departure": -6.299736932113831E-8
+        }
+      ],
+      "flags": []
+    },
+    "pass-5": {
+      "series": [
+        {
+          "threshold": 0.9961717397260273,
+          "speed": 0.8136601904795138,
+          "offset": -0.001,
+          "inside": true,
+          "exact": 7.1073142856235565,
+          "rate": 1.2780944384644561,
+          "limit": 1.8015766469967947,
+          "coarse": {
+            "edge": -1,
+            "time": 7.107314285626616,
+            "steps": 74,
+            "energy": 6.63358257213531E-15,
+            "error": 3.0597746558669314E-12
+          },
+          "fine": {
+            "edge": -1,
+            "time": 7.107314285623603,
+            "steps": 396,
+            "energy": 1.6653345369377348E-16,
+            "error": 4.618527782440651E-14
+          },
+          "flags": []
+        },
+        {
+          "threshold": 0.9961717397260273,
+          "speed": 0.8136601904795138,
+          "offset": -0.0001,
+          "inside": true,
+          "exact": 8.90648491022039,
+          "rate": 1.2780944384644561,
+          "limit": 1.8015766469967947,
+          "coarse": {
+            "edge": -1,
+            "time": 8.906484910253964,
+            "steps": 90,
+            "energy": 6.689093723366568E-15,
+            "error": 3.3573144264664734E-11
+          },
+          "fine": {
+            "edge": -1,
+            "time": 8.90648491022093,
+            "steps": 496,
+            "energy": 1.3877787807814457E-16,
+            "error": 5.400124791776761E-13
+          },
+          "flags": [],
+          "increment": 1.7991706245973278,
+          "departure": -0.002406022399466856
+        },
+        {
+          "threshold": 0.9961717397260273,
+          "speed": 0.8136601904795138,
+          "offset": -0.00001,
+          "inside": true,
+          "exact": 10.70774726066909,
+          "rate": 1.2780944384644561,
+          "limit": 1.8015766469967947,
+          "coarse": {
+            "edge": -1,
+            "time": 10.707747261036324,
+            "steps": 105,
+            "energy": 6.800116025829084E-15,
+            "error": 3.672351311934108E-10
+          },
+          "fine": {
+            "edge": -1,
+            "time": 10.707747260689434,
+            "steps": 596,
+            "energy": 8.326672684688674E-17,
+            "error": 2.034461488165107E-11
+          },
+          "flags": [],
+          "increment": 1.8012623504685035,
+          "departure": -0.00031429652829118027
+        },
+        {
+          "threshold": 0.9961717397260273,
+          "speed": 0.8136601904795138,
+          "offset": -0.000001,
+          "inside": true,
+          "exact": 12.509285093765579,
+          "rate": 1.2780944384644561,
+          "limit": 1.8015766469967947,
+          "coarse": {
+            "edge": -1,
+            "time": 12.509285097117134,
+            "steps": 120,
+            "energy": 6.800116025829084E-15,
+            "error": 3.3515554775931378E-9
+          },
+          "fine": {
+            "edge": -1,
+            "time": 12.509285093842132,
+            "steps": 696,
+            "energy": 8.326672684688674E-17,
+            "error": 7.65538743507932E-11
+          },
+          "flags": [],
+          "increment": 1.8015378331526986,
+          "departure": -0.00003881384409609723
+        },
+        {
+          "threshold": 0.9961717397260273,
+          "speed": 0.8136601904795138,
+          "offset": -1E-7,
+          "inside": true,
+          "exact": 14.310857120752374,
+          "rate": 1.2780944384644561,
+          "limit": 1.8015766469967947,
+          "coarse": {
+            "edge": -1,
+            "time": 14.310857153672183,
+            "steps": 135,
+            "energy": 6.8833827526759706E-15,
+            "error": 3.291980910091752E-8
+          },
+          "fine": {
+            "edge": -1,
+            "time": 14.310857121216582,
+            "steps": 796,
+            "energy": 1.1102230246251565E-16,
+            "error": 4.6420822741310985E-10
+          },
+          "flags": [],
+          "increment": 1.8015720273744495,
+          "departure": -0.00000461962234510338
+        },
+        {
+          "threshold": 0.9961717397260273,
+          "speed": 0.8136601904795138,
+          "offset": -1E-8,
+          "inside": true,
+          "exact": 16.11243323188374,
+          "rate": 1.2780944384644561,
+          "limit": 1.8015766469967947,
+          "coarse": {
+            "edge": -1,
+            "time": 16.112433567627505,
+            "steps": 150,
+            "energy": 6.8833827526759706E-15,
+            "error": 3.357437634576854E-7
+          },
+          "fine": {
+            "edge": -1,
+            "time": 16.112433246833938,
+            "steps": 896,
+            "energy": 1.6653345369377348E-16,
+            "error": 1.495019574804246E-8
+          },
+          "flags": [],
+          "increment": 1.8015761256173555,
+          "departure": -5.213794391778492E-7
+        },
+        {
+          "threshold": 0.9961717397260273,
+          "speed": 0.8136601904795138,
+          "offset": -1E-9,
+          "inside": true,
+          "exact": 17.914009817907523,
+          "rate": 1.2780944384644561,
+          "limit": 1.8015766469967947,
+          "coarse": {
+            "edge": -1,
+            "time": 17.914012928196122,
+            "steps": 165,
+            "energy": 6.827871601444713E-15,
+            "error": 0.000003110288599117439
+          },
+          "fine": {
+            "edge": -1,
+            "time": 17.914009753349802,
+            "steps": 996,
+            "energy": 1.1102230246251565E-16,
+            "error": -6.455772094682288E-8
+          },
+          "flags": [],
+          "increment": 1.8015765065158647,
+          "departure": -1.404809299998533E-7
+        }
+      ],
+      "flags": []
+    },
+    "pass-6": {
+      "series": [
+        {
+          "threshold": 0.9964384777777778,
+          "speed": 0.8138579250493958,
+          "offset": -0.001,
+          "inside": true,
+          "exact": 7.105839506320757,
+          "rate": 1.278405039200507,
+          "limit": 1.8011389367129245,
+          "coarse": {
+            "edge": -1,
+            "time": 7.105839506324157,
+            "steps": 74,
+            "energy": 6.716849298982197E-15,
+            "error": 3.3999469906120794E-12
+          },
+          "fine": {
+            "edge": -1,
+            "time": 7.10583950632117,
+            "steps": 395,
+            "energy": 2.220446049250313E-16,
+            "error": 4.1300296516055823E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 0.9964384777777778,
+          "speed": 0.8138579250493958,
+          "offset": -0.0001,
+          "inside": true,
+          "exact": 8.904573747777993,
+          "rate": 1.278405039200507,
+          "limit": 1.8011389367129245,
+          "coarse": {
+            "edge": -1,
+            "time": 8.904573747812996,
+            "steps": 90,
+            "energy": 6.827871601444713E-15,
+            "error": 3.5003111520381935E-11
+          },
+          "fine": {
+            "edge": -1,
+            "time": 8.904573747779668,
+            "steps": 495,
+            "energy": 1.1102230246251565E-16,
+            "error": 1.6751044995544362E-12
+          },
+          "flags": [],
+          "increment": 1.7987342414584981,
+          "departure": -0.0024046952544263256
+        },
+        {
+          "threshold": 0.9964384777777778,
+          "speed": 0.8138579250493958,
+          "offset": -0.00001,
+          "inside": true,
+          "exact": 10.705398562351464,
+          "rate": 1.278405039200507,
+          "limit": 1.8011389367129245,
+          "coarse": {
+            "edge": -1,
+            "time": 10.70539856273116,
+            "steps": 105,
+            "energy": 6.9111383282915995E-15,
+            "error": 3.7969627442180354E-10
+          },
+          "fine": {
+            "edge": -1,
+            "time": 10.705398562322292,
+            "steps": 595,
+            "energy": 3.3306690738754696E-16,
+            "error": -2.917133201663091E-11
+          },
+          "flags": [],
+          "increment": 1.800824814542624,
+          "departure": -0.0003141221703004682
+        },
+        {
+          "threshold": 0.9964384777777778,
+          "speed": 0.8138579250493958,
+          "offset": -0.000001,
+          "inside": true,
+          "exact": 12.50649870678478,
+          "rate": 1.278405039200507,
+          "limit": 1.8011389367129245,
+          "coarse": {
+            "edge": -1,
+            "time": 12.50649870988911,
+            "steps": 120,
+            "energy": 6.689093723366568E-15,
+            "error": 3.1043292381127685E-9
+          },
+          "fine": {
+            "edge": -1,
+            "time": 12.506498706909428,
+            "steps": 696,
+            "energy": 1.3877787807814457E-16,
+            "error": 1.2464695942071558E-10
+          },
+          "flags": [],
+          "increment": 1.801100144587135,
+          "departure": -0.00003879212578938862
+        },
+        {
+          "threshold": 0.9964384777777778,
+          "speed": 0.8138579250493958,
+          "offset": -1E-7,
+          "inside": true,
+          "exact": 14.307633026067897,
+          "rate": 1.278405039200507,
+          "limit": 1.8011389367129245,
+          "coarse": {
+            "edge": -1,
+            "time": 14.30763306228328,
+            "steps": 135,
+            "energy": 6.994405055138486E-15,
+            "error": 3.621538269271696E-8
+          },
+          "fine": {
+            "edge": -1,
+            "time": 14.30763302573963,
+            "steps": 796,
+            "energy": 8.326672684688674E-17,
+            "error": -3.282671912074875E-10
+          },
+          "flags": [],
+          "increment": 1.8011343188302025,
+          "departure": -0.000004617882721991151
+        },
+        {
+          "threshold": 0.9964384777777778,
+          "speed": 0.8138579250493958,
+          "offset": -1E-8,
+          "inside": true,
+          "exact": 16.10877142721523,
+          "rate": 1.278405039200507,
+          "limit": 1.8011389367129245,
+          "coarse": {
+            "edge": -1,
+            "time": 16.108771767860777,
+            "steps": 150,
+            "energy": 6.8833827526759706E-15,
+            "error": 3.4064554554902315E-7
+          },
+          "fine": {
+            "edge": -1,
+            "time": 16.1087714441558,
+            "steps": 896,
+            "energy": 2.220446049250313E-16,
+            "error": 1.6940568059453653E-8
+          },
+          "flags": [],
+          "increment": 1.8011384184161692,
+          "departure": -5.182967552919138E-7
+        },
+        {
+          "threshold": 0.9964384777777778,
+          "speed": 0.8138579250493958,
+          "offset": -1E-9,
+          "inside": true,
+          "exact": 17.90991030298931,
+          "rate": 1.278405039200507,
+          "limit": 1.8011389367129245,
+          "coarse": {
+            "edge": -1,
+            "time": 17.90991407111003,
+            "steps": 165,
+            "energy": 6.994405055138486E-15,
+            "error": 0.00000376812072033772
+          },
+          "fine": {
+            "edge": -1,
+            "time": 17.909910862700574,
+            "steps": 996,
+            "energy": 2.220446049250313E-16,
+            "error": 5.597112640032265E-7
+          },
+          "flags": [],
+          "increment": 1.8011394185447749,
+          "departure": 4.818318504185015E-7
+        }
+      ],
+      "flags": []
+    },
+    "turn-11": {
+      "series": [
+        {
+          "threshold": 1.0076344157303372,
+          "speed": 0.8221431783914217,
+          "offset": 0.001,
+          "inside": true,
+          "exact": 7.039268925858801,
+          "rate": 1.2914194847167266,
+          "limit": 1.782987728034101,
+          "coarse": {
+            "edge": 1,
+            "time": 7.03926892585535,
+            "steps": 74,
+            "energy": 5.928590951498336E-14,
+            "error": -3.4514613389546867E-12
+          },
+          "fine": {
+            "edge": 1,
+            "time": 7.039268925858929,
+            "steps": 392,
+            "energy": 1.1102230246251565E-16,
+            "error": 1.2789769243681803E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 1.0076344157303372,
+          "speed": 0.8221431783914217,
+          "offset": 0.0001,
+          "inside": true,
+          "exact": 8.824602732132568,
+          "rate": 1.2914194847167266,
+          "limit": 1.782987728034101,
+          "coarse": {
+            "edge": 1,
+            "time": 8.824602732102422,
+            "steps": 89,
+            "energy": 8.271161533457416E-15,
+            "error": -3.014655192146165E-11
+          },
+          "fine": {
+            "edge": 1,
+            "time": 8.824602732137297,
+            "steps": 491,
+            "energy": 1.942890293094024E-16,
+            "error": 4.728661906483467E-12
+          },
+          "flags": [],
+          "increment": 1.7853338062783681,
+          "departure": 0.0023460782442670247
+        },
+        {
+          "threshold": 1.0076344157303372,
+          "speed": 0.8221431783914217,
+          "offset": 0.00001,
+          "inside": true,
+          "exact": 10.607897330623244,
+          "rate": 1.2914194847167266,
+          "limit": 1.782987728034101,
+          "coarse": {
+            "edge": 1,
+            "time": 10.607897330283333,
+            "steps": 104,
+            "energy": 8.465450562766819E-15,
+            "error": -3.3991121028975613E-10
+          },
+          "fine": {
+            "edge": 1,
+            "time": 10.607897330599643,
+            "steps": 590,
+            "energy": 2.498001805406602E-16,
+            "error": -2.3600676968271728E-11
+          },
+          "flags": [],
+          "increment": 1.783294598462346,
+          "departure": 0.00030687042824495414
+        },
+        {
+          "threshold": 1.0076344157303372,
+          "speed": 0.8221431783914217,
+          "offset": 0.000001,
+          "inside": true,
+          "exact": 12.390922957613478,
+          "rate": 1.2914194847167266,
+          "limit": 1.782987728034101,
+          "coarse": {
+            "edge": 1,
+            "time": 12.390922954787792,
+            "steps": 119,
+            "energy": 8.1601392309949E-15,
+            "error": -2.8256863515707664E-9
+          },
+          "fine": {
+            "edge": 1,
+            "time": 12.390922957883213,
+            "steps": 689,
+            "energy": 1.1102230246251565E-16,
+            "error": 2.6973445699240983E-10
+          },
+          "flags": [],
+          "increment": 1.7830256272835694,
+          "departure": 0.000037899249468287266
+        },
+        {
+          "threshold": 1.0076344157303372,
+          "speed": 0.8221431783914217,
+          "offset": 1E-7,
+          "inside": true,
+          "exact": 14.173915196544735,
+          "rate": 1.2914194847167266,
+          "limit": 1.782987728034101,
+          "coarse": {
+            "edge": 1,
+            "time": 14.173915166809374,
+            "steps": 134,
+            "energy": 7.799316747991725E-15,
+            "error": -2.973536084027728E-8
+          },
+          "fine": {
+            "edge": 1,
+            "time": 14.17391519583122,
+            "steps": 788,
+            "energy": 1.6653345369377348E-16,
+            "error": -7.135145807524168E-10
+          },
+          "flags": [],
+          "increment": 1.782992237948008,
+          "departure": 0.000004509913906991514
+        },
+        {
+          "threshold": 1.0076344157303372,
+          "speed": 0.8221431783914217,
+          "offset": 1E-8,
+          "inside": true,
+          "exact": 15.956903447766352,
+          "rate": 1.2914194847167266,
+          "limit": 1.782987728034101,
+          "coarse": {
+            "edge": 1,
+            "time": 15.956903162539653,
+            "steps": 149,
+            "energy": 7.438494264988549E-15,
+            "error": -2.852266991482111E-7
+          },
+          "fine": {
+            "edge": 1,
+            "time": 15.956903491678919,
+            "steps": 887,
+            "energy": 8.326672684688674E-17,
+            "error": 4.3912566027870525E-8
+          },
+          "flags": [],
+          "increment": 1.782988295847698,
+          "departure": 5.67813596807909E-7
+        },
+        {
+          "threshold": 1.0076344157303372,
+          "speed": 0.8221431783914217,
+          "offset": 1E-9,
+          "inside": true,
+          "exact": 17.739891235328958,
+          "rate": 1.2914194847167266,
+          "limit": 1.782987728034101,
+          "coarse": {
+            "edge": 1,
+            "time": 17.739887704839635,
+            "steps": 164,
+            "energy": 7.049916206369744E-15,
+            "error": -0.0000035304893231113965
+          },
+          "fine": {
+            "edge": 1,
+            "time": 17.739891347090968,
+            "steps": 986,
+            "energy": 3.3306690738754696E-16,
+            "error": 1.1176200942486503E-7
+          },
+          "flags": [],
+          "increment": 1.782987855412049,
+          "departure": 1.273779479671333E-7
+        }
+      ],
+      "flags": []
+    },
+    "pass-13": {
+      "series": [
+        {
+          "threshold": 1.0095699014084507,
+          "speed": 0.8235726262772414,
+          "offset": -0.001,
+          "inside": true,
+          "exact": 7.034231295216095,
+          "rate": 1.293664856205117,
+          "limit": 1.7798930549512892,
+          "coarse": {
+            "edge": -1,
+            "time": 7.034231295219169,
+            "steps": 74,
+            "energy": 7.968625759247061E-14,
+            "error": 3.0739855105821334E-12
+          },
+          "fine": {
+            "edge": -1,
+            "time": 7.034231295216467,
+            "steps": 391,
+            "energy": 2.498001805406602E-16,
+            "error": 3.7214675785435247E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 1.0095699014084507,
+          "speed": 0.8235726262772414,
+          "offset": -0.0001,
+          "inside": true,
+          "exact": 8.811783777488225,
+          "rate": 1.293664856205117,
+          "limit": 1.7798930549512892,
+          "coarse": {
+            "edge": -1,
+            "time": 8.811783777522525,
+            "steps": 89,
+            "energy": 3.0225821845419887E-14,
+            "error": 3.4299674211979436E-11
+          },
+          "fine": {
+            "edge": -1,
+            "time": 8.811783777491458,
+            "steps": 490,
+            "energy": 1.3877787807814457E-16,
+            "error": 3.232969447708456E-12
+          },
+          "flags": [],
+          "increment": 1.7775524822749906,
+          "departure": -0.0023405726762986134
+        },
+        {
+          "threshold": 1.0095699014084507,
+          "speed": 0.8235726262772414,
+          "offset": -0.00001,
+          "inside": true,
+          "exact": 10.591371134771968,
+          "rate": 1.293664856205117,
+          "limit": 1.7798930549512892,
+          "coarse": {
+            "edge": -1,
+            "time": 10.591371135083216,
+            "steps": 104,
+            "energy": 8.770761894538737E-15,
+            "error": 3.112479163291937E-10
+          },
+          "fine": {
+            "edge": -1,
+            "time": 10.591371134762444,
+            "steps": 589,
+            "energy": 1.1102230246251565E-16,
+            "error": -9.524825372864143E-12
+          },
+          "flags": [],
+          "increment": 1.7795873572709855,
+          "departure": -0.00030569768030375144
+        },
+        {
+          "threshold": 1.0095699014084507,
+          "speed": 0.8235726262772414,
+          "offset": -0.000001,
+          "inside": true,
+          "exact": 12.37122644161198,
+          "rate": 1.293664856205117,
+          "limit": 1.7798930549512892,
+          "coarse": {
+            "edge": -1,
+            "time": 12.371226445177168,
+            "steps": 119,
+            "energy": 8.049116928532385E-15,
+            "error": 3.5651872565267695E-9
+          },
+          "fine": {
+            "edge": -1,
+            "time": 12.371226441877088,
+            "steps": 688,
+            "energy": 8.326672684688674E-17,
+            "error": 2.651070474257722E-10
+          },
+          "flags": [],
+          "increment": 1.7798553071146443,
+          "departure": -0.00003774783664489689
+        },
+        {
+          "threshold": 1.0095699014084507,
+          "speed": 0.8235726262772414,
+          "offset": -1E-7,
+          "inside": true,
+          "exact": 14.151115003729114,
+          "rate": 1.293664856205117,
+          "limit": 1.7798930549512892,
+          "coarse": {
+            "edge": -1,
+            "time": 14.151115038181866,
+            "steps": 134,
+            "energy": 7.466249840604178E-15,
+            "error": 3.445275176261475E-8
+          },
+          "fine": {
+            "edge": -1,
+            "time": 14.15111500269835,
+            "steps": 787,
+            "energy": 1.1102230246251565E-16,
+            "error": -1.0307630304851045E-9
+          },
+          "flags": [],
+          "increment": 1.779888560821263,
+          "departure": -0.000004494130026344578
+        },
+        {
+          "threshold": 1.0095699014084507,
+          "speed": 0.8235726262772414,
+          "offset": -1E-8,
+          "inside": true,
+          "exact": 15.931007537592345,
+          "rate": 1.293664856205117,
+          "limit": 1.7798930549512892,
+          "coarse": {
+            "edge": -1,
+            "time": 15.931007879602621,
+            "steps": 149,
+            "energy": 6.8833827526759706E-15,
+            "error": 3.420102760998134E-7
+          },
+          "fine": {
+            "edge": -1,
+            "time": 15.931007580033974,
+            "steps": 886,
+            "energy": 1.6653345369377348E-16,
+            "error": 4.2441628878009396E-8
+          },
+          "flags": [],
+          "increment": 1.7798925773356231,
+          "departure": -4.776156661279174E-7
+        },
+        {
+          "threshold": 1.0095699014084507,
+          "speed": 0.8235726262772414,
+          "offset": -1E-9,
+          "inside": true,
+          "exact": 17.71090053325434,
+          "rate": 1.293664856205117,
+          "limit": 1.7798930549512892,
+          "coarse": {
+            "edge": -1,
+            "time": 17.710903797311516,
+            "steps": 163,
+            "energy": 6.639133687258436E-14,
+            "error": 0.000003264057177432278
+          },
+          "fine": {
+            "edge": -1,
+            "time": 17.710900563169652,
+            "steps": 985,
+            "energy": 1.1102230246251565E-16,
+            "error": 2.9915312893535884E-8
+          },
+          "flags": [],
+          "increment": 1.779892983135678,
+          "departure": -7.181561123559277E-8
+        }
+      ],
+      "flags": []
+    },
+    "turn-5": {
+      "series": [
+        {
+          "threshold": 0.9961717397260273,
+          "speed": 0.8136601904795138,
+          "offset": 0.001,
+          "inside": true,
+          "exact": 7.101789537172418,
+          "rate": 1.2780944384644561,
+          "limit": 1.8015766469967947,
+          "coarse": {
+            "edge": 1,
+            "time": 7.101789537169251,
+            "steps": 75,
+            "energy": 6.5780714209040525E-15,
+            "error": -3.1663560662309465E-12
+          },
+          "fine": {
+            "edge": 1,
+            "time": 7.1017895371729285,
+            "steps": 395,
+            "energy": 2.7755575615628914E-16,
+            "error": 5.10702591327572E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 0.9961717397260273,
+          "speed": 0.8136601904795138,
+          "offset": 0.0001,
+          "inside": true,
+          "exact": 8.905768291733132,
+          "rate": 1.2780944384644561,
+          "limit": 1.8015766469967947,
+          "coarse": {
+            "edge": 1,
+            "time": 8.905768291699617,
+            "steps": 90,
+            "energy": 6.689093723366568E-15,
+            "error": -3.3514524488964526E-11
+          },
+          "fine": {
+            "edge": 1,
+            "time": 8.905768291733848,
+            "steps": 495,
+            "energy": 8.326672684688674E-17,
+            "error": 7.158718062783009E-13
+          },
+          "flags": [],
+          "increment": 1.8039787545609194,
+          "departure": 0.0024021075641247336
+        },
+        {
+          "threshold": 0.9961717397260273,
+          "speed": 0.8136601904795138,
+          "offset": 0.00001,
+          "inside": true,
+          "exact": 10.70765918443119,
+          "rate": 1.2780944384644561,
+          "limit": 1.8015766469967947,
+          "coarse": {
+            "edge": 1,
+            "time": 10.707659184097643,
+            "steps": 105,
+            "energy": 6.800116025829084E-15,
+            "error": -3.3354652373418503E-10
+          },
+          "fine": {
+            "edge": 1,
+            "time": 10.707659184410092,
+            "steps": 596,
+            "energy": 1.942890293094024E-16,
+            "error": -2.1097790181556775E-11
+          },
+          "flags": [],
+          "increment": 1.8018908926762442,
+          "departure": 0.00031424567944959847
+        },
+        {
+          "threshold": 0.9961717397260273,
+          "speed": 0.8136601904795138,
+          "offset": 0.000001,
+          "inside": true,
+          "exact": 12.509274644702836,
+          "rate": 1.2780944384644561,
+          "limit": 1.8015766469967947,
+          "coarse": {
+            "edge": 1,
+            "time": 12.509274641411437,
+            "steps": 120,
+            "energy": 6.855627177060342E-15,
+            "error": -3.2913991532268483E-9
+          },
+          "fine": {
+            "edge": 1,
+            "time": 12.509274645067697,
+            "steps": 696,
+            "energy": 1.942890293094024E-16,
+            "error": 3.6486014209913264E-10
+          },
+          "flags": [],
+          "increment": 1.8016154606576045,
+          "departure": 0.00003881366080982218
+        },
+        {
+          "threshold": 0.9961717397260273,
+          "speed": 0.8136601904795138,
+          "offset": 1E-7,
+          "inside": true,
+          "exact": 14.310855911702205,
+          "rate": 1.2780944384644561,
+          "limit": 1.8015766469967947,
+          "coarse": {
+            "edge": 1,
+            "time": 14.310855878492363,
+            "steps": 135,
+            "energy": 6.827871601444713E-15,
+            "error": -3.3209841987513755E-8
+          },
+          "fine": {
+            "edge": 1,
+            "time": 14.310855908956862,
+            "steps": 796,
+            "energy": 2.220446049250313E-16,
+            "error": -2.7453435080815325E-9
+          },
+          "flags": [],
+          "increment": 1.8015812638891653,
+          "departure": 0.000004616892370634673
+        },
+        {
+          "threshold": 0.9961717397260273,
+          "speed": 0.8136601904795138,
+          "offset": 1E-8,
+          "inside": true,
+          "exact": 16.112433094564334,
+          "rate": 1.2780944384644561,
+          "limit": 1.8015766469967947,
+          "coarse": {
+            "edge": 1,
+            "time": 16.112432742110794,
+            "steps": 150,
+            "energy": 7.049916206369744E-15,
+            "error": -3.5245354013113683E-7
+          },
+          "fine": {
+            "edge": 1,
+            "time": 16.11243308996731,
+            "steps": 896,
+            "energy": 1.6653345369377348E-16,
+            "error": -4.597023206542872E-9
+          },
+          "flags": [],
+          "increment": 1.8015771810104493,
+          "departure": 5.340136546294616E-7
+        },
+        {
+          "threshold": 0.9961717397260273,
+          "speed": 0.8136601904795138,
+          "offset": 1E-9,
+          "inside": true,
+          "exact": 17.914009802534142,
+          "rate": 1.2780944384644561,
+          "limit": 1.8015766469967947,
+          "coarse": {
+            "edge": 1,
+            "time": 17.914006442961043,
+            "steps": 165,
+            "energy": 7.022160630754115E-15,
+            "error": -0.0000033595730997149076
+          },
+          "fine": {
+            "edge": 1,
+            "time": 17.914009303690086,
+            "steps": 996,
+            "energy": 3.0531133177191805E-16,
+            "error": -4.988440558406637E-7
+          },
+          "flags": [],
+          "increment": 1.8015762137227753,
+          "departure": -4.332740193291329E-7
+        }
+      ],
+      "flags": []
+    },
+    "turn-4": {
+      "series": [
+        {
+          "threshold": 0.9955480972222223,
+          "speed": 0.8131978185025069,
+          "offset": 0.001,
+          "inside": true,
+          "exact": 7.1052336628367065,
+          "rate": 1.2773681462613609,
+          "limit": 1.8026009962228355,
+          "coarse": {
+            "edge": 1,
+            "time": 7.105233662833422,
+            "steps": 75,
+            "energy": 6.661338147750939E-15,
+            "error": -3.284483796051063E-12
+          },
+          "fine": {
+            "edge": 1,
+            "time": 7.105233662836817,
+            "steps": 395,
+            "energy": 1.1102230246251565E-16,
+            "error": 1.1013412404281553E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 0.9955480972222223,
+          "speed": 0.8131978185025069,
+          "offset": 0.0001,
+          "inside": true,
+          "exact": 8.910239866953628,
+          "rate": 1.2773681462613609,
+          "limit": 1.8026009962228355,
+          "coarse": {
+            "edge": 1,
+            "time": 8.910239866922849,
+            "steps": 90,
+            "energy": 6.744604874597826E-15,
+            "error": -3.077893495628814E-11
+          },
+          "fine": {
+            "edge": 1,
+            "time": 8.91023986695311,
+            "steps": 496,
+            "energy": 1.942890293094024E-16,
+            "error": -5.169198402654729E-13
+          },
+          "flags": [],
+          "increment": 1.8050062041162942,
+          "departure": 0.0024052078934586607
+        },
+        {
+          "threshold": 0.9955480972222223,
+          "speed": 0.8131978185025069,
+          "offset": 0.00001,
+          "inside": true,
+          "exact": 10.713155517085005,
+          "rate": 1.2773681462613609,
+          "limit": 1.8026009962228355,
+          "coarse": {
+            "edge": 1,
+            "time": 10.71315551676469,
+            "steps": 105,
+            "energy": 6.772360450213455E-15,
+            "error": -3.2031444163749256E-10
+          },
+          "fine": {
+            "edge": 1,
+            "time": 10.713155517121484,
+            "steps": 596,
+            "energy": 1.1102230246251565E-16,
+            "error": 3.6479264053923544E-11
+          },
+          "flags": [],
+          "increment": 1.802915650168373,
+          "departure": 0.0003146539455374242
+        },
+        {
+          "threshold": 0.9955480972222223,
+          "speed": 0.8131978185025069,
+          "offset": 0.000001,
+          "inside": true,
+          "exact": 12.51579537719652,
+          "rate": 1.2773681462613609,
+          "limit": 1.8026009962228355,
+          "coarse": {
+            "edge": 1,
+            "time": 12.515795373921307,
+            "steps": 120,
+            "energy": 6.800116025829084E-15,
+            "error": -3.275212989706233E-9
+          },
+          "fine": {
+            "edge": 1,
+            "time": 12.515795377147233,
+            "steps": 696,
+            "energy": 2.7755575615628914E-16,
+            "error": -4.928679686599935E-11
+          },
+          "flags": [],
+          "increment": 1.8026398600257494,
+          "departure": 0.00003886380291384661
+        },
+        {
+          "threshold": 0.9955480972222223,
+          "speed": 0.8131978185025069,
+          "offset": 1E-7,
+          "inside": true,
+          "exact": 14.318400999462295,
+          "rate": 1.2773681462613609,
+          "limit": 1.8026009962228355,
+          "coarse": {
+            "edge": 1,
+            "time": 14.318400962288317,
+            "steps": 135,
+            "energy": 7.049916206369744E-15,
+            "error": -3.717397767388775E-8
+          },
+          "fine": {
+            "edge": 1,
+            "time": 14.318400994053272,
+            "steps": 796,
+            "energy": 2.7755575615628914E-16,
+            "error": -5.409022563185317E-9
+          },
+          "flags": [],
+          "increment": 1.802605616906039,
+          "departure": 0.000004620683203393483
+        },
+        {
+          "threshold": 0.9955480972222223,
+          "speed": 0.8131978185025069,
+          "offset": 1E-8,
+          "inside": true,
+          "exact": 16.121002532252398,
+          "rate": 1.2773681462613609,
+          "limit": 1.8026009962228355,
+          "coarse": {
+            "edge": 1,
+            "time": 16.12100222206539,
+            "steps": 150,
+            "energy": 6.994405055138486E-15,
+            "error": -3.1018700852314396E-7
+          },
+          "fine": {
+            "edge": 1,
+            "time": 16.121002526519266,
+            "steps": 896,
+            "energy": 1.3877787807814457E-16,
+            "error": -5.733131303031769E-9
+          },
+          "flags": [],
+          "increment": 1.802601532465994,
+          "departure": 5.362431585442806E-7
+        },
+        {
+          "threshold": 0.9955480972222223,
+          "speed": 0.8131978185025069,
+          "offset": 1E-9,
+          "inside": true,
+          "exact": 17.923603589528227,
+          "rate": 1.2773681462613609,
+          "limit": 1.8026009962228355,
+          "coarse": {
+            "edge": 1,
+            "time": 17.92360001685972,
+            "steps": 165,
+            "energy": 7.105427357601002E-15,
+            "error": -0.0000035726685077008824
+          },
+          "fine": {
+            "edge": 1,
+            "time": 17.923603922079337,
+            "steps": 996,
+            "energy": 1.6653345369377348E-16,
+            "error": 3.32551110204804E-7
+          },
+          "flags": [],
+          "increment": 1.802601395560071,
+          "departure": 3.993372355015623E-7
+        }
+      ],
+      "flags": []
+    },
+    "pass-4": {
+      "series": [
+        {
+          "threshold": 0.9955480972222223,
+          "speed": 0.8131978185025069,
+          "offset": -0.001,
+          "inside": true,
+          "exact": 7.110765549815191,
+          "rate": 1.2773681462613609,
+          "limit": 1.8026009962228355,
+          "coarse": {
+            "edge": -1,
+            "time": 7.11076554981881,
+            "steps": 75,
+            "energy": 6.772360450213455E-15,
+            "error": 3.61843888185831E-12
+          },
+          "fine": {
+            "edge": -1,
+            "time": 7.110765549815174,
+            "steps": 396,
+            "energy": 1.1102230246251565E-16,
+            "error": -1.7763568394002505E-14
+          },
+          "flags": []
+        },
+        {
+          "threshold": 0.9955480972222223,
+          "speed": 0.8131978185025069,
+          "offset": -0.0001,
+          "inside": true,
+          "exact": 8.910957416834313,
+          "rate": 1.2773681462613609,
+          "limit": 1.8026009962228355,
+          "coarse": {
+            "edge": -1,
+            "time": 8.910957416866793,
+            "steps": 90,
+            "energy": 6.689093723366568E-15,
+            "error": 3.248068480843358E-11
+          },
+          "fine": {
+            "edge": -1,
+            "time": 8.910957416833696,
+            "steps": 496,
+            "energy": 8.326672684688674E-17,
+            "error": -6.163958232718869E-13
+          },
+          "flags": [],
+          "increment": 1.8001918670185226,
+          "departure": -0.0024091292043129098
+        },
+        {
+          "threshold": 0.9955480972222223,
+          "speed": 0.8131978185025069,
+          "offset": -0.00001,
+          "inside": true,
+          "exact": 10.713243708216378,
+          "rate": 1.2773681462613609,
+          "limit": 1.8026009962228355,
+          "coarse": {
+            "edge": -1,
+            "time": 10.713243708519595,
+            "steps": 105,
+            "energy": 6.800116025829084E-15,
+            "error": 3.0321700705826515E-10
+          },
+          "fine": {
+            "edge": -1,
+            "time": 10.713243708178323,
+            "steps": 596,
+            "energy": 1.3877787807814457E-16,
+            "error": -3.8054892570471566E-11
+          },
+          "flags": [],
+          "increment": 1.8022862913446271,
+          "departure": -0.0003147048782083939
+        },
+        {
+          "threshold": 0.9955480972222223,
+          "speed": 0.8131978185025069,
+          "offset": -0.000001,
+          "inside": true,
+          "exact": 12.51580583992402,
+          "rate": 1.2773681462613609,
+          "limit": 1.8026009962228355,
+          "coarse": {
+            "edge": -1,
+            "time": 12.515805842788836,
+            "steps": 120,
+            "energy": 6.827871601444713E-15,
+            "error": 2.864815940029075E-9
+          },
+          "fine": {
+            "edge": -1,
+            "time": 12.515805839906756,
+            "steps": 696,
+            "energy": 1.1102230246251565E-16,
+            "error": -1.7264412122131034E-11
+          },
+          "flags": [],
+          "increment": 1.8025621317284326,
+          "departure": -0.000038864494402934824
+        },
+        {
+          "threshold": 0.9955480972222223,
+          "speed": 0.8131978185025069,
+          "offset": -1E-7,
+          "inside": true,
+          "exact": 14.318402210096478,
+          "rate": 1.2773681462613609,
+          "limit": 1.8026009962228355,
+          "coarse": {
+            "edge": -1,
+            "time": 14.31840224488901,
+            "steps": 135,
+            "energy": 7.077671781985373E-15,
+            "error": 3.4792531522498393E-8
+          },
+          "fine": {
+            "edge": -1,
+            "time": 14.318402205971122,
+            "steps": 796,
+            "energy": 1.6653345369377348E-16,
+            "error": -4.12535605676112E-9
+          },
+          "flags": [],
+          "increment": 1.8025963660643658,
+          "departure": -0.0000046301584697427955
+        },
+        {
+          "threshold": 0.9955480972222223,
+          "speed": 0.8131978185025069,
+          "offset": -1E-8,
+          "inside": true,
+          "exact": 16.121002669751963,
+          "rate": 1.2773681462613609,
+          "limit": 1.8026009962228355,
+          "coarse": {
+            "edge": -1,
+            "time": 16.121003018991114,
+            "steps": 150,
+            "energy": 7.049916206369744E-15,
+            "error": 3.492391513759685E-7
+          },
+          "fine": {
+            "edge": -1,
+            "time": 16.12100263854508,
+            "steps": 896,
+            "energy": 1.6653345369377348E-16,
+            "error": -3.120688418789541E-8
+          },
+          "flags": [],
+          "increment": 1.802600432573957,
+          "departure": -5.636488784599436E-7
+        },
+        {
+          "threshold": 0.9955480972222223,
+          "speed": 0.8131978185025069,
+          "offset": -1E-9,
+          "inside": true,
+          "exact": 17.9236036049218,
+          "rate": 1.2773681462613609,
+          "limit": 1.8026009962228355,
+          "coarse": {
+            "edge": -1,
+            "time": 17.923606937449307,
+            "steps": 165,
+            "energy": 7.049916206369744E-15,
+            "error": 0.0000033325275055062775
+          },
+          "fine": {
+            "edge": -1,
+            "time": 17.923603920904654,
+            "steps": 996,
+            "energy": 1.3877787807814457E-16,
+            "error": 3.159828523280339E-7
+          },
+          "flags": [],
+          "increment": 1.802601282359575,
+          "departure": 2.861367394135783E-7
+        }
+      ],
+      "flags": []
+    },
+    "pass-12": {
+      "series": [
+        {
+          "threshold": 1.0080059666666668,
+          "speed": 0.8224176518954875,
+          "offset": -0.001,
+          "inside": true,
+          "exact": 7.042658584295621,
+          "rate": 1.2918506266887158,
+          "limit": 1.782392674063297,
+          "coarse": {
+            "edge": -1,
+            "time": 7.042658584299047,
+            "steps": 74,
+            "energy": 7.821521208484228E-14,
+            "error": 3.425704164783383E-12
+          },
+          "fine": {
+            "edge": -1,
+            "time": 7.042658584295785,
+            "steps": 392,
+            "energy": 8.326672684688674E-17,
+            "error": 1.6431300764452317E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 1.0080059666666668,
+          "speed": 0.8224176518954875,
+          "offset": -0.0001,
+          "inside": true,
+          "exact": 8.82270317152986,
+          "rate": 1.2918506266887158,
+          "limit": 1.782392674063297,
+          "coarse": {
+            "edge": -1,
+            "time": 8.822703171561711,
+            "steps": 89,
+            "energy": 4.260480856999038E-14,
+            "error": 3.185185448728589E-11
+          },
+          "fine": {
+            "edge": -1,
+            "time": 8.82270317152794,
+            "steps": 491,
+            "energy": 8.326672684688674E-17,
+            "error": -1.9202417433916708E-12
+          },
+          "flags": [],
+          "increment": 1.7800445872321538,
+          "departure": -0.0023480868311431813
+        },
+        {
+          "threshold": 1.0080059666666668,
+          "speed": 0.8224176518954875,
+          "offset": -0.00001,
+          "inside": true,
+          "exact": 10.60478916094551,
+          "rate": 1.2918506266887158,
+          "limit": 1.782392674063297,
+          "coarse": {
+            "edge": -1,
+            "time": 10.604789161275365,
+            "steps": 104,
+            "energy": 8.465450562766819E-15,
+            "error": 3.298552542219113E-10
+          },
+          "fine": {
+            "edge": -1,
+            "time": 10.604789160902815,
+            "steps": 590,
+            "energy": 2.7755575615628914E-16,
+            "error": -4.269473663498502E-11
+          },
+          "flags": [],
+          "increment": 1.7820859893748757,
+          "departure": -0.00030668468842121044
+        },
+        {
+          "threshold": 1.0080059666666668,
+          "speed": 0.8224176518954875,
+          "offset": -0.000001,
+          "inside": true,
+          "exact": 12.387143964584794,
+          "rate": 1.2918506266887158,
+          "limit": 1.782392674063297,
+          "coarse": {
+            "edge": -1,
+            "time": 12.387143967596954,
+            "steps": 119,
+            "energy": 8.049116928532385E-15,
+            "error": 3.0121594107868077E-9
+          },
+          "fine": {
+            "edge": -1,
+            "time": 12.387143964698387,
+            "steps": 689,
+            "energy": 3.3306690738754696E-16,
+            "error": 1.1359269080912782E-10
+          },
+          "flags": [],
+          "increment": 1.782354803795572,
+          "departure": -0.0000378702677248377
+        },
+        {
+          "threshold": 1.0080059666666668,
+          "speed": 0.8224176518954875,
+          "offset": -1E-7,
+          "inside": true,
+          "exact": 14.169532131220414,
+          "rate": 1.2918506266887158,
+          "limit": 1.782392674063297,
+          "coarse": {
+            "edge": -1,
+            "time": 14.169532162873555,
+            "steps": 134,
+            "energy": 7.743805596760467E-15,
+            "error": 3.165314055308954E-8
+          },
+          "fine": {
+            "edge": -1,
+            "time": 14.169532132463612,
+            "steps": 788,
+            "energy": 1.942890293094024E-16,
+            "error": 1.2431975449089805E-9
+          },
+          "flags": [],
+          "increment": 1.782388167765225,
+          "departure": -0.000004506298072026738
+        },
+        {
+          "threshold": 1.0080059666666668,
+          "speed": 0.8224176518954875,
+          "offset": -1E-8,
+          "inside": true,
+          "exact": 15.951924282500062,
+          "rate": 1.2918506266887158,
+          "limit": 1.782392674063297,
+          "coarse": {
+            "edge": -1,
+            "time": 15.95192460677534,
+            "steps": 149,
+            "energy": 7.16093850883226E-15,
+            "error": 3.2427527685285895E-7
+          },
+          "fine": {
+            "edge": -1,
+            "time": 15.951924255795268,
+            "steps": 887,
+            "energy": 1.942890293094024E-16,
+            "error": -2.6704794819920608E-8
+          },
+          "flags": [],
+          "increment": 1.7823921233316558,
+          "departure": -5.507316411801355E-7
+        },
+        {
+          "threshold": 1.0080059666666668,
+          "speed": 0.8224176518954875,
+          "offset": -1E-9,
+          "inside": true,
+          "exact": 17.734316897080877,
+          "rate": 1.2918506266887158,
+          "limit": 1.782392674063297,
+          "coarse": {
+            "edge": -1,
+            "time": 17.734320232162684,
+            "steps": 164,
+            "energy": 6.994405055138486E-15,
+            "error": 0.000003335081807165352
+          },
+          "fine": {
+            "edge": -1,
+            "time": 17.73431651097619,
+            "steps": 986,
+            "energy": 1.1102230246251565E-16,
+            "error": -3.861046877773333E-7
+          },
+          "flags": [],
+          "increment": 1.7823922551809215,
+          "departure": -4.188823754525117E-7
+        }
+      ],
+      "flags": []
+    },
+    "pass-2": {
+      "series": [
+        {
+          "threshold": 0.9940641296296296,
+          "speed": 0.812097248230694,
+          "offset": -0.001,
+          "inside": true,
+          "exact": 7.118995845554962,
+          "rate": 1.2756393745210173,
+          "limit": 1.8050439167877135,
+          "coarse": {
+            "edge": -1,
+            "time": 7.118995845558478,
+            "steps": 75,
+            "energy": 6.744604874597826E-15,
+            "error": 3.5162983635927958E-12
+          },
+          "fine": {
+            "edge": -1,
+            "time": 7.118995845554759,
+            "steps": 396,
+            "energy": 1.6653345369377348E-16,
+            "error": -2.0339285811132868E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 0.9940641296296296,
+          "speed": 0.812097248230694,
+          "offset": -0.0001,
+          "inside": true,
+          "exact": 8.921623218436329,
+          "rate": 1.2756393745210173,
+          "limit": 1.8050439167877135,
+          "coarse": {
+            "edge": -1,
+            "time": 8.921623218472277,
+            "steps": 90,
+            "energy": 6.8833827526759706E-15,
+            "error": 3.594813335894287E-11
+          },
+          "fine": {
+            "edge": -1,
+            "time": 8.921623218437459,
+            "steps": 496,
+            "energy": 1.6653345369377348E-16,
+            "error": 1.1297629498585593E-12
+          },
+          "flags": [],
+          "increment": 1.8026273728827,
+          "departure": -0.0024165439050134463
+        },
+        {
+          "threshold": 0.9940641296296296,
+          "speed": 0.812097248230694,
+          "offset": -0.00001,
+          "inside": true,
+          "exact": 10.726351455909288,
+          "rate": 1.2756393745210173,
+          "limit": 1.8050439167877135,
+          "coarse": {
+            "edge": -1,
+            "time": 10.72635145624724,
+            "steps": 105,
+            "energy": 7.022160630754115E-15,
+            "error": 3.3795188869589765E-10
+          },
+          "fine": {
+            "edge": -1,
+            "time": 10.726351455878573,
+            "steps": 597,
+            "energy": 1.942890293094024E-16,
+            "error": -3.071498611006973E-11
+          },
+          "flags": [],
+          "increment": 1.8047282374411147,
+          "departure": -0.00031567934659881836
+        },
+        {
+          "threshold": 0.9940641296296296,
+          "speed": 0.812097248230694,
+          "offset": -0.000001,
+          "inside": true,
+          "exact": 12.531356387375773,
+          "rate": 1.2756393745210173,
+          "limit": 1.8050439167877135,
+          "coarse": {
+            "edge": -1,
+            "time": 12.531356390842214,
+            "steps": 120,
+            "energy": 7.049916206369744E-15,
+            "error": 3.466441356181349E-9
+          },
+          "fine": {
+            "edge": -1,
+            "time": 12.5313563875757,
+            "steps": 697,
+            "energy": 1.1102230246251565E-16,
+            "error": 1.999271859176588E-10
+          },
+          "flags": [],
+          "increment": 1.8050049316971268,
+          "departure": -0.00003898509058664068
+        },
+        {
+          "threshold": 0.9940641296296296,
+          "speed": 0.812097248230694,
+          "offset": -1E-7,
+          "inside": true,
+          "exact": 14.336395663695859,
+          "rate": 1.2756393745210173,
+          "limit": 1.8050439167877135,
+          "coarse": {
+            "edge": -1,
+            "time": 14.336395699143656,
+            "steps": 135,
+            "energy": 7.327471962526033E-15,
+            "error": 3.5447797586130037E-8
+          },
+          "fine": {
+            "edge": -1,
+            "time": 14.336395664784005,
+            "steps": 797,
+            "energy": 1.3877787807814457E-16,
+            "error": 1.0881464618250902E-9
+          },
+          "flags": [],
+          "increment": 1.805039277208305,
+          "departure": -0.000004639579408438621
+        },
+        {
+          "threshold": 0.9940641296296296,
+          "speed": 0.812097248230694,
+          "offset": -1E-8,
+          "inside": true,
+          "exact": 16.14143904224082,
+          "rate": 1.2756393745210173,
+          "limit": 1.8050439167877135,
+          "coarse": {
+            "edge": -1,
+            "time": 16.141439402142225,
+            "steps": 150,
+            "energy": 7.438494264988549E-15,
+            "error": 3.5990140645481006E-7
+          },
+          "fine": {
+            "edge": -1,
+            "time": 16.141439012218306,
+            "steps": 897,
+            "energy": 1.6653345369377348E-16,
+            "error": -3.002251247608001E-8
+          },
+          "flags": [],
+          "increment": 1.8050433474343013,
+          "departure": -5.693534121942179E-7
+        },
+        {
+          "threshold": 0.9940641296296296,
+          "speed": 0.812097248230694,
+          "offset": -1E-9,
+          "inside": true,
+          "exact": 17.94648289778463,
+          "rate": 1.2756393745210173,
+          "limit": 1.8050439167877135,
+          "coarse": {
+            "edge": -1,
+            "time": 17.946486383497113,
+            "steps": 165,
+            "energy": 7.605027718682322E-15,
+            "error": 0.0000034857124830978137
+          },
+          "fine": {
+            "edge": -1,
+            "time": 17.94648284429618,
+            "steps": 998,
+            "energy": 1.1102230246251565E-16,
+            "error": -5.348844922536955E-8
+          },
+          "flags": [],
+          "increment": 1.8050438320778746,
+          "departure": -8.47098389211709E-8
+        }
+      ],
+      "flags": []
+    },
+    "pass-3": {
+      "series": [
+        {
+          "threshold": 0.9949188545454546,
+          "speed": 0.8127312066460867,
+          "offset": -0.001,
+          "inside": true,
+          "exact": 7.114252328019007,
+          "rate": 1.276635194071257,
+          "limit": 1.8036359201809098,
+          "coarse": {
+            "edge": -1,
+            "time": 7.114252328022103,
+            "steps": 75,
+            "energy": 6.5780714209040525E-15,
+            "error": 3.0961899710746366E-12
+          },
+          "fine": {
+            "edge": -1,
+            "time": 7.114252328019082,
+            "steps": 396,
+            "energy": 8.326672684688674E-17,
+            "error": 7.460698725481052E-14
+          },
+          "flags": []
+        },
+        {
+          "threshold": 0.9949188545454546,
+          "speed": 0.8127312066460867,
+          "offset": -0.0001,
+          "inside": true,
+          "exact": 8.915475978751717,
+          "rate": 1.276635194071257,
+          "limit": 1.8036359201809098,
+          "coarse": {
+            "edge": -1,
+            "time": 8.915475978785269,
+            "steps": 90,
+            "energy": 6.800116025829084E-15,
+            "error": 3.355182798259193E-11
+          },
+          "fine": {
+            "edge": -1,
+            "time": 8.915475978754728,
+            "steps": 496,
+            "energy": 1.942890293094024E-16,
+            "error": 3.0109248427834245E-12
+          },
+          "flags": [],
+          "increment": 1.801223650735646,
+          "departure": -0.002412269445263737
+        },
+        {
+          "threshold": 0.9949188545454546,
+          "speed": 0.8127312066460867,
+          "offset": -0.00001,
+          "inside": true,
+          "exact": 10.718796781393854,
+          "rate": 1.276635194071257,
+          "limit": 1.8036359201809098,
+          "coarse": {
+            "edge": -1,
+            "time": 10.718796781754715,
+            "steps": 105,
+            "energy": 6.994405055138486E-15,
+            "error": 3.608615628536427E-10
+          },
+          "fine": {
+            "edge": -1,
+            "time": 10.718796781464732,
+            "steps": 596,
+            "energy": 2.7755575615628914E-16,
+            "error": 7.08784142489094E-11
+          },
+          "flags": [],
+          "increment": 1.8033208027100045,
+          "departure": -0.00031511747090529063
+        },
+        {
+          "threshold": 0.9949188545454546,
+          "speed": 0.8127312066460867,
+          "offset": -0.000001,
+          "inside": true,
+          "exact": 12.522393785897748,
+          "rate": 1.276635194071257,
+          "limit": 1.8036359201809098,
+          "coarse": {
+            "edge": -1,
+            "time": 12.52239378919031,
+            "steps": 120,
+            "energy": 6.994405055138486E-15,
+            "error": 3.2925626669566554E-9
+          },
+          "fine": {
+            "edge": -1,
+            "time": 12.522393786298606,
+            "steps": 696,
+            "energy": 2.7755575615628914E-16,
+            "error": 4.008580134495787E-10
+          },
+          "flags": [],
+          "increment": 1.8035970048338736,
+          "departure": -0.000038915347036150294
+        },
+        {
+          "threshold": 0.9949188545454546,
+          "speed": 0.8127312066460867,
+          "offset": -1E-7,
+          "inside": true,
+          "exact": 14.326025073922567,
+          "rate": 1.276635194071257,
+          "limit": 1.8036359201809098,
+          "coarse": {
+            "edge": -1,
+            "time": 14.326025106932434,
+            "steps": 135,
+            "energy": 7.13318293321663E-15,
+            "error": 3.300986683996143E-8
+          },
+          "fine": {
+            "edge": -1,
+            "time": 14.326025077812286,
+            "steps": 797,
+            "energy": 3.3306690738754696E-16,
+            "error": 3.889718769300998E-9
+          },
+          "flags": [],
+          "increment": 1.80363129151368,
+          "departure": -0.0000046286672297224385
+        },
+        {
+          "threshold": 0.9949188545454546,
+          "speed": 0.8127312066460867,
+          "offset": -1E-8,
+          "inside": true,
+          "exact": 16.129660456826592,
+          "rate": 1.276635194071257,
+          "limit": 1.8036359201809098,
+          "coarse": {
+            "edge": -1,
+            "time": 16.129660808294293,
+            "steps": 150,
+            "energy": 7.188694084447889E-15,
+            "error": 3.5146770116512016E-7
+          },
+          "fine": {
+            "edge": -1,
+            "time": 16.129660424977317,
+            "steps": 897,
+            "energy": 1.3877787807814457E-16,
+            "error": -3.184927521715508E-8
+          },
+          "flags": [],
+          "increment": 1.8036353471650308,
+          "departure": -5.730158789685191E-7
+        },
+        {
+          "threshold": 0.9949188545454546,
+          "speed": 0.8127312066460867,
+          "offset": -1E-9,
+          "inside": true,
+          "exact": 17.93329631587366,
+          "rate": 1.276635194071257,
+          "limit": 1.8036359201809098,
+          "coarse": {
+            "edge": -1,
+            "time": 17.93329986200972,
+            "steps": 165,
+            "energy": 7.299716386910404E-15,
+            "error": 0.000003546136060350591
+          },
+          "fine": {
+            "edge": -1,
+            "time": 17.93329625085732,
+            "steps": 997,
+            "energy": 1.1102230246251565E-16,
+            "error": -6.501633720290556E-8
+          },
+          "flags": [],
+          "increment": 1.8036358258800043,
+          "departure": -9.43009055287547E-8
+        }
+      ],
+      "flags": []
+    },
+    "pass-9": {
+      "series": [
+        {
+          "threshold": 1.0063501214953272,
+          "speed": 0.8211942001310859,
+          "offset": -0.001,
+          "inside": true,
+          "exact": 7.051610669077392,
+          "rate": 1.289928833151183,
+          "limit": 1.7850481622067729,
+          "coarse": {
+            "edge": -1,
+            "time": 7.051610669081006,
+            "steps": 74,
+            "energy": 7.369105325949477E-14,
+            "error": 3.6139979897598096E-12
+          },
+          "fine": {
+            "edge": -1,
+            "time": 7.051610669077606,
+            "steps": 392,
+            "energy": 2.220446049250313E-16,
+            "error": 2.1405099914773018E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 1.0063501214953272,
+          "speed": 0.8211942001310859,
+          "offset": -0.0001,
+          "inside": true,
+          "exact": 8.834302752990906,
+          "rate": 1.289928833151183,
+          "limit": 1.7850481622067729,
+          "coarse": {
+            "edge": -1,
+            "time": 8.834302753025518,
+            "steps": 89,
+            "energy": 1.3850032232198828E-14,
+            "error": 3.461231301571388E-11
+          },
+          "fine": {
+            "edge": -1,
+            "time": 8.834302752988359,
+            "steps": 492,
+            "energy": 1.942890293094024E-16,
+            "error": -2.547295707699959E-12
+          },
+          "flags": [],
+          "increment": 1.782692083910753,
+          "departure": -0.0023560782960199145
+        },
+        {
+          "threshold": 1.0063501214953272,
+          "speed": 0.8211942001310859,
+          "offset": -0.00001,
+          "inside": true,
+          "exact": 10.619043180806054,
+          "rate": 1.289928833151183,
+          "limit": 1.7850481622067729,
+          "coarse": {
+            "edge": -1,
+            "time": 10.619043181159517,
+            "steps": 104,
+            "energy": 1.1574075031717257E-14,
+            "error": 3.5346303661754064E-10
+          },
+          "fine": {
+            "edge": -1,
+            "time": 10.619043180829062,
+            "steps": 591,
+            "energy": 1.6653345369377348E-16,
+            "error": 2.3007373783912044E-11
+          },
+          "flags": [],
+          "increment": 1.7847404278407026,
+          "departure": -0.00030773436607023363
+        },
+        {
+          "threshold": 1.0063501214953272,
+          "speed": 0.8211942001310859,
+          "offset": -0.000001,
+          "inside": true,
+          "exact": 12.404053342492654,
+          "rate": 1.289928833151183,
+          "limit": 1.7850481622067729,
+          "coarse": {
+            "edge": -1,
+            "time": 12.404053346144176,
+            "steps": 119,
+            "energy": 8.909539772616881E-15,
+            "error": 3.6515217516353005E-9
+          },
+          "fine": {
+            "edge": -1,
+            "time": 12.404053342214697,
+            "steps": 690,
+            "energy": 1.942890293094024E-16,
+            "error": -2.779572128019936E-10
+          },
+          "flags": [],
+          "increment": 1.7850101613856353,
+          "departure": -0.00003800082113758485
+        },
+        {
+          "threshold": 1.0063501214953272,
+          "speed": 0.8211942001310859,
+          "offset": -1E-7,
+          "inside": true,
+          "exact": 14.189096981749124,
+          "rate": 1.289928833151183,
+          "limit": 1.7850481622067729,
+          "coarse": {
+            "edge": -1,
+            "time": 14.189097014426485,
+            "steps": 134,
+            "energy": 8.1601392309949E-15,
+            "error": 3.2677361261335136E-8
+          },
+          "fine": {
+            "edge": -1,
+            "time": 14.189096981347207,
+            "steps": 789,
+            "energy": 1.1102230246251565E-16,
+            "error": -4.0191672212586127E-10
+          },
+          "flags": [],
+          "increment": 1.7850436391325104,
+          "departure": -0.000004523074262463567
+        },
+        {
+          "threshold": 1.0063501214953272,
+          "speed": 0.8211942001310859,
+          "offset": -1E-8,
+          "inside": true,
+          "exact": 15.974144619368674,
+          "rate": 1.289928833151183,
+          "limit": 1.7850481622067729,
+          "coarse": {
+            "edge": -1,
+            "time": 15.974144995693848,
+            "steps": 149,
+            "energy": 7.771561172376096E-15,
+            "error": 3.763251736899065E-7
+          },
+          "fine": {
+            "edge": -1,
+            "time": 15.974144621695244,
+            "steps": 888,
+            "energy": 8.326672684688674E-17,
+            "error": 2.326569159549763E-9
+          },
+          "flags": [],
+          "increment": 1.7850476403480364,
+          "departure": -5.2185873644639E-7
+        },
+        {
+          "threshold": 1.0063501214953272,
+          "speed": 0.8211942001310859,
+          "offset": -1E-9,
+          "inside": true,
+          "exact": 17.759192721887477,
+          "rate": 1.289928833151183,
+          "limit": 1.7850481622067729,
+          "coarse": {
+            "edge": -1,
+            "time": 17.759196028114285,
+            "steps": 164,
+            "energy": 7.244205235679146E-15,
+            "error": 0.0000033062268087746816
+          },
+          "fine": {
+            "edge": -1,
+            "time": 17.759193131815135,
+            "steps": 987,
+            "energy": 2.220446049250313E-16,
+            "error": 4.099276580404876E-7
+          },
+          "flags": [],
+          "increment": 1.785048510119891,
+          "departure": 3.479131180927908E-7
+        }
+      ],
+      "flags": []
+    },
+    "turn-6": {
+      "series": [
+        {
+          "threshold": 0.9964384777777778,
+          "speed": 0.8138579250493958,
+          "offset": 0.001,
+          "inside": true,
+          "exact": 7.100317807252853,
+          "rate": 1.278405039200507,
+          "limit": 1.8011389367129245,
+          "coarse": {
+            "edge": 1,
+            "time": 7.100317807249619,
+            "steps": 75,
+            "energy": 6.5780714209040525E-15,
+            "error": -3.234745804547856E-12
+          },
+          "fine": {
+            "edge": 1,
+            "time": 7.100317807252783,
+            "steps": 395,
+            "energy": 1.3877787807814457E-16,
+            "error": -7.016609515630989E-14
+          },
+          "flags": []
+        },
+        {
+          "threshold": 0.9964384777777778,
+          "speed": 0.8138579250493958,
+          "offset": 0.0001,
+          "inside": true,
+          "exact": 8.903857527149498,
+          "rate": 1.278405039200507,
+          "limit": 1.8011389367129245,
+          "coarse": {
+            "edge": 1,
+            "time": 8.903857527116216,
+            "steps": 90,
+            "energy": 6.716849298982197E-15,
+            "error": -3.328182174300309E-11
+          },
+          "fine": {
+            "edge": 1,
+            "time": 8.90385752715246,
+            "steps": 495,
+            "energy": 1.6653345369377348E-16,
+            "error": 2.9629632081196178E-12
+          },
+          "flags": [],
+          "increment": 1.8035397198996774,
+          "departure": 0.002400783186752964
+        },
+        {
+          "threshold": 0.9964384777777778,
+          "speed": 0.8138579250493958,
+          "offset": 0.00001,
+          "inside": true,
+          "exact": 10.705310535191506,
+          "rate": 1.278405039200507,
+          "limit": 1.8011389367129245,
+          "coarse": {
+            "edge": 1,
+            "time": 10.70531053486368,
+            "steps": 105,
+            "energy": 6.744604874597826E-15,
+            "error": -3.278266547113162E-10
+          },
+          "fine": {
+            "edge": 1,
+            "time": 10.705310535187138,
+            "steps": 595,
+            "energy": 1.6653345369377348E-16,
+            "error": -4.368061468085216E-12
+          },
+          "flags": [],
+          "increment": 1.8014530080346773,
+          "departure": 0.00031407132175287344
+        },
+        {
+          "threshold": 0.9964384777777778,
+          "speed": 0.8138579250493958,
+          "offset": 0.000001,
+          "inside": true,
+          "exact": 12.506488263559039,
+          "rate": 1.278405039200507,
+          "limit": 1.8011389367129245,
+          "coarse": {
+            "edge": 1,
+            "time": 12.506488260237777,
+            "steps": 120,
+            "energy": 6.772360450213455E-15,
+            "error": -3.321261488054006E-9
+          },
+          "fine": {
+            "edge": 1,
+            "time": 12.506488263704243,
+            "steps": 696,
+            "energy": 1.6653345369377348E-16,
+            "error": 1.4520473712309467E-10
+          },
+          "flags": [],
+          "increment": 1.8011777285171053,
+          "departure": 0.000038791804180871026
+        },
+        {
+          "threshold": 0.9964384777777778,
+          "speed": 0.8138579250493958,
+          "offset": 1E-7,
+          "inside": true,
+          "exact": 14.307631817694356,
+          "rate": 1.278405039200507,
+          "limit": 1.8011389367129245,
+          "coarse": {
+            "edge": 1,
+            "time": 14.30763178502986,
+            "steps": 135,
+            "energy": 6.800116025829084E-15,
+            "error": -3.266449510874736E-8
+          },
+          "fine": {
+            "edge": 1,
+            "time": 14.307631814679558,
+            "steps": 796,
+            "energy": 1.942890293094024E-16,
+            "error": -3.014797300693317E-9
+          },
+          "flags": [],
+          "increment": 1.8011435509753149,
+          "departure": 0.0000046142623904010804
+        },
+        {
+          "threshold": 0.9964384777777778,
+          "speed": 0.8138579250493958,
+          "offset": 1E-8,
+          "inside": true,
+          "exact": 16.108771289972783,
+          "rate": 1.278405039200507,
+          "limit": 1.8011389367129245,
+          "coarse": {
+            "edge": 1,
+            "time": 16.10877094196484,
+            "steps": 150,
+            "energy": 6.772360450213455E-15,
+            "error": -3.480079442397255E-7
+          },
+          "fine": {
+            "edge": 1,
+            "time": 16.108771277349906,
+            "steps": 896,
+            "energy": 1.3877787807814457E-16,
+            "error": -1.2622876965906471E-8
+          },
+          "flags": [],
+          "increment": 1.8011394626703474,
+          "departure": 5.259574229476982E-7
+        },
+        {
+          "threshold": 0.9964384777777778,
+          "speed": 0.8138579250493958,
+          "offset": 1E-9,
+          "inside": true,
+          "exact": 17.909910287624555,
+          "rate": 1.278405039200507,
+          "limit": 1.8011389367129245,
+          "coarse": {
+            "edge": 1,
+            "time": 17.909906914149797,
+            "steps": 165,
+            "energy": 6.9111383282915995E-15,
+            "error": -0.00000337347475820593
+          },
+          "fine": {
+            "edge": 1,
+            "time": 17.909910363114232,
+            "steps": 996,
+            "energy": 1.3877787807814457E-16,
+            "error": 7.54896767318769E-8
+          },
+          "flags": [],
+          "increment": 1.8011390857643264,
+          "departure": 1.4905140188758992E-7
+        }
+      ],
+      "flags": []
+    },
+    "turn-10": {
+      "series": [
+        {
+          "threshold": 1.006671638888889,
+          "speed": 0.8214318075122954,
+          "offset": 0.001,
+          "inside": true,
+          "exact": 7.044463626657492,
+          "rate": 1.2903020659528062,
+          "limit": 1.784531819139368,
+          "coarse": {
+            "edge": 1,
+            "time": 7.044463626654151,
+            "steps": 74,
+            "energy": 5.312417172831374E-14,
+            "error": -3.340439036492171E-12
+          },
+          "fine": {
+            "edge": 1,
+            "time": 7.0444636266581675,
+            "steps": 392,
+            "energy": 2.220446049250313E-16,
+            "error": 6.759037773917953E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 1.006671638888889,
+          "speed": 0.8214318075122954,
+          "offset": 0.0001,
+          "inside": true,
+          "exact": 8.831346161353526,
+          "rate": 1.2903020659528062,
+          "limit": 1.784531819139368,
+          "coarse": {
+            "edge": 1,
+            "time": 8.831346161321479,
+            "steps": 89,
+            "energy": 1.1712852909795402E-14,
+            "error": -3.204725373961992E-11
+          },
+          "fine": {
+            "edge": 1,
+            "time": 8.831346161353162,
+            "steps": 491,
+            "energy": 1.1102230246251565E-16,
+            "error": -3.6415315207705135E-13
+          },
+          "flags": [],
+          "increment": 1.7868825346949944,
+          "departure": 0.0023507155556263815
+        },
+        {
+          "threshold": 1.006671638888889,
+          "speed": 0.8214318075122954,
+          "offset": 0.00001,
+          "inside": true,
+          "exact": 10.616185461230446,
+          "rate": 1.2903020659528062,
+          "limit": 1.784531819139368,
+          "coarse": {
+            "edge": 1,
+            "time": 10.61618546090628,
+            "steps": 104,
+            "energy": 8.382183835919932E-15,
+            "error": -3.241655832653123E-10
+          },
+          "fine": {
+            "edge": 1,
+            "time": 10.61618546125075,
+            "steps": 590,
+            "energy": 1.3877787807814457E-16,
+            "error": 2.0303758674344863E-11
+          },
+          "flags": [],
+          "increment": 1.7848392998975875,
+          "departure": 0.0003074807582195138
+        },
+        {
+          "threshold": 1.006671638888889,
+          "speed": 0.8214318075122954,
+          "offset": 0.000001,
+          "inside": true,
+          "exact": 12.400755254973005,
+          "rate": 1.2903020659528062,
+          "limit": 1.784531819139368,
+          "coarse": {
+            "edge": 1,
+            "time": 12.4007552519143,
+            "steps": 119,
+            "energy": 8.243405957841787E-15,
+            "error": -3.0587052890496125E-9
+          },
+          "fine": {
+            "edge": 1,
+            "time": 12.40075525450446,
+            "steps": 690,
+            "energy": 2.498001805406602E-16,
+            "error": -4.685443144580859E-10
+          },
+          "flags": [],
+          "increment": 1.784569793253711,
+          "departure": 0.00003797411434303122
+        },
+        {
+          "threshold": 1.006671638888889,
+          "speed": 0.8214318075122954,
+          "offset": 1E-7,
+          "inside": true,
+          "exact": 14.185291594035645,
+          "rate": 1.2903020659528062,
+          "limit": 1.784531819139368,
+          "coarse": {
+            "edge": 1,
+            "time": 14.185291564673069,
+            "steps": 134,
+            "energy": 7.91033905045424E-15,
+            "error": -2.9362576370317583E-8
+          },
+          "fine": {
+            "edge": 1,
+            "time": 14.185291592027129,
+            "steps": 789,
+            "energy": 2.498001805406602E-16,
+            "error": -2.008516020168827E-9
+          },
+          "flags": [],
+          "increment": 1.7845363375226686,
+          "departure": 0.000004518383300622375
+        },
+        {
+          "threshold": 1.006671638888889,
+          "speed": 0.8214318075122954,
+          "offset": 1E-8,
+          "inside": true,
+          "exact": 15.969823937411272,
+          "rate": 1.2903020659528062,
+          "limit": 1.784531819139368,
+          "coarse": {
+            "edge": 1,
+            "time": 15.96982364203441,
+            "steps": 149,
+            "energy": 7.549516567451064E-15,
+            "error": -2.9537686252467665E-7
+          },
+          "fine": {
+            "edge": 1,
+            "time": 15.969823957682628,
+            "steps": 888,
+            "energy": 1.1102230246251565E-16,
+            "error": 2.0271356149237363E-8
+          },
+          "flags": [],
+          "increment": 1.7845323656554992,
+          "departure": 5.465161312390165E-7
+        },
+        {
+          "threshold": 1.006671638888889,
+          "speed": 0.8214318075122954,
+          "offset": 1E-9,
+          "inside": true,
+          "exact": 17.754355816198633,
+          "rate": 1.2903020659528062,
+          "limit": 1.784531819139368,
+          "coarse": {
+            "edge": 1,
+            "time": 17.75435211334046,
+            "steps": 164,
+            "energy": 7.327471962526033E-15,
+            "error": -0.000003702858172971446
+          },
+          "fine": {
+            "edge": 1,
+            "time": 17.754356170306753,
+            "steps": 987,
+            "energy": 1.6653345369377348E-16,
+            "error": 3.5410812060376884E-7
+          },
+          "flags": [],
+          "increment": 1.784532212624125,
+          "departure": 3.9348475699974017E-7
+        }
+      ],
+      "flags": []
+    },
+    "pass-8": {
+      "series": [
+        {
+          "threshold": 0.9970320648148148,
+          "speed": 0.8142978978186709,
+          "offset": -0.001,
+          "inside": true,
+          "exact": 7.102560519020741,
+          "rate": 1.2790961468103743,
+          "limit": 1.8001657645016764,
+          "coarse": {
+            "edge": -1,
+            "time": 7.1025605190241805,
+            "steps": 74,
+            "energy": 1.0963452368173421E-14,
+            "error": 3.439915019498585E-12
+          },
+          "fine": {
+            "edge": -1,
+            "time": 7.102560519021101,
+            "steps": 395,
+            "energy": 1.942890293094024E-16,
+            "error": 3.6060043839825084E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 0.9970320648148148,
+          "speed": 0.8142978978186709,
+          "offset": -0.0001,
+          "inside": true,
+          "exact": 8.900324538058635,
+          "rate": 1.2790961468103743,
+          "limit": 1.8001657645016764,
+          "coarse": {
+            "edge": -1,
+            "time": 8.900324538091018,
+            "steps": 90,
+            "energy": 6.63358257213531E-15,
+            "error": 3.2382985182266566E-11
+          },
+          "fine": {
+            "edge": -1,
+            "time": 8.900324538055633,
+            "steps": 495,
+            "energy": 2.498001805406602E-16,
+            "error": -3.0020430585864233E-12
+          },
+          "flags": [],
+          "increment": 1.797764019034532,
+          "departure": -0.002401745467144334
+        },
+        {
+          "threshold": 0.9970320648148148,
+          "speed": 0.8142978978186709,
+          "offset": -0.00001,
+          "inside": true,
+          "exact": 10.700176568065327,
+          "rate": 1.2790961468103743,
+          "limit": 1.8001657645016764,
+          "coarse": {
+            "edge": -1,
+            "time": 10.700176568408574,
+            "steps": 105,
+            "energy": 6.689093723366568E-15,
+            "error": 3.432472084341498E-10
+          },
+          "fine": {
+            "edge": -1,
+            "time": 10.700176568126954,
+            "steps": 595,
+            "energy": 2.220446049250313E-16,
+            "error": 6.162714782931289E-11
+          },
+          "flags": [],
+          "increment": 1.799852030071321,
+          "departure": -0.0003137344303554279
+        },
+        {
+          "threshold": 0.9970320648148148,
+          "speed": 0.8142978978186709,
+          "offset": -0.000001,
+          "inside": true,
+          "exact": 12.500303588341504,
+          "rate": 1.2790961468103743,
+          "limit": 1.8001657645016764,
+          "coarse": {
+            "edge": -1,
+            "time": 12.500303591891603,
+            "steps": 120,
+            "energy": 6.772360450213455E-15,
+            "error": 3.5500988815329038E-9
+          },
+          "fine": {
+            "edge": -1,
+            "time": 12.50030358833538,
+            "steps": 695,
+            "energy": 1.1102230246251565E-16,
+            "error": -6.124878382252064E-12
+          },
+          "flags": [],
+          "increment": 1.800127020208425,
+          "departure": -0.00003874429325145812
+        },
+        {
+          "threshold": 0.9970320648148148,
+          "speed": 0.8142978978186709,
+          "offset": -1E-7,
+          "inside": true,
+          "exact": 14.300464741148064,
+          "rate": 1.2790961468103743,
+          "limit": 1.8001657645016764,
+          "coarse": {
+            "edge": -1,
+            "time": 14.300464772243101,
+            "steps": 135,
+            "energy": 6.5780714209040525E-15,
+            "error": 3.1095037655859414E-8
+          },
+          "fine": {
+            "edge": -1,
+            "time": 14.3004647367052,
+            "steps": 795,
+            "energy": 2.7755575615628914E-16,
+            "error": -4.4428638545923604E-9
+          },
+          "flags": [],
+          "increment": 1.8001611483698206,
+          "departure": -0.000004616131855872396
+        },
+        {
+          "threshold": 0.9970320648148148,
+          "speed": 0.8142978978186709,
+          "offset": -1E-8,
+          "inside": true,
+          "exact": 16.10062997075055,
+          "rate": 1.2790961468103743,
+          "limit": 1.8001657645016764,
+          "coarse": {
+            "edge": -1,
+            "time": 16.10063029959788,
+            "steps": 150,
+            "energy": 6.716849298982197E-15,
+            "error": 3.288473315876672E-7
+          },
+          "fine": {
+            "edge": -1,
+            "time": 16.10062996849732,
+            "steps": 895,
+            "energy": 8.326672684688674E-17,
+            "error": -2.253230491078284E-9
+          },
+          "flags": [],
+          "increment": 1.8001652317921195,
+          "departure": -5.327095569107598E-7
+        },
+        {
+          "threshold": 0.9970320648148148,
+          "speed": 0.8142978978186709,
+          "offset": -1E-9,
+          "inside": true,
+          "exact": 17.900795674389308,
+          "rate": 1.2790961468103743,
+          "limit": 1.8001657645016764,
+          "coarse": {
+            "edge": -1,
+            "time": 17.900799160722542,
+            "steps": 165,
+            "energy": 6.772360450213455E-15,
+            "error": 0.0000034863332345480558
+          },
+          "fine": {
+            "edge": -1,
+            "time": 17.90079530457415,
+            "steps": 995,
+            "energy": 2.220446049250313E-16,
+            "error": -3.6981515805223353E-7
+          },
+          "flags": [],
+          "increment": 1.8001653360768302,
+          "departure": -4.2842484626604005E-7
+        }
+      ],
+      "flags": []
+    },
+    "tests": {
+      "tests": 3,
+      "flags": []
+    },
+    "turn-2": {
+      "series": [
+        {
+          "threshold": 0.9940641296296296,
+          "speed": 0.812097248230694,
+          "offset": 0.001,
+          "inside": true,
+          "exact": 7.113446921669216,
+          "rate": 1.2756393745210173,
+          "limit": 1.8050439167877135,
+          "coarse": {
+            "edge": 1,
+            "time": 7.1134469216659255,
+            "steps": 75,
+            "energy": 6.772360450213455E-15,
+            "error": -3.290701044988964E-12
+          },
+          "fine": {
+            "edge": 1,
+            "time": 7.113446921669495,
+            "steps": 396,
+            "energy": 1.3877787807814457E-16,
+            "error": 2.788880237858393E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 0.9940641296296296,
+          "speed": 0.812097248230694,
+          "offset": 0.0001,
+          "inside": true,
+          "exact": 8.920903445586905,
+          "rate": 1.2756393745210173,
+          "limit": 1.8050439167877135,
+          "coarse": {
+            "edge": 1,
+            "time": 8.920903445554298,
+            "steps": 90,
+            "energy": 6.827871601444713E-15,
+            "error": -3.2606806144031E-11
+          },
+          "fine": {
+            "edge": 1,
+            "time": 8.920903445588097,
+            "steps": 496,
+            "energy": 1.942890293094024E-16,
+            "error": 1.191935439237568E-12
+          },
+          "flags": [],
+          "increment": 1.807456523918602,
+          "departure": 0.0024126071308885333
+        },
+        {
+          "threshold": 0.9940641296296296,
+          "speed": 0.812097248230694,
+          "offset": 0.00001,
+          "inside": true,
+          "exact": 10.7262629905531,
+          "rate": 1.2756393745210173,
+          "limit": 1.8050439167877135,
+          "coarse": {
+            "edge": 1,
+            "time": 10.726262990214826,
+            "steps": 105,
+            "energy": 6.994405055138486E-15,
+            "error": -3.382734092838291E-10
+          },
+          "fine": {
+            "edge": 1,
+            "time": 10.72626299051438,
+            "steps": 597,
+            "energy": 2.220446049250313E-16,
+            "error": -3.871925002840726E-11
+          },
+          "flags": [],
+          "increment": 1.805359544926283,
+          "departure": 0.00031562813856944594
+        },
+        {
+          "threshold": 0.9940641296296296,
+          "speed": 0.812097248230694,
+          "offset": 0.000001,
+          "inside": true,
+          "exact": 12.531345892032993,
+          "rate": 1.2756393745210173,
+          "limit": 1.8050439167877135,
+          "coarse": {
+            "edge": 1,
+            "time": 12.531345888717153,
+            "steps": 120,
+            "energy": 7.077671781985373E-15,
+            "error": -3.3158400469801563E-9
+          },
+          "fine": {
+            "edge": 1,
+            "time": 12.53134589238793,
+            "steps": 697,
+            "energy": 1.3877787807814457E-16,
+            "error": 3.5493741279424285E-10
+          },
+          "flags": [],
+          "increment": 1.8050829018735506,
+          "departure": 0.00003898508583710658
+        },
+        {
+          "threshold": 0.9940641296296296,
+          "speed": 0.812097248230694,
+          "offset": 1E-7,
+          "inside": true,
+          "exact": 14.336394449280865,
+          "rate": 1.2756393745210173,
+          "limit": 1.8050439167877135,
+          "coarse": {
+            "edge": 1,
+            "time": 14.3363944132241,
+            "steps": 135,
+            "energy": 7.271960811294775E-15,
+            "error": -3.605676468509955E-8
+          },
+          "fine": {
+            "edge": 1,
+            "time": 14.336394451699194,
+            "steps": 797,
+            "energy": 1.6653345369377348E-16,
+            "error": 2.418328648445822E-9
+          },
+          "flags": [],
+          "increment": 1.8050485593112633,
+          "departure": 0.00000464252354981376
+        },
+        {
+          "threshold": 0.9940641296296296,
+          "speed": 0.812097248230694,
+          "offset": 1E-8,
+          "inside": true,
+          "exact": 16.14143890431125,
+          "rate": 1.2756393745210173,
+          "limit": 1.8050439167877135,
+          "coarse": {
+            "edge": 1,
+            "time": 16.14143855228896,
+            "steps": 150,
+            "energy": 7.355227538141662E-15,
+            "error": -3.5202229042852196E-7
+          },
+          "fine": {
+            "edge": 1,
+            "time": 16.14143890042134,
+            "steps": 897,
+            "energy": 1.1102230246251565E-16,
+            "error": -3.889912392196493E-9
+          },
+          "flags": [],
+          "increment": 1.8050444487221444,
+          "departure": 5.31934430947345E-7
+        },
+        {
+          "threshold": 0.9940641296296296,
+          "speed": 0.812097248230694,
+          "offset": 1E-9,
+          "inside": true,
+          "exact": 17.946482882342867,
+          "rate": 1.2756393745210173,
+          "limit": 1.8050439167877135,
+          "coarse": {
+            "edge": 1,
+            "time": 17.946479349833766,
+            "steps": 165,
+            "energy": 7.438494264988549E-15,
+            "error": -0.000003532509101233927
+          },
+          "fine": {
+            "edge": 1,
+            "time": 17.946482551216697,
+            "steps": 998,
+            "energy": 1.1102230246251565E-16,
+            "error": -3.311261700389423E-7
+          },
+          "flags": [],
+          "increment": 1.8050436507953584,
+          "departure": -2.6599235503077523E-7
+        }
+      ],
+      "flags": []
+    },
+    "turn-8": {
+      "series": [
+        {
+          "threshold": 0.9970320648148148,
+          "speed": 0.8142978978186709,
+          "offset": 0.001,
+          "inside": true,
+          "exact": 7.097045597684133,
+          "rate": 1.2790961468103743,
+          "limit": 1.8001657645016764,
+          "coarse": {
+            "edge": 1,
+            "time": 7.097045597680638,
+            "steps": 75,
+            "energy": 6.744604874597826E-15,
+            "error": -3.4949820815199928E-12
+          },
+          "fine": {
+            "edge": 1,
+            "time": 7.097045597684419,
+            "steps": 395,
+            "energy": 2.7755575615628914E-16,
+            "error": 2.859934511434403E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 0.9970320648148148,
+          "speed": 0.8142978978186709,
+          "offset": 0.0001,
+          "inside": true,
+          "exact": 8.899609201718492,
+          "rate": 1.2790961468103743,
+          "limit": 1.8001657645016764,
+          "coarse": {
+            "edge": 1,
+            "time": 8.899609201682278,
+            "steps": 90,
+            "energy": 6.772360450213455E-15,
+            "error": -3.6214586884852906E-11
+          },
+          "fine": {
+            "edge": 1,
+            "time": 8.899609201716483,
+            "steps": 495,
+            "energy": 1.6653345369377348E-16,
+            "error": -2.0090595853616833E-12
+          },
+          "flags": [],
+          "increment": 1.8025636040320645,
+          "departure": 0.0023978395303880795
+        },
+        {
+          "threshold": 0.9970320648148148,
+          "speed": 0.8142978978186709,
+          "offset": 0.00001,
+          "inside": true,
+          "exact": 10.700088649985785,
+          "rate": 1.2790961468103743,
+          "limit": 1.8001657645016764,
+          "coarse": {
+            "edge": 1,
+            "time": 10.700088649630793,
+            "steps": 105,
+            "energy": 6.716849298982197E-15,
+            "error": -3.5499247985626425E-10
+          },
+          "fine": {
+            "edge": 1,
+            "time": 10.70008864997732,
+            "steps": 595,
+            "energy": 8.326672684688674E-17,
+            "error": -8.466116696581594E-12
+          },
+          "flags": [],
+          "increment": 1.8004794482608357,
+          "departure": 0.0003136837591593
+        },
+        {
+          "threshold": 0.9970320648148148,
+          "speed": 0.8142978978186709,
+          "offset": 0.000001,
+          "inside": true,
+          "exact": 12.500293158088963,
+          "rate": 1.2790961468103743,
+          "limit": 1.8001657645016764,
+          "coarse": {
+            "edge": 1,
+            "time": 12.50029315479972,
+            "steps": 120,
+            "energy": 6.661338147750939E-15,
+            "error": -3.2892426560238164E-9
+          },
+          "fine": {
+            "edge": 1,
+            "time": 12.500293157830304,
+            "steps": 695,
+            "energy": 1.942890293094024E-16,
+            "error": -2.5865887209874927E-10
+          },
+          "flags": [],
+          "increment": 1.8002045078529854,
+          "departure": 0.00003874335130893414
+        },
+        {
+          "threshold": 0.9970320648148148,
+          "speed": 0.8142978978186709,
+          "offset": 1E-7,
+          "inside": true,
+          "exact": 14.300463534278348,
+          "rate": 1.2790961468103743,
+          "limit": 1.8001657645016764,
+          "coarse": {
+            "edge": 1,
+            "time": 14.30046349990966,
+            "steps": 135,
+            "energy": 6.661338147750939E-15,
+            "error": -3.4368689227903815E-8
+          },
+          "fine": {
+            "edge": 1,
+            "time": 14.300463540236146,
+            "steps": 795,
+            "energy": 2.7755575615628914E-16,
+            "error": 5.957797810651755E-9
+          },
+          "flags": [],
+          "increment": 1.8001703824058417,
+          "departure": 0.000004617904165282738
+        },
+        {
+          "threshold": 0.9970320648148148,
+          "speed": 0.8142978978186709,
+          "offset": 1E-8,
+          "inside": true,
+          "exact": 16.100629833679136,
+          "rate": 1.2790961468103743,
+          "limit": 1.8001657645016764,
+          "coarse": {
+            "edge": 1,
+            "time": 16.100629483014593,
+            "steps": 150,
+            "energy": 6.744604874597826E-15,
+            "error": -3.506645427364674E-7
+          },
+          "fine": {
+            "edge": 1,
+            "time": 16.10062979778041,
+            "steps": 895,
+            "energy": 3.0531133177191805E-16,
+            "error": -3.589872576981179E-8
+          },
+          "flags": [],
+          "increment": 1.800166257544264,
+          "departure": 4.93042587645931E-7
+        },
+        {
+          "threshold": 0.9970320648148148,
+          "speed": 0.8142978978186709,
+          "offset": 1E-9,
+          "inside": true,
+          "exact": 17.900795659043723,
+          "rate": 1.2790961468103743,
+          "limit": 1.8001657645016764,
+          "coarse": {
+            "edge": 1,
+            "time": 17.900792048675278,
+            "steps": 165,
+            "energy": 6.689093723366568E-15,
+            "error": -0.0000036103684450949913
+          },
+          "fine": {
+            "edge": 1,
+            "time": 17.900795137321328,
+            "steps": 995,
+            "energy": 1.942890293094024E-16,
+            "error": -5.217223950637617E-7
+          },
+          "flags": [],
+          "increment": 1.8001653395409178,
+          "departure": -4.249607585826709E-7
+        }
+      ],
+      "flags": []
+    },
+    "turn-1": {
+      "series": [
+        {
+          "threshold": 0.992446945945946,
+          "speed": 0.810897321263609,
+          "offset": 0.001,
+          "inside": true,
+          "exact": 7.1224262983361575,
+          "rate": 1.2737545336486982,
+          "limit": 1.807714934209686,
+          "coarse": {
+            "edge": 1,
+            "time": 7.122426298332791,
+            "steps": 75,
+            "energy": 6.8833827526759706E-15,
+            "error": -3.3661962106634746E-12
+          },
+          "fine": {
+            "edge": 1,
+            "time": 7.122426298335683,
+            "steps": 396,
+            "energy": 3.608224830031759E-16,
+            "error": -4.742872761198669E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 0.992446945945946,
+          "speed": 0.810897321263609,
+          "offset": 0.0001,
+          "inside": true,
+          "exact": 8.93256193850923,
+          "rate": 1.2737545336486982,
+          "limit": 1.807714934209686,
+          "coarse": {
+            "edge": 1,
+            "time": 8.93256193847431,
+            "steps": 90,
+            "energy": 7.13318293321663E-15,
+            "error": -3.4919622748930124E-11
+          },
+          "fine": {
+            "edge": 1,
+            "time": 8.932561938509808,
+            "steps": 497,
+            "energy": 3.608224830031759E-16,
+            "error": 5.790923296444817E-13
+          },
+          "flags": [],
+          "increment": 1.810135640174125,
+          "departure": 0.002420705964438996
+        },
+        {
+          "threshold": 0.992446945945946,
+          "speed": 0.810897321263609,
+          "offset": 0.00001,
+          "inside": true,
+          "exact": 10.740593567355486,
+          "rate": 1.2737545336486982,
+          "limit": 1.807714934209686,
+          "coarse": {
+            "edge": 1,
+            "time": 10.740593567051107,
+            "steps": 105,
+            "energy": 6.994405055138486E-15,
+            "error": -3.043787444312329E-10
+          },
+          "fine": {
+            "edge": 1,
+            "time": 10.74059356737764,
+            "steps": 597,
+            "energy": 1.3877787807814457E-16,
+            "error": 2.2154722500999924E-11
+          },
+          "flags": [],
+          "increment": 1.8080316288678322,
+          "departure": 0.00031669465814609943
+        },
+        {
+          "threshold": 0.992446945945946,
+          "speed": 0.810897321263609,
+          "offset": 0.000001,
+          "inside": true,
+          "exact": 12.548347618496908,
+          "rate": 1.2737545336486982,
+          "limit": 1.807714934209686,
+          "coarse": {
+            "edge": 1,
+            "time": 12.548347614800859,
+            "steps": 120,
+            "energy": 7.327471962526033E-15,
+            "error": -3.6960496885285465E-9
+          },
+          "fine": {
+            "edge": 1,
+            "time": 12.54834761871427,
+            "steps": 698,
+            "energy": 2.498001805406602E-16,
+            "error": 2.1736212829637225E-10
+          },
+          "flags": [],
+          "increment": 1.8077540513366301,
+          "departure": 0.00003911712694404379
+        },
+        {
+          "threshold": 0.992446945945946,
+          "speed": 0.810897321263609,
+          "offset": 1E-7,
+          "inside": true,
+          "exact": 14.356067208949229,
+          "rate": 1.2737545336486982,
+          "limit": 1.807714934209686,
+          "coarse": {
+            "edge": 1,
+            "time": 14.356067181362468,
+            "steps": 135,
+            "energy": 7.271960811294775E-15,
+            "error": -2.758676131975335E-8
+          },
+          "fine": {
+            "edge": 1,
+            "time": 14.356067207384061,
+            "steps": 798,
+            "energy": 1.6653345369377348E-16,
+            "error": -1.565167551120794E-9
+          },
+          "flags": [],
+          "increment": 1.8077195886697908,
+          "departure": 0.000004654460104669411
+        },
+        {
+          "threshold": 0.992446945945946,
+          "speed": 0.810897321263609,
+          "offset": 1E-8,
+          "inside": true,
+          "exact": 16.16378268323567,
+          "rate": 1.2737545336486982,
+          "limit": 1.807714934209686,
+          "coarse": {
+            "edge": 1,
+            "time": 16.163782367383913,
+            "steps": 150,
+            "energy": 7.799316747991725E-15,
+            "error": -3.158517571932862E-7
+          },
+          "fine": {
+            "edge": 1,
+            "time": 16.163782709030645,
+            "steps": 899,
+            "energy": 1.1102230246251565E-16,
+            "error": 2.579497504484607E-8
+          },
+          "flags": [],
+          "increment": 1.8077155016465838,
+          "departure": 5.674368976915645E-7
+        },
+        {
+          "threshold": 0.992446945945946,
+          "speed": 0.810897321263609,
+          "offset": 1E-9,
+          "inside": true,
+          "exact": 17.971497678898256,
+          "rate": 1.2737545336486982,
+          "limit": 1.807714934209686,
+          "coarse": {
+            "edge": 1,
+            "time": 17.971494783952107,
+            "steps": 165,
+            "energy": 7.827072323607354E-15,
+            "error": -0.0000028949461494676143
+          },
+          "fine": {
+            "edge": 1,
+            "time": 17.971497653335916,
+            "steps": 999,
+            "energy": 2.220446049250313E-16,
+            "error": -2.5562339800444533E-8
+          },
+          "flags": [],
+          "increment": 1.8077149443052711,
+          "departure": 1.0095585034619603E-8
+        }
+      ],
+      "flags": []
+    },
+    "turn-9": {
+      "series": [
+        {
+          "threshold": 1.0063501214953272,
+          "speed": 0.8211942001310859,
+          "offset": 0.001,
+          "inside": true,
+          "exact": 7.046200674608674,
+          "rate": 1.289928833151183,
+          "limit": 1.7850481622067729,
+          "coarse": {
+            "edge": 1,
+            "time": 7.046200674605383,
+            "steps": 74,
+            "energy": 5.08759701034478E-14,
+            "error": -3.290701044988964E-12
+          },
+          "fine": {
+            "edge": 1,
+            "time": 7.046200674608742,
+            "steps": 392,
+            "energy": 1.3877787807814457E-16,
+            "error": 6.838973831690964E-14
+          },
+          "flags": []
+        },
+        {
+          "threshold": 1.0063501214953272,
+          "speed": 0.8211942001310859,
+          "offset": 0.0001,
+          "inside": true,
+          "exact": 8.833601103764952,
+          "rate": 1.289928833151183,
+          "limit": 1.7850481622067729,
+          "coarse": {
+            "edge": 1,
+            "time": 8.833601103731556,
+            "steps": 89,
+            "energy": 1.4904744105592727E-14,
+            "error": -3.339550858072471E-11
+          },
+          "fine": {
+            "edge": 1,
+            "time": 8.833601103765627,
+            "steps": 491,
+            "energy": 1.3877787807814457E-16,
+            "error": 6.750155989720952E-13
+          },
+          "flags": [],
+          "increment": 1.787400429156885,
+          "departure": 0.0023522669501121474
+        },
+        {
+          "threshold": 1.0063501214953272,
+          "speed": 0.8211942001310859,
+          "offset": 0.00001,
+          "inside": true,
+          "exact": 10.618956950881534,
+          "rate": 1.289928833151183,
+          "limit": 1.7850481622067729,
+          "coarse": {
+            "edge": 1,
+            "time": 10.618956950529945,
+            "steps": 104,
+            "energy": 1.149080830487037E-14,
+            "error": -3.5158898015197337E-10
+          },
+          "fine": {
+            "edge": 1,
+            "time": 10.618956950857239,
+            "steps": 591,
+            "energy": 1.1102230246251565E-16,
+            "error": -2.4295232492477226E-11
+          },
+          "flags": [],
+          "increment": 1.785355847091612,
+          "departure": 0.00030768488483912115
+        },
+        {
+          "threshold": 1.0063501214953272,
+          "speed": 0.8211942001310859,
+          "offset": 0.000001,
+          "inside": true,
+          "exact": 12.404043112999979,
+          "rate": 1.289928833151183,
+          "limit": 1.7850481622067729,
+          "coarse": {
+            "edge": 1,
+            "time": 12.404043109547471,
+            "steps": 119,
+            "energy": 8.881784197001252E-15,
+            "error": -3.4525076131330934E-9
+          },
+          "fine": {
+            "edge": 1,
+            "time": 12.404043113221968,
+            "steps": 690,
+            "energy": 8.326672684688674E-17,
+            "error": 2.219895378630099E-10
+          },
+          "flags": [],
+          "increment": 1.7850861623647294,
+          "departure": 0.00003800015795651923
+        },
+        {
+          "threshold": 1.0063501214953272,
+          "speed": 0.8211942001310859,
+          "offset": 1E-7,
+          "inside": true,
+          "exact": 14.189095798149834,
+          "rate": 1.289928833151183,
+          "limit": 1.7850481622067729,
+          "coarse": {
+            "edge": 1,
+            "time": 14.189095767647917,
+            "steps": 134,
+            "energy": 7.965850201685498E-15,
+            "error": -3.050191743625419E-8
+          },
+          "fine": {
+            "edge": 1,
+            "time": 14.189095797497734,
+            "steps": 789,
+            "energy": 1.1102230246251565E-16,
+            "error": -6.521005957438319E-10
+          },
+          "flags": [],
+          "increment": 1.7850526842757652,
+          "departure": 0.000004522068992374173
+        },
+        {
+          "threshold": 1.0063501214953272,
+          "speed": 0.8211942001310859,
+          "offset": 1E-8,
+          "inside": true,
+          "exact": 15.974144484943743,
+          "rate": 1.289928833151183,
+          "limit": 1.7850481622067729,
+          "coarse": {
+            "edge": 1,
+            "time": 15.97414415409875,
+            "steps": 149,
+            "energy": 7.716050021144838E-15,
+            "error": -3.3084499229119047E-7
+          },
+          "fine": {
+            "edge": 1,
+            "time": 15.97414448756692,
+            "steps": 888,
+            "energy": 1.3877787807814457E-16,
+            "error": 2.6231763428086197E-9
+          },
+          "flags": [],
+          "increment": 1.7850486900691855,
+          "departure": 5.278624126692222E-7
+        },
+        {
+          "threshold": 1.0063501214953272,
+          "speed": 0.8211942001310859,
+          "offset": 1E-9,
+          "inside": true,
+          "exact": 17.75919270683848,
+          "rate": 1.289928833151183,
+          "limit": 1.7850481622067729,
+          "coarse": {
+            "edge": 1,
+            "time": 17.759189257374192,
+            "steps": 164,
+            "energy": 7.299716386910404E-15,
+            "error": -0.0000034494642875415593
+          },
+          "fine": {
+            "edge": 1,
+            "time": 17.759192541622028,
+            "steps": 987,
+            "energy": 1.942890293094024E-16,
+            "error": -1.652164520749011E-7
+          },
+          "flags": [],
+          "increment": 1.7850480540551086,
+          "departure": -1.0815166429090084E-7
+        }
+      ],
+      "flags": []
+    },
+    "pass-0": {
+      "series": [
+        {
+          "threshold": 0.9910961944444444,
+          "speed": 0.8098946374782273,
+          "offset": -0.001,
+          "inside": true,
+          "exact": 7.135532657568667,
+          "rate": 1.2721795216416838,
+          "limit": 1.8099529616878878,
+          "coarse": {
+            "edge": -1,
+            "time": 7.135532657572319,
+            "steps": 75,
+            "energy": 6.8833827526759706E-15,
+            "error": 3.652189661806915E-12
+          },
+          "fine": {
+            "edge": -1,
+            "time": 7.135532657568735,
+            "steps": 397,
+            "energy": 8.326672684688674E-17,
+            "error": 6.838973831690964E-14
+          },
+          "flags": []
+        },
+        {
+          "threshold": 0.9910961944444444,
+          "speed": 0.8098946374782273,
+          "offset": -0.0001,
+          "inside": true,
+          "exact": 8.943054152336087,
+          "rate": 1.2721795216416838,
+          "limit": 1.8099529616878878,
+          "coarse": {
+            "edge": -1,
+            "time": 8.94305415237071,
+            "steps": 90,
+            "energy": 7.022160630754115E-15,
+            "error": 3.462297115675028E-11
+          },
+          "fine": {
+            "edge": -1,
+            "time": 8.943054152333579,
+            "steps": 498,
+            "energy": 2.498001805406602E-16,
+            "error": -2.5082158572331537E-12
+          },
+          "flags": [],
+          "increment": 1.8075214947648437,
+          "departure": -0.002431466923044079
+        },
+        {
+          "threshold": 0.9910961944444444,
+          "speed": 0.8098946374782273,
+          "offset": -0.00001,
+          "inside": true,
+          "exact": 10.752689473279814,
+          "rate": 1.2721795216416838,
+          "limit": 1.8099529616878878,
+          "coarse": {
+            "edge": -1,
+            "time": 10.752689473599508,
+            "steps": 105,
+            "energy": 7.13318293321663E-15,
+            "error": 3.196944931005419E-10
+          },
+          "fine": {
+            "edge": -1,
+            "time": 10.75268947326688,
+            "steps": 598,
+            "energy": 1.3877787807814457E-16,
+            "error": -1.2933654147673224E-11
+          },
+          "flags": [],
+          "increment": 1.8096353209333014,
+          "departure": -0.0003176407545864013
+        },
+        {
+          "threshold": 0.9910961944444444,
+          "speed": 0.8098946374782273,
+          "offset": -0.000001,
+          "inside": true,
+          "exact": 12.562603206473192,
+          "rate": 1.2721795216416838,
+          "limit": 1.8099529616878878,
+          "coarse": {
+            "edge": -1,
+            "time": 12.562603209898645,
+            "steps": 120,
+            "energy": 7.605027718682322E-15,
+            "error": 3.4254536984690276E-9
+          },
+          "fine": {
+            "edge": -1,
+            "time": 12.562603206671703,
+            "steps": 699,
+            "energy": 1.3877787807814457E-16,
+            "error": 1.985114295166568E-10
+          },
+          "flags": [],
+          "increment": 1.809913733404823,
+          "departure": -0.00003922828306479609
+        },
+        {
+          "threshold": 0.9910961944444444,
+          "speed": 0.8098946374782273,
+          "offset": -1E-7,
+          "inside": true,
+          "exact": 14.372551498671516,
+          "rate": 1.2721795216416838,
+          "limit": 1.8099529616878878,
+          "coarse": {
+            "edge": -1,
+            "time": 14.372551531386678,
+            "steps": 135,
+            "energy": 7.743805596760467E-15,
+            "error": 3.2715162134877573E-8
+          },
+          "fine": {
+            "edge": -1,
+            "time": 14.37255149936479,
+            "steps": 799,
+            "energy": 1.3877787807814457E-16,
+            "error": 6.93272994567451E-10
+          },
+          "flags": [],
+          "increment": 1.809948292693086,
+          "departure": -0.000004668994801670934
+        },
+        {
+          "threshold": 0.9910961944444444,
+          "speed": 0.8098946374782273,
+          "offset": -1E-8,
+          "inside": true,
+          "exact": 16.182503918743972,
+          "rate": 1.2721795216416838,
+          "limit": 1.8099529616878878,
+          "coarse": {
+            "edge": -1,
+            "time": 16.182504269452135,
+            "steps": 150,
+            "energy": 7.965850201685498E-15,
+            "error": 3.507081629550157E-7
+          },
+          "fine": {
+            "edge": -1,
+            "time": 16.182503912866615,
+            "steps": 900,
+            "energy": 1.1102230246251565E-16,
+            "error": -5.877357267536354E-9
+          },
+          "flags": [],
+          "increment": 1.8099524135018257,
+          "departure": -5.481860620992762E-7
+        },
+        {
+          "threshold": 0.9910961944444444,
+          "speed": 0.8098946374782273,
+          "offset": -1E-9,
+          "inside": true,
+          "exact": 17.992456818803642,
+          "rate": 1.2721795216416838,
+          "limit": 1.8099529616878878,
+          "coarse": {
+            "edge": -1,
+            "time": 17.99246010302554,
+            "steps": 165,
+            "energy": 8.382183835919932E-15,
+            "error": 0.0000032842218971040893
+          },
+          "fine": {
+            "edge": -1,
+            "time": 17.992456789348736,
+            "steps": 1000,
+            "energy": 1.3877787807814457E-16,
+            "error": -2.945490606975909E-8
+          },
+          "flags": [],
+          "increment": 1.8099528764821216,
+          "departure": -8.520576622039755E-8
+        }
+      ],
+      "flags": []
+    },
+    "turn-12": {
+      "series": [
+        {
+          "threshold": 1.0080059666666668,
+          "speed": 0.8224176518954875,
+          "offset": 0.001,
+          "inside": true,
+          "exact": 7.037266950872423,
+          "rate": 1.2918506266887158,
+          "limit": 1.782392674063297,
+          "coarse": {
+            "edge": 1,
+            "time": 7.0372669508694745,
+            "steps": 74,
+            "energy": 6.131206653492427E-14,
+            "error": -2.9487523534044158E-12
+          },
+          "fine": {
+            "edge": 1,
+            "time": 7.037266950872883,
+            "steps": 392,
+            "energy": 2.7755575615628914E-16,
+            "error": 4.600764214046649E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 1.0080059666666668,
+          "speed": 0.8224176518954875,
+          "offset": 0.0001,
+          "inside": true,
+          "exact": 8.82200391687966,
+          "rate": 1.2918506266887158,
+          "limit": 1.782392674063297,
+          "coarse": {
+            "edge": 1,
+            "time": 8.82200391684734,
+            "steps": 89,
+            "energy": 8.326672684688674E-15,
+            "error": -3.232081269288756E-11
+          },
+          "fine": {
+            "edge": 1,
+            "time": 8.822003916879735,
+            "steps": 491,
+            "energy": 8.326672684688674E-17,
+            "error": 7.460698725481052E-14
+          },
+          "flags": [],
+          "increment": 1.784736966006852,
+          "departure": 0.0023442919435550102
+        },
+        {
+          "threshold": 1.0080059666666668,
+          "speed": 0.8224176518954875,
+          "offset": 0.00001,
+          "inside": true,
+          "exact": 10.604703226325835,
+          "rate": 1.2918506266887158,
+          "limit": 1.782392674063297,
+          "coarse": {
+            "edge": 1,
+            "time": 10.604703225985299,
+            "steps": 104,
+            "energy": 8.520961713998076E-15,
+            "error": -3.40536487897225E-10
+          },
+          "fine": {
+            "edge": 1,
+            "time": 10.604703226280456,
+            "steps": 590,
+            "energy": 2.7755575615628914E-16,
+            "error": -4.53788118193188E-11
+          },
+          "flags": [],
+          "increment": 1.782699309400721,
+          "departure": 0.00030663533742414373
+        },
+        {
+          "threshold": 1.0080059666666668,
+          "speed": 0.8224176518954875,
+          "offset": 0.000001,
+          "inside": true,
+          "exact": 12.387133770207331,
+          "rate": 1.2918506266887158,
+          "limit": 1.782392674063297,
+          "coarse": {
+            "edge": 1,
+            "time": 12.387133766899932,
+            "steps": 119,
+            "energy": 8.271161533457416E-15,
+            "error": -3.3073987992793263E-9
+          },
+          "fine": {
+            "edge": 1,
+            "time": 12.387133770331651,
+            "steps": 689,
+            "energy": 1.3877787807814457E-16,
+            "error": 1.2432010976226593E-10
+          },
+          "flags": [],
+          "increment": 1.782430544051195,
+          "departure": 0.00003786998789800933
+        },
+        {
+          "threshold": 1.0080059666666668,
+          "speed": 0.8224176518954875,
+          "offset": 1E-7,
+          "inside": true,
+          "exact": 14.169530951691119,
+          "rate": 1.2918506266887158,
+          "limit": 1.782392674063297,
+          "coarse": {
+            "edge": 1,
+            "time": 14.169530916516159,
+            "steps": 134,
+            "energy": 7.965850201685498E-15,
+            "error": -3.5174959833739194E-8
+          },
+          "fine": {
+            "edge": 1,
+            "time": 14.169530956633169,
+            "steps": 788,
+            "energy": 1.942890293094024E-16,
+            "error": 4.942050324530101E-9
+          },
+          "flags": [],
+          "increment": 1.7823971863015178,
+          "departure": 0.0000045122382208440115
+        },
+        {
+          "threshold": 1.0080059666666668,
+          "speed": 0.8224176518954875,
+          "offset": 1E-8,
+          "inside": true,
+          "exact": 15.95192414853798,
+          "rate": 1.2918506266887158,
+          "limit": 1.782392674063297,
+          "coarse": {
+            "edge": 1,
+            "time": 15.951923841614327,
+            "steps": 149,
+            "energy": 7.382983113757291E-15,
+            "error": -3.069236527153407E-7
+          },
+          "fine": {
+            "edge": 1,
+            "time": 15.951924158407877,
+            "steps": 887,
+            "energy": 1.3877787807814457E-16,
+            "error": 9.869896899772357E-9
+          },
+          "flags": [],
+          "increment": 1.782393201774708,
+          "departure": 5.277114110135983E-7
+        },
+        {
+          "threshold": 1.0080059666666668,
+          "speed": 0.8224176518954875,
+          "offset": 1E-9,
+          "inside": true,
+          "exact": 17.734316882083753,
+          "rate": 1.2918506266887158,
+          "limit": 1.782392674063297,
+          "coarse": {
+            "edge": 1,
+            "time": 17.734314132932052,
+            "steps": 164,
+            "energy": 6.63358257213531E-15,
+            "error": -0.0000027491517009536892
+          },
+          "fine": {
+            "edge": 1,
+            "time": 17.734317312444126,
+            "steps": 986,
+            "energy": 1.6653345369377348E-16,
+            "error": 4.3036037311594555E-7
+          },
+          "flags": [],
+          "increment": 1.7823931540362494,
+          "departure": 4.799729524940233E-7
+        }
+      ],
+      "flags": []
+    },
+    "pass-7": {
+      "series": [
+        {
+          "threshold": 0.996928978021978,
+          "speed": 0.8142214944787252,
+          "offset": -0.001,
+          "inside": true,
+          "exact": 7.103129683604735,
+          "rate": 1.2789761327246327,
+          "limit": 1.8003346849708564,
+          "coarse": {
+            "edge": -1,
+            "time": 7.103129683607893,
+            "steps": 74,
+            "energy": 8.049116928532385E-15,
+            "error": 3.1583624604536453E-12
+          },
+          "fine": {
+            "edge": -1,
+            "time": 7.103129683604315,
+            "steps": 395,
+            "energy": 2.7755575615628914E-16,
+            "error": -4.192202140984591E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 0.996928978021978,
+          "speed": 0.8142214944787252,
+          "offset": -0.0001,
+          "inside": true,
+          "exact": 8.901062111182485,
+          "rate": 1.2789761327246327,
+          "limit": 1.8003346849708564,
+          "coarse": {
+            "edge": -1,
+            "time": 8.901062111215577,
+            "steps": 90,
+            "energy": 6.689093723366568E-15,
+            "error": 3.3091751561187266E-11
+          },
+          "fine": {
+            "edge": -1,
+            "time": 8.901062111179499,
+            "steps": 495,
+            "energy": 3.0531133177191805E-16,
+            "error": -2.986055847031821E-12
+          },
+          "flags": [],
+          "increment": 1.7979324275751836,
+          "departure": -0.002402257395672791
+        },
+        {
+          "threshold": 0.996928978021978,
+          "speed": 0.8142214944787252,
+          "offset": -0.00001,
+          "inside": true,
+          "exact": 10.701082994384262,
+          "rate": 1.2789761327246327,
+          "limit": 1.8003346849708564,
+          "coarse": {
+            "edge": -1,
+            "time": 10.701082994744109,
+            "steps": 105,
+            "energy": 6.855627177060342E-15,
+            "error": 3.5984726309834514E-10
+          },
+          "fine": {
+            "edge": -1,
+            "time": 10.701082994413047,
+            "steps": 595,
+            "energy": 2.498001805406602E-16,
+            "error": 2.878586258248106E-11
+          },
+          "flags": [],
+          "increment": 1.8000208832335485,
+          "departure": -0.00031380173730788385
+        },
+        {
+          "threshold": 0.996928978021978,
+          "speed": 0.8142214944787252,
+          "offset": -0.000001,
+          "inside": true,
+          "exact": 12.501378926790078,
+          "rate": 1.2789761327246327,
+          "limit": 1.8003346849708564,
+          "coarse": {
+            "edge": -1,
+            "time": 12.501378930099534,
+            "steps": 120,
+            "energy": 6.744604874597826E-15,
+            "error": 3.309455820499352E-9
+          },
+          "fine": {
+            "edge": -1,
+            "time": 12.50137892627972,
+            "steps": 695,
+            "energy": 2.498001805406602E-16,
+            "error": -5.103579781007284E-10
+          },
+          "flags": [],
+          "increment": 1.800295931866673,
+          "departure": -0.00003875310418344213
+        },
+        {
+          "threshold": 0.996928978021978,
+          "speed": 0.8142214944787252,
+          "offset": -1E-7,
+          "inside": true,
+          "exact": 14.301708999070595,
+          "rate": 1.2789761327246327,
+          "limit": 1.8003346849708564,
+          "coarse": {
+            "edge": -1,
+            "time": 14.301709031883671,
+            "steps": 135,
+            "energy": 6.6058269965196814E-15,
+            "error": 3.2813076700222155E-8
+          },
+          "fine": {
+            "edge": -1,
+            "time": 14.301708995233405,
+            "steps": 795,
+            "energy": 2.220446049250313E-16,
+            "error": -3.8371901212030934E-9
+          },
+          "flags": [],
+          "increment": 1.8003300689536843,
+          "departure": -0.0000046160171720543985
+        },
+        {
+          "threshold": 0.996928978021978,
+          "speed": 0.8142214944787252,
+          "offset": -1E-8,
+          "inside": true,
+          "exact": 16.10204314902661,
+          "rate": 1.2789761327246327,
+          "limit": 1.8003346849708564,
+          "coarse": {
+            "edge": -1,
+            "time": 16.102043489650587,
+            "steps": 150,
+            "energy": 6.744604874597826E-15,
+            "error": 3.4062397702427916E-7
+          },
+          "fine": {
+            "edge": -1,
+            "time": 16.102043126842073,
+            "steps": 895,
+            "energy": 1.942890293094024E-16,
+            "error": -2.2184536874192418E-8
+          },
+          "flags": [],
+          "increment": 1.8003341316086683,
+          "departure": -5.5336218807156E-7
+        },
+        {
+          "threshold": 0.996928978021978,
+          "speed": 0.8142214944787252,
+          "offset": -1E-9,
+          "inside": true,
+          "exact": 17.902377773121373,
+          "rate": 1.2789761327246327,
+          "limit": 1.8003346849708564,
+          "coarse": {
+            "edge": -1,
+            "time": 17.902381326806044,
+            "steps": 165,
+            "energy": 6.689093723366568E-15,
+            "error": 0.000003553684670976054
+          },
+          "fine": {
+            "edge": -1,
+            "time": 17.90237720716518,
+            "steps": 995,
+            "energy": 3.3306690738754696E-16,
+            "error": -5.659561921333989E-7
+          },
+          "flags": [],
+          "increment": 1.8003340803231076,
+          "departure": -6.046477487586799E-7
+        }
+      ],
+      "flags": []
+    },
+    "turn-7": {
+      "series": [
+        {
+          "threshold": 0.996928978021978,
+          "speed": 0.8142214944787252,
+          "offset": 0.001,
+          "inside": true,
+          "exact": 7.097613586010476,
+          "rate": 1.2789761327246327,
+          "limit": 1.8003346849708564,
+          "coarse": {
+            "edge": 1,
+            "time": 7.097613586006966,
+            "steps": 75,
+            "energy": 6.800116025829084E-15,
+            "error": -3.510081114654895E-12
+          },
+          "fine": {
+            "edge": 1,
+            "time": 7.097613586010035,
+            "steps": 395,
+            "energy": 3.608224830031759E-16,
+            "error": -4.405364961712621E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 0.996928978021978,
+          "speed": 0.8142214944787252,
+          "offset": 0.0001,
+          "inside": true,
+          "exact": 8.900346621377878,
+          "rate": 1.2789761327246327,
+          "limit": 1.8003346849708564,
+          "coarse": {
+            "edge": 1,
+            "time": 8.900346621344418,
+            "steps": 90,
+            "energy": 6.689093723366568E-15,
+            "error": -3.345945742694312E-11
+          },
+          "fine": {
+            "edge": 1,
+            "time": 8.900346621377393,
+            "steps": 495,
+            "energy": 8.326672684688674E-17,
+            "error": -4.849454171562684E-13
+          },
+          "flags": [],
+          "increment": 1.8027330353673579,
+          "departure": 0.002398350396501492
+        },
+        {
+          "threshold": 0.996928978021978,
+          "speed": 0.8142214944787252,
+          "offset": 0.00001,
+          "inside": true,
+          "exact": 10.700995057374394,
+          "rate": 1.2789761327246327,
+          "limit": 1.8003346849708564,
+          "coarse": {
+            "edge": 1,
+            "time": 10.700995057003254,
+            "steps": 105,
+            "energy": 6.800116025829084E-15,
+            "error": -3.7113956352641253E-10
+          },
+          "fine": {
+            "edge": 1,
+            "time": 10.70099505739184,
+            "steps": 595,
+            "energy": 1.3877787807814457E-16,
+            "error": 1.744560051974986E-11
+          },
+          "flags": [],
+          "increment": 1.8006484360144466,
+          "departure": 0.00031375104359021577
+        },
+        {
+          "threshold": 0.996928978021978,
+          "speed": 0.8142214944787252,
+          "offset": 0.000001,
+          "inside": true,
+          "exact": 12.501368494286117,
+          "rate": 1.2789761327246327,
+          "limit": 1.8003346849708564,
+          "coarse": {
+            "edge": 1,
+            "time": 12.501368490806225,
+            "steps": 120,
+            "energy": 6.744604874597826E-15,
+            "error": -3.4798919301692877E-9
+          },
+          "fine": {
+            "edge": 1,
+            "time": 12.501368494834765,
+            "steps": 695,
+            "energy": 3.608224830031759E-16,
+            "error": 5.486473497740008E-10
+          },
+          "flags": [],
+          "increment": 1.800373437442925,
+          "departure": 0.00003875247206863719
+        },
+        {
+          "threshold": 0.996928978021978,
+          "speed": 0.8142214944787252,
+          "offset": 1E-7,
+          "inside": true,
+          "exact": 14.301707791939906,
+          "rate": 1.2789761327246327,
+          "limit": 1.8003346849708564,
+          "coarse": {
+            "edge": 1,
+            "time": 14.301707757658745,
+            "steps": 135,
+            "energy": 6.716849298982197E-15,
+            "error": -3.428116102099921E-8
+          },
+          "fine": {
+            "edge": 1,
+            "time": 14.301707791827125,
+            "steps": 795,
+            "energy": 1.1102230246251565E-16,
+            "error": -1.127808957335219E-10
+          },
+          "flags": [],
+          "increment": 1.8003392969923606,
+          "departure": 0.000004612021504257768
+        },
+        {
+          "threshold": 0.996928978021978,
+          "speed": 0.8142214944787252,
+          "offset": 1E-8,
+          "inside": true,
+          "exact": 16.102043011925517,
+          "rate": 1.2789761327246327,
+          "limit": 1.8003346849708564,
+          "coarse": {
+            "edge": 1,
+            "time": 16.102042671999268,
+            "steps": 150,
+            "energy": 6.6058269965196814E-15,
+            "error": -3.399262489267585E-7
+          },
+          "fine": {
+            "edge": 1,
+            "time": 16.102042989901932,
+            "steps": 895,
+            "energy": 8.326672684688674E-17,
+            "error": -2.202358473368804E-8
+          },
+          "flags": [],
+          "increment": 1.8003351980748068,
+          "departure": 5.13103950439131E-7
+        },
+        {
+          "threshold": 0.996928978021978,
+          "speed": 0.8142214944787252,
+          "offset": 1E-9,
+          "inside": true,
+          "exact": 17.902377757772463,
+          "rate": 1.2789761327246327,
+          "limit": 1.8003346849708564,
+          "coarse": {
+            "edge": 1,
+            "time": 17.90237452037979,
+            "steps": 165,
+            "energy": 6.772360450213455E-15,
+            "error": -0.000003237392672161832
+          },
+          "fine": {
+            "edge": 1,
+            "time": 17.902377808131284,
+            "steps": 995,
+            "energy": 1.3877787807814457E-16,
+            "error": 5.035882111315004E-8
+          },
+          "flags": [],
+          "increment": 1.8003348182293522,
+          "departure": 1.3325849579359783E-7
+        }
+      ],
+      "flags": []
+    },
+    "pass-11": {
+      "series": [
+        {
+          "threshold": 1.0076344157303372,
+          "speed": 0.8221431783914217,
+          "offset": -0.001,
+          "inside": true,
+          "exact": 7.044664671894882,
+          "rate": 1.2914194847167266,
+          "limit": 1.782987728034101,
+          "coarse": {
+            "edge": -1,
+            "time": 7.044664671898018,
+            "steps": 74,
+            "energy": 7.724376693829527E-14,
+            "error": 3.136157999961142E-12
+          },
+          "fine": {
+            "edge": -1,
+            "time": 7.0446646718946555,
+            "steps": 392,
+            "energy": 1.1102230246251565E-16,
+            "error": -2.2648549702353193E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 1.0076344157303372,
+          "speed": 0.8221431783914217,
+          "offset": -0.0001,
+          "inside": true,
+          "exact": 8.825302523120122,
+          "rate": 1.2914194847167266,
+          "limit": 1.782987728034101,
+          "coarse": {
+            "edge": -1,
+            "time": 8.82530252315037,
+            "steps": 89,
+            "energy": 8.298917109073045E-15,
+            "error": 3.0247804261307465E-11
+          },
+          "fine": {
+            "edge": -1,
+            "time": 8.82530252311888,
+            "steps": 491,
+            "energy": 1.1102230246251565E-16,
+            "error": -1.241673430740775E-12
+          },
+          "flags": [],
+          "increment": 1.780637851224225,
+          "departure": -0.0023498768098761946
+        },
+        {
+          "threshold": 1.0076344157303372,
+          "speed": 0.8221431783914217,
+          "offset": -0.00001,
+          "inside": true,
+          "exact": 10.607983331384293,
+          "rate": 1.2914194847167266,
+          "limit": 1.782987728034101,
+          "coarse": {
+            "edge": -1,
+            "time": 10.607983331720256,
+            "steps": 104,
+            "energy": 8.576472865229334E-15,
+            "error": 3.3596236903576937E-10
+          },
+          "fine": {
+            "edge": -1,
+            "time": 10.60798333136176,
+            "steps": 590,
+            "energy": 1.6653345369377348E-16,
+            "error": -2.2533086507792177E-11
+          },
+          "flags": [],
+          "increment": 1.7826808082428798,
+          "departure": -0.0003069197912213273
+        },
+        {
+          "threshold": 1.0076344157303372,
+          "speed": 0.8221431783914217,
+          "offset": -0.000001,
+          "inside": true,
+          "exact": 12.390933159855848,
+          "rate": 1.2914194847167266,
+          "limit": 1.782987728034101,
+          "coarse": {
+            "edge": -1,
+            "time": 12.390933163277397,
+            "steps": 119,
+            "energy": 8.215650382226158E-15,
+            "error": 3.421549266136026E-9
+          },
+          "fine": {
+            "edge": -1,
+            "time": 12.39093316042585,
+            "steps": 689,
+            "energy": 2.498001805406602E-16,
+            "error": 5.700027116972706E-10
+          },
+          "flags": [],
+          "increment": 1.7829498290640906,
+          "departure": -0.000037898970010497024
+        },
+        {
+          "threshold": 1.0076344157303372,
+          "speed": 0.8221431783914217,
+          "offset": -1E-7,
+          "inside": true,
+          "exact": 14.1739163769856,
+          "rate": 1.2914194847167266,
+          "limit": 1.782987728034101,
+          "coarse": {
+            "edge": -1,
+            "time": 14.173916408633247,
+            "steps": 134,
+            "energy": 7.91033905045424E-15,
+            "error": 3.164764628138528E-8
+          },
+          "fine": {
+            "edge": -1,
+            "time": 14.173916369543496,
+            "steps": 788,
+            "energy": 2.498001805406602E-16,
+            "error": -7.44210382208621E-9
+          },
+          "flags": [],
+          "increment": 1.7829832091176456,
+          "departure": -0.000004518916455475974
+        },
+        {
+          "threshold": 1.0076344157303372,
+          "speed": 0.8221431783914217,
+          "offset": -1E-8,
+          "inside": true,
+          "exact": 15.956903581832096,
+          "rate": 1.2914194847167266,
+          "limit": 1.782987728034101,
+          "coarse": {
+            "edge": -1,
+            "time": 15.95690384202286,
+            "steps": 149,
+            "energy": 7.16093850883226E-15,
+            "error": 2.601907649335544E-7
+          },
+          "fine": {
+            "edge": -1,
+            "time": 15.95690357517086,
+            "steps": 887,
+            "energy": 1.3877787807814457E-16,
+            "error": -6.661235119054254E-9
+          },
+          "flags": [],
+          "increment": 1.7829872056273643,
+          "departure": -5.224067367581853E-7
+        },
+        {
+          "threshold": 1.0076344157303372,
+          "speed": 0.8221431783914217,
+          "offset": -1E-9,
+          "inside": true,
+          "exact": 17.7398912503377,
+          "rate": 1.2914194847167266,
+          "limit": 1.782987728034101,
+          "coarse": {
+            "edge": -1,
+            "time": 17.73989434532296,
+            "steps": 164,
+            "energy": 6.938893903907228E-15,
+            "error": 0.00000309498526007701
+          },
+          "fine": {
+            "edge": -1,
+            "time": 17.739891355506238,
+            "steps": 986,
+            "energy": 1.942890293094024E-16,
+            "error": 1.0516853876652021E-7
+          },
+          "flags": [],
+          "increment": 1.782987780335377,
+          "departure": 5.230127597677381E-8
+        }
+      ],
+      "flags": []
+    },
+    "pass-10": {
+      "series": [
+        {
+          "threshold": 1.006671638888889,
+          "speed": 0.8214318075122954,
+          "offset": -0.001,
+          "inside": true,
+          "exact": 7.0498700493009325,
+          "rate": 1.2903020659528062,
+          "limit": 1.784531819139368,
+          "coarse": {
+            "edge": -1,
+            "time": 7.049870049303963,
+            "steps": 74,
+            "energy": 7.474576513288866E-14,
+            "error": 3.0304647680168273E-12
+          },
+          "fine": {
+            "edge": -1,
+            "time": 7.0498700493010285,
+            "steps": 392,
+            "energy": 1.3877787807814457E-16,
+            "error": 9.592326932761353E-14
+          },
+          "flags": []
+        },
+        {
+          "threshold": 1.006671638888889,
+          "speed": 0.8214318075122954,
+          "offset": -0.0001,
+          "inside": true,
+          "exact": 8.832047344743804,
+          "rate": 1.2903020659528062,
+          "limit": 1.784531819139368,
+          "coarse": {
+            "edge": -1,
+            "time": 8.832047344775996,
+            "steps": 89,
+            "energy": 1.071365218763276E-14,
+            "error": 3.219113864361134E-11
+          },
+          "fine": {
+            "edge": -1,
+            "time": 8.832047344742477,
+            "steps": 491,
+            "energy": 8.326672684688674E-17,
+            "error": -1.326938559031987E-12
+          },
+          "flags": [],
+          "increment": 1.782177295441449,
+          "departure": -0.0023545236979189976
+        },
+        {
+          "threshold": 1.006671638888889,
+          "speed": 0.8214318075122954,
+          "offset": -0.00001,
+          "inside": true,
+          "exact": 10.616271633706056,
+          "rate": 1.2903020659528062,
+          "limit": 1.784531819139368,
+          "coarse": {
+            "edge": -1,
+            "time": 10.616271633998426,
+            "steps": 104,
+            "energy": 8.354428260304303E-15,
+            "error": 2.923705721968872E-10
+          },
+          "fine": {
+            "edge": -1,
+            "time": 10.61627163373599,
+            "steps": 591,
+            "energy": 2.220446049250313E-16,
+            "error": 2.993338910073362E-11
+          },
+          "flags": [],
+          "increment": 1.7842242889935118,
+          "departure": -0.0003075301458561608
+        },
+        {
+          "threshold": 1.006671638888889,
+          "speed": 0.8214318075122954,
+          "offset": -0.000001,
+          "inside": true,
+          "exact": 12.400765477634256,
+          "rate": 1.2903020659528062,
+          "limit": 1.784531819139368,
+          "coarse": {
+            "edge": -1,
+            "time": 12.40076548110702,
+            "steps": 119,
+            "energy": 8.409939411535561E-15,
+            "error": 3.472765186529614E-9
+          },
+          "fine": {
+            "edge": -1,
+            "time": 12.400765477437501,
+            "steps": 690,
+            "energy": 1.1102230246251565E-16,
+            "error": -1.9675461260248994E-10
+          },
+          "flags": [],
+          "increment": 1.7844938437015117,
+          "departure": -0.000037975437856330174
+        },
+        {
+          "threshold": 1.006671638888889,
+          "speed": 0.8214318075122954,
+          "offset": -1E-7,
+          "inside": true,
+          "exact": 14.185292776843138,
+          "rate": 1.2903020659528062,
+          "limit": 1.784531819139368,
+          "coarse": {
+            "edge": -1,
+            "time": 14.185292809398396,
+            "steps": 134,
+            "energy": 8.076872504148014E-15,
+            "error": 3.255525804490844E-8
+          },
+          "fine": {
+            "edge": -1,
+            "time": 14.185292773967996,
+            "steps": 789,
+            "energy": 1.1102230246251565E-16,
+            "error": -2.8751419023365088E-9
+          },
+          "flags": [],
+          "increment": 1.784527296530495,
+          "departure": -0.000004522608872958855
+        },
+        {
+          "threshold": 1.006671638888889,
+          "speed": 0.8214318075122954,
+          "offset": -1E-8,
+          "inside": true,
+          "exact": 15.96982407174616,
+          "rate": 1.2903020659528062,
+          "limit": 1.784531819139368,
+          "coarse": {
+            "edge": -1,
+            "time": 15.969824379300048,
+            "steps": 149,
+            "energy": 7.494005416219807E-15,
+            "error": 3.075538881347484E-7
+          },
+          "fine": {
+            "edge": -1,
+            "time": 15.96982404769824,
+            "steps": 888,
+            "energy": 1.6653345369377348E-16,
+            "error": -2.4047920987868565E-8
+          },
+          "flags": [],
+          "increment": 1.7845312737302432,
+          "departure": -5.454091247525383E-7
+        },
+        {
+          "threshold": 1.006671638888889,
+          "speed": 0.8214318075122954,
+          "offset": -1E-9,
+          "inside": true,
+          "exact": 17.754355831237536,
+          "rate": 1.2903020659528062,
+          "limit": 1.784531819139368,
+          "coarse": {
+            "edge": -1,
+            "time": 17.754358768039204,
+            "steps": 164,
+            "energy": 7.049916206369744E-15,
+            "error": 0.0000029368016676301067
+          },
+          "fine": {
+            "edge": -1,
+            "time": 17.754355762451226,
+            "steps": 987,
+            "energy": 5.551115123125783E-17,
+            "error": -6.878630998130575E-8
+          },
+          "flags": [],
+          "increment": 1.7845317147529869,
+          "departure": -1.0438638109455667E-7
+        }
+      ],
+      "flags": []
+    },
+    "turn-3": {
+      "series": [
+        {
+          "threshold": 0.9949188545454546,
+          "speed": 0.8127312066460867,
+          "offset": 0.001,
+          "inside": true,
+          "exact": 7.108713225654279,
+          "rate": 1.276635194071257,
+          "limit": 1.8036359201809098,
+          "coarse": {
+            "edge": 1,
+            "time": 7.108713225650735,
+            "steps": 75,
+            "energy": 6.716849298982197E-15,
+            "error": -3.5438318946034997E-12
+          },
+          "fine": {
+            "edge": 1,
+            "time": 7.108713225653695,
+            "steps": 396,
+            "energy": 2.220446049250313E-16,
+            "error": -5.844214001626824E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 0.9949188545454546,
+          "speed": 0.8127312066460867,
+          "offset": 0.0001,
+          "inside": true,
+          "exact": 8.91475748742625,
+          "rate": 1.276635194071257,
+          "limit": 1.8036359201809098,
+          "coarse": {
+            "edge": 1,
+            "time": 8.914757487393551,
+            "steps": 90,
+            "energy": 6.772360450213455E-15,
+            "error": -3.269917669967981E-11
+          },
+          "fine": {
+            "edge": 1,
+            "time": 8.914757487428156,
+            "steps": 496,
+            "energy": 2.220446049250313E-16,
+            "error": 1.9060308886764687E-12
+          },
+          "flags": [],
+          "increment": 1.8060442617744616,
+          "departure": 0.002408341593551855
+        },
+        {
+          "threshold": 0.9949188545454546,
+          "speed": 0.8127312066460867,
+          "offset": 0.00001,
+          "inside": true,
+          "exact": 10.718708474127327,
+          "rate": 1.276635194071257,
+          "limit": 1.8036359201809098,
+          "coarse": {
+            "edge": 1,
+            "time": 10.718708473792049,
+            "steps": 105,
+            "energy": 6.8833827526759706E-15,
+            "error": -3.3527847165260027E-10
+          },
+          "fine": {
+            "edge": 1,
+            "time": 10.718708474094342,
+            "steps": 596,
+            "energy": 1.942890293094024E-16,
+            "error": -3.298517015082325E-11
+          },
+          "flags": [],
+          "increment": 1.8039509866661856,
+          "departure": 0.0003150664852757945
+        },
+        {
+          "threshold": 0.9949188545454546,
+          "speed": 0.8127312066460867,
+          "offset": 0.000001,
+          "inside": true,
+          "exact": 12.522383309357666,
+          "rate": 1.276635194071257,
+          "limit": 1.8036359201809098,
+          "coarse": {
+            "edge": 1,
+            "time": 12.522383306024896,
+            "steps": 120,
+            "energy": 6.8833827526759706E-15,
+            "error": -3.33277050401648E-9
+          },
+          "fine": {
+            "edge": 1,
+            "time": 12.522383309412348,
+            "steps": 696,
+            "energy": 8.326672684688674E-17,
+            "error": 5.468159258725791E-11
+          },
+          "flags": [],
+          "increment": 1.8036748353180059,
+          "departure": 0.00003891513709608496
+        },
+        {
+          "threshold": 0.9949188545454546,
+          "speed": 0.8127312066460867,
+          "offset": 1E-7,
+          "inside": true,
+          "exact": 14.326023861687213,
+          "rate": 1.276635194071257,
+          "limit": 1.8036359201809098,
+          "coarse": {
+            "edge": 1,
+            "time": 14.326023827668969,
+            "steps": 135,
+            "energy": 7.16093850883226E-15,
+            "error": -3.4018244221556415E-8
+          },
+          "fine": {
+            "edge": 1,
+            "time": 14.326023863374877,
+            "steps": 797,
+            "energy": 1.1102230246251565E-16,
+            "error": 1.687663342408996E-9
+          },
+          "flags": [],
+          "increment": 1.8036405539625289,
+          "departure": 0.000004633781619078903
+        },
+        {
+          "threshold": 0.9949188545454546,
+          "speed": 0.8127312066460867,
+          "offset": 1E-8,
+          "inside": true,
+          "exact": 16.12966031914492,
+          "rate": 1.276635194071257,
+          "limit": 1.8036359201809098,
+          "coarse": {
+            "edge": 1,
+            "time": 16.129659973467636,
+            "steps": 150,
+            "energy": 7.105427357601002E-15,
+            "error": -3.456772859067314E-7
+          },
+          "fine": {
+            "edge": 1,
+            "time": 16.129660333692417,
+            "steps": 897,
+            "energy": 1.942890293094024E-16,
+            "error": 1.4547495652550424E-8
+          },
+          "flags": [],
+          "increment": 1.8036364703175405,
+          "departure": 5.501366306948086E-7
+        },
+        {
+          "threshold": 0.9949188545454546,
+          "speed": 0.8127312066460867,
+          "offset": 1E-9,
+          "inside": true,
+          "exact": 17.933296300459677,
+          "rate": 1.276635194071257,
+          "limit": 1.8036359201809098,
+          "coarse": {
+            "edge": 1,
+            "time": 17.93329289498061,
+            "steps": 165,
+            "energy": 7.244205235679146E-15,
+            "error": -0.0000034054790667426005
+          },
+          "fine": {
+            "edge": 1,
+            "time": 17.933296272761307,
+            "steps": 997,
+            "energy": 1.3877787807814457E-16,
+            "error": -2.7698369819972868E-8
+          },
+          "flags": [],
+          "increment": 1.80363593906889,
+          "departure": 1.8887980290926976E-8
+        }
+      ],
+      "flags": []
+    },
+    "pass-1": {
+      "series": [
+        {
+          "threshold": 0.992446945945946,
+          "speed": 0.810897321263609,
+          "offset": -0.001,
+          "inside": true,
+          "exact": 7.127993870170795,
+          "rate": 1.2737545336486982,
+          "limit": 1.807714934209686,
+          "coarse": {
+            "edge": -1,
+            "time": 7.127993870174058,
+            "steps": 75,
+            "energy": 6.689093723366568E-15,
+            "error": 3.26316751397826E-12
+          },
+          "fine": {
+            "edge": -1,
+            "time": 7.127993870170917,
+            "steps": 397,
+            "energy": 1.942890293094024E-16,
+            "error": 1.2168044349891716E-13
+          },
+          "flags": []
+        },
+        {
+          "threshold": 0.992446945945946,
+          "speed": 0.810897321263609,
+          "offset": -0.0001,
+          "inside": true,
+          "exact": 8.933284144684324,
+          "rate": 1.2737545336486982,
+          "limit": 1.807714934209686,
+          "coarse": {
+            "edge": -1,
+            "time": 8.933284144718604,
+            "steps": 90,
+            "energy": 7.022160630754115E-15,
+            "error": 3.4280134286746033E-11
+          },
+          "fine": {
+            "edge": -1,
+            "time": 8.93328414468448,
+            "steps": 497,
+            "energy": 1.1102230246251565E-16,
+            "error": 1.5631940186722204E-13
+          },
+          "flags": [],
+          "increment": 1.8052902745135633,
+          "departure": -0.0024246596961228217
+        },
+        {
+          "threshold": 0.992446945945946,
+          "speed": 0.810897321263609,
+          "offset": -0.00001,
+          "inside": true,
+          "exact": 10.740682332897473,
+          "rate": 1.2737545336486982,
+          "limit": 1.807714934209686,
+          "coarse": {
+            "edge": -1,
+            "time": 10.740682333220315,
+            "steps": 105,
+            "energy": 7.13318293321663E-15,
+            "error": 3.228421974199591E-10
+          },
+          "fine": {
+            "edge": -1,
+            "time": 10.740682332853483,
+            "steps": 597,
+            "energy": 1.6653345369377348E-16,
+            "error": -4.39897007709078E-11
+          },
+          "flags": [],
+          "increment": 1.807398188169003,
+          "departure": -0.0003167460406829914
+        },
+        {
+          "threshold": 0.992446945945946,
+          "speed": 0.810897321263609,
+          "offset": -0.000001,
+          "inside": true,
+          "exact": 12.548358149543592,
+          "rate": 1.2737545336486982,
+          "limit": 1.807714934209686,
+          "coarse": {
+            "edge": -1,
+            "time": 12.548358153136164,
+            "steps": 120,
+            "energy": 7.438494264988549E-15,
+            "error": 3.5925715735629637E-9
+          },
+          "fine": {
+            "edge": -1,
+            "time": 12.548358148996892,
+            "steps": 698,
+            "energy": 2.220446049250313E-16,
+            "error": -5.467004626780181E-10
+          },
+          "flags": [],
+          "increment": 1.8076758161434086,
+          "departure": -0.00003911806627754366
+        },
+        {
+          "threshold": 0.992446945945946,
+          "speed": 0.810897321263609,
+          "offset": -1E-7,
+          "inside": true,
+          "exact": 14.356068427503143,
+          "rate": 1.2737545336486982,
+          "limit": 1.807714934209686,
+          "coarse": {
+            "edge": -1,
+            "time": 14.3560684574446,
+            "steps": 135,
+            "energy": 7.41073868937292E-15,
+            "error": 2.9941457313498177E-8
+          },
+          "fine": {
+            "edge": -1,
+            "time": 14.356068426179796,
+            "steps": 798,
+            "energy": 5.551115123125783E-17,
+            "error": -1.3233467655027198E-9
+          },
+          "flags": [],
+          "increment": 1.8077102771829043,
+          "departure": -0.000004657026781762497
+        },
+        {
+          "threshold": 0.992446945945946,
+          "speed": 0.810897321263609,
+          "offset": -1E-8,
+          "inside": true,
+          "exact": 16.16378282163599,
+          "rate": 1.2737545336486982,
+          "limit": 1.807714934209686,
+          "coarse": {
+            "edge": -1,
+            "time": 16.163783139423764,
+            "steps": 150,
+            "energy": 7.716050021144838E-15,
+            "error": 3.177877729854117E-7
+          },
+          "fine": {
+            "edge": -1,
+            "time": 16.16378275171392,
+            "steps": 899,
+            "energy": 4.163336342344337E-16,
+            "error": -6.992206991185412E-8
+          },
+          "flags": [],
+          "increment": 1.8077143255341248,
+          "departure": -6.086755612866313E-7
+        },
+        {
+          "threshold": 0.992446945945946,
+          "speed": 0.810897321263609,
+          "offset": -1E-9,
+          "inside": true,
+          "exact": 17.97149769439278,
+          "rate": 1.2737545336486982,
+          "limit": 1.807714934209686,
+          "coarse": {
+            "edge": -1,
+            "time": 17.97150102099275,
+            "steps": 165,
+            "energy": 7.93809462606987E-15,
+            "error": 0.000003326599969710742
+          },
+          "fine": {
+            "edge": -1,
+            "time": 17.97149769700202,
+            "steps": 999,
+            "energy": 1.3877787807814457E-16,
+            "error": 2.6092408234035247E-9
+          },
+          "flags": [],
+          "increment": 1.807714945288101,
+          "departure": 1.1078414852150331E-8
+        }
+      ],
+      "flags": []
+    }
+  },
+  "audit": {
+    "cases": 196,
+    "outside": 1,
+    "rates": [
+      1.2721795216416838,
+      1.293664856205117
+    ],
+    "predicted": [
+      1.7798930549512892,
+      1.8099529616878878
+    ],
+    "tail": [
+      1.7798928395337335,
+      1.8099528986905185
+    ],
+    "worst_tail": 6.046477487586799E-7,
+    "late_times": [
+      17.710900277523216,
+      17.992456789348736
+    ],
+    "energy": 7.968625759247061E-14,
+    "max_time": {
+      "fine": 5.659561921333989E-7,
+      "coarse": 0.00000376812072033772
+    },
+    "flags": []
+  },
+  "flags": {}
+}

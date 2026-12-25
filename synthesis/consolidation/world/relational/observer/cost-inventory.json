@@ -1,0 +1,34 @@
+{
+  "parent": "writer-inventory.json",
+  "question": "How do gain sampling, reading time and retained state jointly constrain a guaranteed terminal prediction?",
+  "scope": "A classical Hamiltonian register in the prepared laboratory frame. No experimental validation or simplification credit.",
+  "dynamics": "simulator/observer_register.py. One writer population difference w advances the real memory by pi*w/9. Unit-mass comparisons use the existing first read and second-mode population barrier. No force or exchange law has changed.",
+  "prediction": {
+    "input": "One starting message or one initialization from bounded velocity records and a supplementary message. No later access to these, the counter, a clock, the gain or the state of the physical apparatus. One W per write and one stop question through H.",
+    "answer": "Asymptotic target velocity strictly above 1/4. Exact equality of barrier height and energy has limiting speed 1/6 and no finite exit.",
+    "owners": "Physical records belong to the moving bodies and modes. Decoding, table construction and state storage are external mathematical tasks.",
+    "time": "An ideal free unit-speed unit-mass marker contributes 1/2 kinetic energy and one momentum separately from each quoted hardware budget. Endpoint inspection and simultaneous sampling are assumed."
+  },
+  "hardware": {
+    "bank": "29 bodies. One writer, fourteen stationary probes and fourteen moving masses. Initial internal action 14+s, kinetic (1+sum(v_j^2))/2, momentum 1+sum(v_j). Probe j is at 4j. Late checks 120 and 160.",
+    "route": "16 bodies. Writer, one moving driver, fourteen angle-prepared probes and 28 permanent links. Starting positions 0, -8 and multiples of 24 in breadth order. Initial internal action 14+s, kinetic 1/2+1/3, momentum 1+sqrt(2/3). A stationary-driver control removes the driver contribution. Late checks 600 and 640. Reading the moving body's identity presumes distinguishable channels.",
+    "continuous": "For close gains the train uses unit action per writer with C=w. Each complete tandem has n+14 bodies, action n+11, kinetic n/2+2*(1/2+1/9)+V^2/2 and momentum n+2+V, where V is the historical first-writer probe speed. Both registers see each writer. The six-body direct check begins after completed rotations and omits the departing writers.",
+    "parallel": "One writer of action s and speed 1, K-1 co-located stationary probes of action 1 and K-1 independent drivers at v_j. Kinetic (1+sum(v_j^2))/2, momentum 1+sum(v_j), internal action K-1+s. Fixed graph, no excluded volume, no unintended cross-coupling. Contact entry at 10. The full local record is supplied together to the decoder.",
+    "errors": "The sampled gain s has one shared offset from the true gain. Every offset in the stated band is allowed, and every velocity vector in the closed box of radius 0.1 is allowed. Positions, threshold speeds, contact strengths, initial orientations and sample times are otherwise exact. Population precision in the hypothetical single-channel comparison is a separate error unit.",
+    "consumption": "All bodies are supplied at initialization. Motion transfers between equal masses. Neither their outgoing positions and modes nor the input writer and sources are reset. No cost of recycling has been inferred."
+  },
+  "controls": [
+    "Whole gain continuum compared with the restricted rational catalogue",
+    "Identical midpoint sample from distinct true gains",
+    "Disconnected writer and absent driver",
+    "Fixed report compared with worst report",
+    "Unfinished contacts and the exact critical orbit",
+    "Original microwave power, correlations, printed settings and alternative delay weights"
+  ],
+  "open": [
+    "External mathematical and numerical review",
+    "Finite-cost preparation, communication, record collection, physical table and reset",
+    "Imperfections in comparator speeds, contact geometry and clock synchronization",
+    "Laboratory measurements testing a distinguishing physical prediction"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Check the mechanical calibration deadline as the catalogue grows",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "observer-deadline-run",
+      "grid": {
+        "part": [
+          "tests",
+          "tie",
+          "table-128",
+          "table-216",
+          "table-256",
+          "table-512",
+          "table-1024",
+          "flow-128-low",
+          "flow-128-high",
+          "flow-216-low",
+          "flow-216-high",
+          "flow-256-low",
+          "flow-256-high",
+          "flow-512-low",
+          "flow-512-high",
+          "flow-1024-low",
+          "flow-1024-high",
+          "flow-1024-off",
+          "ode-128-low",
+          "ode-128-high",
+          "ode-216-low",
+          "ode-216-high",
+          "ode-256-low",
+          "ode-256-high",
+          "ode-512-low",
+          "ode-512-high",
+          "ode-1024-low",
+          "ode-1024-high",
+          "ode-1024-off"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "observer-deadline-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

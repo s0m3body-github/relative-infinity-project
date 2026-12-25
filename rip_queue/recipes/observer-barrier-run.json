@@ -1,0 +1,51 @@
+{
+  "title": "Calibration time on both sides of fourteen thresholds",
+  "description": "Calibration time on both sides of fourteen thresholds",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "pass-0",
+        "turn-0",
+        "pass-1",
+        "turn-1",
+        "pass-2",
+        "turn-2",
+        "pass-3",
+        "turn-3",
+        "pass-4",
+        "turn-4",
+        "pass-5",
+        "turn-5",
+        "pass-6",
+        "turn-6",
+        "pass-7",
+        "turn-7",
+        "pass-8",
+        "turn-8",
+        "pass-9",
+        "turn-9",
+        "pass-10",
+        "turn-10",
+        "pass-11",
+        "turn-11",
+        "pass-12",
+        "turn-12",
+        "pass-13",
+        "turn-13"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run one prepared case",
+      "module": "synthesis.consolidation.world.relational.observer.barrier",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
