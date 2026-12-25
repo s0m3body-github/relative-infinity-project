@@ -36,6 +36,7 @@ class CheckWave(unittest.TestCase):
             self.assertEqual(wave.mass(y,50.),1.)
 
     def test_prepared_incidence_does_not_depend_on_response(self):
-        start = wave.launch("main",0)[0][0]
+        pulses, _ = wave.launch("main",0)
+        start = pulses[0][0]
         self.assertAlmostEqual(abs(wave.pulse(start+24,start,48,1.,.01))**2,.01/18.)
         self.assertEqual(wave.pulse(start-1,start,48,1.,.01),0j)

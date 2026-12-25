@@ -1,0 +1,1489 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "synthesis/consolidation/world/relational/observer/access.py": "f32659e052029f0ce58144aced1e74e51434e23bca54895545de3801eea451af",
+    "synthesis/consolidation/world/relational/observer/decision.py": "1df537d7d4907a2039b50edea3b82dd0a651ed62c876239d5c495427104f66f6",
+    "synthesis/consolidation/world/relational/observer/observer-decision.json": "de602fff56fcf99f9423b503e9ceac6f015e3f71d9d3371ff6b4f92f50757da5",
+    "synthesis/consolidation/world/relational/observer/access-protocol.md": "355b862620d2d8c0a2f2e440863e2823812a8b3f3d053a392e88692193299faf",
+    "synthesis/consolidation/world/relational/observer/access-push.json": "d505680547795d7f27dd8b95e3976428ffd8a7f7f2d28a5cca2e680306f6aa41",
+    "synthesis/consolidation/world/relational/observer/test_wave.py": "83b1f394ca790a842169c275f4a4fc61fa76b26a0c131fb203790cd2cd65bdcd",
+    "synthesis/consolidation/world/relational/observer/wave.py": "6b023191ea22b34a9dc64133b75ab605967be4757abf02f013097893e34389d5",
+    "simulator/observation.py": "177b51ad9d9e33ac6ce190dece7b0406334ecfb194fd4bae6b3cfd0572908f54",
+    "simulator/observer_register.py": "cf68970ce198ed80812d9ec8998e402e1b5f3931f85f962f50bdf082e11dce4e",
+    "simulator/test_observation.py": "8257939b96a581846b8fc9eab27ae9fc122d98731f8293fc588fe1288e36308e"
+  },
+  "inputs": {
+    "046d91f618504f0d895f937d58c55573": "cd015c5eefb5c9db6dec18dc2c186ec5b54eebcf314e6c0b7a68c8a0fa600e43",
+    "07b31d0715fd488b9895695ecf73afb9": "9c25851726a7dd5880e165a7ed017460da9810f55a9f877ff45b371be9206b9d",
+    "1012e0138c444275a21a4be903357bd2": "14c146792e07df8ece93fd0e7f9d7d8ec9b49ef39d467b917896aa38c7c29ccb",
+    "167748d1249b4982b26033e1d35a8450": "631e9717f8d4d39225c17e29c81ce694ce815f332d6dfecdd086ef82e6b098e4",
+    "1ac49ffa08e643c396fa4e48ff6bbd8a": "5c5bbb7b033e8276001f9bd1d7ca8398b75d91b6726ab7fddf9bbd16a6deb346",
+    "1c12d0457c824beabb470fd9073e299b": "ed44bd77ad4698eb6d4eeb7d206d31114cc3de4c8093ef99f8fbeaf568ad357f",
+    "22b8776d24644384a85bbd71f01538c4": "27ca23ea8fa23e38f9df3747519a747237945cd19e3ffea0b3174c127a8b315e",
+    "281e35e891444b77b2bc88c80cb93f50": "728ba21905757539337517b5b7585d73e2be807552905c06e476af320f803d8d",
+    "52183aacd42746a58ac2e43d138968f2": "37a1e9d2c8becf95d8390284b7ee5be753821178cc71d8cb53f545ae6808e0f3",
+    "5346b806752a45d6bf62b50cd7277f4d": "063f2e8ceee78c5b661e44a2748616fda0e979308c65e4a98e34699837d82989",
+    "572cb3080e6f4e86996b7d7bd9a338ee": "9ef0bcf84f87c7fb0edc32245cb52a4cc8352c492e907aed24bc505fba24840d",
+    "5dbb53c00df14c5ba358f45a90e54962": "8b6724ba109e8ece35e0fe0b5fd75453014d8369527c3ccde0aa79e8407be9ab",
+    "631a6e1420ab43858af3ae5abfcde6ef": "28374663a9ee430bb96cab9f5e75b35be3bce44bac7d925965561d087aaa29f2",
+    "6b4ee5fef2144db0adfa834736e7deca": "9a32d75f7be85c115868ab1d9ec921c205181c1a3892ed27f7ff553912951548",
+    "7f4c8a478b9c4431867bfbb53c54f058": "b006a6c704c2a28617eb05893b8e089e4183d0c6133fd43ddea6098f2ae6dff8",
+    "86cb19310ed3446f9ed89e7fe190869b": "71ad8419140b7f55594855b33031f66afc1f283c5ad58e8164b9e0158128bb8d",
+    "906f51a576cb498dad43631dc5bdfd8d": "bbc0f0245d326be34927c95681d2e1352989168584a6e1c2e336ff7727869c67",
+    "930fcd3f2edc469baa3c36f41a6dd782": "94823a0305018f39f9458dd9e2f7b6b66d9a387e463070af7033de1253fe5d04",
+    "a692a32b2ed641379df3314342b00538": "c711ddb320050fcc3ba08a5f9d021fd1dae4298ea207b30d2b66ce3d1788339a",
+    "af6c9839ff6647c8992db8f86f4d902b": "170bce85915dc0669151dcb6749ac4b0f925dd8195c496cf4024eaa20b307734",
+    "b64b92dd385f402db12c3de21a3a962d": "6a810a3596ccdb5eb181f153a67b06cd64a7f59f298cf999db3466a3463afa98",
+    "b81faeb0b4ee47a6b5ccab1f6c3222ea": "46f534b0b30429628bc7a7dc0258bee202946884a17c17c6b700f95d649d2685",
+    "bcf3dc882578407686278751fb949b49": "24fd969fc6dea17a80531ebb30077ac9bec7e094e5be84da28a2cdd9095fd7be",
+    "d564f79a65fe4c7d9f9a062ac57cb9ca": "38e13bd22cf2081a0cad8c3a1b447f02402d3cd3dce37282e45b82cc60c6ceb8",
+    "e864be0e60734d9cab2f4959eff4b2be": "b1b982bca35a685302167a8ea747d199c7069e481d91397e90040c7a34c2a22a",
+    "fb596ea752d84961b80840d89cfd8368": "9c04b2880608644a5b6d9822478cfc4c7699e2fd4a12e82dca3d84438359a3eb",
+    "ff0e79238664403ba35ccebbf57905b2": "1956ec2ff9176f9311fbf4eeb7741d3ded792c69a056b960ab6c539e11165f61"
+  },
+  "results": {
+    "reset-256": {
+      "differences": {
+        "rearmed": 1.1102230246251565E-15,
+        "second": 1.1102230246251565E-15,
+        "final": 1.27675647831893E-15
+      },
+      "exported": 0.984807753012214,
+      "rounds": [
+        [
+          {
+            "record": {
+              "first": 0.866025403784437,
+              "second": 0.0
+            },
+            "single": [
+              0
+            ],
+            "both": [
+              0
+            ],
+            "speed": 1.3333332943017238
+          },
+          {
+            "record": {
+              "first": -0.4999999999999982,
+              "second": 0.7875971414750644
+            },
+            "single": [
+              3,
+              6
+            ],
+            "both": [
+              3
+            ],
+            "speed": 7.047046966532584E-7
+          }
+        ],
+        [
+          {
+            "record": {
+              "first": -0.8327430681502858,
+              "second": 0.35055407573527725
+            },
+            "single": [
+              4,
+              5
+            ],
+            "both": [
+              4
+            ],
+            "speed": 1.9929313645603198E-7
+          },
+          {
+            "record": {
+              "first": -0.4999999999999993,
+              "second": 0.787597141475066
+            },
+            "single": [
+              3,
+              6
+            ],
+            "both": [
+              3
+            ],
+            "speed": 7.047046962754461E-7
+          }
+        ]
+      ],
+      "flags": []
+    },
+    "2-256": {
+      "equal": {
+        "quiet": true,
+        "read": true,
+        "rearmed": true,
+        "second": true,
+        "final": true
+      },
+      "uninspected": true,
+      "nearest": 6.518297498957253,
+      "changed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "archive_difference": 0.0,
+      "rounds": [
+        {
+          "record": {
+            "first": 0.1808434230928575,
+            "second": 0.8579615019156029
+          },
+          "single": [
+            2,
+            7
+          ],
+          "both": [
+            2
+          ],
+          "speed": 1.3333321381238052
+        },
+        {
+          "record": {
+            "first": -0.5000000000000053,
+            "second": 0.7875971414750707
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            3
+          ],
+          "speed": 7.0470469641501E-7
+        }
+      ],
+      "flags": []
+    },
+    "1-128": {
+      "equal": {
+        "quiet": true,
+        "read": true,
+        "rearmed": true,
+        "second": true,
+        "final": true
+      },
+      "uninspected": true,
+      "nearest": 6.518297498957253,
+      "changed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "archive_difference": 0.0,
+      "rounds": [
+        {
+          "record": {
+            "first": 0.7188870145401486,
+            "second": 0.623432871173108
+          },
+          "single": [
+            1,
+            8
+          ],
+          "both": [
+            1
+          ],
+          "speed": 1.3333331463852418
+        },
+        {
+          "record": {
+            "first": -0.5000000000000018,
+            "second": 0.7875971414750744
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            3
+          ],
+          "speed": 7.13980666945234E-7
+        }
+      ],
+      "flags": []
+    },
+    "8-256": {
+      "equal": {
+        "quiet": true,
+        "read": true,
+        "rearmed": true,
+        "second": true,
+        "final": true
+      },
+      "uninspected": true,
+      "nearest": 6.518297498957253,
+      "changed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "archive_difference": 0.0,
+      "rounds": [
+        {
+          "record": {
+            "first": 0.7188870145401476,
+            "second": -0.623432871173104
+          },
+          "single": [
+            1,
+            8
+          ],
+          "both": [
+            8
+          ],
+          "speed": 1.3333331612994699
+        },
+        {
+          "record": {
+            "first": -0.4999999999999993,
+            "second": 0.787597141475065
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            3
+          ],
+          "speed": 7.047046962754461E-7
+        }
+      ],
+      "flags": []
+    },
+    "disconnect-128": {
+      "rounds": [
+        [
+          {
+            "record": {
+              "first": -0.8327430681502803,
+              "second": 0.35055407573527547
+            },
+            "single": [
+              4,
+              5
+            ],
+            "both": [
+              4
+            ],
+            "speed": 1.9868619078394973E-7
+          },
+          {
+            "record": {
+              "first": -0.4999999999999989,
+              "second": 0.7875971414750718
+            },
+            "single": [
+              3,
+              6
+            ],
+            "both": [
+              3
+            ],
+            "speed": 7.13980667692151E-7
+          }
+        ],
+        [
+          {
+            "record": {
+              "first": 4.9960036108132044E-15,
+              "second": 0.0
+            },
+            "single": [],
+            "both": [],
+            "speed": 1.333324740936363
+          },
+          {
+            "record": {
+              "first": -0.4999999999999989,
+              "second": 0.7875971414750718
+            },
+            "single": [
+              3,
+              6
+            ],
+            "both": [
+              3
+            ],
+            "speed": 7.13980667692151E-7
+          }
+        ]
+      ],
+      "flags": []
+    },
+    "2-128": {
+      "equal": {
+        "quiet": true,
+        "read": true,
+        "rearmed": true,
+        "second": true,
+        "final": true
+      },
+      "uninspected": true,
+      "nearest": 6.518297498957253,
+      "changed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "archive_difference": 0.0,
+      "rounds": [
+        {
+          "record": {
+            "first": 0.18084342309285528,
+            "second": 0.8579615019156044
+          },
+          "single": [
+            2,
+            7
+          ],
+          "both": [
+            2
+          ],
+          "speed": 1.3333320667064843
+        },
+        {
+          "record": {
+            "first": -0.49999999999999867,
+            "second": 0.7875971414750712
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            3
+          ],
+          "speed": 7.139806677711148E-7
+        }
+      ],
+      "flags": []
+    },
+    "0-256": {
+      "equal": {
+        "quiet": true,
+        "read": true,
+        "rearmed": true,
+        "second": true,
+        "final": true
+      },
+      "uninspected": true,
+      "nearest": 6.518297498957253,
+      "changed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "archive_difference": 0.0,
+      "rounds": [
+        {
+          "record": {
+            "first": 0.866025403784437,
+            "second": 0.0
+          },
+          "single": [
+            0
+          ],
+          "both": [
+            0
+          ],
+          "speed": 1.3333332943017238
+        },
+        {
+          "record": {
+            "first": -0.4999999999999982,
+            "second": 0.7875971414750644
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            3
+          ],
+          "speed": 7.047046966532584E-7
+        }
+      ],
+      "flags": []
+    },
+    "alias-128": {
+      "rounds": [
+        [
+          {
+            "record": {
+              "first": 0.18084342309285528,
+              "second": 0.8579615019156044
+            },
+            "single": [
+              2,
+              7
+            ],
+            "both": [
+              2
+            ],
+            "speed": 1.3333320667064843
+          },
+          {
+            "record": {
+              "first": -0.8327430681502834,
+              "second": -0.35055407573527875
+            },
+            "single": [
+              4,
+              5
+            ],
+            "both": [
+              5
+            ],
+            "speed": 1.9868619044097254E-7
+          }
+        ],
+        [
+          {
+            "record": {
+              "first": 0.1808434230928581,
+              "second": -0.8579615019156036
+            },
+            "single": [
+              2,
+              7
+            ],
+            "both": [
+              7
+            ],
+            "speed": 1.3333320667064825
+          },
+          {
+            "record": {
+              "first": 0.718887014540145,
+              "second": 0.6234328711731072
+            },
+            "single": [
+              1,
+              8
+            ],
+            "both": [
+              1
+            ],
+            "speed": 1.3333331463852418
+          }
+        ]
+      ],
+      "gap": 2.831068712794149E-15,
+      "flags": []
+    },
+    "1-256": {
+      "equal": {
+        "quiet": true,
+        "read": true,
+        "rearmed": true,
+        "second": true,
+        "final": true
+      },
+      "uninspected": true,
+      "nearest": 6.518297498957253,
+      "changed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "archive_difference": 0.0,
+      "rounds": [
+        {
+          "record": {
+            "first": 0.7188870145401518,
+            "second": 0.6234328711731039
+          },
+          "single": [
+            1,
+            8
+          ],
+          "both": [
+            1
+          ],
+          "speed": 1.3333331612994734
+        },
+        {
+          "record": {
+            "first": -0.49999999999999983,
+            "second": 0.7875971414750653
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            3
+          ],
+          "speed": 7.047046962670876E-7
+        }
+      ],
+      "flags": []
+    },
+    "7-128": {
+      "equal": {
+        "quiet": true,
+        "read": true,
+        "rearmed": true,
+        "second": true,
+        "final": true
+      },
+      "uninspected": true,
+      "nearest": 6.518297498957253,
+      "changed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "archive_difference": 0.0,
+      "rounds": [
+        {
+          "record": {
+            "first": 0.1808434230928581,
+            "second": -0.8579615019156036
+          },
+          "single": [
+            2,
+            7
+          ],
+          "both": [
+            7
+          ],
+          "speed": 1.3333320667064825
+        },
+        {
+          "record": {
+            "first": -0.4999999999999972,
+            "second": 0.7875971414750709
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            3
+          ],
+          "speed": 7.139806680513743E-7
+        }
+      ],
+      "flags": []
+    },
+    "fourth-0": {
+      "rounds": [
+        {
+          "channels": [
+            0.8660254037844415,
+            0.0
+          ],
+          "decoded": {
+            "number": 0,
+            "margin": 0.32662346482518434,
+            "certified": true,
+            "inferred": [
+              1.0000000000000053,
+              0.0
+            ]
+          },
+          "target_v": 1.3333332966224685,
+          "reader_v": 0.3333333516887653,
+          "target_kinetic": 0.8888888399410697
+        },
+        {
+          "channels": [
+            -0.5000000000000082,
+            0.787597141475048
+          ],
+          "decoded": {
+            "number": 3,
+            "margin": 0.32315696116295706,
+            "certified": true,
+            "inferred": [
+              -0.500000000000009,
+              0.8660254037844017
+            ]
+          },
+          "target_v": 5.322118431470174E-7,
+          "reader_v": 0.9999997338940767,
+          "target_kinetic": 1.4162472299297275E-13
+        }
+      ],
+      "energy": 1.7505308409664185E-8,
+      "error": 1.7249285350624094E-7,
+      "flags": []
+    },
+    "alias-256": {
+      "rounds": [
+        [
+          {
+            "record": {
+              "first": 0.1808434230928575,
+              "second": 0.8579615019156029
+            },
+            "single": [
+              2,
+              7
+            ],
+            "both": [
+              2
+            ],
+            "speed": 1.3333321381238052
+          },
+          {
+            "record": {
+              "first": -0.8327430681502761,
+              "second": -0.35055407573527747
+            },
+            "single": [
+              4,
+              5
+            ],
+            "both": [
+              5
+            ],
+            "speed": 1.992931365887792E-7
+          }
+        ],
+        [
+          {
+            "record": {
+              "first": 0.180843423092853,
+              "second": -0.8579615019156
+            },
+            "single": [
+              2,
+              7
+            ],
+            "both": [
+              7
+            ],
+            "speed": 1.3333321381238061
+          },
+          {
+            "record": {
+              "first": 0.7188870145401486,
+              "second": 0.6234328711731032
+            },
+            "single": [
+              1,
+              8
+            ],
+            "both": [
+              1
+            ],
+            "speed": 1.333333161299471
+          }
+        ]
+      ],
+      "gap": 4.496403249731884E-15,
+      "flags": []
+    },
+    "4-128": {
+      "equal": {
+        "quiet": true,
+        "read": true,
+        "rearmed": true,
+        "second": true,
+        "final": true
+      },
+      "uninspected": true,
+      "nearest": 6.518297498957253,
+      "changed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "archive_difference": 0.0,
+      "rounds": [
+        {
+          "record": {
+            "first": -0.8327430681502803,
+            "second": 0.35055407573527547
+          },
+          "single": [
+            4,
+            5
+          ],
+          "both": [
+            4
+          ],
+          "speed": 1.9868619078394973E-7
+        },
+        {
+          "record": {
+            "first": -0.4999999999999989,
+            "second": 0.7875971414750718
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            3
+          ],
+          "speed": 7.13980667692151E-7
+        }
+      ],
+      "flags": []
+    },
+    "reset-128": {
+      "differences": {
+        "rearmed": 4.440892098500626E-16,
+        "second": 3.3306690738754696E-16,
+        "final": 6.661338147750939E-16
+      },
+      "exported": 0.9848077530122049,
+      "rounds": [
+        [
+          {
+            "record": {
+              "first": 0.866025403784439,
+              "second": 0.0
+            },
+            "single": [
+              0
+            ],
+            "both": [
+              0
+            ],
+            "speed": 1.3333332869117243
+          },
+          {
+            "record": {
+              "first": -0.4999999999999989,
+              "second": 0.7875971414750724
+            },
+            "single": [
+              3,
+              6
+            ],
+            "both": [
+              3
+            ],
+            "speed": 7.13980667692151E-7
+          }
+        ],
+        [
+          {
+            "record": {
+              "first": -0.8327430681502803,
+              "second": 0.35055407573527547
+            },
+            "single": [
+              4,
+              5
+            ],
+            "both": [
+              4
+            ],
+            "speed": 1.9868619078394973E-7
+          },
+          {
+            "record": {
+              "first": -0.4999999999999989,
+              "second": 0.7875971414750718
+            },
+            "single": [
+              3,
+              6
+            ],
+            "both": [
+              3
+            ],
+            "speed": 7.13980667692151E-7
+          }
+        ]
+      ],
+      "flags": []
+    },
+    "tests": {
+      "tests": 8,
+      "flags": []
+    },
+    "3-128": {
+      "equal": {
+        "quiet": true,
+        "read": true,
+        "rearmed": true,
+        "second": true,
+        "final": true
+      },
+      "uninspected": true,
+      "nearest": 6.518297498957253,
+      "changed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "archive_difference": 0.0,
+      "rounds": [
+        {
+          "record": {
+            "first": -0.5000000000000003,
+            "second": 0.7875971414750746
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            3
+          ],
+          "speed": 7.139806668039522E-7
+        },
+        {
+          "record": {
+            "first": -0.4999999999999991,
+            "second": 0.7875971414750715
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            3
+          ],
+          "speed": 7.139806676255132E-7
+        }
+      ],
+      "flags": []
+    },
+    "fourth-4": {
+      "rounds": [
+        {
+          "channels": [
+            -0.83274306815029,
+            0.35055407573524955
+          ],
+          "decoded": {
+            "number": 4,
+            "margin": 0.32325300346703,
+            "certified": true,
+            "inferred": [
+              -0.93969262078592,
+              0.3420201433256439
+            ]
+          },
+          "target_v": 1.9949567947771478E-7,
+          "reader_v": 0.9999999002521553,
+          "target_kinetic": 1.9899263065137554E-14
+        },
+        {
+          "channels": [
+            -0.5000000000000009,
+            0.7875971414750719
+          ],
+          "decoded": {
+            "number": 3,
+            "margin": 0.32315696116299014,
+            "certified": true,
+            "inferred": [
+              -0.500000000000001,
+              0.8660254037844387
+            ]
+          },
+          "target_v": 5.322118424685741E-7,
+          "reader_v": 0.9999997338940749,
+          "target_kinetic": 1.4162472263189718E-13
+        }
+      ],
+      "energy": 2.2514070635154963E-8,
+      "error": 1.72492853806872E-7,
+      "flags": []
+    },
+    "8-128": {
+      "equal": {
+        "quiet": true,
+        "read": true,
+        "rearmed": true,
+        "second": true,
+        "final": true
+      },
+      "uninspected": true,
+      "nearest": 6.518297498957253,
+      "changed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "archive_difference": 0.0,
+      "rounds": [
+        {
+          "record": {
+            "first": 0.7188870145401403,
+            "second": -0.6234328711731036
+          },
+          "single": [
+            1,
+            8
+          ],
+          "both": [
+            8
+          ],
+          "speed": 1.3333331463852387
+        },
+        {
+          "record": {
+            "first": -0.49999999999999956,
+            "second": 0.7875971414750722
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            3
+          ],
+          "speed": 7.139806676027111E-7
+        }
+      ],
+      "flags": []
+    },
+    "4-256": {
+      "equal": {
+        "quiet": true,
+        "read": true,
+        "rearmed": true,
+        "second": true,
+        "final": true
+      },
+      "uninspected": true,
+      "nearest": 6.518297498957253,
+      "changed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "archive_difference": 0.0,
+      "rounds": [
+        {
+          "record": {
+            "first": -0.8327430681502858,
+            "second": 0.35055407573527725
+          },
+          "single": [
+            4,
+            5
+          ],
+          "both": [
+            4
+          ],
+          "speed": 1.9929313645603198E-7
+        },
+        {
+          "record": {
+            "first": -0.4999999999999993,
+            "second": 0.787597141475066
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            3
+          ],
+          "speed": 7.047046962754461E-7
+        }
+      ],
+      "flags": []
+    },
+    "0-128": {
+      "equal": {
+        "quiet": true,
+        "read": true,
+        "rearmed": true,
+        "second": true,
+        "final": true
+      },
+      "uninspected": true,
+      "nearest": 6.518297498957253,
+      "changed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "archive_difference": 0.0,
+      "rounds": [
+        {
+          "record": {
+            "first": 0.866025403784439,
+            "second": 0.0
+          },
+          "single": [
+            0
+          ],
+          "both": [
+            0
+          ],
+          "speed": 1.3333332869117243
+        },
+        {
+          "record": {
+            "first": -0.4999999999999989,
+            "second": 0.7875971414750724
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            3
+          ],
+          "speed": 7.13980667692151E-7
+        }
+      ],
+      "flags": []
+    },
+    "5-128": {
+      "equal": {
+        "quiet": true,
+        "read": true,
+        "rearmed": true,
+        "second": true,
+        "final": true
+      },
+      "uninspected": true,
+      "nearest": 6.518297498957253,
+      "changed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "archive_difference": 0.0,
+      "rounds": [
+        {
+          "record": {
+            "first": -0.8327430681502797,
+            "second": -0.35055407573527403
+          },
+          "single": [
+            4,
+            5
+          ],
+          "both": [
+            5
+          ],
+          "speed": 1.986861906524267E-7
+        },
+        {
+          "record": {
+            "first": -0.49999999999999933,
+            "second": 0.7875971414750724
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            3
+          ],
+          "speed": 7.13980667657382E-7
+        }
+      ],
+      "flags": []
+    },
+    "6-256": {
+      "equal": {
+        "quiet": true,
+        "read": true,
+        "rearmed": true,
+        "second": true,
+        "final": true
+      },
+      "uninspected": true,
+      "nearest": 6.518297498957253,
+      "changed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "archive_difference": 0.0,
+      "rounds": [
+        {
+          "record": {
+            "first": -0.5000000000000053,
+            "second": -0.7875971414750728
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            6
+          ],
+          "speed": 7.0470469641501E-7
+        },
+        {
+          "record": {
+            "first": -0.5000000000000031,
+            "second": 0.78759714147507
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            3
+          ],
+          "speed": 7.047046964727286E-7
+        }
+      ],
+      "flags": []
+    },
+    "5-256": {
+      "equal": {
+        "quiet": true,
+        "read": true,
+        "rearmed": true,
+        "second": true,
+        "final": true
+      },
+      "uninspected": true,
+      "nearest": 6.518297498957253,
+      "changed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "archive_difference": 0.0,
+      "rounds": [
+        {
+          "record": {
+            "first": -0.8327430681502823,
+            "second": -0.35055407573528086
+          },
+          "single": [
+            4,
+            5
+          ],
+          "both": [
+            5
+          ],
+          "speed": 1.9929313650792085E-7
+        },
+        {
+          "record": {
+            "first": -0.5000000000000016,
+            "second": 0.7875971414750678
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            3
+          ],
+          "speed": 7.047046962462031E-7
+        }
+      ],
+      "flags": []
+    },
+    "disconnect-256": {
+      "rounds": [
+        [
+          {
+            "record": {
+              "first": -0.8327430681502858,
+              "second": 0.35055407573527725
+            },
+            "single": [
+              4,
+              5
+            ],
+            "both": [
+              4
+            ],
+            "speed": 1.9929313645603198E-7
+          },
+          {
+            "record": {
+              "first": -0.4999999999999993,
+              "second": 0.787597141475066
+            },
+            "single": [
+              3,
+              6
+            ],
+            "both": [
+              3
+            ],
+            "speed": 7.047046962754461E-7
+          }
+        ],
+        [
+          {
+            "record": {
+              "first": 1.4432899320127035E-15,
+              "second": 0.0
+            },
+            "single": [],
+            "both": [],
+            "speed": 1.333333218623259
+          },
+          {
+            "record": {
+              "first": -0.4999999999999993,
+              "second": 0.787597141475066
+            },
+            "single": [
+              3,
+              6
+            ],
+            "both": [
+              3
+            ],
+            "speed": 7.047046962754461E-7
+          }
+        ]
+      ],
+      "flags": []
+    },
+    "7-256": {
+      "equal": {
+        "quiet": true,
+        "read": true,
+        "rearmed": true,
+        "second": true,
+        "final": true
+      },
+      "uninspected": true,
+      "nearest": 6.518297498957253,
+      "changed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "archive_difference": 0.0,
+      "rounds": [
+        {
+          "record": {
+            "first": 0.180843423092853,
+            "second": -0.8579615019156
+          },
+          "single": [
+            2,
+            7
+          ],
+          "both": [
+            7
+          ],
+          "speed": 1.3333321381238061
+        },
+        {
+          "record": {
+            "first": -0.4999999999999984,
+            "second": 0.7875971414750644
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            3
+          ],
+          "speed": 7.047046965083175E-7
+        }
+      ],
+      "flags": []
+    },
+    "6-128": {
+      "equal": {
+        "quiet": true,
+        "read": true,
+        "rearmed": true,
+        "second": true,
+        "final": true
+      },
+      "uninspected": true,
+      "nearest": 6.518297498957253,
+      "changed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "archive_difference": 0.0,
+      "rounds": [
+        {
+          "record": {
+            "first": -0.4999999999999962,
+            "second": -0.7875971414750643
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            6
+          ],
+          "speed": 7.139806681068854E-7
+        },
+        {
+          "record": {
+            "first": -0.5000000000000011,
+            "second": 0.7875971414750741
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            3
+          ],
+          "speed": 7.139806668561701E-7
+        }
+      ],
+      "flags": []
+    },
+    "3-256": {
+      "equal": {
+        "quiet": true,
+        "read": true,
+        "rearmed": true,
+        "second": true,
+        "final": true
+      },
+      "uninspected": true,
+      "nearest": 6.518297498957253,
+      "changed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "archive_difference": 0.0,
+      "rounds": [
+        {
+          "record": {
+            "first": -0.5000000000000068,
+            "second": 0.7875971414750688
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            3
+          ],
+          "speed": 7.047046964490015E-7
+        },
+        {
+          "record": {
+            "first": -0.5000000000000008,
+            "second": 0.7875971414750678
+          },
+          "single": [
+            3,
+            6
+          ],
+          "both": [
+            3
+          ],
+          "speed": 7.047046962713202E-7
+        }
+      ],
+      "flags": []
+    }
+  },
+  "audit": {
+    "exact_pairs": 18,
+    "no_inspection": 18,
+    "archive_difference": 0.0,
+    "worst_reset": 1.27675647831893E-15,
+    "fourth_order": 1.72492853806872E-7,
+    "flags": []
+  },
+  "flags": {}
+}
