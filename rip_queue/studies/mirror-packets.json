@@ -1,0 +1,30 @@
+{
+  "title": "Local packet energy, memory and proper storage",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "mirror-packets-run",
+      "grid": {
+        "part": [
+          "mass1-e6",
+          "mass1-e4",
+          "mass1-e3",
+          "mass1-e2",
+          "mass3-e6",
+          "mass3-e4",
+          "mass3-e3",
+          "mass3-e2",
+          "tests"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "mirror-packets-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

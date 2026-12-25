@@ -1,0 +1,31 @@
+{
+  "title": "Local packet energy, memory and proper storage",
+  "description": "Local packet energy, memory and proper storage",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "mass1-e6",
+        "mass1-e4",
+        "mass1-e3",
+        "mass1-e2",
+        "mass3-e6",
+        "mass3-e4",
+        "mass3-e3",
+        "mass3-e2",
+        "tests"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run the specified control",
+      "module": "synthesis.consolidation.world.relational.reflector.packet",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
