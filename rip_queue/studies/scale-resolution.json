@@ -1,0 +1,47 @@
+{
+  "title": "Resolve the opposite readings of two analyzers on a common incident wave",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "scale-resolution-run",
+      "grid": {
+        "part": [
+          "tests",
+          "control",
+          "local-0-576",
+          "local-0-768",
+          "local-0-1152",
+          "local-0-1536",
+          "local-1-576",
+          "local-1-768",
+          "local-1-1152",
+          "local-1-1536",
+          "local-2-576",
+          "local-2-768",
+          "local-2-1152",
+          "local-2-1536",
+          "internal-0-576",
+          "internal-0-768",
+          "internal-0-1152",
+          "internal-0-1536",
+          "internal-1-576",
+          "internal-1-768",
+          "internal-1-1152",
+          "internal-1-1536",
+          "internal-2-576",
+          "internal-2-768",
+          "internal-2-1152",
+          "internal-2-1536"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "scale-resolution-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
