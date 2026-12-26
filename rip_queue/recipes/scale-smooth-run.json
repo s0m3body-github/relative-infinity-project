@@ -1,0 +1,48 @@
+{
+  "title": "Compare two switch histories at fixed duration",
+  "description": "Compare two switch histories at fixed duration",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "control",
+        "local-0-2-16",
+        "local-0-2-32",
+        "local-0-32-16",
+        "local-0-32-32",
+        "local-0-128-16",
+        "local-0-128-32",
+        "local-1-2-16",
+        "local-1-2-32",
+        "local-1-32-16",
+        "local-1-32-32",
+        "local-1-128-16",
+        "local-1-128-32",
+        "internal-0-2-16",
+        "internal-0-2-32",
+        "internal-0-32-16",
+        "internal-0-32-32",
+        "internal-0-128-16",
+        "internal-0-128-32",
+        "internal-1-2-16",
+        "internal-1-2-32",
+        "internal-1-32-16",
+        "internal-1-32-32",
+        "internal-1-128-16",
+        "internal-1-128-32"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare two switch histories at fixed duration",
+      "module": "quantum.electron_current.radiation.moving.transport.stress.clock.collective.signals.smooth_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
