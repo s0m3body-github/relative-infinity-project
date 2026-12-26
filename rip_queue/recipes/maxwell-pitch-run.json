@@ -1,0 +1,38 @@
+{
+  "title": "Separate field and regulator errors at the signed interval zero",
+  "description": "Separate field and regulator errors at the signed interval zero",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "left",
+        "mid",
+        "right",
+        "left-96-99",
+        "left-96-101",
+        "left-144-99",
+        "left-144-101",
+        "mid-96-99",
+        "mid-96-101",
+        "mid-144-99",
+        "mid-144-101",
+        "right-96-99",
+        "right-96-101",
+        "right-144-99",
+        "right-144-101"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Separate field and regulator errors at the signed interval zero",
+      "module": "quantum.electron_current.radiation.moving.transport.stress.transverse.maxwell.refine",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

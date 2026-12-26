@@ -1,0 +1,37 @@
+{
+  "title": "Separate field and regulator errors at the signed interval zero",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "maxwell-pitch-run",
+      "grid": {
+        "part": [
+          "tests",
+          "left",
+          "mid",
+          "right",
+          "left-96-99",
+          "left-96-101",
+          "left-144-99",
+          "left-144-101",
+          "mid-96-99",
+          "mid-96-101",
+          "mid-144-99",
+          "mid-144-101",
+          "right-96-99",
+          "right-96-101",
+          "right-144-99",
+          "right-144-101"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "maxwell-pitch-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
