@@ -30,6 +30,8 @@ The [collective field](quantum/electron_current/radiation/moving/transport/stres
 
 The [switched-source experiment](quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/README.md) exposes a problem with inferring a universal interaction from a clock reading. Two observations agreed with a stationary calculation, but an intermediate one missed by 1.84% of the universal signal. Changing only how the source was switched on removed the discrepancy at the longest rise. A clock can be quiet while the field carries more energy away.
 
+In the [breathing-shell test](quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/README.md), a layer of matter and its field evolve after a finite kick. The position of a clock and the way it is read both matter. Two detectors can report opposite signs of a change on the same pair because one sees internal waves that the other rejects. The comparison puts a concrete requirement on any theory of a clock. It must specify which physical interaction produces the reading.
+
 **The observer is part of the world.** Our [working foundations](simulator/observation.md) distinguish the physical observer, the record it acquires and what it can infer. A single evolution has to produce the event, the interaction and the stored record. No observer can use information without a physical path by which to acquire it. Whether all objective reality is calculable remains a separate research hypothesis.
 
 The [simulator architecture](ARCHITECTURE.md) connects a proposed rule to the calculation, the instrument and the signed measurement. The [verification guide](simulator/lab/README.md) shows how to follow a change into its tests and earlier results.

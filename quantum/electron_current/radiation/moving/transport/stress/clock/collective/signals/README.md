@@ -12,4 +12,6 @@ With two scales shared between levels the energy bound limits the error to 0.009
 
 A separate [directional wave experiment](plane.json) tested how to propagate the current and stress missing from a scalar theory. Its first work comparison failed. The [correction](flux.md) keeps the original waveform and follows from the discrete energy.
 
+The [breathing layer](../cavity/README.md) extends this test to a conserved number profile, a dynamical spring with recoil and a resolved pair. A shell kick and a correlated field preparation of identical energy give different exterior waves. Two analyzers can even recover opposite clock shifts from the same material state.
+
 [Initial predictions](protocol.md) · [First flux comparison](plane-first.json) · [Delay predictions](wait.md) · [Collective scales](../README.md)

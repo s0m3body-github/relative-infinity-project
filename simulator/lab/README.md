@@ -23,6 +23,7 @@ python3 -S -m simulator.lab verify maxwell-clock.v1 maxwell-pitch.v1
 python3 -S -m simulator.lab verify bound-dressing.v1 bound-components.v1 interval-readout.v1 interval-switch.v1
 python3 -S -m simulator.lab verify internal-transfer.v1 scale-medium.v1 scale-direction.v1 scale-doublet.v1
 python3 -S -m simulator.lab verify scale-odd.v1 scale-plane.v1 scale-arrival.v1 scale-wait.v1
+python3 -S -m simulator.lab verify scale-cavity.v1 scale-recoil.v1 scale-flow.v1 scale-fringe.v1 scale-resolution.v1
 python3 -S -m simulator.lab intervene minimal-scalar-stress.v4 --replace-with improved-scalar-stress.v4
 ```
 
@@ -65,8 +66,15 @@ python3 -S -m simulator.lab intervene minimal-scalar-stress.v4 --replace-with im
 | [Planar radiation](specs/scale-plane.v1.json) | Check signed work and both integrated fluxes. | The original forward slope fails. Unpaired current has negative energy. |
 | [Switched clock](specs/scale-arrival.v1.json) | Recover the splitting from four binary populations and bound the transient. | The fastest unrestricted switch fails at both times. |
 | [Delayed clock](specs/scale-wait.v1.json) | Inspect every delay, both cutoffs and the cost of sampling. | Two successful readings hide 1,085 failures. |
+| [Moving layer](specs/scale-cavity.v1.json) | Check the open channels and optimal second harmonic. | Rigid translation still leaks at radius 8. |
+| [Support recoil](specs/scale-recoil.v1.json) | Recover field work and beat windows for four preparations. | The one-way coupling loses energy balance. |
+| [Conserved flow](specs/scale-flow.v1.json) | Vary amplitude and compare local mechanical storage. | Equal total energy can give different outgoing waves. |
+| [Readout operation](specs/scale-fringe.v1.json) | Recover the clock rate from the four binary distributions. | Ordinary mixing includes excited relative waves. |
+| [Relative momentum](specs/scale-resolution.v1.json) | Compare four higher orders and two drives. | The opposite signs persist at 1,536 nodes. |
 
 ## Full measurement replay
+
+The [shell review](cavity-review.json) covers 38 experiments, 216 assumption definitions, 1,069 simulator tests and 130 study tests. Both preparations reproduced all 261 case digests and complete reports. The [run record](../../quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/runs.md) distinguishes a source chosen for zero radiation, the physical kick and the calibrated detector.
 
 The [signal review](signals-review.json) covers 33 contracts, 203 assumption definitions, 1,068 simulator tests and 119 study tests. Both preparations reproduced all 261 case digests and their complete reports. The [run record](../../quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/runs.md) separates the later actuator experiments and their numerical corrections from this review.
 
