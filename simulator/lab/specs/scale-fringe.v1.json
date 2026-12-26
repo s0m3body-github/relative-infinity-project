@@ -1,0 +1,41 @@
+{
+  "id": "scale-fringe.v1",
+  "study": "scale-fringe",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Compare three physical analyzers and the stationary prediction on the same recorded field.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/detector.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/detector-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/fringes.json",
+  "sha256": "4e44c79cf4ffc68e74973148e350be29a538116532b9351eef6a9c4b748bc8a1",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/README.md",
+  "requires": [
+    "scale-recoil.v1"
+  ],
+  "assumptions": [
+    "excited-fringe.v10",
+    "clock-bit.v9"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/motion.json",
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/zeros.json",
+    "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/readings.json"
+  ],
+  "models": {
+    "internal": [
+      "channel-echo.v10"
+    ],
+    "detector": [
+      "channel-mixer.v10"
+    ]
+  },
+  "resources": {
+    "components": "All even relative waves and a binary memory.",
+    "preparation": "Flat ground states in two material branches and four phase settings.",
+    "precision": "Two time grids and three momentum grids with a sinusoidal check.",
+    "energy": "Ideal instantaneous pulses, source recoil fixed, no receiver backreaction.",
+    "duration": "Two short-start windows and a delayed window through time 111.",
+    "robustness": "Transfer a reflection across compositions and compare a multiplier with an actual scale change.",
+    "reuse": null
+  }
+}

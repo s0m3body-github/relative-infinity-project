@@ -64,7 +64,9 @@ class EvidenceTest(unittest.TestCase):
                           "maxwell-clock.v1", "maxwell-pitch.v1", "bound-dressing.v1",
                           "bound-components.v1", "interval-readout.v1", "interval-switch.v1",
                           "internal-transfer.v1", "scale-medium.v1", "scale-direction.v1", "scale-doublet.v1",
-                          "scale-odd.v1", "scale-plane.v1", "scale-arrival.v1", "scale-wait.v1"})
+                          "scale-odd.v1", "scale-plane.v1", "scale-arrival.v1", "scale-wait.v1",
+                          "scale-cavity.v1", "scale-recoil.v1", "scale-flow.v1", "scale-fringe.v1",
+                          "scale-resolution.v1"})
         targets = self.catalogue.impact(["conformal-source"])["experiments"]
         self.assertCountEqual(targets,
                               ["emitter-stress.v1", "emitter-splitting.v1", "emitter-interval.v1",
@@ -84,6 +86,34 @@ class EvidenceTest(unittest.TestCase):
             ordered({"a": ["b"], "b": ["a"]})
         with self.assertRaises(ValueError):
             ordered({"a": ["missing"]})
+
+    def test_cavity_and_receiver(self):
+        lab = self.catalogue
+        self.assertGreater(replay(lab, "scale-cavity.v1")["floor"], 0.)
+        self.assertLess(replay(lab, "scale-recoil.v1")["leak"], .001)
+        self.assertGreater(replay(lab, "scale-flow.v1")["inertia"], 1.)
+        self.assertLess(replay(lab, "scale-fringe.v1")["matched"], 1e-5)
+        measured = replay(lab, "scale-resolution.v1")["observed"]
+        self.assertGreater(measured[0], .01)
+        self.assertLess(measured[1], -.01)
+        for name, path in (
+                ("scale-cavity", ("internal-free-0-8-96", "radiation", "double", "channels", 0, "second")),
+                ("scale-recoil", ("local-free-1-oneway-32", "ledger", 1, "missing")),
+                ("scale-recoil", ("local-free-1-kick-32", "windows", 0, "readings", 0, "beat", 2)),
+                ("scale-flow", ("internal-shared-1-8-96", "trials", 2, "energy_wave")),
+                ("scale-fringe", ("local-shared-0-kick-1-fine", "fields", 0, "results", "8",
+                                  "records", "ordinary", "47", 1, 0))):
+            trial = lab.studies[name+".v1"].record["results"][path[0]]
+            node = trial
+            for key in path[1:-1]:
+                node = node[key]
+            old = node[path[-1]]
+            try:
+                node[path[-1]] = old+1
+                with self.assertRaises(ValueError, msg=str(path)):
+                    replay(lab, name+".v1")
+            finally:
+                node[path[-1]] = old
 
     def test_propagation_and_clock(self):
         lab = self.catalogue
@@ -234,7 +264,8 @@ class EvidenceTest(unittest.TestCase):
                                "bound-components.v1", "interval-readout.v1", "interval-switch.v1",
                                "internal-transfer.v1", "scale-medium.v1", "scale-direction.v1",
                                "scale-doublet.v1", "scale-odd.v1", "scale-plane.v1",
-                               "scale-arrival.v1", "scale-wait.v1"])
+                               "scale-arrival.v1", "scale-wait.v1", "scale-cavity.v1",
+                               "scale-recoil.v1", "scale-flow.v1", "scale-fringe.v1", "scale-resolution.v1"])
         self.assertEqual(lab.impact(["local-branch.v2"])["experiments"], ["bound-fall.v1"])
         self.assertEqual(replay(lab, "bound-interval.v1")["doublets"], 126)
         self.assertLess(replay(lab, "bound-source.v1")["composition_ceiling"], 1.)

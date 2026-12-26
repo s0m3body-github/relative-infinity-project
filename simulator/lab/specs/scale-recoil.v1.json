@@ -1,0 +1,40 @@
+{
+  "id": "scale-recoil.v1",
+  "study": "scale-recoil",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Compare a kick with a prepared nonradiating mode and measure work under field feedback.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/protocol.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/forecast-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/motion.json",
+  "sha256": "ae38935a8bf8fbfedc81f3ae3bb87bb09a90de332a234f23a0625d6badd462c2",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/README.md",
+  "requires": [
+    "scale-cavity.v1"
+  ],
+  "assumptions": [
+    "equal-kicks.v10",
+    "clock-window.v10"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/zeros.json",
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/arrivals.json"
+  ],
+  "models": {
+    "joint": [
+      "spring-feedback.v10"
+    ],
+    "controls": [
+      "mechanical-controls.v10"
+    ]
+  },
+  "resources": {
+    "components": "Radial field on a finite line, a spring and two probe locations.",
+    "preparation": "Equal energy, two choices of initial field velocity.",
+    "precision": "Three pitches with time step half a cell.",
+    "energy": "Look for the missing support work when reaction is suppressed.",
+    "duration": "128 laboratory units.",
+    "robustness": "Separate a frequency shift from an unprepared field.",
+    "reuse": null
+  }
+}

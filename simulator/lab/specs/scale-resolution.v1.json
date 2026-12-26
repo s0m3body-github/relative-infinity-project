@@ -1,0 +1,37 @@
+{
+  "id": "scale-resolution.v1",
+  "study": "scale-resolution",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Check opposite clock signs on all recorded fields at finer momentum resolution.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/resolution.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/resolution-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/resolved.json",
+  "sha256": "e90e5505572f91e06a69410dce9e3989fc04027553729d654fc84ebde0d88a93",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/README.md",
+  "requires": [
+    "scale-fringe.v1"
+  ],
+  "assumptions": [
+    "excited-fringe.v10"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/fringes.json",
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/motion.json"
+  ],
+  "models": {
+    "receiver": [
+      "channel-echo.v10",
+      "channel-mixer.v10"
+    ]
+  },
+  "resources": {
+    "components": "Full finite relative-wave spectra with the earlier clock analyzer.",
+    "preparation": "Reuse both radial launch conditions and every material.",
+    "precision": "576 through 1536 nodes on the wide map.",
+    "energy": "No physical price assigned to the calibrated analyzer.",
+    "duration": "Through laboratory time 111.",
+    "robustness": "Retain both signs, the transferred control, time sampling and the analytic reference.",
+    "reuse": null
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "scale-flow.v1",
+  "study": "scale-flow",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Compare the same first derivative with another conserved number flow and local kinetic storage.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/flow.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/flow-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/redistribution.json",
+  "sha256": "365f13d105bb7818a886e1566826ec720ef0e7024c334c9f6f1d024473ada5f8",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/README.md",
+  "requires": [
+    "scale-recoil.v1"
+  ],
+  "assumptions": [
+    "energy-location.v10"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/motion.json",
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/zeros.json"
+  ],
+  "models": {
+    "flow": [
+      "redistributed-density.v10"
+    ],
+    "support": [
+      "complementary-support.v10"
+    ]
+  },
+  "resources": {
+    "components": "Radial number current, spring energy and complementary kinetic storage.",
+    "preparation": "New equilibrium density with fixed first translation derivative.",
+    "precision": "Two quadratures, three amplitudes and a positivity failure.",
+    "energy": "Check support energy and two allocations of spring energy.",
+    "duration": "One period.",
+    "robustness": "Retain the unsupported force residual and second harmonic of a translating profile.",
+    "reuse": null
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "scale-cavity.v1",
+  "study": "scale-cavity",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Test a radial normal mode against open channels and the translation harmonic.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/protocol.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/forecast-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/zeros.json",
+  "sha256": "cb6b4c2c9843b9093594fb4c52a35724a647d4bfbb0a6697f4cbf8dc5437d8f3",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/README.md",
+  "requires": [
+    "scale-arrival.v1"
+  ],
+  "assumptions": [
+    "carrier-selection.v10",
+    "harmonic-floor.v10"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/arrivals.json",
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/tails.json"
+  ],
+  "models": {
+    "displacement": [
+      "radial-layer.v10",
+      "spring-feedback.v10"
+    ]
+  },
+  "resources": {
+    "components": "A single elastic mode coupled to the material scale fields.",
+    "preparation": "Translate a layer of width four at three radii with both emitter levels.",
+    "precision": "48 and 96 nodes and independent translated profiles.",
+    "energy": "Retain the real load, relaxation margin and outgoing power.",
+    "duration": null,
+    "robustness": "Both signs of detuning, two kernels and doubled frequency.",
+    "reuse": null
+  }
+}
