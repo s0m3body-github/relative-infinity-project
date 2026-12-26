@@ -66,7 +66,8 @@ class EvidenceTest(unittest.TestCase):
                           "internal-transfer.v1", "scale-medium.v1", "scale-direction.v1", "scale-doublet.v1",
                           "scale-odd.v1", "scale-plane.v1", "scale-arrival.v1", "scale-wait.v1",
                           "scale-cavity.v1", "scale-recoil.v1", "scale-flow.v1", "scale-fringe.v1",
-                          "scale-resolution.v1"})
+                          "scale-resolution.v1", "scale-chain.v1", "scale-pump.v1", "scale-uniform.v1",
+                          "scale-uniform.v2", "scale-copies.v1", "scale-transfer.v1", "scale-transfer.v2"})
         targets = self.catalogue.impact(["conformal-source"])["experiments"]
         self.assertCountEqual(targets,
                               ["emitter-stress.v1", "emitter-splitting.v1", "emitter-interval.v1",
@@ -86,6 +87,34 @@ class EvidenceTest(unittest.TestCase):
             ordered({"a": ["b"], "b": ["a"]})
         with self.assertRaises(ValueError):
             ordered({"a": ["missing"]})
+
+    def test_chain_and_copy_controls(self):
+        lab = self.catalogue
+        self.assertGreater(replay(lab, "scale-uniform.v1")["residual"], 1e-5)
+        self.assertLess(replay(lab, "scale-uniform.v2")["residual"], 1e-8)
+        self.assertGreater(replay(lab, "scale-transfer.v1")["common"], .01)
+        self.assertLess(replay(lab, "scale-transfer.v2")["common"], 1e-5)
+        for name, path in (
+                ("scale-chain.v1", ("local-shared-1-32", "results", "uniform", "exterior")),
+                ("scale-pump.v1", ("local-shared-1-layer-16-32", "returned")),
+                ("scale-uniform.v1", ("internal-free-0-8", "unsupported")),
+                ("scale-uniform.v2", ("internal-free-0-8", "profile", 1)),
+                ("scale-copies.v1", ("local-2-1536", "controls", "sudden", "records", "joint", "2", 1, 1)),
+                ("scale-copies.v1", ("local-2-1536", "cases", "local-shared-1-prepared-32",
+                                     "relative", "dark", "111", "excitation")),
+                ("scale-transfer.v1", ("transfer-local-shared-1-32-1536", "source", "setting", "force")),
+                ("scale-transfer.v2", ("transfer-internal-free-0-16-1152", "readings", 2, "mechanical",
+                                       "mean", 0))):
+            node = lab.studies[name].record["results"]
+            for key in path[:-1]:
+                node = node[key]
+            old = node[path[-1]]
+            try:
+                node[path[-1]] = old+1
+                with self.assertRaises(ValueError, msg=str(path)):
+                    replay(lab, name)
+            finally:
+                node[path[-1]] = old
 
     def test_cavity_and_receiver(self):
         lab = self.catalogue
@@ -265,7 +294,9 @@ class EvidenceTest(unittest.TestCase):
                                "internal-transfer.v1", "scale-medium.v1", "scale-direction.v1",
                                "scale-doublet.v1", "scale-odd.v1", "scale-plane.v1",
                                "scale-arrival.v1", "scale-wait.v1", "scale-cavity.v1",
-                               "scale-recoil.v1", "scale-flow.v1", "scale-fringe.v1", "scale-resolution.v1"])
+                               "scale-recoil.v1", "scale-flow.v1", "scale-fringe.v1", "scale-resolution.v1",
+                               "scale-chain.v1", "scale-pump.v1", "scale-uniform.v1", "scale-uniform.v2",
+                               "scale-copies.v1", "scale-transfer.v1", "scale-transfer.v2"])
         self.assertEqual(lab.impact(["local-branch.v2"])["experiments"], ["bound-fall.v1"])
         self.assertEqual(replay(lab, "bound-interval.v1")["doublets"], 126)
         self.assertLess(replay(lab, "bound-source.v1")["composition_ceiling"], 1.)

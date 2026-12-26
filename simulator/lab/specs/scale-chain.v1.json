@@ -1,0 +1,37 @@
+{
+  "id": "scale-chain.v1",
+  "study": "scale-chain",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Compare a local elastic shell against the collective carrier and two spring controls.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/protocol.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/forecast-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/springs.json",
+  "sha256": "419c60143207051d3ac19793885cdbbb5b1545652d7280b7b42da003a1be71b6",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/README.md",
+  "requires": [
+    "scale-recoil.v1",
+    "scale-flow.v1"
+  ],
+  "assumptions": [
+    "radial-faces.v11"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/motion.json",
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/redistribution.json"
+  ],
+  "models": {
+    "profile": [
+      "pin-profile.v11"
+    ]
+  },
+  "resources": {
+    "components": "Radial field nodes and an anchored displacement on each material face.",
+    "preparation": "Joint mode velocities and two alternative spring laws.",
+    "precision": "Three mesh pitches and a half-cell time step.",
+    "energy": "Fixed initial 0.00005 and reciprocal interaction energy.",
+    "duration": "128 units.",
+    "robustness": "Retain uniform and detuned failures.",
+    "reuse": null
+  }
+}

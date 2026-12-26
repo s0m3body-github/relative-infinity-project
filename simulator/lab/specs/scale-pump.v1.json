@@ -1,0 +1,35 @@
+{
+  "id": "scale-pump.v1",
+  "study": "scale-pump",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Load the mode through the mechanical system alone, keeping all work and emitted transients.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/protocol.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/forecast-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/loads.json",
+  "sha256": "01bafadb39fc93259be3af6c1116280b840ef3624108354bf78969dee86fbb4c",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/README.md",
+  "requires": [
+    "scale-chain.v1"
+  ],
+  "assumptions": [
+    "mechanical-pulse.v11"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/springs.json"
+  ],
+  "models": {
+    "fixed": [
+      "pulse-budget.v11"
+    ]
+  },
+  "resources": {
+    "components": "Two actuator areas and four durations.",
+    "preparation": "Undisturbed fields with a finite mechanical drive.",
+    "precision": "Three pitches with time samples every eighth unit.",
+    "energy": "Compare net, gross and returned work and projected energy.",
+    "duration": "Impulse through sixteen cycles then 128 free units.",
+    "robustness": "Record the outgoing pulse, including launch.",
+    "reuse": null
+  }
+}

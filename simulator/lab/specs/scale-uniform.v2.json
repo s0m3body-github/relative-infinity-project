@@ -1,0 +1,35 @@
+{
+  "id": "scale-uniform.v2",
+  "study": "scale-uniform",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Test a uniform restoring rate per specimen and transfer one setting to all.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/uniform.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/uniform-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/retuned.json",
+  "sha256": "786507fb1bbe76615ed5b3e16c11d94eb9dc8fecc4321300c5c8990a406af54d",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/README.md",
+  "requires": [
+    "scale-chain.v1"
+  ],
+  "assumptions": [
+    "relaxation-control.v11"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/springs.json"
+  ],
+  "models": {
+    "rate": [
+      "constant-pin.v11"
+    ]
+  },
+  "resources": {
+    "components": "Original chain with a constant pinning rate.",
+    "preparation": "Prepare the adjusted velocity and compare a transferred setting.",
+    "precision": "Three pitches against the full finite operator.",
+    "energy": "Net initial energy fixed. Evaluate static relaxation without pinning.",
+    "duration": "128 units.",
+    "robustness": "Check the field reaction and the laboratory supports.",
+    "reuse": null
+  }
+}

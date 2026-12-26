@@ -2,7 +2,7 @@
 from math import isclose
 
 from .binding import frames, interval, metric, pitch, splitting, stability, stress, transport
-from . import bound, cavity, collective, dressing, maxwell, radial, receiver, signals, transverse
+from . import bound, cavity, collective, dressing, maxwell, radial, receiver, shell, signals, transverse
 from .catalogue import ROOT, read
 from .ions import clocks
 from .validation import compare
@@ -66,7 +66,8 @@ ARCHIVES = {"emitter-transport": transport, "emitter-stability": stability, "emi
             "scale-doublet": collective.doublet, "scale-odd": signals.odd,
             "scale-plane": signals.plane, "scale-arrival": signals.arrival,
             "scale-cavity": cavity.carrier, "scale-flow": cavity.flow, "scale-fringe": cavity.fringe,
-            "scale-resolution": cavity.resolution}
+            "scale-resolution": cavity.resolution, "scale-chain": shell.chain,
+            "scale-pump": shell.pump, "scale-copies": shell.copies}
 
 
 def replay(catalogue, name):
@@ -76,6 +77,12 @@ def replay(catalogue, name):
     if study in ARCHIVES:
         mode = "archive_verification"
         result = ARCHIVES[study](item.record)
+    elif study == "scale-uniform":
+        mode = "archive_verification"
+        result = shell.uniform(item.record, name.endswith(".v1"))
+    elif study == "scale-transfer":
+        mode = "archive_verification"
+        result = shell.transfer(item.record, name.endswith(".v1"))
     elif study == "scale-recoil":
         mode = "archive_verification"
         result = cavity.recoil(item.record, catalogue.studies["scale-arrival.v1"].record)

@@ -1,0 +1,58 @@
+{
+  "radial-faces": [
+    "law",
+    "Linear laboratory displacements transport conserved number across adjacent faces. Positive inertia, nearest strain links and local restoring forces react to the same scalar field gradients."
+  ],
+  "pin-profile": [
+    "calibration",
+    "At each mesh pitch set the first outgoing zero and tune the local elastic rate to the return field. Each face has an external anchor."
+  ],
+  "constant-pin": [
+    "calibration",
+    "Allow the displacement to vary. Solve for a zero of its open-channel overlap and tune one rate per specimen using the corresponding eigenvalue."
+  ],
+  "relaxation-control": [
+    "limit",
+    "Removing every external pin at fixed coupling allows a negative static energy direction. This tests that particular unanchored extension."
+  ],
+  "cell-weight": [
+    "exception",
+    "In the first frequency elimination the return lacked one cell width. Retain the failed residual and time evolution at the original revision."
+  ],
+  "mechanical-pulse": [
+    "initial",
+    "Start at equilibrium with no incoming wave and load the oscillation by a synchronized kick or a resonant Hann pulse, through the whole layer or the middle half."
+  ],
+  "pulse-budget": [
+    "calibration",
+    "Compare at equal net work. The separate normalization after solving each linear problem is a diagnostic convention."
+  ],
+  "common-launcher": [
+    "apparatus",
+    "Set restoring rate, drive clock and drive amplitude on the lower shared local source and leave them unchanged for the other seven sources at each pitch."
+  ],
+  "independent-copies": [
+    "initial",
+    "Prepare fresh coherent copies of the same receiving body, one at each radius, or use a flat control. Neglect receiver backreaction."
+  ],
+  "copy-ports": [
+    "apparatus",
+    "Assume two distinguishable bosonic species, matched ports, an abrupt release to common free propagation, four relative phase settings and detection of constituent number parity."
+  ],
+  "output-parity": [
+    "criterion",
+    "Recover differential phase from population contrasts, compare to the diagonal shift within 0.000001, and retain the independent excitation contribution at the dark output."
+  ],
+  "counting-cost": [
+    "limit",
+    "Use independent Bernoulli shots and ideal overlap. Unbinding work omits path transport, switching hardware, reference preparation, losses and readout overhead."
+  ],
+  "common-projection": [
+    "criterion",
+    "Isolate the common component for diagnosis. Require equality of its differential splitting and mean shift to 0.00001 on the same history."
+  ],
+  "source-units": [
+    "exception",
+    "The first joint mechanical reduction used emitter-normalized projections with a second emitter normalization in the probe amplitude. Keep the failed common control."
+  ]
+}

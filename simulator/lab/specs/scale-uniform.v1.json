@@ -1,0 +1,36 @@
+{
+  "id": "scale-uniform.v1",
+  "study": "scale-uniform",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Preserve the failed frequency elimination and full dynamical residual.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/uniform.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/uniform-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/adaptive.json",
+  "sha256": "5f0a551078c061a0fef748f525c9b86cbe7b16b85b8be25f01d2faf8dd2fd8ae",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/README.md",
+  "requires": [
+    "scale-chain.v1"
+  ],
+  "assumptions": [
+    "relaxation-control.v11",
+    "cell-weight.v11"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/springs.json"
+  ],
+  "models": {
+    "rate": [
+      "constant-pin.v11"
+    ]
+  },
+  "resources": {
+    "components": "Original chain with a constant pinning rate.",
+    "preparation": "Prepare the adjusted velocity and compare a transferred setting.",
+    "precision": "Three pitches against the full finite operator.",
+    "energy": "Net initial energy fixed. Evaluate static relaxation without pinning.",
+    "duration": "128 units.",
+    "robustness": "Check the field reaction and the laboratory supports.",
+    "reuse": null
+  }
+}

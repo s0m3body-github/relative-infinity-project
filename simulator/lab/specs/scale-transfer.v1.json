@@ -1,0 +1,41 @@
+{
+  "id": "scale-transfer.v1",
+  "study": "scale-transfer",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Retain the incorrect emitter normalization and failing pure common field.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/transfer.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/transfer-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/first-transfer.json",
+  "sha256": "7b6f56d963f3c40b080537cb5322d98426080d8dc3e71b2f0454cbc7a8326c94",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/README.md",
+  "requires": [
+    "scale-pump.v1",
+    "scale-uniform.v2",
+    "scale-copies.v1"
+  ],
+  "assumptions": [
+    "common-projection.v11",
+    "source-units.v11"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/loads.json",
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/parity.json",
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/retuned.json"
+  ],
+  "models": {
+    "joint": [
+      "common-launcher.v11",
+      "copy-ports.v11"
+    ]
+  },
+  "resources": {
+    "components": "One source, two probes of the same kind and a parity detector.",
+    "preparation": "Start at rest. Apply the same actuator to all eight sources and investigate the archived launches separately.",
+    "precision": "Two mesh pitches, two time grids and two relative momentum grids.",
+    "energy": "Keep the transferred work and the ideal unbinding cost separate.",
+    "duration": "Sixteen cycles and 128 units after loading, plus the shorter controls.",
+    "robustness": "Check the common projection and keep the complete field on the actual probes.",
+    "reuse": null
+  }
+}

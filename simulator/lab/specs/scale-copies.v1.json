@@ -1,0 +1,38 @@
+{
+  "id": "scale-copies.v1",
+  "study": "scale-copies",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Test a two-copy parity detector on the same field as the prior analyzer sign reversal.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/protocol.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/forecast-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/parity.json",
+  "sha256": "0d16e64868da4365f38924548472f38b2063218319a8419962bd513efbeb4f8b",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/README.md",
+  "requires": [
+    "scale-resolution.v1"
+  ],
+  "assumptions": [
+    "independent-copies.v11",
+    "counting-cost.v11",
+    "output-parity.v11"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/resolved.json",
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/motion.json"
+  ],
+  "models": {
+    "parity": [
+      "copy-ports.v11"
+    ]
+  },
+  "resources": {
+    "components": "Two specimens, local constituent mixers and total parity.",
+    "preparation": "Flat or exposed second copy. No unknown state copying.",
+    "precision": "Four momentum grids, two radii and four phases.",
+    "energy": "Calculate flat sudden release work for both copies and the ideal shot requirement.",
+    "duration": "Three windows through 111. Return time remains unspecified.",
+    "robustness": "Keep the blocked, single constituent, displaced and imbalanced controls.",
+    "reuse": null
+  }
+}
