@@ -1,0 +1,35 @@
+{
+  "title": "Test Hidden Phase by direct characteristic evolution",
+  "description": "Test Hidden Phase by direct characteristic evolution",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "0-20",
+        "13-20",
+        "14-20",
+        "15-20",
+        "0-40",
+        "13-40",
+        "14-40",
+        "15-40",
+        "0-80",
+        "13-80",
+        "14-80",
+        "15-80"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run one prepared case",
+      "module": "synthesis.consolidation.returns.pattern.compact.balls.field_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

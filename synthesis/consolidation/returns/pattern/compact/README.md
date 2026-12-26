@@ -1,5 +1,7 @@
 # Compact contour audit
 
+**26 December 2026** · [Arb count, continuous speed derivative and field propagation](balls/README.md). Martin Hajduch is the author of the mathematical proposals credited to a colleague in the original working notes. The historical protocol and the released archive retain their original wording.
+
 22 December 2026 · Mathematical review package for the three-packet massive Thirring problem
 
 Read the four-page **Compact-Contour-Certificate.pdf** first. Section 1 fixes the Jost coefficient, the sign convention and the phase factorization. Section 2 proves the exclusion for large absolute rapidity and the entire edge at spectral angle π. Sections 3 and 4 give the normalization, integration, arithmetic and interpolation estimates. The left edge at angle zero is covered by the integer cells. The ten-page **Compact-Packet-Proof.pdf** adds the aperture reduction and the observer results. The short **Relative-Infinity-Reply.pdf** gives the research conclusions and the new moving-window question.
@@ -17,7 +19,7 @@ python3 cells.py --check cells.csv
 
 The first command regenerates **1,659** distinct spectral nodes by integer column recurrences, verifies both normalization inequalities and the scalar error budgets, checks the four-corner separation for every phase and contour segment, and counts winding on the positive imaginary ray. It prints JSON and raises an error on failure. Expect a verified result, 1,659 regenerated nodes and winding counts 2, 1, 1, 1 in the order below. The full command took about two minutes on the replay host.
 
-The second command is the shorter proof recommended by the reviewer. It uses just **two cosines** on each edge. The 1,659 rows of **endpoints.csv** give the four exact projected corner values and residual bound. The negative real ray gives the same winding at both extremes and the four minimum margins agree to the last stored integer with the original subdivided table. This check is independent of the generation of the nodes. The third command verifies the printed transfer estimates and exact linear label thresholds. The fourth compares the historical subdivided CSV byte for byte with the separating coordinates reconstructed from the stored nodes.
+The second command is the shorter proof recommended by Hajduch. It uses just **two cosines** on each edge. The 1,659 rows of **endpoints.csv** give the four exact projected corner values and residual bound. The negative real ray gives the same winding at both extremes and the four minimum margins agree to the last stored integer with the original subdivided table. This check is independent of the generation of the nodes. The third command verifies the printed transfer estimates and exact linear label thresholds. The fourth compares the historical subdivided CSV byte for byte with the separating coordinates reconstructed from the stored nodes.
 
 For an abbreviated check or a fresh copy of the exact table use
 

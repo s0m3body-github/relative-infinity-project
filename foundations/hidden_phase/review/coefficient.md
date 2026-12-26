@@ -1,10 +1,10 @@
 # The cost of resolving a moving pulse
 
-*Hidden Phase · Research addendum for review · 22 December 2026*
+*Hidden Phase · Research addendum for review · Revised 26 December 2026*
 
-**The reviewer’s factor of 70.59 works.** Comparing both sides of the same edge improves the factor to **71.64**. There is also a way to count the labels without choosing an arbitrary common separation. Each speed contributes according to its own detector resolution and the time left after its signal travels back.
+**Hajduch’s factor of 70.59 works.** Comparing both sides of the same edge improves the factor to **71.64**. There is also a way to count the labels without choosing an arbitrary common separation. Each speed contributes according to its own detector resolution and the time left after its signal travels back.
 
-[Illustrated addendum](Hidden-Phase-Addendum.pdf) · [Question for the reviewer](question.md) · [Original paper](../paper.md) · [Proof of speed ordering](speed.md) · [Proposed uniform limit](uniform.md)
+[Illustrated addendum](Hidden-Phase-Addendum.pdf) · [Norming correction](question.md) · [Original paper](../paper.md) · [Proof of speed ordering](speed.md) · [Proposed uniform limit](uniform.md)
 
 ## 1. Three claims with different assumptions
 
@@ -79,7 +79,7 @@ $$
 
 | Comparison | D | Error per preparation | Drop before errors | After both errors |
 |---|---:|---:|---:|---:|
-| Reviewer’s edge | 0.68 | 0.0001 | ≥ 0.020224563371 | ≥ 0.020024563371 |
+| Hajduch’s edge | 0.68 | 0.0001 | ≥ 0.020224563371 | ≥ 0.020024563371 |
 | Centred displacement | 0.67 | 0.000001 | ≥ 0.020051529986 | ≥ 0.020049529986 |
 
 [The rational check](edges.py) uses a lower sine bound for $K$ in both expressions and rounds final lower bounds down. The proof uses all times. The [original snapshot argument](history.md) keeps separation 48. The improvement factors compare $48/D$ with the same conservative reporting factor 1.11.
@@ -91,7 +91,7 @@ H_b(d)=\sup_{x\in\mathbb R}|W_b(x)-W_b(x+d)|
 =\max_{x\ge0}[W_b(x)-W_b(x+d)],\qquad d\ge0 .
 $$
 
-Indeed the two absolute distances differ by at most $d$. For $d>0$ the maximum is attained since both tails vanish. A maximizing position at any finite positive $d$ proves strict increase at every larger displacement. The modulus increases continuously from zero to the limiting peak $W_b(0)>0.02$. Uniform continuity of the profiles in supremum norm gives joint continuity. Thus the infimum in the reviewer’s strict-inequality definition is the unique root $D_b$ of $H_b(D_b)=2\epsilon$. At equality the two records can still be compatible. The root varies continuously and stays strictly positive on the compact speed interval.
+Indeed the two absolute distances differ by at most $d$. For $d>0$ the maximum is attained since both tails vanish. A maximizing position at any finite positive $d$ proves strict increase at every larger displacement. The modulus increases continuously from zero to the limiting peak $W_b(0)>0.02$. Uniform continuity of the profiles in supremum norm gives joint continuity. Thus the infimum in Hajduch’s strict-inequality definition is the unique root $D_b$ of $H_b(D_b)=2\epsilon$. At equality the two records can still be compatible. The root varies continuously and stays strictly positive on the compact speed interval.
 
 ## 4. Why the integral counts optimal labels
 
@@ -163,4 +163,4 @@ The [floating-point check](resolution.py) compares that maximum with direct eval
 
 These estimates suggest the size of the integral. The [outward rational calculation](speed.md) instead encloses the parameter over each continuous interval and bounds the resolution by explicit profile inequalities. Its error control is independent of convergence of the trapezoidal rule.
 
-**Credit and scope.** Martin Hajduch founded Relative Infinity and proposed the physical programme. The independent reviewer suggested the adaptive edge, the smaller allowance and the velocity integral. Astra, an AI research assistant, developed the centred comparison, coefficient proof, speed calculation and proposed uniformity argument for review. These are mathematical statements about specified evolution and observations. No physical capacity of nature or laboratory signal has been inferred.
+**Credit and scope.** Martin Hajduch founded Relative Infinity and proposed the physical programme. Hajduch proposed the adaptive edge, the smaller allowance and the velocity integral. Astra, an AI research assistant, developed the centred comparison, coefficient proof, speed calculation and proposed uniformity argument for review. These are mathematical statements about specified evolution and observations. No physical capacity of nature or laboratory signal has been inferred.

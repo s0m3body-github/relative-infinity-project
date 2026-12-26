@@ -2,6 +2,8 @@
 
 [Current paper (PDF)](../Hidden-Phase.pdf) · [Read online](../paper.md) · [Original release](https://github.com/s0m3body-github/relative-infinity-project/releases/tag/v2026.12.22) · [Open a review issue](https://github.com/s0m3body-github/relative-infinity-project/issues/new?template=hidden-phase.md) · [Read existing reviews](https://github.com/s0m3body-github/relative-infinity-project/issues?q=is%3Aissue%20%22Hidden%20Phase%22)
 
+**[Arb and direct propagation](../../../synthesis/consolidation/returns/pattern/compact/balls/README.md)** · [Hypotheses and the remaining uniformity question](next.md)
+
 **[The missing pole factor](norming.md)** · [Download the illustrated addendum](Hidden-Phase-Addendum.pdf) · [Read the coefficient proof](coefficient.md)
 
 **[Four crossings the pulse forecast missed](returns.md)** · Three of the four missed distinctions persisted on every grid. One changed with refinement. A fifth pair outside the planned comparison explains why one receiver needs 16 labels instead of 15. The [replay](returns.py) includes the original reflection failures and the [boundary controls](data/boundary.json).
@@ -22,15 +24,17 @@ The [267 initial predictions](data/outgoing.json) preceded the [long field compa
 
 **Counting correction.** The geometric set specified in the frozen protocol contains 19 inputs. Seven also occur in the uniform set of 33, giving 45 distinct preparations. The archived text says five shared inputs. The code already followed the stated phase formula.
 
-The reviewer’s choice of either edge works at a separation of 0.68. A centred comparison reduces it to 0.67, improving the original lower coefficient by **71.64 times** for the full reading history. The [earlier derivation](history.md) remains available. The improvement concerns labels. The bit growth order is unchanged.
+Hajduch’s choice of either edge works at a separation of 0.68. A centred comparison reduces it to 0.67, improving the original lower coefficient by **71.64 times** for the full reading history. The [earlier derivation](history.md) remains available. The improvement concerns labels. The bit growth order is unchanged.
 
 The [new speed check](speed.md) encloses the velocity integral between **0.038776385 and 0.039235489**. Under the individual scattering assumptions this integral bounds the full-interval label count per unit deadline from below in the limit. The [proposed uniformity proof](uniform.md) would turn that bound into an equality. The analytic passage to the measured charge is the priority for independent review.
 
-**Revised Part III** incorporates the reviewer’s [first-column cancellation](uniform.md#7-the-first-column-cancellation-at-zero). It separates [the scaled residue lemma](uniform.md#5-the-scaled-residue-lemma) from the norm estimate. The full equality remains a claim for independent review.
+**Revised Part III** incorporates Hajduch’s [first-column cancellation](uniform.md#7-the-first-column-cancellation-at-zero). It separates [the scaled residue lemma](uniform.md#5-the-scaled-residue-lemma) from the norm estimate. The full equality remains a claim for independent review.
 
 **Normalization correction.** On a pulse prescribed at 3.75, the earlier conversion returned 4.0723258073. The corrected formula recovers 3.75. The [derivation](norming.md) separates the direct upper residue from the parameter in the matrix. [Nine translated and stationary controls](data/norming.json) preserve both predictions. The displacement changes. The coefficient integral is unaffected.
 
 ## What should a reviewer try first?
+
+The supplied check addressed Sections 3, 8 and 9, the endpoint spectra and field propagation. It left Sections 6–7 and the norming conversion unchecked. The current [specialist question](next.md#question-for-a-scattering-specialist) specifies which uniformity in the initial data and in the observation ray would strengthen the conclusion.
 
 | Question | Where to start |
 |---|---|
@@ -89,4 +93,4 @@ The original replay computes the sampled spectral branch from the initial profil
 
 Start one [public issue](https://github.com/s0m3body-github/relative-infinity-project/issues/new?template=hidden-phase.md) per claim, or reply to a related issue. Identify the commit, section and equation, or the data row and the first comparison that differs. For a numerical check include precision, units, software versions and a small reproducible example. A mathematical objection needs no code. For corrections, a pull request can link the issue. Please share only material you are free to publish.
 
-The original tag preserves the paper and its certificate as released. The current manuscript credits the reviewer’s suggestions and separates the subsequent derivation. The [contribution statement](../README.md#scope-and-credit) covers the project, the collaborating reviewer and AI assistance. This is open mathematical review. No external certification or laboratory result is implied.
+The original tag preserves the paper and its certificate as released. The [contribution statement](../README.md#scope-and-credit) identifies Hajduch as the author of the mathematical proposals and distinguishes project software and AI assistance. This is open mathematical review. No external certification or laboratory result is implied.

@@ -4,6 +4,18 @@
 
 [Illustrated paper](Hidden-Phase.pdf) · [Read the mathematics](paper.md) · [Contour certificate](Contour-Certificate.pdf) · [Run the verifier](#reproduction)
 
+**New for review** · [Can the moving receiver miss its own pulse?](../hidden-phase-review/matched.md) · [The phase that intensity windows cannot see](../hidden-phase-review/complex.md) · [Long-time comparison protocol](../hidden-phase-review/prospective.md)
+
+**[Open review and supporting data](../hidden-phase-review/README.md)** · [Why the history bound improves](../hidden-phase-review/history.md) · [Submit a correction or independent check](https://github.com/s0m3body-github/relative-infinity-project/issues/new?template=hidden-phase.md)
+
+**[Correction to the norming constant](../hidden-phase-review/norming.md)** · The current paper and addendum use the corrected solitary-wave displacement. The original prediction remains in the [numerical comparison](../hidden-phase-review/data/norming.json).
+
+**New addendum for review** · [The cost of resolving a moving pulse](Hidden-Phase-Addendum.pdf) · [Norming correction](../hidden-phase-review/question.md) · [Reproduce the bounds](../hidden-phase-review/README.md#reproduce-the-checks)
+
+**[A second root count and a direct field test](../../../../synthesis/consolidation/returns/pattern/compact/balls/README.md)** · Taylor integration with Arb and 128 Krawczyk enclosures confirm strict speed ordering. A separate solver follows the packets to time 600. [Which estimates would settle uniformity?](../hidden-phase-review/next.md)
+
+The current draft includes the time-adjusted proof in Section 9. The [original 12-page release](https://github.com/s0m3body-github/relative-infinity-project/releases/tag/v2026.12.22) remains available for comparison.
+
 **How many bits must a predictor remember about something the detector cannot see?**
 
 Imagine three separated pulses. Turn the outer two by the same phase. You could put a brightness meter anywhere, make it as wide or narrow as you like and read it at the initial instant. Every preparation would give exactly the same answer.
@@ -20,7 +32,7 @@ Under the massive Thirring equation, the phase changes how fast a persistent pul
 
 ![A blue pulse passes glass windows on a dark optical rail. Conceptual illustration.](blue.png)
 
-An array of windows every 12 spatial units, restricted to a narrow cone, then requires **an unbounded number of bits**. On suitable intervals of preparation phase the minimum grows as log₂ T up to a bounded term. On the full nominated interval we establish the lower bound. We have no matching upper bound there. The accessible part of the array grows with the deadline.
+An array of windows every 12 spatial units, restricted to a narrow cone, then requires **an unbounded number of bits**. On suitable intervals of preparation phase the minimum grows as log₂ T up to a bounded term. On the full nominated interval the main paper gives a lower bound. The matching upper bound depends on the [uniformity question](../hidden-phase-review/next.md). The accessible part of the array grows with the deadline.
 
 A fixed window, a window moving at a prescribed speed and the array can require three different growth laws. Sections 8–10 of the paper give the precise preparation sets and qualifications on receiver speed. Almost every speed is a different claim from a specific speed chosen in advance.
 
@@ -30,9 +42,11 @@ A fixed window, a window moving at a prescribed speed and the array can require 
 
 ![Disjoint certified enclosures of the spectral roots at the two endpoint phases.](spectrum.svg)
 
-The image above shows intervals, not a fit. The small boxes do not overlap in height. This forces a change in speed. The proof does not assume the graph is monotone. The scientific figures can be regenerated from the formulas and the contour data. The three cinematic images are illustrations made with OpenAI’s built-in image generator. [Art direction and prompts](artwork.md)
+The separated boxes certify a speed difference. The original argument needs only nonconstancy. The [subsequent derivative proof](../hidden-phase-review/speed.md) and [Arb enclosures](../../../../synthesis/consolidation/returns/pattern/compact/balls/proof.md) also establish strict increase. The scientific figures can be regenerated from the formulas and the contour data. The three cinematic images are illustrations made with OpenAI’s built-in image generator. [Art direction and prompts](artwork.md)
 
 ## Reproduction
+
+The [Arb verifier](../../../../synthesis/consolidation/returns/pattern/compact/balls/README.md#reproduction-and-provenance) is a separate route using python-flint. It can reconstruct the transfers from the initial field.
 
 Run these commands from this directory with Python 3.10 or later. They require only the standard library. The full integer replay can take a few minutes.
 
@@ -52,4 +66,4 @@ python3 figures.py
 
 This research draft reports a computer-assisted mathematical argument. It assumes the field equations and the cited scattering theorem. It does not report a laboratory observation, establish a universal computational limit, or change any measured case in the project register.
 
-**Martin Hajduch**, founder of the Relative Infinity Project and originator of the physical proposal, directs the programme. The Relative Infinity Project is credited for the software. A collaborating reviewer supplied several mathematical improvements, including the two-cosine simplification. OpenAI Codex assisted extensively with the mathematics, software, analysis and writing. The paper describes these contributions. Reproducing the arithmetic does not amount to formal proof verification or external peer review.
+**Martin Hajduch**, founder of the Relative Infinity Project and originator of the physical proposal, directs the programme. The Relative Infinity Project is credited for the software. Hajduch also contributed the six mathematical steps listed in the paper, the two-cosine simplification and the correction discussed in the addendum. OpenAI Codex assisted extensively with the mathematics, software, analysis and writing. The paper describes these contributions. Reproducing the arithmetic does not amount to formal proof verification or external peer review.

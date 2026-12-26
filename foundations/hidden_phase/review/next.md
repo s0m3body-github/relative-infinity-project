@@ -2,13 +2,30 @@
 
 [Review index](README.md) · [Current proof](../paper.md) · [Propose a proof or counterexample](https://github.com/s0m3body-github/relative-infinity-project/issues/new?template=hidden-phase.md)
 
-**New proposal for review.** The [uniform aperture argument](uniform.md) approaches this via the scattering matrix at zero. The [review question](question.md) identifies the steps to check. A uniform vanishing error with a continuous shift would give the [full coefficient](coefficient.md). The following fixed-error target remains sufficient for the growth order alone.
+The [main paper](../paper.md) uses an asymptotic estimate for one preparation at a time. This suffices for the full-interval lower bound and matching order on suitable subintervals. There are two ways to strengthen the result. A uniform **fixed error** would settle the order on the whole interval. A uniform **vanishing error** with a continuous shift would give the [coefficient](coefficient.md) as well. The [proposed aperture proof](uniform.md) pursues the second route directly from finite-time scattering. Its hypotheses, scaled residue argument and boundary limit remain open to scrutiny.
+
+## Which asymptotic result is used?
+
+Use $(u,-v)$ in both sources to match the signs in Section 2. At preparation each component is smooth with compact support. The map from the closed phase interval into either weighted data space below is continuous, hence its image is compact. This checks regularity without assuming uniform asymptotics.
+
+* **Aaron Saalmann.** [Theorem 1.2](https://arxiv.org/pdf/1807.00623#page=3) and [Definition 2.1](https://arxiv.org/pdf/1807.00623#page=4) require $G_N\cap(H^2\cap H^{1,1})^2$. Both components have two square-integrable derivatives, with a first spatial weight on the function and first derivative. The transmission coefficient has no real or imaginary axis zeros and precisely $N$ simple second-quadrant zeros. Here $N=2$. For each preparation the theorem gives a reflectionless comparison with nonzero adjusted constants and component errors at most $Ct^{-1/2}$ after $t_0$ throughout a fixed closed interior cone. The constants can depend on the preparation and cone. See also the [2019 dissertation](https://kups.ub.uni-koeln.de/9656/). We use the theorem numbering and quantifiers of the 2018 preprint.
+* **Cheng He, Jiaqi Liu and Changzheng Qu.** [Equations (1.3)–(1.4)](https://arxiv.org/pdf/2307.15323#page=2) require $(1+|x|)f^{(j)}\in L^2$ for each component and $j=0,1,2$. [Definition 2.15](https://arxiv.org/pdf/2307.15323#page=20) asks for finitely many simple upper-plane zeros, a positive real-axis lower bound for the transmission modulus and distinct pole moduli to separate velocities. [Theorem 1.1 and Remark 1.2](https://arxiv.org/pdf/2307.15323#page=3) concern the solution of their inverse problem. [Theorem 9.1](https://arxiv.org/pdf/2307.15323#page=62) distinguishes rays at and away from soliton velocities. Inside the cone the stated $O(\tau^{-3/4})$ is the error **after** including the radiation terms. One cannot quote that power as the error of the soliton alone.
+
+**How the spectral hypotheses match.** Compare determinants before comparing symbols. With the original parameter $\zeta$, Saalmann (2.6) uses columns $(-,+)$. He, Liu and Qu use $(+,-)$ in [equations (2.9)–(2.14)](https://arxiv.org/pdf/2307.15323#page=7). Their scattering matrix is the inverse and the diagonal coefficients are related by conjugate reflection. Under their squared variable $\lambda=\zeta^2$ a quadrant-II zero $\zeta_j$ gives an upper-plane location $\overline{\zeta_j}^{\,2}$, using also the sign symmetry. The two moduli are $e^h,e^{-h}$ with $h>0$. These locations differ in convention from $w_j=\zeta_j^{-2}$ in our residue equations. Do not copy norming constants between the variables. See [Definition 2.4 and (2.53)](https://arxiv.org/pdf/2307.15323#page=11) and our [conversion check](norming.md).
+
+The [count](../../../synthesis/consolidation/returns/pattern/compact/balls/proof.md) gives simplicity and excludes resonances. On the finite parts of the axes continuity and compactness give a common positive lower bound. On the tails the [analytic estimate](../certificate.md#2-closing-the-contour-and-excluding-the-tails) bounds the real part away from zero. This also handles the limiting ends of the transformed real line. These checks cover the spectral assumptions. They do not prove a uniform inverse estimate.
+
+## Question for a scattering specialist
+
+For the three packets in [Section 4](../paper.md#4-a-phase-invisible-to-every-initial-aperture), does each phase $\theta_0$ have a relative open neighbourhood on which the error in Saalmann (1.4) tends uniformly to zero for $|x/t|\le0.2$, with adjusted pole strengths bounded above and away from zero? Estimates must include rays with $x/t-b(\theta)=O(1/t)$ and varying phase. Which step controls the constants when approaching a soliton ray? An alternative would be to verify this directly for the finite aperture charge, or exhibit a failing sequence of phases, rays and times. The request concerns a moving family of data and rays together. The cited fixed-data conclusions alone do not supply this quantifier.
 
 ## One sufficient target for a specialist
 
-For every initial phase in the closed interval, ask whether the right-cone aperture record is within 0.005 of a translated profile after **one common time**, with a common finite bound on the absolute shifts. Only that fixed tolerance is required. Neither a sharp rate nor a continuous choice of offsets is necessary for this argument.
+A weaker result would settle the growth order. In a relative open neighbourhood of each phase, suppose there is a common onset after which all allowed array readings are within 0.005 of $W_\theta(X-b_\theta t-s_\theta)$, with one finite real shift per phase. A finite subcover gives a common onset. If shifts differ among neighbourhoods, select one for each phase. We do not require a continuous selection.
 
-Here is why it would suffice. On the compact profile parameter range take a common spatial Lipschitz bound L. Cover the profiles in the supremum norm by finitely many sets of diameter 0.002. Divide the bounded displacement range into bins of width 0.002/L. Divide the velocity interval into bins of width 0.002/(LT). Inside one combined bin the late readings differ by at most
+**The shifts are then bounded automatically.** Otherwise take phases tending to a limit $\theta_*$ along which $|s_\theta|\to\infty$. Fix one time after the common onset so late that a site $12k$ within six of $b_*t+s_*$ is inside the cone. This is possible because $b_*$ is strictly interior. Fix that site and time for the rest of the argument. By [Section 7](../paper.md#7-from-the-tail-integral-to-a-common-start), the limiting preparation reads more than $0.2574-0.005$. Along the sequence the distance to the shifted centre eventually exceeds 42, so the same reading is below $0.000013+0.005$. Finite-time continuity contradicts these disjoint bounds. The reporting deadline for this witness is finite.
+
+**Covering the histories.** On the compact profile parameter range take a common spatial Lipschitz bound L. Cover the profiles in the supremum norm by finitely many sets of diameter 0.002. Divide the bounded displacement range into bins of width 0.002/L. Divide the velocity interval into bins of width 0.002/(LT). Inside one combined bin the late readings differ by at most
 
 $$
 2(0.005)+0.002+0.002+0.002=0.016<0.02.
@@ -16,13 +33,11 @@ $$
 
 The three smaller terms pay separately for shape, shift and velocity. Continuity on the fixed earlier time interval permits a finite further subdivision independent of T. Only the velocity partition grows with T. This would give at most a constant times T labels and match the [lower order](history.md) throughout the full phase interval.
 
-**The missing step is uniform control of the aperture record.** The individual scattering estimate used in [Section 6](../paper.md#6-from-two-poles-to-one-measured-pulse) allows preparation-dependent constants. Compactness alone does not turn a countable closed cover into a finite subcover. A useful way forward would be to bound the dressed right-pole norming constants above and away from zero and control the remainder locally uniformly in the initial phase, including the continuous spectral contribution. The root count alone supplies neither estimate. A counterexample to this sufficient condition would still leave other routes to the upper bound.
+The individual estimate allows an unbounded onset across phases. A countable cover by closed sets with different onsets need not admit a finite subcover. This is where the main proof still uses Baire category and density. A counterexample to uniform onset would leave other routes to the upper bound open.
 
 ## The receiver at phase index 14
 
-In the sampled branch, the speed at index 14 is about 0.07651116537. The exact matched speed must be used for an infinite-horizon assertion. An arbitrarily small fixed speed error eventually changes the observed displacement without bound. At zero offset the matched reading could also fall below the required contrast.
-
-Can one bound the asymptotic shift there, or establish that this particular speed is a density point of an appropriate compact speed image in Section 10? The almost-everywhere result does not decide the question for a nominated speed.
+At index 14 the speed is about 0.07651116537. The [zero-offset argument](matched.md) bounds the limiting reading below by 36.9898% **conditional on the stronger scattering hypotheses**. It requires the exact speed. An arbitrarily small fixed speed error eventually changes the observed displacement without bound. The main paper's almost-everywhere result alone cannot decide a designated speed.
 
 ## What the spectral samples can test
 
@@ -36,4 +51,4 @@ The [earlier bounded search](data/survey.json) used a different phase convention
 
 Use the same compact packets for linear Dirac and massive Thirring evolution. Nest 33, 65, 129 and 257 phases. At laboratory times 400, 800, 1600, 3200 and 6400 retain the fixed central window, the moving reference window and every site 12k in the right cone from 0.04t to 0.11t. Use radius 12 and reporting deadlines 1.11t + 12. Keep simultaneous snapshots separate from cumulative records. Retain the primary one-percentage-point tolerance and the 0.5 and 2 pp alternatives. Approach the moving reference speed geometrically as well.
 
-This is a proposed test. A finite set of preparations eventually has a finite label ceiling. Even perfect agreement on those grids cannot establish the continuum upper bound.
+See the [subsequent protocol](prospective.md) and [results](returns.md) for what was actually tested. A finite set of preparations eventually has a finite label ceiling. Even perfect agreement on those grids cannot establish the continuum upper bound.

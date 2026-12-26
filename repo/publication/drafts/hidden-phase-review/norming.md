@@ -4,7 +4,7 @@
 
 ## 1. Direct residue and matrix parameter
 
-**The reviewer identified a missing division by the pole.** In [the previous version of Part III](https://github.com/s0m3body-github/relative-infinity-project/blob/31c28f3ed0ed4ed569c6eda3d49c2b5fa470dfd9/foundations/hidden_phase/review/uniform.md#2-finite-time-inputs-and-norming-constants) we inserted the direct upper residue into a matrix that already multiplies its parameter by $w$. The scaled system in Section 5 is unchanged. The amendment is to the input of that system.
+**Hajduch identified a missing division by the pole.** In [the previous version of Part III](https://github.com/s0m3body-github/relative-infinity-project/blob/31c28f3ed0ed4ed569c6eda3d49c2b5fa470dfd9/foundations/hidden_phase/review/uniform.md#2-finite-time-inputs-and-norming-constants) we inserted the direct upper residue into a matrix that already multiplies its parameter by $w$. The scaled system in Section 5 is unchanged. The amendment is to the input of that system.
 
 Use the original Jost columns at a simple eigenvalue $\lambda$ in quadrant II, $\psi_1^-=\gamma\psi_2^+$. Put $C=\gamma/\alpha'(\lambda)$ and $w=\lambda^{-2}$. Here a prime differentiates with respect to the displayed spectral argument. Strip off the prescribed spatial and temporal exponentials throughout. [Pelinovsky and Saalmann, (2.9) and (4.1)–(4.3)](https://arxiv.org/pdf/1801.00039v2#page=4) multiply the second transformed column by $\lambda$ and divide the incoming first column by the transformed transmission coefficient. Left normalization of the whole matrix cancels in a proportionality. Thus, writing $\mathfrak a(w)=\alpha(\lambda)$,
 
@@ -27,7 +27,7 @@ For compactly supported data, continuing $\xi r(\xi)=\beta(\lambda)/(\lambda\alp
 
 ## 2. A translated wave with an explicit Jost column
 
-Here $h=\log|w|$ is signed rapidity. In the main paper’s Section 6 this is $-h_j$, and in Part III it equals the positive $h$ for the right mover. Use $0<a<\pi/2$, centre $s$ at time zero and arbitrary central phase $\varphi$. Put $\kappa=\cosh h\sin a$, $y=x-s$, $\theta=\varphi+y\sinh h\cos a$ and $f=\arctan[\tan(a/2)\tanh(\kappa y)]$. In the scattering sign convention the [paper’s travelling solution](../paper.md#2-a-wave-whose-speed-is-given) is
+Here $h=\log|w|$ is signed rapidity. In the main paper’s Section 6 this is $-h_j$, and in Part III it equals the positive $h$ for the right mover. Use $0<a<\pi/2$, centre $s$ at time zero and arbitrary central phase $\varphi$. Put $\kappa=\cosh h\sin a$, $y=x-s$, $\theta=\varphi+y\sinh h\cos a$ and $f=\arctan[\tan(a/2)\tanh(\kappa y)]$. In the scattering sign convention the [paper’s travelling solution](../hidden-phase/paper.md#2-a-wave-whose-speed-is-given) is
 
 $$
 U=\frac{e^{h/2+i\theta}\sin a}{\cosh(\kappa y-ia/2)},\qquad

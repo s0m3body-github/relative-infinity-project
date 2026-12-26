@@ -171,7 +171,7 @@ This contradicts $\sigma_n+\Vert p_{n,-}\Vert_2+\sum_j|\mathrm{residue}_{n,j}|=1
 
 ## 7. The first-column cancellation at zero
 
-This step uses the independent reviewer’s observation. A boundary value is generally uncontrolled by weak Hardy convergence. The particular jump for the measured component removes the singular kernel.
+This step uses Hajduch’s observation. A boundary value is generally uncontrolled by weak Hardy convergence. The particular jump for the measured component removes the singular kernel.
 
 Use the unscaled rows and suppress $n$ temporarily. Write $a_\pm=m_{1,\pm}$ and $b_\pm=m_{2,\pm}$. Since the second component has no constant at infinity, Section 6 and pole separation give $\Vert b_+\Vert_2\le C$ uniformly. Multiplying out the jump gives
 

@@ -4,12 +4,12 @@
 
 [Revised Section 9](../paper.md#9-a-lower-coefficient-on-the-entire-phase-interval) · [Check the inequalities](contrast.py) · [Original Section 9](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.22/foundations/hidden_phase/paper.md#9-a-lower-coefficient-on-the-entire-phase-interval)
 
-**The proposed factor of eight works.** A reviewer suggested choosing an earlier time when one pulse centre is nine units ahead of an installed site. Taking that idea to the aperture edge gives a factor of **24** over the original lower coefficient. We have three sufficient separations. None is claimed optimal.
+**The factor of eight follows from the observation time.** Hajduch suggested choosing an earlier time when one pulse centre is nine units ahead of an installed site. Taking that idea to the aperture edge gives a factor of **24** over the original lower coefficient. We have three sufficient separations. None is claimed optimal.
 
 | Available readings | Near centre distance | Minimum far distance | Separation used | Guaranteed difference after both errors |
 |---|---:|---:|---:|---:|
 | One late snapshot | ≤ 6 | 42 | 48 | > 0.247 |
-| Full history, reviewer’s construction | 9 | 15 | 6 | > 0.1065 |
+| Full history, Hajduch’s construction | 9 | 15 | 6 | > 0.1065 |
 | Full history, aperture edge | 12 | 14 | 2 | > 0.029 |
 
 Differences are fractions of the original total charge 2.4. The incompatibility threshold is 0.02. The coefficient multiplies the number of **labels** per unit deadline. It does not multiply the number of bits.

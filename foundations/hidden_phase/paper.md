@@ -2,13 +2,13 @@
 
 # From Hidden Phase to Unbounded Predictive Complexity in Reversible Wave Dynamics
 
-*Martin Hajduch · Relative Infinity Project · 22 December 2026*
+*Martin Hajduch · Relative Infinity Project · 26 December 2026*
 
-Three wave packets have exactly the same initial brightness profile in every run. Only their relative phase changes. How much does a predictor need to remember about that phase?
+**Abstract.** Three disjoint packets hide a relative phase from every initial intensity window. At one percentage point of accuracy, four bits suffice forever on the chosen phase interval under unitary evolution. The massive Thirring equation turns that same phase into a difference in outgoing pulse speed.
 
-**Four bits suffice forever** for the linear law on the interval studied here. For the nonlinear law, even a row of fixed-width windows eventually requires more than any fixed number of bits. The difference comes from how far two outgoing pulses can separate.
+Even a classical translating pulse converts a speed difference into a growing displacement. As more fixed windows become accessible, predicting their histories costs at least $\log_2 T-O(1)$ bits by deadline $T$. On suitable subintervals the cost is $\log_2 T+O(1)$. This fixed-resolution analogue of polynomial entropy gives one extra bit per doubling in the leading term.
 
-**Mathematical research draft** · Revised after release · Stronger bound in Section 9
+**Mathematical research draft** · Fixed accuracy · Computer-assisted spectral proof
 
 ## 1. One message for the future
 
@@ -38,7 +38,7 @@ For the common outer phase interval $I=[13\pi/16,15\pi/16]$ of Section 4, every 
 | Nonlinear, cone array | All of $I$ | At least $\log_2 T-O(1)$ |
 | Nonlinear, cone array | Suitable intervals $J\subset I$ | $\log_2 T+O(1)$ |
 
-The nonlinear array uses preinstalled centres $12k$ in $0.04t\le X\le0.11t$. Its accessible extent grows with $T$. The proof uses the companion spectral certificate and [Saalmann’s Theorem 1.2](https://arxiv.org/pdf/1807.00623#page=3). Section 10 gives a further result for a single moving window. A matching upper bound on the entire phase interval remains open.
+The nonlinear array uses preinstalled centres $12k$ in $0.04t\le X\le0.11t$. Its accessible extent grows with $T$. The proof uses the companion spectral certificate and [Saalmann’s Theorem 1.2](https://arxiv.org/pdf/1807.00623#page=3). Section 10 gives a further result for a single moving window. The [proposed uniform estimate](review/uniform.md) needed for the stronger full-interval conclusion is under review.
 
 ## 2. A wave whose speed is given
 
@@ -148,11 +148,11 @@ $$
 
 The [companion certificate](certificate.md) proves the count. It closes the unbounded region analytically, bounds the normalized transfer errors and checks a common signed coordinate at the four corners of each full cosine strip. This reduces the original 217,809 tests to 1,659 rows including the closing chord. Both checks return identical integer minima. The whole winding is two and the smaller winding one. Reflection accounts for both multiplicities. Simplicity gives analytic dependence by the implicit function theorem. The disjoint height enclosures force nonconstancy. No assumption of monotonicity between samples is needed.
 
-This argument starts entirely from the initial field. The next step is to show that a zero selected this way produces a detectable late signal.
+A [second count with Arb](../../synthesis/consolidation/returns/pattern/compact/balls/proof.md) uses Taylor transfers and a parameter-dependent Krawczyk test. It gives $db/d\theta>0$ throughout $I$. At the endpoints $b$ increases from 0.0653891 to 0.0823080. The step from spectral data to an actual window reading follows below.
 
 ## 6. From two poles to one measured pulse
 
-Apply [Saalmann’s Theorem 1.2](https://arxiv.org/pdf/1807.00623#page=3) for each phase. The compact smooth data have the weighted regularity required in the theorem. The [root count](certificate.md) supplies $G_2$ with distinct velocities. For each fixed phase the theorem gives a reflectionless two-soliton field with these poles and nonzero adjusted norming constants. The componentwise field error is $O_\theta(t^{-1/2})$ uniformly in any fixed closed interior cone, for example $-0.2\le x/t\le0.2$. All apertures used below lie inside this enlarged cone eventually. For the charge on any fixed-length aperture use
+Apply [Saalmann’s Theorem 1.2](https://arxiv.org/pdf/1807.00623#page=3) for each phase. The compact smooth data lie in $(H^2\cap H^{1,1})^2$. The [root count](certificate.md) supplies $G_2$ with distinct velocities. See [Section 11](#what-the-comparison-establishes) for the alternative hypotheses. For each fixed phase the theorem gives a reflectionless two-soliton field with these poles and nonzero adjusted norming constants. The componentwise field error is $O_\theta(t^{-1/2})$ uniformly in any fixed closed interior cone, for example $-0.2\le x/t\le0.2$. All apertures used below lie inside this enlarged cone eventually. For the charge on any fixed-length aperture use
 
 $$
 \left|\Vert \Psi\Vert _{L^2(D)}^2-\Vert S\Vert _{L^2(D)}^2\right|
@@ -280,7 +280,7 @@ This proof uses only one snapshot at $t=(T-12)/1.11$ for each deadline. A fixed 
 
 ### Full histories give a larger coefficient
 
-A reviewer suggested moving the observation time back until a pulse is nine units ahead of an installed site. This gives a factor of eight. Placing it at the **aperture edge** gives a factor of 24. Both refinements require access to the full history. The same two records in any comparison are always read at the same site and time.
+Hajduch proposed observing earlier, when a pulse is nine units ahead of an installed site. This gives a factor of eight. Placing it at the **aperture edge** gives a factor of 24. Both refinements require access to the full history. The same two records in any comparison are always read at the same site and time.
 
 Write $u,p$ for the velocity and trial offset of a preparation. Fix $m$ and $\delta>0$. Repeat the lattice argument above with spacing $(D+\delta)/t$ in $U_m(t)$. Order any two selected trial centres by their positions at $t$, with left one $ut+p$ and gap $G\ge D+\delta$. The order of their velocities need not agree.
 
@@ -322,7 +322,7 @@ Let $\theta_{\ast}=14\pi/16$ and prescribe $X(t)=b(\theta_{\ast})t+d$ with **exa
 
 Given finitely many already selected unmatched phases, take a late observation time when all their readings are below $\delta$ and the matched reading exceeds $m-\delta$. By continuity at this finite time, choose another unmatched phase within $\delta$ in reading of the matched one. Arbitrarily close unmatched phases exist by analyticity and nonconstancy. This adds one incompatible preparation while preserving all previous pair witnesses. Each finite stage has a finite reporting deadline. By monotonicity $B^{\ast}(T)\to\infty$. Any unbounded schedule suffices. No rate follows.
 
-Choosing $d=s_{\theta_{\ast}}$ guarantees visibility existentially. Even an integer offset within six of that shift works. Neither statement verifies the zero-offset instrument in the numerical protocol. The exact matched speed also differs conceptually from a rounded forecast. A fixed speed error eventually moves the target out of a bounded window. A dense open set of good phases cannot by itself decide a specified phase.
+Choosing $d=s_{\theta_{\ast}}$ guarantees visibility existentially. Even an integer offset within six of that shift works. The [separate zero-offset estimate](review/matched.md) uses stronger scattering hypotheses. A fixed speed error eventually moves the target out of a bounded window. A dense open set of good phases alone cannot decide a specified phase.
 
 ## 10. When the matched wave misses the window
 
@@ -356,18 +356,24 @@ The speed statement cannot settle a specified real number by itself. A sufficien
 
 ## 11. What the comparison establishes
 
-The all-time linear ceiling follows just from unitarity, bounded measurements and compactness of the input family. Even the exact travelling inputs of Section 2 admit a finite all-time linear code. Their normalized fields form a compact set in $L^2$ by continuous dependence on speed and uniform exponential tails. For a positive contraction, two unit fields at norm distance $\epsilon/2$ have readings differing by at most $\epsilon$. A finite norm net works for all future times.
+An isometry preserves a finite net of a compact input family at every time. For unit fields and a positive contraction, the difference of readings is at most twice the norm distance. An input net of radius $\epsilon/2$ therefore works forever. Unitarity gives this property in Section 4. A common modulus of continuity of the measurements matters when their number grows.
 
-In contrast, persistent translation converts a small speed difference into a displacement proportional to time. This mechanism already works for a prescribed classical pulse. The compact-packet argument explains how a speed difference can emerge from a phase that a local intensity measurement misses. The proof does not identify a universal growth law for all nonlinear fields or require chaos.
+Translation already makes a prescribed classical pulse sensitive to a speed error over time. Here the nonlinear three-packet evolution turns a phase invisible to every initial aperture into such a speed difference. Nonlinearity alone would not ensure this effect.
 
-The quantity here is the size of one message that predicts a prescribed set of records. Related problems include [Kawan’s estimation entropy](https://arxiv.org/abs/1605.03210), [Marco’s polynomial growth of dynamical covers](https://arxiv.org/abs/0907.5363) and [Beinert and Hasannasab’s phase retrieval in dynamical sampling](https://arxiv.org/abs/2102.00536). We keep the tolerance fixed, permit an arbitrary decoder and impose spatial apertures and reporting deadlines. An unbounded prediction cost says nothing by itself about the resources required by nature to implement the evolution.
+**Which entropy?** Let $C_T(r)$ be the minimum number of closed supremum-norm balls of radius $r$, centred on actual histories, covering the admitted histories. The diameter lemma gives
+
+$$
+C_T(2\epsilon)\le N^{\ast}(T)\le C_T(\epsilon).
+$$
+
+For the first inequality choose a representative of each used label. The second uses the centres as predictions. This is a fixed-resolution analogue of [Marco’s polynomial entropy](https://arxiv.org/abs/0907.5363) for a specified observation protocol. We take no zero-error limit and assign no entropy to the entire field flow. A linear label count gives $\log_2 T+O(1)$ bits. Exponential growth of the distinguishable histories would cost order $T$ bits. Related questions include [estimation entropy](https://arxiv.org/abs/1605.03210) and [dynamical phase retrieval](https://arxiv.org/abs/2102.00536).
 
 ### What remains open
 
-A uniform late-time bound over the full interval would enable a global matching result. A certified onset and a visibility bound at the nominated zero-offset moving receiver would turn two existence arguments into specific finite-horizon predictions. A finite grid of phases or a finite propagation run cannot settle either asymptotic issue by itself.
+[He, Liu and Qu](https://arxiv.org/pdf/2307.15323#page=3) give a separate resolution theorem for weighted data through two derivatives, generic poles and distinct speeds. The [hypotheses and open question](review/next.md) distinguish uniformity in the ray from uniformity in the preparation. For the full-interval upper bound, a common onset of 0.005 aperture accuracy would suffice. It even bounds the shifts automatically. Otherwise phases with escaping shifts would converge along a subsequence, yet give a vanishing profile at a fixed late site where the limiting preparation is bright. This contradicts finite-time continuity with the margins in Section 7. The [aperture argument](review/uniform.md) and [residue conversion](review/norming.md) merit specialist scrutiny.
 
 ### Reproduction and contributions
 
-The [audit guide](README.md) lists the standalone integer replay, the independent crossing directions, the two-cosine check and the rational tests. The program checks arithmetic consequences of the stated estimates. It leaves the analytical estimates and the underlying inverse-scattering theorem open to mathematical review. No experiment or outside peer review is claimed.
+The [integer audit](README.md) and [Arb check](../../synthesis/consolidation/returns/pattern/compact/balls/README.md) share the analytic tail estimate. A separate field evolution through time 600 gave endpoint speeds 0.065516 and 0.082397. The two histories differ by 0.301 of total charge at site 36 but by less than 0.001 at site 48 on the finest grid. Finite simulations cannot establish uniform asymptotics.
 
-**Martin Hajduch** founded the Relative Infinity Project, originated the physical proposal and directs the research questions. The Relative Infinity Project provides the software. A collaborating reviewer contributed the phase factorization, local uniformity argument, alternative pole reduction, endpoint simplification, sharp linear covering argument and time adjustment in Section 9. OpenAI Codex assisted extensively with mathematics, software, analysis, writing and layout. The cinematic scenes are AI-generated illustrations. The two vector figures come from the stated formulas and enclosures.
+**Martin Hajduch**, author and founder of Relative Infinity, contributed the phase factorization, local uniformity argument, alternative pole reduction, endpoint simplification, sharp linear covering argument and time adjustment in Section 9. The project provides the software. OpenAI Codex assisted extensively with mathematics, software, analysis, writing and layout. The scenes are AI illustrations. The vector figures use the stated formulas and enclosures. External peer review and laboratory validation remain outstanding.

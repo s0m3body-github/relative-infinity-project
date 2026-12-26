@@ -12,7 +12,7 @@ $$
 
 At time zero both components equal $K[g(x)+e^{i\theta}(g(x-12)+g(x+12))/2]$, where $g(x)=\exp[-1/(1-(x/4)^2)]$ for $|x|<4$ and zero otherwise. Take $K>0$, $K^2\int g^2=0.8$ and $\theta\in I=[13\pi/16,15\pi/16]$. The supports are disjoint, and the conserved charge is 2.4. The window reading $Y_\theta(t,X)$ is the integral of $|u|^2+|v|^2$ from $X-12$ to $X+12$, divided by 2.4.
 
-The [spectral certificate](../certificate.md) supplies a pair of simple poles $w_R=e^{h+ia}$ and $w_L=e^{-h+ia}$ in the upper half-plane of the variable $\lambda^{-2}$, with $0.19<a<0.30$ and $0.045<h<0.105$. Here $h$ denotes the **positive magnitude** of the rapidity. The right mover has speed $b=\tanh h$. Write $\kappa=\cosh h\sin a$ and
+The [spectral certificate](../hidden-phase/certificate.md) supplies a pair of simple poles $w_R=e^{h+ia}$ and $w_L=e^{-h+ia}$ in the upper half-plane of the variable $\lambda^{-2}$, with $0.19<a<0.30$ and $0.045<h<0.105$. Here $h$ denotes the **positive magnitude** of the rapidity. The right mover has speed $b=\tanh h$. Write $\kappa=\cosh h\sin a$ and
 
 $$
 f_\theta(y)=\arctan[\tan(a/2)\tanh(\kappa y)],\qquad
@@ -63,7 +63,7 @@ Here $D_j$ is the direct coefficient. The second transformed Jost column include
 
 ## 3. Uniform control of the real-axis data
 
-Here is a direct check for the stated compact input. Let $R=\max(|\lambda|,|\lambda|^{-1})$ and use a real or imaginary $\lambda$. On each bump remove its constant phase by diagonal unitary conjugation. In [the certificate’s variable](../certificate.md#2-closing-the-contour-and-excluding-the-tails) $\lambda=-e^{-i\zeta/2}$ put $r_0=\sin(\zeta/2)$ and $c_0=\cos(\zeta/2)$. These are distinct from the reflection and norming coefficients. For large $R$ both moduli are comparable to $R$. Write $F$ for the smooth nonnegative bump amplitude in either component. The generator is
+Here is a direct check for the stated compact input. Let $R=\max(|\lambda|,|\lambda|^{-1})$ and use a real or imaginary $\lambda$. On each bump remove its constant phase by diagonal unitary conjugation. In [the certificate’s variable](../hidden-phase/certificate.md#2-closing-the-contour-and-excluding-the-tails) $\lambda=-e^{-i\zeta/2}$ put $r_0=\sin(\zeta/2)$ and $c_0=\cos(\zeta/2)$. These are distinct from the reflection and norming coefficients. For large $R$ both moduli are comparable to $R$. Write $F$ for the smooth nonnegative bump amplitude in either component. The generator is
 
 $$
 c_0\begin{pmatrix}r_0&-iF\\-iF&-r_0\end{pmatrix}.
@@ -171,7 +171,7 @@ This contradicts $\sigma_n+\Vert p_{n,-}\Vert_2+\sum_j|\mathrm{residue}_{n,j}|=1
 
 ## 7. The first-column cancellation at zero
 
-This step uses the independent reviewer’s observation. A boundary value is generally uncontrolled by weak Hardy convergence. The particular jump for the measured component removes the singular kernel.
+This step uses Hajduch’s observation. A boundary value is generally uncontrolled by weak Hardy convergence. The particular jump for the measured component removes the singular kernel.
 
 Use the unscaled rows and suppress $n$ temporarily. Write $a_\pm=m_{1,\pm}$ and $b_\pm=m_{2,\pm}$. Since the second component has no constant at infinity, Section 6 and pole separation give $\Vert b_+\Vert_2\le C$ uniformly. Multiplying out the jump gives
 
