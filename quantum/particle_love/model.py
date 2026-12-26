@@ -6,6 +6,8 @@ from pathlib import Path
 
 import numpy as np
 
+from foundations.local_dynamics.entanglement.connectivity.choice.sampling import pair_estimates
+
 HERE = Path(__file__).parent
 Q = np.arange(401) / 400
 SIZE = 262144
@@ -127,6 +129,7 @@ def reproduce():
         contrast[key] = [float(lo.max()), float(hi.min())]
     fits = {f"3/2/{split}/{rho}": fit(series, split, rho)
             for split in ("full", "short") for rho in (0, .5, .9)}
+    stats, block_se = pair_estimates(stats, SIZE * len(blocks))
     chsh = stats.pop("local_chsh")
     return dict(fits=fits, trials=SIZE * len(blocks), event=stats,
-                local_chsh=chsh, contrast=contrast)
+                local_chsh=chsh, block_se=block_se, contrast=contrast)

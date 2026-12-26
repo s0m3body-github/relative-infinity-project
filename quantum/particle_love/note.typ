@@ -1,4 +1,4 @@
-#set document(title: "Hajduch’s universe — Particle Love", author: "Relative Infinity Project", date: datetime(year: 2026, month: 12, day: 20))
+#set document(title: "Hajduch’s universe — Particle Love", author: "Relative Infinity Project", date: datetime(year: 2026, month: 12, day: 26))
 #let ink = rgb("#121d35")
 #let teal = rgb("#00685f")
 #let clay = rgb("#a73919")
@@ -6,7 +6,7 @@
 #let rule = rgb("#c0ced4")
 #let sans = "Noto Sans"
 #let serif = "Noto Serif"
-#let base = "https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.20/quantum/particle_love/"
+#let base = "https://github.com/s0m3body-github/relative-infinity-project/blob/main/quantum/particle_love/"
 #let tag(body) = text(font: sans, size: 9pt, fill: teal, weight: "bold", tracking: .7pt, body)
 #let head(body) = block(above: 17pt, below: 11pt)[#text(font: sans, size: 14pt, weight: "bold", fill: teal, body)]
 #let title(body) = block(above: 10pt, below: 15pt)[#text(font: serif, size: 25pt, tracking: -.5pt, weight: "bold", body)]
@@ -22,7 +22,7 @@
   footer: context [
     #line(length: 100%, stroke: .55pt + rule)
     #v(1pt)
-    #small[Particle Love    /    20 December 2026 #h(1fr) #ref(base+"README.md")[Article]   ·   #ref(base+"methods.md")[Sources and code] #h(15pt) #counter(page).display("1 / 1", both: true)]
+    #small[Particle Love    /    Revised 26 Dec 2026 #h(1fr) #ref(base+"README.md")[Article]   ·   #ref(base+"methods.md")[Sources and code] #h(15pt) #counter(page).display("1 / 1", both: true)]
   ])
 #set text(font: serif, size: 12pt, fill: ink, lang: "en")
 #set par(leading: .69em, spacing: 1.08em)
@@ -62,7 +62,7 @@ Each detector would prefer the direction that lines up most closely with its arr
 
 We score a pair by multiplying its two signs. Matching signs score +1. Opposite signs score −1. Averaging the scores gives the correlation.
 
-The selected direction changed in *43.39%* of the replays. In some of those cases, both directions gave the same signs. At least one sign changed in *28.56%* of all pairs. The difference between the average products was only +0.000097, with a simulation standard error of 0.000344 across eight independent blocks.
+The selected direction changed in *43.39%* of the replays. At least one sign changed in *28.56%* of all pairs, with a standard error of 0.031 percentage points. The average products differed by +0.000097 ± 0.000510. Both errors use one independent observation per simulated pair.
 
 We can make this comparison because the computer can reuse the same hidden inputs. An actual pair leaves one set of records. Changing the chooser in software tells us nothing about which detector acts first in nature.
 

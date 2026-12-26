@@ -1,0 +1,192 @@
+{
+  "revision": "ff112e97db20e74e9d21e21667133edbc64e8d76",
+  "python": "3.12.16",
+  "environment": "69c62a3f1b43769e81fad18253ed860f61c6eb2a45b6dab565e245ffb52c9aa0",
+  "simulator_tests": 1057,
+  "study_tests": 68,
+  "policy": {
+    "assumptions": 153,
+    "evidence_mode": "static_validation",
+    "experiments": 17,
+    "historical_cases": 261,
+    "inventory_links": 2,
+    "linked_cases": 261,
+    "operator_only": [],
+    "pinned_sources": 136,
+    "protected_modules": [
+      "binding",
+      "bound",
+      "contracts",
+      "models",
+      "observation",
+      "radial",
+      "references",
+      "solvers",
+      "transverse"
+    ],
+    "providers": 88,
+    "recipes": 1903,
+    "reference_only_with_controls": 33,
+    "studies": 688
+  },
+  "contracts": [
+    {
+      "id": "bound-beat.v1",
+      "evidence_mode": "archive_verification",
+      "flags": {}
+    },
+    {
+      "id": "bound-fall.v1",
+      "evidence_mode": "archive_verification",
+      "flags": {}
+    },
+    {
+      "id": "bound-source.v1",
+      "evidence_mode": "archive_verification",
+      "flags": {}
+    },
+    {
+      "id": "emitter-ring.v1",
+      "evidence_mode": "fresh_calculation",
+      "flags": {}
+    },
+    {
+      "id": "emitter-transport.v1",
+      "evidence_mode": "archive_verification",
+      "flags": {}
+    },
+    {
+      "id": "mirror-hoi.v1",
+      "evidence_mode": "fresh_calculation",
+      "flags": {}
+    },
+    {
+      "id": "radial-exterior.v1",
+      "evidence_mode": "archive_verification",
+      "flags": {}
+    },
+    {
+      "id": "emitter-angle.v1",
+      "evidence_mode": "fresh_calculation",
+      "flags": {}
+    },
+    {
+      "id": "emitter-stability.v1",
+      "evidence_mode": "archive_verification",
+      "flags": {
+        "charge": [
+          "filter forecast"
+        ]
+      }
+    },
+    {
+      "id": "emitter-frame.v1",
+      "evidence_mode": "archive_verification",
+      "flags": {}
+    },
+    {
+      "id": "emitter-stress.v1",
+      "evidence_mode": "archive_verification",
+      "flags": {}
+    },
+    {
+      "id": "transverse-stress.v1",
+      "evidence_mode": "archive_verification",
+      "flags": {}
+    },
+    {
+      "id": "emitter-splitting.v1",
+      "evidence_mode": "archive_verification",
+      "flags": {
+        "review": [
+          "half-high"
+        ]
+      }
+    },
+    {
+      "id": "emitter-interval.v1",
+      "evidence_mode": "archive_verification",
+      "flags": {
+        "review": [
+          "bare",
+          "half"
+        ]
+      }
+    },
+    {
+      "id": "emitter-metric.v1",
+      "evidence_mode": "archive_verification",
+      "flags": {}
+    },
+    {
+      "id": "bound-interval.v1",
+      "evidence_mode": "archive_verification",
+      "flags": {}
+    },
+    {
+      "id": "emitter-pitch.v1",
+      "evidence_mode": "archive_verification",
+      "flags": {}
+    }
+  ],
+  "measurements": {
+    "stage-survival": {
+      "evidence_mode": "fresh_provider_replay",
+      "cases": 261,
+      "observations": 9284,
+      "scores": {
+        "PASS/PASS": 132,
+        "GAP/GAP": 83,
+        "GAP/PASS": 33,
+        "PASS/GAP": 13
+      },
+      "report_sha256": "d847c0017e446ae9faed49fe3a70dfebb0ccae570580fd8cf75f7f3de19e4775",
+      "previous_sha256": "d847c0017e446ae9faed49fe3a70dfebb0ccae570580fd8cf75f7f3de19e4775",
+      "same_report": true,
+      "matched_case_digests": 261,
+      "changed_cases": []
+    },
+    "ideal": {
+      "evidence_mode": "fresh_provider_replay",
+      "cases": 261,
+      "observations": 9284,
+      "scores": {
+        "PASS/PASS": 132,
+        "GAP/GAP": 83,
+        "GAP/PASS": 33,
+        "PASS/GAP": 13
+      },
+      "report_sha256": "d529d7657b8de3dc15ed658239948ca4ab47cbcef81b8aae4b4b02d21517e9e9",
+      "previous_sha256": "1bdfa0a672973aa9eb4c0b6d1bccda675b494cb50df76e00ddfe00907eb2a768",
+      "same_report": false,
+      "matched_case_digests": 258,
+      "changed_cases": [
+        "stanford-ring-bragg-narrow",
+        "three-cloud-gravity-phase",
+        "tungsten-source-phase"
+      ]
+    }
+  },
+  "priorities": {
+    "stage-survival": {
+      "sha256": "fab6c4986d920bc332b9089a370f89f8979a17dd0c7f210d1354fc517c1687e1",
+      "outcomes": {
+        "unscored": 3,
+        "pass": 1005,
+        "replayed": 99,
+        "open": 49,
+        "merged": 2
+      }
+    },
+    "ideal": {
+      "sha256": "259816ba1e3f210a2948200b39296ce935cf120578ce296de675420c1438f247",
+      "outcomes": {
+        "unscored": 3,
+        "pass": 1004,
+        "replayed": 99,
+        "open": 49,
+        "merged": 2
+      }
+    }
+  }
+}

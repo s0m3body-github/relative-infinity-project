@@ -13,6 +13,10 @@ Each row compares a candidate rule with the standard reference for that experime
 | Only the reference passes | 33 |
 | Only the candidate passes | 13 |
 
+[How to interpret the register](register-audit.md) · [Reproduce the counts](lab/register_profile.py) · [Case lists](register-profile.json)
+
+The median case has four records. Of the 13 candidate-only passes, eight concern electron–hydrogen collisions and two have larger candidate RMS error. Those two pass because every residual stays inside its own experimental band. Among the 132 joint passes, 39 have identical predictions at recorded precision. These verdicts track a search across laws and scoring rules. A common predictive score needs a frozen law, a justified error model and new held-out observations.
+
 The CSV preserves both preparation modes, individual sources, criteria, units and unrounded errors. The table below reports the ideal preparation. [Preparation sensitivity](#preparation-sensitivity) shows the changed two-photon readings. Both preparations give the same four totals.
 
 The register records the original comparison in each case. The [new S2 analysis](../gravity/orbits/s2_redshift/README.md) and [pulsar comparison](../relativity/README.md) are separate follow-ups. This release provides an [audit of the exported scores](register.py) and [selected runnable examples](core.md). Some studies require additional data and software to repeat from raw observations.

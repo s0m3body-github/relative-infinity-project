@@ -1,0 +1,54 @@
+{
+  "title": "Recheck the selector uncertainty, frozen ion transfer and historical case counts",
+  "description": "Recheck the selector uncertainty, frozen ion transfer and historical case counts",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "published",
+        "transfer",
+        "register",
+        "stream-0",
+        "stream-1",
+        "stream-2",
+        "stream-3",
+        "stream-4",
+        "stream-5",
+        "stream-6",
+        "stream-7",
+        "stream-8",
+        "stream-9",
+        "stream-10",
+        "stream-11",
+        "stream-12",
+        "stream-13",
+        "stream-14",
+        "stream-15",
+        "stream-16",
+        "stream-17",
+        "stream-18",
+        "stream-19",
+        "legacy-0",
+        "legacy-1",
+        "legacy-2",
+        "legacy-3",
+        "legacy-4",
+        "legacy-5",
+        "legacy-6",
+        "legacy-7"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run one prepared case",
+      "module": "rip_queue.particle_review",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

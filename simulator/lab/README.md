@@ -4,6 +4,8 @@
 
 [Physical assumption matrix and replacement tests](assumptions.md) · [Frozen definitions](specs/assumptions.v1.json)
 
+[Audit the frozen register](../register-audit.md) for record counts, shared predictions, criterion dependence and requirements for a future held-out comparison. The [profile](register_profile.py) reads the archived table independently of the replays below.
+
 ## Portable checks
 
 From the repository root with Python 3.12, an external reviewer can inspect the contracts and replay selected calculations using only the standard library. The project cluster runs these commands through [architecture-review](../../rip_queue/studies/architecture-review.json).

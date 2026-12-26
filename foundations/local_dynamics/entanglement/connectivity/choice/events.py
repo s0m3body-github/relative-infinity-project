@@ -4,6 +4,7 @@ import math
 import numpy as np
 from ...batch import main
 from .kernel import correlation
+from .sampling import pair_estimates
 
 SIZE=262144
 CHUNK=8192
@@ -82,18 +83,22 @@ def reduce(data):
     for (d,m),blocks in groups.items():
         def stats(vals):
             v=np.asarray(vals)/SIZE
-            return [float(v.mean()),float(v.std(ddof=1)/math.sqrt(len(v)))]
+            return [float(v.mean()),float(v.std(ddof=1)/math.sqrt(len(v))) if len(v)>1 else None]
         out={}
         for bins in BINS:
             for n in NS:
                 key=f"{bins}/{n}"
                 series=[r["events"][key] for r in blocks]
                 a={label:stats([s[label] for s in series]) for label in series[0]}
+                a,block_se=pair_estimates(a,SIZE*len(blocks))
+                a["block_se"]=block_se
                 a["target"]=correlation(math.pi/(2*n),int(d),int(m),bins,96)
                 a["chain"]={law:[n*(1-a[law][0]),n*a[law][1]] for law in LAWS}
                 out[key]=a
+        chsh,block_se=pair_estimates({"local_chsh": stats([r["local_chsh"] for r in blocks])},
+                                     SIZE*len(blocks))
         result[f"{d}/{m}"]=dict(rows=out,trials=SIZE*len(blocks),
-                                local_chsh=stats([r["local_chsh"] for r in blocks]))
+                                local_chsh=chsh["local_chsh"],block_se=block_se)
     return dict(results=result)
 
 

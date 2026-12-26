@@ -28,7 +28,7 @@ We can turn a dial between the two versions. At zero, the pair always follows th
 
 We compared the model with [three series of measurements on trapped ions at NIST](https://arxiv.org/pdf/1612.01618#page=4). The experimenters varied the number of detector settings and counted how often the two answers broke a specified pattern. We used one dial setting for all three series and allowed each series its own contrast calibration.
 
-**For two directions in three dimensions, the best fit to all the readings put the dial at one.** We tried three assumptions about how errors in neighbouring readings might be related. All three favoured the same endpoint. Nearby values also fit. The dial describes a particular simulation, so we cannot read it as a percentage of independence measured in nature.
+**For two directions in three dimensions, the best fit to all the readings put the dial at one.** We tried three assumptions about how errors in neighbouring readings might be related. All three favoured the same endpoint. Nearby values have similar costs, even when the overall agreement is poor. The dial sets the probability of using one particular selection rule. [Chained Bell bounds](methods.md#how-much-of-the-behaviour-could-be-local) ask a broader question. How much of the observed pattern could any local explanation reproduce?
 
 ![With all 33 readings, the three best fits sit at one. With only 12 short-chain readings, two sit at one and one at 0.9875.](fits.svg)
 
@@ -40,7 +40,7 @@ We also used only the shorter chains for calibration. With independent errors, o
 
 We replayed the same 2,097,152 simulated pairs with the detector axes 45° apart. First we let one end choose the direction. Then we let the other choose.
 
-The average correlations were **0.7078** and **0.7077**. The difference was smaller than the simulation uncertainty. Yet **28.56% of the pairs changed at least one recorded answer**.
+The average correlations were **0.7078** and **0.7077**. The paired difference was smaller than its simulation uncertainty. Yet **28.56% of the pairs changed at least one recorded answer**. The estimated standard error is **0.031 percentage points**. A [fresh run with 40 million pairs](methods.md#the-paired-replay) gave **28.543%** with a standard error of **0.007 percentage points**.
 
 ![With A choosing, the illustrated pair gives two plus signs. With B choosing, it gives two minus signs. Each contributes plus one to the mean product.](replay.svg)
 
@@ -56,4 +56,4 @@ That is where the question for Hajduch’s universe begins.
 
 *The dancers already know both songs. What, if anything, lets them share a choice they hadn’t made when they parted?*
 
-[Study design and assumptions](methods.md) · [33 ion readings](tan-figure3.csv) · [Results and signed residuals](results.json) · [Project home](../../README.md)
+[Study design and assumptions](methods.md) · [33 ion readings](tan-figure3.csv) · [Archived fits](results.json) · [Updated errors](pair-errors.json) · [Fixed-law comparison](methods.md#one-fixed-law-on-the-longer-chains) · [Project home](../../README.md)

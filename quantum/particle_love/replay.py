@@ -24,13 +24,24 @@ def verify(actual, saved, path=""):
         raise ValueError(f"{path} gave {actual}, expected {saved}")
 
 
+def archive_view(result):
+    """Compare the archived block scatter in its original columns."""
+    old = dict(result)
+    se = old.pop("block_se")
+    old["event"] = {k: [v[0], se[k]] for k, v in result["event"].items()}
+    old["local_chsh"] = [result["local_chsh"][0], se["local_chsh"]]
+    return old
+
+
 def main():
     actual = reproduce()
-    verify(actual, json.loads((HERE / "results.json").read_text()))
+    verify(archive_view(actual), json.loads((HERE / "results.json").read_text()))
     out = Path("build/particle-love/replay.json")
     out.parent.mkdir(exist_ok=True, parents=True)
     out.write_text(json.dumps(actual, indent=2, allow_nan=False) + "\n")
-    for key in ("send_a", "send_b", "order_delta", "record_changed"):
+    print("Means and independent-pair standard errors")
+    for key in ("first", "independent", "send_a", "send_b", "order_delta",
+                "index_changed", "record_changed"):
         value, error = actual["event"][key]
         print(f"{key}  {value:.8f} ± {error:.8f}")
     for key, fit in actual["fits"].items():
