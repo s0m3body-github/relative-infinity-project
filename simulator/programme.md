@@ -1,10 +1,24 @@
 # The universal physics simulator
 
-**Relative Infinity™ · Research direction · 25 December 2026**
+**Relative Infinity™ · Research direction · 26 December 2026**
 
 [Research statement](../research.md) · [Experimental scores](measurement-results.md) · [First common-history test](../synthesis/consolidation/world/relational/README.md) · [Dependency inventory](../synthesis/consolidation/world/relational/inventory.json)
 
 The central project is to build an executable physical theory. Martin Hajduch asks whether a common set of exchanges can generate matter, clocks, motion, signals and observation. The strongest test is to remove a rule, keep the same independently calibrated experiments and find out whether every reading survives.
+
+## Tests of a microscopic interaction
+
+Every proposed microscopic interaction needs a separate answer to each of five questions. Record the tested domain, strongest counterexample and remaining uncertainty. Mark an unanswered question open.
+
+| Test | Evidence to supply |
+| --- | --- |
+| Experimental agreement | Reproduce the measured quantity, independent calibration, uncertainty and signed residual. Compare the calibrated reference on the same inputs. |
+| Stability | Identify the physical branch, perturb it and look for unstable modes. State the bounds on state, source and duration. |
+| Conservation | Account for energy, momentum and any charges, including interactions, external sources and boundary fluxes. |
+| Composition | Build a composite out of the same ingredients and test its motion, internal changes and response to probes. Keep all extra assumptions visible. |
+| Universality | Predict a distinct observable without fitting a separate correction to it. State which other laws would make the same prediction. |
+
+Eliminate a variable only after establishing equivalence under [every admissible future interaction within the declared scope](observation.md#which-physical-distinctions-can-we-remove). Reopen the test when a new probe becomes admissible. In the [binding stress experiment](../quantum/electron_current/radiation/moving/transport/stress/README.md), two theories agree on flat motion, charge and total mass. A periodic metric distinguishes them. The imposed field leaves gravitational dynamics open.
 
 ## Simplification must preserve robustness
 

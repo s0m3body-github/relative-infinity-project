@@ -55,3 +55,97 @@ def frames(data):
     if not all(abs(v) > .01 for v in omitted.values()):
         raise ValueError("Lost the adverse longitudinal omission")
     return dict(withheld=len(withheld), retrospective=1, comparisons=6*len(cases), omitted=omitted)
+
+
+def stress(data):
+    results = data["results"]
+    signed = results["stress"]["rows"]
+    for row in signed:
+        free = row["free11"]
+        if (abs(free + .07016978997) >= 1e-9 or abs(free + row["contact11"]) >= 1e-9
+                or row["tensor_error"] >= 1e-9 or row["positive"] <= 0):
+            raise ValueError("Lost separate stress or curvature controls")
+    if not (len(signed) == 9 and signed[5]["minimal"] > 0 > signed[7]["minimal"]
+            and abs(signed[6]["minimal"]) < 1e-9 and signed[6]["electric"] > .006
+            and signed[6]["half"] > .08 and data["audit"]["points"] == 45):
+        raise ValueError("Lost the signed continuum test")
+    return dict(root=results["stress"]["root"], contact=signed[6]["contact11"],
+                crossings=results["roots"]["high"], error=data["audit"]["largest_difference"])
+
+
+def _signed(row, normalized):
+    flat, samples = row["flat"], row["samples"]
+    if abs(flat["even"]-flat["odd"]) >= 1e-9:
+        raise ValueError("Flat degeneracy lost")
+    for record in [flat, *samples]:
+        if not (record["margin"] > 0 and
+                all(0 < record[key] < record["threshold"] and record[key+"_next"] > 1e-6
+                    and abs(record[key+"_residual"]) <= 1e-8 for key in ("even", "odd"))):
+            raise ValueError("Unresolved branch")
+    rates = []
+    for eps, a, b in zip((.002, .001, .0005), samples[::2], samples[1::2], strict=True):
+        if (a["epsilon"] != eps or b["epsilon"] != -eps
+                or max(abs(a["even"]-b["odd"]), abs(a["odd"]-b["even"])) >= 1e-9):
+            raise ValueError("Broken parity exchange")
+        rate = ((a["even"]-a["odd"])-(b["even"]-b["odd"]))/(2*eps)
+        rates.append(rate/((flat["even"]+flat["odd"])/2) if normalized else rate)
+    coarse, fine = [(4*b-a)/3 for a, b in zip(rates, rates[1:])]
+    if abs(fine-row["fine"]) > 1e-12 or abs(coarse-row["coarse"]) > 1e-12:
+        raise ValueError("Signed splitting differs from the archived energies")
+    return fine
+
+
+def splitting(data):
+    slopes = {k: _signed(v, True) for k, v in data["results"].items() if k != "tests"}
+    misses = sorted(k for k in data["audit"]["comparisons"]
+                    if abs(slopes[k+"-48-128"]-slopes[k+"-48-64"]) >= 2e-6)
+    if (len(slopes) != 72 or misses != ["half-high"] or misses != data["audit"]["flags"]
+            or not slopes["bare-low-48-128"] > 0 > slopes["bare-high-48-128"]
+            or not slopes["half-null-48-128"] > .08 or abs(slopes["bare-null-48-128"]) >= 2e-6
+            or abs(slopes["frozen-null-48-128"]) <= .01):
+        raise ValueError("Lost the sign control or the failed 64 to 128 period comparison")
+    return dict(doublets=7*len(slopes), misses=misses, center=slopes["bare-null-48-128"],
+                matched=slopes["matched-null-48-128"], frozen=slopes["frozen-null-48-128"])
+
+
+def _clock(rows, prefix):
+    low, high = [rows[prefix+suffix] for suffix in ("-99", "-101")]
+    def energy(row):
+        return (row["flat"]["even"]+row["flat"]["odd"])/2
+    return (_signed(high, False)-_signed(low, False))/(energy(high)-energy(low))
+
+
+def interval(data):
+    rows, audit = data["results"], data["audit"]
+    for n in (96, 192, 256):
+        _signed(rows["box-"+str(n)], True)
+    misses, clocks = [], {}
+    for law in ("bare", "half"):
+        lo, hi = [_clock(rows, f"{law}-{n}") for n in (24, 48)]
+        if abs(hi-lo) >= 5e-5:
+            misses.append(law)
+        clocks[law] = hi
+    if (misses != ["bare", "half"] or audit["flags"] != misses or not clocks["bare"] > 0 > clocks["half"]
+            or not audit["original"] > 2e-6 or max(audit["box"], audit["zone"]) >= 1e-8):
+        raise ValueError("Lost an interval miss, sign or larger ring control")
+    return dict(misses=misses, original=audit["original"], box=audit["box"], clocks=clocks)
+
+
+def pitch(data):
+    rows = data["results"]
+    errors = {}
+    for law in ("bare", "half"):
+        forecast = rows["prediction"][law]
+        for version in ("original", "preparation", "source", "both"):
+            key = law+"-"+version
+            fine = _clock(rows, key+"-64")
+            trial = data["audit"]["comparisons"][law][version]["data"]
+            if version != "original" and abs(_clock(rows, key+"-48")-trial["48"]["fine"]) > 1e-11:
+                raise ValueError("Changed pitch control")
+            shift = fine-forecast["target"]
+            predicted = forecast["coefficients"][version]*rows[key+"-64-99"]["h"]**2
+            errors[key] = abs(shift-predicted)
+            if (abs(fine-trial["64"]["fine"]) > 1e-11 or errors[key] >= 5e-7
+                    or max(abs(shift), abs(fine-trial["48"]["fine"])) >= 5e-5):
+                raise ValueError("Unresolved preparation or source shift")
+    return dict(comparisons=len(errors), residual=max(errors.values()))

@@ -1,0 +1,36 @@
+{
+  "title": "Does an interval respond at the energy-density zero?",
+  "description": "Does an interval respond at the energy-density zero?",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "box-256",
+        "box-192",
+        "box-96",
+        "edges",
+        "asymptotic",
+        "bare-48-99",
+        "bare-48-101",
+        "bare-24-99",
+        "bare-24-101",
+        "half-48-99",
+        "half-48-101",
+        "half-24-99",
+        "half-24-101"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate one frozen comparison",
+      "module": "quantum.electron_current.radiation.moving.transport.stress.challenge",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

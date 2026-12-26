@@ -40,9 +40,9 @@ A simulated observer obtains its record by interacting with its surroundings. Th
 
 The 261 historical comparisons now have named providers in five groups. The [original positional dispatch](simulator/evidence.py) remains a frozen reproduction target. For every preparation the review compares complete normalized reports by case and in aggregate. The two paths share physical implementations. Agreement verifies migration fidelity.
 
-Five studies also have explicit versioned contracts. They cover measured ion clocks, four microwave comparisons and three mathematical binding studies. The portable ion replay separates two couplings, two integration methods, an external reference and the target. The binding adapters check archived numerical evidence. Follow the [original binding reproduction](quantum/electron_current/radiation/moving/transport/README.md#try-the-test) to integrate again.
+Nine studies also have explicit versioned contracts. They cover measured ion clocks, four microwave comparisons and seven mathematical binding studies. The portable ion replay separates two couplings, two integration methods, an external reference and the target. The binding adapters check archived numerical evidence, including the failed box and pitch criteria. Follow the [original binding reproduction](quantum/electron_current/radiation/moving/transport/README.md#try-the-test) and [external field evidence](quantum/electron_current/radiation/moving/transport/stress/records/README.md) to integrate again.
 
-The historical [assumption inventory](synthesis/consolidation/world/relational/inventory.json) explicitly links two measured case IDs to mechanisms. A provider identifies the code that runs. Establishing what that code assumes requires a scientific review. An empty mapping appears as `null`. The many studies in the scheduler cover a wider range of research than these five contracts.
+The historical [assumption inventory](synthesis/consolidation/world/relational/inventory.json) explicitly links two measured case IDs to mechanisms. A provider identifies the code that runs. Establishing what that code assumes requires a scientific review. An empty mapping appears as `null`. The many studies in the scheduler cover a wider range of research than these nine contracts.
 
 ## Change policy
 

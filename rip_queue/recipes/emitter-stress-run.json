@@ -1,0 +1,36 @@
+{
+  "title": "Can gravity distinguish flat-space twins? Stress, curvature and clock controls",
+  "description": "Can gravity distinguish flat-space twins? Stress, curvature and clock controls",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "reference",
+        "stress",
+        "roots",
+        "prior",
+        "zone-4",
+        "zone-8",
+        "zone-16",
+        "zone-32",
+        "zone-64",
+        "weak-3",
+        "weak-5",
+        "weak-7",
+        "weak-9"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate one frozen comparison",
+      "module": "quantum.electron_current.radiation.moving.transport.stress.study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

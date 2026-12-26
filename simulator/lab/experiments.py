@@ -1,7 +1,7 @@
 """Explicit adapters. No import paths, shell commands or code taken from the manifests."""
 from math import isclose
 
-from .binding import frames, stability, transport
+from .binding import frames, interval, pitch, splitting, stability, stress, transport
 from .ions import clocks
 
 
@@ -22,7 +22,8 @@ def microwave(data):
 
 
 ARCHIVES = {"emitter-transport": transport, "emitter-stability": stability, "emitter-frame": frames,
-            "mirror-hoi": microwave}
+            "emitter-stress": stress, "emitter-splitting": splitting, "emitter-interval": interval,
+            "emitter-pitch": pitch, "mirror-hoi": microwave}
 
 
 def replay(catalogue, name):

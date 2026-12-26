@@ -11,7 +11,11 @@ ARCHIVES = {
 
 
 def main():
-    packets, inputs = parents(("measurement-replay", "architecture-check"))
+    packets, inputs = parents(("measurement-replay", "architecture-check", "architecture-pair"))
+    if len(packets) == 2 and all("measurements.json" in files and "check.json" in files
+                                 for _, files in packets):
+        packets = [(p, files) for params, files in packets
+                   for p in (params, {"part": "routes-" + params["preparation"]})]
     legacy, audit = [read(verify_pin(ROOT, path, digest)) for path, digest in ARCHIVES.items()]
     contract = read(SPECS/"register.json")
     reports = read(verify_pin(ROOT, contract["reports"], contract["reports_sha256"]))

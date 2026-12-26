@@ -1,0 +1,35 @@
+{
+  "title": "Can gravity distinguish flat-space twins? Stress, curvature and clock controls",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "emitter-stress-run",
+      "grid": {
+        "part": [
+          "tests",
+          "reference",
+          "stress",
+          "roots",
+          "prior",
+          "zone-4",
+          "zone-8",
+          "zone-16",
+          "zone-32",
+          "zone-64",
+          "weak-3",
+          "weak-5",
+          "weak-7",
+          "weak-9"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "emitter-stress-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

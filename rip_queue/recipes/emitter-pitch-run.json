@@ -1,0 +1,52 @@
+{
+  "title": "Can one flat coefficient explain two pitch misses?",
+  "description": "Can one flat coefficient explain two pitch misses?",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "prediction",
+        "bare-original-64-99",
+        "bare-original-64-101",
+        "bare-preparation-64-99",
+        "bare-preparation-64-101",
+        "bare-source-64-99",
+        "bare-source-64-101",
+        "bare-both-64-99",
+        "bare-both-64-101",
+        "half-original-64-99",
+        "half-original-64-101",
+        "half-preparation-64-99",
+        "half-preparation-64-101",
+        "half-source-64-99",
+        "half-source-64-101",
+        "half-both-64-99",
+        "half-both-64-101",
+        "bare-preparation-48-99",
+        "bare-preparation-48-101",
+        "bare-source-48-99",
+        "bare-source-48-101",
+        "bare-both-48-99",
+        "bare-both-48-101",
+        "half-preparation-48-99",
+        "half-preparation-48-101",
+        "half-source-48-99",
+        "half-source-48-101",
+        "half-both-48-99",
+        "half-both-48-101"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate one frozen comparison",
+      "module": "quantum.electron_current.radiation.moving.transport.stress.pitch",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

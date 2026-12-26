@@ -2,6 +2,8 @@
 
 **Relative Infinity™ · 25 December 2026** · [Derivation](derivation.md) · [Predictions and evidence](records/README.md) · [Reproduce the result](#try-the-test)
 
+**Next experiment.** [Can gravity reveal how binding energy is distributed?](stress/README.md) tests the two-particle interaction with a static periodic metric. The signed splitting distinguishes couplings that agree on all the flat-space controls.
+
 A charged particle binds to a neutral one. At rest we choose a single number, the strength needed to hold them together with a specified binding energy. Can that same interaction predict how the pair moves, how it responds to a small internal change and where an electric probe finds the charge?
 
 **Improving the motion of each particle left a larger error in the motion of the pair.** In this one-dimensional scalar model we could calculate the leading error from the spatial difference rule alone. A correction that passed the energy, rate and charge checks also produced an exponentially growing mode. We found a spatial alternative with a positive squared-energy operator. One of its controls then gave us a new prediction about the electric current.

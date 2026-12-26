@@ -1,0 +1,12 @@
+{
+  "title": "Compare original and named dispatch on the same host",
+  "description": "Use separate interpreters in one scheduler step. Preserve both normalized reports and the measurement verdict.",
+  "memory_class": "light",
+  "parameters": {
+    "case": {"type": "choice", "choices": ["all"], "default": "all"},
+    "preparation": {"type": "choice", "choices": ["ideal", "stage-survival"], "default": "ideal"}
+  },
+  "steps": [
+    {"name": "Replay both dispatchers under the same runtime", "module": "rip_queue.architecture_review", "args": ["pair", "{preparation}", "{case}"]}
+  ]
+}

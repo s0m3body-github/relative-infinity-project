@@ -6,7 +6,7 @@ import unittest
 
 from .catalogue import ROOT, load, verify_pin, ordered
 from .experiments import replay
-from .binding import stability
+from .binding import stability, splitting
 from .validation import check_register, register_index
 from .policy import check_imports
 
@@ -35,7 +35,12 @@ class EvidenceTest(unittest.TestCase):
     def test_impact_follows_hypothesis_and_publication(self):
         affected = self.catalogue.impact(["scalar-pole"])
         self.assertEqual(set(affected["experiments"]),
-                         {"emitter-transport.v1", "emitter-stability.v1", "emitter-frame.v1"})
+                         {"emitter-transport.v1", "emitter-stability.v1", "emitter-frame.v1",
+                          "emitter-stress.v1", "emitter-splitting.v1", "emitter-interval.v1",
+                          "emitter-pitch.v1"})
+        self.assertEqual(self.catalogue.impact(["conformal-source"])["experiments"],
+                         ["emitter-stress.v1", "emitter-splitting.v1", "emitter-interval.v1",
+                          "emitter-pitch.v1"])
         self.assertTrue(any(p.endswith("transport/README.md") for p in affected["publications"]))
         path = "quantum/electron_current/radiation/moving/bismuth.json"
         self.assertEqual(self.catalogue.impact([path])["experiments"], ["emitter-ring.v1"])
@@ -60,6 +65,24 @@ class EvidenceTest(unittest.TestCase):
         self.assertFalse(report["comparison"]["eligible_for_review"])
         self.assertIn("energy", report["comparison"]["unpriced"])
         self.assertEqual(replay(self.catalogue, "emitter-frame.v1")["withheld"], 5)
+
+    def test_signed_splitting_and_failed_volume_check_survive(self):
+        study = self.catalogue.studies["emitter-splitting.v1"]
+        record = deepcopy(study.record)
+        self.assertEqual(splitting(record)["doublets"], 504)
+        row = record["results"]["bare-high-48-128"]["samples"][0]
+        row["even"], row["odd"] = row["odd"], row["even"]
+        with self.assertRaises(ValueError):
+            splitting(record)
+        record = deepcopy(study.record)
+        record["audit"]["flags"] = []
+        with self.assertRaises(ValueError):
+            splitting(record)
+        later = replay(self.catalogue, "emitter-interval.v1")
+        self.assertGreater(later["original"], 2e-6)
+        self.assertLess(later["box"], 1e-8)
+        self.assertEqual(later["misses"], ["bare", "half"])
+        self.assertEqual(replay(self.catalogue, "emitter-pitch.v1")["comparisons"], 8)
 
     def test_equal_totals_do_not_justify_changed_individual_outcomes(self):
         import csv

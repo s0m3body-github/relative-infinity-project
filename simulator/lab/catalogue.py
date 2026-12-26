@@ -136,7 +136,12 @@ def load(*, verify=True):
                 or len(trials) != len(data["inputs"])):
             raise ValueError(f"Trial or receipt coverage differs in {key}")
         flags = {part: row["flags"] for part, row in data["results"].items() if row["flags"]}
-        if flags != data["flags"] or data["audit"]["flags"]:
+        # A failed comparison across trials belongs to the reduction. Preserve
+        # its exact label in both the issued study and the archived summary.
+        review = data["audit"]["flags"]
+        if review:
+            flags["review"] = review
+        if flags != data["flags"] or review != s.get("expected_review_flags", []):
             raise ValueError(f"Unaccounted flags in {key}")
         paths = {study_path, s["archive"], s["publication"], *pins,
                  f"simulator/lab/specs/{key}.json", "simulator/lab/specs/assumptions.json"}

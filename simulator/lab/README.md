@@ -25,6 +25,10 @@ python3 -S -m simulator.lab verify emitter-stability.v1 emitter-frame.v1
 | [Binding transport](specs/emitter-transport.v1.json) | Check the archived 120-case grid and 720 perturbations. | Preserve the earlier coarse slope failure in the [original ledger](../../quantum/electron_current/radiation/moving/transport/records/README.md). |
 | [Stability](specs/emitter-stability.v1.json) | Inspect the negative squared frequencies and rescore the filter and hopping controls using decimal arithmetic. | The additional filter-only check failed. The combined forecast passed. |
 | [Two frames](specs/emitter-frame.v1.json) | Rescore 36 frame and current comparisons across six configurations. | Keep one retrospective configuration separate from the five withheld ones. |
+| [Binding stress](specs/emitter-stress.v1.json) | Check signed stress, the scalar zero, curvature and electric controls. | Omitting the contact violates stress conservation. |
+| [Parity splitting](specs/emitter-splitting.v1.json) | Reconstruct the signed slopes from 504 archived doublets. | Retain the failed volume check at transfer 2.65. |
+| [Clock interval](specs/emitter-interval.v1.json) | Reconstruct the two signed intervals and check the larger ring. | Both original 24 to 48 site comparisons missed their pitch tolerance. |
+| [Pitch refinement](specs/emitter-pitch.v1.json) | Check eight comparisons of prepared strengths and source corrections. | Changing the prepared material alone leaves nearly the full error. |
 
 ## Full measurement replay
 
@@ -36,7 +40,7 @@ python3 -m simulator.lab register ideal
 python3 -m simulator.lab register stage-survival
 ```
 
-A single case returns its original report with signed residuals. A complete run checks both verdicts, the source, criterion and count at each ID. It emits SHA-256 digests of the normalized JSON for each case and the complete ordered report. The scheduled reducer compares these with the original dispatcher on the same revision. It also checks the historical report hashes and the independent priority register. The four microwave cases remain a supplement.
+A single case returns its original report with signed residuals. A complete run checks both verdicts, the source, criterion and count at each ID. It emits SHA-256 digests of the normalized JSON for each case and the complete ordered report. The scheduled reducer compares these with the original dispatcher in a separate interpreter on the same host and revision. It also checks the historical report hashes and the independent priority register. The four microwave cases remain a supplement.
 
 The [historical table](../measurement-results.csv) gives a publication URL or a list of URLs in 13 cases where the original executable report supplies a source description. The [exact report captions](specs/source-labels.json) come from the original dispatcher. The catalogue retains both fields as `source` and `report_source`. The table and the captions have separate digest checks. A different caption still fails verification.
 
@@ -61,6 +65,6 @@ To add an alternative, write its adverse test first and keep both existing funct
 ## Adding studies
 
 * Give each experiment a versioned specification in [specs](specs). State its scope, kind, measurement or mathematical benchmark, parent studies, receipt, input paths, assumptions and evidence digest. Keep prior versions and the original bytes of their inputs recoverable.
-* Define the portable adapter in the domain or in [experiments.py](experiments.py). Register only explicit code. Do not execute paths supplied by a dataset. The present archive adapter expects the trial and review structure of the five enrolled studies. Add a separate adapter and tests for a different archive format.
+* Define the portable adapter in the domain or in [experiments.py](experiments.py). Register only explicit code. Do not execute paths supplied by a dataset. The archive adapter expects a complete trial set and a dependent review. When the original review failed a comparison, preserve its labels as `expected_review_flags` and independently test that failure against the readings. Losing the failure must break the replay. Add a separate adapter and tests for a different archive format.
 * Keep the historical 261 cases frozen. A new measured case enters a supplement or a new version of the register. Use a named provider in [providers](providers). Route by case ID, check the returned identity and test both preparations.
 * Keep scheduler and machine configuration outside the calculation. Store ordinary outputs under `build/`. Publish the selected evidence, review decisions and reproducible commands alongside the study.

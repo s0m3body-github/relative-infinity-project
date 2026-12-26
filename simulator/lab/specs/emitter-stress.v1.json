@@ -1,0 +1,25 @@
+{
+  "id": "emitter-stress.v1",
+  "study": "emitter-stress",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Resolve constituent and interaction stress, three scalar metric choices, the uniform interval, the weak-binding limit and the five-pitch grid.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/protocol.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/forecast-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/records/stress.json",
+  "sha256": "1eda12cd6658048a6f39a475ff70d43213b64850ff693b6939d81bab4eec04f8",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/README.md",
+  "requires": [
+    "emitter-stability.v1"
+  ],
+  "assumptions": [
+    "conformal-source",
+    "scalar-curvature",
+    "source-matching"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/reference/RI_stress_note.pdf",
+    "quantum/electron_current/radiation/moving/transport/stress/reference/RI_stress_grid.csv",
+    "quantum/electron_current/radiation/moving/transport/stress/reference/RI_stress_check.py"
+  ]
+}

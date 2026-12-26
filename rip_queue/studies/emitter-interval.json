@@ -1,0 +1,35 @@
+{
+  "title": "Does an interval respond at the energy-density zero?",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "emitter-interval-run",
+      "grid": {
+        "part": [
+          "tests",
+          "box-256",
+          "box-192",
+          "box-96",
+          "edges",
+          "asymptotic",
+          "bare-48-99",
+          "bare-48-101",
+          "bare-24-99",
+          "bare-24-101",
+          "half-48-99",
+          "half-48-101",
+          "half-24-99",
+          "half-24-101"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "emitter-interval-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

@@ -9,7 +9,7 @@ import unittest
 from .data import sha
 from .science import evidence, verdict
 
-PARTS = {"policy", "portable", "impact", "study-tests", "routes-ideal", "routes-stage-survival"}
+PARTS = {"policy", "portable", "impact", "study-tests"}
 MOVING = "quantum.electron_current.radiation.moving"
 
 
@@ -30,13 +30,15 @@ def run(part):
         report = portable("plan", "scalar-pole", "simulator/lab/models.py",
                           "quantum/electron_current/radiation/moving/transport/precision.py")
         expected = {"emitter-ring.v1", "emitter-transport.v1",
-                    "emitter-stability.v1", "emitter-frame.v1"}
+                    "emitter-stability.v1", "emitter-frame.v1", "emitter-stress.v1",
+                    "emitter-splitting.v1", "emitter-interval.v1", "emitter-pitch.v1"}
         if report["unmapped"] or set(report["scientific"]["experiments"]) != expected:
             raise ValueError(report)
         return report
     if part == "study-tests":
         names = [MOVING+".test_"+s for s in ("ring", "current", "flight")]
         names.extend(MOVING+".transport.test_"+s for s in ("transport", "stability", "transfer"))
+        names.extend(MOVING+".transport.stress.test_"+s for s in ("stress", "ring", "edges", "pitch"))
         suite = unittest.defaultTestLoader.loadTestsFromNames(names)
         result = unittest.TextTestRunner().run(suite)
         if not result.wasSuccessful() or result.skipped or not result.testsRun:
@@ -45,12 +47,21 @@ def run(part):
     raise ValueError(part)
 
 
+def paired(preparation, case):
+    """Keep process isolation and the original measurement verdict across dispatchers."""
+    if preparation not in ("ideal", "stage-survival") or case != "all":
+        raise ValueError("Both dispatchers require a complete historical register")
+    subprocess.run([sys.executable, "-m", "rip_queue.science", "measure", preparation, case],
+                   check=True)
+    evidence("check", run("routes-" + preparation))
+
+
 def collect():
     from .parallel_reductions import parents
     from simulator.lab.catalogue import ROOT, SPECS, load, read
     from simulator.lab.validation import check_register
 
-    packets, inputs = parents(("simulator-tests", "measurement-replay", "parity-register",
+    packets, inputs = parents(("simulator-tests", "architecture-pair", "parity-register",
                                "architecture-check"))
     extras = {params["part"]: files["check.json"] for params, files in packets if "part" in params}
     if set(extras) != PARTS or len(packets) != 5 + len(PARTS):
@@ -70,7 +81,7 @@ def collect():
             prep = params["preparation"]
             if sample["preparation"] != prep or params["case"] != "all":
                 raise ValueError("Mismatched preparation")
-            alternate = extras["routes-" + prep]
+            alternate = files["check.json"]
             expected = {r["case"]: r["report_sha256"] for r in sample["readings"]}
             changed = [key for key, digest in expected.items() if alternate["by_case"].get(key) != digest]
             if (changed or alternate["preparation"] != prep or len(alternate["by_case"]) != len(expected)
@@ -107,7 +118,9 @@ def collect():
 
 
 if __name__ == "__main__":
-    if len(sys.argv) > 1:
+    if sys.argv[1:2] == ["pair"]:
+        paired(*sys.argv[2:])
+    elif len(sys.argv) > 1:
         evidence("check", run(sys.argv[1]))
         verdict("diagnostic")
     else:
