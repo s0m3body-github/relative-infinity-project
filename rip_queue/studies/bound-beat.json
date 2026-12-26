@@ -1,0 +1,49 @@
+{
+  "title": "Evolve the bound doublet and transfer its phase to a receiver",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "bound-beat-run",
+      "grid": {
+        "part": [
+          "tests",
+          "trace-128-2",
+          "trace-128-4",
+          "trace-128-8",
+          "trace-256-2",
+          "trace-256-4",
+          "trace-256-8",
+          "read-128-2-blank",
+          "read-128-2-half",
+          "read-128-2-full",
+          "read-128-2-short",
+          "read-128-2-long",
+          "read-128-2-identity",
+          "read-256-2-blank",
+          "read-256-2-half",
+          "read-256-2-full",
+          "read-256-2-short",
+          "read-256-2-long",
+          "read-256-2-identity",
+          "read-128-4-blank",
+          "read-128-4-half",
+          "read-128-4-full",
+          "read-128-4-short",
+          "read-128-4-long",
+          "read-128-4-identity",
+          "read-256-4-full",
+          "stationary",
+          "unmixed"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "bound-beat-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

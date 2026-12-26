@@ -33,8 +33,14 @@ python3 -S -m simulator.lab verify emitter-stability.v1 emitter-frame.v1
 | [Pitch refinement](specs/emitter-pitch.v1.json) | Check eight comparisons of prepared strengths and source corrections. | Changing the prepared material alone leaves nearly the full error. |
 | [Emission directions](specs/emitter-angle.v1.json) | Reintegrate both hemispheres, the rates and signed residuals. | Opposite beams pooled without direction labels conceal the distinction. |
 | [Lapse and strain](specs/emitter-metric.v1.json) | Reconstruct the two responses from 147 archived doublets. | Freezing the contact breaks the small-strain prediction. |
+| [Interval stress](specs/bound-interval.v1.json) | Difference the two exchange sectors in 126 signed doublets. | Preserve the earlier failed pitch comparisons and the frozen strain. |
+| [Bound clock](specs/bound-beat.v1.json) | Check four relative phases, a switched bias and receiver populations. | Identity, no contact, dephasing and disturbance. |
+| [Held and released levels](specs/bound-fall.v1.json) | Extract rates from held phases and motion from centroids. | Fixed conversion reverses the clock shift and leaves only a small acceleration difference. |
+| [Neutral source](specs/bound-source.v1.json) | Verify static packet forces and range, and bracket positive density couplings with rational arithmetic. | The tuned pole fails composition and further strengthening loses stability. |
 
 ## Full measurement replay
+
+The [clock and source review](bound-review.json) checks 15 experiments and 133 assumptions. The [reproduction guide](../../quantum/electron_current/radiation/moving/transport/stress/clock/runs.md) separates four new integrations, the subsequent archive checks, the rational source certificate and failed review attempts.
 
 Use the [simulator environment](../README.md) for studies with additional dependencies. These commands illustrate the public interface. Researchers using the project infrastructure submit the study through the scheduler.
 

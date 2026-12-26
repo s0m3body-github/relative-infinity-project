@@ -2,6 +2,7 @@
 from math import isclose
 
 from .binding import frames, interval, metric, pitch, splitting, stability, stress, transport
+from . import bound
 from .catalogue import ROOT, read
 from .ions import clocks
 from .validation import compare
@@ -58,7 +59,8 @@ def microwave(data):
 FRESH = {"emitter-ring": clocks, "emitter-angle": directions}
 ARCHIVES = {"emitter-transport": transport, "emitter-stability": stability, "emitter-frame": frames,
             "emitter-stress": stress, "emitter-splitting": splitting, "emitter-interval": interval,
-            "emitter-pitch": pitch}
+            "emitter-pitch": pitch, "bound-beat": bound.beat, "bound-fall": bound.fall,
+            "bound-source": bound.source}
 
 
 def replay(catalogue, name):
@@ -68,6 +70,9 @@ def replay(catalogue, name):
     if study in ARCHIVES:
         mode = "archive_verification"
         result = ARCHIVES[study](item.record)
+    elif study == "bound-interval":
+        mode = "archive_verification"
+        result = bound.interval(item.record, catalogue.studies["emitter-interval.v1"].record)
     elif study == "emitter-metric":
         mode = "archive_verification"
         result = metric(item.record, catalogue.studies["emitter-splitting.v1"].record)

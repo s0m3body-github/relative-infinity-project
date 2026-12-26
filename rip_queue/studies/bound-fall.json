@@ -1,0 +1,57 @@
+{
+  "title": "Compare the held beat with packet acceleration across binding strengths",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "bound-fall-run",
+      "grid": {
+        "part": [
+          "tests",
+          "hold-2-0",
+          "hold-2-1",
+          "hold-2-2",
+          "hold-3-0",
+          "hold-3-1",
+          "hold-3-2",
+          "hold-4-0",
+          "hold-4-1",
+          "hold-4-2",
+          "ramp-2-0-64-256",
+          "ramp-2-0-64-512",
+          "ramp-2-0-128-256",
+          "ramp-2-0-128-512",
+          "ramp-2-0-128-1024",
+          "ramp-2-2-64-256",
+          "ramp-2-2-64-512",
+          "ramp-2-2-128-256",
+          "ramp-2-2-128-512",
+          "ramp-2-2-128-1024",
+          "ramp-3-0-64-256",
+          "ramp-3-0-64-512",
+          "ramp-3-0-128-256",
+          "ramp-3-0-128-512",
+          "ramp-3-2-64-256",
+          "ramp-3-2-64-512",
+          "ramp-3-2-128-256",
+          "ramp-3-2-128-512",
+          "ramp-4-0-64-256",
+          "ramp-4-0-64-512",
+          "ramp-4-0-128-256",
+          "ramp-4-0-128-512",
+          "ramp-4-2-64-256",
+          "ramp-4-2-64-512",
+          "ramp-4-2-128-256",
+          "ramp-4-2-128-512"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "bound-fall-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

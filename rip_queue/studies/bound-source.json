@@ -1,0 +1,43 @@
+{
+  "title": "Test a neutral density response between two bound packets with no imposed field",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "bound-source-run",
+      "grid": {
+        "part": [
+          "tests",
+          "pair",
+          "scan-1",
+          "scan-2",
+          "static-1-640-2",
+          "static-1-640-1",
+          "static-1-640-0.5",
+          "static-1-1280-2",
+          "static-1-1280-1",
+          "static-1-1280-0.5",
+          "static-1-2560-2",
+          "static-1-2560-1",
+          "static-1-2560-0.5",
+          "static-2-640-2",
+          "static-2-640-1",
+          "static-2-640-0.5",
+          "static-2-1280-2",
+          "static-2-1280-1",
+          "static-2-1280-0.5",
+          "static-2-2560-2",
+          "static-2-2560-1",
+          "static-2-2560-0.5"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "bound-source-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

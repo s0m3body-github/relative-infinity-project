@@ -1,0 +1,41 @@
+{
+  "title": "Test the lapse and strain responses of both levels of one bound clock",
+  "description": "Test the lapse and strain responses of both levels of one bound clock",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "lapse-12-128-99",
+        "lapse-12-128-101",
+        "strain-12-128-99",
+        "strain-12-128-101",
+        "lapse-24-128-99",
+        "lapse-24-128-101",
+        "strain-24-128-99",
+        "strain-24-128-101",
+        "lapse-48-128-99",
+        "lapse-48-128-101",
+        "strain-48-128-99",
+        "strain-48-128-101",
+        "lapse-24-256-99",
+        "lapse-24-256-101",
+        "strain-24-256-99",
+        "strain-24-256-101",
+        "frozen-48-128-99",
+        "frozen-48-128-101"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate the frozen trial",
+      "module": "quantum.electron_current.radiation.moving.transport.stress.clock.interval",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

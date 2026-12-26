@@ -33,6 +33,8 @@ The narrower `unmapped` list contains inputs absent from both graphs. In the [re
 
 ## Controlled interventions
 
+The [clock extension](../../quantum/electron_current/radiation/moving/transport/stress/clock/README.md) adds [twelve definitions](specs/assumptions.v2.json). Use their full versioned names. The three clock comparisons hold the flat poles, source profiles, times and packet inputs fixed. They retain the signed difference of the independently fitted inertias.
+
 The [intervention code](interventions.py) runs named alternatives on identical inputs. Use the simulator environment for the full historical providers. The project cluster runs the comparisons inside [architecture review](../../rip_queue/studies/architecture-review.json).
 
 ```sh
@@ -40,6 +42,7 @@ python3 -m simulator.lab intervene second-width --remove
 python3 -S -m simulator.lab intervene boost-vertex --replace-with uniform-lab
 python3 -S -m simulator.lab intervene boost-vertex --replace-with lab-vertex
 python3 -S -m simulator.lab intervene volume-contact --remove
+python3 -S -m simulator.lab intervene scale-conversion.v2 --replace-with fixed-conversion.v2
 python3 -S -m simulator.lab intervene scalar-pole --remove
 python3 -S -m simulator.lab equivalences
 ```
@@ -63,6 +66,7 @@ Both preparations reuse these readings. The result reproduces a known exclusion 
 | --- | --- | --- | --- |
 | Comoving emission and laboratory uniform emission with an imposed rate | Soft lifetime, rest split and pooled opposite beams | Keep a direction tag and count the positive hemisphere | [Fresh continuum calculation](../../quantum/electron_current/radiation/moving/observations.md) |
 | Minimal scalar coupling and curvature coefficient 1/2 | Flat preparation and forward mass normalization | Measure signed splitting near transfer 2.59951690178 | [Archived continuum and ring checks](../../quantum/electron_current/radiation/moving/transport/stress/README.md) |
+| Common and frozen conversion | Flat poles and free dispersion | Compare the held phase and acceleration of each level in the same gradient | [Release and support](../../quantum/electron_current/radiation/moving/transport/stress/clock/clock.md) |
 
 The two proposed distinguishing measurements have no laboratory scores here. The uniform control packages an imposed time law with a rule for directions. A smaller count of labels cannot price those ingredients. The comparison also leaves energy, duration and reuse unpriced. The earlier finite-mass and high-frequency calculations are outside the continuum substitution.
 

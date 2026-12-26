@@ -1,0 +1,40 @@
+{
+  "title": "Test the lapse and strain responses of both levels of one bound clock",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "bound-interval-run",
+      "grid": {
+        "part": [
+          "tests",
+          "lapse-12-128-99",
+          "lapse-12-128-101",
+          "strain-12-128-99",
+          "strain-12-128-101",
+          "lapse-24-128-99",
+          "lapse-24-128-101",
+          "strain-24-128-99",
+          "strain-24-128-101",
+          "lapse-48-128-99",
+          "lapse-48-128-101",
+          "strain-48-128-99",
+          "strain-48-128-101",
+          "lapse-24-256-99",
+          "lapse-24-256-101",
+          "strain-24-256-99",
+          "strain-24-256-101",
+          "frozen-48-128-99",
+          "frozen-48-128-101"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "bound-interval-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

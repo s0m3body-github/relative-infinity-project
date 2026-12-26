@@ -144,6 +144,8 @@ Since $\lambda_P\le\lambda$, the operator $D^2-\lambda_P|gf\rangle\langle gf|$ i
 
 ## Dependency inventory
 
+The [two-channel extension](stress/clock/README.md) uses the [versioned clock and neutral-sector assumptions](../../../../../simulator/lab/specs/assumptions.v2.json). It adds conversion, a switched receiver, a prescribed environment, a local branch approximation and a direct neutral density calculation. The clock contrast, differential response and composition controls are [separate contracts](stress/clock/runs.md). No earlier assumption has been removed.
+
 This extends the [baseline inventory](../../../../../synthesis/consolidation/world/relational/inventory.json) for the present comparison. The original measured cases retain their inputs.
 
 | Item | Supplied assumption or result |

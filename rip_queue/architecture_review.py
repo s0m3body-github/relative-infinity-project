@@ -29,14 +29,17 @@ def run(part):
         return dict(widths=intervene(lab, "second-width"),
                     uniform=intervene(lab, "boost-vertex", "uniform-lab"),
                     adverse=intervene(lab, "boost-vertex", "lab-vertex"),
-                    frozen=intervene(lab, "volume-contact"), equivalences=equivalences(lab))
+                    frozen=intervene(lab, "volume-contact"),
+                    conversion=intervene(lab, "scale-conversion.v2", "fixed-conversion.v2"),
+                    equivalences=equivalences(lab))
     if part == "impact":
         probe = "simulator/lab/index.py"
         report = portable("plan", "scalar-pole", "simulator/lab/models.py", "second-width", probe,
                           "quantum/electron_current/radiation/moving/transport/precision.py")
         expected = {"emitter-ring.v1", "emitter-transport.v1", "emitter-angle.v1", "emitter-metric.v1",
                     "emitter-stability.v1", "emitter-frame.v1", "emitter-stress.v1",
-                    "emitter-splitting.v1", "emitter-interval.v1", "emitter-pitch.v1"}
+                    "emitter-splitting.v1", "emitter-interval.v1", "emitter-pitch.v1",
+                    "bound-interval.v1", "bound-beat.v1", "bound-fall.v1", "bound-source.v1"}
         if (report["unmapped"] or set(report["scientific"]["experiments"]) != expected
                 or probe not in report["software_mapped"]
                 or probe not in report["awaiting_scientific_classification"]
@@ -48,6 +51,8 @@ def run(part):
         names = [MOVING+".test_"+s for s in ("ring", "current", "flight")]
         names.extend(MOVING+".transport.test_"+s for s in ("transport", "stability", "transfer"))
         names.extend(MOVING+".transport.stress.test_"+s for s in ("stress", "ring", "edges", "pitch", "metric"))
+        names.extend(MOVING+".transport.stress.clock.test_"+s
+                     for s in ("clock", "fall", "interval", "source"))
         suite = unittest.defaultTestLoader.loadTestsFromNames(names)
         result = unittest.TextTestRunner().run(suite)
         if not result.wasSuccessful() or result.skipped or not result.testsRun:

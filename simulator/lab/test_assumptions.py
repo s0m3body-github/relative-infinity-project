@@ -84,7 +84,37 @@ class AssumptionTest(unittest.TestCase):
         self.assertTrue(any(r["after"]["verdict"] == "GAP"
                             for r in intervene(self.lab, "boost-vertex", "lab-vertex")["comparisons"]))
         self.assertFalse(result["credit"])
-        self.assertEqual(len(equivalences(self.lab)), 2)
+        self.assertEqual(len(equivalences(self.lab)), 3)
+
+    def test_fixed_conversion_only_changes_the_environmental_response(self):
+        trial = intervene(self.lab, "scale-conversion.v2", "fixed-conversion.v2")
+        self.assertFalse(trial["credit"])
+        self.assertFalse(trial["unimplemented"])
+        self.assertEqual(len(trial["comparisons"]), 3)
+        for item in trial["comparisons"]:
+            self.assertLess(item["after"]["clock"], -.9999)
+            self.assertGreater(item["before"]["clock"], .9999)
+        lab = deepcopy(self.lab)
+        lab.studies["bound-fall.v1"].record["results"]["hold-3-0"]["levels"][0][0] += .001
+        with self.assertRaises(ValueError):
+            intervene(lab, "scale-conversion.v2", "fixed-conversion.v2")
+        for key in ("inertia", "gradient"):
+            altered = deepcopy(self.lab)
+            row = altered.studies["bound-fall.v1"].record["results"]["ramp-4-0-128-512"]
+            if key == "inertia":
+                row[key][0][0] *= 1.00002
+            else:
+                row[key] *= 1.000000001
+            with self.assertRaises(ValueError):
+                intervene(altered, "scale-conversion.v2", "fixed-conversion.v2")
+
+    def test_composition_bound_rejects_an_incorrect_bracket(self):
+        from .bound import composition
+        rows = self.lab.studies["bound-source.v1"].record["results"]
+        masses = rows["scan-2"]["masses"]
+        self.assertLess(max(composition(masses)), 846000)
+        with self.assertRaises(ValueError):
+            composition(masses[::-1])
 
     def test_nonexecutable_removal_is_reported_as_open(self):
         report = intervene(self.lab, "scalar-pole")

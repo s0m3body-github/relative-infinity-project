@@ -1,5 +1,7 @@
 # Can gravity reveal how binding energy is distributed?
 
+**Follow-up.** A [single bound clock](clock/README.md) now supports coherent preparation and a switched receiver. The [source test](clock/source.md) finds a short-range interaction when the prescribed field is switched off.
+
 [Independent lapse and strain test](../../observations.md#which-part-of-the-metric-sees-the-finite-pitch) · [Protocol](metric-protocol.md) · [Signed spectra](records/metric.json)
 
 **Relative Infinity™ · 26 December 2026 · A mathematical experiment with an imposed gravitational field**
@@ -36,6 +38,6 @@ The first interval test missed its grid refinement criterion for both couplings.
 
 The scalar calculation starts from the same two constituent propagators and filtered binding term used for charge and motion. The metric prescription, curvature coefficient and preparation of the two states are inputs. The measured comparison totals are unchanged. No general law of gravity or unique distribution of binding energy follows from this experiment.
 
-The [five checks on a microscopic interaction](../../../../../../simulator/programme.md#tests-of-a-microscopic-interaction) now apply to successors. In one space dimension conservation removes independent transverse stress. The next discriminating test is to specify how the links and filter respond to strain, then compare a lapse perturbation with a conformal one. A second spatial direction would allow independent transverse stress. An evolving gravitational field would also need its own energy, momentum and propagation law.
+The [five checks on a microscopic interaction](../../../../../../simulator/programme.md#tests-of-a-microscopic-interaction) apply to successors. The [separate metric probes](../../observations.md) now cover the original pair and the [signed interval](clock/clock.md). A second spatial direction would allow independent transverse stress. An evolving gravitational field would also need its own energy, momentum and propagation law.
 
 The [contributed note](reference/RI_stress_note.pdf), [calculation](reference/RI_stress_check.py) and [input grid](reference/RI_stress_grid.csv) came from an OpenAI ChatGPT contribution to Martin Hajduch’s programme. OpenAI Codex prepared the additional predictions, derivations, implementations and checks. Independent specialist review remains open.

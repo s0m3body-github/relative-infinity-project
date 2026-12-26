@@ -81,12 +81,44 @@ def intervene(lab, original, replacement=None):
         else:
             report["limitations"].append("No laboratory-only angular partition in this trial.")
         remaining -= {"emitter-ring.v1", "emitter-angle.v1"}
+    elif (term, other) == ("scale-conversion.v2", "fixed-conversion.v2"):
+        run = replay(lab, "bound-fall.v1")
+        rows = lab.studies[run["id"]].record["results"]
+        for e, stats in run["plateaus"].items():
+            a, b = [rows[f"hold-{e}-{v}"] for v in (2, 0)]
+            low, high = [rows[f"ramp-{e}-{v}-128-512"] for v in (2, 0)]
+            if (a["levels"][0][0] != b["levels"][0][0] or a["levels"][1][0] != b["levels"][1][0]
+                    or any(a[k] != b[k] for k in ("X", "eta", "time"))
+                    or any(low[k] != high[k] for k in ("gradient", "eta", "width", "count"))):
+                raise ValueError("Unmatched clock preparation or release")
+            # The curvature is inferred from each run. Keep both signed differences
+            # and check each against the common pole, even on different hosts.
+            shifts = []
+            for i, (x, y) in enumerate(zip(low["inertia"], high["inertia"], strict=True)):
+                pole = a["levels"][i][0]
+                if (max(abs(x[1]-pole), abs(y[1]-pole)) >= 1e-10
+                        or max(abs(x[0]/pole-1), abs(y[0]/pole-1)) >= 1e-5):
+                    raise ValueError("Flat inertia outside the calibrated pole limits")
+                shifts.append(y[0]-x[0])
+            report["comparisons"].append(dict(
+                setting=a["eta"], evidence_mode=run["evidence_mode"], inertia_shifts=shifts,
+                before=dict(clock=stats["rates"][2], acceleration=low["alpha"]),
+                after=dict(clock=stats["rates"][0], acceleration=high["alpha"])))
+        report["limitations"] = ["Uniform plateaus and leading slow-gradient motion only.",
+                                 "Ideal support and reference. No active source or laboratory score."]
+        remaining -= {run["id"]}
     elif (term, other) == ("volume-contact.v1", None):
         run = replay(lab, "emitter-metric.v1")
+        doublet = replay(lab, "bound-interval.v1")
         report.update(comparisons=[dict(setting="strain-null-48-128", before=run["strain"],
                                         after=run["frozen"], evidence_mode=run["evidence_mode"],
-                                        criterion="Absolute strain below 2e-6")],
-                      limitations=["Only the central strain comparison has a frozen-contact control.",
+                                        criterion="Absolute strain below 2e-6"),
+                                   dict(setting="interval-strain-null-48-128",
+                                        before=doublet["signed"]["strain-48-128"],
+                                        after=doublet["signed"]["frozen-48-128"],
+                                        evidence_mode=doublet["evidence_mode"],
+                                        criterion="Absolute interval strain below 1e-4")],
+                      limitations=["Only central strain at 48 sites has paired frozen controls.",
                                    "The flat binding interaction remains present."])
         # The other grids and the lapse sequence have no paired control.
     report["unimplemented"] = sorted(remaining)
@@ -96,6 +128,7 @@ def intervene(lab, original, replacement=None):
 def equivalences(lab):
     """Only assert equality on named observables. A new measurement can split each pair."""
     ion = intervene(lab, "boost-vertex", "uniform-lab")
+    clock = intervene(lab, "scale-conversion.v2", "fixed-conversion.v2")
     grav = replay(lab, "emitter-stress.v1")
     rows = lab.studies[grav["id"]].record["results"]["stress"]["rows"]
     forward, central = rows[0], rows[6]
@@ -113,5 +146,10 @@ def equivalences(lab):
              controls="Retain the failed volume check on the improved tensor at high transfer.",
              distinguishing="Signed response to external conformal field", Q=central["Q"],
              predictions={k: central[k] for k in ("minimal", "half")},
-             evidence_mode=grav["evidence_mode"], gravitational_measurement=False)
+             evidence_mode=grav["evidence_mode"], gravitational_measurement=False),
+        dict(experiment="bound-fall.v1", models=["scale-conversion.v2", "fixed-conversion.v2"],
+             same="Zero-source masses and flat dispersion in the branch approximation.",
+             distinguishing="Held beat and signed differential acceleration",
+             predictions=clock["comparisons"], evidence_mode="archive_verification",
+             gravitational_measurement=False)
     ]

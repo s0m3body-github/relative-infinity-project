@@ -58,10 +58,16 @@ class EvidenceTest(unittest.TestCase):
         self.assertEqual(set(affected["experiments"]),
                          {"emitter-transport.v1", "emitter-stability.v1", "emitter-frame.v1",
                           "emitter-stress.v1", "emitter-splitting.v1", "emitter-interval.v1",
-                          "emitter-metric.v1", "emitter-pitch.v1"})
-        self.assertEqual(self.catalogue.impact(["conformal-source"])["experiments"],
-                         ["emitter-stress.v1", "emitter-splitting.v1", "emitter-interval.v1",
-                          "emitter-metric.v1", "emitter-pitch.v1"])
+                          "emitter-metric.v1", "emitter-pitch.v1", "bound-beat.v1",
+                          "bound-fall.v1", "bound-source.v1", "bound-interval.v1"})
+        targets = self.catalogue.impact(["conformal-source"])["experiments"]
+        self.assertCountEqual(targets,
+                              ["emitter-stress.v1", "emitter-splitting.v1", "emitter-interval.v1",
+                               "emitter-metric.v1", "emitter-pitch.v1", "bound-interval.v1"])
+        for name in targets:
+            for parent in self.catalogue.studies[name].spec["requires"]:
+                if parent in targets:
+                    self.assertLess(targets.index(parent), targets.index(name))
         self.assertTrue(any(p.endswith("transport/README.md") for p in affected["publications"]))
         path = "quantum/electron_current/radiation/moving/bismuth.json"
         self.assertEqual(self.catalogue.impact([path])["experiments"],
@@ -105,6 +111,23 @@ class EvidenceTest(unittest.TestCase):
         self.assertLess(later["box"], 1e-8)
         self.assertEqual(later["misses"], ["bare", "half"])
         self.assertEqual(replay(self.catalogue, "emitter-pitch.v1")["comparisons"], 8)
+
+    def test_bound_clock_controls(self):
+        lab = deepcopy(self.catalogue)
+        self.assertEqual(len(lab.impact(["exchange-doublet.v2"])["experiments"]), 4)
+        self.assertEqual(lab.impact(["local-branch.v2"])["experiments"], ["bound-fall.v1"])
+        self.assertEqual(replay(lab, "bound-interval.v1")["doublets"], 126)
+        self.assertLess(replay(lab, "bound-source.v1")["composition_ceiling"], 1.)
+        for area, trial, key, change in (
+                ("beat", "read-128-2-identity", "trials", lambda x: x["coherent"]["stored"].pop()),
+                ("fall", "ramp-4-0-128-512", "samples", lambda x: x.reverse()),
+                ("interval", "strain-48-128-99", "samples", lambda x: x.reverse()),
+                ("source", "scan-2", "tuned", lambda x: x.update(spread=0.))):
+            name = "bound-"+area+".v1"
+            self.assertEqual(replay(lab, name)["evidence_mode"], "archive_verification")
+            change(lab.studies[name].record["results"][trial][key])
+            with self.assertRaises(ValueError):
+                replay(lab, name)
 
     def test_equal_totals_do_not_justify_changed_individual_outcomes(self):
         import csv

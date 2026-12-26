@@ -1,0 +1,39 @@
+{
+  "id": "bound-interval.v1",
+  "study": "bound-interval",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Resolve the static signed interval at the energy-response zero. Compare with the original split preparations and the frozen strain control.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/protocol.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/forecast-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/records/interval.json",
+  "sha256": "1215aa7f1e7896b925fab67468c903c990e569b5b45faf321a9b03c380750447",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/README.md",
+  "requires": [
+    "emitter-interval.v1",
+    "emitter-metric.v1"
+  ],
+  "assumptions": [
+    "scalar-pole.v1",
+    "fixed-binding.v1",
+    "exchange-doublet.v2"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/records/interval.json"
+  ],
+  "models": {
+    "minimal": [
+      "volume-contact.v1"
+    ],
+    "frozen": []
+  },
+  "resources": {
+    "components": "Two exchange branches on a periodic metric",
+    "preparation": "Base rest contact and one percent mixing",
+    "precision": "Three field magnitudes and both signs on 12, 24 and 48 sites per period",
+    "energy": null,
+    "duration": null,
+    "robustness": "Signed closure and doubled volume, contact freeze",
+    "reuse": null
+  }
+}

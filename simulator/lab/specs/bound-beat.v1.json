@@ -1,0 +1,37 @@
+{
+  "id": "bound-beat.v1",
+  "study": "bound-beat",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Produce coherent beating in a fixed system. Interrogate it with a switched two-state receiver.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/protocol.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/forecast-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/records/beat.json",
+  "sha256": "c4c75822d5647725b77f261c85240e3b1c19200aeea63297c08de47d59d1294c",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/README.md",
+  "requires": [],
+  "assumptions": [
+    "scalar-pole.v1",
+    "fixed-binding.v1",
+    "exchange-doublet.v2",
+    "positive-generator.v2",
+    "spatial-filter.v1",
+    "zone.v1"
+  ],
+  "inputs": [],
+  "models": {
+    "free": [],
+    "probe": [
+      "switched-receiver.v2"
+    ]
+  },
+  "resources": {
+    "components": "Two complete even wave bases and a degenerate receiver",
+    "preparation": "Coherent sum or switched bias",
+    "precision": "Two lengths, three pitches, three pulse areas",
+    "energy": "Free energy, switch work and receiver disturbance",
+    "duration": "Two free periods. Bias 4 or 40 and contact 0.5 to 2",
+    "robustness": "Single level, phase reversal, dephasing, identity, zero area",
+    "reuse": "Fresh preparations for each sample"
+  }
+}
