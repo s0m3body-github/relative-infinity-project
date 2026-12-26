@@ -1,0 +1,74 @@
+# What changes if we remove a law?
+
+The first [assumption matrix](specs/matrix.v1.json) records at least one reason to revisit each of the 261 historical comparisons. It covers both preparations. The [definitions](specs/assumptions.v1.json) distinguish laws, apparatus, initial conditions, calibrations, fits, limits, exceptions and decision criteria. The [review receipt](assumption-review.json) records 121 definitions across the register and the study contracts.
+
+Start with the **33 cases where only the calibrated reference passes**. Each has a specific challenge in the matrix. The [priority register](../../synthesis/counterexamples/README.md#first-priority-for-research) gives the underlying measurements and older failures. The same experiments can appear in more than one case. A reason to retest a prediction establishes neither mathematical necessity nor a unique physical cause.
+
+## Read the matrix
+
+```sh
+python3 -S -m simulator.lab matrix --reference-only
+python3 -S -m simulator.lab matrix second-width.v1
+python3 -S -m simulator.lab cases hydrogen-extra-width
+python3 -S -m simulator.lab plan second-width.v1 simulator/lab/index.py
+```
+
+Each row links a physical proposition to named cases and explains how the observable depends on it. The case view adds the measurement, independent calibration, criterion, source and past verdict for each preparation. It also retains the original [inventory](../../synthesis/consolidation/world/relational/inventory.json) under `dependencies`. Only two historical IDs belong to that smaller inventory.
+
+| Assumption | Observable | Test of the link |
+| --- | --- | --- |
+| Second equal radiative width | Hydrogen and helium-ion 2p lifetimes | Change only the rate sum. Keep the ordinary current and all four readings. |
+| Fixed delay transferred from two pulsars | B1913 and J1757 decay | Keep the fitted delay common and the conservative masses independent. |
+| Half of the stress returning after a mode cycle | White-dwarf eclipse timing and spectroscopic gravity | Keep the half-share separate from the later quarter-share forecast. |
+| Absolute 2p light calibration | Optical integral in two hydrogen calculations | Repeat both scales with the 100 eV training data fixed. |
+| Source geometry | Atom phase and mechanical responses | Recheck source positioning for each apparatus. A common sensitivity to placement leaves the field law open. |
+
+The planner returns three independent lists. A file may occur in two of them.
+
+* `scientifically_mapped` records explicit experimental contract inputs, case IDs and declared physical assumptions.
+* `software_mapped` records Python modules and the endpoints of dependency edges, including modules with no importers.
+* `awaiting_scientific_classification` retains **all** changes outside the scientific graph. A software match leaves this list unchanged.
+
+The narrower `unmapped` list contains inputs absent from both graphs. In the [review](assumption-review.json), the index itself was known to software and pending scientific classification while `unmapped` was empty. Review provider candidates separately. A study may pin a file without declaring every effect of that file on every historical measurement. An empty cell always leaves a question open.
+
+## Controlled interventions
+
+The [intervention code](interventions.py) runs named alternatives on identical inputs. Use the simulator environment for the full historical providers. The project cluster runs the comparisons inside [architecture review](../../rip_queue/studies/architecture-review.json).
+
+```sh
+python3 -m simulator.lab intervene second-width --remove
+python3 -S -m simulator.lab intervene boost-vertex --replace-with uniform-lab
+python3 -S -m simulator.lab intervene boost-vertex --replace-with lab-vertex
+python3 -S -m simulator.lab intervene volume-contact --remove
+python3 -S -m simulator.lab intervene scalar-pole --remove
+python3 -S -m simulator.lab equivalences
+```
+
+The report lists affected measurements and studies, comparisons, limitations and any affected IDs still lacking a complete implementation. For example, removing the scalar pole lacks replacement dynamics. It returns the affected studies and no computed prediction. The frozen contact has a central comparison only. The other responses remain untested. No intervention can award simplification credit.
+
+### Fresh removal on measured data
+
+Removing the second equal width doubles the predicted lifetime. The replacement uses [the current calculation](../../quantum/electron_current/radiation/hydrogen.py). The length-form reference, observed lifetimes and error criterion remain fixed. Positive margin means the residual lies inside two quoted errors.
+
+| Case | With second width, ns | Ordinary current alone, ns | Smallest remaining margin, ns | Outcome |
+| --- | ---: | ---: | ---: | --- |
+| Hydrogen, two foils and gas | 0.79810756 | 1.59621511 | 0.00078489 | GAP → PASS |
+| Helium ion, quench observation | 0.04984973 | 0.09969946 | 0.00013246 | GAP → PASS |
+
+Both preparations reuse these readings. The result reproduces a known exclusion of the equal extra channel at fixed ordinary coupling. It leaves unequal channels and changes to the ordinary current open. The original gaps stay in the historical score.
+
+### Equivalence register
+
+| Candidate choices | Indistinguishable observation | Distinguishing intervention | Evidence |
+| --- | --- | --- | --- |
+| Comoving emission and laboratory uniform emission with an imposed rate | Soft lifetime, rest split and pooled opposite beams | Keep a direction tag and count the positive hemisphere | [Fresh continuum calculation](../../quantum/electron_current/radiation/moving/observations.md) |
+| Minimal scalar coupling and curvature coefficient 1/2 | Flat preparation and forward mass normalization | Measure signed splitting near transfer 2.59951690178 | [Archived continuum and ring checks](../../quantum/electron_current/radiation/moving/transport/stress/README.md) |
+
+The two proposed distinguishing measurements have no laboratory scores here. The uniform control packages an imposed time law with a rule for directions. A smaller count of labels cannot price those ingredients. The comparison also leaves energy, duration and reuse unpriced. The earlier finite-mass and high-frequency calculations are outside the continuum substitution.
+
+## Changing an assumption
+
+1. Preserve every issued definition. A short name such as `scalar-pole` always means `scalar-pole.v1`. A changed proposition needs a new file such as `assumptions.v2.json`, a new digest in [the catalogue](catalogue.py) and an explicit `scalar-pole.v2` reference in a new contract. Keys within an assumptions file are unqualified. The file supplies the version.
+2. Keep the [issued matrix](specs/matrix.v1.json) and its digest. For a successor issue a new matrix, update the active selection and check exact case membership and reference-only controls in both preparations. The [workflow](../../.github/workflows/structure.yml) checks published versioned files for edits, moves and deletions.
+3. State which inputs are being held fixed and write an adverse test. Implement the alternate law explicitly. List every affected claim still lacking an adapter. Require signed residuals, numerical resolution at the decision boundary and the full cost of the new inputs.
+4. Distinguish a fresh numerical calculation, a provider replay that may reuse archived inputs, and verification of stored trajectories. Preserve earlier failures and test the same joint predictions before recommending a removal.

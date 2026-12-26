@@ -1,0 +1,860 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "quantum/electron_current/radiation/moving/angle_study.py": "fded86b84ca550d5e848e30146e7d4c372ff03b6a676e76bd0cc995d63ad258d",
+    "quantum/electron_current/radiation/moving/angle-protocol.md": "b58c98889a9db8a19fb80c0765e66b63d525a80017d38fb2ddc204c7ce637656",
+    "quantum/electron_current/radiation/moving/observation-push.json": "86b6f0e59b16ba78b33f4a0e8dabb2130ec23b11f914e5b82e618fd58a9bd411",
+    "quantum/electron_current/radiation/moving/bismuth.json": "9664249adcec2407295b4ee3812f8d9743e4fb5b83e608a8f914557bf0041dfd",
+    "quantum/electron_current/radiation/moving/emitter-ring.json": "b64affedd22d45bbe30466b139172f57697cdedfdda138752c63f6591ac3a1dc",
+    "simulator/lab/direction.py": "8b903631810ae43e184b6fedeb7001e4f319658d2699ad75d7e6e3b1c867b110",
+    "simulator/lab/test_direction.py": "bbc92ac16dc25ff894da65d6c8271b6427e23cf4e4b9095e0c0d94c6986840db",
+    "simulator/lab/models.py": "6e40692c09e37c9413fe498d2e8cdc6f4715982627c2bde9c105da2065787636",
+    "simulator/lab/solvers.py": "516b6da685b2d1346e45b597a278e71d8a0b92a53d664a1f24abdb6f25ca8227",
+    "simulator/lab/observation.py": "b6208ee9d30b121c5aea14d61165c8c81be0392abf318ec66c55b068efadd465",
+    "simulator/lab/references.py": "8a1e4355c96e52411ba248ba895448e1297fc9def65a17e9f526bb2774b870b2",
+    "simulator/lab/contracts.py": "f7e39b469e36ee0c12398bef96521f3bc8ff23a98c49dec720fa0833b789da88"
+  },
+  "inputs": {
+    "37811751522a4fe1a76022d7bd00a04c": "a388d5a393ed75f8b7f0e24d0bd26a49c3f763d6c16f84bbf4e4842c63c2c764",
+    "47bd53e14b0f4906b276d5e3f173a85d": "578b7a05715965db4714b69154533f23d554471bad6ffd2ca7ae19242791486a",
+    "6a729ed5670342de887e23f6592b62aa": "e503896d24332db624604ecabf5e4e5f87105c8d9a0b6c3390c90e8349962f0b",
+    "8541cf993fa94b7c9f991735407d337e": "d18c97bac712b07480450b6223bb2de888b328ac5c2b4c80bf38a33c231ef617",
+    "9b7716955bea4c59a6541f063067405f": "f59abb829e7f5e5a78320f8c601c1147429cddfad0534ba958976a863fac4a45",
+    "d5fcd72018d5421e9e6668af64218249": "3c6dd66b94441b7a7da5c90fd4d2e42b6f3d9b4daaef15d6ceb0ac1fe8243086",
+    "e8ecf950dc1f43f397bc70d58bd7f183": "32eaf191c73d405375708d108f0919392aba5750dde0e3d0d139b745f5279f74"
+  },
+  "results": {
+    "hydrogen-simpson": {
+      "direction": {
+        "gamma": 1.418548,
+        "fractions": {
+          "comoving": {
+            "forward_beam": {
+              "rate": 0.7049461844085103,
+              "positive": 0.8546303981215784,
+              "negative": 0.1453696018781183,
+              "coarse": {
+                "rate": 0.7049461844119298,
+                "positive": 0.8546303981177356,
+                "negative": 0.14536960187741374
+              },
+              "change": 4.8506754168897714e-12
+            },
+            "reversed_beam": {
+              "rate": 0.7049461844085103,
+              "positive": 0.1453696018781183,
+              "negative": 0.8546303981215784,
+              "coarse": {
+                "rate": 0.7049461844119298,
+                "positive": 0.14536960187741374,
+                "negative": 0.8546303981177356
+              },
+              "change": 4.8506754168897714e-12
+            },
+            "pooled": 0.49999999999984834
+          },
+          "uniform": {
+            "forward_beam": {
+              "rate": 0.7049461844082822,
+              "positive": 0.5,
+              "negative": 0.5,
+              "coarse": {
+                "rate": 0.7049461844082822,
+                "positive": 0.5,
+                "negative": 0.5
+              },
+              "change": 0.0
+            },
+            "reversed_beam": {
+              "rate": 0.7049461844082822,
+              "positive": 0.5,
+              "negative": 0.5,
+              "coarse": {
+                "rate": 0.7049461844082822,
+                "positive": 0.5,
+                "negative": 0.5
+              },
+              "change": 0.0
+            },
+            "pooled": 0.5
+          }
+        },
+        "distance": 0.35463039812157837,
+        "separated_017": true,
+        "separated_018": false
+      },
+      "settings": [
+        {
+          "setting": "209Bi82+/19",
+          "unit": "us",
+          "models": {
+            "comoving": {
+              "predicted": 566.0148374798168,
+              "signed": -0.6851625201832121,
+              "scale": 2.569570943751365,
+              "margin": 4.453979367319518,
+              "linear_margin": 6.8682500798166135,
+              "numerical": 2.7481865172094677e-09,
+              "verdict": "PASS"
+            },
+            "uniform": {
+              "predicted": 566.0148374800001,
+              "signed": -0.6851625199999489,
+              "scale": 2.569570943751374,
+              "margin": 4.453979367502799,
+              "linear_margin": 6.868250080000051,
+              "numerical": 7.138146797916674e-13,
+              "verdict": "PASS"
+            },
+            "laboratory": {
+              "predicted": 240.88766070684298,
+              "signed": -325.81233929315704,
+              "scale": 2.5579626182802855,
+              "margin": -320.6964140565965,
+              "linear_margin": -318.57508048413223,
+              "numerical": 1.4634004176793145e-08,
+              "verdict": "GAP"
+            },
+            "standard": {
+              "predicted": 566.01483748,
+              "signed": -0.6851625200000626,
+              "scale": 2.569570943751374,
+              "margin": 4.4539793675026855,
+              "linear_margin": 6.868250079999937,
+              "numerical": 0.0,
+              "verdict": "PASS"
+            }
+          }
+        },
+        {
+          "setting": "209Bi82+/Eq10",
+          "unit": "us",
+          "models": {
+            "comoving": {
+              "predicted": 565.6659651199262,
+              "signed": -1.0340348800738184,
+              "scale": 2.555581858127909,
+              "margin": 4.077128836181999,
+              "linear_margin": 6.0418710430275056,
+              "numerical": 2.7441780381351576e-09,
+              "verdict": "PASS"
+            },
+            "uniform": {
+              "predicted": 565.6659651201093,
+              "signed": -1.0340348798907826,
+              "scale": 2.5555818581279093,
+              "margin": 4.077128836365036,
+              "linear_margin": 6.041871043210561,
+              "numerical": 7.127735163957471e-13,
+              "verdict": "PASS"
+            },
+            "laboratory": {
+              "predicted": 240.73918571803608,
+              "signed": -325.96081428196396,
+              "scale": 2.5554230416424835,
+              "margin": -320.849968198679,
+              "linear_margin": -318.9267764202789,
+              "numerical": 1.4612659155576898e-08,
+              "verdict": "GAP"
+            },
+            "standard": {
+              "predicted": 565.6659651201091,
+              "signed": -1.0340348798908963,
+              "scale": 2.5555818581279093,
+              "margin": 4.077128836364922,
+              "linear_margin": 6.041871043210447,
+              "numerical": 0.0,
+              "verdict": "PASS"
+            }
+          }
+        }
+      ],
+      "flags": []
+    },
+    "rest-gauss": {
+      "direction": {
+        "gamma": 1.0,
+        "fractions": {
+          "comoving": {
+            "forward_beam": {
+              "rate": 1.0,
+              "positive": 0.5,
+              "negative": 0.5,
+              "coarse": {
+                "rate": 1.0,
+                "positive": 0.5,
+                "negative": 0.5
+              },
+              "change": 0.0
+            },
+            "reversed_beam": {
+              "rate": 1.0,
+              "positive": 0.5,
+              "negative": 0.5,
+              "coarse": {
+                "rate": 1.0,
+                "positive": 0.5,
+                "negative": 0.5
+              },
+              "change": 0.0
+            },
+            "pooled": 0.5
+          },
+          "uniform": {
+            "forward_beam": {
+              "rate": 1.0,
+              "positive": 0.5,
+              "negative": 0.5,
+              "coarse": {
+                "rate": 1.0,
+                "positive": 0.5,
+                "negative": 0.5
+              },
+              "change": 0.0
+            },
+            "reversed_beam": {
+              "rate": 1.0,
+              "positive": 0.5,
+              "negative": 0.5,
+              "coarse": {
+                "rate": 1.0,
+                "positive": 0.5,
+                "negative": 0.5
+              },
+              "change": 0.0
+            },
+            "pooled": 0.5
+          }
+        },
+        "distance": 0.0,
+        "separated_017": false,
+        "separated_018": false
+      },
+      "settings": [],
+      "flags": []
+    },
+    "lithium-simpson": {
+      "direction": {
+        "gamma": 1.418534,
+        "fractions": {
+          "comoving": {
+            "forward_beam": {
+              "rate": 0.704953141764895,
+              "positive": 0.854626940571144,
+              "negative": 0.14537305942855286,
+              "coarse": {
+                "rate": 0.7049531417683141,
+                "positive": 0.8546269405673014,
+                "negative": 0.14537305942784837
+              },
+              "change": 4.850231327679921e-12
+            },
+            "reversed_beam": {
+              "rate": 0.704953141764895,
+              "positive": 0.14537305942855286,
+              "negative": 0.854626940571144,
+              "coarse": {
+                "rate": 0.7049531417683141,
+                "positive": 0.14537305942784837,
+                "negative": 0.8546269405673014
+              },
+              "change": 4.850231327679921e-12
+            },
+            "pooled": 0.4999999999998484
+          },
+          "uniform": {
+            "forward_beam": {
+              "rate": 0.704953141764667,
+              "positive": 0.5,
+              "negative": 0.5,
+              "coarse": {
+                "rate": 0.704953141764667,
+                "positive": 0.5,
+                "negative": 0.5
+              },
+              "change": 0.0
+            },
+            "reversed_beam": {
+              "rate": 0.704953141764667,
+              "positive": 0.5,
+              "negative": 0.5,
+              "coarse": {
+                "rate": 0.704953141764667,
+                "positive": 0.5,
+                "negative": 0.5
+              },
+              "change": 0.0
+            },
+            "pooled": 0.5
+          }
+        },
+        "distance": 0.35462694057114397,
+        "separated_017": true,
+        "separated_018": false
+      },
+      "settings": [
+        {
+          "setting": "209Bi80+/14",
+          "unit": "ms",
+          "models": {
+            "comoving": {
+              "predicted": 116.31978799996237,
+              "signed": -1.780212000037622,
+              "scale": 2.7557196082953013,
+              "margin": 3.7312272165529805,
+              "linear_margin": 7.594963199961093,
+              "numerical": 5.834370360853754e-10,
+              "verdict": "PASS"
+            },
+            "uniform": {
+              "predicted": 116.31978799999999,
+              "signed": -1.780212000000006,
+              "scale": 2.755719608295764,
+              "margin": 3.731227216591522,
+              "linear_margin": 7.594963199999995,
+              "numerical": 1.515568493250443e-13,
+              "verdict": "PASS"
+            },
+            "laboratory": {
+              "predicted": 49.50512126783853,
+              "signed": -68.59487873216146,
+              "scale": 2.089109789253783,
+              "margin": -64.4166591536539,
+              "linear_margin": -61.50266793216627,
+              "numerical": 3.1067662026455763e-09,
+              "verdict": "GAP"
+            },
+            "standard": {
+              "predicted": 116.319788,
+              "signed": -1.7802119999999917,
+              "scale": 2.755719608295764,
+              "margin": 3.7312272165915363,
+              "linear_margin": 7.594963200000009,
+              "numerical": 0.0,
+              "verdict": "PASS"
+            }
+          }
+        },
+        {
+          "setting": "209Bi80+/20,21",
+          "unit": "ms",
+          "models": {
+            "comoving": {
+              "predicted": 117.52554189996196,
+              "signed": -0.5744581000380293,
+              "scale": 2.097321331919709,
+              "margin": 3.6201845638013888,
+              "linear_margin": 6.559467379961411,
+              "numerical": 5.784145238643573e-10,
+              "verdict": "PASS"
+            },
+            "uniform": {
+              "predicted": 117.52554189999998,
+              "signed": -0.5744581000000153,
+              "scale": 2.0973213319198245,
+              "margin": 3.6201845638396337,
+              "linear_margin": 6.559467379999985,
+              "numerical": 1.5025217361741126e-13,
+              "verdict": "PASS"
+            },
+            "laboratory": {
+              "predicted": 50.01828411024905,
+              "signed": -68.08171588975094,
+              "scale": 1.9456678720980867,
+              "margin": -64.19038014555477,
+              "linear_margin": -61.94336567977938,
+              "numerical": 3.0800216350992172e-09,
+              "verdict": "GAP"
+            },
+            "standard": {
+              "predicted": 117.5255419,
+              "signed": -0.5744581000000011,
+              "scale": 2.0973213319198245,
+              "margin": 3.620184563839648,
+              "linear_margin": 6.559467379999999,
+              "numerical": 0.0,
+              "verdict": "PASS"
+            }
+          }
+        },
+        {
+          "setting": "209Bi80+/Eq10",
+          "unit": "ms",
+          "models": {
+            "comoving": {
+              "predicted": 117.31069133487865,
+              "signed": -0.7893086651213395,
+              "scale": 1.910508869092882,
+              "margin": 3.0317090730644245,
+              "linear_margin": 4.626868349986175,
+              "numerical": 5.690410885169546e-10,
+              "verdict": "PASS"
+            },
+            "uniform": {
+              "predicted": 117.3106913349166,
+              "signed": -0.7893086650833965,
+              "scale": 1.910508869092882,
+              "margin": 3.0317090731023675,
+              "linear_margin": 4.6268683500241226,
+              "numerical": 1.478172779204633e-13,
+              "verdict": "PASS"
+            },
+            "laboratory": {
+              "predicted": 49.92684478198173,
+              "signed": -68.17315521801827,
+              "scale": 1.9104994938481838,
+              "margin": -64.3521562303219,
+              "linear_margin": -62.76587091369238,
+              "numerical": 3.0301086704794455e-09,
+              "verdict": "GAP"
+            },
+            "standard": {
+              "predicted": 117.3106913349166,
+              "signed": -0.7893086650833965,
+              "scale": 1.910508869092882,
+              "margin": 3.0317090731023675,
+              "linear_margin": 4.6268683500241226,
+              "numerical": 0.0,
+              "verdict": "PASS"
+            }
+          }
+        }
+      ],
+      "flags": []
+    },
+    "tests": {
+      "tests": 2,
+      "flags": []
+    },
+    "hydrogen-gauss": {
+      "direction": {
+        "gamma": 1.418548,
+        "fractions": {
+          "comoving": {
+            "forward_beam": {
+              "rate": 0.7049461844082823,
+              "positive": 0.8546303981218347,
+              "negative": 0.14536960187816528,
+              "coarse": {
+                "rate": 0.7049461844082823,
+                "positive": 0.8546303981218347,
+                "negative": 0.14536960187816528
+              },
+              "change": 0.0
+            },
+            "reversed_beam": {
+              "rate": 0.7049461844082823,
+              "positive": 0.14536960187816528,
+              "negative": 0.8546303981218347,
+              "coarse": {
+                "rate": 0.7049461844082823,
+                "positive": 0.14536960187816528,
+                "negative": 0.8546303981218347
+              },
+              "change": 0.0
+            },
+            "pooled": 0.5
+          },
+          "uniform": {
+            "forward_beam": {
+              "rate": 0.7049461844082823,
+              "positive": 0.5,
+              "negative": 0.5,
+              "coarse": {
+                "rate": 0.7049461844082823,
+                "positive": 0.5,
+                "negative": 0.5
+              },
+              "change": 0.0
+            },
+            "reversed_beam": {
+              "rate": 0.7049461844082823,
+              "positive": 0.5,
+              "negative": 0.5,
+              "coarse": {
+                "rate": 0.7049461844082823,
+                "positive": 0.5,
+                "negative": 0.5
+              },
+              "change": 0.0
+            },
+            "pooled": 0.5
+          }
+        },
+        "distance": 0.3546303981218347,
+        "separated_017": true,
+        "separated_018": false
+      },
+      "settings": [
+        {
+          "setting": "209Bi82+/19",
+          "unit": "us",
+          "models": {
+            "comoving": {
+              "predicted": 566.01483748,
+              "signed": -0.6851625200000626,
+              "scale": 2.569570943751374,
+              "margin": 4.4539793675026855,
+              "linear_margin": 6.868250079999937,
+              "numerical": 7.138146797916672e-13,
+              "verdict": "PASS"
+            },
+            "uniform": {
+              "predicted": 566.01483748,
+              "signed": -0.6851625200000626,
+              "scale": 2.569570943751374,
+              "margin": 4.4539793675026855,
+              "linear_margin": 6.868250079999937,
+              "numerical": 7.138146797916672e-13,
+              "verdict": "PASS"
+            },
+            "laboratory": {
+              "predicted": 240.88766070781767,
+              "signed": -325.8123392921824,
+              "scale": 2.5579626182803064,
+              "margin": -320.6964140556218,
+              "linear_margin": -318.5750804831567,
+              "numerical": 2.5857643721604416e-13,
+              "verdict": "GAP"
+            },
+            "standard": {
+              "predicted": 566.01483748,
+              "signed": -0.6851625200000626,
+              "scale": 2.569570943751374,
+              "margin": 4.4539793675026855,
+              "linear_margin": 6.868250079999937,
+              "numerical": 0.0,
+              "verdict": "PASS"
+            }
+          }
+        },
+        {
+          "setting": "209Bi82+/Eq10",
+          "unit": "us",
+          "models": {
+            "comoving": {
+              "predicted": 565.6659651201091,
+              "signed": -1.0340348798908963,
+              "scale": 2.5555818581279093,
+              "margin": 4.077128836364922,
+              "linear_margin": 6.041871043210447,
+              "numerical": 7.127735163957469e-13,
+              "verdict": "PASS"
+            },
+            "uniform": {
+              "predicted": 565.6659651201091,
+              "signed": -1.0340348798908963,
+              "scale": 2.5555818581279093,
+              "margin": 4.077128836364922,
+              "linear_margin": 6.041871043210447,
+              "numerical": 7.127735163957469e-13,
+              "verdict": "PASS"
+            },
+            "laboratory": {
+              "predicted": 240.73918571901018,
+              "signed": -325.9608142809899,
+              "scale": 2.555423041642484,
+              "margin": -320.8499681977049,
+              "linear_margin": -318.9267764193047,
+              "numerical": 2.5819928005032794e-13,
+              "verdict": "GAP"
+            },
+            "standard": {
+              "predicted": 565.6659651201091,
+              "signed": -1.0340348798908963,
+              "scale": 2.5555818581279093,
+              "margin": 4.077128836364922,
+              "linear_margin": 6.041871043210447,
+              "numerical": 0.0,
+              "verdict": "PASS"
+            }
+          }
+        }
+      ],
+      "flags": []
+    },
+    "lithium-gauss": {
+      "direction": {
+        "gamma": 1.418534,
+        "fractions": {
+          "comoving": {
+            "forward_beam": {
+              "rate": 0.704953141764667,
+              "positive": 0.8546269405714002,
+              "negative": 0.14537305942859985,
+              "coarse": {
+                "rate": 0.704953141764667,
+                "positive": 0.8546269405714002,
+                "negative": 0.14537305942859985
+              },
+              "change": 0.0
+            },
+            "reversed_beam": {
+              "rate": 0.704953141764667,
+              "positive": 0.14537305942859985,
+              "negative": 0.8546269405714002,
+              "coarse": {
+                "rate": 0.704953141764667,
+                "positive": 0.14537305942859985,
+                "negative": 0.8546269405714002
+              },
+              "change": 0.0
+            },
+            "pooled": 0.5
+          },
+          "uniform": {
+            "forward_beam": {
+              "rate": 0.7049531417646668,
+              "positive": 0.5,
+              "negative": 0.5,
+              "coarse": {
+                "rate": 0.7049531417646668,
+                "positive": 0.5,
+                "negative": 0.5
+              },
+              "change": 0.0
+            },
+            "reversed_beam": {
+              "rate": 0.7049531417646668,
+              "positive": 0.5,
+              "negative": 0.5,
+              "coarse": {
+                "rate": 0.7049531417646668,
+                "positive": 0.5,
+                "negative": 0.5
+              },
+              "change": 0.0
+            },
+            "pooled": 0.5
+          }
+        },
+        "distance": 0.3546269405714002,
+        "separated_017": true,
+        "separated_018": false
+      },
+      "settings": [
+        {
+          "setting": "209Bi80+/14",
+          "unit": "ms",
+          "models": {
+            "comoving": {
+              "predicted": 116.31978799999999,
+              "signed": -1.780212000000006,
+              "scale": 2.755719608295764,
+              "margin": 3.731227216591522,
+              "linear_margin": 7.594963199999995,
+              "numerical": 1.515568493250443e-13,
+              "verdict": "PASS"
+            },
+            "uniform": {
+              "predicted": 116.31978800000002,
+              "signed": -1.7802119999999775,
+              "scale": 2.755719608295764,
+              "margin": 3.7312272165915505,
+              "linear_margin": 7.594963200000024,
+              "numerical": 1.5155684932504436e-13,
+              "verdict": "PASS"
+            },
+            "laboratory": {
+              "predicted": 49.50512126803881,
+              "signed": -68.59487873196119,
+              "scale": 2.089109789255166,
+              "margin": -64.41665915345085,
+              "linear_margin": -61.50266793195915,
+              "numerical": 5.490332130857496e-14,
+              "verdict": "GAP"
+            },
+            "standard": {
+              "predicted": 116.319788,
+              "signed": -1.7802119999999917,
+              "scale": 2.755719608295764,
+              "margin": 3.7312272165915363,
+              "linear_margin": 7.594963200000009,
+              "numerical": 0.0,
+              "verdict": "PASS"
+            }
+          }
+        },
+        {
+          "setting": "209Bi80+/20,21",
+          "unit": "ms",
+          "models": {
+            "comoving": {
+              "predicted": 117.52554189999998,
+              "signed": -0.5744581000000153,
+              "scale": 2.0973213319198245,
+              "margin": 3.6201845638396337,
+              "linear_margin": 6.559467379999985,
+              "numerical": 1.5025217361741126e-13,
+              "verdict": "PASS"
+            },
+            "uniform": {
+              "predicted": 117.52554190000001,
+              "signed": -0.5744580999999869,
+              "scale": 2.0973213319198245,
+              "margin": 3.620184563839662,
+              "linear_margin": 6.559467380000013,
+              "numerical": 1.502521736174113e-13,
+              "verdict": "PASS"
+            },
+            "laboratory": {
+              "predicted": 50.01828411045141,
+              "signed": -68.08171588954858,
+              "scale": 1.9456678720983687,
+              "margin": -64.19038014535184,
+              "linear_margin": -61.94336567957404,
+              "numerical": 5.443068658504595e-14,
+              "verdict": "GAP"
+            },
+            "standard": {
+              "predicted": 117.5255419,
+              "signed": -0.5744581000000011,
+              "scale": 2.0973213319198245,
+              "margin": 3.620184563839648,
+              "linear_margin": 6.559467379999999,
+              "numerical": 0.0,
+              "verdict": "PASS"
+            }
+          }
+        },
+        {
+          "setting": "209Bi80+/Eq10",
+          "unit": "ms",
+          "models": {
+            "comoving": {
+              "predicted": 117.3106913349166,
+              "signed": -0.7893086650833965,
+              "scale": 1.910508869092882,
+              "margin": 3.0317090731023675,
+              "linear_margin": 4.6268683500241226,
+              "numerical": 1.478172779204633e-13,
+              "verdict": "PASS"
+            },
+            "uniform": {
+              "predicted": 117.31069133491661,
+              "signed": -0.7893086650833823,
+              "scale": 1.910508869092882,
+              "margin": 3.0317090731023817,
+              "linear_margin": 4.626868350024137,
+              "numerical": 1.4781727792046335e-13,
+              "verdict": "PASS"
+            },
+            "laboratory": {
+              "predicted": 49.92684478218372,
+              "signed": -68.17315521781627,
+              "scale": 1.9104994938481838,
+              "margin": -64.3521562301199,
+              "linear_margin": -62.76587091349036,
+              "numerical": 5.3548615854506495e-14,
+              "verdict": "GAP"
+            },
+            "standard": {
+              "predicted": 117.3106913349166,
+              "signed": -0.7893086650833965,
+              "scale": 1.910508869092882,
+              "margin": 3.0317090731023675,
+              "linear_margin": 4.6268683500241226,
+              "numerical": 0.0,
+              "verdict": "PASS"
+            }
+          }
+        }
+      ],
+      "flags": []
+    },
+    "rest-simpson": {
+      "direction": {
+        "gamma": 1.0,
+        "fractions": {
+          "comoving": {
+            "forward_beam": {
+              "rate": 1.0,
+              "positive": 0.5,
+              "negative": 0.5,
+              "coarse": {
+                "rate": 1.0,
+                "positive": 0.5,
+                "negative": 0.5
+              },
+              "change": 0.0
+            },
+            "reversed_beam": {
+              "rate": 1.0,
+              "positive": 0.5,
+              "negative": 0.5,
+              "coarse": {
+                "rate": 1.0,
+                "positive": 0.5,
+                "negative": 0.5
+              },
+              "change": 0.0
+            },
+            "pooled": 0.5
+          },
+          "uniform": {
+            "forward_beam": {
+              "rate": 1.0,
+              "positive": 0.5,
+              "negative": 0.5,
+              "coarse": {
+                "rate": 1.0,
+                "positive": 0.5,
+                "negative": 0.5
+              },
+              "change": 0.0
+            },
+            "reversed_beam": {
+              "rate": 1.0,
+              "positive": 0.5,
+              "negative": 0.5,
+              "coarse": {
+                "rate": 1.0,
+                "positive": 0.5,
+                "negative": 0.5
+              },
+              "change": 0.0
+            },
+            "pooled": 0.5
+          }
+        },
+        "distance": 0.0,
+        "separated_017": false,
+        "separated_018": false
+      },
+      "settings": [],
+      "flags": []
+    }
+  },
+  "audit": {
+    "flags": [],
+    "comparisons": {
+      "rest": {
+        "discrepancy": 0.0,
+        "separation": 0.0,
+        "positive": {
+          "comoving": 0.5,
+          "uniform": 0.5
+        }
+      },
+      "hydrogen": {
+        "discrepancy": 3.235189893757706e-13,
+        "separation": 0.3546303981218347,
+        "positive": {
+          "comoving": 0.8546303981218347,
+          "uniform": 0.5
+        }
+      },
+      "lithium": {
+        "discrepancy": 3.235189893757706e-13,
+        "separation": 0.3546269405714002,
+        "positive": {
+          "comoving": 0.8546269405714002,
+          "uniform": 0.5
+        }
+      }
+    },
+    "observations": 2,
+    "calibrations": 5
+  },
+  "flags": {}
+}

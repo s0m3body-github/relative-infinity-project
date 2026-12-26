@@ -9,6 +9,11 @@ from zipfile import ZipFile
 ROOT = Path(__file__).resolve().parents[2]
 SPECS = Path(__file__).with_name("specs")
 RESOURCES = {"components", "preparation", "precision", "energy", "duration", "robustness", "reuse"}
+MATRIX = "simulator/lab/specs/matrix.v1.json"
+PINS = {
+    "assumptions.v1.json": "26c4034af6cc3aff6adf82c896f68425f6fd27057c775b4cd1d01dc9f7581b72",
+    "matrix.v1.json": "bd42d023c3bb52adf03b68a312781eedb438a0d25e36989c34cace49fbd9966a",
+}
 
 
 def unique(pairs):
@@ -36,6 +41,47 @@ def verify_pin(root, name, digest):
     if sha256(path.read_bytes()).hexdigest() != digest:
         raise ValueError(f"Changed input {name}. Preserve the original and issue a new version.")
     return path
+
+
+def versioned(term):
+    """Unqualified names in issued contracts always refer to v1."""
+    return term if "." in term else term + ".v1"
+
+
+def definitions(directory=SPECS):
+    terms = {}
+    for path in sorted(directory.glob("assumptions.v*.json")):
+        version = path.stem.split(".")[-1]
+        if not re.fullmatch(r"v[1-9]\d*", version):
+            raise ValueError(f"Bad assumption version {version}")
+        if directory == SPECS:
+            verify_pin(directory, path.name, PINS[path.name])
+        for key, definition in read(path).items():
+            kind, text = definition
+            name = f"{key}.{version}"
+            if (not re.fullmatch("[a-z][a-z0-9-]*", key) or name in terms
+                    or kind not in {"law", "apparatus", "calibration", "fit", "criterion",
+                                    "limit", "exception", "initial"} or not text.strip()):
+                raise ValueError(f"Invalid assumption {key}")
+            terms[name] = definition
+    return terms
+
+
+def matrix(assumptions):
+    data = read(verify_pin(SPECS, "matrix.v1.json", PINS["matrix.v1.json"]))
+    by_case = {}
+    for term, link in data["links"].items():
+        ids = link["cases"]
+        if (term not in assumptions or not link["reason"].strip() or not ids
+                or len(ids) != len(set(ids))):
+            raise ValueError(f"Invalid measurement link {term}")
+        for key in ids:
+            by_case.setdefault(key, {})[term] = link["reason"]
+    return by_case, data["reference_only"]
+
+
+def definition_paths(terms):
+    return {"simulator/lab/specs/assumptions."+term.split(".")[-1]+".json" for term in terms}
 
 
 def verify_sources(root, pins, issued=None, required=()):
@@ -92,18 +138,26 @@ class Study:
 class Catalogue:
     studies: dict[str, Study]
     assumptions: dict[str, list[str]]
+    measurements: dict[str, dict[str, str]]
 
     def impact(self, changes):
-        pending = set(changes)
+        pending = {c if versioned(c) not in self.assumptions else versioned(c) for c in changes}
+        requested = pending.copy()
         selected = {}
         for name, item in self.studies.items():
-            direct = set(changes) & (item.paths | item.terms | {name})
+            direct = requested & (item.paths | item.terms | {name})
             pending -= direct
             parents = set(item.spec["requires"]) & selected.keys()
             if parents or direct:
                 selected[name] = sorted(direct | parents)
+        measurements = {}
+        for case, links in self.measurements.items():
+            direct = requested & (links.keys() | {case, MATRIX} | definition_paths(links))
+            if direct:
+                measurements[case] = sorted(direct)
+                pending -= direct
         affected = [self.studies[name].spec for name in selected]
-        return dict(experiments=list(selected), reasons=selected,
+        return dict(experiments=list(selected), reasons=selected, measurements=measurements,
                     archives=[s["archive"] for s in affected],
                     studies=[s["study"] for s in affected],
                     publications=sorted({s["publication"] for s in affected}),
@@ -111,18 +165,16 @@ class Catalogue:
 
 
 def load(*, verify=True):
-    assumptions = read(SPECS/"assumptions.json")
-    for term, (kind, text) in assumptions.items():
-        if kind not in {"law", "apparatus", "calibration", "fit", "criterion", "limit",
-                        "exception", "initial"} or not text:
-            raise ValueError(f"Invalid assumption {term}")
+    assumptions = definitions()
+    measurements, _ = matrix(assumptions)
     baseline = read(SPECS/"register.json")
     if verify:
         verify_pin(ROOT, baseline["table"], baseline["sha256"])
         for field in ("priorities", "reports", "case_reports", "source_labels"):
             verify_pin(ROOT, baseline[field], baseline[field + "_sha256"])
         contained(ROOT, baseline["inventory"])
-    specs = {p.stem: read(p) for p in sorted(SPECS.glob("*.v*.json"))}
+    specs = {p.stem: read(p) for p in sorted(SPECS.glob("*.v*.json"))
+             if not p.name.startswith(("assumptions.", "matrix."))}
     studies = {}
     for key in ordered({k: s["requires"] for k, s in specs.items()}):
         s = specs[key]
@@ -131,11 +183,11 @@ def load(*, verify=True):
                 or s["kind"] not in ("measurement", "mathematical")
                 or s["mode"] not in ("continuum", "archive", "supplement")):
             raise ValueError(f"Invalid experiment {key}")
-        terms = set(s["assumptions"])
+        terms = set(map(versioned, s["assumptions"]))
         for parent in s["requires"]:
             terms.update(studies[parent].terms)
         for group in s.get("models", {}).values():
-            terms.update(group)
+            terms.update(map(versioned, group))
         if not terms or not terms <= assumptions.keys():
             raise ValueError(f"Missing assumptions in {key}")
         if "models" in s and set(s["resources"]) != RESOURCES:
@@ -166,7 +218,7 @@ def load(*, verify=True):
         if flags != data["flags"] or review != s.get("expected_review_flags", []):
             raise ValueError(f"Unaccounted flags in {key}")
         paths = {study_path, s["archive"], s["publication"], *pins,
-                 f"simulator/lab/specs/{key}.json", "simulator/lab/specs/assumptions.json"}
+                 f"simulator/lab/specs/{key}.json", *definition_paths(terms)}
         if has_archive:
             paths.add(issued)
         for step in stages:
@@ -183,4 +235,4 @@ def load(*, verify=True):
         studies[key] = Study(s, data, frozenset(paths), frozenset(terms))
     if not studies:
         raise ValueError("Empty experiment catalogue")
-    return Catalogue(studies, assumptions)
+    return Catalogue(studies, assumptions, measurements)

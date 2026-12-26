@@ -1574,7 +1574,7 @@ def giant_atom_port_lifetime():
     )
 
 
-def hydrogen_extra_width(helium=False, link_field=False):
+def hydrogen_extra_width(helium=False, link_field=False, *, additional_width=True):
     from quantum.electron_current.radiation.hydrogen import width_records
 
     data = list(width_records(helium))
@@ -1592,7 +1592,10 @@ def hydrogen_extra_width(helium=False, link_field=False):
 
     case = "helium-ion-extra-width" if helium else "hydrogen-extra-width"
     criterion = "With the ordinary rate fixed, test a second equal integrated width against each measured 2p lifetime within two quoted errors."
-    candidate = score([float(r["doubled_ns"]) for r in data])
+    if link_field and not additional_width:
+        raise ValueError("The separate link-field model has no extra-width switch")
+    key = "doubled_ns" if additional_width else "ordinary_ns"
+    candidate = score([float(r[key]) for r in data])
     if link_field:
         from quantum.electron_current.radiation.plaquette import dipole
 

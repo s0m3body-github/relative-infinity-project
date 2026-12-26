@@ -1,10 +1,19 @@
 # Verification of measurement routing
 
+## Scientific dependencies and controlled changes
+
+**26 December 2026 · [Assumption review](assumption-review.json).** The [new matrix](assumptions.md) gives all 261 cases a first physical justification and records an individual control for each of the 33 reference-only gaps. The two original inventory links remain separate. The study `a7bb3ec2717c4d6687c3082f2cd8afd0` ran at research revision `6165c114`. Its eleven jobs include the dependent review `59f58180e7e64f91a0fbd946f4d9a5ea`.
+
+* 1,047 simulator tests and 38 domain tests passed. The planner recognized an imported module while retaining it for scientific classification. The versioned contracts cover eleven studies and 121 declared terms across the matrix and studies.
+* Three portable adapters ran fresh calculations, covering the old and new ion comparisons and the microwave supplement. Eight rechecked archived binding evidence. The two [new numerical studies](../../quantum/electron_current/radiation/moving/observations.md) also ran the underlying integrations separately.
+* With the ordinary current held fixed, removing a second equal emission width recovered both the hydrogen and helium-ion measurements. In the five ion calibration settings, replacing the comoving angular law with the uniform control preserved the lifetime decisions. Replacing it with the laboratory-field-only law lost all five. Both comparisons reuse the same two measured ion lifetimes.
+* Each preparation retained 9,284 observations with the same verdicts, criteria, sources and counts as below. Each agreed with 258 of 261 historical case digests. The formal comparison remains **GAP**. The [arithmetic investigation](arithmetic.md) tests the three differing reports separately, with no change to the historical registry.
+
 ## One active registry
 
-**26 December 2026 · [Current review](registry-review.json).** The simulator, command line and scheduled measurement replay now use one [named registry](providers). The [last paired run](../../quantum/electron_current/radiation/moving/transport/stress/records/README.md#measurement-register-at-this-checkpoint) compared both implementations on the same host before the positional code was retired. Use [that revision](https://github.com/s0m3body-github/relative-infinity-project/commit/e468f0138bc2bef11bba999172c09d7e37258ce7) to reproduce the comparison.
+**26 December 2026 · [Registry review](registry-review.json).** The simulator, command line and scheduled measurement replay now use one [named registry](providers). The [last paired run](../../quantum/electron_current/radiation/moving/transport/stress/records/README.md#measurement-register-at-this-checkpoint) compared both implementations on the same host before the positional code was retired. Use [that revision](https://github.com/s0m3body-github/relative-infinity-project/commit/e468f0138bc2bef11bba999172c09d7e37258ce7) to reproduce the comparison.
 
-The [current review study](../../rip_queue/studies/architecture-review.json) runs one measurement replay per preparation. The [reducer](../../rip_queue/architecture_review.py) checks each signed report against the independently archived digests, including the complete ordered report. In this receipt `matched_case_digests` compares with the binding archive. The threshold for a match is byte equality after the original JSON normalization.
+The [review study](../../rip_queue/studies/architecture-review.json) runs one measurement replay per preparation. The [reducer](../../rip_queue/architecture_review.py) checks each signed report against the independently archived digests, including the complete ordered report. In this receipt `matched_case_digests` compares with the binding archive. The threshold for a match is byte equality after the original JSON normalization.
 
 | Preparation | Observations | Matching case digests | Both pass | Both gap | Reference alone passes | Candidate alone passes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -34,7 +43,7 @@ The [review study](https://github.com/s0m3body-github/relative-infinity-project/
 
 In [review.json](review.json), `matched_case_digests` compares the two dispatchers on the same revision. The separate `same_report` field compares with the binding study's archived hash. The two preparations reuse measurements. The case totals cannot be added as independent evidence.
 
-## The unresolved numerical difference
+## Original numerical difference
 
 The [follow-up audit](https://github.com/s0m3body-github/relative-infinity-project/blob/e91824a5b5b1815167a1f0ad9045f6ebc63dbfbf/rip_queue/architecture_history.py) took the four existing report receipts and looked for an exact match to the [earlier archived reports and case hashes](../../synthesis/consolidation/world/relational/observer/isolation-legacy-inputs.json). The ideal report from both dispatchers on D2 matched the earlier variant beginning `d529d765`. The binding study on Brain recorded `1bdfa0a6`. The stage-survival report matched `d847c001` throughout.
 
@@ -46,9 +55,9 @@ The [earlier field audit](../../synthesis/consolidation/world/relational/observe
 | `three-cloud-gravity-phase` | 2.22 × 10⁻¹² |
 | `tungsten-source-phase` | 7.05 × 10⁻¹¹ |
 
-The audit locates the discrepancy without identifying the operation that caused it. No fields were rounded away or excluded to pass the check. Resolving the gap requires tracing the first differing intermediate value across execution environments. Both dispatchers remain available at the [final paired revision](https://github.com/s0m3body-github/relative-infinity-project/commit/e468f0138bc2bef11bba999172c09d7e37258ce7).
+The audit locates the discrepancy without identifying the operation that caused it. No fields were rounded away or excluded to pass the check. The [later operation-level comparison](arithmetic.md) follows the inputs into the field integrations. Both dispatchers remain available at the [final paired revision](https://github.com/s0m3body-github/relative-infinity-project/commit/e468f0138bc2bef11bba999172c09d7e37258ce7).
 
-## Scientific controls and coverage
+## Scientific controls and coverage at the initial migration
 
 * **1,034 simulator tests and 23 moving-ion and transport tests passed.** The impact index examined 3,533 Python files, including 1,043 test modules, 1,862 recipes and 668 studies at the review revision. These figures describe indexing coverage. The later historical audit adds one recipe.
 * **Five versioned experiments** declare 18 assumptions and pin 53 distinct source files. The 261 historical cases resolve to 88 source files. Only two historical IDs have explicit mechanism links in the existing assumption inventory. The other links require scientific review.

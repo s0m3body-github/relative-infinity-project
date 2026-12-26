@@ -1,0 +1,34 @@
+{
+  "title": "Compare cylinder integration formulas on the same three registered phases",
+  "description": "Compare cylinder integration formulas on the same three registered phases",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "three-cloud-gravity-phase--native",
+        "tungsten-source-phase--native",
+        "stanford-ring-bragg-narrow--native",
+        "three-cloud-gravity-phase--split",
+        "tungsten-source-phase--split",
+        "stanford-ring-bragg-narrow--split",
+        "three-cloud-gravity-phase--one-log",
+        "tungsten-source-phase--one-log",
+        "stanford-ring-bragg-narrow--one-log",
+        "three-cloud-gravity-phase--one-log1p",
+        "tungsten-source-phase--one-log1p",
+        "stanford-ring-bragg-narrow--one-log1p"
+      ],
+      "default": "three-cloud-gravity-phase--native"
+    }
+  },
+  "steps": [
+    {
+      "name": "Test one numerical control",
+      "module": "rip_queue.phase_kernel",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

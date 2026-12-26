@@ -1,5 +1,7 @@
 # Can gravity reveal how binding energy is distributed?
 
+[Independent lapse and strain test](../../observations.md#which-part-of-the-metric-sees-the-finite-pitch) · [Protocol](metric-protocol.md) · [Signed spectra](records/metric.json)
+
 **Relative Infinity™ · 26 December 2026 · A mathematical experiment with an imposed gravitational field**
 
 [Derivation](derivation.md) · [Evidence and reproduction](records/README.md) · [First forecast](protocol.md) · [Clock forecast](challenge.md) · [Final refinement](pitch.md) · [Binding transport](../README.md)

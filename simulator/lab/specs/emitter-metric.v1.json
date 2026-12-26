@@ -1,0 +1,42 @@
+{
+  "id": "emitter-metric.v1",
+  "study": "emitter-metric",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Resolve signed static lapse and strain responses on the same ring. Withhold contact variation as the adverse control.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/metric-protocol.md",
+  "receipt": "quantum/electron_current/radiation/moving/observation-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/records/metric.json",
+  "sha256": "d497cd5506429abd3ffd6abde984a87c2cec28196cb5cc2c2117768c71b73770",
+  "publication": "quantum/electron_current/radiation/moving/observations.md",
+  "requires": [
+    "emitter-splitting.v1"
+  ],
+  "assumptions": [
+    "static-diagonal.v1",
+    "signed-parity.v1",
+    "fixed-binding.v1",
+    "spatial-filter.v1",
+    "pair-hop.v1",
+    "zone.v1",
+    "scalar-pole.v1"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/records/splitting.json"
+  ],
+  "models": {
+    "minimal": [
+      "volume-contact.v1"
+    ],
+    "frozen": []
+  },
+  "resources": {
+    "components": "Two scalar modes and a static periodic metric",
+    "preparation": "Minimal scalar coupling, flat binding and signed field at three spatial frequencies",
+    "precision": "Three amplitudes at each sign, fixed parity, three site resolutions",
+    "energy": null,
+    "duration": null,
+    "robustness": "Matched conformal sum, central volume check and frozen contact at central transfer",
+    "reuse": null
+  }
+}

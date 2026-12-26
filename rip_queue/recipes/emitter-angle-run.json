@@ -1,0 +1,29 @@
+{
+  "title": "Challenge equal lifetimes with opposite beam directions and untagged mixtures",
+  "description": "Challenge equal lifetimes with opposite beam directions and untagged mixtures",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "rest-gauss",
+        "rest-simpson",
+        "hydrogen-gauss",
+        "hydrogen-simpson",
+        "lithium-gauss",
+        "lithium-simpson"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate one frozen comparison",
+      "module": "quantum.electron_current.radiation.moving.angle_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

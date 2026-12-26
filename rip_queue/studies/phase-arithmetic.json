@@ -1,0 +1,24 @@
+{
+  "title": "Trace the two archived numerical variants of three source-phase reports",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "phase-arithmetic-run",
+      "grid": {
+        "case": [
+          "three-cloud-gravity-phase",
+          "tungsten-source-phase",
+          "stanford-ring-bragg-narrow"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "phase-arithmetic-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "emitter-angle.v1",
+  "study": "emitter-angle",
+  "kind": "mathematical",
+  "mode": "continuum",
+  "scope": "Reuse the two measured bismuth times as controls. Discriminate the angular laws with hypothetical direction tags and unit acceptance.",
+  "protocol": "quantum/electron_current/radiation/moving/angle-protocol.md",
+  "receipt": "quantum/electron_current/radiation/moving/observation-push.json",
+  "archive": "quantum/electron_current/radiation/moving/emitter-angle.json",
+  "sha256": "38af1321f99908a01c7838169ea83830b7224c461010faa8f89bd7102db2e9c3",
+  "publication": "quantum/electron_current/radiation/moving/observations.md",
+  "requires": [
+    "emitter-ring.v1"
+  ],
+  "assumptions": [
+    "cooler.v1",
+    "rest-times.v1",
+    "quadrature-errors.v1",
+    "soft-shell.v1",
+    "hemisphere.v1"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/bismuth.json",
+    "quantum/electron_current/radiation/moving/emitter-ring.json"
+  ],
+  "models": {
+    "laboratory": [
+      "lab-vertex.v1",
+      "isotropic.v1"
+    ],
+    "comoving": [
+      "boost-vertex.v1",
+      "isotropic.v1"
+    ],
+    "uniform": [
+      "uniform-lab.v1"
+    ],
+    "standard": [
+      "inertial-time.v1"
+    ]
+  },
+  "resources": {
+    "components": "Two ion beams, independently tagged angular hemispheres",
+    "preparation": "Cooler factors, three tabulated and two Eq. 10 inputs, signed beam directions",
+    "precision": "Unit acceptance, absolute fraction errors of 0.17 and 0.18",
+    "energy": null,
+    "duration": null,
+    "robustness": "Rest, reversed and pooled beams, two integration schemes and alternate error sums",
+    "reuse": null
+  }
+}

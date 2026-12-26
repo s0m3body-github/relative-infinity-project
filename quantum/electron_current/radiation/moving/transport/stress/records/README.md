@@ -1,5 +1,7 @@
 # Binding stress and external gravity · Evidence ledger
 
+**Later test.** The [separate lapse and strain calculation](../../../observations.md) adds [147 signed doublets](metric.json) under a [new protocol](../metric-protocol.md). The four original studies and their unresolved controls follow.
+
 [Findings](../README.md) · [Derivation](../derivation.md) · [Earlier transport controls](../../records/README.md) · [Simulator verification](../../../../../../../simulator/lab/README.md)
 
 ## Order of the tests

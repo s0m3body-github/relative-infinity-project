@@ -1,0 +1,28 @@
+{
+  "title": "Challenge equal lifetimes with opposite beam directions and untagged mixtures",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "emitter-angle-run",
+      "grid": {
+        "part": [
+          "tests",
+          "rest-gauss",
+          "rest-simpson",
+          "hydrogen-gauss",
+          "hydrogen-simpson",
+          "lithium-gauss",
+          "lithium-simpson"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "emitter-angle-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

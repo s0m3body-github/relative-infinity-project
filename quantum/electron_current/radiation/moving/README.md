@@ -1,5 +1,7 @@
 # Can moving matter and its light share one spatial law?
 
+[Directional test and signed gravity follow-up](observations.md)
+
 **Relative Infinity™ · 25 December 2026** · [Equations](derivation.md) · [Bound over beam directions](directions.md) · [Six protocols, evidence and reproduction](runs.md)
 
 **A moving ground-state ion revealed a problem invisible in the original rest tests.** A continuum ion can lose energy to a short-wavelength lattice photon even when its internal state never changes. We found such a solution at a measured bismuth speed. The model permits this transfer kinematically. We have no measured rate for that channel.

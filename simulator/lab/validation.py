@@ -2,7 +2,7 @@
 from collections import Counter
 import csv
 
-from .catalogue import ROOT, SPECS, read, verify_pin
+from .catalogue import ROOT, SPECS, definitions, matrix, read, verify_pin, versioned
 
 
 def historical(preparation):
@@ -26,18 +26,26 @@ def register_index():
 
     spec = read(SPECS/"register.json")
     inventory = read(ROOT/spec["inventory"])
+    physics, challenges = matrix(definitions())
     result = {}
     for prep in spec["preparations"]:
         rows = historical(prep)
         implementations = routes(prep)
         if len(rows) != spec["cases"] or len({r["case"] for r in rows}) != len(rows):
             raise ValueError(f"Invalid historical registry in {prep}")
+        priorities = {r["case"] for r in rows if r["hajduch_verdict"] == "GAP"
+                      and r["reference_verdict"] == "PASS"}
+        if (physics.keys() != {r["case"] for r in rows} or priorities != challenges.keys()
+                or not all(v.strip() for v in challenges.values())):
+            raise ValueError(f"Incomplete or stale physical assumption matrix for {prep}")
         for r in rows:
             case = r["case"]
             groups = inventory["uses"].get(case, [])
             links = sorted(k for k, dep in inventory["dependencies"].items() if dep[1] in groups)
             route = implementations[case]
             entry = result.setdefault(case, {"dependencies": links or None, "source_file": route.source,
+                                             "physical_assumptions": physics[case],
+                                             "challenge": challenges.get(case),
                                              "function": route.function, "preparations": {}})
             entry["preparations"][prep] = {k: r[k] for k in (
                 "observation_and_calibration", "units", "records", "criterion", "source", "report_source",
@@ -104,7 +112,8 @@ def replay_register(preparation, case=None):
     if case is not None:
         if case not in providers:
             raise ValueError(f"Unknown registered case {case}")
-        return providers[case].evaluate()
+        return dict(evidence_mode="fresh_provider_replay", preparation=preparation,
+                    **providers[case].evaluate())
     reports = [provider.evaluate() for provider in providers.values()]
     summary = check_register(preparation, [
         dict(case=r["case"], reference=r["standard"]["status"], candidate=r["status"],
@@ -117,7 +126,8 @@ def replay_register(preparation, case=None):
         return sha256(canonical.encode()).hexdigest()
 
     normalized = json.loads(json.dumps(reports, allow_nan=False))
-    return dict(preparation=preparation, **summary, report_sha256=digest(normalized),
+    return dict(preparation=preparation, evidence_mode="fresh_provider_replay",
+                **summary, report_sha256=digest(normalized),
                 by_case={r["case"]: digest(r) for r in normalized})
 
 
@@ -125,7 +135,7 @@ def compare(catalogue, study, rows, before, after):
     """Show tradeoffs within one frozen experiment, without awarding scientific credit."""
     spec = study.spec
     def terms(model):
-        return set(spec["assumptions"]) | set(spec["models"][model])
+        return set(map(versioned, spec["assumptions"] + spec["models"][model]))
 
     old, new = terms(before), terms(after)
     changes = {r["setting"]: (r["models"][before]["verdict"], r["models"][after]["verdict"])

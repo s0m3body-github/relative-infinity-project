@@ -1,0 +1,106 @@
+"""Tests for physical dependencies, controlled substitutions and evidence strength."""
+from copy import deepcopy
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import unittest
+from unittest.mock import patch
+
+from .catalogue import definitions, load
+from .experiments import replay
+from .index import plan
+from .interventions import equivalences, intervene, same_inputs
+from .validation import register_index
+
+
+class AssumptionTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.lab = load()
+
+    def test_scientifically_pending_even_at_both_ends_of_an_import(self):
+        edges = {"a.py": {"test_a.py"}}
+        with patch("simulator.lab.index.python_index", return_value=(edges, set())), \
+                patch("simulator.lab.index.queue_index", return_value=({}, {})):
+            result = plan(self.lab, ["a.py", "test_a.py", "unseen", "second-width.v1"])
+        self.assertEqual(result["software_mapped"], ["a.py", "test_a.py"])
+        self.assertEqual(result["scientifically_mapped"], ["second-width.v1"])
+        self.assertEqual(result["awaiting_scientific_classification"], ["a.py", "test_a.py", "unseen"])
+        self.assertEqual(result["unmapped"], ["unseen"])
+        self.assertEqual(set(result["scientific"]["measurements"]),
+                         {"helium-ion-extra-width", "hydrogen-extra-width"})
+
+    def test_a_new_version_cannot_change_an_old_name(self):
+        with TemporaryDirectory() as root:
+            specs = Path(root)
+            for v in ("1", "2"):
+                (specs/f"assumptions.v{v}.json").write_text('{"term":["law","version '+v+'"]}')
+            terms = definitions(specs)
+            self.assertEqual(terms["term.v1"][1], "version 1")
+            self.assertEqual(terms["term.v2"][1], "version 2")
+            (specs/"assumptions.v3.json").write_text('{"term.v1":["law","rebind"]}')
+            with self.assertRaises(ValueError):
+                definitions(specs)
+        self.assertEqual(self.lab.impact(["scalar-pole"]), self.lab.impact(["scalar-pole.v1"]))
+        self.assertEqual(self.lab.impact(["scalar-pole.v2"])["unmapped"], ["scalar-pole.v2"])
+
+    def test_matrix_has_reasons_and_exact_priority_membership(self):
+        rows = register_index()
+        self.assertEqual(len(rows), 261)
+        for prep in ("ideal", "stage-survival"):
+            gaps = {k for k, v in rows.items() if v["preparations"][prep]["reference_verdict"] == "PASS"
+                    and v["preparations"][prep]["hajduch_verdict"] == "GAP"}
+            self.assertEqual(len(gaps), 33)
+            self.assertEqual(gaps, {k for k, v in rows.items() if v["challenge"]})
+        for row in rows.values():
+            self.assertTrue(row["physical_assumptions"])
+            for name, why in row["physical_assumptions"].items():
+                self.assertIn(name, self.lab.assumptions)
+                self.assertTrue(why.strip())
+
+    def test_controlled_removal_preserves_observations_and_adverse_baseline(self):
+        result = intervene(self.lab, "second-width")
+        self.assertFalse(result["credit"])
+        self.assertFalse(result["unimplemented"])
+        self.assertEqual(len(result["comparisons"]), 4)
+        for row in result["comparisons"]:
+            self.assertEqual((row["before"], row["after"]), ("GAP", "PASS"))
+            self.assertEqual(row["evidence_mode"], "fresh_calculation")
+            for point in row["points"]:
+                self.assertAlmostEqual(point["after"], 2*point["before"])
+                self.assertGreaterEqual(point["margin_after"], 0)
+                bad = dict(point, observed=point["observed"]+1)
+                with self.assertRaises(ValueError):
+                    same_inputs(point, bad)
+
+    def test_replacement_retains_both_margins_and_exposes_a_new_record(self):
+        result = intervene(self.lab, "boost-vertex", "uniform-lab")
+        self.assertEqual(len(result["comparisons"]), 5)
+        self.assertFalse(result["unimplemented"])
+        for row in result["comparisons"]:
+            self.assertEqual(row["before"]["verdict"], row["after"]["verdict"])
+            self.assertAlmostEqual(row["before"]["linear_margin"], row["after"]["linear_margin"])
+        self.assertGreater(result["directions"]["hydrogen"]["separation"], .35)
+        self.assertEqual(result["directions"]["rest"]["separation"], 0)
+        self.assertTrue(any(r["after"]["verdict"] == "GAP"
+                            for r in intervene(self.lab, "boost-vertex", "lab-vertex")["comparisons"]))
+        self.assertFalse(result["credit"])
+        self.assertEqual(len(equivalences(self.lab)), 2)
+
+    def test_nonexecutable_removal_is_reported_as_open(self):
+        report = intervene(self.lab, "scalar-pole")
+        self.assertIn("emitter-metric.v1", report["unimplemented"])
+        self.assertEqual(report["comparisons"], [])
+        self.assertFalse(report["credit"])
+        with self.assertRaises(ValueError):
+            intervene(self.lab, "scalar-pole.v99")
+
+    def test_signed_metric_reconstruction_is_archive_only(self):
+        metric = replay(self.lab, "emitter-metric.v1")
+        self.assertEqual(metric["doublets"], 147)
+        self.assertEqual(metric["evidence_mode"], "archive_verification")
+        self.assertEqual(replay(self.lab, "emitter-angle.v1")["evidence_mode"], "fresh_calculation")
+        lab = deepcopy(self.lab)
+        sample = lab.studies["emitter-metric.v1"].record["results"]["strain-null-48-128"]["samples"][0]
+        sample["even"], sample["odd"] = sample["odd"], sample["even"]
+        with self.assertRaises(ValueError):
+            replay(lab, "emitter-metric.v1")

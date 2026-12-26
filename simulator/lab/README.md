@@ -2,6 +2,8 @@
 
 [Architecture](../../ARCHITECTURE.md) · [Verification record](review.md) · [Experiment contracts](specs) · [Measured cases](../measurement-results.csv)
 
+[Physical assumption matrix and replacement tests](assumptions.md) · [Frozen definitions](specs/assumptions.v1.json)
+
 ## Portable checks
 
 From the repository root with Python 3.12, an external reviewer can inspect the contracts and replay selected calculations using only the standard library. The project cluster runs these commands through [architecture-review](../../rip_queue/studies/architecture-review.json).
@@ -29,6 +31,8 @@ python3 -S -m simulator.lab verify emitter-stability.v1 emitter-frame.v1
 | [Parity splitting](specs/emitter-splitting.v1.json) | Reconstruct the signed slopes from 504 archived doublets. | Retain the failed volume check at transfer 2.65. |
 | [Clock interval](specs/emitter-interval.v1.json) | Reconstruct the two signed intervals and check the larger ring. | Both original 24 to 48 site comparisons missed their pitch tolerance. |
 | [Pitch refinement](specs/emitter-pitch.v1.json) | Check eight comparisons of prepared strengths and source corrections. | Changing the prepared material alone leaves nearly the full error. |
+| [Emission directions](specs/emitter-angle.v1.json) | Reintegrate both hemispheres, the rates and signed residuals. | Opposite beams pooled without direction labels conceal the distinction. |
+| [Lapse and strain](specs/emitter-metric.v1.json) | Reconstruct the two responses from 147 archived doublets. | Freezing the contact breaks the small-strain prediction. |
 
 ## Full measurement replay
 
@@ -52,7 +56,9 @@ python3 -S -m simulator.lab plan simulator/lab/models.py
 python3 -S -m simulator.lab plan quantum/electron_current/radiation/moving/transport/precision.py
 ```
 
-The `scientific` section follows declared inputs, assumptions and predecessor experiments into their evidence files and publications. The `scalar-pole` query reaches the transport, stability and frame studies. The wider software search follows imports into potential tests, named providers, recipes and studies. A common reporting function can require several tests even when only one claim changes. Evaluate indirect file reads and dynamic dispatch manually. Unmapped changes need review. The planner makes no submissions.
+The `scientific` section follows declared inputs, assumptions and predecessor experiments into their evidence files and publications. The `scalar-pole` query reaches the transport, stability and frame studies. The wider software search follows imports into potential tests, named providers, recipes and studies. A common reporting function can require several tests even when only one claim changes. Evaluate indirect file reads and dynamic dispatch manually. Review every entry in `awaiting_scientific_classification`, including those also in `software_mapped`. The narrower `unmapped` list contains changes absent from both graphs. The planner makes no submissions.
+
+A name like `scalar-pole` always resolves to `scalar-pole.v1`. New definitions belong in a new pinned assumptions file. Issue a new experimental version to use a changed meaning. Leave old definitions in place. Follow the [versioning procedure](assumptions.md#changing-an-assumption).
 
 ## Replacing a model
 
@@ -60,7 +66,7 @@ The [ion adapter](ions.py) supplies the cooler factor and rest-time calibration 
 
 The signed residual is predicted minus measured. The decision margin is twice the propagated combined error minus the absolute residual. The implementation also checks the linear error sum. It refuses to decide if the numerical allowance reaches either margin. This allowance compares refinements and an analytic limit using floating-point arithmetic. It is an engineering check, without a rigorous rounding enclosure. The replay covers tabulated rest times and the low-frequency limit. The earlier finite-mass, spectroscopic and high-frequency checks remain in the [original study](../../quantum/electron_current/radiation/moving/runs.md).
 
-To add an alternative, write its adverse test first and keep both existing functions. Supply the same preparation, integration rules and criteria. Record the added and removed assumptions in the [inventory](specs/assumptions.json). The [comparison](validation.py) reports costs and lost settings. An eligibility flag invites further review. Scientific simplification requires a separate joint test.
+To add an alternative, write its adverse test first and keep both existing functions. Supply the same preparation, integration rules and criteria. Record the added and removed assumptions in the [inventory](specs/assumptions.v1.json). The [comparison](validation.py) reports costs and lost settings. An eligibility flag invites further review. Scientific simplification requires a separate joint test.
 
 ## Adding studies
 

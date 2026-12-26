@@ -58,13 +58,14 @@ class EvidenceTest(unittest.TestCase):
         self.assertEqual(set(affected["experiments"]),
                          {"emitter-transport.v1", "emitter-stability.v1", "emitter-frame.v1",
                           "emitter-stress.v1", "emitter-splitting.v1", "emitter-interval.v1",
-                          "emitter-pitch.v1"})
+                          "emitter-metric.v1", "emitter-pitch.v1"})
         self.assertEqual(self.catalogue.impact(["conformal-source"])["experiments"],
                          ["emitter-stress.v1", "emitter-splitting.v1", "emitter-interval.v1",
-                          "emitter-pitch.v1"])
+                          "emitter-metric.v1", "emitter-pitch.v1"])
         self.assertTrue(any(p.endswith("transport/README.md") for p in affected["publications"]))
         path = "quantum/electron_current/radiation/moving/bismuth.json"
-        self.assertEqual(self.catalogue.impact([path])["experiments"], ["emitter-ring.v1"])
+        self.assertEqual(self.catalogue.impact([path])["experiments"],
+                         ["emitter-ring.v1", "emitter-angle.v1"])
         self.assertEqual(self.catalogue.impact(["missing"])["unmapped"], ["missing"])
         with self.assertRaises(ValueError):
             ordered({"a": ["b"], "b": ["a"]})

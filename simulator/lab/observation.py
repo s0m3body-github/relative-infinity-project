@@ -1,7 +1,37 @@
 """An external laboratory lifetime reduction. No fitted target enters prediction."""
 from math import hypot, isfinite, ulp
 
-from .contracts import Average, Beam, Coupling, Lifetime, Measurement, Score
+from .contracts import Average, Beam, Coupling, Emission, Lifetime, Measurement, Score
+
+
+def hemispheres(emission: Emission, integrate: Average, sign: int) -> dict:
+    """Integrate disjoint halves in a fixed lab frame. Reverse the beam, never the labels."""
+    if sign not in (-1, 1):
+        raise ValueError("Beam direction must be +1 or -1")
+
+    def density(mu):
+        value = emission.density(sign*mu)
+        if not isfinite(value) or value < 0:
+            raise ArithmeticError("Invalid angular density")
+        return value
+
+    levels = []
+    for panels in (1024, 2048):
+        rate = integrate(density, panels)
+        if not (0 < rate < float("inf") and 0 < emission.analytic_rate < float("inf")):
+            raise ArithmeticError("Invalid total rate")
+        fractions = [integrate(lambda x: density(side*(x+1)/2), panels)/(2*rate)
+                     for side in (1, -1)]
+        if not (all(0 <= f <= 1 for f in fractions) and abs(sum(fractions)-1) <= 1e-9
+                and abs(rate/emission.analytic_rate-1) <= 1e-9):
+            raise ArithmeticError("Unresolved angular partition")
+        levels.append(dict(rate=rate, positive=fractions[0], negative=fractions[1]))
+    lo, hi = levels
+    change = max(abs(hi["rate"]/lo["rate"]-1), abs(hi["positive"]-lo["positive"]),
+                 abs(hi["negative"]-lo["negative"]))
+    if change > 1e-9:
+        raise ArithmeticError("Unresolved angular refinement")
+    return dict(**hi, coarse=lo, change=change)
 
 
 def lifetime(beam: Beam, law: Coupling, integrate: Average) -> Lifetime:

@@ -1,0 +1,25 @@
+{
+  "title": "Trace the two archived numerical variants of three source-phase reports",
+  "description": "Trace the two archived numerical variants of three source-phase reports",
+  "memory_class": "light",
+  "parameters": {
+    "case": {
+      "type": "choice",
+      "choices": [
+        "three-cloud-gravity-phase",
+        "tungsten-source-phase",
+        "stanford-ring-bragg-narrow"
+      ],
+      "default": "three-cloud-gravity-phase"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare arithmetic on the same host",
+      "module": "rip_queue.phase_arithmetic",
+      "args": [
+        "{case}"
+      ]
+    }
+  ]
+}

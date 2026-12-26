@@ -1,0 +1,43 @@
+{
+  "title": "Determine how much of a conformal response comes from lapse and strain",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "emitter-metric-run",
+      "grid": {
+        "part": [
+          "tests",
+          "lapse-low-48-128",
+          "strain-low-48-128",
+          "lapse-null-48-128",
+          "strain-null-48-128",
+          "lapse-high-48-128",
+          "strain-high-48-128",
+          "lapse-low-24-128",
+          "strain-low-24-128",
+          "lapse-null-24-128",
+          "strain-null-24-128",
+          "lapse-high-24-128",
+          "strain-high-24-128",
+          "lapse-low-12-128",
+          "strain-low-12-128",
+          "lapse-null-12-128",
+          "strain-null-12-128",
+          "lapse-high-12-128",
+          "strain-high-12-128",
+          "lapse-null-24-256",
+          "strain-null-24-256",
+          "frozen-null-48-128"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "emitter-metric-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

@@ -1,8 +1,42 @@
 """Explicit adapters. No import paths, shell commands or code taken from the manifests."""
 from math import isclose
 
-from .binding import frames, interval, pitch, splitting, stability, stress, transport
+from .binding import frames, interval, metric, pitch, splitting, stability, stress, transport
+from .catalogue import ROOT, read
 from .ions import clocks
+from .validation import compare
+
+
+def directions(catalogue, item):
+    """Reintegrate the partition. Only the calibration inputs come from the parent."""
+    from .direction import audit, trial
+
+    ions = read(ROOT/item.spec["inputs"][0])["ions"]
+    calibration = catalogue.studies["emitter-ring.v1"].record["audit"]["clocks"]
+    runs, settings = {}, []
+    for label, ion, clock in zip(("hydrogen", "lithium", "rest"),
+                                 [*ions, None], [*calibration, None], strict=True):
+        for rule in ("gauss", "simpson"):
+            key = label+"-"+rule
+            row = runs[key] = trial(ion, clock, rule)
+            saved = item.record["results"][key]
+            if row["flags"] or abs(row["direction"]["distance"]-saved["direction"]["distance"]) > 1e-9:
+                raise ValueError(f"Changed angular response {key}")
+            for a, b in zip(row["settings"], saved["settings"], strict=True):
+                if a["setting"] != b["setting"] or a["unit"] != b["unit"]:
+                    raise ValueError("Mismatched rest preparation")
+                for name, result in a["models"].items():
+                    prior = b["models"][name]
+                    if (result["verdict"] != prior["verdict"] or
+                            any(abs(result[k]-prior[k]) >= 1e-7
+                                for k in ("predicted", "signed", "scale", "margin", "linear_margin"))):
+                        raise ValueError(f"Changed {key} lifetime for {name}")
+        settings.extend(runs[label+"-gauss"]["settings"])
+    result = audit(runs)
+    if result["flags"] or result["calibrations"] != 5:
+        raise ValueError("Incomplete or inconsistent direction test")
+    return dict(rows=settings, directions=result["comparisons"], observations=result["observations"],
+                comparison=compare(catalogue, item, settings, "comoving", "uniform"))
 
 
 def microwave(data):
@@ -21,17 +55,24 @@ def microwave(data):
     return dict(decisions=decisions)
 
 
+FRESH = {"emitter-ring": clocks, "emitter-angle": directions}
 ARCHIVES = {"emitter-transport": transport, "emitter-stability": stability, "emitter-frame": frames,
             "emitter-stress": stress, "emitter-splitting": splitting, "emitter-interval": interval,
-            "emitter-pitch": pitch, "mirror-hoi": microwave}
+            "emitter-pitch": pitch}
 
 
 def replay(catalogue, name):
     item = catalogue.studies[name]
     spec = item.spec
-    if spec["mode"] == "continuum":
-        result = clocks(catalogue, item)
+    study = spec["study"]
+    if study in ARCHIVES:
+        mode = "archive_verification"
+        result = ARCHIVES[study](item.record)
+    elif study == "emitter-metric":
+        mode = "archive_verification"
+        result = metric(item.record, catalogue.studies["emitter-splitting.v1"].record)
     else:
-        result = ARCHIVES[spec["study"]](item.record)
+        mode = "fresh_calculation"
+        result = microwave(item.record) if study == "mirror-hoi" else FRESH[study](catalogue, item)
     return dict(id=name, kind=spec["kind"], mode=spec["mode"], scope=spec["scope"],
-                archive=spec["sha256"], flags=item.record["flags"], **result)
+                evidence_mode=mode, archive=spec["sha256"], flags=item.record["flags"], **result)

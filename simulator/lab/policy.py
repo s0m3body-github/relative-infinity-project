@@ -109,6 +109,9 @@ def lint(catalogue):
         contained(ROOT, name)
     return dict(**counts, experiments=len(catalogue.studies), assumptions=len(catalogue.assumptions),
                 historical_cases=len(cases), providers=len(providers),
-                linked_cases=sum(bool(r["dependencies"]) for r in cases.values()),
+                linked_cases=sum(bool(r["physical_assumptions"]) for r in cases.values()),
+                reference_only_with_controls=sum(bool(r["challenge"]) for r in cases.values()),
+                inventory_links=sum(bool(r["dependencies"]) for r in cases.values()),
+                evidence_mode="static_validation",
                 protected_modules=sorted(IMPORTS),
                 pinned_sources=len({p for s in catalogue.studies.values() for p in s.record["sources"]}))

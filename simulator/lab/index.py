@@ -71,10 +71,14 @@ def plan(catalogue, changes):
     reached = closure(edges, set(changes) | uses)
     studies = {Path(p).stem for p in reached if p.startswith("rip_queue/studies/")}
     tests = sorted(p for p in reached if p in paths and Path(p).name.startswith("test_"))
-    unresolved = set(affected.pop("unmapped")) - set(edges)
+    pending = set(affected.pop("unmapped"))
+    software = set(changes) & paths.union(edges, *edges.values())
     from .providers import routes
     cases = {k: v.source for k, v in routes("ideal").items() if v.source in reached}
-    return dict(changes=changes, unmapped=sorted(unresolved), scientific=affected,
+    return dict(changes=changes, unmapped=sorted(pending-software), scientific=affected,
+                scientifically_mapped=sorted(set(changes)-pending),
+                software_mapped=sorted(software),
+                awaiting_scientific_classification=sorted(pending),
                 registered_case_candidates=cases,
                 coverage=dict(**counts, python_files=len(paths),
                               test_modules=sum(Path(p).name.startswith("test_") for p in paths)),

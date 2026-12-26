@@ -1,0 +1,33 @@
+{
+  "title": "Compare cylinder integration formulas on the same three registered phases",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "phase-kernel-run",
+      "grid": {
+        "part": [
+          "three-cloud-gravity-phase--native",
+          "tungsten-source-phase--native",
+          "stanford-ring-bragg-narrow--native",
+          "three-cloud-gravity-phase--split",
+          "tungsten-source-phase--split",
+          "stanford-ring-bragg-narrow--split",
+          "three-cloud-gravity-phase--one-log",
+          "tungsten-source-phase--one-log",
+          "stanford-ring-bragg-narrow--one-log",
+          "three-cloud-gravity-phase--one-log1p",
+          "tungsten-source-phase--one-log1p",
+          "stanford-ring-bragg-narrow--one-log1p"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "phase-kernel-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

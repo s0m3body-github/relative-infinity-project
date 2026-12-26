@@ -149,3 +149,36 @@ def pitch(data):
                     or max(abs(shift), abs(fine-trial["48"]["fine"])) >= 5e-5):
                 raise ValueError("Unresolved preparation or source shift")
     return dict(comparisons=len(errors), residual=max(errors.values()))
+
+
+def metric(data, conformal):
+    """Check signed branch energies on all 21 grids without a new eigensolve."""
+    splitting(conformal)
+    slopes = {k: _signed(v, True) for k, v in data["results"].items() if k != "tests"}
+    old = conformal["results"]
+    closure = {}
+    for key in ("low", "null", "high"):
+        for n in (12, 24, 48):
+            tag = f"{key}-{n}-128"
+            a, b = [slopes[src+"-"+tag] for src in ("lapse", "strain")]
+            prior = data["audit"]["comparisons"][tag]
+            closure[tag] = abs(a+b-_signed(old["bare-"+tag], True))
+            if (max(abs(a-prior["lapse"]), abs(b-prior["strain"])) >= 1e-12
+                    or closure[tag] >= 1e-7):
+                raise ValueError(f"Lost conformal closure {tag}")
+            if n == 48 and max(abs(b), abs(a-prior["target"])) >= 2e-6:
+                raise ValueError(f"Continuum tolerance missed {tag}")
+    box = {s: abs(slopes[s+"-null-24-128"]-slopes[s+"-null-24-256"])
+           for s in ("lapse", "strain")}
+    null = data["audit"]["comparisons"]["null-48-128"]
+    expected = null["predicted_strain"]
+    frozen = slopes["frozen-null-48-128"]
+    if not (len(slopes) == 21 and max(box.values()) < 2e-6 and frozen > .01
+            and slopes["lapse-low-48-128"] > 0 > slopes["lapse-high-48-128"]
+            and abs(null["strain"]/expected-1) < .1
+            and abs(null["lapse"]-null["target"]) < .1*abs(expected)
+            and all(abs(v["fine"]-v["coarse"]) < 1e-7
+                    for k, v in data["results"].items() if k != "tests")):
+        raise ValueError("Missing or unresolved metric control")
+    return dict(doublets=len(slopes)*7, closure=max(closure.values()), volume=box,
+                lapse=null["lapse"], strain=null["strain"], frozen=frozen)

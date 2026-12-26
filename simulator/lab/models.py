@@ -1,7 +1,12 @@
-"""Low-frequency, continuum, negligible-recoil limit of the two ring couplings."""
+"""Continuum ring couplings and a deliberately uniform laboratory control."""
 from math import sqrt
 
 from .contracts import Emission
+
+
+def uniform_lab(gamma: float) -> Emission:
+    """Impose the dilated total rate, distributing it uniformly over lab solid angle."""
+    return Emission(lambda mu: 1/gamma, 1/gamma, 1.0)
 
 
 def comoving(gamma: float) -> Emission:

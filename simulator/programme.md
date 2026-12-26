@@ -79,6 +79,8 @@ Run [individual calibrated comparisons](../synthesis/relativity/individual/READM
 
 The [first inventory](../synthesis/consolidation/world/relational/inventory.json) is deliberately local to the two-clock study. Its `uses` maps each test to shared and specific dependencies. The [first regression](../synthesis/consolidation/world/relational/register-results.json) records those groupings and counts. Keep this snapshot immutable and link the next version to it. Earlier joint work, including [49 direct implementations](../synthesis/consolidation/world/status.md), retains its own evidence.
 
+The [measurement assumption matrix](lab/assumptions.md) extends this inventory to the historical register. For each proposal track empirical agreement, stability under small disturbances, conservation of energy, momentum and charge, composition into larger systems, and reuse of the same law across independent observations. Identify which checks remain open. Preserve assumptions about the apparatus even if a single formula packages them with the law.
+
 ## What to try to remove next
 
 The [distributed calibration experiment](../synthesis/consolidation/world/relational/observer/collection.md) replaces direct access to a vector of remote records with arriving probes. One body can then make physical predictions using a large prepared bank. Test whether a smaller mechanism preserves all responses, especially the [earliest reliable isolation time](observation.md#when-does-one-observer-have-enough-information). Charge for any new regeneration, synchronization, transport and control. Keep the same gain family, write horizon and adverse inputs.

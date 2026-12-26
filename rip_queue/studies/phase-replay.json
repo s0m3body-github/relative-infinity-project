@@ -1,0 +1,28 @@
+{
+  "title": "Compare native and split inverse hyperbolic sine across both preparations",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "phase-replay-run",
+      "grid": {
+        "part": [
+          "ideal--native",
+          "stage-survival--native",
+          "ideal--split",
+          "stage-survival--split",
+          "three-cloud-gravity-phase",
+          "tungsten-source-phase",
+          "stanford-ring-bragg-narrow"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "phase-replay-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

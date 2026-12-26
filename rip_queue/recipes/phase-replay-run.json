@@ -1,0 +1,29 @@
+{
+  "title": "Compare native and split inverse hyperbolic sine across both preparations",
+  "description": "Compare native and split inverse hyperbolic sine across both preparations",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "ideal--native",
+        "stage-survival--native",
+        "ideal--split",
+        "stage-survival--split",
+        "three-cloud-gravity-phase",
+        "tungsten-source-phase",
+        "stanford-ring-bragg-narrow"
+      ],
+      "default": "ideal--native"
+    }
+  },
+  "steps": [
+    {
+      "name": "Test one numerical control",
+      "module": "rip_queue.phase_replay",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

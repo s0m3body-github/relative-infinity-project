@@ -9,7 +9,7 @@ import unittest
 from .data import sha
 from .science import evidence, verdict
 
-PARTS = {"policy", "portable", "impact", "study-tests"}
+PARTS = {"policy", "portable", "impact", "study-tests", "interventions"}
 MOVING = "quantum.electron_current.radiation.moving"
 
 
@@ -22,19 +22,32 @@ def run(part):
         return portable("lint")
     if part == "portable":
         return portable("verify")
+    if part == "interventions":
+        from simulator.lab.catalogue import load
+        from simulator.lab.interventions import equivalences, intervene
+        lab = load()
+        return dict(widths=intervene(lab, "second-width"),
+                    uniform=intervene(lab, "boost-vertex", "uniform-lab"),
+                    adverse=intervene(lab, "boost-vertex", "lab-vertex"),
+                    frozen=intervene(lab, "volume-contact"), equivalences=equivalences(lab))
     if part == "impact":
-        report = portable("plan", "scalar-pole", "simulator/lab/models.py",
+        probe = "simulator/lab/index.py"
+        report = portable("plan", "scalar-pole", "simulator/lab/models.py", "second-width", probe,
                           "quantum/electron_current/radiation/moving/transport/precision.py")
-        expected = {"emitter-ring.v1", "emitter-transport.v1",
+        expected = {"emitter-ring.v1", "emitter-transport.v1", "emitter-angle.v1", "emitter-metric.v1",
                     "emitter-stability.v1", "emitter-frame.v1", "emitter-stress.v1",
                     "emitter-splitting.v1", "emitter-interval.v1", "emitter-pitch.v1"}
-        if report["unmapped"] or set(report["scientific"]["experiments"]) != expected:
+        if (report["unmapped"] or set(report["scientific"]["experiments"]) != expected
+                or probe not in report["software_mapped"]
+                or probe not in report["awaiting_scientific_classification"]
+                or set(report["scientific"]["measurements"]) !=
+                {"hydrogen-extra-width", "helium-ion-extra-width"}):
             raise ValueError(report)
         return report
     if part == "study-tests":
         names = [MOVING+".test_"+s for s in ("ring", "current", "flight")]
         names.extend(MOVING+".transport.test_"+s for s in ("transport", "stability", "transfer"))
-        names.extend(MOVING+".transport.stress.test_"+s for s in ("stress", "ring", "edges", "pitch"))
+        names.extend(MOVING+".transport.stress.test_"+s for s in ("stress", "ring", "edges", "pitch", "metric"))
         suite = unittest.defaultTestLoader.loadTestsFromNames(names)
         result = unittest.TextTestRunner().run(suite)
         if not result.wasSuccessful() or result.skipped or not result.testsRun:
@@ -67,7 +80,8 @@ def collect():
             if sample["preparation"] != prep or params["case"] != "all":
                 raise ValueError("Mismatched preparation")
             digests = {r["case"]: r["report_sha256"] for r in sample["readings"]}
-            measurements[prep] = dict(**check_register(prep, sample["readings"]),
+            measurements[prep] = dict(evidence_mode="fresh_provider_replay",
+                                      **check_register(prep, sample["readings"]),
                                       **compare_reports(prep, sample["report_sha256"], digests))
         elif "preparation" in params:
             prep = params["preparation"]
@@ -94,6 +108,9 @@ def collect():
                 sources={str(p.resolve().relative_to(Path.cwd())): sha(p) for p in sources},
                 simulator_tests=suite["tests"], study_tests=extras["study-tests"],
                 policy=extras["policy"], impact=extras["impact"]["coverage"],
+                classification={k: extras["impact"][k] for k in ("scientifically_mapped",
+                                "software_mapped", "awaiting_scientific_classification", "unmapped")},
+                interventions=extras["interventions"],
                 experiments=extras["portable"], measurements=measurements, priorities=priorities)
 
 

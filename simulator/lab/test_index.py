@@ -26,5 +26,6 @@ class IndexTest(unittest.TestCase):
         with patch("simulator.lab.index.python_index", return_value=(edges, {law, adapter, test})), \
                 patch("simulator.lab.index.queue_index", return_value=({}, {})):
             report = plan(load(), [law])
-        self.assertEqual(report["scientific"]["experiments"], ["emitter-ring.v1"])
+        self.assertEqual(report["scientific"]["experiments"], ["emitter-ring.v1", "emitter-angle.v1"])
+        self.assertFalse(report["scientific"]["measurements"])
         self.assertEqual(report["test_modules"], [test])
