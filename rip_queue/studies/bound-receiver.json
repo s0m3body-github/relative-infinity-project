@@ -1,0 +1,76 @@
+{
+  "title": "Test a clock driven by the same neutral kernel that transmits the force",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "bound-receiver-run",
+      "grid": {
+        "part": [
+          "tests",
+          "integer",
+          "certificate",
+          "quadrature",
+          "folded",
+          "inactive",
+          "source1",
+          "source2",
+          "source3",
+          "moving320",
+          "moving640",
+          "tuned20-short1",
+          "tuned20-short2",
+          "tuned20-long1",
+          "tuned20-long2",
+          "tuned35-short1",
+          "tuned35-short2",
+          "tuned35-long1",
+          "tuned35-long2",
+          "swap20-short1",
+          "swap20-short2",
+          "swap20-long1",
+          "swap20-long2",
+          "swap35-short1",
+          "swap35-short2",
+          "swap35-long1",
+          "swap35-long2",
+          "forward20-short1",
+          "forward20-short2",
+          "forward20-long1",
+          "forward20-long2",
+          "forward35-short1",
+          "forward35-short2",
+          "forward35-long1",
+          "forward35-long2",
+          "third80-short1",
+          "third80-short2",
+          "third80-long1",
+          "third80-long2",
+          "common80-short1",
+          "common80-short2",
+          "common80-long1",
+          "common80-long2",
+          "scale20-short1",
+          "scale20-short2",
+          "scale20-long1",
+          "scale20-long2",
+          "scale35-short1",
+          "scale35-short2",
+          "scale35-long1",
+          "scale35-long2",
+          "scale80-short1",
+          "scale80-short2",
+          "scale80-long1",
+          "scale80-long2"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "bound-receiver-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
