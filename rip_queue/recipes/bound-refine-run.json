@@ -1,0 +1,34 @@
+{
+  "title": "Diagnose the fixed-pitch error and test a clock at finite separation",
+  "description": "Compare one pole, pitch or separation control",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "derivative",
+        "scale20-small",
+        "scale20-large",
+        "scale35-small",
+        "scale35-large",
+        "scale80-small",
+        "scale80-large",
+        "held-1280-1",
+        "held-1280-0.5",
+        "held-2560-1",
+        "held-2560-0.5"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare one pole, pitch or separation control",
+      "module": "quantum.electron_current.radiation.moving.transport.stress.clock.response.refine_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
