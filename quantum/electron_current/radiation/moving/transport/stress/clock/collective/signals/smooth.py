@@ -116,7 +116,9 @@ def trial(kind, held, tau, cutoff):
             if error >= 1e-6 or record["error"] >= 1e-6 or abs(series[worst]) > envelope[j]+1e-6:
                 flags.append("check-"+mode)
             if mode == "cosine" and tau == 128:
-                old = json.loads((path/"delays.json").read_bytes())["results"][f"{kind}-free-{held}-{cutoff}"]
+                # The issued delay grid ends at 32. Compare refinements to its finest trace.
+                reference = min(cutoff, 32)
+                old = json.loads((path/"delays.json").read_bytes())["results"][f"{kind}-free-{held}-{reference}"]
                 if max(abs(series-old["pairs"][j]["series"])) >= 1e-6:
                     flags.append("original-grid")
             pairs.append(dict(series=series.tolist(), worst=worst, target=target,
