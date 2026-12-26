@@ -1,0 +1,43 @@
+{
+  "title": "Refine the fast source bandwidth and compare the energy of each wave",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "scale-tail-run",
+      "grid": {
+        "part": [
+          "tests",
+          "control",
+          "local-0-2-64",
+          "local-0-2-128",
+          "local-0-2-256",
+          "local-0-32-64",
+          "local-0-128-64",
+          "local-1-2-64",
+          "local-1-2-128",
+          "local-1-2-256",
+          "local-1-32-64",
+          "local-1-128-64",
+          "internal-0-2-64",
+          "internal-0-2-128",
+          "internal-0-2-256",
+          "internal-0-32-64",
+          "internal-0-128-64",
+          "internal-1-2-64",
+          "internal-1-2-128",
+          "internal-1-2-256",
+          "internal-1-32-64",
+          "internal-1-128-64"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "scale-tail-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
