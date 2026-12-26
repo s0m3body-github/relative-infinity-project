@@ -48,7 +48,7 @@ The earlier leading pitch term predicted a strain of $9.79093\times10^{-8}$ at t
 
 One reason to expect the separation comes from the leading high-momentum term. In locally constant fields set $W=e^{B-A}$. Ignoring masses in the high-momentum propagators, the frequency integral over $(W\omega^2 + k^2/W)^{-2}$ scales as $W$ after changing to $W\omega$. The inverse interaction scales as $e^{-A-B}$. Their common flat cutoff term thus has equal lapse derivatives and opposite strain derivatives. This argument motivates the leading-order test. It does not bound all derivatives of a spatially varying field.
 
-These are responses to an imposed static metric in one spatial dimension. Independent transverse stress, dynamical gravity and a laboratory choice between curvature couplings remain open.
+These are responses to an imposed static metric in one spatial dimension. The [planar and Coulomb controls](transport/stress/transverse/README.md) introduce independent transverse stress in higher dimensions. The [bound interval](transport/stress/transverse/maxwell/clock.md) tests the same signed perturbation on both levels in one dimension. Dynamical gravity and a laboratory choice between curvature couplings remain open.
 
 ## Reproduction and provenance
 

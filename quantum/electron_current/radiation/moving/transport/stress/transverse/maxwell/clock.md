@@ -49,6 +49,8 @@ Set $\xi_a=\xi_{b,j}=\xi$ and $\rho_j=0$. The old transfer $Q_0=2.59951690178$ m
 
 At the new zero both $U_j$ are approximately 0.960337963 and the flat moving gap is 0.000715675589. The perturbation is therefore visible to a measurement of either level against an external reference. The **difference** is blind at first order. Even the minimal-coupling interval is distinguishable there. Its 1536-site derivative is about +0.04001 against −0.00003655 for the half-coupled model. A zero of one record cannot license removal of the field from the physical state.
 
+The [original lapse and strain spectra](../../clock/records/interval.json) provide an additional check at $Q_0$. With 48 sites per period the minimal lapse and strain readings were +0.17353516 and −0.00001999. Their sum recovers the finite-grid conformal reading +0.17351517. Freezing the contact changes the strain result to −1.70298132. The small strain in the consistently varied model shrinks under refinement. The new zero was tested for the combined conformal perturbation only. Separate lapse, strain and frozen-contact spectra at the new transfer remain untested.
+
 ### What the sign certificate proves
 
 For an active mass $u$ and spectator $v$ put $t=S-u^2-v^2$, $d=4u^2v^2-t^2$,
