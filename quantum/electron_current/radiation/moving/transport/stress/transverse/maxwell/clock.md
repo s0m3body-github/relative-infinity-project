@@ -1,5 +1,7 @@
 # Review of the bound clock and a second kind of zero
 
+The [subsequent switched test](../../clock/dressing/receiver.md) separates lapse and strain at this transfer. It also checks the effect of preparing the field gradually and records the cost in clock cycles.
+
 [Study](README.md) · [Microscopic action](action.md) · [Original bound clock](../../clock/README.md) · [Spectra and error separation](runs.md)
 
 **A field can raise both levels by the same amount and leave their interval unchanged to first order.** This happens in the scalar model at a different transfer from the zero of the single-pair response. It can happen even when both individual *fractional* responses are close to one.

@@ -2,6 +2,8 @@
 
 Relative Infinity™ · One-dimensional scalar model · 26 December 2026
 
+The [next test](dressing/README.md) lets the neutral source change the binding contact on both bodies. The matched local interaction strengthens the binding in the wrong direction. A separate [receiver experiment](dressing/receiver.md) finds a transient clock signal from switching and bounds it with a four-cycle ramp.
+
 A single interaction matrix couples two internal channels. A switched receiver resolves their coherent beat. Keeping the conversion strength fixed under a change of environment reverses the fractional response of the beat, even when the two packets fall almost identically. Removing the imposed field leaves an attractive, short-range interaction in the neutral density calculation.
 
 [Clock, release and stress protocol](protocol.md) · [Source protocol](source-protocol.md) · [Forecast receipt](forecast-push.json) · [Earlier stress controls](../README.md)

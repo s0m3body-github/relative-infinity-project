@@ -1,5 +1,7 @@
 # Can the same neutral exchange supply the binding response?
 
+[Binding derivation and sign obstruction](binding.md) · [Receiver and gradual preparation](receiver.md) · [Runs, failures and reproduction](runs.md)
+
 **It supplies a change with the wrong sign in this model.** The contact that binds a pair is now obtained from the same neutral density interaction used to compute attraction. Its strength changes when a source is present. This increases the clock discrepancy. The two-species clock-to-mean ratios change from −15.85 and −37.06 to −16.41 and −37.98 against a target of +1.
 
 This calculation keeps the local, zero-transfer part of the mixed interaction as the binding contact. That is an additional physical approximation. The original flat masses and conversion are held fixed. The neutral mode stays massive.

@@ -1,5 +1,7 @@
 # Can the attraction operate the clock?
 
+The [binding follow-up](../dressing/binding.md) replaces the fixed contact in a separate model by the zero-transfer mixed block of the same neutral interaction. Both exterior vertices change. The original force, critical control and receiver failures below remain the baseline.
+
 **The direct neutral exchange attracts both levels and fails the clock test.** At the artificially tuned long-range pole a positive source lowers the mean mass and increases the frequency. An evolved receiver sees the same sign reversal. At finite distances in the original short-range model, even the sign depends on the distance. A successful reading on one clock need not transfer to its neighbour.
 
 [Equal-mass proof, signed density limit and binding response](derivation.md) · [Source, evolution and resolution](experiment.md) · [Checks and reproduction](runs.md)

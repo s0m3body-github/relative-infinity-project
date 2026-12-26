@@ -20,6 +20,7 @@ python3 -S -m simulator.lab verify radial-exterior.v1
 python3 -S -m simulator.lab intervene radial-inverse.v3 --replace-with radial-harmonic.v3
 python3 -S -m simulator.lab verify transverse-stress.v1
 python3 -S -m simulator.lab verify maxwell-clock.v1 maxwell-pitch.v1
+python3 -S -m simulator.lab verify bound-dressing.v1 bound-components.v1 interval-readout.v1 interval-switch.v1
 python3 -S -m simulator.lab intervene minimal-scalar-stress.v4 --replace-with improved-scalar-stress.v4
 ```
 
@@ -50,8 +51,14 @@ python3 -S -m simulator.lab intervene minimal-scalar-stress.v4 --replace-with im
 | [Transverse stress](specs/transverse-stress.v1.json) | Check longitudinal conservation, pressure moments, pole slopes and the Coulomb angular integral. | Omitting binding or field stress spoils balance. Keep the failed printed formula distinct from its proposed replacement. |
 | [Photon and clock](specs/maxwell-clock.v1.json) | Recover the two projections at 91 inputs, the decimal bracket signs and 168 signed doublets. | Removing the finite self terms evades longitudinal balance. The first low-transfer clock grid misses its tolerance. |
 | [Clock refinement](specs/maxwell-pitch.v1.json) | Compare 84 new doublets with the derivative on the same cyclic lattice. | Weaker fields alone leave the original pitch discrepancy. |
+| [Induced binding](specs/bound-dressing.v1.json) | Compare all source directions, pole differences and signed minimax certificates. | The matched local contact changes in the wrong direction and the mode is massive. |
+| [Two metric components](specs/bound-components.v1.json) | Reconstruct the signed lower and upper spectra at the fixed interval zero. | The finite-grid strain shrinks on refinement. Freezing the contact leaves a large shift. |
+| [Standing receiver](specs/interval-readout.v1.json) | Extract both phase readings from the blank probabilities on four grids. | Every sudden preparation misses the original stationary tolerance. |
+| [Gradual switch](specs/interval-switch.v1.json) | Bound the first-order transient using the smallest excitation frequency and total weights. | The linear switch still misses the bound in 104 cases after four cycles. |
 
 ## Full measurement replay
+
+The [binding and receiver review](dressing-review.json) covers 25 contracts, 178 assumptions, 1,066 simulator tests and 93 study tests. Both preparations reproduced [known arithmetic variants](arithmetic.md#whole-register-control), with 258 of 261 case digests equal to the binding checkpoint and unchanged scores. The [study record](../../quantum/electron_current/radiation/moving/transport/stress/clock/dressing/runs.md) keeps the empty launch, 120 sudden misses and the separate finite switching test.
 
 The [Maxwell and clock review](maxwell-review.json) covers 21 contracts, 168 assumptions, 1,065 simulator tests and 82 study tests. Both preparations reproduced all 261 case digests. The [run record](../../quantum/electron_current/radiation/moving/transport/stress/transverse/maxwell/runs.md) retains the original signed discrepancy and the finer result.
 
