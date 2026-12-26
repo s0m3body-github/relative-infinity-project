@@ -1,0 +1,47 @@
+{
+  "title": "Scan the delayed phase on an independent sine spectrum",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "scale-wait-run",
+      "grid": {
+        "part": [
+          "tests",
+          "control",
+          "local-free-0-16",
+          "local-free-0-32",
+          "local-free-1-16",
+          "local-free-1-32",
+          "local-aligned-0-16",
+          "local-aligned-0-32",
+          "local-aligned-1-16",
+          "local-aligned-1-32",
+          "local-shared-0-16",
+          "local-shared-0-32",
+          "local-shared-1-16",
+          "local-shared-1-32",
+          "internal-free-0-16",
+          "internal-free-0-32",
+          "internal-free-1-16",
+          "internal-free-1-32",
+          "internal-aligned-0-16",
+          "internal-aligned-0-32",
+          "internal-aligned-1-16",
+          "internal-aligned-1-32",
+          "internal-shared-0-16",
+          "internal-shared-0-32",
+          "internal-shared-1-16",
+          "internal-shared-1-32"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "scale-wait-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
