@@ -1,0 +1,48 @@
+{
+  "title": "Test a constant pinning frequency with adaptive displacement",
+  "description": "Test a constant pinning frequency with adaptive displacement",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "control",
+        "local-free-0-8",
+        "local-free-0-16",
+        "local-free-0-32",
+        "local-free-1-8",
+        "local-free-1-16",
+        "local-free-1-32",
+        "local-shared-0-8",
+        "local-shared-0-16",
+        "local-shared-0-32",
+        "local-shared-1-8",
+        "local-shared-1-16",
+        "local-shared-1-32",
+        "internal-free-0-8",
+        "internal-free-0-16",
+        "internal-free-0-32",
+        "internal-free-1-8",
+        "internal-free-1-16",
+        "internal-free-1-32",
+        "internal-shared-0-8",
+        "internal-shared-0-16",
+        "internal-shared-0-32",
+        "internal-shared-1-8",
+        "internal-shared-1-16",
+        "internal-shared-1-32"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Test a constant pinning frequency with adaptive displacement",
+      "module": "quantum.electron_current.radiation.moving.transport.stress.clock.collective.local.uniform_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
