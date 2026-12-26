@@ -1,0 +1,70 @@
+{
+  "title": "Check Maxwell stress directly and resolve a signed interval zero",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "maxwell-clock-run",
+      "grid": {
+        "part": [
+          "tests",
+          "controls",
+          "limits",
+          "continuum",
+          "field-1-96",
+          "field-2-96",
+          "field-3-96",
+          "field-5-96",
+          "field-7-96",
+          "field-8-96",
+          "field-9-96",
+          "field-1-192",
+          "field-2-192",
+          "field-3-192",
+          "field-5-192",
+          "field-7-192",
+          "field-8-192",
+          "field-9-192",
+          "field-1-384",
+          "field-2-384",
+          "field-3-384",
+          "field-5-384",
+          "field-7-384",
+          "field-8-384",
+          "field-9-384",
+          "left-32-4-99",
+          "left-32-4-101",
+          "mid-32-4-99",
+          "mid-32-4-101",
+          "right-32-4-99",
+          "right-32-4-101",
+          "left-64-4-99",
+          "left-64-4-101",
+          "mid-64-4-99",
+          "mid-64-4-101",
+          "right-64-4-99",
+          "right-64-4-101",
+          "left-96-4-99",
+          "left-96-4-101",
+          "mid-96-4-99",
+          "mid-96-4-101",
+          "right-96-4-99",
+          "right-96-4-101",
+          "left-64-8-99",
+          "left-64-8-101",
+          "mid-64-8-99",
+          "mid-64-8-101",
+          "right-64-8-99",
+          "right-64-8-101"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "maxwell-clock-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
