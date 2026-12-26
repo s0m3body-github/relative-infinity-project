@@ -1,0 +1,50 @@
+{
+  "id": "maxwell-clock.v1",
+  "study": "maxwell-clock",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Compare the Maxwell tensor with the two photon expressions. Check a static clock zero with positive level shifts and keep the original left flank miss.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/transverse/maxwell/protocol.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/transverse/maxwell/forecast-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/transverse/maxwell/results.json",
+  "sha256": "157d78e2f7faf0786dc005cbdc9435881cff9cdfef22b277f4708b5d4bb672af",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/transverse/maxwell/README.md",
+  "requires": [
+    "bound-interval.v1"
+  ],
+  "assumptions": [
+    "interval-zero.v6",
+    "clock-action.v6"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/records/interval.json",
+    "quantum/electron_current/radiation/moving/transport/stress/clock/records/source.json",
+    "quantum/electron_current/radiation/moving/transport/stress/clock/response/results.json"
+  ],
+  "expected_review_flags": [
+    "pitch-left"
+  ],
+  "models": {
+    "atom": [
+      "coulomb-ground.v4",
+      "maxwell-subtraction.v4",
+      "coulomb-units.v4",
+      "trace-comparison.v4",
+      "dirac-action.v6",
+      "electric-projections.v6",
+      "photon-discrimination.v6"
+    ],
+    "interval": [
+      "scalar-curvature"
+    ]
+  },
+  "resources": {
+    "components": "Point Dirac singlet in three dimensions and a separate charged scalar doublet in one",
+    "preparation": "Rest pole 0.98 and one percent conversion. Fixed continuum interval bracket and two flanks.",
+    "precision": "Three quadratures up to 384, a 192-bit zero bracket and three signed field amplitudes",
+    "energy": "Static external metric. Field source and work of preparation unspecified.",
+    "duration": null,
+    "robustness": "Self fields, mass exchange and the printed formula. Signed gaps at two volumes.",
+    "reuse": null
+  }
+}

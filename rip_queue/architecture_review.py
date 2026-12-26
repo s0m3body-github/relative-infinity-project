@@ -42,7 +42,8 @@ def run(part):
                     "emitter-stability.v1", "emitter-frame.v1", "emitter-stress.v1",
                     "emitter-splitting.v1", "emitter-interval.v1", "emitter-pitch.v1",
                     "bound-interval.v1", "bound-beat.v1", "bound-fall.v1", "bound-source.v1",
-                    "transverse-stress.v1", "bound-receiver.v1", "bound-refine.v1"}
+                    "transverse-stress.v1", "bound-receiver.v1", "bound-refine.v1",
+                    "maxwell-clock.v1", "maxwell-pitch.v1"}
         if (report["unmapped"] or set(report["scientific"]["experiments"]) != expected
                 or probe not in report["software_mapped"]
                 or probe not in report["awaiting_scientific_classification"]
@@ -58,6 +59,8 @@ def run(part):
                      for s in ("clock", "fall", "interval", "source"))
         names.extend(["gravity.orbits.radial.test_exterior", "repo.publication.clock_case.test_case"])
         names.append(MOVING+".transport.stress.transverse.test_response")
+        names.extend(MOVING+".transport.stress.transverse.maxwell.test_"+s
+                     for s in ("maxwell", "refine"))
         names.extend(MOVING+".transport.stress.clock.response.test_"+s
                      for s in ("response", "refinement"))
         suite = unittest.defaultTestLoader.loadTestsFromNames(names)

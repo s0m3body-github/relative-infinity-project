@@ -1,0 +1,35 @@
+{
+  "id": "maxwell-pitch.v1",
+  "study": "maxwell-pitch",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Separate finite field and finite pitch at the static interval zero and both signed flanks.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/transverse/maxwell/refinement.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/transverse/maxwell/refinement-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/transverse/maxwell/refined.json",
+  "sha256": "8fc7b7d603be7c9e02d6b02c16fea4246f1a9e31d7a6aff4663b9a74e33fd20c",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/transverse/maxwell/README.md",
+  "requires": [
+    "maxwell-clock.v1"
+  ],
+  "assumptions": [
+    "cyclic-derivative.v6"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/transverse/maxwell/results.json"
+  ],
+  "models": {
+    "fixed": [
+      "clock-action.v6"
+    ]
+  },
+  "resources": {
+    "components": "Two eigenchannels on a periodic scalar lattice",
+    "preparation": "Rest pole 0.98 and one percent conversion. Fixed continuum interval bracket and two flanks.",
+    "precision": "Three smaller signed fields at 96 and 144 sites. Linear derivative up to 1536.",
+    "energy": "Static external metric. Field source and work of preparation unspecified.",
+    "duration": null,
+    "robustness": "Keep the first miss. Compare exact cyclic momenta and signed extrapolation at fixed pitch.",
+    "reuse": null
+  }
+}

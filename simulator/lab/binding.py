@@ -73,7 +73,7 @@ def stress(data):
                 crossings=results["roots"]["high"], error=data["audit"]["largest_difference"])
 
 
-def _signed(row, normalized):
+def _signed(row, normalized, steps=(.002, .001, .0005)):
     flat, samples = row["flat"], row["samples"]
     if abs(flat["even"]-flat["odd"]) >= 1e-9:
         raise ValueError("Flat degeneracy lost")
@@ -83,7 +83,7 @@ def _signed(row, normalized):
                     and abs(record[key+"_residual"]) <= 1e-8 for key in ("even", "odd"))):
             raise ValueError("Unresolved branch")
     rates = []
-    for eps, a, b in zip((.002, .001, .0005), samples[::2], samples[1::2], strict=True):
+    for eps, a, b in zip(steps, samples[::2], samples[1::2], strict=True):
         if (a["epsilon"] != eps or b["epsilon"] != -eps
                 or max(abs(a["even"]-b["odd"]), abs(a["odd"]-b["even"])) >= 1e-9):
             raise ValueError("Broken parity exchange")
