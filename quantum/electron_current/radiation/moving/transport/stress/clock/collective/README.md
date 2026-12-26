@@ -15,7 +15,7 @@ A source can change several properties of a body. Which of those changes can pro
 
 [Original protocol](protocol.md) · [Shell protocol](sizes.md) · [Doublet protocol](doublet.md) · [Dependency inventory](../../../../../../../../simulator/lab/specs/assumptions.v8.json)
 
-The stationary clock uses the small difference between two pole energies. No simulated observer is given access to those energies. The [physical receiver tests](../dressing/receiver.md) cover other specified perturbations. A switched receiver driven by this medium, propagation from moving sources, energy in the external support and stability of the interacting vacuum remain open.
+The stationary clock uses the small difference between two pole energies. No simulated observer is given access to those energies. The [physical receiver tests](../dressing/receiver.md) cover other specified perturbations. The [switched-source study](signals/README.md) follows the disturbance to a point clock, reads a local binary record and measures the cost of operating the field. A separate [planar calculation](signals/radiation.md) propagates a conserved stress pulse. A common moving material source, the support mechanism and stability of the interacting vacuum remain open.
 
 A standard-library check reads the archived observations and spectra from the public tree.
 

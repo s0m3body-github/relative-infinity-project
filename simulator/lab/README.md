@@ -22,6 +22,7 @@ python3 -S -m simulator.lab verify transverse-stress.v1
 python3 -S -m simulator.lab verify maxwell-clock.v1 maxwell-pitch.v1
 python3 -S -m simulator.lab verify bound-dressing.v1 bound-components.v1 interval-readout.v1 interval-switch.v1
 python3 -S -m simulator.lab verify internal-transfer.v1 scale-medium.v1 scale-direction.v1 scale-doublet.v1
+python3 -S -m simulator.lab verify scale-odd.v1 scale-plane.v1 scale-arrival.v1 scale-wait.v1
 python3 -S -m simulator.lab intervene minimal-scalar-stress.v4 --replace-with improved-scalar-stress.v4
 ```
 
@@ -60,8 +61,14 @@ python3 -S -m simulator.lab intervene minimal-scalar-stress.v4 --replace-with im
 | [Common motion](specs/scale-medium.v1.json) | Check the free modes, signed re-solves and finite shell response. | A split graph changes the residue and a pin removes it. |
 | [Shared doublet](specs/scale-doublet.v1.json) | Reconstruct the individual source ratios at four conversion values. | The unrestricted beat error grows inversely with the small gap. |
 | [Direction and current](specs/scale-direction.v1.json) | Recompute 1,728 tensor numerators and the optical residuals. | No single scalar handles the null limits. Current-free and cubic controls disagree. |
+| [Level couplings](specs/scale-odd.v1.json) | Vary the two vertices at fixed field cost. | A small differential coupling still fails at short distance. |
+| [Planar radiation](specs/scale-plane.v1.json) | Check signed work and both integrated fluxes. | The original forward slope fails. Unpaired current has negative energy. |
+| [Switched clock](specs/scale-arrival.v1.json) | Recover the splitting from four binary populations and bound the transient. | The fastest unrestricted switch fails at both times. |
+| [Delayed clock](specs/scale-wait.v1.json) | Inspect every delay, both cutoffs and the cost of sampling. | Two successful readings hide 1,085 failures. |
 
 ## Full measurement replay
+
+The [signal review](signals-review.json) covers 33 contracts, 203 assumption definitions, 1,068 simulator tests and 119 study tests. Both preparations reproduced all 261 case digests and their complete reports. The [run record](../../quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/runs.md) separates the later actuator experiments and their numerical corrections from this review.
 
 The [collective field review](collective-review.json) covers 29 contracts, 192 assumptions, 1,067 simulator tests and 107 study tests. The two complete reports match [known arithmetic variants](arithmetic.md#whole-register-control), with 258 of 261 case digests equal to the binding checkpoint in each. The [study record](../../quantum/electron_current/radiation/moving/transport/stress/clock/collective/runs.md) keeps the incorrect count after a cut and the shorter-distance discrepancies.
 
