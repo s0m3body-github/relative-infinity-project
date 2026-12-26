@@ -1,0 +1,44 @@
+{
+  "id": "scale-arrival.v1",
+  "study": "scale-arrival",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Compare retarded signals with an effective binary detector, the applied work and a stationary reference.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/protocol.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/forecast-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/arrivals.json",
+  "sha256": "89b23f08fc716a562f76cabf90bc9c3bdd4a9edb578d8b8ad855c1b7829c84e1",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/README.md",
+  "requires": [
+    "scale-odd.v1"
+  ],
+  "assumptions": [
+    "arrival-tolerance.v9",
+    "shell-switch.v9",
+    "clock-bit.v9",
+    "diagonal-levels.v9"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/response.json"
+  ],
+  "models": {
+    "free": [
+      "difference-cost.v8"
+    ],
+    "aligned": [
+      "level-vertices.v9"
+    ],
+    "shared": [
+      "doublet-environment.v8"
+    ]
+  },
+  "resources": {
+    "components": "Radial modes, one excited pair and degenerate binary memory",
+    "preparation": "Two held levels at conversion 0.01, three receiving pairs, two gains.",
+    "precision": "Orders 384 and 768, retarded and spectral work.",
+    "energy": "Externally powered switch, independent mixer and relative rail energy.",
+    "duration": "Rise 2, 32 or 128 and two late exposures of length 64.",
+    "robustness": "Include the pre-arrival and crossing readings and the inactive gates.",
+    "reuse": null
+  }
+}

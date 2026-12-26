@@ -21,6 +21,7 @@ IMPORTS = {
     "maxwell": {"math", "decimal", "binding", "transverse"},
     "dressing": {"math", "bound", "binding", "receiver"},
     "collective": {"math", "bound", "receiver"},
+    "signals": {"math", "bound", "collective"},
 }
 NAME = re.compile(r"[a-z][a-z0-9-]{0,62}")
 # Their recipe descriptions are public, while deployment code stays on the cluster.

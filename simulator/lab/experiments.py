@@ -2,7 +2,7 @@
 from math import isclose
 
 from .binding import frames, interval, metric, pitch, splitting, stability, stress, transport
-from . import bound, collective, dressing, maxwell, radial, receiver, transverse
+from . import bound, collective, dressing, maxwell, radial, receiver, signals, transverse
 from .catalogue import ROOT, read
 from .ions import clocks
 from .validation import compare
@@ -63,7 +63,8 @@ ARCHIVES = {"emitter-transport": transport, "emitter-stability": stability, "emi
             "bound-source": bound.source, "radial-exterior": radial.verify,
             "transverse-stress": transverse.verify, "bound-dressing": dressing.contact,
             "internal-transfer": collective.internal, "scale-direction": collective.direction,
-            "scale-doublet": collective.doublet}
+            "scale-doublet": collective.doublet, "scale-odd": signals.odd,
+            "scale-plane": signals.plane, "scale-arrival": signals.arrival}
 
 
 def replay(catalogue, name):
@@ -73,6 +74,9 @@ def replay(catalogue, name):
     if study in ARCHIVES:
         mode = "archive_verification"
         result = ARCHIVES[study](item.record)
+    elif study == "scale-wait":
+        mode = "archive_verification"
+        result = signals.wait(item.record, catalogue.studies["scale-arrival.v1"].record)
     elif study == "scale-medium":
         mode = "archive_verification"
         result = collective.medium(item.record, catalogue.studies["internal-transfer.v1"].record)

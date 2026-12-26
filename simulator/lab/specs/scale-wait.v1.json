@@ -1,0 +1,35 @@
+{
+  "id": "scale-wait.v1",
+  "study": "scale-wait",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Challenge the read times with a second propagator and bound independent copies.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/wait.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/wait-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/delays.json",
+  "sha256": "a14fb7d6267604d96579f18ef1db58665d6f925753f990948c2280c6ed4bf875",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/README.md",
+  "requires": [
+    "scale-arrival.v1"
+  ],
+  "assumptions": [
+    "delayed-grid.v9"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/arrivals.json"
+  ],
+  "models": {
+    "sampling": [
+      "independent-copies.v9"
+    ]
+  },
+  "resources": {
+    "components": "Radial sine spectrum and independently prepared ideal pairs",
+    "preparation": "Use the earlier steady values, source and gates.",
+    "precision": "Two cutoffs, analytic tails and direct verification at selected extremes.",
+    "energy": "Copy counts assume fresh supplies and exclude all auxiliary costs.",
+    "duration": "513 delays and exposures up to 1000 flat cycles.",
+    "robustness": "Keep missed transients separate from the numerical consistency checks.",
+    "reuse": null
+  }
+}

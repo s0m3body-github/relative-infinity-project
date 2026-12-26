@@ -11,6 +11,7 @@ SPECS = Path(__file__).with_name("specs")
 RESOURCES = {"components", "preparation", "precision", "energy", "duration", "robustness", "reuse"}
 MATRIX = "simulator/lab/specs/matrix.v1.json"
 PINS = {
+    "assumptions.v9.json": "4f3a3ce30457223d4d6ee980ac87da990bb932911ca9423e421a9c0e4b0da9ae",
     "assumptions.v8.json": "84f844cfba8554d0d8f6cf1f50ae11a7a3107120c9c697ce9ee52167f369311b",
     "assumptions.v7.json": "963636157b1f07f245061bd4187f1e87f53642e28e402ef977a41f43a93e6084",
     "assumptions.v6.json": "7ccc769bc5bf06d4e967024fb9c7dd260d03d023438d46e369a51bae9a58b82e",
@@ -244,6 +245,8 @@ def load(*, verify=True):
             paths.update(f"simulator/lab/{p}.py" for p in ("dressing", "bound", "binding", "receiver"))
         elif s["study"] in ("internal-transfer", "scale-medium", "scale-direction", "scale-doublet"):
             paths.update(f"simulator/lab/{p}.py" for p in ("collective", "bound", "receiver"))
+        elif s["study"] in ("scale-odd", "scale-plane", "scale-arrival", "scale-wait"):
+            paths.update(f"simulator/lab/{p}.py" for p in ("signals", "collective", "bound", "receiver"))
         elif s["mode"] == "archive":
             paths.add("simulator/lab/binding.py")
             if s["study"].startswith("bound-"):

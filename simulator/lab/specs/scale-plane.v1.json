@@ -1,0 +1,39 @@
+{
+  "id": "scale-plane.v1",
+  "study": "scale-plane",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Test signed work, energy and radiation from conserved and broken planar sources.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/flux.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/flux-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/plane.json",
+  "sha256": "5c0bec510f31a58ba555e849dec47df9980e676ba3bd0e8e239d443ad08aa6a0",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/README.md",
+  "requires": [
+    "scale-direction.v1"
+  ],
+  "assumptions": [
+    "planar-flux.v9"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/directions.json",
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/signals/plane-first.json"
+  ],
+  "models": {
+    "wave": [
+      "planar-wave.v9"
+    ],
+    "adverse": [
+      "broken-current.v9"
+    ]
+  },
+  "resources": {
+    "components": "Thirteen components on a line and two detector planes",
+    "preparation": "Compact stress pulse with initially empty field.",
+    "precision": "Four orientations and three pitches with a characteristic and continuum check.",
+    "energy": "Driven work, leapfrog link energy and signed radiation.",
+    "duration": "Twelve units at equal time and space pitch.",
+    "robustness": "Preserve the old flux, two null channels and the negative nonconserved channel.",
+    "reuse": null
+  }
+}
