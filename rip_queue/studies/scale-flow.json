@@ -1,0 +1,55 @@
+{
+  "title": "Compare a conserved flow to rigid translation and account for its local inertia",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "scale-flow-run",
+      "grid": {
+        "part": [
+          "tests",
+          "control",
+          "local-free-0-8-48",
+          "local-free-0-8-96",
+          "local-free-0-12-48",
+          "local-free-0-12-96",
+          "local-free-1-8-48",
+          "local-free-1-8-96",
+          "local-free-1-12-48",
+          "local-free-1-12-96",
+          "local-shared-0-8-48",
+          "local-shared-0-8-96",
+          "local-shared-0-12-48",
+          "local-shared-0-12-96",
+          "local-shared-1-8-48",
+          "local-shared-1-8-96",
+          "local-shared-1-12-48",
+          "local-shared-1-12-96",
+          "internal-free-0-8-48",
+          "internal-free-0-8-96",
+          "internal-free-0-12-48",
+          "internal-free-0-12-96",
+          "internal-free-1-8-48",
+          "internal-free-1-8-96",
+          "internal-free-1-12-48",
+          "internal-free-1-12-96",
+          "internal-shared-0-8-48",
+          "internal-shared-0-8-96",
+          "internal-shared-0-12-48",
+          "internal-shared-0-12-96",
+          "internal-shared-1-8-48",
+          "internal-shared-1-8-96",
+          "internal-shared-1-12-48",
+          "internal-shared-1-12-96"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "scale-flow-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
