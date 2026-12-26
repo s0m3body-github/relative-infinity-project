@@ -24,6 +24,8 @@ python3 -S -m simulator.lab verify bound-dressing.v1 bound-components.v1 interva
 python3 -S -m simulator.lab verify internal-transfer.v1 scale-medium.v1 scale-direction.v1 scale-doublet.v1
 python3 -S -m simulator.lab verify scale-odd.v1 scale-plane.v1 scale-arrival.v1 scale-wait.v1
 python3 -S -m simulator.lab verify scale-cavity.v1 scale-recoil.v1 scale-flow.v1 scale-fringe.v1 scale-resolution.v1
+python3 -S -m simulator.lab verify scale-chain.v1 scale-pump.v1 scale-uniform.v1 scale-uniform.v2
+python3 -S -m simulator.lab verify scale-copies.v1 scale-transfer.v1 scale-transfer.v2
 python3 -S -m simulator.lab intervene minimal-scalar-stress.v4 --replace-with improved-scalar-stress.v4
 ```
 
@@ -71,8 +73,14 @@ python3 -S -m simulator.lab intervene minimal-scalar-stress.v4 --replace-with im
 | [Conserved flow](specs/scale-flow.v1.json) | Vary amplitude and compare local mechanical storage. | Equal total energy can give different outgoing waves. |
 | [Readout operation](specs/scale-fringe.v1.json) | Recover the clock rate from the four binary distributions. | Ordinary mixing includes excited relative waves. |
 | [Relative momentum](specs/scale-resolution.v1.json) | Compare four higher orders and two drives. | The opposite signs persist at 1,536 nodes. |
+| [Linked faces](specs/scale-chain.v1.json) and [launcher](specs/scale-pump.v1.json) | Check energy, projected fractions and outgoing peaks. | The startup pulse survives a quiet late interval. |
+| [Uniform pinning](specs/scale-uniform.v2.json) | Check the profile and both transferred and tuned leakage. | The [first elimination](specs/scale-uniform.v1.json) failed the joint equation. |
+| [Two copies](specs/scale-copies.v1.json) | Extract the clock difference and account for odd counts. | Partial mixing can reverse the sign. |
+| [Joint test](specs/scale-transfer.v2.json) | Compare the parity readings and mean shifts on the same histories. | The [first comparison](specs/scale-transfer.v1.json) divided by the emitter mass twice. |
 
 ## Full measurement replay
+
+The [local shell and two-copy review](shell-review.json) covers 45 contracts, 230 definitions, 1,070 simulator tests and 140 study tests. All historical verdicts were unchanged. Stage survival matched all 261 baseline case digests. Ideal matched 258 and reproduced the known [native arithmetic variant](arithmetic.md). The [study ledger](../../quantum/electron_current/radiation/moving/transport/stress/clock/collective/local/runs.md) keeps both faulty normalizations and the corrected evidence.
 
 The [shell review](cavity-review.json) covers 38 experiments, 216 assumption definitions, 1,069 simulator tests and 130 study tests. Both preparations reproduced all 261 case digests and complete reports. The [run record](../../quantum/electron_current/radiation/moving/transport/stress/clock/collective/cavity/runs.md) distinguishes a source chosen for zero radiation, the physical kick and the calibrated detector.
 
