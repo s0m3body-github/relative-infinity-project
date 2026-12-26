@@ -1,0 +1,7 @@
+# Can a clock give the opposite sign on the same field?
+
+The [first receiver calculations](fringes.json) give an unexpected comparison. For the upper lightest local emitter with shared scales, joint launch, radius 2 and equal-mass receiver, the matched change over times 47 to 111 is about −0.07664 in the nominal units. The ordinary change is about +0.0277. The early 0 to 2 values are +1.788 and +0.156. The ordinary result varies with relative momentum resolution. The matching identity alone cannot validate a continuum value.
+
+Retain both original quadrature maps and the 192-node control in the parent. Use the wide map at 576, 768, 1152 and 1536 nodes. Keep both kernels, fields, sources, receivers, gates, histories, times and probes. Check the original time grid and use the exact sinusoid for joint launches as a separate drive. Preserve the actual kick and the steady displacement and multiplier controls. Keep the 0.00001 criterion between matched and diagonal at each resolution. Compare the largest changes across the two highest orders separately from that identity.
+
+Predict the above **opposite signs** persist with both magnitudes above 0.01 and absolute changes below 0.001 from 1152 to 1536 for this reading, on the analytic drive and on the recorded field. The initial result selected this comparison. Report every contrast, including the wrong calibration, even where an error exceeds this numerical target. These are first derivatives conditional on a uniform probe field.
