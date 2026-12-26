@@ -6,9 +6,9 @@ Relative Infinity is a scientific research programme investigating the relations
 
 We develop mathematical models, publish predictions that can be proved wrong and seek independent experimental validation. As the evidence changes, we revise or reject individual hypotheses. We keep the original proposals and the tests that challenged them available for others to check.
 
-| Theory and research | Central question |
+| Thesis and research | Central question |
 |---|---|
-| [Hajduch’s theory](research.md) · Evolving physical proposal | Can the same local exchanges explain how matter changes, what a clock counts, how a body moves and what a detector receives? |
+| [Hajduch’s thesis](research.md) · Research programme | Can the same local exchanges explain how matter changes, what a clock counts, how a body moves and what a detector receives? |
 | [Hidden Phase](foundations/hidden_phase/README.md) · Predictive information | What must we remember about a wave today to predict what a detector will measure tomorrow? |
 | [Extended Clocks](cosmology/emergent/extended-clocks/README.md) · Physical timekeeping | If two clocks tick alike, must they move alike? |
 | [Active Observability](cosmology/emergent/observability/README.md) · Physical intervention | What can a probe reveal that a resting measurement misses, and what does the probe change in the process? |

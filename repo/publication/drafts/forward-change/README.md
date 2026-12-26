@@ -46,7 +46,7 @@ Both calculations land within two reported statistical errors in six settings. B
 
 The longest pulse deserves a closer look. Integrating the plotted samples ourselves gives −0.951. We kept the authors’ −0.820 for scoring. The original time bins and their uncertainties would help resolve the difference. A [control in which the signal bypassed the cloud](https://arxiv.org/pdf/2409.03680#page=13) gave +0.43 ± 0.23 under different conditions. We made no background adjustment.
 
-## What this tells us about Hajduch’s theory
+## What this tells us about Hajduch’s thesis
 
 The exercise gives a concrete example of one forward physical history and a signed observation. The calculation uses [established quantum interference and weak measurement theory](https://arxiv.org/abs/2310.00432). The agreement is compatible with Hajduch’s interpretation. It cannot establish that space has a finite capacity for change or settle whether time is a fundamental dimension.
 

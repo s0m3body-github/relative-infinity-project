@@ -1,8 +1,8 @@
-# Hajduch’s theory · Five questions for a scientific review
+# Hajduch’s thesis · Five questions for a scientific review
 
 [Check the evidence](README.md) · [Contributions and AI use](contributions.md) · [A proposed outside test](prediction.md)
 
-**Can a single rule for local physical change predict both what happens and what different instruments record?** This is the question behind Hajduch’s theory. We start by asking whether a proposed rule can recover results already explained by established physics. Our first milestone is experimental parity with general and special relativity using one consistent model. We have yet to reach it.
+**Can a single rule for local physical change predict both what happens and what different instruments record?** This is the question behind Hajduch’s thesis. We start by asking whether a proposed rule can recover results already explained by established physics. Our first milestone is experimental parity with general and special relativity using one consistent model. We have yet to reach it.
 
 A useful test can remove an explanation even when it cannot identify the correct one. In the [S2 study](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.20/gravity/orbits/s2_redshift/README.md), we fit the star’s early orbit and use one trajectory per model to predict both its later sky positions and its spectrum. Removing the spectral effects of gravity and motion leaves an acceptable position fit. The spectral error rises from about 89 to 194 km/s. The three complete models pass the primary comparison together and fail together when a flagged position is restored with correlated errors. The experiment is sensitive to what the clock contributes. It cannot choose among those three accounts of gravity.
 
@@ -14,7 +14,7 @@ In the [clock study](../../clock_case/math.md) we can follow one branch from loc
 
 In [Particle Love](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.20/quantum/particle_love/methods.md) the two detectors have the same two initial directions. One end can select a direction for both. In that branch the cosine follows from the [choice protocol of Degorre, Laplante and Roland](https://arxiv.org/pdf/quant-ph/0507120#page=5). Our questions concern what changes in the simulated record when we swap the selector and how often the protocol must be used under one specified alternative. We have no physical derivation of the shared selection for spacelike measurements. A bit suffices in this simulation. That does not establish that nature transmits a bit.
 
-## 2. Which experiment most strongly favours this theory?
+## 2. Which experiment most strongly favours this thesis?
 
 We have yet to establish a robust advantage over the best applicable conventional calculation. The [261 comparisons](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.20/simulator/measurement-results.md) record individual decisions under each case’s stated rule. A row can reuse a measurement or test another candidate on the same measurement. The priority is to explain the cases where the reference succeeds and a proposed rule fails.
 

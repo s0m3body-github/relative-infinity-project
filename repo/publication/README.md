@@ -26,7 +26,7 @@ The [five questions](evidence/questions.md) connect the [audit of the measuremen
 
 ## What survives separation?
 
-[Particle Love](../../quantum/particle_love/README.md) separates shared preparation from sharing a choice made at measurement. The [paired replay](../../quantum/particle_love/methods.md#the-paired-replay) shows where individual detector records can differ even when correlations agree. The open problem for Hajduch’s theory is to supply a physical rule for both records under spacelike separation, with the local outcome frequencies independent of the distant setting. A one-bit simulation alone cannot do that.
+[Particle Love](../../quantum/particle_love/README.md) separates shared preparation from sharing a choice made at measurement. The [paired replay](../../quantum/particle_love/methods.md#the-paired-replay) shows where individual detector records can differ even when correlations agree. The open problem for Hajduch’s thesis is to supply a physical rule for both records under spacelike separation, with the local outcome frequencies independent of the distant setting. A one-bit simulation alone cannot do that.
 
 ## From an atom to a detector
 

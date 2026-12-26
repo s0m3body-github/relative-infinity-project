@@ -4,6 +4,10 @@
 
 **Martin Hajduch founded Relative Infinity and remains the principal source of its scientific ideas.** He frames the physical questions, proposes mechanisms and designs tests that can challenge them.
 
+**Hajduch’s thesis** starts from a single objective world. Its local parts follow common rules and exchange influences with their neighbours. A clock compares physical changes. An observer infers what happened from records acquired through interactions. Whether those neighbours are always close in ordinary space is an open question.
+
+Relative Infinity is the research programme for testing that thesis. We construct competing simulations, map them to measured quantities and look for the simplest rules that survive the same tests. A successful benchmark can also follow from established physics.
+
 ## The universal physics simulator
 
 Our central project is to build an [executable theory of physics](simulator/programme.md). We propose that the same local exchanges that change matter should also explain what a clock counts, how a body moves and what a detector receives. A candidate mechanism must account for conserved quantities, reproduce established measurements and make predictions that can distinguish it from alternative explanations.

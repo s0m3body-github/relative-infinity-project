@@ -2,7 +2,7 @@
 
 **Yes.** All three reversible updates recovered the quantized input exactly in every trial. One of them also preserved flux and superposition exactly at the finest spacing and coarsest precision. It had stopped exchanging anything between the rays. A receiver then read nearly one where the unrounded model predicted a value near zero.
 
-This is a numerical test of [the local exchange](shared.md) in one spatial dimension. Its reference is the same network with unrounded signals. The results constrain a proposed implementation of Hajduch’s theory. They provide no measurement of the precision of physical space.
+This is a numerical test of [the local exchange](shared.md) in one spatial dimension. Its reference is the same network with unrounded signals. The results constrain a proposed implementation of Hajduch’s thesis. They provide no measurement of the precision of physical space.
 
 [Experiment](integer.py) · [Study results](data/integer.json) · [Independent check](integer_audit.py) · [Audit results](data/integer-audit.json) · [Node receipts](shared-runs.md)
 

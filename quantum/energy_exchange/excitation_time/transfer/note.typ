@@ -1,4 +1,4 @@
-#set document(title: "An early pulse from forward change | Hajduch’s theory", author: "Relative Infinity Project")
+#set document(title: "An early pulse from forward change | Hajduch’s thesis", author: "Relative Infinity Project")
 #let ink = rgb("#172f45")
 #let teal = rgb("#00675f")
 #let rust = rgb("#b4461d")
@@ -10,7 +10,7 @@
 #set page(paper: "a4", margin: (x: 20mm, top: 21mm, bottom: 20mm),
   header: context [
     #set text(font: sans, size: 8.5pt, fill: teal, weight: "bold", tracking: 0.6pt)
-    HAJDUCH’S THEORY #h(1fr) RELATIVE INFINITY PROJECT  /  QUANTUM OPTICS
+    HAJDUCH’S THESIS #h(1fr) RELATIVE INFINITY PROJECT  /  QUANTUM OPTICS
     #v(3pt)
     #line(length: 100%, stroke: .65pt + teal)
   ],
@@ -70,6 +70,6 @@ The linear model reproduces all 26 directions in Device 2’s power scan, includ
 #head[What still needs explaining]
 Allowing for the probe’s finite strength and calibrating power on reflection magnitude brings the timing error to *60 ns*. It is 213 ns for the two settings with almost no reflection and 12 ns for the other 24. Both difficult cases stay in the overall score. The next check is how the detector reads pulses with two peaks.
 
-#small[*Interpretation.* This version of Hajduch’s theory uses the same coherent response as conventional linear optics. It shows how forward change can produce either sign. The residuals and the physical origin of the response remain open.]
+#small[*Interpretation.* This version of Hajduch’s thesis uses the same coherent response as conventional linear optics. It shows how forward change can produce either sign. The residuals and the physical origin of the response remain open.]
 
 #small[*Measurements*  #link("https://doi.org/10.1103/fkzb-fxv4")[Cheng et al., Physical Review Letters (2025)] · #link("https://arxiv.org/pdf/2409.07731v1")[Figs. 2f, 3e–f and Table S1]]

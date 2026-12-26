@@ -1,6 +1,6 @@
 # What the 261 comparisons tell us
 
-[Five questions about Hajduch’s theory](questions.md) · [Scope and contributions](contributions.md) · [Outside review and future predictions](prediction.md) · [Clock study](../../clock_case/README.md)
+[Five questions about Hajduch’s thesis](questions.md) · [Scope and contributions](contributions.md) · [Outside review and future predictions](prediction.md) · [Clock study](../../clock_case/README.md)
 
 **A comparison is a decision about a specific rule on a specific record.** Several rules can use the same record. Some share a prediction with their reference by construction. The [14 December table](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.20.1/simulator/measurement-results.md) is a history of tests. Combining its passes into a success rate for one theory would answer the wrong question.
 

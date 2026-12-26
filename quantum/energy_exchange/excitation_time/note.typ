@@ -1,4 +1,4 @@
-#set document(title: "Forward change and a negative reading | Hajduch’s theory", author: "Relative Infinity Project")
+#set document(title: "Forward change and a negative reading | Hajduch’s thesis", author: "Relative Infinity Project")
 #let ink = rgb("#172f45")
 #let teal = rgb("#00675f")
 #let rust = rgb("#b4461d")
@@ -10,7 +10,7 @@
 #set page(paper: "a4", margin: (x: 20mm, top: 21mm, bottom: 20mm),
   header: context [
     #set text(font: sans, size: 8.5pt, fill: teal, weight: "bold", tracking: 0.6pt)
-    HAJDUCH’S THEORY #h(1fr) RELATIVE INFINITY PROJECT  /  QUANTUM OPTICS
+    HAJDUCH’S THESIS #h(1fr) RELATIVE INFINITY PROJECT  /  QUANTUM OPTICS
     #v(3pt)
     #line(length: 100%, stroke: .65pt + teal)
   ],

@@ -1,4 +1,4 @@
-# How well does Hajduch’s theory answer a scientific reviewer?
+# How well does Hajduch’s thesis answer a scientific reviewer?
 
 **Internal review of the [first 20 December edition](https://github.com/s0m3body-github/relative-infinity-project/releases/tag/v2026.12.20)** · [Revised answers for readers](reader-checks/questions.md) · [Calculations and audit trail](evidence.md)
 
