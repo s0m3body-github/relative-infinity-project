@@ -1,0 +1,38 @@
+# From elementary freedom to unified agency
+
+[Simulator programme](../../simulator/programme.md) · [Physical observer](../../simulator/observation.md) · [Assumptions](inventory.json) · [Evidence and reproduction](runs.md)
+
+**Can an observer learn a rule, act on it and leave its original alternatives coherent?** Yes, in a small reversible model. A classical bit can also learn the rule. A separate task with two isolated stations shows what the retained coherence buys under a specified restriction on communication.
+
+A more surprising result came from a failed forecast. **Two devices can implement the same forward transformation, including all their work registers on the permitted inputs, yet yield any probe return probability between 50% and 100% when each runs its own inverse after a decision.** The difference becomes accessible through an intermediate physical intervention. The probability of restoring the probe *and* the blank work stays at 50%. [Proof and counterexamples](echo.md)
+
+## What is the hypothesis?
+
+Hajduch asks whether a genuinely undetermined elementary alternative might have a primitive subjective aspect, whether matter can organize many such processes into a single perspective, and whether experienced duration might track the changes of that organized system. Keep these as distinct conjectures. None of the computational results here requires the conjectures to hold.
+
+An observer can lack a fact already present in the world. A second possibility is that the current state specifies only a law for future records. A finite deterministic update $X'=F(X)$ and a computable stochastic transition $K(x'|x)$ are both candidates for objective dynamics. In the latter case one can calculate probabilities without a procedure for forecasting each realized draw. For any finite classical experiment with such a transition, a hidden table of random inputs sampled in advance can give the same distribution of records as fresh draws. To distinguish them, specify a restriction on such tables or a way of interacting with them. A table serving a centralized simulator has different access from two separated laboratories.
+
+Use five separate questions. What can this observer predict? Does the complete prior state fix the result? Does changing an internal record change an action? Does that action serve a goal that persists when the immediate input changes? Is there a subjective experience? Here we can calculate restricted answers to the first, third and fourth. Goals, readout channels and input families are supplied. No subjective identity or hidden access to the evaluator is supplied to a gate.
+
+## What the simulator found
+
+| Intervention | Distinction the experiment can establish |
+|---|---|
+| [Learn a concealed rule and test two separated stations](learning.md) | All six proposed learning and restoration predictions hold. The ordinary 75% action has a two-coin implementation. The best isolated classical score on the second task is 75%, versus 85.36% for the ideal balanced pair. |
+| [Replace each direction of a conversation](feedback.md) | Pooling can hide all dependence. An irrelevant round trip can also score as highly as a goal-directed exchange. |
+| [Keep a decision then reverse the device](echo.md) | Even agreement of the entire forward state on the prepared input subspace leaves the physical inverse underdetermined. |
+| [Change duration, path length and extra writes](learning.md#which-clock-counts) | Four loss laws that agree in one calibration separate on additional interventions. One round runs with a time-independent Hamiltonian. |
+| [Reuse a predictor or pass its state down a chain](feedback.md#six-decisions) | All 16,777,216 contexts agree at the ordinary ports. Perturbing one identified physical cell distinguishes the circuits. |
+| [Compare published responses during sedation](reports.md) | The two scalar thresholds each fail on selected opposite-report pairs, even allowing favourable reading errors. |
+
+## Where subjectivity would enter
+
+[Conway and Kochen](https://arxiv.org/abs/0807.3286) place a conditional restriction on predetermined spin responses given their SPIN, TWIN and MIN assumptions and the freedom of the settings. This does not assign an experience to a particle. [Chalmers and McQueen](https://arxiv.org/abs/2105.02314) consider collapse proposals with explicit physical consequences. [McQueen, Durham and Müller](https://arxiv.org/abs/2309.13826) study a feedback dyad and limitations on encoding rich similarity relations using few collapse operators. These are reasons to specify the evolution and all allowed interventions before interpreting a lost interference fringe.
+
+Attaching the word *experience* to a physical history while leaving every transition and readout unchanged gives an observationally equivalent interpretation. The experiments below place no constraint on that assignment. If it changes dynamics, specify the local variables, basis, rates and resources that generate the difference, including how an unobserved part of the apparatus can mimic it. Keep no-signalling, positivity on entangled inputs, energy exchange and successful conventional controls as independent tests.
+
+## The next question
+
+Can a proposed boundary of one agent survive a change in its material implementation? Start with two identical adaptive circuits. Vary reciprocal contact, cut it, copy one memory or interrupt activity while retaining the records. Compare ordinary actions, conditional interventions on both links, a physical perturbation of each storage site and each unit's ability to forecast the consequences of its own actions. Give the inference procedure the interaction graph and access to those records, without a list of subjects. Require it to return all indistinguishable partitions when there is a tie. A proposed scalar that uniquely identifies a recurrent individual from port behaviour alone already fails the six-decision control.
+
+No numerical ordering of a brain, other tissue, disordered matter and processors follows from mass, entropy or a count of unpredictable events. Such a comparison needs a shared intervention, spatial scale, time budget, independently justified outcomes and withheld evidence. Whether several elementary perspectives can constitute one subject remains open. This parallel investigation contributes observer tests to the universal simulator. It makes no new empirical claim about fundamental physics.

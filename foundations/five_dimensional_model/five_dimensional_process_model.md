@@ -16,6 +16,10 @@ Hajduch’s thesis posits one evolving world whose local states follow common ru
 
 The same standard applies to a hidden order of events, a capacity for local change and any other unobserved variable. State what future physical operation could distinguish it. If two descriptions have identical consequences under every permitted operation, keep them together for that comparison. Lack of access today cannot decide what exists. The [moving-clock control](../../simulator/candidates/README.md#can-a-speed-limit-determine-clocks-length-and-simultaneity) shows where an extra material law enters the proposed explanation of time dilation.
 
+### Does the current world already contain its future?
+
+An objective law could determine each next state or specify computable probabilities for the alternatives. Those are different senses of calculability. An embedded observer's uncertainty alone cannot decide between them. The [agency investigation](../agency/README.md) keeps open Hajduch’s conjecture that elementary alternatives might have a subjective aspect and that experienced time might track organized internal change. It asks which physical intervention would distinguish that proposal from hidden information, ordinary quantum dynamics or a different clock rate. A model that leaves all physical records unchanged supplies an interpretation with no additional experimental prediction.
+
 ### What changes in the 5D proposal
 
 The [earlier 5D model](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice) starts with three spatial dimensions, a fourth **computational** dimension and a fifth called **gravitational potential**. We keep the question of what sets the rate of physical change open. We can test a proposed mechanism without first settling how many dimensions nature has.

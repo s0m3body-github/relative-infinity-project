@@ -1,0 +1,47 @@
+{
+  "title": "Change distance, external hold time and executed contacts on a persistent goal",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-time-run",
+      "grid": {
+        "part": [
+          "tests",
+          "external-1",
+          "external-2",
+          "external-4",
+          "external-8",
+          "external-16",
+          "update-1",
+          "update-2",
+          "update-4",
+          "update-8",
+          "update-16",
+          "contact-1",
+          "contact-2",
+          "contact-4",
+          "contact-8",
+          "contact-16",
+          "use-1",
+          "use-2",
+          "use-4",
+          "use-8",
+          "use-16",
+          "clean-1",
+          "clean-2",
+          "clean-4",
+          "clean-8",
+          "clean-16"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-time-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

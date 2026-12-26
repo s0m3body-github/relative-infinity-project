@@ -1,0 +1,30 @@
+{
+  "title": "Test single thresholds on reported experience with adverse reading intervals",
+  "description": "Test single thresholds on reported experience with adverse reading intervals",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "contrast",
+        "pcist-3",
+        "pcist-5",
+        "pcist-32",
+        "lzc-3",
+        "lzc-5",
+        "lzc-32"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run one control",
+      "module": "foundations.agency.report_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1764 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/prediction_study.py": "5a0145f9817bc677937890e4345185de798ac8ea0a56a1e7a0911aac97a185b3",
+    "foundations/agency/forecast.md": "5cd7966fbe75e69c08d7fa4930abc3419eea2d217070c4235790b3eae5f51bd7",
+    "foundations/agency/prediction.py": "9aa50903c8b61fe6578e3bc976b8d0bfbd1d94a7b1c6cafde0301ec0932e8150",
+    "foundations/agency/test_prediction.py": "1935ca72ec638b41f1c4f9b7d889c266be48ff0c7052b744983d7e5db94eb9c1",
+    "rip_queue/studies/agency-forecast.json": "76f3df7212c53904b9495739fcfeab777931556a47014639e54c30c6fccd9986",
+    "rip_queue/recipes/agency-forecast-run.json": "6ec4732bebcdd0af2539f0427ec64fa48c99a58cd497075320e7e1874959227e",
+    "rip_queue/recipes/agency-forecast-score.json": "8a3403c7a379ec56ff3cfc20067fefb76c3f9039bed1a08b4bf606a610876446"
+  },
+  "inputs": {
+    "0119932121ea469e857c8d0672e1dd45": "3cf2fc3f89ff2c1b217e7b0c5d09a4a2dacab84ea25605487d9d7eb11b8d682a",
+    "0130b252efc74b9ea0a24ae845fc027f": "1e82f75f94464afd4ce9e4960f06b0a53afee6cf03ebb0aa4d44155c767ee8f2",
+    "030a6aca1dfc49b9b7ca0eec34e871f5": "ff88fc143c96ac2c42e311a16a64f38bb029fcbe6dca9787515127fe6b72f948",
+    "035250673cbc41048673eea5588bd075": "61f97c25308c67554e48f81ef407f6fbb33525cbe9cd970e1fee653638692338",
+    "044702641c434b1bb3ce16b3f112375d": "b5117d58f33feae7a530ac844258d05008111cb0845f7f12d40b8c2f43ed3bd4",
+    "0ba5b4cc4eff40ef975f29b21fb930c4": "7a722e198d5442345f24ce8304cac4f1b8bd3ec8200dc767bbef2e4dae0418a2",
+    "0e5fece8ebe24ab1a12087d6bc0aac14": "b6db013055e04ae8c26e4cd57df6f25a6b79918fc74d1b8827338b3d9e355a67",
+    "14c571b12e004f6c86e6dfc13bcf5543": "e2265c4f68b67edeedd42828c7d46fdee806ec6ab9c3c5bec9050d0fa11f2bcd",
+    "15bdecbc571f4d07b04e92e96ec812f0": "6cbfeae552e0c2bbc9eb7a1a07aa689a2bd87273b1086343b1f8a5c96a120a37",
+    "1657e75d63af4642b447162b97775ae6": "c7c57252a19967b4fc48efc25147c4693a2f94a10f63826b6b4d3742ccfa0c41",
+    "1b27959a938745369dec46beb23185e6": "763a6e2ff49de97d8a36e9b0d03fc65b75b1169eb44ca03cba8e9ac1c48711b5",
+    "24688ca7f713475eaf94ba730453e97a": "31f37b0469797523117bd30dd942cc3fbbf0126af8ea345fb390ca3ec150edcc",
+    "246a1fcb8bd24267888aa371fdc56a1d": "57989acb889e36abb65a662a09bf29814568f04e2af25a1534be6914a04a8675",
+    "24e3e92707d547b3b1b312890b4465c6": "81d796d9bed2ccef0f20e29f2d366d199ebf2d097cd9c9b1e4cae198caeb766f",
+    "2f2aec13ccb444d9900c12e34e2ff994": "b05922929b2bdf2f3c3550851200b25143ac6fa654ab8e4caef7bbc9fd6fce3b",
+    "357bb7f75fdc4832abf684ab83bfa9ec": "5f203fbb6881cc58a5d9fc6cc6b5fe1fa31c96aade9cd7396da79b414cadbc96",
+    "45fe57aaefa344de856f15c6c2e4bf0b": "6f6c0a3aed42a26b00ae98ee418d1e668ec34051b48f5d11d5dd2bed80892e45",
+    "4775f1e037a44b048e2ac201e721b444": "84d393aa85839a0008bc217dc0bf320e433c890dac586db0d9ef442ebc53b8c3",
+    "51aa088ff2be4c6583031c52634c6775": "7420665497e5531f031f9ae1454ac449b923b7321514e75da6f3e434363779b3",
+    "55866b933d224d598d361d81e3b97a57": "dbb7c57b6621f8fa16f178d9e1d4ef75b9ade51b5304641bfd5aa63e80b7cea6",
+    "58b09858b93f48b983b519dce69d3691": "040f2d771854c2d2e229c9ab06172f2dc3f5b5514a577e58bed79b8457acd873",
+    "5e84c0aa85974c91a360742c3e1f1eff": "6b17ddf5b9a07f6e42698365ece7a9b663df61e795cb51140ddc4d1a4282d779",
+    "5f2322a6413b40199b0928dfa4132f74": "3e711b9fc49bca353c2829b4e8fab86f14edef626dc12b7a9bbb5f6a399ced21",
+    "64a5eae34cb341d795c94f08549bd9b1": "5dfad95700aed84f2c100ae77661579dd25be907539a905627b0d6df6d1a29c8",
+    "6af6a090d723467897979516bd6b2b89": "fdc81ffd5b9a6aa825bb7d6d6b58d7dda7ff213a442db2936a4fe646c12f400c",
+    "6b4f1651f9eb4b2eaa94c699c9159084": "0333a7819ac4a902300b7c9b48326b9d58fe523f68871e972545bd51fc52636d",
+    "7287cfc148474522a02415b7877079f6": "ed7b58fa0adacf3c0adce732f1f3025879a2517a9d7f2daea8fb6720d91c2a7a",
+    "7349a1e35e594a98b4d08517472514d0": "9ef2c4d01d834251efde7ac75adb9c2dab53e29dd820d9f584660ef9f4ebc1bf",
+    "787af02131c84470802a5e7f8e917249": "6d2d045d8d29bc9b4b26a9d09fb947802a562766986bbaca8ddd0fa228ad1f0c",
+    "79310359e3e547f9b9fbec047e80a22e": "a57526111a0697ec001ffbd571cceebc6a3c7a77fab0472b1543c64f0496dfdf",
+    "7a303d3ab37a4d38adebf33cc898a1b6": "a303419c89f263a0d40d35fe37ffcf732abe0086573e3c2d848d095c9ffab157",
+    "89c3257b763e448dbdcd72f75be1fbe4": "2ee73295e58d83c44414dd3dc73da59a066cb3d9def2b2f7b965b4fbf7500cce",
+    "8c5a74fde8934aac852a3edf2cfbfd18": "100ffc166ade85dc47d6b3473f0b091e15140d6f57a4ef365747e679bd39e290",
+    "94703566e8a142d3ba244d64bc8f163c": "e17e72eb34e4199145b155e8fc84bfc8acc4817eb36250895e682f8a4a9c4a27",
+    "97daae79a45b4b1db7ca31d058ccf764": "ce74314c43255cb6bb1a6510d36cd0466e937567e72b11071c927f3f8af78415",
+    "a192d99862a246f1a5f5339e7cb6aef0": "69dc21a8d6185f81ff73400e547bc1be382d0280cd7e99e08373e6dc796756df",
+    "a5b2448378e34a099c82459b1a1ecb16": "bba053de6ed0bee1db3e30f880283818906f2b4795ed3e483adce103cff2faf1",
+    "aee18384b23e4aaeacb7ad6868892eca": "d4d6cbd3d7962559d2a80c0a16f301da89054687fd5c2762e19f829a381a602d",
+    "b3bb1827d76248598d4d18ecd2cb3e74": "ad5c613d8de6b5be76bcb88cc1b77d656d74ed8e1f717528e38cccf25e12a7a0",
+    "b44aafec4cc64a4a9307c272c62ce4f8": "74dd89eb1819439b47326f2f1c3403b5730a29705c044c452f0741aeb778732a",
+    "b59e059fb1bc4a57905de0e3e53a2eff": "5292563b1bdd2bfd22b6192fdb73457dc52e98509d2afb7afa6402aaf4da65e8",
+    "b5e850640f2549ebb5208fad693299e2": "629476fa150c85006aa0e1547ec196eacb15608555d88798a98cf5c494f49a28",
+    "b6306d48c72f4e30baca67b671cac970": "a6bff2d473cd4b1f059d349dc1fc260cceafc4055645466f9f65c2e002b3988b",
+    "bf5d88c0e03049d09653c198acfc7f80": "93e1b44082de0649dd0fc37474c5382ac1e3df2a21c8315683f6627605df7919",
+    "bfc1fe77bb284c028824b19c3c493853": "957b57aa2f1e5f19d892a867b10f77cf0eb6ee19448d1f7caa3a49ad3c0632ef",
+    "c544d0bc15c04c3db9f810f98b050b6e": "3b9f464d5f84206c5f8f918d03d9debf1bc0ffcc49f5bbc6b8160e1e6ad9dfde",
+    "c966204377724747a30fdc103f0ef328": "e9d21a9663a0a306bd69938f0680da107a66f67b1e63e61f0a72d20cb375198b",
+    "d079b4dd8c74466f83211309c3affe21": "8778be08dfac5e587bf27f1c5bc9c083e779e0ea9ccc41a9b519c907560f1c2a",
+    "d3b62993e93247b58e4b9f98d9e05f5e": "414532e787337113c00fe8eb1a410dd4bc93a1f91a6c4e25f629f4fdc1493a2a",
+    "d5a23bc0ce3a4affb6e9fea3c7264120": "02e47d9a5cf4e906af2532483c7ca160a8068640a69c50cc1b3c684b9f5292fa",
+    "d6b53c344e0c4e31bdfd1503547009ed": "8445bbd2b0cb59a936b4f9ff094b645e7378c514299d601d46392eba59eb86d6",
+    "d7cf865c07ce431a868511948f8ab44a": "9569ba3247bbe8c5b99ba2ba55f2b53dff15503408507a8fcf934a2752b49750",
+    "dcb9504ccce14c4388bafc7e4cb58fde": "52836d8cbe5f7fe7710121832ef782fcde186b6a5673275550774bc86894c14f",
+    "debc9faf10424ae39e1d4ab4b6e464ca": "419243996e9a8101df278e28f6a2203660d0d16a1726b07643e3623d15b493cd",
+    "dfcab419239b4fb6822433e23abe8dda": "ce64a817722d6803fd00232e64c6b9cf44ba1bb44c9407c1b1c88e39f34d9425",
+    "e56c70ec9607411abc91495e911bdb68": "85e54c0f70200569c4d37f2f488f2cd193d68744ff3fe16330948b8704565192",
+    "e5c43de89f834687b3e4d2fdc8dc157e": "f2b4c734a448f86f2cf4cc99e885539751b76a54b65e7244535260d1ba8489b6",
+    "ee0a48572592473dabedac8bdd82750c": "29ee0e4499f37a218871176e0b76b31d94d7689bb431cc1053df3c817a4e88fb",
+    "f1d82fcc3dd242d6ab009b57bd6b375a": "81b5bce9d8e9ffb916175820d214eb51c02457af822fac4a223e99942a6912ab",
+    "f4a8c9376ef4400b8a29f446a7fc7e00": "590aada43fa036c2942e7e41a57b75678500e0299be43b0f8ac2678579460405",
+    "fbbe920b064a4582adfc24c46f92d568": "39643543602b7aad2a4c7c806dbf6ff5b9a4f7b6e83943af8da41909ec61cac0",
+    "fbc8221b20af423ea00e0cbd72aa3519": "ae4ec9182ca14fd10cb5b4074a84e566529a6938842b8ad036c45d465b740c2d",
+    "fce6cb58c07e40d19031397bf372f209": "e376121f1fdb04256c36ce06c76f62e0ed17fe93da3f772fae6ce4bf5d5741cc",
+    "ff5b1b42ea9b4f098ef8f605bc85c6d8": "6047ab2877db3a4b1659b2a385ddc9d3d40079eed4bdec9976f9140bb91dfd66",
+    "ffcc189684804500ba9efd6ef54583fd": "57f88215071204e820a269cd5f21ff4fefadc8254b8044e0f79b5cfa5f5c4678"
+  },
+  "results": {
+    "mask-30": {
+      "coverage": 262144,
+      "mask": 30,
+      "usable": 4,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          4,
+          4
+        ],
+        "back": [
+          4,
+          4
+        ]
+      },
+      "errors": [
+        128,
+        640,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-1": {
+      "coverage": 262144,
+      "mask": 1,
+      "usable": 1,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          32,
+          32
+        ],
+        "back": [
+          32,
+          32
+        ]
+      },
+      "errors": [
+        64,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-4": {
+      "coverage": 262144,
+      "mask": 4,
+      "usable": 1,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          32,
+          32
+        ],
+        "back": [
+          32,
+          32
+        ]
+      },
+      "errors": [
+        192,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-62": {
+      "coverage": 262144,
+      "mask": 62,
+      "usable": 4,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          4,
+          4
+        ],
+        "back": [
+          4,
+          4
+        ]
+      },
+      "errors": [
+        128,
+        640,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-55": {
+      "coverage": 262144,
+      "mask": 55,
+      "usable": 4,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          4,
+          4
+        ],
+        "back": [
+          4,
+          4
+        ]
+      },
+      "errors": [
+        64,
+        576,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-9": {
+      "coverage": 262144,
+      "mask": 9,
+      "usable": 2,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          16,
+          16
+        ],
+        "back": [
+          16,
+          16
+        ]
+      },
+      "errors": [
+        64,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-15": {
+      "coverage": 262144,
+      "mask": 15,
+      "usable": 4,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          4,
+          4
+        ],
+        "back": [
+          4,
+          4
+        ]
+      },
+      "errors": [
+        64,
+        576,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-2": {
+      "coverage": 262144,
+      "mask": 2,
+      "usable": 1,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          32,
+          32
+        ],
+        "back": [
+          32,
+          32
+        ]
+      },
+      "errors": [
+        128,
+        384,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-21": {
+      "coverage": 262144,
+      "mask": 21,
+      "usable": 3,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          8,
+          8
+        ],
+        "back": [
+          8,
+          8
+        ]
+      },
+      "errors": [
+        64,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-24": {
+      "coverage": 262144,
+      "mask": 24,
+      "usable": 2,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          16,
+          16
+        ],
+        "back": [
+          16,
+          16
+        ]
+      },
+      "errors": [
+        256,
+        512,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-36": {
+      "coverage": 262144,
+      "mask": 36,
+      "usable": 1,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          32,
+          32
+        ],
+        "back": [
+          32,
+          32
+        ]
+      },
+      "errors": [
+        192,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-38": {
+      "coverage": 262144,
+      "mask": 38,
+      "usable": 2,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          16,
+          16
+        ],
+        "back": [
+          16,
+          16
+        ]
+      },
+      "errors": [
+        128,
+        512,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-45": {
+      "coverage": 262144,
+      "mask": 45,
+      "usable": 3,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          8,
+          8
+        ],
+        "back": [
+          8,
+          8
+        ]
+      },
+      "errors": [
+        64,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-26": {
+      "coverage": 262144,
+      "mask": 26,
+      "usable": 3,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          8,
+          8
+        ],
+        "back": [
+          8,
+          8
+        ]
+      },
+      "errors": [
+        128,
+        512,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-11": {
+      "coverage": 262144,
+      "mask": 11,
+      "usable": 3,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          8,
+          8
+        ],
+        "back": [
+          8,
+          8
+        ]
+      },
+      "errors": [
+        64,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-31": {
+      "coverage": 262144,
+      "mask": 31,
+      "usable": 5,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          2,
+          2
+        ],
+        "back": [
+          2,
+          2
+        ]
+      },
+      "errors": [
+        64,
+        704,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-41": {
+      "coverage": 262144,
+      "mask": 41,
+      "usable": 2,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          16,
+          16
+        ],
+        "back": [
+          16,
+          16
+        ]
+      },
+      "errors": [
+        64,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-0": {
+      "coverage": 262144,
+      "mask": 0,
+      "usable": 0,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          64,
+          64
+        ],
+        "back": [
+          64,
+          64
+        ]
+      },
+      "errors": [
+        384,
+        384,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-20": {
+      "coverage": 262144,
+      "mask": 20,
+      "usable": 2,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          16,
+          16
+        ],
+        "back": [
+          16,
+          16
+        ]
+      },
+      "errors": [
+        192,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-16": {
+      "coverage": 262144,
+      "mask": 16,
+      "usable": 1,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          32,
+          32
+        ],
+        "back": [
+          32,
+          32
+        ]
+      },
+      "errors": [
+        320,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-28": {
+      "coverage": 262144,
+      "mask": 28,
+      "usable": 3,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          8,
+          8
+        ],
+        "back": [
+          8,
+          8
+        ]
+      },
+      "errors": [
+        192,
+        576,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-46": {
+      "coverage": 262144,
+      "mask": 46,
+      "usable": 3,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          8,
+          8
+        ],
+        "back": [
+          8,
+          8
+        ]
+      },
+      "errors": [
+        128,
+        512,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-44": {
+      "coverage": 262144,
+      "mask": 44,
+      "usable": 2,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          16,
+          16
+        ],
+        "back": [
+          16,
+          16
+        ]
+      },
+      "errors": [
+        192,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-34": {
+      "coverage": 262144,
+      "mask": 34,
+      "usable": 1,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          32,
+          32
+        ],
+        "back": [
+          32,
+          32
+        ]
+      },
+      "errors": [
+        128,
+        384,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-27": {
+      "coverage": 262144,
+      "mask": 27,
+      "usable": 4,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          4,
+          4
+        ],
+        "back": [
+          4,
+          4
+        ]
+      },
+      "errors": [
+        64,
+        576,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-35": {
+      "coverage": 262144,
+      "mask": 35,
+      "usable": 2,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          16,
+          16
+        ],
+        "back": [
+          16,
+          16
+        ]
+      },
+      "errors": [
+        64,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-6": {
+      "coverage": 262144,
+      "mask": 6,
+      "usable": 2,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          16,
+          16
+        ],
+        "back": [
+          16,
+          16
+        ]
+      },
+      "errors": [
+        128,
+        512,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-8": {
+      "coverage": 262144,
+      "mask": 8,
+      "usable": 1,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          32,
+          32
+        ],
+        "back": [
+          32,
+          32
+        ]
+      },
+      "errors": [
+        256,
+        384,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-48": {
+      "coverage": 262144,
+      "mask": 48,
+      "usable": 1,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          32,
+          32
+        ],
+        "back": [
+          32,
+          32
+        ]
+      },
+      "errors": [
+        320,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-17": {
+      "coverage": 262144,
+      "mask": 17,
+      "usable": 2,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          16,
+          16
+        ],
+        "back": [
+          16,
+          16
+        ]
+      },
+      "errors": [
+        64,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-12": {
+      "coverage": 262144,
+      "mask": 12,
+      "usable": 2,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          16,
+          16
+        ],
+        "back": [
+          16,
+          16
+        ]
+      },
+      "errors": [
+        192,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-13": {
+      "coverage": 262144,
+      "mask": 13,
+      "usable": 3,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          8,
+          8
+        ],
+        "back": [
+          8,
+          8
+        ]
+      },
+      "errors": [
+        64,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-50": {
+      "coverage": 262144,
+      "mask": 50,
+      "usable": 2,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          16,
+          16
+        ],
+        "back": [
+          16,
+          16
+        ]
+      },
+      "errors": [
+        128,
+        512,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-22": {
+      "coverage": 262144,
+      "mask": 22,
+      "usable": 3,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          8,
+          8
+        ],
+        "back": [
+          8,
+          8
+        ]
+      },
+      "errors": [
+        128,
+        512,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-14": {
+      "coverage": 262144,
+      "mask": 14,
+      "usable": 3,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          8,
+          8
+        ],
+        "back": [
+          8,
+          8
+        ]
+      },
+      "errors": [
+        128,
+        512,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-60": {
+      "coverage": 262144,
+      "mask": 60,
+      "usable": 3,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          8,
+          8
+        ],
+        "back": [
+          8,
+          8
+        ]
+      },
+      "errors": [
+        192,
+        576,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-32": {
+      "coverage": 262144,
+      "mask": 32,
+      "usable": 0,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          64,
+          64
+        ],
+        "back": [
+          64,
+          64
+        ]
+      },
+      "errors": [
+        384,
+        384,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-63": {
+      "coverage": 262144,
+      "mask": 63,
+      "usable": 5,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          2,
+          2
+        ],
+        "back": [
+          2,
+          2
+        ]
+      },
+      "errors": [
+        64,
+        704,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-37": {
+      "coverage": 262144,
+      "mask": 37,
+      "usable": 2,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          16,
+          16
+        ],
+        "back": [
+          16,
+          16
+        ]
+      },
+      "errors": [
+        64,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-47": {
+      "coverage": 262144,
+      "mask": 47,
+      "usable": 4,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          4,
+          4
+        ],
+        "back": [
+          4,
+          4
+        ]
+      },
+      "errors": [
+        64,
+        576,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-3": {
+      "coverage": 262144,
+      "mask": 3,
+      "usable": 2,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          16,
+          16
+        ],
+        "back": [
+          16,
+          16
+        ]
+      },
+      "errors": [
+        64,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-10": {
+      "coverage": 262144,
+      "mask": 10,
+      "usable": 2,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          16,
+          16
+        ],
+        "back": [
+          16,
+          16
+        ]
+      },
+      "errors": [
+        128,
+        384,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-59": {
+      "coverage": 262144,
+      "mask": 59,
+      "usable": 4,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          4,
+          4
+        ],
+        "back": [
+          4,
+          4
+        ]
+      },
+      "errors": [
+        64,
+        576,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-54": {
+      "coverage": 262144,
+      "mask": 54,
+      "usable": 3,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          8,
+          8
+        ],
+        "back": [
+          8,
+          8
+        ]
+      },
+      "errors": [
+        128,
+        512,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-43": {
+      "coverage": 262144,
+      "mask": 43,
+      "usable": 3,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          8,
+          8
+        ],
+        "back": [
+          8,
+          8
+        ]
+      },
+      "errors": [
+        64,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-53": {
+      "coverage": 262144,
+      "mask": 53,
+      "usable": 3,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          8,
+          8
+        ],
+        "back": [
+          8,
+          8
+        ]
+      },
+      "errors": [
+        64,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-49": {
+      "coverage": 262144,
+      "mask": 49,
+      "usable": 2,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          16,
+          16
+        ],
+        "back": [
+          16,
+          16
+        ]
+      },
+      "errors": [
+        64,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-23": {
+      "coverage": 262144,
+      "mask": 23,
+      "usable": 4,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          4,
+          4
+        ],
+        "back": [
+          4,
+          4
+        ]
+      },
+      "errors": [
+        64,
+        576,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-52": {
+      "coverage": 262144,
+      "mask": 52,
+      "usable": 2,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          16,
+          16
+        ],
+        "back": [
+          16,
+          16
+        ]
+      },
+      "errors": [
+        192,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-51": {
+      "coverage": 262144,
+      "mask": 51,
+      "usable": 3,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          8,
+          8
+        ],
+        "back": [
+          8,
+          8
+        ]
+      },
+      "errors": [
+        64,
+        576,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-56": {
+      "coverage": 262144,
+      "mask": 56,
+      "usable": 2,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          16,
+          16
+        ],
+        "back": [
+          16,
+          16
+        ]
+      },
+      "errors": [
+        256,
+        512,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-25": {
+      "coverage": 262144,
+      "mask": 25,
+      "usable": 3,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          8,
+          8
+        ],
+        "back": [
+          8,
+          8
+        ]
+      },
+      "errors": [
+        64,
+        576,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-57": {
+      "coverage": 262144,
+      "mask": 57,
+      "usable": 3,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          8,
+          8
+        ],
+        "back": [
+          8,
+          8
+        ]
+      },
+      "errors": [
+        64,
+        576,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-18": {
+      "coverage": 262144,
+      "mask": 18,
+      "usable": 2,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          16,
+          16
+        ],
+        "back": [
+          16,
+          16
+        ]
+      },
+      "errors": [
+        128,
+        512,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-5": {
+      "coverage": 262144,
+      "mask": 5,
+      "usable": 2,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          16,
+          16
+        ],
+        "back": [
+          16,
+          16
+        ]
+      },
+      "errors": [
+        64,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-29": {
+      "coverage": 262144,
+      "mask": 29,
+      "usable": 4,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          4,
+          4
+        ],
+        "back": [
+          4,
+          4
+        ]
+      },
+      "errors": [
+        64,
+        576,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-19": {
+      "coverage": 262144,
+      "mask": 19,
+      "usable": 3,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          8,
+          8
+        ],
+        "back": [
+          8,
+          8
+        ]
+      },
+      "errors": [
+        64,
+        576,
+        12288
+      ],
+      "flags": []
+    },
+    "tests": {
+      "tests": 3,
+      "flags": [
+        [
+          "foundations.agency.test_prediction.Prediction.test_persistent",
+          "Traceback (most recent call last):\n  File \"/project/foundations/agency/test_prediction.py\", line 9, in test_persistent\n    z = p.machine(0,63,0,63,kind)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/project/foundations/agency/prediction.py\", line 21, in machine\n    actions |= z << j\nnumpy.core._exceptions._UFuncOutputCastingError: Cannot cast ufunc 'bitwise_or' output from dtype('int64') to dtype('uint8') with casting rule 'same_kind'\n"
+        ],
+        [
+          "foundations.agency.test_prediction.Prediction.test_physical_cell",
+          "Traceback (most recent call last):\n  File \"/project/foundations/agency/test_prediction.py\", line 16, in test_physical_cell\n    z = p.machine(0,0,0,63,kind,flip=\"original\")\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/project/foundations/agency/prediction.py\", line 21, in machine\n    actions |= z << j\nnumpy.core._exceptions._UFuncOutputCastingError: Cannot cast ufunc 'bitwise_or' output from dtype('int64') to dtype('uint8') with casting rule 'same_kind'\n"
+        ]
+      ]
+    },
+    "mask-58": {
+      "coverage": 262144,
+      "mask": 58,
+      "usable": 3,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          8,
+          8
+        ],
+        "back": [
+          8,
+          8
+        ]
+      },
+      "errors": [
+        128,
+        512,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-33": {
+      "coverage": 262144,
+      "mask": 33,
+      "usable": 1,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          32,
+          32
+        ],
+        "back": [
+          32,
+          32
+        ]
+      },
+      "errors": [
+        64,
+        448,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-7": {
+      "coverage": 262144,
+      "mask": 7,
+      "usable": 3,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          8,
+          8
+        ],
+        "back": [
+          8,
+          8
+        ]
+      },
+      "errors": [
+        64,
+        576,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-40": {
+      "coverage": 262144,
+      "mask": 40,
+      "usable": 1,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          32,
+          32
+        ],
+        "back": [
+          32,
+          32
+        ]
+      },
+      "errors": [
+        256,
+        384,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-42": {
+      "coverage": 262144,
+      "mask": 42,
+      "usable": 2,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          16,
+          16
+        ],
+        "back": [
+          16,
+          16
+        ]
+      },
+      "errors": [
+        128,
+        384,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-61": {
+      "coverage": 262144,
+      "mask": 61,
+      "usable": 4,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          4,
+          4
+        ],
+        "back": [
+          4,
+          4
+        ]
+      },
+      "errors": [
+        64,
+        576,
+        12288
+      ],
+      "flags": []
+    },
+    "mask-39": {
+      "coverage": 262144,
+      "mask": 39,
+      "usable": 3,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          8,
+          8
+        ],
+        "back": [
+          8,
+          8
+        ]
+      },
+      "errors": [
+        64,
+        576,
+        12288
+      ],
+      "flags": []
+    }
+  },
+  "audit": {
+    "tests": 3,
+    "contexts": 16777216,
+    "full": {
+      "coverage": 262144,
+      "mask": 63,
+      "usable": 5,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          2,
+          2
+        ],
+        "back": [
+          2,
+          2
+        ]
+      },
+      "errors": [
+        64,
+        704,
+        12288
+      ],
+      "flags": []
+    },
+    "none": {
+      "coverage": 262144,
+      "mask": 0,
+      "usable": 0,
+      "matches": {
+        "live": [
+          64,
+          64
+        ],
+        "out": [
+          64,
+          64
+        ],
+        "back": [
+          64,
+          64
+        ]
+      },
+      "errors": [
+        384,
+        384,
+        12288
+      ],
+      "flags": []
+    },
+    "failed": [
+      "tests"
+    ],
+    "flags": []
+  },
+  "flags": {
+    "tests": [
+      [
+        "foundations.agency.test_prediction.Prediction.test_persistent",
+        "Traceback (most recent call last):\n  File \"/project/foundations/agency/test_prediction.py\", line 9, in test_persistent\n    z = p.machine(0,63,0,63,kind)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/project/foundations/agency/prediction.py\", line 21, in machine\n    actions |= z << j\nnumpy.core._exceptions._UFuncOutputCastingError: Cannot cast ufunc 'bitwise_or' output from dtype('int64') to dtype('uint8') with casting rule 'same_kind'\n"
+      ],
+      [
+        "foundations.agency.test_prediction.Prediction.test_physical_cell",
+        "Traceback (most recent call last):\n  File \"/project/foundations/agency/test_prediction.py\", line 16, in test_physical_cell\n    z = p.machine(0,0,0,63,kind,flip=\"original\")\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/project/foundations/agency/prediction.py\", line 21, in machine\n    actions |= z << j\nnumpy.core._exceptions._UFuncOutputCastingError: Cannot cast ufunc 'bitwise_or' output from dtype('int64') to dtype('uint8') with casting rule 'same_kind'\n"
+      ]
+    ]
+  }
+}

@@ -74,6 +74,10 @@ Ask what the smallest physical world is that can supply a declared set of record
 
 In [Hidden Phase](../foundations/process_budget/realization/README.md) the cost of a normalized spatial measurement changes even when the number of predictive bits stays fixed. The [assumption inventory](../foundations/process_budget/realization/inventory.json) keeps the unrestricted receiver distinct from a proposed autonomous local mechanism.
 
+## Can an observer learn and use a rule while keeping alternatives coherent?
+
+The parallel [agency investigation](../foundations/agency/README.md) tests the physical distinction between learning, retaining coherence, correcting predictions and reusing a particular piece of matter. It supplies explicit goal registers and tries to defeat each proposed test with a simpler mechanism. Charge for the reference, work registers, communication, control, clock and physical return. Require an independent measurable consequence before crediting a hypothesis about subjective experience. Keep the [assumptions and outstanding costs](../foundations/agency/inventory.json) with each result.
+
 ## Prediction is a central simulator test
 
 **Working hypothesis.** The physical cost of prediction depends jointly on the evolution of the world, the interventions available to the observer, how accurately it acquires its inputs and how far ahead it must predict. Charge for the time, physical channels and prepared supplies used to obtain each record. Report the moment a decision becomes reliable separately from the end of the interaction. The [calibrated observer](../synthesis/consolidation/world/relational/observer/cost.md) demonstrates why those two times can differ.

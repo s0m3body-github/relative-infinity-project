@@ -83,6 +83,12 @@ Ask whether one preparation and one physical measurement can produce all the rec
 
 In the [physical receiver test](../foundations/process_budget/realization/receiver/README.md) a fixed local interaction leaves a position record. Ask separately whether the signal can be returned with the record still present. Test the returned state against a reference that could initially have been entangled with the signal. Account for the clock, the outcome copy, the remaining work registers and all detector states. Agreement on individual return probabilities can conceal a loss of coherence.
 
+## Does a particular connection matter for an action?
+
+Replace one direction of communication at a time by an independently prepared signal. Specify which statistics match, where the displaced state goes and which later gates can access it. Compare decisions at fixed interventions before averaging. In the [six-decision example](../foundations/agency/feedback.md), the change in the conditional action distribution reaches 31/32 in total variation while the pooled distribution stays identical. A relay that ignores the objective can also score highly. Test the objective and both directions independently.
+
+Include later reversals in the permitted operations. Even [identical forward states](../foundations/agency/echo.md) on every prepared input permit different returns when a decision changes the state on which each device runs its own inverse. A common reverse gate removes that difference. Report what returns with the observer and what remains in the work registers.
+
 ## Which physical distinctions can we remove?
 
 Martin Hajduch adds a fourth question to Obj, Obs and Infer. **What physical intervention can turn an inaccessible distinction into an accessible record?** Implement that intervention as dynamics within Obj. Include the preparation, alignment, energy, disturbance and possible reuse of the apparatus. Merely granting the decoder more variables cannot establish physical accessibility.

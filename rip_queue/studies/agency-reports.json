@@ -1,0 +1,29 @@
+{
+  "title": "Test single thresholds on reported experience with adverse reading intervals",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-reports-run",
+      "grid": {
+        "part": [
+          "tests",
+          "contrast",
+          "pcist-3",
+          "pcist-5",
+          "pcist-32",
+          "lzc-3",
+          "lzc-5",
+          "lzc-32"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-reports-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

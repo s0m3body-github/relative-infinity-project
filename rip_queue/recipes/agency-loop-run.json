@@ -1,0 +1,64 @@
+{
+  "title": "Intervene on either side of a reversible reply and test for a surviving path tag",
+  "description": "Intervene on either side of a reversible reply and test for a surviving path tag",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "forecast",
+        "early-goal-live",
+        "early-goal-swap",
+        "early-goal-mask",
+        "early-goal-phase",
+        "early-goal-minus",
+        "early-relay-live",
+        "early-relay-swap",
+        "early-relay-mask",
+        "early-relay-phase",
+        "early-relay-minus",
+        "early-oneway-live",
+        "early-oneway-swap",
+        "early-oneway-mask",
+        "early-oneway-phase",
+        "early-oneway-minus",
+        "early-passive-live",
+        "early-passive-swap",
+        "early-passive-mask",
+        "early-passive-phase",
+        "early-passive-minus",
+        "late-goal-live",
+        "late-goal-swap",
+        "late-goal-mask",
+        "late-goal-phase",
+        "late-goal-minus",
+        "late-relay-live",
+        "late-relay-swap",
+        "late-relay-mask",
+        "late-relay-phase",
+        "late-relay-minus",
+        "late-oneway-live",
+        "late-oneway-swap",
+        "late-oneway-mask",
+        "late-oneway-phase",
+        "late-oneway-minus",
+        "late-passive-live",
+        "late-passive-swap",
+        "late-passive-mask",
+        "late-passive-phase",
+        "late-passive-minus"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run one control",
+      "module": "foundations.agency.loop_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

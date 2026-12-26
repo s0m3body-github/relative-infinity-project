@@ -1,0 +1,64 @@
+{
+  "title": "Run a complete reversible response under a static hopping clock",
+  "description": "Run a complete reversible response under a static hopping clock",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "broken",
+        "early-1-1",
+        "early-1-4",
+        "early-1-16",
+        "early-1-64",
+        "early-2-1",
+        "early-2-4",
+        "early-2-16",
+        "early-2-64",
+        "early-4-1",
+        "early-4-4",
+        "early-4-16",
+        "early-4-64",
+        "early-8-1",
+        "early-8-4",
+        "early-8-16",
+        "early-8-64",
+        "early-16-1",
+        "early-16-4",
+        "early-16-16",
+        "early-16-64",
+        "late-1-1",
+        "late-1-4",
+        "late-1-16",
+        "late-1-64",
+        "late-2-1",
+        "late-2-4",
+        "late-2-16",
+        "late-2-64",
+        "late-4-1",
+        "late-4-4",
+        "late-4-16",
+        "late-4-64",
+        "late-8-1",
+        "late-8-4",
+        "late-8-16",
+        "late-8-64",
+        "late-16-1",
+        "late-16-4",
+        "late-16-16",
+        "late-16-64"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run one control",
+      "module": "foundations.agency.clock_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
