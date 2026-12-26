@@ -1,0 +1,41 @@
+{
+  "id": "scale-doublet.v1",
+  "study": "scale-doublet",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Vary the conversion and the shared response of a doublet while preserving the original field cost.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/doublet.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/doublet-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/doublets.json",
+  "sha256": "c06da01b8b2470b2a45e4e4834f974954ef0a41ddef7a79c5d4568c4efe4bc6a",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/README.md",
+  "requires": [
+    "scale-medium.v1"
+  ],
+  "assumptions": [
+    "source-mixture.v8",
+    "static-splitting.v8"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/internal.json",
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/medium.json",
+    "quantum/electron_current/radiation/moving/transport/stress/clock/collective/directions.json"
+  ],
+  "models": {
+    "free": [
+      "difference-cost.v8"
+    ],
+    "shared": [
+      "doublet-environment.v8"
+    ]
+  },
+  "resources": {
+    "components": "Charged and neutral fields with split interactions",
+    "preparation": "Hold the 0.98 calibration and the three charged catalogues separately.",
+    "precision": "Four gaps, two integration coordinates, both momentum kernels and every emitting level.",
+    "energy": "Positive poles, externally supported sources, no nonlinear energy balance.",
+    "duration": null,
+    "robustness": "Keep adverse variants and all earlier signed discrepancies.",
+    "reuse": null
+  }
+}

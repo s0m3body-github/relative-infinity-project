@@ -62,7 +62,8 @@ class EvidenceTest(unittest.TestCase):
                           "bound-fall.v1", "bound-source.v1", "bound-interval.v1",
                           "transverse-stress.v1", "bound-receiver.v1", "bound-refine.v1",
                           "maxwell-clock.v1", "maxwell-pitch.v1", "bound-dressing.v1",
-                          "bound-components.v1", "interval-readout.v1", "interval-switch.v1"})
+                          "bound-components.v1", "interval-readout.v1", "interval-switch.v1",
+                          "internal-transfer.v1", "scale-medium.v1", "scale-direction.v1", "scale-doublet.v1"})
         targets = self.catalogue.impact(["conformal-source"])["experiments"]
         self.assertCountEqual(targets,
                               ["emitter-stress.v1", "emitter-splitting.v1", "emitter-interval.v1",
@@ -82,6 +83,28 @@ class EvidenceTest(unittest.TestCase):
             ordered({"a": ["b"], "b": ["a"]})
         with self.assertRaises(ValueError):
             ordered({"a": ["missing"]})
+
+    def test_scale_experiments(self):
+        lab = self.catalogue
+        self.assertLess(replay(lab, "internal-transfer.v1")["forward"][0], -16.)
+        self.assertEqual(replay(lab, "scale-medium.v1")["spectra"], 30)
+        self.assertEqual(replay(lab, "scale-direction.v1")["pairs"], 1728)
+        self.assertLess(replay(lab, "scale-doublet.v1")["shared"], 1e-6)
+        for name, path in (
+                ("internal-transfer", ("rest-3-fine", "charges", 0, 0)),
+                ("scale-medium", ("internal-1-cut", "nullity")),
+                ("scale-medium", ("local-3-source2", "cases", 1, "samples", 0, 3)),
+                ("scale-direction", ("1-2", "values", 0, 2)),
+                ("scale-direction", ("optical", "observations", 0, "rows", 2, "residual")),
+                ("scale-doublet", ("internal-3-base-fine", "variants", "both", "samples",
+                                   "30-8", "energy", 2, 1))):
+            spoiled = deepcopy(lab)
+            node = spoiled.studies[name+".v1"].record["results"]
+            for key in path[:-1]:
+                node = node[key]
+            node[path[-1]] += 1
+            with self.assertRaises(ValueError, msg=str(path)):
+                replay(spoiled, name+".v1")
 
     def test_contact_and_switch(self):
         lab = self.catalogue
@@ -186,7 +209,9 @@ class EvidenceTest(unittest.TestCase):
                               ["bound-beat.v1", "bound-fall.v1", "bound-interval.v1",
                                "bound-source.v1", "bound-receiver.v1", "bound-refine.v1",
                                "maxwell-clock.v1", "maxwell-pitch.v1", "bound-dressing.v1",
-                               "bound-components.v1", "interval-readout.v1", "interval-switch.v1"])
+                               "bound-components.v1", "interval-readout.v1", "interval-switch.v1",
+                               "internal-transfer.v1", "scale-medium.v1", "scale-direction.v1",
+                               "scale-doublet.v1"])
         self.assertEqual(lab.impact(["local-branch.v2"])["experiments"], ["bound-fall.v1"])
         self.assertEqual(replay(lab, "bound-interval.v1")["doublets"], 126)
         self.assertLess(replay(lab, "bound-source.v1")["composition_ceiling"], 1.)

@@ -1,0 +1,38 @@
+{
+  "id": "internal-transfer.v1",
+  "study": "internal-transfer",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Compare relative momentum exchange with the earlier binding approximation using the same unsplit calibration.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/protocol.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/forecast-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/internal.json",
+  "sha256": "5d68d24c30f093aac89659c4ad80d40a6c4598ec32b6d293df687361e1ddc311",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/collective/README.md",
+  "requires": [
+    "bound-dressing.v1"
+  ],
+  "assumptions": [
+    "unsplit-pole.v8"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/records/source.json"
+  ],
+  "models": {
+    "instantaneous": [
+      "instantaneous-rung.v8"
+    ],
+    "contact": [
+      "local-binding.v7"
+    ]
+  },
+  "resources": {
+    "components": "Charged and neutral fields with split interactions",
+    "preparation": "Hold the 0.98 calibration and the three charged catalogues separately.",
+    "precision": "Signed eigenvalue derivatives, two moving momenta, three orders and two tangent scales.",
+    "energy": "Positive poles, externally supported sources, no nonlinear energy balance.",
+    "duration": null,
+    "robustness": "Keep adverse variants and all earlier signed discrepancies.",
+    "reuse": null
+  }
+}
