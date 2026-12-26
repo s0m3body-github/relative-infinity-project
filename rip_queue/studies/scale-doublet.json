@@ -1,0 +1,71 @@
+{
+  "title": "Constrain changes in a neutral doublet without adjusting its flat couplings",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "scale-doublet-run",
+      "grid": {
+        "part": [
+          "tests",
+          "control",
+          "local-1-base-fine",
+          "local-1-base-wide",
+          "local-1-half-fine",
+          "local-1-half-wide",
+          "local-1-small-fine",
+          "local-1-small-wide",
+          "local-1-tiny-fine",
+          "local-1-tiny-wide",
+          "local-2-base-fine",
+          "local-2-base-wide",
+          "local-2-half-fine",
+          "local-2-half-wide",
+          "local-2-small-fine",
+          "local-2-small-wide",
+          "local-2-tiny-fine",
+          "local-2-tiny-wide",
+          "local-3-base-fine",
+          "local-3-base-wide",
+          "local-3-half-fine",
+          "local-3-half-wide",
+          "local-3-small-fine",
+          "local-3-small-wide",
+          "local-3-tiny-fine",
+          "local-3-tiny-wide",
+          "internal-1-base-fine",
+          "internal-1-base-wide",
+          "internal-1-half-fine",
+          "internal-1-half-wide",
+          "internal-1-small-fine",
+          "internal-1-small-wide",
+          "internal-1-tiny-fine",
+          "internal-1-tiny-wide",
+          "internal-2-base-fine",
+          "internal-2-base-wide",
+          "internal-2-half-fine",
+          "internal-2-half-wide",
+          "internal-2-small-fine",
+          "internal-2-small-wide",
+          "internal-2-tiny-fine",
+          "internal-2-tiny-wide",
+          "internal-3-base-fine",
+          "internal-3-base-wide",
+          "internal-3-half-fine",
+          "internal-3-half-wide",
+          "internal-3-small-fine",
+          "internal-3-small-wide",
+          "internal-3-tiny-fine",
+          "internal-3-tiny-wide"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "scale-doublet-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
