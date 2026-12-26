@@ -1,0 +1,57 @@
+# Relative Infinity™ simulator architecture
+
+A change to a physical law should be easy to test and hard to hide. Start from a measured quantity, trace its prediction to its inputs, replace one assumption and compare the resulting signed readings. Keep the old result available to challenge the replacement.
+
+[Run the verification tools](simulator/lab/README.md) · [Research programme](simulator/programme.md) · [Measurement register](simulator/measurement-results.md) · [Review evidence](simulator/lab/review.md)
+
+## Two paths through the simulator
+
+```mermaid
+flowchart TD
+    P[Independent preparation and calibration] --> L[Physical law]
+    L --> D[Evolution or rate]
+    S[Numerical method] --> D
+    D --> R[Accessible physical record]
+    R --> I[Inference]
+    R --> C[Comparison]
+    P --> B[Calibrated reference]
+    B --> C
+    T[Measured target and uncertainty] --> C
+    C --> V[Versioned evidence and adverse controls]
+```
+
+A simulated observer obtains its record by interacting with its surroundings. The [observer interface](simulator/observation.md) selects the observer state after a common evolution, reads its memory and restricts inference to that record. A physical implementation of inference must itself participate in the evolution. A measurement replay can instead use an external reduction, as the ion example does. Its scoring routine has access to the experimental target. The prediction functions receive only the independent preparation.
+
+## What lives where
+
+| Responsibility | Entry point | Boundary |
+| --- | --- | --- |
+| Scientific question and original evidence | [Research](research.md) and each domain study | Keep the measured record, protocol, forecasts, failed attempts and original reproduction paths together. |
+| Preparation and observable contracts | [Typed values](simulator/lab/contracts.py) | Pass explicit immutable values into each calculation. Keep units on the experiment record. |
+| Laws and numerical methods | [Models](simulator/lab/models.py) and [solvers](simulator/lab/solvers.py) | Swap a physical coupling without changing the angular integrator, or change the integrator at fixed coupling. |
+| Observation, inference and validation | [Physical observer](simulator/observation.py), [lifetime reduction](simulator/lab/observation.py) and [scoring](simulator/lab/validation.py) | Separate information available to the observer from the analyst's controls. |
+| Reference predictions | [Kinematic reference](simulator/lab/references.py) and domain providers | Apply the same inputs, units and decision rule to each proposed law and reference. |
+| Experiment identity | [Versioned specifications](simulator/lab/specs) and [named providers](simulator/lab/providers) | Each active measurement ID resolves to one callable. Select a case by name. Archive order is used only to reproduce prior reports. |
+| Provenance and change review | [Catalogue](simulator/lab/catalogue.py) and [dependency index](simulator/lab/index.py) | Track scientific assumptions separately from software imports. Report missing assignments. |
+| Execution | [Study definition](rip_queue/studies/architecture-review.json) and [queue adapter](rip_queue/architecture_review.py) | Jobs and receipts stay outside the portable calculation. All research runs use the shared scheduler in the project environment. |
+| Publication | [Catalogue](repo/publication/catalog.md) and study ledgers | Cite the exact forecast, preparation, revision and evidence. Keep released editions reproducible. |
+
+## Current migration boundary
+
+The 261 historical comparisons now have named providers in five groups. The [original positional dispatch](simulator/evidence.py) remains a frozen reproduction target. For every preparation the review compares complete normalized reports by case and in aggregate. The two paths share physical implementations. Agreement verifies migration fidelity.
+
+Five studies also have explicit versioned contracts. They cover measured ion clocks, four microwave comparisons and three mathematical binding studies. The portable ion replay separates two couplings, two integration methods, an external reference and the target. The binding adapters check archived numerical evidence. Follow the [original binding reproduction](quantum/electron_current/radiation/moving/transport/README.md#try-the-test) to integrate again.
+
+The historical [assumption inventory](synthesis/consolidation/world/relational/inventory.json) explicitly links two measured case IDs to mechanisms. A provider identifies the code that runs. Establishing what that code assumes requires a scientific review. An empty mapping appears as `null`. The many studies in the scheduler cover a wider range of research than these five contracts.
+
+## Change policy
+
+1. Work on `main`. Synchronize before editing and again before publishing. Retain the current public path for each issued forecast and dataset. Keep disposable runs, plots and checkout material in ignored `build/`.
+2. Fix the physical preparation, calibration, target, uncertainty, applicable domain and rejection test. Timestamp prospective forecasts before testing. Write the adverse test first.
+3. Put new physical calculations beside their domain. Give each new study a stable ID and a portable adapter. Keep imports pointing from execution toward the calculation. The [structural check](.github/workflows/structure.yml) checks published files, import boundaries, queue definitions and existing versioned specifications.
+4. Review the [impact plan](simulator/lab/README.md#trace-a-change). Verify the affected studies and their controls. Compare all historical cases in both preparations when changing a shared rule. Retain both the initial failure and the successor.
+5. For a simplification, account for assumptions, fitted parameters, exceptions, apparatus, preparation, precision, energy and momentum, duration, robustness and reuse. Mark unknown costs explicitly. A successful test of one apparatus grants no credit toward a joint physical theory until the same mechanism passes the other required observations.
+
+## What a successful review establishes
+
+A completed job establishes execution. A successful regression establishes reproduction within specified tolerances. An empirical comparison tests its stated prediction. A mathematical control can refute a mechanism even when its fitted readings pass. External confirmation, a common law across experiments and evidence for new physics each require separate work.

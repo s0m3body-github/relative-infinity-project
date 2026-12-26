@@ -1,0 +1,28 @@
+{
+  "title": "Check structure, portable evidence, dependency coverage or study tests",
+  "description": "Check structure, portable evidence, dependency coverage or study tests",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "policy",
+        "portable",
+        "impact",
+        "study-tests",
+        "routes-ideal",
+        "routes-stage-survival"
+      ],
+      "default": "policy"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check structure, portable evidence, dependency coverage or study tests",
+      "module": "rip_queue.architecture_review",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

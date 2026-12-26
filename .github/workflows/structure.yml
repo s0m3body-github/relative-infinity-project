@@ -1,0 +1,29 @@
+name: Check research structure
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check published sources, layer boundaries and scheduler definitions
+        run: python3 -S -m simulator.lab lint
+      - name: Require new versions for changed experimental contracts
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          set -euo pipefail
+          if [[ "$BASE" =~ ^0+$ ]]; then exit 0; fi
+          git fetch --no-tags --depth=1 "https://github.com/$GITHUB_REPOSITORY.git" "$BASE"
+          git diff --exit-code --no-renames --diff-filter=DMT "$BASE" HEAD -- 'simulator/lab/specs/*.v*.json'

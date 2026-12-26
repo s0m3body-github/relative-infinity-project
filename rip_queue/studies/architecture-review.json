@@ -1,0 +1,58 @@
+{
+  "title": "Verify experiment boundaries, adverse controls and both simulator preparations",
+  "stages": [
+    {
+      "name": "modules",
+      "recipe": "architecture-check",
+      "grid": {
+        "part": [
+          "policy",
+          "portable",
+          "impact",
+          "study-tests",
+          "routes-ideal",
+          "routes-stage-survival"
+        ]
+      }
+    },
+    {
+      "name": "suite",
+      "recipe": "simulator-tests",
+      "grid": {}
+    },
+    {
+      "name": "measure",
+      "recipe": "measurement-replay",
+      "grid": {
+        "case": [
+          "all"
+        ],
+        "preparation": [
+          "ideal",
+          "stage-survival"
+        ]
+      }
+    },
+    {
+      "name": "priorities",
+      "recipe": "parity-register",
+      "grid": {
+        "preparation": [
+          "ideal",
+          "stage-survival"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "architecture-score",
+      "grid": {},
+      "after": [
+        "modules",
+        "suite",
+        "measure",
+        "priorities"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+# Reproduce and change an experiment
+
+[Architecture](../../ARCHITECTURE.md) · [Verification record](review.md) · [Experiment contracts](specs) · [Measured cases](../measurement-results.csv)
+
+## Portable checks
+
+From the repository root with Python 3.12, an external reviewer can inspect the contracts and replay selected calculations using only the standard library. The project cluster runs these commands through [architecture-review](../../rip_queue/studies/architecture-review.json).
+
+```sh
+python3 -S -m simulator.lab lint
+python3 -S -m simulator.lab list
+python3 -S -m simulator.lab cases madison-strontium-clock-gradient
+python3 -S -m simulator.lab verify
+python3 -S -m simulator.lab verify emitter-stability.v1 emitter-frame.v1
+```
+
+`lint` checks the archived digests, declared paths, trial coverage, dependency graph, selected module import rules, measurement register and scheduler definitions. The public checkout contains the operator recipe descriptions but omits their deployment code. The structural report identifies those exceptions. The import rules are static engineering checks. They do not prove physical isolation.
+
+`verify` reports the reproduction method for each study. A reproduction can succeed while a physical comparison returns `GAP`. A changed control, unresolved decision, missing receipt or broken input hash fails the check. The original paper or laboratory data must be checked separately against the published extraction.
+
+| Experiment | Work performed | Control retained |
+| --- | --- | --- |
+| [Ion clocks](specs/emitter-ring.v1.json) | Reintegrate two continuum angular densities with composite Simpson and three-point Gauss rules. Compare both against archived finite-grid readings and the conventional lifetime. | Laboratory-only coupling misses both measured clocks. The two rest calibrations for the second ion use one observation. |
+| [Microwave scattering](specs/mirror-hoi.v1.json) | Recompute four comparisons and compare every signed residual with its archive. | Coherent-power discrepancy and the original photon-correlation discrepancy. |
+| [Binding transport](specs/emitter-transport.v1.json) | Check the archived 120-case grid and 720 perturbations. | Preserve the earlier coarse slope failure in the [original ledger](../../quantum/electron_current/radiation/moving/transport/records/README.md). |
+| [Stability](specs/emitter-stability.v1.json) | Inspect the negative squared frequencies and rescore the filter and hopping controls using decimal arithmetic. | The additional filter-only check failed. The combined forecast passed. |
+| [Two frames](specs/emitter-frame.v1.json) | Rescore 36 frame and current comparisons across six configurations. | Keep one retrospective configuration separate from the five withheld ones. |
+
+## Full measurement replay
+
+Use the [simulator environment](../README.md) for studies with additional dependencies. These commands illustrate the public interface. Researchers using the project infrastructure submit the study through the scheduler.
+
+```sh
+python3 -m simulator.lab register ideal --case swap-revival
+python3 -m simulator.lab register ideal
+python3 -m simulator.lab register stage-survival
+```
+
+A single case returns its original report with signed residuals. A complete run checks both verdicts, the source, criterion and count at each ID. It emits SHA-256 digests of the normalized JSON for each case and the complete ordered report. The scheduled reducer compares these with the original dispatcher on the same revision. It also checks the historical report hashes and the independent priority register. The four microwave cases remain a supplement.
+
+The [historical table](../measurement-results.csv) gives a publication URL or a list of URLs in 13 cases where the original executable report supplies a source description. The [exact report captions](specs/source-labels.json) come from the original dispatcher. The catalogue retains both fields as `source` and `report_source`. The table and the captions have separate digest checks. A different caption still fails verification.
+
+## Trace a change
+
+```sh
+python3 -S -m simulator.lab plan scalar-pole
+python3 -S -m simulator.lab plan simulator/lab/models.py
+python3 -S -m simulator.lab plan quantum/electron_current/radiation/moving/transport/precision.py
+```
+
+The `scientific` section follows declared inputs, assumptions and predecessor experiments into their evidence files and publications. The `scalar-pole` query reaches the transport, stability and frame studies. The wider software search follows imports into potential tests, named providers, recipes and studies. A common reporting function can require several tests even when only one claim changes. Evaluate indirect file reads and dynamic dispatch manually. Unmapped changes need review. The planner makes no submissions.
+
+## Replacing a model
+
+The [ion adapter](ions.py) supplies the cooler factor and rest-time calibration to a coupling, an averaging method and an independent time-dilation reference. They have no measured lifetime argument. Only the scorer receives that target. For direction cosine $x$, let $d=1-\beta x$. The respective densities averaged over $[-1,1]$ are $1/(\gamma^3 d^2)$ and $1/(\gamma^5 d^4)$. Their analytic means are $1/\gamma$ and $(4\gamma-1/\gamma)/3$. Both quadratures use 1,024 and 2,048 panels. A relative discrepancy above $10^{-9}$ against refinement or the analytic rate stops the calculation.
+
+The signed residual is predicted minus measured. The decision margin is twice the propagated combined error minus the absolute residual. The implementation also checks the linear error sum. It refuses to decide if the numerical allowance reaches either margin. This allowance compares refinements and an analytic limit using floating-point arithmetic. It is an engineering check, without a rigorous rounding enclosure. The replay covers tabulated rest times and the low-frequency limit. The earlier finite-mass, spectroscopic and high-frequency checks remain in the [original study](../../quantum/electron_current/radiation/moving/runs.md).
+
+To add an alternative, write its adverse test first and keep both existing functions. Supply the same preparation, integration rules and criteria. Record the added and removed assumptions in the [inventory](specs/assumptions.json). The [comparison](validation.py) reports costs and lost settings. An eligibility flag invites further review. Scientific simplification requires a separate joint test.
+
+## Adding studies
+
+* Give each experiment a versioned specification in [specs](specs). State its scope, kind, measurement or mathematical benchmark, parent studies, receipt, input paths, assumptions and evidence digest. Keep prior versions and the original bytes of their inputs recoverable.
+* Define the portable adapter in the domain or in [experiments.py](experiments.py). Register only explicit code. Do not execute paths supplied by a dataset. The present archive adapter expects the trial and review structure of the five enrolled studies. Add a separate adapter and tests for a different archive format.
+* Keep the historical 261 cases frozen. A new measured case enters a supplement or a new version of the register. Use a named provider in [providers](providers). Route by case ID, check the returned identity and test both preparations.
+* Keep scheduler and machine configuration outside the calculation. Store ordinary outputs under `build/`. Publish the selected evidence, review decisions and reproducible commands alongside the study.

@@ -8,6 +8,8 @@ The central project is to build an executable physical theory. Martin Hajduch as
 
 ## Simplification must preserve robustness
 
+Trace an assumption to the experiments, evidence and publications that use it through the [architecture and dependency guide](../ARCHITECTURE.md). The [ion comparison](lab/specs/emitter-ring.v1.json) records the costs that remain unknown when one magnetic coupling replaces another.
+
 Use the same predictions, error contract and adverse controls before and after each proposed simplification. Compare **components, preparation, precision, energy and momentum, duration, robustness and reuse**. Include discarded records, prepared links, references, clocks, position correlations, lookup costs and replacement supplies. Report what must be accurate independently and where the cost moves. A shorter description or smaller live register can increase the precision or material consumed on every operation.
 
 For near-critical events preserve signed decision margins alongside conservation diagnostics. Require independent evidence for the branch and enough time to finish. Keep unresolved intervals and every wrong coarse branch. A change to the physical reader may alter the earliest usable isolation time even when acquisition is held fixed. The [regeneration and single-counter study](../synthesis/consolidation/world/relational/observer/regeneration.md) and [instrument manufacturing checks](../synthesis/consolidation/world/relational/observer/regeneration-runs.md) test these criteria.

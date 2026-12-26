@@ -16,6 +16,8 @@ The [moving-ion test](quantum/electron_current/radiation/moving/README.md) asks 
 
 **The observer is part of the world.** Our [working foundations](simulator/observation.md) distinguish the physical observer, the record it acquires and what it can infer. A single evolution has to produce the event, the interaction and the stored record. No observer can use information without a physical path by which to acquire it. Whether all objective reality is calculable remains a separate research hypothesis.
 
+The [simulator architecture](ARCHITECTURE.md) connects a proposed rule to the calculation, the instrument and the signed measurement. The [verification guide](simulator/lab/README.md) shows how to follow a change into its tests and earlier results.
+
 **Which physical intervention could reveal a hidden distinction?** Before simplifying a state description, investigate its consequences under admissible future interactions. The [memory experiment](synthesis/consolidation/world/relational/observer/phase.md) shows why. A phase hidden from the original reader can redirect a later body and even change a memory after reset.
 
 **Can this work without an independently observable universal time?** We can use a parameter to advance the equations and then change that parameter or use a different clock. The test is whether the same physical records follow once calibration, missed cycles and the disturbance caused by measurement are accounted for. A hidden variable earns empirical support when it has a distinguishable consequence.

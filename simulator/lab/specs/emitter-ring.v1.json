@@ -1,0 +1,43 @@
+{
+  "id": "emitter-ring.v1",
+  "study": "emitter-ring",
+  "kind": "measurement",
+  "mode": "continuum",
+  "scope": "Conditional transfer from independent rest times to two laboratory lifetimes. Additional rest calibration reuses the second observation.",
+  "protocol": "quantum/electron_current/radiation/moving/ring-protocol.md",
+  "receipt": "quantum/electron_current/radiation/moving/ring-push.json",
+  "archive": "quantum/electron_current/radiation/moving/emitter-ring.json",
+  "sha256": "b64affedd22d45bbe30466b139172f57697cdedfdda138752c63f6591ac3a1dc",
+  "publication": "quantum/electron_current/radiation/moving/README.md",
+  "requires": [],
+  "assumptions": [
+    "cooler",
+    "rest-times",
+    "isotropic",
+    "quadrature-errors",
+    "soft-shell"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/bismuth.json"
+  ],
+  "models": {
+    "laboratory": [
+      "lab-vertex"
+    ],
+    "comoving": [
+      "boost-vertex"
+    ],
+    "standard": [
+      "inertial-time"
+    ]
+  },
+  "resources": {
+    "components": "Two ion beams and the same cooler protocol",
+    "preparation": "Two Lorentz factors and three tabulated rest-time calibrations",
+    "precision": "Reported errors per ion and 1e-9 relative rate refinement",
+    "energy": null,
+    "duration": null,
+    "robustness": "Alternative rest time for the lithium-like ion and linear uncertainty sum",
+    "reuse": null
+  }
+}

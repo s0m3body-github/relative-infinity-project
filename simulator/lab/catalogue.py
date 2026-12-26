@@ -1,0 +1,157 @@
+"""Versioned contracts. Read the original pinned evidence without rewriting it."""
+from dataclasses import dataclass
+from hashlib import sha256
+import json
+from pathlib import Path
+import re
+
+ROOT = Path(__file__).resolve().parents[2]
+SPECS = Path(__file__).with_name("specs")
+RESOURCES = {"components", "preparation", "precision", "energy", "duration", "robustness", "reuse"}
+
+
+def unique(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"Duplicate key {key}")
+        result[key] = value
+    return result
+
+
+def read(path):
+    return json.loads(path.read_bytes(), object_pairs_hook=unique)
+
+
+def contained(root, name):
+    path = (root/name).resolve()
+    if not name or Path(name).is_absolute() or not path.is_relative_to(root) or not path.is_file():
+        raise ValueError(f"Missing or uncontained file {name}")
+    return path
+
+
+def verify_pin(root, name, digest):
+    path = contained(root, name)
+    if sha256(path.read_bytes()).hexdigest() != digest:
+        raise ValueError(f"Changed input {name}. Preserve the original and issue a new version.")
+    return path
+
+
+def ordered(graph):
+    """Parents before downstream uses. Fail on missing vertices and cycles."""
+    done = []
+    while len(done) < len(graph):
+        ready = sorted(k for k, deps in graph.items() if k not in done and set(deps) <= set(done))
+        if not ready:
+            raise ValueError(f"Unresolved dependencies {sorted(set(graph) - set(done))}")
+        done.extend(ready)
+    return done
+
+
+@dataclass(frozen=True)
+class Study:
+    spec: dict
+    record: dict
+    paths: frozenset[str]
+    terms: frozenset[str]
+
+    @property
+    def id(self):
+        return self.spec["id"]
+
+    def describe(self):
+        spec = self.spec
+        return dict(id=self.id, kind=spec["kind"], mode=spec["mode"], scope=spec["scope"],
+                    protocol=spec["protocol"], forecast=read(ROOT/spec["receipt"])["after"],
+                    assumptions=sorted(self.terms), requires=spec["requires"],
+                    archive=spec["archive"], sha256=spec["sha256"],
+                    publication=spec["publication"], sources=sorted(self.paths),
+                    study=spec["study"])
+
+
+@dataclass(frozen=True)
+class Catalogue:
+    studies: dict[str, Study]
+    assumptions: dict[str, list[str]]
+
+    def impact(self, changes):
+        pending = set(changes)
+        selected = {}
+        for name, item in self.studies.items():
+            direct = set(changes) & (item.paths | item.terms | {name})
+            pending -= direct
+            parents = set(item.spec["requires"]) & selected.keys()
+            if parents or direct:
+                selected[name] = sorted(direct | parents)
+        affected = [self.studies[name].spec for name in selected]
+        return dict(experiments=list(selected), reasons=selected,
+                    archives=[s["archive"] for s in affected],
+                    studies=[s["study"] for s in affected],
+                    publications=sorted({s["publication"] for s in affected}),
+                    unmapped=sorted(pending))
+
+
+def load(*, verify=True):
+    assumptions = read(SPECS/"assumptions.json")
+    for term, (kind, text) in assumptions.items():
+        if kind not in {"law", "apparatus", "calibration", "fit", "criterion", "limit",
+                        "exception", "initial"} or not text:
+            raise ValueError(f"Invalid assumption {term}")
+    baseline = read(SPECS/"register.json")
+    if verify:
+        verify_pin(ROOT, baseline["table"], baseline["sha256"])
+        for field in ("priorities", "reports", "source_labels"):
+            verify_pin(ROOT, baseline[field], baseline[field + "_sha256"])
+        contained(ROOT, baseline["inventory"])
+    specs = {p.stem: read(p) for p in sorted(SPECS.glob("*.v*.json"))}
+    studies = {}
+    for key in ordered({k: s["requires"] for k, s in specs.items()}):
+        s = specs[key]
+        if (key != s["id"] or not re.fullmatch(r"[a-z][a-z0-9-]*\.v[1-9]\d*", key)
+                or key.split(".")[0] != s["study"] or not s["scope"]
+                or s["kind"] not in ("measurement", "mathematical")
+                or s["mode"] not in ("continuum", "archive", "supplement")):
+            raise ValueError(f"Invalid experiment {key}")
+        terms = set(s["assumptions"])
+        for parent in s["requires"]:
+            terms.update(studies[parent].terms)
+        for group in s.get("models", {}).values():
+            terms.update(group)
+        if not terms or not terms <= assumptions.keys():
+            raise ValueError(f"Missing assumptions in {key}")
+        if "models" in s and set(s["resources"]) != RESOURCES:
+            raise ValueError(f"Incomplete resource inventory in {key}")
+        archive = verify_pin(ROOT, s["archive"], s["sha256"])
+        data = read(archive)
+        pins = data["sources"]
+        if not {s["protocol"], s["receipt"], *s.get("inputs", [])} <= pins.keys():
+            raise ValueError(f"Unpinned forecast or input in {key}")
+        if verify:
+            for name, digest in pins.items():
+                verify_pin(ROOT, name, digest)
+        study_path = "rip_queue/studies/" + s["study"] + ".json"
+        stages = read(contained(ROOT, study_path))["stages"]
+        trials = stages[0]["grid"]["part"]
+        if (len(trials) != len(set(trials)) or set(trials) != data["results"].keys()
+                or len(trials) != len(data["inputs"])):
+            raise ValueError(f"Trial or receipt coverage differs in {key}")
+        flags = {part: row["flags"] for part, row in data["results"].items() if row["flags"]}
+        if flags != data["flags"] or data["audit"]["flags"]:
+            raise ValueError(f"Unaccounted flags in {key}")
+        paths = {study_path, s["archive"], s["publication"], *pins,
+                 f"simulator/lab/specs/{key}.json", "simulator/lab/specs/assumptions.json"}
+        for step in stages:
+            paths.add("rip_queue/recipes/" + step["recipe"] + ".json")
+        if verify:
+            for name in paths:
+                contained(ROOT, name)
+        paths.update({"simulator/lab/catalogue.py", "simulator/lab/experiments.py"})
+        if s["mode"] == "archive":
+            paths.add("simulator/lab/binding.py")
+        if s["mode"] == "continuum":
+            paths.update(f"simulator/lab/{m}.py" for m in
+                         ("contracts", "models", "solvers", "observation", "references", "ions", "validation"))
+        studies[key] = Study(s, data, frozenset(paths), frozenset(terms))
+    if not studies:
+        raise ValueError("Empty experiment catalogue")
+    return Catalogue(studies, assumptions)

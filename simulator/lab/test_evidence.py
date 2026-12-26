@@ -1,0 +1,96 @@
+"""Adverse controls for the experiment boundary, independent of scheduler availability."""
+from copy import deepcopy
+from pathlib import Path
+import tempfile
+import unittest
+
+from .catalogue import ROOT, load, verify_pin, ordered
+from .experiments import replay
+from .binding import stability
+from .validation import check_register, register_index
+from .policy import check_imports
+
+
+class EvidenceTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.catalogue = load()
+
+    def test_changed_evidence_and_uncontained_paths_rejected(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root/"result").write_bytes(b"edited")
+            with self.assertRaises(ValueError):
+                verify_pin(root, "result", "0"*64)
+            with self.assertRaises(ValueError):
+                verify_pin(root, "../result", "0"*64)
+
+    def test_theory_and_solver_cannot_import_fixtures_or_queue(self):
+        for source in ("from .experiments import replay", "import rip_queue",
+                       "from simulator import evidence", "from pathlib import Path"):
+            with self.assertRaises(ValueError):
+                check_imports("models", source)
+        check_imports("models", "from math import sqrt")
+
+    def test_impact_follows_hypothesis_and_publication(self):
+        affected = self.catalogue.impact(["scalar-pole"])
+        self.assertEqual(set(affected["experiments"]),
+                         {"emitter-transport.v1", "emitter-stability.v1", "emitter-frame.v1"})
+        self.assertTrue(any(p.endswith("transport/README.md") for p in affected["publications"]))
+        path = "quantum/electron_current/radiation/moving/bismuth.json"
+        self.assertEqual(self.catalogue.impact([path])["experiments"], ["emitter-ring.v1"])
+        self.assertEqual(self.catalogue.impact(["missing"])["unmapped"], ["missing"])
+        with self.assertRaises(ValueError):
+            ordered({"a": ["b"], "b": ["a"]})
+        with self.assertRaises(ValueError):
+            ordered({"a": ["missing"]})
+
+    def test_failed_controls_are_mandatory(self):
+        study = self.catalogue.studies["emitter-stability.v1"]
+        data = deepcopy(study.record)
+        self.assertEqual(stability(data)["filter"], "GAP")
+        data["results"]["charge"]["fine"]["tests"]["filter"]["error"] = 0
+        with self.assertRaises(ValueError):
+            stability(data)
+
+    def test_two_methods_and_archived_decisions(self):
+        report = replay(self.catalogue, "emitter-ring.v1")
+        self.assertEqual(len(report["rows"]), 3)
+        self.assertEqual(report["rows"][0]["models"]["laboratory"]["verdict"], "GAP")
+        self.assertFalse(report["comparison"]["eligible_for_review"])
+        self.assertIn("energy", report["comparison"]["unpriced"])
+        self.assertEqual(replay(self.catalogue, "emitter-frame.v1")["withheld"], 5)
+
+    def test_equal_totals_do_not_justify_changed_individual_outcomes(self):
+        import csv
+        with (ROOT/"simulator/measurement-results.csv").open(newline="") as stream:
+            readings = [dict(case=r["case"], reference=r["reference_verdict"],
+                             candidate=r["hajduch_verdict"], counts=int(r["records"]),
+                             criterion=r["criterion"], source=r["source"])
+                        for r in csv.DictReader(stream) if r["preparation"] == "ideal"]
+        index = register_index()
+        for r in readings:
+            r["source"] = index[r["case"]]["preparations"]["ideal"]["report_source"]
+        self.assertEqual(check_register("ideal", readings)["cases"], 261)
+        i = next(i for i, row in enumerate(readings) if row["candidate"] == "GAP")
+        readings[0]["candidate"], readings[i]["candidate"] = "GAP", "PASS"
+        with self.assertRaises(ValueError):
+            check_register("ideal", readings)
+        with self.assertRaises(ValueError):
+            check_register("ideal", readings[1:] + readings[1:2])
+
+    def test_explicit_and_unmapped_historical_dependencies_stay_distinct(self):
+        cases = register_index()
+        self.assertIn("gravimeters", cases["madison-strontium-clock-gradient"]["dependencies"])
+        self.assertIsNone(cases["swap-revival"]["dependencies"])
+        self.assertEqual(len(cases["swap-revival"]["preparations"]), 2)
+
+    def test_csv_locator_and_report_caption_are_separately_fixed(self):
+        case = register_index()["act-electron-field-lensing"]["preparations"]["ideal"]
+        self.assertIn("lambda.gsfc.nasa.gov", case["source"])
+        self.assertTrue(case["report_source"].startswith("ACT DR6 v1.2"))
+
+    def test_reference_and_supplement_are_scored_independently(self):
+        scores = replay(self.catalogue, "mirror-hoi.v1")["decisions"]
+        self.assertEqual(scores["hoi-coherent-power"], ["GAP", "PASS"])
+        self.assertEqual(scores["hoi-photon-correlations"], ["GAP", "GAP"])
