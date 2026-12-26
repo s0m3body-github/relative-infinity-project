@@ -43,6 +43,8 @@ python3 -S -m simulator.lab intervene minimal-scalar-stress.v4 --replace-with im
 | [Bound clock](specs/bound-beat.v1.json) | Check four relative phases, a switched bias and receiver populations. | Identity, no contact, dephasing and disturbance. |
 | [Held and released levels](specs/bound-fall.v1.json) | Extract rates from held phases and motion from centroids. | Fixed conversion reverses the clock shift and leaves only a small acceleration difference. |
 | [Neutral source](specs/bound-source.v1.json) | Verify static packet forces and range, and bracket positive density couplings with rational arithmetic. | The tuned pole fails composition and further strengthening loses stability. |
+| [Source-driven clock](specs/bound-receiver.v1.json) | Restore the raw potential, check the signed minimax bound and reconstruct phases from the blank. | Preserve the opposite sign and nine coarse pitch failures. |
+| [Finer clock and finite distance](specs/bound-refine.v1.json) | Check implicit derivatives, finer readings and projected elastic phases. | Each distance giving one clock the unit ratio fails on the other. |
 | [Three radial stations](specs/radial-exterior.v1.json) | Reintegrate distances from saved station coordinates. Reconstruct the bending coefficients from signed angles. | Equal coordinate spacing fakes a signal. A two-check clock is optically degenerate with a different ruler. |
 | [Transverse stress](specs/transverse-stress.v1.json) | Check longitudinal conservation, pressure moments, pole slopes and the Coulomb angular integral. | Omitting binding or field stress spoils balance. Keep the failed printed formula distinct from its proposed replacement. |
 

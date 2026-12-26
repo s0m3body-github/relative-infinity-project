@@ -11,6 +11,7 @@ SPECS = Path(__file__).with_name("specs")
 RESOURCES = {"components", "preparation", "precision", "energy", "duration", "robustness", "reuse"}
 MATRIX = "simulator/lab/specs/matrix.v1.json"
 PINS = {
+    "assumptions.v5.json": "ed0e4a28100a3bdb55bca99fc8c73588b31d359b298f0e3a5b8dad33c895c1aa",
     "assumptions.v4.json": "f8394c2a80979942caaf6b753a7688e9b54c21a775f6471d237164be3ad8f281",
     "assumptions.v3.json": "4d2b535c5479346f77dea73dcf251b9638388c4f73d2adc510f1c13868e7c278",
     "assumptions.v2.json": "e76c46f9a5283f2df3c51d7025ef1529570f7695ba719a2dab5a3849da58c6a1",
@@ -238,6 +239,8 @@ def load(*, verify=True):
             paths.add("simulator/lab/binding.py")
             if s["study"].startswith("bound-"):
                 paths.add("simulator/lab/bound.py")
+            if s["study"] in ("bound-receiver", "bound-refine"):
+                paths.add("simulator/lab/receiver.py")
         if s["mode"] == "continuum":
             paths.update(f"simulator/lab/{m}.py" for m in
                          ("contracts", "models", "solvers", "observation", "references", "ions", "validation"))

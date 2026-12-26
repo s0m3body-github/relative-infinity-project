@@ -60,7 +60,7 @@ class EvidenceTest(unittest.TestCase):
                           "emitter-stress.v1", "emitter-splitting.v1", "emitter-interval.v1",
                           "emitter-metric.v1", "emitter-pitch.v1", "bound-beat.v1",
                           "bound-fall.v1", "bound-source.v1", "bound-interval.v1",
-                          "transverse-stress.v1"})
+                          "transverse-stress.v1", "bound-receiver.v1", "bound-refine.v1"})
         targets = self.catalogue.impact(["conformal-source"])["experiments"]
         self.assertCountEqual(targets,
                               ["emitter-stress.v1", "emitter-splitting.v1", "emitter-interval.v1",
@@ -135,7 +135,9 @@ class EvidenceTest(unittest.TestCase):
 
     def test_bound_clock_controls(self):
         lab = deepcopy(self.catalogue)
-        self.assertEqual(len(lab.impact(["exchange-doublet.v2"])["experiments"]), 4)
+        self.assertCountEqual(lab.impact(["exchange-doublet.v2"])["experiments"],
+                              ["bound-beat.v1", "bound-fall.v1", "bound-interval.v1",
+                               "bound-source.v1", "bound-receiver.v1", "bound-refine.v1"])
         self.assertEqual(lab.impact(["local-branch.v2"])["experiments"], ["bound-fall.v1"])
         self.assertEqual(replay(lab, "bound-interval.v1")["doublets"], 126)
         self.assertLess(replay(lab, "bound-source.v1")["composition_ceiling"], 1.)
@@ -149,6 +151,30 @@ class EvidenceTest(unittest.TestCase):
             change(lab.studies[name].record["results"][trial][key])
             with self.assertRaises(ValueError):
                 replay(lab, name)
+
+    def test_neutral_source_receiver_and_adverse_edits(self):
+        lab = self.catalogue
+        first = replay(lab, "bound-receiver.v1")
+        self.assertEqual(len(first["misses"]), 9)
+        self.assertAlmostEqual(first["observed"]["tuned35"], -35.30531, delta=.0001)
+        refined = replay(lab, "bound-refine.v1")
+        self.assertAlmostEqual(refined["crossings"][0], 18.941414, delta=.00001)
+        for area, path in (
+                ("receiver", ("source2", "U", 1, 0)),
+                ("receiver", ("quadrature", "programs", 1, "weights", 1)),
+                ("receiver", ("tuned20-long2", "trials", 1, "records", 0, 0, 1)),
+                ("receiver", ("forward35-short1", "trials", 1, "audit", "balance")),
+                ("refine", ("held-2560-0.5", "matches", 0, "shifts", 1, 0)),
+                ("refine", ("held-1280-1", "observations", 0, 1, "measured", 1, 1, 0)),
+                ("refine", ("scale80-large", "trials", 2, "masses", 0))):
+            name = "bound-"+area+".v1"
+            altered = deepcopy(lab)
+            node = altered.studies[name].record["results"]
+            for entry in path[:-1]:
+                node = node[entry]
+            node[path[-1]] += .001
+            with self.assertRaises(ValueError, msg=str(path)):
+                replay(altered, name)
 
     def test_equal_totals_do_not_justify_changed_individual_outcomes(self):
         import csv

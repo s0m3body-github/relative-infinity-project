@@ -1,0 +1,60 @@
+{
+  "id": "bound-receiver.v1",
+  "study": "bound-receiver",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Test a source-driven doublet against a common rate and mass shift, with signed density controls and no fitted clock vertex.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/response/protocol.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/response/forecast-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/response/results.json",
+  "sha256": "8365f2f746681a30cddc1e4f0da11f226885bd576952a3a24273888d9eb713e1",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/response/README.md",
+  "requires": [
+    "bound-source.v1",
+    "bound-beat.v1"
+  ],
+  "assumptions": [
+    "held-density.v5",
+    "neutral-insertion.v5",
+    "beat-quadrature.v5",
+    "fixed-cutoff.v5"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/response/intervals.json",
+    "quantum/electron_current/radiation/moving/transport/stress/clock/records/source.json"
+  ],
+  "models": {
+    "third": [
+      "equal-flavour.v5"
+    ],
+    "signed": [
+      "density-span.v5"
+    ],
+    "identified": [
+      "binding-response.v5"
+    ],
+    "scale": [
+      "scale-conversion.v2"
+    ]
+  },
+  "resources": {
+    "components": "Direct density ladder, full even relative bases and a degenerate receiver",
+    "preparation": "One flat calibration per regulator, held source, four phases, sudden and dressed states",
+    "precision": "Signed two-step extrapolation, two lengths and two pitches, 192-bit pole enclosures",
+    "energy": "Clock and switch work. Background subtraction and support costs unknown.",
+    "duration": "Quarter of flat period and unit contact",
+    "robustness": "Inactive receiver, exchanged sources, third charged species, both limits and mass scaling",
+    "reuse": "Fresh blank and preparation for each sample"
+  },
+  "expected_review_flags": [
+    "scale20-stationary",
+    "scale20-sudden",
+    "scale20-dressed",
+    "scale35-stationary",
+    "scale35-sudden",
+    "scale35-dressed",
+    "scale80-stationary",
+    "scale80-sudden",
+    "scale80-dressed"
+  ]
+}

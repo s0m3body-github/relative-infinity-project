@@ -2,7 +2,7 @@
 from math import isclose
 
 from .binding import frames, interval, metric, pitch, splitting, stability, stress, transport
-from . import bound, radial, transverse
+from . import bound, radial, receiver, transverse
 from .catalogue import ROOT, read
 from .ions import clocks
 from .validation import compare
@@ -71,6 +71,12 @@ def replay(catalogue, name):
     if study in ARCHIVES:
         mode = "archive_verification"
         result = ARCHIVES[study](item.record)
+    elif study == "bound-receiver":
+        mode = "archive_verification"
+        result = receiver.verify(item.record, catalogue.studies["bound-source.v1"].record)
+    elif study == "bound-refine":
+        mode = "archive_verification"
+        result = receiver.refine(item.record, catalogue.studies["bound-receiver.v1"].record)
     elif study == "bound-interval":
         mode = "archive_verification"
         result = bound.interval(item.record, catalogue.studies["emitter-interval.v1"].record)

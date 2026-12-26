@@ -4,6 +4,12 @@ A change to a physical law should be easy to test and hard to hide. Start from a
 
 [Run the verification tools](simulator/lab/README.md) · [Research programme](simulator/programme.md) · [Measurement register](simulator/measurement-results.md) · [Review evidence](simulator/lab/review.md)
 
+## Universal interactions and binding energy
+
+Every proposed universal interaction must explain how it couples to the energy of the interactions that bind matter. Derive the response of the binding term alongside the constituent terms. Keep a prescribed rescaling as a calibration control. With one fixed source and the same composite preparations, compare the level splitting, mean rest energy, inertia, free fall and active source strength. Change composition and distance before claiming transfer. Account for moving energy, stress and the support or field carrying the reaction. Record any missing vertex, imposed correction, independent range adjustment or stability failure explicitly.
+
+The [source-driven clock](quantum/electron_current/radiation/moving/transport/stress/clock/response/README.md) shows why. An attractive potential can give a unit clock response at a selected distance while a different clock there responds with the opposite sign.
+
 ## Two paths through the simulator
 
 ```mermaid

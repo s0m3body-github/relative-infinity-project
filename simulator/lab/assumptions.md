@@ -70,6 +70,7 @@ Both preparations reuse these readings. The result reproduces a known exclusion 
 
 | Candidate choices | Indistinguishable observation | Distinguishing intervention | Evidence |
 | --- | --- | --- | --- |
+| Universal rescaling and a distance selected on a single clock | One mean-normalized beat slope | Use the same held source and distance for the other composition. Compare both level forces. | [Neutral receiver and finite distance](../../quantum/electron_current/radiation/moving/transport/stress/clock/response/README.md) · [Dependencies](specs/assumptions.v5.json) |
 | Comoving emission and laboratory uniform emission with an imposed rate | Soft lifetime, rest split and pooled opposite beams | Keep a direction tag and count the positive hemisphere | [Fresh continuum calculation](../../quantum/electron_current/radiation/moving/observations.md) |
 | Minimal scalar coupling and curvature coefficient 1/2 | Flat preparation and forward mass normalization | Measure signed splitting near transfer 2.59951690178 | [Archived continuum and ring checks](../../quantum/electron_current/radiation/moving/transport/stress/README.md) |
 | Common and frozen conversion | Flat poles and free dispersion | Compare the held phase and acceleration of each level in the same gradient | [Release and support](../../quantum/electron_current/radiation/moving/transport/stress/clock/clock.md) |

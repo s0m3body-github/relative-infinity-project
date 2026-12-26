@@ -128,7 +128,8 @@ class AssumptionTest(unittest.TestCase):
     def test_fixed_conversion_only_changes_the_environmental_response(self):
         trial = intervene(self.lab, "scale-conversion.v2", "fixed-conversion.v2")
         self.assertFalse(trial["credit"])
-        self.assertFalse(trial["unimplemented"])
+        # A held neutral source does not supply the old paired conversion intervention.
+        self.assertEqual(trial["unimplemented"], ["bound-receiver.v1", "bound-refine.v1"])
         self.assertEqual(len(trial["comparisons"]), 3)
         for item in trial["comparisons"]:
             self.assertLess(item["after"]["clock"], -.9999)

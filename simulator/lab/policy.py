@@ -15,6 +15,7 @@ IMPORTS = {
     "observation": {"math", "contracts"},
     "binding": {"math", "decimal"},
     "bound": {"math", "binding", "fractions"},
+    "receiver": {"math", "bound"},
     "radial": {"math", "fractions"},
     "transverse": {"math"},
 }

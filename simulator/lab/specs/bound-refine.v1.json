@@ -1,0 +1,38 @@
+{
+  "id": "bound-refine.v1",
+  "study": "bound-refine",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Diagnose the fixed-pitch error and use one source to weigh and read two different clocks at finite separation.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/response/refinement.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/response/refinement-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/response/refined.json",
+  "sha256": "b6523582bdee1b935a522cb18c89809938c02234829321a0ece888bb3b642b02",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/response/README.md",
+  "requires": [
+    "bound-receiver.v1"
+  ],
+  "assumptions": [
+    "fixed-cutoff.v5"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/response/results.json"
+  ],
+  "models": {
+    "scaled": [
+      "scaled-cutoff.v5"
+    ],
+    "separated": [
+      "projected-pair.v5"
+    ]
+  },
+  "resources": {
+    "components": "Complete relative bases for finer controls. Two elastic levels for the separated experiment.",
+    "preparation": "Four phases per gate, fixed supports, both receiver compositions",
+    "precision": "Pitch 0.25, implicit derivatives to 0.0625, four Gaussian grids",
+    "energy": "Switch balance and elastic Born shifts. No holder dynamics.",
+    "duration": "Quarter of flat period and unit contact",
+    "robustness": "Both grid changes and each selected distance on the other receiver",
+    "reuse": "Fresh blank for each trial"
+  }
+}
