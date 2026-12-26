@@ -11,6 +11,20 @@ Collected the [earlier cosmic standards tests](../../synthesis/consolidation/wor
 | `recurring-cosmos-radar` | `f73fa846a83fcdd01f6fc074822b28ece519ecce` | [`ed08d8d5781849cc83e926f975f39d41`](https://scheduler.invalid/?study=ed08d8d5781849cc83e926f975f39d41#studies) | `840697ee27af464b958218a1811dccbc` | 178 jobs, [three-grid report](radar_results.json) |
 | `recurring-cosmos-history` | `1065e9f2f304c9ae5a4b920b6ed5c50ad1d9b50c` | [`f5f505cf4c0542cd9068215eb6381f82`](https://scheduler.invalid/?study=f5f505cf4c0542cd9068215eb6381f82#studies) | `0fe393c2dd6b412c800448c8419afc7c` | 406 jobs including reduction, [protocol](history.md) |
 
+## Fourth-order clock response
+
+**26 December 2026 · Collected.** [Conformal coupling](extended_clocks.md) · [Maxwell relation](clock_mechanics.md) · [Closed form and sign proof](clock_fourth.md) · [Numerical comparisons and controls](clock_fourth_checks.md)
+
+| Study and protocol | Pinned working revision | Study ID | Reduction | Evidence |
+|---|---|---|---|---|
+| [clock-fourth](clock_fourth_protocol.md) | `6e7bcddacb9c4320cdb713aa3c05a000d9bf3da1` | `72999a5f01a0483eba462807783451ae` | `232b51977a15489fb7dcdfbab5ab6917` | [35 jobs, 5 new checks, 43 regression test executions and 20 Arb intervals](clock_fourth_results.json) |
+| [clock-bounds](clock_bounds_protocol.md) | `1edea178d9d20218f084afbadaa7ab095dca6628` | `7361d09719df4644848d4d2976f3129e` | `3ba8148a93cd427e898ca0ebfb5135d5` | [12 jobs, 5 rational checks, 64 cells, 9 fixed-range comparisons and two tones](clock_bounds_results.json) |
+
+Both score jobs checked the parent inputs and returned no flags. The records contain the summary data from the two receipts, including hashes of the parent packets and study sources. The second uses the first result as a control. The supplied independent sideband numbers were already known. The first protocol adds the global derivative question. The second rechecks it with a different enclosure and uses archived data for the physical controls.
+For a changed calculation, use the [first study](../../rip_queue/studies/clock-fourth.json) and the [rational check](../../rip_queue/studies/clock-bounds.json). Include the verified first reduction at the second pin. The stand-alone rational proof uses `python3 -S -m cosmology.emergent.clock_bounds`. The two new test modules use `python3 -m unittest cosmology.emergent.test_clock_fourth cosmology.emergent.test_clock_bounds` with python-flint 0.9.0, NumPy and SciPy. The [first adapter](clock_fourth_study.py) lists the earlier regression modules.
+
+The 0.01–0.03 sideband extrapolation loses accuracy and the last two original tangent readings remain unresolved. Keep these controls. The sign theorem leaves the inverse-norm radius, free excitation and nonlinear response open. No experiment or shared simulator law changed.
+
 ## Reversals, energy and independent clock forecasts
 
 **24 December 2026 · Collected.** The [protocol](turn_interventions.json) was frozen at `1940d8ab43497f2b123f418fe1cff502336df0b4` against `6b8dd11`. The [manifest](turn_studies.json) has the full pinned revisions, filenames and exact recovery commands. The checkpoints entered the private trunk at `c4d2537`, the memory results at `7f34a9e` and the flux and clock records at `138e234`. These follow the [withheld turn comparison](#reconstructing-the-force-from-first-turns). They are separate from the public clock article.
