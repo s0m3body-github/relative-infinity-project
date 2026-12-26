@@ -7,7 +7,7 @@ $$
  \chi_a(\nu,0)=1+K(a)\nu^2+T(a)\nu^4+O(\nu^6),\qquad
  \chi_a(0,k)=1-K(a)k^2+J(a)k^4+O(k^6).
 $$
-Here $T$ denotes a **single** clock. The pair coefficient in the [original experiment](extended_forecast.md) is $A=T(a_2)-T(a_1)$. The [earlier appendix](analytic_response.md#4-the-second-curve-and-all-its-truncations) writes $T,J$ for what we call $A,\Delta J$ here. We derive a finite expression for $T$ using polylogarithms of orders at most four. The following sign result uses a computer-assisted bound on two real functions of **one** angle.
+Here $T$ denotes a **single** clock. The pair coefficient in the [original experiment](extended_forecast.md) is $A=T(a_2)-T(a_1)$. The [earlier appendix](analytic_response.md#4-the-second-curve-and-all-its-truncations) writes $T,J$ for what we call $A,\Delta J$ here. We derive a finite expression for $T$ using polylogarithms of orders at most four. The [elementary proof](clock_signs.md) establishes both signs on the whole branch. Section 5 gives independent quantitative bounds.
 
 **Theorem.** For every $0<a_1<a_2<\pi/2$ with $K(a_1)=K(a_2)$,
 $$
@@ -138,7 +138,7 @@ $$
  D_2=H(2wN+sN')-sNH'>0,\qquad
  D_4=G(4wN+sN')-sNG'>0 .
 $$
-These expressions extend continuously to both endpoints. Section 5 establishes the two inequalities over the entire closed interval. At any two distinct ordered angles with equal $K<0$, multiplying the two strict decreases by this **same negative value** gives $\Delta J>0$ and $\Delta(T-J)>0$. This proves the theorem without taking differences of nearly coincident roots. At the maximum of $K$ there is no distinct partner.
+These expressions extend continuously to both endpoints. The [direct inequalities](clock_signs.md) prove both signs on the entire closed interval. Section 5 checks them with two interval methods. At any two distinct ordered angles with equal $K<0$, multiplying the two strict decreases by this **same negative value** gives $\Delta J>0$ and $\Delta(T-J)>0$. This proves the theorem without taking differences of nearly coincident roots. At the maximum of $K$ there is no distinct partner.
 
 For the [analytic susceptibility](analytic_response.md#4-the-second-curve-and-all-its-truncations) the reduced equation at zero wavenumber is now $Ar^2-\Delta J=0$. Its positive root $r_0$ lies in $(0,1)$ and is simple. The implicit function theorem supplies the local branch. The null direction at $r=1$ follows separately from conformal covariance. The proof places no lower bound on an omitted higher-order coefficient and gives no finite-amplitude protection for the second branch.
 
