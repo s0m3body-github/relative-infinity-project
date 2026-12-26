@@ -36,3 +36,11 @@ class Transfer(unittest.TestCase):
         sample = plane.trial("mixed", 3, 32)
         self.assertLess(sample["continuum"], .01)
         self.assertLess(sample["characteristic"], 1e-10)
+        self.assertLess(sample["bound"], .01)
+
+    def test_detector_matches_the_link_energy(self):
+        trial = plane.trial("tensor", 0, 8)
+        self.assertAlmostEqual(trial["old_flux"], 5.973713607556151)
+        self.assertAlmostEqual(trial["old_flux"]-trial["flux"], .17423414437694)
+        self.assertAlmostEqual(trial["flux"], trial["work"])
+        self.assertLess(trial["correction_error"], 1e-10)

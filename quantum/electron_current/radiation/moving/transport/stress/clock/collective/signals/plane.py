@@ -1,4 +1,5 @@
 """A causal planar sector of trace-reversed weak-field propagation."""
+from math import comb, pi
 import numpy as np
 from scipy.special import roots_legendre
 from scipy.spatial.transform import Rotation
@@ -75,7 +76,11 @@ def projectors(lines, n):
 
 
 def radiation(history, basis, h, lines):
-    slope = np.diff(history, axis=0)/h
+    forward = np.diff(history, axis=0)/h
+    old = h*pair(forward, forward).sum()
+    difference = np.diff(forward, axis=0)
+    correction = h*pair(difference, difference).sum()/4
+    slope = (forward[:-1]+forward[1:])/2
     e, p, m = decode(slope, lines)
     x, y, _ = basis
     plus = x@m@x-y@m@y
@@ -87,6 +92,7 @@ def radiation(history, basis, h, lines):
     # Projection commutes with the common componentwise linear update.
     cubic = np.column_stack((e, p, m.diagonal(axis1=1, axis2=2)))
     return dict(flux=h*primary.sum(), tt=h*tt.sum(), minimum=primary.min(),
+                old=old, correction=correction,
                 no_current=h*pair(blank, blank).sum(), cube=h*pair(cubic, cubic).sum(),
                 mismatch=np.max(abs(tt-primary)))
 
@@ -99,6 +105,18 @@ def characteristic(t, z, h):
 def continuum(t):
     z, w = roots_legendre(144)
     return pulse(t[:, None]-4+z, True)@(w*profile(z))/2
+
+
+def bound(h):
+    """Uniform amplitude error / lower bound for the continuum peak."""
+    def norm(k, omega):
+        if not k:
+            return 1.
+        return (15+6*2**k+3**k)*omega**k/32
+    stencil = 5/8*h**2*norm(3, pi/2)/12
+    integral = h**4/720*sum(comb(4, i)*norm(i, pi)*norm(5-i, pi/2) for i in range(5))
+    peak = pi/128*(12*15/32-3*5/8)
+    return (stencil+integral)/peak
 
 
 def trial(label, index, pitch):
@@ -135,6 +153,8 @@ def trial(label, index, pitch):
     history = np.array(readings)
     outputs = [radiation(history[:, j], basis, h, lines) for j in (0, 1)]
     net = sum(r["flux"] for r in outputs)
+    old = sum(r["old"] for r in outputs)
+    correction_error = max(abs(r["old"]-r["flux"]-r["correction"]) for r in outputs)
     balance = max(abs(work-net), abs(work-energy))
     trace = characteristic(time, z, h)
     direct = continuum(time)
@@ -144,8 +164,10 @@ def trial(label, index, pitch):
     error = np.max(abs(history-direct[:, None, None]*records))/scale
     before = np.max(abs(history[time < 5-h]))
     flags = []
-    if before > 1e-12 or exact > 1e-9 or balance > 1e-8:
+    if before > 1e-12 or exact > 1e-9 or balance > 1e-8 or correction_error > 1e-10:
         flags.append("transport")
+    if error > bound(h) or (pitch == 32 and bound(h) >= .01):
+        flags.append("bound")
     if label != "broken":
         if divergence > 1e-8 or max(w["mismatch"] for w in outputs) > 1e-8:
             flags.append("conservation")
@@ -157,6 +179,7 @@ def trial(label, index, pitch):
         flags.append("negative-control")
     # Keep both signs at a fixed set of times for independent inspection.
     return dict(kind=label, orientation=index, pitch=pitch, work=work, energy=energy,
-                flux=net, balance=balance, constraint=divergence, before=before,
+                flux=net, old_flux=old, correction_error=correction_error, bound=bound(h),
+                balance=balance, constraint=divergence, before=before,
                 characteristic=exact, continuum=error, outputs=outputs,
                 frame=basis.tolist(), sample=history[::pitch//4].tolist(), flags=flags)

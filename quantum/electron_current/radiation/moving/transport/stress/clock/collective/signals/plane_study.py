@@ -1,10 +1,13 @@
 """Keep the planar conservation and radiation comparisons separate from the scalar."""
+import json
 from pathlib import Path
+import numpy as np
 from synthesis.consolidation.world.relational.reflector.batch import run, tests
 from . import plane
 
 HERE = Path(__file__).parent
 FILES = [HERE/"protocol.md", HERE/"forecast-push.json", HERE/"plane.py", HERE/"test_plane.py",
+         HERE/"plane-first.json", HERE/"flux.md", HERE/"flux-push.json",
          *(HERE.parent/n for n in ("direction.py", "test_direction.py", "directions.json")),
          Path("gravity/budget_exchange/observations.csv"),
          Path("gravity/budget_exchange/results/comparisons.csv")]
@@ -23,6 +26,14 @@ def evaluate(part):
 
 def review(rows):
     flags, comparison = [], {}
+    old = json.loads((HERE/"plane-first.json").read_bytes())["results"]
+    discrepancy = 0.
+    for key, trial in rows.items():
+        if "sample" in trial:
+            discrepancy = max(discrepancy, abs(trial["old_flux"]-old[key]["flux"]),
+                              np.max(abs(np.subtract(trial["sample"], old[key]["sample"]))))
+    if discrepancy > 1e-10:
+        flags.append("record")
     for kind in plane.KINDS:
         modes = {}
         for pitch in plane.PITCH:
@@ -40,7 +51,7 @@ def review(rows):
         comparison[kind] = modes
     if min(comparison["mixed"][32][k] for k in ("cube", "removed")) <= .01:
         flags.append("adverse")
-    return dict(comparison=comparison, flags=flags)
+    return dict(comparison=comparison, discrepancy=discrepancy, flags=flags)
 
 
 if __name__ == "__main__":
