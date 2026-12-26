@@ -1,0 +1,27 @@
+{
+  "title": "Audit the elementary proof and both interval certificates for the Thirring clock",
+  "description": "Replay the signed coefficients, intervals, identities or adverse controls",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "rational",
+        "arb",
+        "identity",
+        "coefficients"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Replay the signed coefficients, intervals, identities or adverse controls",
+      "module": "cosmology.emergent.clock_sign_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

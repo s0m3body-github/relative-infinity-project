@@ -106,7 +106,7 @@ Let $z=-e^{ia}$, $L_r=\operatorname{Li}_r(z)$ on the principal branch, and $L_r^
 $$
  M_{jh}=-2j!\operatorname{Re}
  \begin{cases}
- L_{p+1},& h=0,\$$2pt]
+ L_{p+1},& h=0,\\
  \displaystyle \frac{L_1-\mathbf1_{h=-1}z}{h^p}
    -z^{-h}\sum_{r=1}^p\frac{L_r^{[h]}}{h^{p+1-r}},
       &h=-1,1,2.
@@ -143,6 +143,8 @@ These expressions extend continuously to both endpoints. The [direct inequalitie
 For the [analytic susceptibility](analytic_response.md#4-the-second-curve-and-all-its-truncations) the reduced equation at zero wavenumber is now $Ar^2-\Delta J=0$. Its positive root $r_0$ lies in $(0,1)$ and is simple. The implicit function theorem supplies the local branch. The null direction at $r=1$ follows separately from conformal covariance. The proof places no lower bound on an omitted higher-order coefficient and gives no finite-amplitude protection for the second branch.
 
 ## 5. Rational certificate for both inequalities
+
+[Replay both certificates and check the two tones](clock_fourth_checks.md#check-the-proof-and-both-numerical-certificates) · [Higher-precision audit](clock_sign_results.json)
 
 The [verifier](clock_bounds.py) uses integers and rational numbers only. The [returned cells](clock_bounds_results.json) have lower bounds, rounded **down** to thousandths, of at least
 $$

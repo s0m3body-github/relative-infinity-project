@@ -1,0 +1,26 @@
+{
+  "title": "Audit the elementary proof and both interval certificates for the Thirring clock",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "clock-signs-run",
+      "grid": {
+        "part": [
+          "tests",
+          "rational",
+          "arb",
+          "identity",
+          "coefficients"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "clock-signs-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}

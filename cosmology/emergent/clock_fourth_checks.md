@@ -4,6 +4,36 @@
 
 **The leading common rate follows from [classical conformal covariance](extended_clocks.md#1-which-time-does-the-instrument-measure).** The additional prediction concerns finite size. Each member of this family of extended clocks has a tidal rate coefficient $K$ and a mechanical size coefficient $B$. Matching $K$ leaves the mechanics distinct. It also guarantees a second direction of cancellation in the local forced linear problem.
 
+## Check the proof and both numerical certificates
+
+The [projection and real integral](clock_fourth.md) determine $T$. The [elementary sign proof](clock_signs.md) then uses only bounds on $g''$, the sign of the kernel derivative and elementary inequalities in the angle. A reader can check the universal statement without installing Arb. The interval calculations give additional quantitative margins.
+
+From the repository root, the first command below needs only Python 3.10 or later. It reconstructs all 128 integer lower bounds, checks each against its own cell, repeats a deliberately inconclusive case and reconstructs the tone data from the signed inputs. The second includes both Arb checks with python-flint 0.9.0.
+
+~~~sh
+python3 -S -m cosmology.emergent.clock_sign_audit
+python3 -m cosmology.emergent.clock_sign_audit --arb
+~~~
+
+The [audit record](clock_sign_results.json) retains all 64 pairs of new Arb lower endpoints. The earlier adaptive 88-bit calculation reproduced all 20 accepted intervals, including the four splits. The new 160-bit run used 64 equal cells, without adaptive splitting. The [rational calculation](clock_bounds_results.json) independently recovered $D_2\ge1.652$ and $D_4\ge49.393$. These are downward-rounded lower bounds for the regular derivative numerators. The point checks of the elementary identities at 151 endpoints and interior points are regression tests. The proof covers angles between them.
+
+### Reported sideband extrapolations
+
+The follow-up supplied six individual angle values and a separate quadrature of the difference. Their underlying solver and grids were unavailable for replay. Differences below use project minus supplied, with the supplied values at their reported precision.
+
+| Angle | Project $T$ | Reported $T$ | Difference |
+|---|---:|---:|---:|
+| 0.4 | −398.045567298 | −398.0441 | −0.00146730 |
+| 0.6 | −40.805169780 | −40.8050 | −0.00016978 |
+| 0.85 | −6.863955940 | −6.8639 | −0.00005594 |
+| 1.0 | −3.387405352 | −3.3874 | −0.00000535 |
+| Matched to 0.6 | −1.780150737 | −1.78015 | −0.00000074 |
+| 1.5 | −3.963628741 | −3.9636 | −0.00002874 |
+
+The reported quadrature gave $A=39.02501904$, consistent with $39.025019043355799$. The reported 75 matched pairs had ratios from about 0.0009 to 0.112. Those extrema describe the supplied sample only. The reported monotonicity on 150 points and these extrapolations add numerical checks of different parts of the calculation.
+
+At slope $r=0.24$ the exact-match quartic coefficient $(r^2-1)(Ar^2-\Delta J)$ is **+0.4830532091**. With the second tone at 1% amplitude, its magnitude first exceeds the printed tangent signal at $k=0.04$ on the tested halving grid. The mixed RMS ratio from 0.02 to 0.01 is 16.33920854. Neither 0.005 nor 0.0025 resolves the tangent contribution, so neither supplies a further measured ratio. This crossover depends on the specified contamination, slope and preparation.
+
 ## The exact pair and the supplied checks
 
 Set the first angle to $0.60$ radians. Use second minus first for susceptibilities and signed force gaps. The supplied independent calculation used complex sidebands and centre shooting. Its values motivated these retrospective tests. Its code, cutoffs and four diagonal sample points were unavailable. The [sideband calculation here](clock_sidebands.py) was written from the field equations. The two calculations share the model and centre reading.

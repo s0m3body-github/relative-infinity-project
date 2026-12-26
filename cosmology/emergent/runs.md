@@ -13,6 +13,8 @@ Collected the [earlier cosmic standards tests](../../synthesis/consolidation/wor
 
 ## Fourth-order clock response
 
+The [sign audit](clock_sign_results.json) at `43c8216e29139357b8ac7bf0bd5ffb9de3e5d1a2` used study `2a375dc6f8d848919021cac7115a9239`, reduction `afc4902f0d9b4fb6ac56bb162299b90e`. Six jobs completed with no flags. The [elementary proof](clock_signs.md) preceded this audit. The [standalone checker](clock_fourth_checks.md#check-the-proof-and-both-numerical-certificates) compares each integer bound, runs a higher-precision cover and retains the signed second-tone readings. The three tests include corruptions of individual cells and a deliberately false resolution label.
+
 **26 December 2026 · Collected.** [Conformal coupling](extended_clocks.md) · [Maxwell relation](clock_mechanics.md) · [Closed form and sign proof](clock_fourth.md) · [Numerical comparisons and controls](clock_fourth_checks.md)
 
 | Study and protocol | Pinned working revision | Study ID | Reduction | Evidence |
