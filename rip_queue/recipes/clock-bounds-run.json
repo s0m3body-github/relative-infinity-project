@@ -1,0 +1,33 @@
+{
+  "title": "Verify the Thirring derivative signs with rational moments and test two tones",
+  "description": "Compute rational bounds, test the two probes at fixed range and add a second drive frequency.",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "static",
+        "two-tones",
+        "cells-0",
+        "cells-1",
+        "cells-2",
+        "cells-3",
+        "cells-4",
+        "cells-5",
+        "cells-6",
+        "cells-7"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate one control or rational interval group",
+      "module": "cosmology.emergent.clock_bounds_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
