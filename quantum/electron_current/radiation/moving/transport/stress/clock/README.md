@@ -12,6 +12,8 @@ A single interaction matrix couples two internal channels. A switched receiver r
 
 ## Four original tests
 
+The [review of the clock and its microscopic action](../transverse/maxwell/clock.md) checks which readings use a receiver, an ideal reference or a static spectrum. The new interval zero lies between 0.06032937499016 and 0.06032937499017 for the half-coupled scalar model. Both energy shifts are positive there. [Signed spectra and the missed 96-site tolerance](../transverse/maxwell/runs.md)
+
 | Test | Result | Scope |
 | --- | --- | --- |
 | [Read the beat](records/beat.json) | Period 8775.220338 in the continuum. The minimum full-area receiver contrast over the tested preparations and grids exceeded 0.99978. | All even relative modes in the finite calculation, external pulse timing, fresh receivers. |

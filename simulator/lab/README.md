@@ -19,6 +19,7 @@ python3 -S -m simulator.lab verify emitter-stability.v1 emitter-frame.v1
 python3 -S -m simulator.lab verify radial-exterior.v1
 python3 -S -m simulator.lab intervene radial-inverse.v3 --replace-with radial-harmonic.v3
 python3 -S -m simulator.lab verify transverse-stress.v1
+python3 -S -m simulator.lab verify maxwell-clock.v1 maxwell-pitch.v1
 python3 -S -m simulator.lab intervene minimal-scalar-stress.v4 --replace-with improved-scalar-stress.v4
 ```
 
@@ -47,8 +48,12 @@ python3 -S -m simulator.lab intervene minimal-scalar-stress.v4 --replace-with im
 | [Finer clock and finite distance](specs/bound-refine.v1.json) | Check implicit derivatives, finer readings and projected elastic phases. | Each distance giving one clock the unit ratio fails on the other. |
 | [Three radial stations](specs/radial-exterior.v1.json) | Reintegrate distances from saved station coordinates. Reconstruct the bending coefficients from signed angles. | Equal coordinate spacing fakes a signal. A two-check clock is optically degenerate with a different ruler. |
 | [Transverse stress](specs/transverse-stress.v1.json) | Check longitudinal conservation, pressure moments, pole slopes and the Coulomb angular integral. | Omitting binding or field stress spoils balance. Keep the failed printed formula distinct from its proposed replacement. |
+| [Photon and clock](specs/maxwell-clock.v1.json) | Recover the two projections at 91 inputs, the decimal bracket signs and 168 signed doublets. | Removing the finite self terms evades longitudinal balance. The first low-transfer clock grid misses its tolerance. |
+| [Clock refinement](specs/maxwell-pitch.v1.json) | Compare 84 new doublets with the derivative on the same cyclic lattice. | Weaker fields alone leave the original pitch discrepancy. |
 
 ## Full measurement replay
+
+The [Maxwell and clock review](maxwell-review.json) covers 21 contracts, 168 assumptions, 1,065 simulator tests and 82 study tests. Both preparations reproduced all 261 case digests. The [run record](../../quantum/electron_current/radiation/moving/transport/stress/transverse/maxwell/runs.md) retains the original signed discrepancy and the finer result.
 
 The [transverse review](transverse-review.json) checks 17 experiments and 153 assumptions. The [run record](../../quantum/electron_current/radiation/moving/transport/stress/transverse/runs.md) distinguishes new integrations, the first failure and the portable archive verification.
 

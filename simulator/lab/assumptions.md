@@ -33,6 +33,8 @@ The narrower `unmapped` list contains inputs absent from both graphs. In the [re
 
 ## Controlled interventions
 
+The [microscopic actions and static clock test](../../quantum/electron_current/radiation/moving/transport/stress/transverse/maxwell/action.md) add [six definitions](specs/assumptions.v6.json). A renormalizable Dirac–Maxwell action fixes the stress in its stated operator basis. The scalar doublet permits additional responses on both masses and the contact. The two numerical studies hold the contact curvature coefficient at zero and keep the metric volume factor. These mathematical checks add no measured case or verified removal.
+
 The [pressure comparison](../../quantum/electron_current/radiation/moving/transport/stress/transverse/README.md) adds [ten definitions](specs/assumptions.v4.json). Replace the scalar curvature insertion at fixed flat poles, with and without the extra kinetic subtraction. Keep the transverse stress distinct from the pressure integral and from the spectral test. The three-dimensional fermion control changes the dimension, forces and operator basis together.
 
 The [radial experiment](../../gravity/orbits/radial/README.md) adds [ten definitions](specs/assumptions.v3.json). The two rulers share the same central load, asymptotic calibration and clock. The observable fixes weighted distance. Each model independently determines the coordinate radii for the two neighbouring stations. The replacement compares nine paired preparations, including the two-check control. The underlying curvature and the supported-body work comparison have separate premises.
@@ -70,6 +72,8 @@ Both preparations reuse these readings. The result reproduces a known exclusion 
 
 | Candidate choices | Indistinguishable observation | Distinguishing intervention | Evidence |
 | --- | --- | --- | --- |
+| Full field and omitted finite self terms | Longitudinal balance | Measure the transverse projection at $z=0.25$. | [Maxwell tensor](../../quantum/electron_current/radiation/moving/transport/stress/transverse/maxwell/tensor.md) |
+| Half-coupled metric and no perturbation | Linear interval shift at its zero | Resolve either absolute level shift or move the transfer to a flank. | [Bound interval](../../quantum/electron_current/radiation/moving/transport/stress/transverse/maxwell/clock.md) |
 | Universal rescaling and a distance selected on a single clock | One mean-normalized beat slope | Use the same held source and distance for the other composition. Compare both level forces. | [Neutral receiver and finite distance](../../quantum/electron_current/radiation/moving/transport/stress/clock/response/README.md) · [Dependencies](specs/assumptions.v5.json) |
 | Comoving emission and laboratory uniform emission with an imposed rate | Soft lifetime, rest split and pooled opposite beams | Keep a direction tag and count the positive hemisphere | [Fresh continuum calculation](../../quantum/electron_current/radiation/moving/observations.md) |
 | Minimal scalar coupling and curvature coefficient 1/2 | Flat preparation and forward mass normalization | Measure signed splitting near transfer 2.59951690178 | [Archived continuum and ring checks](../../quantum/electron_current/radiation/moving/transport/stress/README.md) |

@@ -104,9 +104,13 @@ $$
 \frac4{z^3}(\nu^{-2}-\nu^{-1})\left(1-\frac{\arctan\nu}{\nu}\right).
 $$
 
-As $\nu\sim 2/z$, the difference starts at $-2/z^2$, inconsistent with a finite forward limit under these conventions. We kept the first failure and [registered nine further comparisons](challenge.md) after seeing it. Replacing just that outside factor by $1/\nu$ agrees with the trace on this branch. Checking the transcription, conventions, treatment of point self stresses and the original photon tensor independently remains important. This is a candidate correction without author or specialist confirmation.
+As $\nu\sim 2/z$, the difference starts at $-2/z^2$, inconsistent with a finite forward limit under these conventions. We kept the first failure and [registered nine further comparisons](challenge.md) after seeing it. Replacing just that outside factor by $1/\nu$ agrees with the trace on this branch.
+
+The [direct Maxwell derivation](maxwell/tensor.md) now fixes that power for the photon term alone. It crosses $\nu=0$, recovers the finite heavy-source expression in Eq. 40 and keeps both finite self fields. [Independent component quadratures](maxwell/runs.md) also test the case where longitudinal balance survives removal of those fields. This is a proposed correction to the printed expression without author confirmation.
 
 ## What fixes the coupling?
+
+The [microscopic action and operator count](maxwell/action.md) specify the field content, dimension and subtraction for this statement and give the effective scalar matching convention.
 
 In the specified four-dimensional renormalizable Dirac–Maxwell matter basis there is no gauge-invariant scalar matter bilinear of dimension two to multiply $R$. Fixing the variational action and self subtraction fixes the stress used here. To test that restriction, allow a higher-dimension $R\bar\psi_1\psi_1$ operator with a deliberately selected coefficient normalized to $\Delta D=-8F_1$. Its transverse tensor vanishes at zero transfer while its slope changes. It reverses the forward D sign in both mass controls. At finite transfer it tags one species under mass exchange. No coupling was inferred from data.
 

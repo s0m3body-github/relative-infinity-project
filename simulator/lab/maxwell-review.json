@@ -1,0 +1,2729 @@
+{
+  "inputs": {
+    "17827e032e9147cab35998113581a512": "779d727d1ab600b0c0f5eeaceb0246d8f4105e3c3bb793ef7da5aa26adb8baea",
+    "2d46ad91c9a44cc98500076b623863f5": "232b78b388f058cc2e16fef677310f8ca26a91dda0cab547ea498b29efdb6271",
+    "4a905ef234b34775a9270b59cd9fd2c7": "d9108f35207f62e1455664351f76cdfa1bae6ad00562b162d11f8d2cfac255ac",
+    "501cb6e7dcb94565a33f5d3233554880": "a7967c504f45803e7b4443ef649b2f5e3af4ae73b64a9b41b183d45c84c48d68",
+    "5385c7aa25a145d7960f3fc6ef18c134": "377bd80985d1ad70a0121653a1e58d8a6ccf63cabbc060691164f048cfe0c0e2",
+    "6ac9a83da36e4d1c87583c31ec140ff0": "7ce53597d32e6fd7071cc61ba46ccee739d2bc6c95794c3fde0ace01cc148101",
+    "7d76dc26df2549239787ce1f4a509bdd": "bc2367e3886741b6424107fb48a7ec45fa3a976a7bf7bfa004e77e19e1c03292",
+    "bb491a2c0b1345fdb9ab8bd69ab6c0f9": "b8eeb483543d17308a199e180daceb116dc98f8496212511868896bffb842e80",
+    "c01dfe7e7a714388805b8a2265155a14": "b9cb0a67ab04a92b8fe3ff1bf3733adb82797bad575ea0307bc6cad8001357a7",
+    "c58433b885b94d3ea634d1b5b93e6172": "b9c25d303c86c4a14e4b1881cbca74d44e8784981355b7fb2170889eccac3482"
+  },
+  "python": "3.12.3",
+  "environment": "69c62a3f1b43769e81fad18253ed860f61c6eb2a45b6dab565e245ffb52c9aa0",
+  "revision": "c4b4c864eb5be5e8ba7fd5dc5605e83d356a59dc",
+  "hosts": [
+    "brain",
+    "brain-d1",
+    "brain-d2"
+  ],
+  "sources": {
+    "rip_queue/architecture_review.py": "86c9c806c65a4fd42bbb382af5e99d6899c52b611752dcafe2c62b87a59dc048",
+    "rip_queue/science.py": "dcc24a61d7338fd651e3a00e48eebf978a369ab5f1053128240dc222ad6a3de7",
+    "simulator/evidence.py": "beb6e1d71d159c9ec0fe3a5a7a334c82336bc232290dcdbcafa50ed7d6d9ed05",
+    "simulator/__main__.py": "b3af2973d7ac2f67bba3863635a3f532e65be891f094ceff7ab940cc70e43d3c",
+    "simulator/test_hoi.py": "af54aa294354b14b4cbfdddf7a7f4a5bc7f19ee09a9cf52d07c9545bc6c65af1",
+    "simulator/lab/issued/mirror-hoi.v1.zip": "f3bdbc425d9427703430e056fa518bea10c32539b4ef9b7633cf559f098e8c39",
+    "simulator/lab/binding.py": "d3dfd8430ec056828f74ff8983a754a83004196c9e7db9c3df9e7abb074ed97d",
+    "simulator/lab/policy.py": "d97ca8218031b855ec6caf343326c27e1b5fbf1b5ce05a8dfe0e05fe38ca15ca",
+    "simulator/lab/test_providers.py": "8aa3a681eca23a547d883ef6118c101f59ad558c58c42341dd202c80a1d58821",
+    "simulator/lab/test_evidence.py": "74790d2947501581c1092ead0d83e155e6b74b4acede5ac158e868c12be7455c",
+    "simulator/lab/receiver.py": "63be10bbb4b98c5d687a180f16f1c8cf0ef0d5637e6366bcab4de1e0bd1cfaeb",
+    "simulator/lab/ions.py": "bac3c619ad1eb232233f530391b8a06d87227b9ebe1567162b17e2ce9ddbb747",
+    "simulator/lab/solvers.py": "516b6da685b2d1346e45b597a278e71d8a0b92a53d664a1f24abdb6f25ca8227",
+    "simulator/lab/radial.py": "e01ae6283eee0f17477334283967fbd8008ee46d487d2fc2d2ba12a50c129357",
+    "simulator/lab/register_profile.py": "676f4ddfe53a5e5ce0f84372fe588bc86a020fa8651dae4b0b959e813f050041",
+    "simulator/lab/models.py": "6e40692c09e37c9413fe498d2e8cdc6f4715982627c2bde9c105da2065787636",
+    "simulator/lab/__init__.py": "bc48f4a53bf0417ac8323b1d483c18ed706dc37daccdcfc53f673b977e5d9b8c",
+    "simulator/lab/contracts.py": "f7e39b469e36ee0c12398bef96521f3bc8ff23a98c49dec720fa0833b789da88",
+    "simulator/lab/test_direction.py": "bbc92ac16dc25ff894da65d6c8271b6427e23cf4e4b9095e0c0d94c6986840db",
+    "simulator/lab/interventions.py": "5efe24d583f2a592f19a072d68041ec7c9a204505ce40b8e5843452107103825",
+    "simulator/lab/maxwell.py": "375bd292f6ce27820ba6da4e5a452fb5d69908419a49b43d3cf24bf0180db88b",
+    "simulator/lab/experiments.py": "1c35399a6091293e136e2ed87542432b854a04d3b0a0a723fc0ed6cea1e1d17c",
+    "simulator/lab/references.py": "8a1e4355c96e52411ba248ba895448e1297fc9def65a17e9f526bb2774b870b2",
+    "simulator/lab/test_assumptions.py": "de369ae479ac29980280f083d4f6d92b797d39e57fbb8200447279654076a37a",
+    "simulator/lab/test_index.py": "28d99e9fe06548959a25bcc994b757684188c8001c450dc01bdf8d6bc46e3af8",
+    "simulator/lab/test_register_profile.py": "d1df3ae4ea6c0b56bce61a76181c959e73fc5337efcda1a215967d5fc972818b",
+    "simulator/lab/observation.py": "b6208ee9d30b121c5aea14d61165c8c81be0392abf318ec66c55b068efadd465",
+    "simulator/lab/bound.py": "e242b2151df96cc5cc74dbf035277bdfd7e0a123f4d7737a92de89559d269611",
+    "simulator/lab/__main__.py": "52b564903b87dcf4b24e1160d51f794a5f136835ef57ade9a44fad03550b4e51",
+    "simulator/lab/transverse.py": "37ccbf45d97423ccb60b291a220dd419c002eea06aea0894c1aceecf76d01b03",
+    "simulator/lab/index.py": "0cf6deff8f823e3e074946786a90ccd85f5ff4b5a02476f1eeb968d69934ffec",
+    "simulator/lab/direction.py": "8b903631810ae43e184b6fedeb7001e4f319658d2699ad75d7e6e3b1c867b110",
+    "simulator/lab/test_clocks.py": "17af6e17a705296688c78422f156da154b4dc3acff73f4aaa5cea31e7b6fc419",
+    "simulator/lab/validation.py": "4fa6f84b656781bea71cbbc70e588bba7cb67f08b2088af09d1fc070588664f1",
+    "simulator/lab/catalogue.py": "1be95388e169ed482a1dc114c437427460746b6dae465152a0fff2a8d8ddf99b",
+    "simulator/lab/providers/simulator.py": "c190af93957d4a7387dc69ed95c93337429b96b856470e79f8f8f67807c0238e",
+    "simulator/lab/providers/foundations.py": "16862b74ae6c6821bf8f60ea32977e5cd4733922c955e7b4a3dac971f5b34670",
+    "simulator/lab/providers/quantum.py": "54391c8091eff0511c5f4eb1e317a665ecc922b7a733e6b8807b0302bb429d49",
+    "simulator/lab/providers/__init__.py": "efc47fd7c205f36a7c10597502b74d7f66261cfefc5670aaf887b636a09ba18b",
+    "simulator/lab/providers/cosmology.py": "ab21324e58ba1a6a50a2a773494e786b3dedf85f52dd81ae51ac688059e4dae6",
+    "simulator/lab/providers/gravity.py": "feb32286b8b4c54972cc2a419903436106d07fecf0f337664e67cad3f3c4cd11",
+    "simulator/lab/specs/radial-exterior.v1.json": "913097d9c5986e1e898959c55ca61cd47eaffd97d949b2797eb7e7041d290b4a",
+    "simulator/lab/specs/emitter-metric.v1.json": "acc1a36afb13673e1aa0afd9e47c639e9ddf57ff0be4056fb7a99465af6c062b",
+    "simulator/lab/specs/assumptions.v3.json": "4d2b535c5479346f77dea73dcf251b9638388c4f73d2adc510f1c13868e7c278",
+    "simulator/lab/specs/bound-interval.v1.json": "26968d6f77b0934c851ef1779656f1cc552702be234acf781243e2ffb869ce9e",
+    "simulator/lab/specs/bound-source.v1.json": "c3dd0927901a369c7d1aa4b004aac2df9ee3f2d448a125897c81c6eae5b6627a",
+    "simulator/lab/specs/emitter-stress.v1.json": "a690e69261ad85ee8ef2e6d61d0796482b14378c65de7c6204ff3f3d0cd7ec4e",
+    "simulator/lab/specs/assumptions.v2.json": "e76c46f9a5283f2df3c51d7025ef1529570f7695ba719a2dab5a3849da58c6a1",
+    "simulator/lab/specs/emitter-angle.v1.json": "cb3eaf4fd8596374cf0c49b9b81afb0031d8e7187e9067a11a62bb460720ce82",
+    "simulator/lab/specs/maxwell-clock.v1.json": "8508ceb92778158ed585f50a55a71ddbb10814d9a16043703ce19b43aedfbf1c",
+    "simulator/lab/specs/mirror-hoi.v1.json": "f9d3d4cd7d65cdff03605cd51d199ab55d7047071085fe555125e98959b02a56",
+    "simulator/lab/specs/emitter-transport.v1.json": "3f677d15a5dcd461901d5dcdfc5ba552e996f0c919f7e969fa51b354de9760cb",
+    "simulator/lab/specs/emitter-frame.v1.json": "bd2d21be6ad3dd0d2704334bf682f2e21f2d1be9c16159061fd1b34b72655be7",
+    "simulator/lab/specs/register.json": "7b3c9da4999c87b7ea32533df8530f6ab93590551d9df0d66c77632fdd51fd1e",
+    "simulator/lab/specs/assumptions.v6.json": "7ccc769bc5bf06d4e967024fb9c7dd260d03d023438d46e369a51bae9a58b82e",
+    "simulator/lab/specs/maxwell-pitch.v1.json": "c7c27022609ea9499c8523f2c7c61724dcee94c0cc9566a2a9781f573f4e6d05",
+    "simulator/lab/specs/source-labels.json": "458d0736e82b6f0f4e4e3d49a41320e786ba42c6b698cd14a5f832c29242b4d5",
+    "simulator/lab/specs/emitter-interval.v1.json": "c3715414e7e95baaab74f6a9f9af110c063299b6376a65475686c057d052f639",
+    "simulator/lab/specs/emitter-ring.v1.json": "46a70c93436b62684425fe4bee8ad469118d0ca3c5d94b0bd79d9a376ea9339d",
+    "simulator/lab/specs/emitter-pitch.v1.json": "40cd4158b9a723e5cace16bd53babf796ae2d6f90cef100ea0328fe30fe24ea8",
+    "simulator/lab/specs/emitter-stability.v1.json": "ae1e90410f6849d14237787432dd80f8cd0817aca0f76efbc8c5907e447a45c8",
+    "simulator/lab/specs/assumptions.v4.json": "f8394c2a80979942caaf6b753a7688e9b54c21a775f6471d237164be3ad8f281",
+    "simulator/lab/specs/bound-refine.v1.json": "e93b097d4ef06b62b89e7449e51519f955e87797aee14f2e7439ec6ab5bc1e08",
+    "simulator/lab/specs/transverse-stress.v1.json": "6f942b7153e44b6dbe0141cbb055d9c292034ff731eb487699f110f59a7aba03",
+    "simulator/lab/specs/bound-receiver.v1.json": "4ec7058eab9163d58431d4f133539a69933aa914b15207c953dc7f629c2ef23f",
+    "simulator/lab/specs/emitter-splitting.v1.json": "bbb985d73a6c44df7f69cf9a84bbfe339c5b8cfa1d1dda58a271df2ec01c0784",
+    "simulator/lab/specs/matrix.v1.json": "bd42d023c3bb52adf03b68a312781eedb438a0d25e36989c34cace49fbd9966a",
+    "simulator/lab/specs/assumptions.v1.json": "26c4034af6cc3aff6adf82c896f68425f6fd27057c775b4cd1d01dc9f7581b72",
+    "simulator/lab/specs/bound-fall.v1.json": "8fe196290ffb40f2dcfe4aa26322069b37a27a43fe9a8810380d420ded65eaab",
+    "simulator/lab/specs/bound-beat.v1.json": "9959bf0619504acd36ef2b66d7f3606eb8bb64177f9246458a0dc89e0b016814",
+    "simulator/lab/specs/assumptions.v5.json": "ed0e4a28100a3bdb55bca99fc8c73588b31d359b298f0e3a5b8dad33c895c1aa"
+  },
+  "simulator_tests": 1065,
+  "study_tests": {
+    "tests": 82,
+    "modules": [
+      "quantum.electron_current.radiation.moving.test_ring",
+      "quantum.electron_current.radiation.moving.test_current",
+      "quantum.electron_current.radiation.moving.test_flight",
+      "quantum.electron_current.radiation.moving.transport.test_transport",
+      "quantum.electron_current.radiation.moving.transport.test_stability",
+      "quantum.electron_current.radiation.moving.transport.test_transfer",
+      "quantum.electron_current.radiation.moving.transport.stress.test_stress",
+      "quantum.electron_current.radiation.moving.transport.stress.test_ring",
+      "quantum.electron_current.radiation.moving.transport.stress.test_edges",
+      "quantum.electron_current.radiation.moving.transport.stress.test_pitch",
+      "quantum.electron_current.radiation.moving.transport.stress.test_metric",
+      "quantum.electron_current.radiation.moving.transport.stress.clock.test_clock",
+      "quantum.electron_current.radiation.moving.transport.stress.clock.test_fall",
+      "quantum.electron_current.radiation.moving.transport.stress.clock.test_interval",
+      "quantum.electron_current.radiation.moving.transport.stress.clock.test_source",
+      "gravity.orbits.radial.test_exterior",
+      "repo.publication.clock_case.test_case",
+      "quantum.electron_current.radiation.moving.transport.stress.transverse.test_response",
+      "quantum.electron_current.radiation.moving.transport.stress.transverse.maxwell.test_maxwell",
+      "quantum.electron_current.radiation.moving.transport.stress.transverse.maxwell.test_refine",
+      "quantum.electron_current.radiation.moving.transport.stress.clock.response.test_response",
+      "quantum.electron_current.radiation.moving.transport.stress.clock.response.test_refinement"
+    ]
+  },
+  "policy": {
+    "assumptions": 168,
+    "evidence_mode": "static_validation",
+    "experiments": 21,
+    "historical_cases": 261,
+    "inventory_links": 2,
+    "linked_cases": 261,
+    "operator_only": [],
+    "pinned_sources": 163,
+    "protected_modules": [
+      "binding",
+      "bound",
+      "contracts",
+      "maxwell",
+      "models",
+      "observation",
+      "radial",
+      "receiver",
+      "references",
+      "solvers",
+      "transverse"
+    ],
+    "providers": 88,
+    "recipes": 1918,
+    "reference_only_with_controls": 33,
+    "studies": 695
+  },
+  "impact": {
+    "operator_only": [],
+    "python_files": 3645,
+    "recipes": 1918,
+    "studies": 695,
+    "test_modules": 1069
+  },
+  "classification": {
+    "scientifically_mapped": [
+      "quantum/electron_current/radiation/moving/transport/precision.py",
+      "scalar-pole",
+      "second-width",
+      "simulator/lab/models.py"
+    ],
+    "software_mapped": [
+      "quantum/electron_current/radiation/moving/transport/precision.py",
+      "simulator/lab/index.py",
+      "simulator/lab/models.py"
+    ],
+    "awaiting_scientific_classification": [
+      "simulator/lab/index.py"
+    ],
+    "unmapped": []
+  },
+  "interventions": {
+    "widths": {
+      "original": "second-width.v1",
+      "replacement": null,
+      "impact": {
+        "experiments": [],
+        "reasons": {},
+        "measurements": {
+          "hydrogen-extra-width": [
+            "second-width.v1"
+          ],
+          "helium-ion-extra-width": [
+            "second-width.v1"
+          ]
+        },
+        "archives": [],
+        "studies": [],
+        "publications": [],
+        "unmapped": []
+      },
+      "comparisons": [
+        {
+          "case": "helium-ion-extra-width",
+          "preparation": "ideal",
+          "points": [
+            {
+              "setting": "Drake–Kwela–van Wijngaarden 1992",
+              "observed": 0.099717,
+              "observed_se": 0.000075,
+              "standard": 0.09969415219216646,
+              "standard_minus_observed": -0.000022847807833542566,
+              "before": 0.04984972911826711,
+              "after": 0.09969945823653421,
+              "signed_before": -0.04986727088173289,
+              "signed_after": -0.00001754176346578651,
+              "margin_before": -0.049717270881732896,
+              "margin_after": 0.00013245823653421348
+            }
+          ],
+          "criterion": "With the ordinary rate fixed, test a second equal integrated width against each measured 2p lifetime within two quoted errors.",
+          "source": "https://doi.org/10.1103/PhysRevA.46.113",
+          "unit": "ns",
+          "reference": {
+            "theory": "Nonrelativistic hydrogenic E1 length form, ordinary photon modes",
+            "family": "Atomic radiation",
+            "status": "PASS",
+            "metrics": {
+              "maximum_quoted_errors": 0.30463743778056757
+            }
+          },
+          "before": "GAP",
+          "after": "PASS",
+          "evidence_mode": "fresh_calculation"
+        },
+        {
+          "case": "hydrogen-extra-width",
+          "preparation": "ideal",
+          "points": [
+            {
+              "setting": "Bickel–Goodman 1966",
+              "observed": 1.6,
+              "observed_se": 0.004,
+              "standard": 1.596193894796675,
+              "standard_minus_observed": -0.0038061052033251386,
+              "before": 0.7981075550463622,
+              "after": 1.5962151100927244,
+              "signed_before": -0.8018924449536379,
+              "signed_after": -0.003784889907275657,
+              "margin_before": -0.7938924449536379,
+              "margin_after": 0.004215110092724343
+            },
+            {
+              "setting": "Chupp et al. 1968",
+              "observed": 1.6,
+              "observed_se": 0.01,
+              "standard": 1.596193894796675,
+              "standard_minus_observed": -0.0038061052033251386,
+              "before": 0.7981075550463622,
+              "after": 1.5962151100927244,
+              "signed_before": -0.8018924449536379,
+              "signed_after": -0.003784889907275657,
+              "margin_before": -0.7818924449536379,
+              "margin_after": 0.016215110092724343
+            },
+            {
+              "setting": "Kelley 1977",
+              "observed": 1.555,
+              "observed_se": 0.021,
+              "standard": 1.596193894796675,
+              "standard_minus_observed": 0.04119389479667501,
+              "before": 0.7981075550463622,
+              "after": 1.5962151100927244,
+              "signed_before": -0.7568924449536377,
+              "signed_after": 0.041215110092724494,
+              "margin_before": -0.7148924449536377,
+              "margin_after": 0.0007848899072755086
+            }
+          ],
+          "criterion": "With the ordinary rate fixed, test a second equal integrated width against each measured 2p lifetime within two quoted errors.",
+          "source": "https://doi.org/10.1103/PhysRev.148.1, https://doi.org/10.1103/PhysRev.175.44, https://scholarworks.montana.edu/bitstreams/1688fed3-372b-4ed8-b97f-9037237da4dd/download#page=140",
+          "unit": "ns",
+          "reference": {
+            "theory": "Nonrelativistic hydrogenic E1 length form, ordinary photon modes",
+            "family": "Atomic radiation",
+            "status": "PASS",
+            "metrics": {
+              "maximum_quoted_errors": 1.9616140379369051
+            }
+          },
+          "before": "GAP",
+          "after": "PASS",
+          "evidence_mode": "fresh_calculation"
+        },
+        {
+          "case": "helium-ion-extra-width",
+          "preparation": "stage-survival",
+          "points": [
+            {
+              "setting": "Drake–Kwela–van Wijngaarden 1992",
+              "observed": 0.099717,
+              "observed_se": 0.000075,
+              "standard": 0.09969415219216646,
+              "standard_minus_observed": -0.000022847807833542566,
+              "before": 0.04984972911826711,
+              "after": 0.09969945823653421,
+              "signed_before": -0.04986727088173289,
+              "signed_after": -0.00001754176346578651,
+              "margin_before": -0.049717270881732896,
+              "margin_after": 0.00013245823653421348
+            }
+          ],
+          "criterion": "With the ordinary rate fixed, test a second equal integrated width against each measured 2p lifetime within two quoted errors.",
+          "source": "https://doi.org/10.1103/PhysRevA.46.113",
+          "unit": "ns",
+          "reference": {
+            "theory": "Nonrelativistic hydrogenic E1 length form, ordinary photon modes",
+            "family": "Atomic radiation",
+            "status": "PASS",
+            "metrics": {
+              "maximum_quoted_errors": 0.30463743778056757
+            }
+          },
+          "before": "GAP",
+          "after": "PASS",
+          "evidence_mode": "fresh_calculation"
+        },
+        {
+          "case": "hydrogen-extra-width",
+          "preparation": "stage-survival",
+          "points": [
+            {
+              "setting": "Bickel–Goodman 1966",
+              "observed": 1.6,
+              "observed_se": 0.004,
+              "standard": 1.596193894796675,
+              "standard_minus_observed": -0.0038061052033251386,
+              "before": 0.7981075550463622,
+              "after": 1.5962151100927244,
+              "signed_before": -0.8018924449536379,
+              "signed_after": -0.003784889907275657,
+              "margin_before": -0.7938924449536379,
+              "margin_after": 0.004215110092724343
+            },
+            {
+              "setting": "Chupp et al. 1968",
+              "observed": 1.6,
+              "observed_se": 0.01,
+              "standard": 1.596193894796675,
+              "standard_minus_observed": -0.0038061052033251386,
+              "before": 0.7981075550463622,
+              "after": 1.5962151100927244,
+              "signed_before": -0.8018924449536379,
+              "signed_after": -0.003784889907275657,
+              "margin_before": -0.7818924449536379,
+              "margin_after": 0.016215110092724343
+            },
+            {
+              "setting": "Kelley 1977",
+              "observed": 1.555,
+              "observed_se": 0.021,
+              "standard": 1.596193894796675,
+              "standard_minus_observed": 0.04119389479667501,
+              "before": 0.7981075550463622,
+              "after": 1.5962151100927244,
+              "signed_before": -0.7568924449536377,
+              "signed_after": 0.041215110092724494,
+              "margin_before": -0.7148924449536377,
+              "margin_after": 0.0007848899072755086
+            }
+          ],
+          "criterion": "With the ordinary rate fixed, test a second equal integrated width against each measured 2p lifetime within two quoted errors.",
+          "source": "https://doi.org/10.1103/PhysRev.148.1, https://doi.org/10.1103/PhysRev.175.44, https://scholarworks.montana.edu/bitstreams/1688fed3-372b-4ed8-b97f-9037237da4dd/download#page=140",
+          "unit": "ns",
+          "reference": {
+            "theory": "Nonrelativistic hydrogenic E1 length form, ordinary photon modes",
+            "family": "Atomic radiation",
+            "status": "PASS",
+            "metrics": {
+              "maximum_quoted_errors": 1.9616140379369051
+            }
+          },
+          "before": "GAP",
+          "after": "PASS",
+          "evidence_mode": "fresh_calculation"
+        }
+      ],
+      "credit": false,
+      "scope": "Declared links only. Unlisted dependencies have not been excluded.",
+      "limitations": [
+        "Ordinary current retained. Both preparations reuse the same data.",
+        "No test of a changed current or an unequal additional width."
+      ],
+      "unimplemented": []
+    },
+    "uniform": {
+      "original": "boost-vertex.v1",
+      "replacement": "uniform-lab.v1",
+      "impact": {
+        "experiments": [
+          "emitter-ring.v1",
+          "emitter-angle.v1"
+        ],
+        "reasons": {
+          "emitter-ring.v1": [
+            "boost-vertex.v1"
+          ],
+          "emitter-angle.v1": [
+            "boost-vertex.v1",
+            "emitter-ring.v1"
+          ]
+        },
+        "measurements": {},
+        "archives": [
+          "quantum/electron_current/radiation/moving/emitter-ring.json",
+          "quantum/electron_current/radiation/moving/emitter-angle.json"
+        ],
+        "studies": [
+          "emitter-ring",
+          "emitter-angle"
+        ],
+        "publications": [
+          "quantum/electron_current/radiation/moving/README.md",
+          "quantum/electron_current/radiation/moving/observations.md"
+        ],
+        "unmapped": []
+      },
+      "comparisons": [
+        {
+          "setting": "209Bi82+/19",
+          "unit": "us",
+          "evidence_mode": "fresh_calculation",
+          "before": {
+            "predicted": 566.01483748,
+            "signed": -0.6851625200000626,
+            "scale": 2.569570943751374,
+            "margin": 4.4539793675026855,
+            "linear_margin": 6.868250079999937,
+            "numerical": 7.138146797916672E-13,
+            "verdict": "PASS"
+          },
+          "after": {
+            "predicted": 566.01483748,
+            "signed": -0.6851625200000626,
+            "scale": 2.569570943751374,
+            "margin": 4.4539793675026855,
+            "linear_margin": 6.868250079999937,
+            "numerical": 7.138146797916672E-13,
+            "verdict": "PASS"
+          },
+          "reference": {
+            "predicted": 566.01483748,
+            "signed": -0.6851625200000626,
+            "scale": 2.569570943751374,
+            "margin": 4.4539793675026855,
+            "linear_margin": 6.868250079999937,
+            "numerical": 0.0,
+            "verdict": "PASS"
+          }
+        },
+        {
+          "setting": "209Bi82+/Eq10",
+          "unit": "us",
+          "evidence_mode": "fresh_calculation",
+          "before": {
+            "predicted": 565.6659651201091,
+            "signed": -1.0340348798908963,
+            "scale": 2.5555818581279093,
+            "margin": 4.077128836364922,
+            "linear_margin": 6.041871043210447,
+            "numerical": 7.127735163957469E-13,
+            "verdict": "PASS"
+          },
+          "after": {
+            "predicted": 565.6659651201091,
+            "signed": -1.0340348798908963,
+            "scale": 2.5555818581279093,
+            "margin": 4.077128836364922,
+            "linear_margin": 6.041871043210447,
+            "numerical": 7.127735163957469E-13,
+            "verdict": "PASS"
+          },
+          "reference": {
+            "predicted": 565.6659651201091,
+            "signed": -1.0340348798908963,
+            "scale": 2.5555818581279093,
+            "margin": 4.077128836364922,
+            "linear_margin": 6.041871043210447,
+            "numerical": 0.0,
+            "verdict": "PASS"
+          }
+        },
+        {
+          "setting": "209Bi80+/14",
+          "unit": "ms",
+          "evidence_mode": "fresh_calculation",
+          "before": {
+            "predicted": 116.31978799999999,
+            "signed": -1.780212000000006,
+            "scale": 2.755719608295764,
+            "margin": 3.731227216591522,
+            "linear_margin": 7.594963199999995,
+            "numerical": 1.515568493250443E-13,
+            "verdict": "PASS"
+          },
+          "after": {
+            "predicted": 116.31978800000002,
+            "signed": -1.7802119999999775,
+            "scale": 2.755719608295764,
+            "margin": 3.7312272165915505,
+            "linear_margin": 7.594963200000024,
+            "numerical": 1.5155684932504436E-13,
+            "verdict": "PASS"
+          },
+          "reference": {
+            "predicted": 116.319788,
+            "signed": -1.7802119999999917,
+            "scale": 2.755719608295764,
+            "margin": 3.7312272165915363,
+            "linear_margin": 7.594963200000009,
+            "numerical": 0.0,
+            "verdict": "PASS"
+          }
+        },
+        {
+          "setting": "209Bi80+/20,21",
+          "unit": "ms",
+          "evidence_mode": "fresh_calculation",
+          "before": {
+            "predicted": 117.52554189999998,
+            "signed": -0.5744581000000153,
+            "scale": 2.0973213319198245,
+            "margin": 3.6201845638396337,
+            "linear_margin": 6.559467379999985,
+            "numerical": 1.5025217361741126E-13,
+            "verdict": "PASS"
+          },
+          "after": {
+            "predicted": 117.52554190000001,
+            "signed": -0.5744580999999869,
+            "scale": 2.0973213319198245,
+            "margin": 3.620184563839662,
+            "linear_margin": 6.559467380000013,
+            "numerical": 1.502521736174113E-13,
+            "verdict": "PASS"
+          },
+          "reference": {
+            "predicted": 117.5255419,
+            "signed": -0.5744581000000011,
+            "scale": 2.0973213319198245,
+            "margin": 3.620184563839648,
+            "linear_margin": 6.559467379999999,
+            "numerical": 0.0,
+            "verdict": "PASS"
+          }
+        },
+        {
+          "setting": "209Bi80+/Eq10",
+          "unit": "ms",
+          "evidence_mode": "fresh_calculation",
+          "before": {
+            "predicted": 117.3106913349166,
+            "signed": -0.7893086650833965,
+            "scale": 1.910508869092882,
+            "margin": 3.0317090731023675,
+            "linear_margin": 4.6268683500241226,
+            "numerical": 1.478172779204633E-13,
+            "verdict": "PASS"
+          },
+          "after": {
+            "predicted": 117.31069133491661,
+            "signed": -0.7893086650833823,
+            "scale": 1.910508869092882,
+            "margin": 3.0317090731023817,
+            "linear_margin": 4.626868350024137,
+            "numerical": 1.4781727792046335E-13,
+            "verdict": "PASS"
+          },
+          "reference": {
+            "predicted": 117.3106913349166,
+            "signed": -0.7893086650833965,
+            "scale": 1.910508869092882,
+            "margin": 3.0317090731023675,
+            "linear_margin": 4.6268683500241226,
+            "numerical": 0.0,
+            "verdict": "PASS"
+          }
+        }
+      ],
+      "credit": false,
+      "scope": "Declared links only. Unlisted dependencies have not been excluded.",
+      "limitations": [
+        "Only continuum rates at the two measured beams. No new hard-mode calculation.",
+        "No measured hemispheric counts or priced angular detector."
+      ],
+      "tradeoffs": {
+        "before": "comoving",
+        "after": "uniform",
+        "counts": {
+          "comoving": {
+            "apparatus": 2,
+            "calibration": 2,
+            "limit": 1,
+            "criterion": 1,
+            "law": 1
+          },
+          "uniform": {
+            "calibration": 2,
+            "law": 1,
+            "limit": 1,
+            "criterion": 1,
+            "apparatus": 1
+          }
+        },
+        "removed": [
+          "boost-vertex.v1",
+          "isotropic.v1"
+        ],
+        "added": [
+          "uniform-lab.v1"
+        ],
+        "gained": [],
+        "lost": [],
+        "blockers": [
+          "Unpriced physical resources"
+        ],
+        "eligible_for_review": false,
+        "compared_settings": 5,
+        "resources": {
+          "components": "Two ion beams, independently tagged angular hemispheres",
+          "preparation": "Cooler factors, three tabulated and two Eq. 10 inputs, signed beam directions",
+          "precision": "Unit acceptance, absolute fraction errors of 0.17 and 0.18",
+          "energy": null,
+          "duration": null,
+          "robustness": "Rest, reversed and pooled beams, two integration schemes and alternate error sums",
+          "reuse": null
+        },
+        "unpriced": [
+          "duration",
+          "energy",
+          "reuse"
+        ],
+        "fewer_assumptions": true
+      },
+      "directions": {
+        "rest": {
+          "discrepancy": 0.0,
+          "separation": 0.0,
+          "positive": {
+            "comoving": 0.5,
+            "uniform": 0.5
+          }
+        },
+        "hydrogen": {
+          "discrepancy": 3.235189893757706E-13,
+          "separation": 0.3546303981218347,
+          "positive": {
+            "comoving": 0.8546303981218347,
+            "uniform": 0.5
+          }
+        },
+        "lithium": {
+          "discrepancy": 3.235189893757706E-13,
+          "separation": 0.3546269405714002,
+          "positive": {
+            "comoving": 0.8546269405714002,
+            "uniform": 0.5
+          }
+        }
+      },
+      "unimplemented": []
+    },
+    "adverse": {
+      "original": "boost-vertex.v1",
+      "replacement": "lab-vertex.v1",
+      "impact": {
+        "experiments": [
+          "emitter-ring.v1",
+          "emitter-angle.v1"
+        ],
+        "reasons": {
+          "emitter-ring.v1": [
+            "boost-vertex.v1"
+          ],
+          "emitter-angle.v1": [
+            "boost-vertex.v1",
+            "emitter-ring.v1"
+          ]
+        },
+        "measurements": {},
+        "archives": [
+          "quantum/electron_current/radiation/moving/emitter-ring.json",
+          "quantum/electron_current/radiation/moving/emitter-angle.json"
+        ],
+        "studies": [
+          "emitter-ring",
+          "emitter-angle"
+        ],
+        "publications": [
+          "quantum/electron_current/radiation/moving/README.md",
+          "quantum/electron_current/radiation/moving/observations.md"
+        ],
+        "unmapped": []
+      },
+      "comparisons": [
+        {
+          "setting": "209Bi82+/19",
+          "unit": "us",
+          "evidence_mode": "fresh_calculation",
+          "before": {
+            "predicted": 566.01483748,
+            "signed": -0.6851625200000626,
+            "scale": 2.569570943751374,
+            "margin": 4.4539793675026855,
+            "linear_margin": 6.868250079999937,
+            "numerical": 7.138146797916672E-13,
+            "verdict": "PASS"
+          },
+          "after": {
+            "predicted": 240.88766070781767,
+            "signed": -325.8123392921824,
+            "scale": 2.5579626182803064,
+            "margin": -320.6964140556218,
+            "linear_margin": -318.5750804831567,
+            "numerical": 2.5857643721604416E-13,
+            "verdict": "GAP"
+          },
+          "reference": {
+            "predicted": 566.01483748,
+            "signed": -0.6851625200000626,
+            "scale": 2.569570943751374,
+            "margin": 4.4539793675026855,
+            "linear_margin": 6.868250079999937,
+            "numerical": 0.0,
+            "verdict": "PASS"
+          }
+        },
+        {
+          "setting": "209Bi82+/Eq10",
+          "unit": "us",
+          "evidence_mode": "fresh_calculation",
+          "before": {
+            "predicted": 565.6659651201091,
+            "signed": -1.0340348798908963,
+            "scale": 2.5555818581279093,
+            "margin": 4.077128836364922,
+            "linear_margin": 6.041871043210447,
+            "numerical": 7.127735163957469E-13,
+            "verdict": "PASS"
+          },
+          "after": {
+            "predicted": 240.73918571901018,
+            "signed": -325.9608142809899,
+            "scale": 2.555423041642484,
+            "margin": -320.8499681977049,
+            "linear_margin": -318.9267764193047,
+            "numerical": 2.5819928005032794E-13,
+            "verdict": "GAP"
+          },
+          "reference": {
+            "predicted": 565.6659651201091,
+            "signed": -1.0340348798908963,
+            "scale": 2.5555818581279093,
+            "margin": 4.077128836364922,
+            "linear_margin": 6.041871043210447,
+            "numerical": 0.0,
+            "verdict": "PASS"
+          }
+        },
+        {
+          "setting": "209Bi80+/14",
+          "unit": "ms",
+          "evidence_mode": "fresh_calculation",
+          "before": {
+            "predicted": 116.31978799999999,
+            "signed": -1.780212000000006,
+            "scale": 2.755719608295764,
+            "margin": 3.731227216591522,
+            "linear_margin": 7.594963199999995,
+            "numerical": 1.515568493250443E-13,
+            "verdict": "PASS"
+          },
+          "after": {
+            "predicted": 49.50512126803881,
+            "signed": -68.59487873196119,
+            "scale": 2.089109789255166,
+            "margin": -64.41665915345085,
+            "linear_margin": -61.50266793195915,
+            "numerical": 5.490332130857496E-14,
+            "verdict": "GAP"
+          },
+          "reference": {
+            "predicted": 116.319788,
+            "signed": -1.7802119999999917,
+            "scale": 2.755719608295764,
+            "margin": 3.7312272165915363,
+            "linear_margin": 7.594963200000009,
+            "numerical": 0.0,
+            "verdict": "PASS"
+          }
+        },
+        {
+          "setting": "209Bi80+/20,21",
+          "unit": "ms",
+          "evidence_mode": "fresh_calculation",
+          "before": {
+            "predicted": 117.52554189999998,
+            "signed": -0.5744581000000153,
+            "scale": 2.0973213319198245,
+            "margin": 3.6201845638396337,
+            "linear_margin": 6.559467379999985,
+            "numerical": 1.5025217361741126E-13,
+            "verdict": "PASS"
+          },
+          "after": {
+            "predicted": 50.01828411045141,
+            "signed": -68.08171588954858,
+            "scale": 1.9456678720983687,
+            "margin": -64.19038014535184,
+            "linear_margin": -61.94336567957404,
+            "numerical": 5.443068658504595E-14,
+            "verdict": "GAP"
+          },
+          "reference": {
+            "predicted": 117.5255419,
+            "signed": -0.5744581000000011,
+            "scale": 2.0973213319198245,
+            "margin": 3.620184563839648,
+            "linear_margin": 6.559467379999999,
+            "numerical": 0.0,
+            "verdict": "PASS"
+          }
+        },
+        {
+          "setting": "209Bi80+/Eq10",
+          "unit": "ms",
+          "evidence_mode": "fresh_calculation",
+          "before": {
+            "predicted": 117.3106913349166,
+            "signed": -0.7893086650833965,
+            "scale": 1.910508869092882,
+            "margin": 3.0317090731023675,
+            "linear_margin": 4.6268683500241226,
+            "numerical": 1.478172779204633E-13,
+            "verdict": "PASS"
+          },
+          "after": {
+            "predicted": 49.92684478218372,
+            "signed": -68.17315521781627,
+            "scale": 1.9104994938481838,
+            "margin": -64.3521562301199,
+            "linear_margin": -62.76587091349036,
+            "numerical": 5.3548615854506495E-14,
+            "verdict": "GAP"
+          },
+          "reference": {
+            "predicted": 117.3106913349166,
+            "signed": -0.7893086650833965,
+            "scale": 1.910508869092882,
+            "margin": 3.0317090731023675,
+            "linear_margin": 4.6268683500241226,
+            "numerical": 0.0,
+            "verdict": "PASS"
+          }
+        }
+      ],
+      "credit": false,
+      "scope": "Declared links only. Unlisted dependencies have not been excluded.",
+      "limitations": [
+        "Only continuum rates at the two measured beams. No new hard-mode calculation.",
+        "No measured hemispheric counts or priced angular detector.",
+        "No laboratory-only angular partition in this trial."
+      ],
+      "tradeoffs": {
+        "before": "comoving",
+        "after": "laboratory",
+        "counts": {
+          "comoving": {
+            "apparatus": 2,
+            "calibration": 2,
+            "limit": 1,
+            "criterion": 1,
+            "law": 1
+          },
+          "laboratory": {
+            "apparatus": 2,
+            "calibration": 2,
+            "law": 1,
+            "limit": 1,
+            "criterion": 1
+          }
+        },
+        "removed": [
+          "boost-vertex.v1"
+        ],
+        "added": [
+          "lab-vertex.v1"
+        ],
+        "gained": [],
+        "lost": [
+          "209Bi82+/19",
+          "209Bi82+/Eq10",
+          "209Bi80+/14",
+          "209Bi80+/20,21",
+          "209Bi80+/Eq10"
+        ],
+        "blockers": [
+          "Lost a previously passing setting",
+          "No decrease in declared assumption count",
+          "Unpriced physical resources"
+        ],
+        "eligible_for_review": false,
+        "compared_settings": 5,
+        "resources": {
+          "components": "Two ion beams, independently tagged angular hemispheres",
+          "preparation": "Cooler factors, three tabulated and two Eq. 10 inputs, signed beam directions",
+          "precision": "Unit acceptance, absolute fraction errors of 0.17 and 0.18",
+          "energy": null,
+          "duration": null,
+          "robustness": "Rest, reversed and pooled beams, two integration schemes and alternate error sums",
+          "reuse": null
+        },
+        "unpriced": [
+          "duration",
+          "energy",
+          "reuse"
+        ],
+        "fewer_assumptions": false
+      },
+      "unimplemented": []
+    },
+    "frozen": {
+      "original": "volume-contact.v1",
+      "replacement": null,
+      "impact": {
+        "experiments": [
+          "emitter-metric.v1",
+          "bound-interval.v1",
+          "maxwell-clock.v1",
+          "maxwell-pitch.v1"
+        ],
+        "reasons": {
+          "emitter-metric.v1": [
+            "volume-contact.v1"
+          ],
+          "bound-interval.v1": [
+            "emitter-metric.v1",
+            "volume-contact.v1"
+          ],
+          "maxwell-clock.v1": [
+            "bound-interval.v1",
+            "volume-contact.v1"
+          ],
+          "maxwell-pitch.v1": [
+            "maxwell-clock.v1",
+            "volume-contact.v1"
+          ]
+        },
+        "measurements": {},
+        "archives": [
+          "quantum/electron_current/radiation/moving/transport/stress/records/metric.json",
+          "quantum/electron_current/radiation/moving/transport/stress/clock/records/interval.json",
+          "quantum/electron_current/radiation/moving/transport/stress/transverse/maxwell/results.json",
+          "quantum/electron_current/radiation/moving/transport/stress/transverse/maxwell/refined.json"
+        ],
+        "studies": [
+          "emitter-metric",
+          "bound-interval",
+          "maxwell-clock",
+          "maxwell-pitch"
+        ],
+        "publications": [
+          "quantum/electron_current/radiation/moving/observations.md",
+          "quantum/electron_current/radiation/moving/transport/stress/clock/README.md",
+          "quantum/electron_current/radiation/moving/transport/stress/transverse/maxwell/README.md"
+        ],
+        "unmapped": []
+      },
+      "comparisons": [
+        {
+          "setting": "strain-null-48-128",
+          "before": 9.791301684823144E-8,
+          "after": 0.013240771017454528,
+          "evidence_mode": "archive_verification",
+          "criterion": "Absolute strain below 2e-6"
+        },
+        {
+          "setting": "interval-strain-null-48-128",
+          "before": -0.000019991009690141256,
+          "after": -1.7029813184477816,
+          "evidence_mode": "archive_verification",
+          "criterion": "Absolute interval strain below 1e-4"
+        }
+      ],
+      "credit": false,
+      "scope": "Declared links only. Unlisted dependencies have not been excluded.",
+      "limitations": [
+        "Only central strain at 48 sites has paired frozen controls.",
+        "The flat binding interaction remains present."
+      ],
+      "unimplemented": [
+        "bound-interval.v1",
+        "emitter-metric.v1",
+        "maxwell-clock.v1",
+        "maxwell-pitch.v1"
+      ]
+    },
+    "conversion": {
+      "original": "scale-conversion.v2",
+      "replacement": "fixed-conversion.v2",
+      "impact": {
+        "experiments": [
+          "bound-fall.v1",
+          "bound-receiver.v1",
+          "bound-refine.v1"
+        ],
+        "reasons": {
+          "bound-fall.v1": [
+            "scale-conversion.v2"
+          ],
+          "bound-receiver.v1": [
+            "scale-conversion.v2"
+          ],
+          "bound-refine.v1": [
+            "bound-receiver.v1",
+            "scale-conversion.v2"
+          ]
+        },
+        "measurements": {},
+        "archives": [
+          "quantum/electron_current/radiation/moving/transport/stress/clock/records/fall.json",
+          "quantum/electron_current/radiation/moving/transport/stress/clock/response/results.json",
+          "quantum/electron_current/radiation/moving/transport/stress/clock/response/refined.json"
+        ],
+        "studies": [
+          "bound-fall",
+          "bound-receiver",
+          "bound-refine"
+        ],
+        "publications": [
+          "quantum/electron_current/radiation/moving/transport/stress/clock/README.md",
+          "quantum/electron_current/radiation/moving/transport/stress/clock/response/README.md"
+        ],
+        "unmapped": []
+      },
+      "comparisons": [
+        {
+          "setting": 0.01,
+          "evidence_mode": "archive_verification",
+          "inertia_shifts": [
+            -1.664812732116161E-11,
+            0.0
+          ],
+          "before": {
+            "clock": 0.9999999998001478,
+            "acceleration": [
+              0.999984099190567,
+              0.9999841224033802
+            ]
+          },
+          "after": {
+            "clock": -0.9999791607108822,
+            "acceleration": [
+              1.00072028338816,
+              0.9992590845576081
+            ]
+          }
+        },
+        {
+          "setting": 0.001,
+          "evidence_mode": "archive_verification",
+          "inertia_shifts": [
+            0.0,
+            0.0
+          ],
+          "before": {
+            "clock": 0.9999999983540895,
+            "acceleration": [
+              0.9999841096882323,
+              0.9999841120048651
+            ]
+          },
+          "after": {
+            "clock": -0.999999791457264,
+            "acceleration": [
+              1.0000572273531796,
+              0.9999111058048021
+            ]
+          }
+        },
+        {
+          "setting": 0.0001,
+          "evidence_mode": "archive_verification",
+          "inertia_shifts": [
+            0.0,
+            0.0
+          ],
+          "before": {
+            "clock": 1.0000000049161155,
+            "acceleration": [
+              0.9999841107335176,
+              0.9999841109568912
+            ]
+          },
+          "after": {
+            "clock": -1.0000000049161155,
+            "acceleration": [
+              0.999991417484502,
+              0.999976805328393
+            ]
+          }
+        }
+      ],
+      "credit": false,
+      "scope": "Declared links only. Unlisted dependencies have not been excluded.",
+      "limitations": [
+        "Uniform plateaus and leading slow-gradient motion only.",
+        "Ideal support and reference. No active source or laboratory score."
+      ],
+      "unimplemented": [
+        "bound-receiver.v1",
+        "bound-refine.v1"
+      ]
+    },
+    "ruler": {
+      "original": "radial-inverse.v3",
+      "replacement": "radial-harmonic.v3",
+      "impact": {
+        "experiments": [
+          "radial-exterior.v1"
+        ],
+        "reasons": {
+          "radial-exterior.v1": [
+            "radial-inverse.v3"
+          ]
+        },
+        "measurements": {},
+        "archives": [
+          "gravity/orbits/radial/evidence.json"
+        ],
+        "studies": [
+          "radial-exterior"
+        ],
+        "publications": [
+          "gravity/orbits/radial/README.md"
+        ],
+        "unmapped": []
+      },
+      "comparisons": [
+        {
+          "clock": "one",
+          "before": {
+            "contrast": 0.00017621455884686554,
+            "impact": 5.545084971874738,
+            "solar_uas": 1751192.534428613,
+            "single": -0.000015999999999995185,
+            "double": -0.000051999999999996493
+          },
+          "after": {
+            "contrast": -6.661338147750939E-16,
+            "impact": 5.196152422706633,
+            "solar_uas": 1751191.8046040148,
+            "single": 0.0,
+            "double": -0.000004000000000004
+          },
+          "evidence_mode": "archive_verification"
+        },
+        {
+          "clock": "two",
+          "before": {
+            "contrast": 0.00016169402911714315,
+            "impact": 5.46456232951173,
+            "solar_uas": 1751192.534427627,
+            "single": -0.0000039999999999970615,
+            "double": -0.000012999999999999123
+          },
+          "after": {
+            "contrast": 0.000004982097675299002,
+            "impact": 5.1407575037170465,
+            "solar_uas": 1751191.8046035217,
+            "single": 0.000011764705882356952,
+            "double": 0.0000341227869788685
+          },
+          "evidence_mode": "archive_verification"
+        },
+        {
+          "clock": "four",
+          "before": {
+            "contrast": 0.0001581293456816013,
+            "impact": 5.44362236078369,
+            "solar_uas": 1751192.5344273804,
+            "single": -0.000001000000000007939,
+            "double": -0.0000032499999999963114
+          },
+          "after": {
+            "contrast": 0.000006214261756731787,
+            "impact": 5.1266682277717175,
+            "solar_uas": 1751191.8046033985,
+            "single": 0.000014705882352937516,
+            "double": 0.00004365348372357969
+          },
+          "evidence_mode": "archive_verification"
+        },
+        {
+          "clock": "sixteen",
+          "before": {
+            "contrast": 0.0001570206712129263,
+            "impact": 5.437006006420462,
+            "solar_uas": 1751192.5344273034,
+            "single": -6.250000000873612E-8,
+            "double": -2.031250000145146E-7
+          },
+          "after": {
+            "contrast": 0.00000659822898807505,
+            "impact": 5.122245033876731,
+            "solar_uas": 1751191.8046033604,
+            "single": 0.00001562499999999134,
+            "double": 0.0000466318264562976
+          },
+          "evidence_mode": "archive_verification"
+        },
+        {
+          "clock": "unequal",
+          "before": {
+            "contrast": 0.00016530129453151687,
+            "impact": 5.485346585792758,
+            "solar_uas": 1751192.5344278738,
+            "single": -0.000007000300022499961,
+            "double": -0.000022751819028832276
+          },
+          "after": {
+            "contrast": 0.00000374149220405684,
+            "impact": 5.154909932040725,
+            "solar_uas": 1751191.804603645,
+            "single": 0.000008823235272056862,
+            "double": 0.000024590309524771814
+          },
+          "evidence_mode": "archive_verification"
+        },
+        {
+          "clock": "near",
+          "before": {
+            "contrast": 0.0001744431887309439,
+            "impact": 5.535685520584512,
+            "solar_uas": 1751192.534428494,
+            "single": -0.000014547045290143334,
+            "double": -0.000047278376147069645
+          },
+          "after": {
+            "contrast": 6.061006279090009E-7,
+            "impact": 5.189610310246724,
+            "solar_uas": 1751191.804603955,
+            "single": 0.000001424465401814179,
+            "double": 6.154205871161667E-7
+          },
+          "evidence_mode": "archive_verification"
+        },
+        {
+          "clock": "closer",
+          "before": {
+            "contrast": 0.0001761574174037328,
+            "impact": 5.544783446441175,
+            "solar_uas": 1751192.5344286093,
+            "single": -0.000015953176995896212,
+            "double": -0.000051847842729116356
+          },
+          "after": {
+            "contrast": 1.954462147679692E-8,
+            "impact": 5.195942263834646,
+            "solar_uas": 1751191.804604013,
+            "single": 4.590490598060937E-8,
+            "double": -0.000003851265201859633
+          },
+          "evidence_mode": "archive_verification"
+        },
+        {
+          "clock": "limit",
+          "before": {
+            "contrast": 0.00015694684879985488,
+            "impact": 5.43656365691809,
+            "solar_uas": 1751192.5344272982,
+            "single": 0.0,
+            "double": 0.0
+          },
+          "after": {
+            "contrast": 0.000006623808499472972,
+            "impact": 5.1219498082465345,
+            "solar_uas": 1751191.8046033576,
+            "single": 0.000015686274509804643,
+            "double": 0.000046830382638488044
+          },
+          "evidence_mode": "archive_verification"
+        },
+        {
+          "clock": "checks",
+          "before": {
+            "contrast": 0.0002908479530989716,
+            "impact": 6.103515624999997,
+            "solar_uas": 1751193.9940778096,
+            "single": -0.0008000000000000021,
+            "double": -0.0020000000000000157
+          },
+          "after": {
+            "contrast": -0.00006750891838125384,
+            "impact": 5.545084971874738,
+            "solar_uas": 1751192.534428613,
+            "single": -0.0007686274509803928,
+            "double": -0.0019063392347230257
+          },
+          "evidence_mode": "archive_verification"
+        }
+      ],
+      "credit": false,
+      "scope": "Declared links only. Unlisted dependencies have not been excluded.",
+      "limitations": [
+        "Fixed central isotropic load and clock, with the same affine spacing.",
+        "The other ruler changes the coordinate positions of the outer stations.",
+        "No measured circumference triples or source evolution."
+      ],
+      "unimplemented": []
+    },
+    "transverse": {
+      "original": "minimal-scalar-stress.v4",
+      "replacement": "improved-scalar-stress.v4",
+      "impact": {
+        "experiments": [
+          "transverse-stress.v1"
+        ],
+        "reasons": {
+          "transverse-stress.v1": [
+            "minimal-scalar-stress.v4"
+          ]
+        },
+        "measurements": {},
+        "archives": [
+          "quantum/electron_current/radiation/moving/transport/stress/transverse/evidence.json"
+        ],
+        "studies": [
+          "transverse-stress"
+        ],
+        "publications": [
+          "quantum/electron_current/radiation/moving/transport/stress/transverse/README.md"
+        ],
+        "unmapped": []
+      },
+      "comparisons": [
+        {
+          "rho": 0.0,
+          "extra": null,
+          "before": -5.411203586496494,
+          "after": 1.20560179324825,
+          "evidence_mode": "archive_verification"
+        },
+        {
+          "rho": 0.01,
+          "extra": -15.911869656574867,
+          "before": -5.455761198481307,
+          "after": 1.2278805992406565,
+          "evidence_mode": "archive_verification"
+        }
+      ],
+      "credit": false,
+      "scope": "Declared links only. Unlisted dependencies have not been excluded.",
+      "limitations": [
+        "Planar contact bubble only. The kinetic subtraction is a control.",
+        "An integrated pressure of zero does not establish stability."
+      ],
+      "unimplemented": []
+    },
+    "equivalences": [
+      {
+        "experiment": "emitter-angle.v1",
+        "models": [
+          "boost-vertex.v1",
+          "uniform-lab.v1"
+        ],
+        "same": "Angular integral of the soft emission rate, and the lifetime at each calibration.",
+        "controls": "Rest and balanced untagged beams",
+        "distinguishing": "Tagged positive hemisphere",
+        "predictions": {
+          "comoving": 0.8546303981218347,
+          "uniform": 0.5
+        },
+        "evidence_mode": "fresh_calculation",
+        "angular_measurement": false
+      },
+      {
+        "experiment": "emitter-stress.v1",
+        "models": [
+          "scalar-curvature.v1 at 0",
+          "scalar-curvature.v1 at 1/2"
+        ],
+        "same": "Flat preparation and forward gravitational normalization",
+        "controls": "Retain the failed volume check on the improved tensor at high transfer.",
+        "distinguishing": "Signed response to external conformal field",
+        "Q": 2.59951690178,
+        "predictions": {
+          "minimal": -3.9400596153241476E-14,
+          "half": 0.0865359016167732
+        },
+        "evidence_mode": "archive_verification",
+        "gravitational_measurement": false
+      },
+      {
+        "experiment": "bound-fall.v1",
+        "models": [
+          "scale-conversion.v2",
+          "fixed-conversion.v2"
+        ],
+        "same": "Zero-source masses and flat dispersion in the branch approximation.",
+        "distinguishing": "Held beat and signed differential acceleration",
+        "predictions": [
+          {
+            "setting": 0.01,
+            "evidence_mode": "archive_verification",
+            "inertia_shifts": [
+              -1.664812732116161E-11,
+              0.0
+            ],
+            "before": {
+              "clock": 0.9999999998001478,
+              "acceleration": [
+                0.999984099190567,
+                0.9999841224033802
+              ]
+            },
+            "after": {
+              "clock": -0.9999791607108822,
+              "acceleration": [
+                1.00072028338816,
+                0.9992590845576081
+              ]
+            }
+          },
+          {
+            "setting": 0.001,
+            "evidence_mode": "archive_verification",
+            "inertia_shifts": [
+              0.0,
+              0.0
+            ],
+            "before": {
+              "clock": 0.9999999983540895,
+              "acceleration": [
+                0.9999841096882323,
+                0.9999841120048651
+              ]
+            },
+            "after": {
+              "clock": -0.999999791457264,
+              "acceleration": [
+                1.0000572273531796,
+                0.9999111058048021
+              ]
+            }
+          },
+          {
+            "setting": 0.0001,
+            "evidence_mode": "archive_verification",
+            "inertia_shifts": [
+              0.0,
+              0.0
+            ],
+            "before": {
+              "clock": 1.0000000049161155,
+              "acceleration": [
+                0.9999841107335176,
+                0.9999841109568912
+              ]
+            },
+            "after": {
+              "clock": -1.0000000049161155,
+              "acceleration": [
+                0.999991417484502,
+                0.999976805328393
+              ]
+            }
+          }
+        ],
+        "evidence_mode": "archive_verification",
+        "gravitational_measurement": false
+      },
+      {
+        "experiment": "radial-exterior.v1",
+        "models": [
+          "radial-inverse.v3",
+          "radial-harmonic.v3"
+        ],
+        "same": "Static beta and gamma for the one-transfer clock.",
+        "distinguishing": "Equal affine station spacing at u=0.2 and z=1/16.",
+        "predictions": {
+          "inverse": 0.00017621455884686554,
+          "harmonic": -6.661338147750939E-16
+        },
+        "evidence_mode": "archive_verification",
+        "gravitational_measurement": false
+      },
+      {
+        "experiment": "radial-exterior.v1",
+        "models": [
+          "one inverse",
+          "two checks harmonic"
+        ],
+        "same": "Complete static optical index at fixed mass.",
+        "distinguishing": "Material clock response at second order in load.",
+        "predictions": {
+          "one/inverse": 1.0,
+          "checks/harmonic": 0.75
+        },
+        "evidence_mode": "archive_verification",
+        "gravitational_measurement": false
+      },
+      {
+        "experiment": "transverse-stress.v1",
+        "models": [
+          "minimal-scalar-stress.v4",
+          "improved-scalar-stress.v4"
+        ],
+        "same": "Flat pole locations, forward normalization and integrated total pressure.",
+        "distinguishing": "Second moment of the planar Breit pressure at fixed resolution.",
+        "predictions": [
+          {
+            "rho": 0.0,
+            "extra": null,
+            "before": -5.411203586496494,
+            "after": 1.20560179324825
+          },
+          {
+            "rho": 0.01,
+            "extra": -15.911869656574867,
+            "before": -5.455761198481307,
+            "after": 1.2278805992406565
+          }
+        ],
+        "evidence_mode": "archive_verification",
+        "gravitational_measurement": false
+      }
+    ]
+  },
+  "experiments": [
+    {
+      "archive": "c4c75822d5647725b77f261c85240e3b1c19200aeea63297c08de47d59d1294c",
+      "disturbance": 0.4999999531196164,
+      "evidence_mode": "archive_verification",
+      "flags": {},
+      "id": "bound-beat.v1",
+      "kind": "mathematical",
+      "minimum": 0.00001843040539573071,
+      "mode": "archive",
+      "period": 8775.220338120387,
+      "scope": "Produce coherent beating in a fixed system. Interrogate it with a switched two-state receiver."
+    },
+    {
+      "archive": "d400076f4fb02c0a696aa5b1f36d6f210b6349e6f0a1db735ff3b366b3351a19",
+      "evidence_mode": "archive_verification",
+      "flags": {},
+      "id": "bound-fall.v1",
+      "kind": "mathematical",
+      "mode": "archive",
+      "plateaus": {
+        "2": {
+          "product": 12.82274628959183,
+          "rates": [
+            -0.9999791607108822,
+            0.000010419870321559028,
+            0.9999999998001478
+          ]
+        },
+        "3": {
+          "product": 12.822826348884673,
+          "rates": [
+            -0.999999791457264,
+            1.0422041580236658E-7,
+            0.9999999983540895
+          ]
+        },
+        "4": {
+          "product": 12.822827149681638,
+          "rates": [
+            -1.0000000049161155,
+            1.2352049280280485E-8,
+            1.0000000049161155
+          ]
+        }
+      },
+      "scope": "Compare the fractional frequency shift on plateaus with the signed differential acceleration of released packets."
+    },
+    {
+      "archive": "61ac518b86c14aa801cae1c883857959bc6c446508eb52e5a0a682fc7b6f4bad",
+      "by_branch": [
+        0.844627162972026,
+        0.8454285059457193
+      ],
+      "composition_ceiling": 0.8454285059457193,
+      "critical_spread": 0.6130151820442622,
+      "evidence_mode": "archive_verification",
+      "flags": {},
+      "id": "bound-source.v1",
+      "kind": "mathematical",
+      "mode": "archive",
+      "scope": "Test for long-range direct neutral exchange and a composition-independent residue with the imposed field off.",
+      "terms": [
+        [
+          2.8072357266847803,
+          0.663888211926838,
+          -0.07435576940113538
+        ],
+        [
+          2.796842031518843,
+          0.6625253971152043,
+          -0.07177987082896918
+        ],
+        [
+          1.3008425092692804,
+          0.5607380169703363,
+          -0.03645107649300431
+        ],
+        [
+          1.2987681553198407,
+          0.5601178566342015,
+          -0.03514905454513898
+        ]
+      ],
+      "upper_millionths": [
+        844628,
+        845429
+      ]
+    },
+    {
+      "archive": "b64affedd22d45bbe30466b139172f57697cdedfdda138752c63f6591ac3a1dc",
+      "archived_unresolved": [
+        6,
+        0
+      ],
+      "comparison": {
+        "added": [
+          "boost-vertex.v1"
+        ],
+        "after": "comoving",
+        "before": "laboratory",
+        "blockers": [
+          "No decrease in declared assumption count",
+          "Unpriced physical resources"
+        ],
+        "compared_settings": 3,
+        "counts": {
+          "comoving": {
+            "apparatus": 1,
+            "calibration": 2,
+            "criterion": 1,
+            "law": 1,
+            "limit": 1
+          },
+          "laboratory": {
+            "apparatus": 1,
+            "calibration": 2,
+            "criterion": 1,
+            "law": 1,
+            "limit": 1
+          }
+        },
+        "eligible_for_review": false,
+        "fewer_assumptions": false,
+        "gained": [
+          "209Bi82+/19",
+          "209Bi80+/14",
+          "209Bi80+/20,21"
+        ],
+        "lost": [],
+        "removed": [
+          "lab-vertex.v1"
+        ],
+        "resources": {
+          "components": "Two ion beams and the same cooler protocol",
+          "duration": null,
+          "energy": null,
+          "precision": "Reported errors per ion and 1e-9 relative rate refinement",
+          "preparation": "Two Lorentz factors and three tabulated rest-time calibrations",
+          "reuse": null,
+          "robustness": "Alternative rest time for the lithium-like ion and linear uncertainty sum"
+        },
+        "unpriced": [
+          "duration",
+          "energy",
+          "reuse"
+        ]
+      },
+      "evidence_mode": "fresh_calculation",
+      "flags": {},
+      "id": "emitter-ring.v1",
+      "kind": "measurement",
+      "mode": "continuum",
+      "observations": 2,
+      "rows": [
+        {
+          "measured": 566.7,
+          "models": {
+            "comoving": {
+              "methods": {
+                "gauss": {
+                  "allowance": 7.138146797916672E-13,
+                  "linear_margin": 6.868250079999937,
+                  "margin": 4.4539793675026855,
+                  "predicted": 566.01483748,
+                  "scale": 2.569570943751374,
+                  "signed": -0.6851625200000626
+                },
+                "simpson": {
+                  "allowance": 2.7481865172094677E-9,
+                  "linear_margin": 6.8682500798166135,
+                  "margin": 4.453979367319518,
+                  "predicted": 566.0148374798168,
+                  "scale": 2.569570943751365,
+                  "signed": -0.6851625201832121
+                }
+              },
+              "verdict": "PASS"
+            },
+            "laboratory": {
+              "methods": {
+                "gauss": {
+                  "allowance": 2.5857643721604416E-13,
+                  "linear_margin": -318.5750804831567,
+                  "margin": -320.6964140556218,
+                  "predicted": 240.88766070781767,
+                  "scale": 2.5579626182803064,
+                  "signed": -325.8123392921824
+                },
+                "simpson": {
+                  "allowance": 1.4634004176793145E-8,
+                  "linear_margin": -318.57508048413223,
+                  "margin": -320.6964140565965,
+                  "predicted": 240.88766070684298,
+                  "scale": 2.5579626182802855,
+                  "signed": -325.81233929315704
+                }
+              },
+              "verdict": "GAP"
+            },
+            "standard": {
+              "methods": {
+                "time_dilation": {
+                  "allowance": 0.0,
+                  "linear_margin": 6.868250079999937,
+                  "margin": 4.4539793675026855,
+                  "predicted": 566.01483748,
+                  "scale": 2.569570943751374,
+                  "signed": -0.6851625200000626
+                }
+              },
+              "verdict": "PASS"
+            }
+          },
+          "setting": "209Bi82+/19",
+          "unit": "us"
+        },
+        {
+          "measured": 118.1,
+          "models": {
+            "comoving": {
+              "methods": {
+                "gauss": {
+                  "allowance": 1.515568493250443E-13,
+                  "linear_margin": 7.594963199999995,
+                  "margin": 3.731227216591522,
+                  "predicted": 116.31978799999999,
+                  "scale": 2.755719608295764,
+                  "signed": -1.780212000000006
+                },
+                "simpson": {
+                  "allowance": 5.834370360853754E-10,
+                  "linear_margin": 7.594963199961093,
+                  "margin": 3.7312272165529805,
+                  "predicted": 116.31978799996237,
+                  "scale": 2.7557196082953013,
+                  "signed": -1.780212000037622
+                }
+              },
+              "verdict": "PASS"
+            },
+            "laboratory": {
+              "methods": {
+                "gauss": {
+                  "allowance": 5.490332130857496E-14,
+                  "linear_margin": -61.50266793195915,
+                  "margin": -64.41665915345085,
+                  "predicted": 49.50512126803881,
+                  "scale": 2.089109789255166,
+                  "signed": -68.59487873196119
+                },
+                "simpson": {
+                  "allowance": 3.1067662026455763E-9,
+                  "linear_margin": -61.50266793216627,
+                  "margin": -64.4166591536539,
+                  "predicted": 49.50512126783853,
+                  "scale": 2.089109789253783,
+                  "signed": -68.59487873216146
+                }
+              },
+              "verdict": "GAP"
+            },
+            "standard": {
+              "methods": {
+                "time_dilation": {
+                  "allowance": 0.0,
+                  "linear_margin": 7.594963200000009,
+                  "margin": 3.7312272165915363,
+                  "predicted": 116.319788,
+                  "scale": 2.755719608295764,
+                  "signed": -1.7802119999999917
+                }
+              },
+              "verdict": "PASS"
+            }
+          },
+          "setting": "209Bi80+/14",
+          "unit": "ms"
+        },
+        {
+          "measured": 118.1,
+          "models": {
+            "comoving": {
+              "methods": {
+                "gauss": {
+                  "allowance": 1.5025217361741126E-13,
+                  "linear_margin": 6.559467379999985,
+                  "margin": 3.6201845638396337,
+                  "predicted": 117.52554189999998,
+                  "scale": 2.0973213319198245,
+                  "signed": -0.5744581000000153
+                },
+                "simpson": {
+                  "allowance": 5.784145238643573E-10,
+                  "linear_margin": 6.559467379961411,
+                  "margin": 3.6201845638013888,
+                  "predicted": 117.52554189996196,
+                  "scale": 2.097321331919709,
+                  "signed": -0.5744581000380293
+                }
+              },
+              "verdict": "PASS"
+            },
+            "laboratory": {
+              "methods": {
+                "gauss": {
+                  "allowance": 5.443068658504595E-14,
+                  "linear_margin": -61.94336567957404,
+                  "margin": -64.19038014535184,
+                  "predicted": 50.01828411045141,
+                  "scale": 1.9456678720983687,
+                  "signed": -68.08171588954858
+                },
+                "simpson": {
+                  "allowance": 3.0800216350992172E-9,
+                  "linear_margin": -61.94336567977938,
+                  "margin": -64.19038014555477,
+                  "predicted": 50.01828411024905,
+                  "scale": 1.9456678720980867,
+                  "signed": -68.08171588975094
+                }
+              },
+              "verdict": "GAP"
+            },
+            "standard": {
+              "methods": {
+                "time_dilation": {
+                  "allowance": 0.0,
+                  "linear_margin": 6.559467379999999,
+                  "margin": 3.620184563839648,
+                  "predicted": 117.5255419,
+                  "scale": 2.0973213319198245,
+                  "signed": -0.5744581000000011
+                }
+              },
+              "verdict": "PASS"
+            }
+          },
+          "setting": "209Bi80+/20,21",
+          "unit": "ms"
+        }
+      ],
+      "scope": "Conditional transfer from independent rest times to two laboratory lifetimes. Additional rest calibration reuses the second observation."
+    },
+    {
+      "archive": "1cb469bea6866becb779b169cfa09b64fb4324986a4be4cffb0618eae2793099",
+      "cases": 120,
+      "discrepancy": 6.872280522429719E-14,
+      "evidence_mode": "archive_verification",
+      "flags": {},
+      "id": "emitter-transport.v1",
+      "kind": "mathematical",
+      "mode": "archive",
+      "probe_error": 1.8515655675344078E-10,
+      "probes": 720,
+      "scope": "Known two-law grid, perturbations and leading finite-spacing error."
+    },
+    {
+      "archive": "0cc4ee37a6684b7099bf0e5c208889ed8c6b04207aced9afcd8ce25180bed83e",
+      "decisions": {
+        "hoi-coherent-power": [
+          "GAP",
+          "PASS"
+        ],
+        "hoi-photon-correlations": [
+          "GAP",
+          "GAP"
+        ],
+        "hoi-weak-magnitude": [
+          "PASS",
+          "PASS"
+        ],
+        "hoi-weak-phase": [
+          "PASS",
+          "PASS"
+        ]
+      },
+      "evidence_mode": "fresh_calculation",
+      "flags": {},
+      "id": "mirror-hoi.v1",
+      "kind": "measurement",
+      "mode": "supplement",
+      "scope": "Four measured microwave comparisons kept separate from the historical register. Preserve power and correlation discrepancies."
+    },
+    {
+      "archive": "d964da8ebccaf130bb9c0ec4a8111f532cf64b6f19fc30e2b5e8ee9f603dd2dd",
+      "beta": {
+        "checks/harmonic": 0.75,
+        "one/inverse": 1.0
+      },
+      "evidence_mode": "archive_verification",
+      "flags": {},
+      "id": "radial-exterior.v1",
+      "kind": "mathematical",
+      "max_distance_error": 6.070144387138043E-14,
+      "max_fit_errors": [
+        7.568630167043011E-10,
+        0.000009716435528162037
+      ],
+      "mode": "archive",
+      "preparations": {
+        "checks": {
+          "harmonic": {
+            "contrast": -0.00006750891838125384,
+            "double": -0.0019063392347230257,
+            "impact": 5.545084971874738,
+            "single": -0.0007686274509803928,
+            "solar_uas": 1751192.534428613
+          },
+          "inverse": {
+            "contrast": 0.0002908479530989716,
+            "double": -0.0020000000000000157,
+            "impact": 6.103515624999997,
+            "single": -0.0008000000000000021,
+            "solar_uas": 1751193.9940778096
+          }
+        },
+        "closer": {
+          "harmonic": {
+            "contrast": 1.954462147679692E-8,
+            "double": -0.000003851265201859633,
+            "impact": 5.195942263834646,
+            "single": 4.590490598060937E-8,
+            "solar_uas": 1751191.804604013
+          },
+          "inverse": {
+            "contrast": 0.0001761574174037328,
+            "double": -0.000051847842729116356,
+            "impact": 5.544783446441175,
+            "single": -0.000015953176995896212,
+            "solar_uas": 1751192.5344286093
+          }
+        },
+        "four": {
+          "harmonic": {
+            "contrast": 0.000006214261756731787,
+            "double": 0.00004365348372357969,
+            "impact": 5.1266682277717175,
+            "single": 0.000014705882352937516,
+            "solar_uas": 1751191.8046033985
+          },
+          "inverse": {
+            "contrast": 0.0001581293456816013,
+            "double": -0.0000032499999999963114,
+            "impact": 5.44362236078369,
+            "single": -0.000001000000000007939,
+            "solar_uas": 1751192.5344273804
+          }
+        },
+        "limit": {
+          "harmonic": {
+            "contrast": 0.000006623808499472972,
+            "double": 0.000046830382638488044,
+            "impact": 5.1219498082465345,
+            "single": 0.000015686274509804643,
+            "solar_uas": 1751191.8046033576
+          },
+          "inverse": {
+            "contrast": 0.00015694684879985488,
+            "double": 0.0,
+            "impact": 5.43656365691809,
+            "single": 0.0,
+            "solar_uas": 1751192.5344272982
+          }
+        },
+        "near": {
+          "harmonic": {
+            "contrast": 6.061006279090009E-7,
+            "double": 6.154205871161667E-7,
+            "impact": 5.189610310246724,
+            "single": 0.000001424465401814179,
+            "solar_uas": 1751191.804603955
+          },
+          "inverse": {
+            "contrast": 0.0001744431887309439,
+            "double": -0.000047278376147069645,
+            "impact": 5.535685520584512,
+            "single": -0.000014547045290143334,
+            "solar_uas": 1751192.534428494
+          }
+        },
+        "one": {
+          "harmonic": {
+            "contrast": -6.661338147750939E-16,
+            "double": -0.000004000000000004,
+            "impact": 5.196152422706633,
+            "single": 0.0,
+            "solar_uas": 1751191.8046040148
+          },
+          "inverse": {
+            "contrast": 0.00017621455884686554,
+            "double": -0.000051999999999996493,
+            "impact": 5.545084971874738,
+            "single": -0.000015999999999995185,
+            "solar_uas": 1751192.534428613
+          }
+        },
+        "sixteen": {
+          "harmonic": {
+            "contrast": 0.00000659822898807505,
+            "double": 0.0000466318264562976,
+            "impact": 5.122245033876731,
+            "single": 0.00001562499999999134,
+            "solar_uas": 1751191.8046033604
+          },
+          "inverse": {
+            "contrast": 0.0001570206712129263,
+            "double": -2.031250000145146E-7,
+            "impact": 5.437006006420462,
+            "single": -6.250000000873612E-8,
+            "solar_uas": 1751192.5344273034
+          }
+        },
+        "two": {
+          "harmonic": {
+            "contrast": 0.000004982097675299002,
+            "double": 0.0000341227869788685,
+            "impact": 5.1407575037170465,
+            "single": 0.000011764705882356952,
+            "solar_uas": 1751191.8046035217
+          },
+          "inverse": {
+            "contrast": 0.00016169402911714315,
+            "double": -0.000012999999999999123,
+            "impact": 5.46456232951173,
+            "single": -0.0000039999999999970615,
+            "solar_uas": 1751192.534427627
+          }
+        },
+        "unequal": {
+          "harmonic": {
+            "contrast": 0.00000374149220405684,
+            "double": 0.000024590309524771814,
+            "impact": 5.154909932040725,
+            "single": 0.000008823235272056862,
+            "solar_uas": 1751191.804603645
+          },
+          "inverse": {
+            "contrast": 0.00016530129453151687,
+            "double": -0.000022751819028832276,
+            "impact": 5.485346585792758,
+            "single": -0.000007000300022499961,
+            "solar_uas": 1751192.5344278738
+          }
+        }
+      },
+      "scope": "Test radial null focusing, invariant bending and static material support on the same calibrated exterior, with independent station and impact errors.",
+      "separation": {
+        "au": {
+          "difference": 0.7298245981801301,
+          "narrow": 0.6948001491837204,
+          "wide": -2.7726202378980815
+        },
+        "infinity": {
+          "difference": 0.7298246140126139,
+          "narrow": 0.6948003543075174,
+          "wide": -2.7726012857165188
+        }
+      },
+      "triples": 144
+    },
+    {
+      "archive": "8365f2f746681a30cddc1e4f0da11f226885bd576952a3a24273888d9eb713e1",
+      "equal": -2.7546906734765617,
+      "evidence_mode": "archive_verification",
+      "flags": {
+        "review": [
+          "scale20-stationary",
+          "scale20-sudden",
+          "scale20-dressed",
+          "scale35-stationary",
+          "scale35-sudden",
+          "scale35-dressed",
+          "scale80-stationary",
+          "scale80-sudden",
+          "scale80-dressed"
+        ]
+      },
+      "id": "bound-receiver.v1",
+      "kind": "mathematical",
+      "minimax": [
+        0.0851367564897306,
+        0.08487611308639069
+      ],
+      "misses": [
+        "scale20-stationary",
+        "scale20-sudden",
+        "scale20-dressed",
+        "scale35-stationary",
+        "scale35-sudden",
+        "scale35-dressed",
+        "scale80-stationary",
+        "scale80-sudden",
+        "scale80-dressed"
+      ],
+      "mode": "archive",
+      "observed": {
+        "common80": -2.7553662073757743,
+        "forward20": -15.85407684630811,
+        "forward35": -37.07554417571115,
+        "scale20": 0.9970369445015549,
+        "scale35": 0.997136184890456,
+        "scale80": 0.9986411927432909,
+        "swap20": -15.01207789101586,
+        "swap35": -35.305315403159106,
+        "third80": -171.55107354487475,
+        "tuned20": -15.012077956085175,
+        "tuned35": -35.30531328928208
+      },
+      "scope": "Test a source-driven doublet against a common rate and mass shift, with signed density controls and no fitted clock vertex."
+    },
+    {
+      "archive": "38af1321f99908a01c7838169ea83830b7224c461010faa8f89bd7102db2e9c3",
+      "comparison": {
+        "added": [
+          "uniform-lab.v1"
+        ],
+        "after": "uniform",
+        "before": "comoving",
+        "blockers": [
+          "Unpriced physical resources"
+        ],
+        "compared_settings": 5,
+        "counts": {
+          "comoving": {
+            "apparatus": 2,
+            "calibration": 2,
+            "criterion": 1,
+            "law": 1,
+            "limit": 1
+          },
+          "uniform": {
+            "apparatus": 1,
+            "calibration": 2,
+            "criterion": 1,
+            "law": 1,
+            "limit": 1
+          }
+        },
+        "eligible_for_review": false,
+        "fewer_assumptions": true,
+        "gained": [],
+        "lost": [],
+        "removed": [
+          "boost-vertex.v1",
+          "isotropic.v1"
+        ],
+        "resources": {
+          "components": "Two ion beams, independently tagged angular hemispheres",
+          "duration": null,
+          "energy": null,
+          "precision": "Unit acceptance, absolute fraction errors of 0.17 and 0.18",
+          "preparation": "Cooler factors, three tabulated and two Eq. 10 inputs, signed beam directions",
+          "reuse": null,
+          "robustness": "Rest, reversed and pooled beams, two integration schemes and alternate error sums"
+        },
+        "unpriced": [
+          "duration",
+          "energy",
+          "reuse"
+        ]
+      },
+      "directions": {
+        "hydrogen": {
+          "discrepancy": 3.235189893757706E-13,
+          "positive": {
+            "comoving": 0.8546303981218347,
+            "uniform": 0.5
+          },
+          "separation": 0.3546303981218347
+        },
+        "lithium": {
+          "discrepancy": 3.235189893757706E-13,
+          "positive": {
+            "comoving": 0.8546269405714002,
+            "uniform": 0.5
+          },
+          "separation": 0.3546269405714002
+        },
+        "rest": {
+          "discrepancy": 0.0,
+          "positive": {
+            "comoving": 0.5,
+            "uniform": 0.5
+          },
+          "separation": 0.0
+        }
+      },
+      "evidence_mode": "fresh_calculation",
+      "flags": {},
+      "id": "emitter-angle.v1",
+      "kind": "mathematical",
+      "mode": "continuum",
+      "observations": 2,
+      "rows": [
+        {
+          "models": {
+            "comoving": {
+              "linear_margin": 6.868250079999937,
+              "margin": 4.4539793675026855,
+              "numerical": 7.138146797916672E-13,
+              "predicted": 566.01483748,
+              "scale": 2.569570943751374,
+              "signed": -0.6851625200000626,
+              "verdict": "PASS"
+            },
+            "laboratory": {
+              "linear_margin": -318.5750804831567,
+              "margin": -320.6964140556218,
+              "numerical": 2.5857643721604416E-13,
+              "predicted": 240.88766070781767,
+              "scale": 2.5579626182803064,
+              "signed": -325.8123392921824,
+              "verdict": "GAP"
+            },
+            "standard": {
+              "linear_margin": 6.868250079999937,
+              "margin": 4.4539793675026855,
+              "numerical": 0.0,
+              "predicted": 566.01483748,
+              "scale": 2.569570943751374,
+              "signed": -0.6851625200000626,
+              "verdict": "PASS"
+            },
+            "uniform": {
+              "linear_margin": 6.868250079999937,
+              "margin": 4.4539793675026855,
+              "numerical": 7.138146797916672E-13,
+              "predicted": 566.01483748,
+              "scale": 2.569570943751374,
+              "signed": -0.6851625200000626,
+              "verdict": "PASS"
+            }
+          },
+          "setting": "209Bi82+/19",
+          "unit": "us"
+        },
+        {
+          "models": {
+            "comoving": {
+              "linear_margin": 6.041871043210447,
+              "margin": 4.077128836364922,
+              "numerical": 7.127735163957469E-13,
+              "predicted": 565.6659651201091,
+              "scale": 2.5555818581279093,
+              "signed": -1.0340348798908963,
+              "verdict": "PASS"
+            },
+            "laboratory": {
+              "linear_margin": -318.9267764193047,
+              "margin": -320.8499681977049,
+              "numerical": 2.5819928005032794E-13,
+              "predicted": 240.73918571901018,
+              "scale": 2.555423041642484,
+              "signed": -325.9608142809899,
+              "verdict": "GAP"
+            },
+            "standard": {
+              "linear_margin": 6.041871043210447,
+              "margin": 4.077128836364922,
+              "numerical": 0.0,
+              "predicted": 565.6659651201091,
+              "scale": 2.5555818581279093,
+              "signed": -1.0340348798908963,
+              "verdict": "PASS"
+            },
+            "uniform": {
+              "linear_margin": 6.041871043210447,
+              "margin": 4.077128836364922,
+              "numerical": 7.127735163957469E-13,
+              "predicted": 565.6659651201091,
+              "scale": 2.5555818581279093,
+              "signed": -1.0340348798908963,
+              "verdict": "PASS"
+            }
+          },
+          "setting": "209Bi82+/Eq10",
+          "unit": "us"
+        },
+        {
+          "models": {
+            "comoving": {
+              "linear_margin": 7.594963199999995,
+              "margin": 3.731227216591522,
+              "numerical": 1.515568493250443E-13,
+              "predicted": 116.31978799999999,
+              "scale": 2.755719608295764,
+              "signed": -1.780212000000006,
+              "verdict": "PASS"
+            },
+            "laboratory": {
+              "linear_margin": -61.50266793195915,
+              "margin": -64.41665915345085,
+              "numerical": 5.490332130857496E-14,
+              "predicted": 49.50512126803881,
+              "scale": 2.089109789255166,
+              "signed": -68.59487873196119,
+              "verdict": "GAP"
+            },
+            "standard": {
+              "linear_margin": 7.594963200000009,
+              "margin": 3.7312272165915363,
+              "numerical": 0.0,
+              "predicted": 116.319788,
+              "scale": 2.755719608295764,
+              "signed": -1.7802119999999917,
+              "verdict": "PASS"
+            },
+            "uniform": {
+              "linear_margin": 7.594963200000024,
+              "margin": 3.7312272165915505,
+              "numerical": 1.5155684932504436E-13,
+              "predicted": 116.31978800000002,
+              "scale": 2.755719608295764,
+              "signed": -1.7802119999999775,
+              "verdict": "PASS"
+            }
+          },
+          "setting": "209Bi80+/14",
+          "unit": "ms"
+        },
+        {
+          "models": {
+            "comoving": {
+              "linear_margin": 6.559467379999985,
+              "margin": 3.6201845638396337,
+              "numerical": 1.5025217361741126E-13,
+              "predicted": 117.52554189999998,
+              "scale": 2.0973213319198245,
+              "signed": -0.5744581000000153,
+              "verdict": "PASS"
+            },
+            "laboratory": {
+              "linear_margin": -61.94336567957404,
+              "margin": -64.19038014535184,
+              "numerical": 5.443068658504595E-14,
+              "predicted": 50.01828411045141,
+              "scale": 1.9456678720983687,
+              "signed": -68.08171588954858,
+              "verdict": "GAP"
+            },
+            "standard": {
+              "linear_margin": 6.559467379999999,
+              "margin": 3.620184563839648,
+              "numerical": 0.0,
+              "predicted": 117.5255419,
+              "scale": 2.0973213319198245,
+              "signed": -0.5744581000000011,
+              "verdict": "PASS"
+            },
+            "uniform": {
+              "linear_margin": 6.559467380000013,
+              "margin": 3.620184563839662,
+              "numerical": 1.502521736174113E-13,
+              "predicted": 117.52554190000001,
+              "scale": 2.0973213319198245,
+              "signed": -0.5744580999999869,
+              "verdict": "PASS"
+            }
+          },
+          "setting": "209Bi80+/20,21",
+          "unit": "ms"
+        },
+        {
+          "models": {
+            "comoving": {
+              "linear_margin": 4.6268683500241226,
+              "margin": 3.0317090731023675,
+              "numerical": 1.478172779204633E-13,
+              "predicted": 117.3106913349166,
+              "scale": 1.910508869092882,
+              "signed": -0.7893086650833965,
+              "verdict": "PASS"
+            },
+            "laboratory": {
+              "linear_margin": -62.76587091349036,
+              "margin": -64.3521562301199,
+              "numerical": 5.3548615854506495E-14,
+              "predicted": 49.92684478218372,
+              "scale": 1.9104994938481838,
+              "signed": -68.17315521781627,
+              "verdict": "GAP"
+            },
+            "standard": {
+              "linear_margin": 4.6268683500241226,
+              "margin": 3.0317090731023675,
+              "numerical": 0.0,
+              "predicted": 117.3106913349166,
+              "scale": 1.910508869092882,
+              "signed": -0.7893086650833965,
+              "verdict": "PASS"
+            },
+            "uniform": {
+              "linear_margin": 4.626868350024137,
+              "margin": 3.0317090731023817,
+              "numerical": 1.4781727792046335E-13,
+              "predicted": 117.31069133491661,
+              "scale": 1.910508869092882,
+              "signed": -0.7893086650833823,
+              "verdict": "PASS"
+            }
+          },
+          "setting": "209Bi80+/Eq10",
+          "unit": "ms"
+        }
+      ],
+      "scope": "Reuse the two measured bismuth times as controls. Discriminate the angular laws with hypothetical direction tags and unit acceptance."
+    },
+    {
+      "archive": "b4fc2dd059647e72fb0fadbd368167847f0909f625d0bd9d96017ae2c2acb831",
+      "evidence_mode": "archive_verification",
+      "filter": "GAP",
+      "filter_error": 0.44410150437479695,
+      "flags": {
+        "charge": [
+          "filter forecast"
+        ]
+      },
+      "hop": "PASS",
+      "hop_error": 0.000009280726939888577,
+      "id": "emitter-stability.v1",
+      "kind": "mathematical",
+      "mode": "archive",
+      "negative_squared_frequencies": 5,
+      "scope": "Preserve the negative squared frequency and the failed extra filter-only test alongside the combined spatial test."
+    },
+    {
+      "archive": "b6523582bdee1b935a522cb18c89809938c02234829321a0ece888bb3b642b02",
+      "crossings": [
+        18.941413946305822,
+        20.352500420188168
+      ],
+      "evidence_mode": "archive_verification",
+      "fine": {
+        "scale20": 0.9985610597633187,
+        "scale35": 0.9987030670011776,
+        "scale80": 1.0002215620178816
+      },
+      "flags": {},
+      "id": "bound-refine.v1",
+      "kind": "mathematical",
+      "mode": "archive",
+      "scope": "Diagnose the fixed-pitch error and use one source to weigh and read two different clocks at finite separation."
+    },
+    {
+      "archive": "322e086e1a838ea2002db44d0a3dcc29774c41151c6bf6c3ad54f608457d60df",
+      "comparisons": 36,
+      "evidence_mode": "archive_verification",
+      "flags": {},
+      "id": "emitter-frame.v1",
+      "kind": "mathematical",
+      "mode": "archive",
+      "omitted": {
+        "heavy-high": 0.045030426429735905,
+        "heavy-low": 0.017588566313883062,
+        "higher": 0.2096051574418203,
+        "light-high": 0.11459984698816834,
+        "light-low": 0.0278130482195069
+      },
+      "retrospective": 1,
+      "scope": "Original retrospective configuration and five held-out configurations. Two frames and three currents at matched transfer.",
+      "withheld": 5
+    },
+    {
+      "archive": "1eda12cd6658048a6f39a475ff70d43213b64850ff693b6939d81bab4eec04f8",
+      "contact": 0.0701697899701497,
+      "crossings": [
+        2.9630097724704982,
+        373260075498787.06
+      ],
+      "error": 6.110667527536862E-13,
+      "evidence_mode": "archive_verification",
+      "flags": {},
+      "id": "emitter-stress.v1",
+      "kind": "mathematical",
+      "mode": "archive",
+      "root": 2.5995169017778235,
+      "scope": "Resolve constituent and interaction stress, three scalar metric choices, the uniform interval, the weak-binding limit and the five-pitch grid."
+    },
+    {
+      "archive": "cadc33557d926d480dc558daa27d5e2b1488a149159202c54d4938a36351bbdd",
+      "comparisons": [
+        {
+          "after": 1.20560179324825,
+          "before": -5.411203586496494,
+          "extra": null,
+          "rho": 0.0
+        },
+        {
+          "after": 1.2278805992406565,
+          "before": -5.455761198481307,
+          "extra": -15.911869656574867,
+          "rho": 0.01
+        }
+      ],
+      "evidence_mode": "archive_verification",
+      "flags": {},
+      "id": "transverse-stress.v1",
+      "kind": "mathematical",
+      "maximum_error": 0.000009994731967388759,
+      "mode": "archive",
+      "new_analytic_error": 1.2434497875801753E-14,
+      "new_grid_error": 0.000009994731967388759,
+      "printed": -89.36474662715212,
+      "scope": "Check a one-dimensional lattice reference, independent planar stress and a three-dimensional leading Coulomb singlet. Preserve the failed finite-transfer reference.",
+      "trace": 2.620402727551253
+    },
+    {
+      "archive": "e9db52ce89970c9d31754e5edd8e4f286fce8d25b509f6512aadaf4d9acf69e5",
+      "center": 9.791683623818142E-8,
+      "doublets": 504,
+      "evidence_mode": "archive_verification",
+      "flags": {
+        "review": [
+          "half-high"
+        ]
+      },
+      "frozen": 0.026481444125256905,
+      "id": "emitter-splitting.v1",
+      "kind": "mathematical",
+      "matched": 7.638779899973043E-12,
+      "misses": [
+        "half-high"
+      ],
+      "mode": "archive",
+      "scope": "Reconstruct both parity poles and the signed response. Keep the failed volume check at transfer 2.65 for the improved tensor."
+    },
+    {
+      "archive": "ea4f4000ded47e3adc5224fe8422632d19a62958798e967789ac7c65701408de",
+      "box": 1.376321279167314E-11,
+      "clocks": {
+        "bare": 0.17351517189230206,
+        "half": -10.553282486142635
+      },
+      "evidence_mode": "archive_verification",
+      "flags": {
+        "review": [
+          "bare",
+          "half"
+        ]
+      },
+      "id": "emitter-interval.v1",
+      "kind": "mathematical",
+      "misses": [
+        "bare",
+        "half"
+      ],
+      "mode": "archive",
+      "original": 0.00000213923099387503,
+      "scope": "Recheck the larger volume and analytic triangle. Preserve both missed pitch changes in the interval experiment."
+    },
+    {
+      "archive": "d497cd5506429abd3ffd6abde984a87c2cec28196cb5cc2c2117768c71b73770",
+      "closure": 5.591785715020059E-13,
+      "doublets": 147,
+      "evidence_mode": "archive_verification",
+      "flags": {},
+      "frozen": 0.013240771017454528,
+      "id": "emitter-metric.v1",
+      "kind": "mathematical",
+      "lapse": 3.3647006702269437E-12,
+      "mode": "archive",
+      "scope": "Resolve signed static lapse and strain responses on the same ring. Withhold contact variation as the adverse control.",
+      "strain": 9.791301684823144E-8,
+      "volume": {
+        "lapse": 6.82033924206438E-14,
+        "strain": 2.2734795920531606E-14
+      }
+    },
+    {
+      "archive": "1215aa7f1e7896b925fab67468c903c990e569b5b45faf321a9b03c380750447",
+      "doublets": 126,
+      "evidence_mode": "archive_verification",
+      "flags": {},
+      "id": "bound-interval.v1",
+      "kind": "mathematical",
+      "mode": "archive",
+      "scope": "Resolve the static signed interval at the energy-response zero. Compare with the original split preparations and the frozen strain control.",
+      "signed": {
+        "frozen-48-128": -1.7029813184477816,
+        "lapse-12-128": 0.17353099706051442,
+        "lapse-24-128": 0.17353511189483664,
+        "lapse-24-256": 0.17353511187597523,
+        "lapse-48-128": 0.17353516084164833,
+        "strain-12-128": -0.0003186244491330801,
+        "strain-24-128": -0.00007994663970324527,
+        "strain-24-256": -0.00007994638213754808,
+        "strain-48-128": -0.000019991009690141256
+      }
+    },
+    {
+      "archive": "56dfef72729f63753badbdc62022d01774945acc29f853f26229a82203e4e3cb",
+      "comparisons": 8,
+      "evidence_mode": "archive_verification",
+      "flags": {},
+      "id": "emitter-pitch.v1",
+      "kind": "mathematical",
+      "mode": "archive",
+      "residual": 4.92712537436546E-9,
+      "scope": "Separate field matching from preparing a changed material at fixed coordinate pitch with one flat coefficient."
+    },
+    {
+      "archive": "157d78e2f7faf0786dc005cbdc9435881cff9cdfef22b277f4708b5d4bb672af",
+      "doublets": 168,
+      "evidence_mode": "archive_verification",
+      "flags": {
+        "review": [
+          "pitch-left"
+        ]
+      },
+      "id": "maxwell-clock.v1",
+      "kind": "mathematical",
+      "miss": -0.012415924052780858,
+      "mode": "archive",
+      "points": 91,
+      "scope": "Compare the Maxwell tensor with the two photon expressions. Check a static clock zero with positive level shifts and keep the original left flank miss.",
+      "zero": 0.060329374990165
+    },
+    {
+      "archive": "8fc7b7d603be7c9e02d6b02c16fea4246f1a9e31d7a6aff4663b9a74e33fd20c",
+      "derivative": 0.000045126196513395334,
+      "doublets": 84,
+      "evidence_mode": "archive_verification",
+      "flags": {},
+      "id": "maxwell-pitch.v1",
+      "kind": "mathematical",
+      "mode": "archive",
+      "scope": "Separate finite field and finite pitch at the static interval zero and both signed flanks.",
+      "worst": 0.005119578285762066
+    }
+  ],
+  "measurements": {
+    "ideal": {
+      "evidence_mode": "fresh_provider_replay",
+      "cases": 261,
+      "observations": 9284,
+      "scores": {
+        "PASS/PASS": 132,
+        "GAP/GAP": 83,
+        "GAP/PASS": 33,
+        "PASS/GAP": 13
+      },
+      "report_sha256": "1bdfa0a672973aa9eb4c0b6d1bccda675b494cb50df76e00ddfe00907eb2a768",
+      "previous_sha256": "1bdfa0a672973aa9eb4c0b6d1bccda675b494cb50df76e00ddfe00907eb2a768",
+      "same_report": true,
+      "matched_case_digests": 261,
+      "changed_cases": []
+    },
+    "stage-survival": {
+      "evidence_mode": "fresh_provider_replay",
+      "cases": 261,
+      "observations": 9284,
+      "scores": {
+        "PASS/PASS": 132,
+        "GAP/GAP": 83,
+        "GAP/PASS": 33,
+        "PASS/GAP": 13
+      },
+      "report_sha256": "d847c0017e446ae9faed49fe3a70dfebb0ccae570580fd8cf75f7f3de19e4775",
+      "previous_sha256": "d847c0017e446ae9faed49fe3a70dfebb0ccae570580fd8cf75f7f3de19e4775",
+      "same_report": true,
+      "matched_case_digests": 261,
+      "changed_cases": []
+    }
+  },
+  "priorities": {
+    "stage-survival": {
+      "preparation": "stage-survival",
+      "cases": 261,
+      "reference_passing": 165,
+      "open_targets": 52,
+      "outcomes": {
+        "unscored": 3,
+        "pass": 1005,
+        "replayed": 99,
+        "open": 49,
+        "merged": 2
+      },
+      "protocols_to_review": [],
+      "sha256": "fab6c4986d920bc332b9089a370f89f8979a17dd0c7f210d1354fc517c1687e1"
+    },
+    "ideal": {
+      "preparation": "ideal",
+      "cases": 261,
+      "reference_passing": 165,
+      "open_targets": 52,
+      "outcomes": {
+        "unscored": 3,
+        "pass": 1004,
+        "replayed": 99,
+        "open": 49,
+        "merged": 2
+      },
+      "protocols_to_review": [],
+      "sha256": "259816ba1e3f210a2948200b39296ce935cf120578ce296de675420c1438f247"
+    }
+  }
+}

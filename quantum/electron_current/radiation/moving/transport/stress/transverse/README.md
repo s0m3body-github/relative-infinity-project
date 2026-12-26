@@ -19,6 +19,10 @@ The second row is a formal test of the surviving massive branch in an unstable m
 
 The [Coulomb control](coulomb.md) uses two distinguishable point fermions with opposite charges. At leading nonrelativistic order their stable ground state gives $D(0)=3$ for equal masses and $5.25$ for a four-to-one ratio. These are known predictions of [Freese’s hydrogen analysis, Eq. 41](https://arxiv.org/pdf/2412.09664#page=7). The field and matter stresses must both be retained. Allowing a higher-dimension coupling to curvature can reverse the sign again. The operator restriction matters as much as the particle type.
 
-**A finite-transfer discrepancy remains open.** Our implementation of the printed Eq. 33 disagrees with the stress integral even though the forward value agrees with Eq. 41. We retained the [failed comparison](discrepancy.json) and registered a [separate check](challenge.md). A proposed change of one power in that expression agrees with a spatial eigenstate calculation and two integral evaluations on the additional inputs. This is a reproducible question for independent review. There is no confirmation from the paper’s author here.
+**The [direct Maxwell tensor](maxwell/tensor.md) fixes the power within this model.** The photon term has one inverse power of $\nu$ outside the bracket. The [printed Eq. 33](https://arxiv.org/pdf/2412.09664#page=6) has two. We retained the [failed comparison](discrepancy.json), [trace check](challenge.md) and [91 direct comparisons](maxwell/runs.md). The proposed correction remains unconfirmed by the author.
+
+## Which choices survive a clock comparison?
+
+The [microscopic actions](maxwell/action.md) distinguish the Dirac–Maxwell restriction from the allowed scalar mass and contact couplings. In the [one-dimensional clock](maxwell/clock.md) a static field can raise both levels by the same amount. The interval is blind to first order at a specific transfer even though the individual responses are positive. This interval zero differs from the original single-pair zero.
 
 These are continuum model calculations and tests against published theory. They add no measured case, fundamental interaction derived from Relative Infinity, or experimental parity credit.

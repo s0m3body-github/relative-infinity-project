@@ -2,6 +2,8 @@
 
 **Follow-up.** A [single bound clock](clock/README.md) now supports coherent preparation and a switched receiver. The [source test](clock/source.md) finds a short-range interaction when the prescribed field is switched off.
 
+The [microscopic action](transverse/maxwell/action.md) shows which curvature terms these choices allow. A [new interval zero](transverse/maxwell/clock.md) leaves both level shifts positive. The separate [Dirac–Maxwell control](transverse/maxwell/tensor.md) determines the photon stress directly.
+
 [Independent lapse and strain test](../../observations.md#which-part-of-the-metric-sees-the-finite-pitch) · [Protocol](metric-protocol.md) · [Signed spectra](records/metric.json)
 
 **Relative Infinity™ · 26 December 2026 · A mathematical experiment with an imposed gravitational field**
