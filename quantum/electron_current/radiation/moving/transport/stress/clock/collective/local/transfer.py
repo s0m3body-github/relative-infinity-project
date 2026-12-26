@@ -44,10 +44,15 @@ def mechanical(row, mat, i, scale):
     u = np.asarray(row["field"])
     drive = (u[:, 0]/2-u[:, 1]/30)*f.c.GAIN/scale
     history = CubicSpline(np.arange(len(u))/8, drive)
-    mean, beat = f.recoil.projections(mat)
+    # Work in raw field units before normalizing by epsilon. Recoil's
+    # displacement-normalized projections already divide by emitter mass.
+    poles = mat["m"][2*i:2*i+2]
+    shift = 7*mat["c"][2*i:2*i+2]*mat["c"][mat["held"]]
+    mean = (shift[0]+shift[1])/sum(poles)
+    beat = (shift[1]-shift[0])/(poles[1]-poles[0])
     integral = np.array([history.integrate(t, t+dt)/dt for t, dt in f.WINDOWS])
-    return dict(mean=(integral@mean[i]).tolist(), beat=(integral@beat[i]).tolist(),
-                modes=integral.tolist(), weights=mean[i].tolist(), splitting=beat[i].tolist())
+    return dict(mean=(integral@mean).tolist(), beat=(integral@beat).tolist(),
+                modes=integral.tolist(), weights=mean.tolist(), splitting=beat.tolist())
 
 
 def measure(row, i, order):
