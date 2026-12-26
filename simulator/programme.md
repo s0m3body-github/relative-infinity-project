@@ -20,6 +20,8 @@ Every proposed microscopic interaction needs a separate answer to each of five q
 
 Eliminate a variable only after establishing equivalence under [every admissible future interaction within the declared scope](observation.md#which-physical-distinctions-can-we-remove). Reopen the test when a new probe becomes admissible. In the [binding stress experiment](../quantum/electron_current/radiation/moving/transport/stress/README.md), two theories agree on flat motion, charge and total mass. A periodic metric distinguishes them. The imposed field leaves gravitational dynamics open.
 
+For bound states, record which dispersion is assumed in the continuum and which errors come from the regulator. Specify the allowed metric operators, spacetime dimension and subtraction of self stresses. Check pole locations and residues separately from total stress conservation and resolved pressure. The [transverse comparison](../quantum/electron_current/radiation/moving/transport/stress/transverse/README.md) gives examples where the sign of a pressure moment changes with the probe while the spectrum stays fixed.
+
 ### What a gravitational explanation must predict
 
 For a static clock and ruler, separate the load law, spatial response, motion and optical assumptions. State the valid radii and observer, and specify what can be calibrated independently. Check the [station distances and weak bending](../gravity/orbits/radial/README.md) together with [one and two supported surfaces](../gravity/compact_binary/strong_fall/support/README.md). Record the curvature required outside the source and what carries the corresponding stress under the proposed field equations. A static match to two coefficients leaves the other post-Newtonian potentials open.

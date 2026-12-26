@@ -57,6 +57,16 @@ $$
 
 Here and below the sum runs over the two ordered assignments of the masses. At zero transfer $\sum a^2 I_a=S+L/L'$ follows by inserting $\Delta$ in the numerator. The charge reading weights the first leg's integrand by $1-z$, which gives unity at zero transfer. Changing $\xi$ preserves this charge, the total gravitational mass and the stress cancellation.
 
+## What does a change of curvature coupling measure?
+
+Contracting the improvement with $q_\mu$ gives zero identically. Its contribution to total four-momentum is a surface term for localized states with vanishing boundary terms or a periodic cell. Once the metric action and renormalization prescription are specified, its metric variation is fixed. Two choices of $\xi$ describe different responses to an external source even when their flat-space actions agree. See [Callan, Coleman and Jackiw](https://doi.org/10.1016/0003-4916(70)90394-5) and [Hudson and Schweitzer](https://arxiv.org/abs/1712.05316).
+
+In the Breit frame $q=(0,Q)$ conservation at $Q\ne0$ sets both $T^{01}$ and $T^{11}$ to zero. A spin-zero decomposition would measure only $G=A+Q^2D/(4E^2)$ in $T^{00}$. With a second spatial axis, $T^{22}$ supplies an independent [pressure form factor](transverse/scalar.md). Improvement can shift that D-term. Even a theory with no adjustable improvement can have a nonzero D-term from its matter and field stresses.
+
+In four spacetime dimensions the relevant question is which gauge-invariant local operators the action admits. Within a power-counting renormalizable basis, $R$ can multiply a dimension-two bilinear such as $H^\dagger H$. Multiple scalars can allow mixed bilinears, and a singlet without a sign symmetry may even allow [linear curvature couplings](https://arxiv.org/abs/1903.11546). For minimally coupled Dirac and Maxwell fields, $R\bar\psi\psi$ and $RF_{\mu\nu}F^{\mu\nu}$ have dimensions five and six. An effective theory can admit them. Counting scalar species alone cannot decide the number of coefficients. Matching a composite requires a specified microscopic theory, including its response to the metric. See the [fermion control](transverse/coulomb.md).
+
+The [pressure interpretation](https://arxiv.org/abs/1805.06596) has experimental context. The [proton analysis of deeply virtual Compton scattering](https://www.nature.com/articles/s41586-018-0060-z) infers pressure with assumptions about the extraction and extrapolation, [challenged by Kumerički](https://www.nature.com/articles/s41586-019-1211-6). It supplies no calibration for $\xi$ here. A tidal estimate based on size squared times a Riemann component also differs from a Ricci-scalar coupling. For example, the Schwarzschild vacuum exterior has $R=0$ and nonzero tides. A terrestrial shift would need an actual background, state, operator and readout.
+
 ## Why the number of zeros can change
 
 For $\xi=0$ the two mass terms decrease strictly with $Q>0$ and tend to zero by dominated convergence at fixed gap. The numerator decreases from $S$ to $-L/L'$, proving one zero. For $\xi=1/2$, using $T^{00}+T^{11}$ leaves instead

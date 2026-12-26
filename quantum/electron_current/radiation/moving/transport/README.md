@@ -1,14 +1,14 @@
-# How does binding energy travel?
+# Why does a sixth-order lattice leave a fourth-order bound-pair error?
 
 **Relative Infinity™ · 25 December 2026** · [Derivation](derivation.md) · [Predictions and evidence](records/README.md) · [Reproduce the result](#try-the-test)
 
-**Next experiment.** [Can gravity reveal how binding energy is distributed?](stress/README.md) tests the two-particle interaction with a static periodic metric. The signed splitting distinguishes couplings that agree on all the flat-space controls.
-
-A charged particle binds to a neutral one. At rest we choose a single number, the strength needed to hold them together with a specified binding energy. Can that same interaction predict how the pair moves, how it responds to a small internal change and where an electric probe finds the charge?
+**The continuum reference already implies $E^2=M^2+P^2$ by covariance.** We bind a charged scalar to a neutral scalar, fix the contact strength at rest and measure how discretizing space changes the moving pole, its derivatives and its electric current.
 
 **Improving the motion of each particle left a larger error in the motion of the pair.** In this one-dimensional scalar model we could calculate the leading error from the spatial difference rule alone. A correction that passed the energy, rate and charge checks also produced an exponentially growing mode. We found a spatial alternative with a positive squared-energy operator. One of its controls then gave us a new prediction about the electric current.
 
-This is a test of a regulated field-theory reference. Its relativistic continuum limit is an input. An explanation from the project's own microscopic exchanges remains open.
+This illustrates [Symanzik improvement](https://www-library.desy.de/preparch/desy/postpr/1983/desy83-016.pdf). Controlling the free dispersion at fixed momentum leaves the interaction loop sampling the entire momentum zone. The power, sign and coefficient of the surviving error depend on this regulator. [Lüscher and Weisz](https://www-library.desy.de/preparch/desy/postpr/1984/desy84-018.pdf) discuss positivity problems with improved actions. Our [pole test](derivation.md#stability-of-the-spatial-replacement) addresses this specific kernel. How nature transports binding energy remains a separate question.
+
+The [static metric test](stress/README.md) distinguishes couplings with identical flat-space results. The [transverse stress study](stress/transverse/README.md) asks whether a pressure moment can identify a growing mode.
 
 ## Why fit the energy and then perturb it?
 
@@ -78,6 +78,6 @@ python3 -m quantum.electron_current.radiation.moving.transport --all
 
 ## What this leaves open
 
-The continuum reference comes from [Batiz and Gross](https://arxiv.org/pdf/nucl-th/9803053). The [dependency inventory](derivation.md#dependency-inventory) records what we supplied. The next physical challenge is to derive the binding stress from the same dynamics and test its coupling to a weak external metric, including the interaction contribution. The [two-body gravitational calculation](https://arxiv.org/pdf/nucl-th/9908050) gives a reference for that question. Neither dynamical gravity nor the spin-resolved lithium and bismuth readings have been derived here.
+The continuum reference comes from [Batiz and Gross](https://arxiv.org/pdf/nucl-th/9803053). The [dependency inventory](derivation.md#dependency-inventory) records what we supplied. Following their [gravitational calculation](https://arxiv.org/pdf/nucl-th/9908050), the [metric test](stress/derivation.md) includes the interaction stress. Matching the metric coupling to microscopic dynamics remains open, as do dynamical gravity and the spin-resolved lithium and bismuth readings.
 
 Martin Hajduch founded Relative Infinity and directs the scientific programme. OpenAI ChatGPT contributed the [original note](reference/RI_binding_note.pdf), [checker](reference/RI_binding_check.py) and [grid](reference/RI_binding_grid.csv). OpenAI Codex contributed the extensions, predictions, code, runs and text. The calculations use different implementations within the same project. Independent human verification, peer review and a novelty assessment remain open.

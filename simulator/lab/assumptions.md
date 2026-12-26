@@ -33,6 +33,8 @@ The narrower `unmapped` list contains inputs absent from both graphs. In the [re
 
 ## Controlled interventions
 
+The [pressure comparison](../../quantum/electron_current/radiation/moving/transport/stress/transverse/README.md) adds [ten definitions](specs/assumptions.v4.json). Replace the scalar curvature insertion at fixed flat poles, with and without the extra kinetic subtraction. Keep the transverse stress distinct from the pressure integral and from the spectral test. The three-dimensional fermion control changes the dimension, forces and operator basis together.
+
 The [radial experiment](../../gravity/orbits/radial/README.md) adds [ten definitions](specs/assumptions.v3.json). The two rulers share the same central load, asymptotic calibration and clock. The observable fixes weighted distance. Each model independently determines the coordinate radii for the two neighbouring stations. The replacement compares nine paired preparations, including the two-check control. The underlying curvature and the supported-body work comparison have separate premises.
 
 The [clock extension](../../quantum/electron_current/radiation/moving/transport/stress/clock/README.md) adds [twelve definitions](specs/assumptions.v2.json). Use their full versioned names. The three clock comparisons hold the flat poles, source profiles, times and packet inputs fixed. They retain the signed difference of the independently fitted inertias.
@@ -46,6 +48,7 @@ python3 -S -m simulator.lab intervene boost-vertex --replace-with lab-vertex
 python3 -S -m simulator.lab intervene volume-contact --remove
 python3 -S -m simulator.lab intervene scale-conversion.v2 --replace-with fixed-conversion.v2
 python3 -S -m simulator.lab intervene radial-inverse.v3 --replace-with radial-harmonic.v3
+python3 -S -m simulator.lab intervene minimal-scalar-stress.v4 --replace-with improved-scalar-stress.v4
 python3 -S -m simulator.lab intervene scalar-pole --remove
 python3 -S -m simulator.lab equivalences
 ```
@@ -72,6 +75,7 @@ Both preparations reuse these readings. The result reproduces a known exclusion 
 | Common and frozen conversion | Flat poles and free dispersion | Compare the held phase and acceleration of each level in the same gradient | [Release and support](../../quantum/electron_current/radiation/moving/transport/stress/clock/clock.md) |
 | One clock, reciprocal and harmonic rulers | Static orbital and light coefficients at leading post-Newtonian order | Three circumferences at equal clock-weighted distances or bending at the next order | [Radial controls](../../gravity/orbits/radial/runs.md) |
 | One transfer with reciprocal ruler and two checks with harmonic ruler | Entire static optical index at the same mass | Material orbital response with the Mercury calibration | [Optical degeneracy](../../repo/publication/clock_case/README.md) |
+| Minimal and improved planar scalar stresses | Pole positions, total mass and pressure integral | Resolve the leading transverse stress at small momentum transfer | [Both pole controls](../../quantum/electron_current/radiation/moving/transport/stress/transverse/scalar.md) |
 
 The proposed direction, binding, clock and radial measurements have no new laboratory scores here. The Mercury comparison uses an existing reduction. The uniform control packages an imposed time law with a rule for directions. A smaller count of labels cannot price those ingredients. The comparison also leaves energy, duration and reuse unpriced. The earlier finite-mass and high-frequency calculations are outside the continuum substitution.
 

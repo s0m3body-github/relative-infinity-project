@@ -32,6 +32,7 @@ def run(part):
                     frozen=intervene(lab, "volume-contact"),
                     conversion=intervene(lab, "scale-conversion.v2", "fixed-conversion.v2"),
                     ruler=intervene(lab, "radial-inverse.v3", "radial-harmonic.v3"),
+                    transverse=intervene(lab, "minimal-scalar-stress.v4", "improved-scalar-stress.v4"),
                     equivalences=equivalences(lab))
     if part == "impact":
         probe = "simulator/lab/index.py"
@@ -40,7 +41,8 @@ def run(part):
         expected = {"emitter-ring.v1", "emitter-transport.v1", "emitter-angle.v1", "emitter-metric.v1",
                     "emitter-stability.v1", "emitter-frame.v1", "emitter-stress.v1",
                     "emitter-splitting.v1", "emitter-interval.v1", "emitter-pitch.v1",
-                    "bound-interval.v1", "bound-beat.v1", "bound-fall.v1", "bound-source.v1"}
+                    "bound-interval.v1", "bound-beat.v1", "bound-fall.v1", "bound-source.v1",
+                    "transverse-stress.v1"}
         if (report["unmapped"] or set(report["scientific"]["experiments"]) != expected
                 or probe not in report["software_mapped"]
                 or probe not in report["awaiting_scientific_classification"]
@@ -55,6 +57,7 @@ def run(part):
         names.extend(MOVING+".transport.stress.clock.test_"+s
                      for s in ("clock", "fall", "interval", "source"))
         names.extend(["gravity.orbits.radial.test_exterior", "repo.publication.clock_case.test_case"])
+        names.append(MOVING+".transport.stress.transverse.test_response")
         suite = unittest.defaultTestLoader.loadTestsFromNames(names)
         result = unittest.TextTestRunner().run(suite)
         if not result.wasSuccessful() or result.skipped or not result.testsRun:

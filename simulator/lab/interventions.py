@@ -81,6 +81,13 @@ def intervene(lab, original, replacement=None):
         else:
             report["limitations"].append("No laboratory-only angular partition in this trial.")
         remaining -= {"emitter-ring.v1", "emitter-angle.v1"}
+    elif (term, other) == ("minimal-scalar-stress.v4", "improved-scalar-stress.v4"):
+        run = replay(lab, "transverse-stress.v1")
+        report.update(comparisons=[dict(**row, evidence_mode=run["evidence_mode"])
+                                   for row in run["comparisons"]],
+                      limitations=["Planar contact bubble only. The kinetic subtraction is a control.",
+                                   "An integrated pressure of zero does not establish stability."])
+        remaining.discard(run["id"])
     elif (term, other) == ("radial-inverse.v3", "radial-harmonic.v3"):
         run = replay(lab, "radial-exterior.v1")
         report.update(comparisons=[
@@ -139,6 +146,7 @@ def equivalences(lab):
     ion = intervene(lab, "boost-vertex", "uniform-lab")
     clock = intervene(lab, "scale-conversion.v2", "fixed-conversion.v2")
     radial = replay(lab, "radial-exterior.v1")
+    stress = replay(lab, "transverse-stress.v1")
     first = radial["preparations"]["one"]
     grav = replay(lab, "emitter-stress.v1")
     rows = lab.studies[grav["id"]].record["results"]["stress"]["rows"]
@@ -172,5 +180,10 @@ def equivalences(lab):
              same="Complete static optical index at fixed mass.",
              distinguishing="Material clock response at second order in load.",
              predictions=radial["beta"],
-             evidence_mode=radial["evidence_mode"], gravitational_measurement=False)
+             evidence_mode=radial["evidence_mode"], gravitational_measurement=False),
+        dict(experiment=stress["id"], models=["minimal-scalar-stress.v4", "improved-scalar-stress.v4"],
+             same="Flat pole locations, forward normalization and integrated total pressure.",
+             distinguishing="Second moment of the planar Breit pressure at fixed resolution.",
+             predictions=stress["comparisons"], evidence_mode=stress["evidence_mode"],
+             gravitational_measurement=False)
     ]

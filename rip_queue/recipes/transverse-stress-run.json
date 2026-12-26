@@ -1,0 +1,68 @@
+{
+  "title": "Compare transverse stress, pole stability and the Coulomb pair",
+  "description": "Compare transverse stress, pole stability and the Coulomb pair",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "reference",
+        "tensor-0-16",
+        "tensor-1-16",
+        "tensor-2-16",
+        "tensor-3-16",
+        "tensor-4-16",
+        "tensor-5-16",
+        "tensor-0-32",
+        "tensor-1-32",
+        "tensor-2-32",
+        "tensor-3-32",
+        "tensor-4-32",
+        "tensor-5-32",
+        "pressure-minimal-0-96",
+        "pressure-half-0-96",
+        "pressure-minimal-1-96",
+        "pressure-half-1-96",
+        "pressure-minimal-0-192",
+        "pressure-half-0-192",
+        "pressure-minimal-1-192",
+        "pressure-half-1-192",
+        "pair-2-24-64",
+        "pair-2-24-128",
+        "pair-2-24-256",
+        "pair-2-36-64",
+        "pair-2-36-128",
+        "pair-2-36-256",
+        "pair-5-24-64",
+        "pair-5-24-128",
+        "pair-5-24-256",
+        "pair-5-36-64",
+        "pair-5-36-128",
+        "pair-5-36-256",
+        "pair-8-24-64",
+        "pair-8-24-128",
+        "pair-8-24-256",
+        "pair-8-36-64",
+        "pair-8-36-128",
+        "pair-8-36-256",
+        "check-1-36-128",
+        "check-1-36-256",
+        "check-3-36-128",
+        "check-3-36-256",
+        "check-5-36-128",
+        "check-5-36-256"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Resolve a momentum transfer, pressure moment or Coulomb ground state",
+      "module": "quantum.electron_current.radiation.moving.transport.stress.transverse.study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

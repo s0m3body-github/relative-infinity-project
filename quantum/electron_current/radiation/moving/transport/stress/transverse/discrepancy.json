@@ -1,0 +1,968 @@
+{
+  "study": "dbdf7f29060b4f93b43b8fb354cd0da2",
+  "revision": "bb0e388bc84ed99466cfacac6e71b22da9e34cb1",
+  "reduction": "6018b545f154413c82374174ca96054b",
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "quantum/electron_current/radiation/moving/transport/stress/transverse/study.py": "ad1dbf5b0a96a46466de8257319daa7dbf048b066ab82ee7d0aeb65d3e7a6fb4",
+    "quantum/electron_current/radiation/moving/transport/stress/transverse/protocol.md": "582ff152a959318f47c6132c86cbd31a957d29e0b7cb2ffd3cac2c0846ba50e2",
+    "quantum/electron_current/radiation/moving/transport/stress/transverse/forecast-push.json": "7c5910ac0901fed8a06d7555f8af7c6cd39296f659b5b1d03b90501a6ab38d75",
+    "quantum/electron_current/radiation/moving/transport/stress/transverse/test_response.py": "e5542bd59d1e0a64b1061dd3376aea7430bc0eab87921033a828fbfce1969c90",
+    "quantum/electron_current/radiation/moving/transport/stress/transverse/scalar.py": "a083065be87c5ec9cf7b3b75f786a2ea78a3d99f1dc9db8b73e5a296d76ae78d",
+    "quantum/electron_current/radiation/moving/transport/stress/transverse/coulomb.py": "aa204a50731f5aa0e3ea0938690157331cac27727a67447ae4d82ea42b039742",
+    "quantum/electron_current/radiation/moving/transport/model.py": "fc9aeeb878333319e4fd41a2a67089df363538bf4cc9c0e6973b1eba44cabeb2",
+    "quantum/electron_current/radiation/moving/transport/precision.py": "d559ee423f527030dfd83f025fbe2ebc28ace568d85719a7bfa9c09bbc144d8d",
+    "quantum/electron_current/radiation/moving/transport/stability.py": "f28b46c4b9867d4506d693d66c3b471bf3264ed427bfb9d4738be2fa4ede8436",
+    "quantum/electron_current/radiation/moving/transport/transfer.py": "c684623f37507443990d7d587969756da73b77c38ec95faf6c6a5ea75bbe06dc",
+    "quantum/electron_current/radiation/moving/transport/test_transport.py": "0461f6884351b8a92d185f3268947614c87cdcd8d3e6611048f1986e71902d5e",
+    "quantum/electron_current/radiation/moving/transport/test_stability.py": "c294a8e7d7c6a7c2003f6c93fd862a12c790947942864a52f3e250a5c99adc26",
+    "quantum/electron_current/radiation/moving/transport/test_transfer.py": "496976ad2b3e08c2f5006ac96d0f71274aeae7c78fca2567ae112f71409fbab7",
+    "quantum/electron_current/radiation/moving/transport/stress/continuum.py": "403f2f50a757dab00605300f13eb5232bde3e4929c6814cf83d055f3e717f490"
+  },
+  "inputs": {
+    "09c22f6e50e947aab03f2906fa456d1e": "2b2bbeab9655713bae93514e58010ba2c159d09ac1af829b85990cd84f74b3ea",
+    "0fcc5951bd6e44709f66ee323b2c5094": "0f61d1e538667ae27429d4b7de7ee9c1a75a4b8f9f254263fb07708228742cc6",
+    "121bd910322a407c9a15a25f9636973b": "96b66026db50bf81041562a8f2aa58899af698607a5aae028efb224493a0494a",
+    "1921023b5d004826b04f0f8de0360b10": "e68eaad3d79411452ef8945d7642eea3815e06288b823ed44c998fbd2ad7a12d",
+    "259abb2642934f1ab3869304fae48d40": "e6b50b79e170f0ba91a371c7e457cd3ce891d33dc8e17163595ac230f9835fe9",
+    "342e8d782424440b893a1af5a235f664": "7ee665c123d32d20af9aaded3dc1dc99e6ce7504d4f095e5e57062458edfc92c",
+    "3a9461c7635c4f74bec4223db4a31202": "c5e681bd3fb08f667cb1a3f5770b9932fdd88733fb5dc558e4cb3c7026e535c9",
+    "479b378daaaf453ba0182f6494c0e855": "ca266b92b9c345eb95d2607492cc0381f0b1fa4ef42c6f5cd4005bf1b847a311",
+    "4fa745a3ebc943ecabc840e006a2768c": "8699e0b0b8b469e060eb84b8f4b97752c01d6a81f2e519e09566699e3a77f043",
+    "51e24df1d2cb47c9b3b3a8ecdf440f40": "1dab259347d869ae126894e902aaa0490d706def4a591181b5c6f102dad55861",
+    "58f2bd3f889b488f8d9d6c92ba87c4c4": "81e3a3d1bc7887ed637f5456d6cfde70a9177aa8a84900b27ac93a430025d33c",
+    "60db4d87dfd04d2a93415ed5c1e4b9e1": "45633afe518903f45b8af271a7c5b354e14ec7aad0ea53180dcbc20085dbdebf",
+    "6408a2fa355744f6821b632cc4004dd8": "c0cdf5d4e13bb6c0c9d16ad72b0beabe592fe100dabdb878293e23b53e43ec0c",
+    "68e32c5dab084659b63fc00119fcc711": "bc980871af697c187a5d596ba7270434d57b6e1dcb47c1ce700a364088f8cd2d",
+    "69f260ac54ad4860b220b8dfd3978ebb": "fe915d9cd4d4b3e8014641a636938b9e540fe536902c290605108a6833873e17",
+    "71fa54f511ba45208919d44b64cc0196": "d586380e588a9d50f6ce71ece96350cda26a09fd3bdb7ef7f6a13ae1b16d10d3",
+    "761593d08c5a42a9a5ba74529c74f135": "442a7cf5577f371b096433f1988da37d630272c52009029f36aa04ec32ad16bc",
+    "8e799987c35f4c44ae35489b3ee936f1": "c7790bc4ce0e97c6457727925943e8ea8bf680b30fb0389e49af4dabeab643a3",
+    "9178850f95ac4b9fb4561f9a60e94965": "4efcf2c20e8d5bbfa5baca132f5958ba136c2e9985130db036697bd7c7f0d0f7",
+    "944a656185d54b7c97078d1e53a9eca3": "7e666fcaca584816a5e90e28a11665c91ceac10ab1edee7409a2259480692da4",
+    "964959fd0f2645dc9d0068caa1b38b09": "ce87693e5bc56c4a27b8dfd91bb373d4c054705cbc6de342a01af49cc7610981",
+    "ab123669af3044859ae0454d6e46a3c9": "96e04bb6dec1fd6030e8fdf7ce663135023855830750af53916654b14e3dbc94",
+    "ac14c419b18847aeae2e1841253cf069": "663eab4832fcb0ed1fd4b2e05c2f2e3d1986fb713870ec78febaf6d8bd585a4a",
+    "acd69f986656475fbe45e10fb9c31da1": "bd5b6dda1c411452b19ebca65b2b46ae19ad1d5f69c89275f6e0641718807349",
+    "ad305129f4cf485e92b8a54373475efb": "486b70847ebb6a2408450d6bab13cec063337055d71724d42fe6874fc302dd5b",
+    "b4be36b403044ee3a4c3dc0eb63bff56": "16c08192f7b506cfbd8a31378b5d74ff092e156e531ef68cd9b9d15b94a88666",
+    "bad40a4c5295499a91f4c97d88c4d0f1": "386d3180f4b461e8d58bcc5672a7a8ffcddda2fca02385d7fb6afd6d109573a0",
+    "be20e4d2a40b4916a0e346d2b5b5db9b": "ba7c05282b9cfd73661d61219353a4f625a3d32337c34904c049e0f66dd3f857",
+    "bfc6677254e64a1187b219f6a8bf1749": "2e47d01ca07c8a54ab06f01cb84e238e964ff3f8d6f3bf31777ff70c87112c59",
+    "c96a428df364414fb74fcfec7392342f": "66683a732accf25c55f01cda9336d1dd2dc95a5f37096bfef437b60147534ff6",
+    "c9e95727ff1745f29ed005cd31d6b636": "ded380d178e4c376fa80e690d16fb0b98928f39e8f4f994a19ec457edcdaa1dd",
+    "d39b07b7f3ac481e944bedc910ba42b1": "dcc6fa47a94b47c192e31b7ef5a9a4b77ecbb346732153a4ef60cb04404212c0",
+    "dbbb8810404b45329f28517a1a9d99d7": "5adb31cee969e634a09784e9e0aef28f74fb33490d62fa43b917302e1a8a0462",
+    "dc8835d2c8904c6ab773e7f8268100f6": "6c1683c422b32b6dea3f96fb412664de9dc34a46f5b8604158c906aa23b12228",
+    "f5062e4ed0004bc6a1f832e0c50b42aa": "a3eb39aed129caf7c0d33e9c0061aa2c56f530cff7ce2809afacb6467bcf3a1a",
+    "f693520f97d84d90bbbcc25ef0d324a3": "d9f8e061d707b44b76265d802d14d687c9ec5b2df83651849722f6b27eb48e4c",
+    "fa25ab134cf1473bb26b0b7d8dcf8fe1": "089758cdd51cab5973669cd41d1dff377cb62416452aee89ca1249926b9f59ce",
+    "faeed3e2b3ef42d1828ab7afb1bcddb7": "bcdb2d2e73031c8a7fb8534324779e94acffbc7c756f637d13f36871e5c4afc6",
+    "fd227e375a26434791706f521d795922": "487192f04dafd5b0241ec859725afa7048c023bece8bd37fd9e5d44ec4cbd203",
+    "fe974a75529d425d91a80cb9a6b4cab4": "28a614508d8d974ff35916e45f1844a8618c6020b4ea9b2c1f4cac3689866066"
+  },
+  "flags": {
+    "pair-2-24-256": [
+      "fermion"
+    ],
+    "pair-5-24-256": [
+      "fermion"
+    ],
+    "pair-2-36-256": [
+      "fermion"
+    ],
+    "pair-8-24-256": [
+      "fermion"
+    ],
+    "pair-8-36-256": [
+      "fermion"
+    ],
+    "pair-5-36-256": [
+      "fermion"
+    ],
+    "tests": [
+      [
+        "quantum.electron_current.radiation.moving.transport.stress.transverse.test_response.TransverseTests.test_field_stress_and_source_freedom",
+        "Traceback (most recent call last):\n  File \"/project/quantum/electron_current/radiation/moving/transport/stress/transverse/test_response.py\", line 51, in test_field_stress_and_source_freedom\n    self.assertAlmostEqual(p[\"analytic\"], p[\"D\"], delta=.002)\nAssertionError: -89.36474662715212 != 2.6204065563369205 within 0.002 delta (91.98515318348903 difference)\n"
+      ]
+    ]
+  },
+  "audit": {
+    "flags": [],
+    "exchange": 1.5987211554602254E-14,
+    "box": 1.2745360322696797E-12,
+    "tensor_errors": {
+      "16": 1.033895191682177E-12,
+      "32": 4.440892098500626E-15
+    }
+  },
+  "results": {
+    "pair-2-24-256": {
+      "flags": [
+        "fermion"
+      ],
+      "max_error": 143.59424727439958,
+      "mass": 0.2,
+      "mu": 0.16000000000000003,
+      "alpha": 0.01,
+      "box": 24,
+      "mesh": 256,
+      "energy": -0.9999961853559415,
+      "matter": 0.999986648772934,
+      "field": -0.9999923706905668,
+      "trace": -0.000005721917633330911,
+      "points": [
+        {
+          "z": 0.0,
+          "D": 5.2500071526482674,
+          "potential": 1.500003814716023,
+          "analytic": 5.249999999999999,
+          "density": 0.9999999999999998,
+          "extended": -2.7499928473517308
+        },
+        {
+          "z": 0.25,
+          "D": 4.634132526024642,
+          "potential": 1.3048174335563427,
+          "analytic": -138.96011474837493,
+          "density": 0.9802959506732731,
+          "extended": -3.2082350793615433
+        },
+        {
+          "z": 1.0,
+          "D": 2.98865369705363,
+          "potential": 0.8027346848029348,
+          "analytic": 0.2935431517442416,
+          "density": 0.7431618585699726,
+          "extended": -2.956641171506151
+        },
+        {
+          "z": 2.0,
+          "D": 1.682361618892221,
+          "potential": 0.43282242378662944,
+          "analytic": 1.8015996713255873,
+          "density": 0.37180102254142844,
+          "extended": -1.2920465614392065
+        }
+      ]
+    },
+    "pair-8-36-128": {
+      "flags": [],
+      "max_error": 143.59425945122857,
+      "mass": 0.8,
+      "mu": 0.15999999999999998,
+      "alpha": 0.01,
+      "box": 36,
+      "mesh": 128,
+      "energy": -0.9999847416832032,
+      "matter": 0.9999465977227281,
+      "field": -0.9999694838184883,
+      "trace": -0.00002288609576068275,
+      "points": [
+        {
+          "z": 0.0,
+          "D": 5.250028611550134,
+          "potential": 1.5000152590224982,
+          "analytic": 5.250000000000001,
+          "density": 1.0,
+          "extended": -2.7499713884498664
+        },
+        {
+          "z": 0.25,
+          "D": 4.634144702853616,
+          "potential": 1.3048259213282336,
+          "analytic": -138.96011474837496,
+          "density": 0.998751145515508,
+          "extended": -3.355864461270448
+        },
+        {
+          "z": 1.0,
+          "D": 2.988645400148886,
+          "potential": 0.8027366946619477,
+          "analytic": 0.29354315174424056,
+          "density": 0.9802956544728079,
+          "extended": -4.8537198356335765
+        },
+        {
+          "z": 2.0,
+          "D": 1.6823475336650506,
+          "potential": 0.4328221611667431,
+          "analytic": 1.8015996713255884,
+          "density": 0.924554766084134,
+          "extended": -5.714090595008021
+        }
+      ]
+    },
+    "pair-5-24-256": {
+      "flags": [
+        "fermion"
+      ],
+      "max_error": 91.98515318348903,
+      "mass": 0.5,
+      "mu": 0.25,
+      "alpha": 0.01,
+      "box": 24,
+      "mesh": 256,
+      "energy": -0.9999961853559415,
+      "matter": 0.999986648772934,
+      "field": -0.9999923706905668,
+      "trace": -0.000005721917633376987,
+      "points": [
+        {
+          "z": 0.0,
+          "D": 3.000005722091181,
+          "potential": 1.500003814716023,
+          "analytic": 3.0,
+          "density": 0.9999999999999998,
+          "extended": -4.999994277908817
+        },
+        {
+          "z": 0.25,
+          "D": 2.6204065563369205,
+          "potential": 1.3102042299762708,
+          "analytic": -89.36474662715212,
+          "density": 0.9922329998329006,
+          "extended": -5.317457442326284
+        },
+        {
+          "z": 1.0,
+          "D": 1.6506308708194148,
+          "potential": 0.8253163593808476,
+          "analytic": -0.036048964049772536,
+          "density": 0.8858126187320832,
+          "extended": -5.435870079037251
+        },
+        {
+          "z": 2.0,
+          "D": 0.7892791651324502,
+          "potential": 0.39464042179543773,
+          "analytic": 0.9155029306848603,
+          "density": 0.6399986979155834,
+          "extended": -4.330710418192217
+        }
+      ]
+    },
+    "pair-2-36-128": {
+      "flags": [],
+      "max_error": 143.59425945122854,
+      "mass": 0.2,
+      "mu": 0.16000000000000003,
+      "alpha": 0.01,
+      "box": 36,
+      "mesh": 128,
+      "energy": -0.9999847416832032,
+      "matter": 0.9999465977227281,
+      "field": -0.9999694838184883,
+      "trace": -0.000022886095760628665,
+      "points": [
+        {
+          "z": 0.0,
+          "D": 5.250028611550132,
+          "potential": 1.5000152590224982,
+          "analytic": 5.249999999999999,
+          "density": 1.0,
+          "extended": -2.749971388449868
+        },
+        {
+          "z": 0.25,
+          "D": 4.63414470285361,
+          "potential": 1.3048259213282323,
+          "analytic": -138.96011474837493,
+          "density": 0.9802956544728079,
+          "extended": -3.208220532928853
+        },
+        {
+          "z": 1.0,
+          "D": 2.988645400148885,
+          "potential": 0.8027366946619477,
+          "analytic": 0.2935431517442416,
+          "density": 0.743158730364079,
+          "extended": -2.9566244427637467
+        },
+        {
+          "z": 2.0,
+          "D": 1.6823475336650504,
+          "potential": 0.4328221611667432,
+          "analytic": 1.8015996713255873,
+          "density": 0.3717965946228901,
+          "extended": -1.2920252233180705
+        }
+      ]
+    },
+    "pair-2-36-256": {
+      "flags": [
+        "fermion"
+      ],
+      "max_error": 143.5942472744006,
+      "mass": 0.2,
+      "mu": 0.16000000000000003,
+      "alpha": 0.01,
+      "box": 36,
+      "mesh": 256,
+      "energy": -0.9999961853567735,
+      "matter": 0.9999866487730455,
+      "field": -0.9999923706904671,
+      "trace": -0.000005721917422099487,
+      "points": [
+        {
+          "z": 0.0,
+          "D": 5.250007152649542,
+          "potential": 1.5000038147162975,
+          "analytic": 5.249999999999999,
+          "density": 0.9999999999999998,
+          "extended": -2.7499928473504562
+        },
+        {
+          "z": 0.25,
+          "D": 4.634132526025667,
+          "potential": 1.3048174335565352,
+          "analytic": -138.96011474837493,
+          "density": 0.9802959506732654,
+          "extended": -3.208235079360456
+        },
+        {
+          "z": 1.0,
+          "D": 2.9886536970540614,
+          "potential": 0.8027346848029615,
+          "analytic": 0.2935431517442416,
+          "density": 0.743161858569892,
+          "extended": -2.956641171505075
+        },
+        {
+          "z": 2.0,
+          "D": 1.6823616188923272,
+          "potential": 0.4328224237866073,
+          "analytic": 1.8015996713255873,
+          "density": 0.37180102254132885,
+          "extended": -1.2920465614383037
+        }
+      ]
+    },
+    "pair-8-24-128": {
+      "flags": [],
+      "max_error": 143.5942594512289,
+      "mass": 0.8,
+      "mu": 0.15999999999999998,
+      "alpha": 0.01,
+      "box": 24,
+      "mesh": 128,
+      "energy": -0.9999847416749521,
+      "matter": 0.999946597722075,
+      "field": -0.9999694838182136,
+      "trace": -0.00002288609613918245,
+      "points": [
+        {
+          "z": 0.0,
+          "D": 5.250028611550913,
+          "potential": 1.5000152590230154,
+          "analytic": 5.250000000000001,
+          "density": 0.9999999999999998,
+          "extended": -2.749971388449085
+        },
+        {
+          "z": 0.25,
+          "D": 4.634144702853952,
+          "potential": 1.3048259213286117,
+          "analytic": -138.96011474837496,
+          "density": 0.9987511455155068,
+          "extended": -3.3558644612701025
+        },
+        {
+          "z": 1.0,
+          "D": 2.9886454001483274,
+          "potential": 0.8027366946620231,
+          "analytic": 0.29354315174424056,
+          "density": 0.9802956544727939,
+          "extended": -4.853719835634024
+        },
+        {
+          "z": 2.0,
+          "D": 1.6823475336643754,
+          "potential": 0.4328221611667229,
+          "analytic": 1.8015996713255884,
+          "density": 0.9245547660840825,
+          "extended": -5.714090595008285
+        }
+      ]
+    },
+    "pair-8-24-256": {
+      "flags": [
+        "fermion"
+      ],
+      "max_error": 143.5942472743996,
+      "mass": 0.8,
+      "mu": 0.15999999999999998,
+      "alpha": 0.01,
+      "box": 24,
+      "mesh": 256,
+      "energy": -0.9999961853559415,
+      "matter": 0.999986648772934,
+      "field": -0.9999923706905668,
+      "trace": -0.000005721917633385919,
+      "points": [
+        {
+          "z": 0.0,
+          "D": 5.250007152648269,
+          "potential": 1.500003814716023,
+          "analytic": 5.250000000000001,
+          "density": 0.9999999999999998,
+          "extended": -2.749992847351729
+        },
+        {
+          "z": 0.25,
+          "D": 4.634132526024647,
+          "potential": 1.304817433556344,
+          "analytic": -138.96011474837496,
+          "density": 0.9987511645532695,
+          "extended": -3.355876790401509
+        },
+        {
+          "z": 1.0,
+          "D": 2.9886536970536297,
+          "potential": 0.8027346848029343,
+          "analytic": 0.29354315174424056,
+          "density": 0.9802959506732731,
+          "extended": -4.853713908332555
+        },
+        {
+          "z": 2.0,
+          "D": 1.6823616188922212,
+          "potential": 0.43282242378662933,
+          "analytic": 1.8015996713255884,
+          "density": 0.9245558512838244,
+          "extended": -5.714085191378374
+        }
+      ]
+    },
+    "pair-5-36-128": {
+      "flags": [],
+      "max_error": 91.98516467029565,
+      "mass": 0.5,
+      "mu": 0.25,
+      "alpha": 0.01,
+      "box": 36,
+      "mesh": 128,
+      "energy": -0.9999847416832032,
+      "matter": 0.9999465977227281,
+      "field": -0.9999694838184883,
+      "trace": -0.000022886095760678257,
+      "points": [
+        {
+          "z": 0.0,
+          "D": 3.000022888805424,
+          "potential": 1.5000152590224982,
+          "analytic": 3.0,
+          "density": 1.0,
+          "extended": -4.9999771111945766
+        },
+        {
+          "z": 0.25,
+          "D": 2.6204180431435264,
+          "potential": 1.3102128287410357,
+          "analytic": -89.36474662715212,
+          "density": 0.9922328820097975,
+          "extended": -5.317445012934854
+        },
+        {
+          "z": 1.0,
+          "D": 1.650629447795444,
+          "potential": 0.8253184197200109,
+          "analytic": -0.036048964049772536,
+          "density": 0.8858110285649099,
+          "extended": -5.435858780723835
+        },
+        {
+          "z": 2.0,
+          "D": 0.7892705932602364,
+          "potential": 0.3946386534843078,
+          "analytic": 0.9155029306848603,
+          "density": 0.6399947916724125,
+          "extended": -4.330687740119063
+        }
+      ]
+    },
+    "pair-8-24-64": {
+      "flags": [],
+      "max_error": 143.59430817341257,
+      "mass": 0.8,
+      "mu": 0.15999999999999998,
+      "alpha": 0.01,
+      "box": 24,
+      "mesh": 64,
+      "energy": -0.999938972293256,
+      "matter": 0.9997864325892243,
+      "field": -0.9998779520346281,
+      "trace": -0.00009151944540420294,
+      "points": [
+        {
+          "z": 0.0,
+          "D": 5.250114462021805,
+          "potential": 1.5000610388803148,
+          "analytic": 5.250000000000001,
+          "density": 1.0,
+          "extended": -2.7498855379781952
+        },
+        {
+          "z": 0.25,
+          "D": 4.634193425037596,
+          "potential": 1.3048598750468838,
+          "analytic": -138.96011474837496,
+          "density": 0.9987510693644388,
+          "extended": -3.3558151298779144
+        },
+        {
+          "z": 1.0,
+          "D": 2.988612227773688,
+          "potential": 0.8027447368128742,
+          "analytic": 0.29354315174424056,
+          "density": 0.9802944696710965,
+          "extended": -4.853743529595084
+        },
+        {
+          "z": 2.0,
+          "D": 1.682291207674246,
+          "potential": 0.43282111328236117,
+          "analytic": 1.8015996713255884,
+          "density": 0.9245504252910179,
+          "extended": -5.7141121946538975
+        }
+      ]
+    },
+    "pair-2-24-64": {
+      "flags": [],
+      "max_error": 143.59430817341254,
+      "mass": 0.2,
+      "mu": 0.16000000000000003,
+      "alpha": 0.01,
+      "box": 24,
+      "mesh": 64,
+      "energy": -0.999938972293256,
+      "matter": 0.9997864325892243,
+      "field": -0.9998779520346284,
+      "trace": -0.00009151944540414849,
+      "points": [
+        {
+          "z": 0.0,
+          "D": 5.250114462021804,
+          "potential": 1.5000610388803153,
+          "analytic": 5.249999999999999,
+          "density": 1.0,
+          "extended": -2.749885537978196
+        },
+        {
+          "z": 0.25,
+          "D": 4.634193425037612,
+          "potential": 1.3048598750468894,
+          "analytic": -138.96011474837493,
+          "density": 0.9802944696710965,
+          "extended": -3.2081623323311597
+        },
+        {
+          "z": 1.0,
+          "D": 2.988612227773688,
+          "potential": 0.8027447368128745,
+          "analytic": 0.2935431517442416,
+          "density": 0.7431462175893145,
+          "extended": -2.956557512940828
+        },
+        {
+          "z": 2.0,
+          "D": 1.6822912076742451,
+          "potential": 0.43282111328236106,
+          "analytic": 1.8015996713255873,
+          "density": 0.3717788827903778,
+          "extended": -1.2919398546487773
+        }
+      ]
+    },
+    "pair-5-36-64": {
+      "flags": [],
+      "max_error": 91.98521062452346,
+      "mass": 0.5,
+      "mu": 0.25,
+      "alpha": 0.01,
+      "box": 36,
+      "mesh": 64,
+      "energy": -0.9999389722920066,
+      "matter": 0.9997864325895656,
+      "field": -0.9998779520348056,
+      "trace": -0.0000915194452403008,
+      "points": [
+        {
+          "z": 0.0,
+          "D": 3.0000915626649,
+          "potential": 1.5000610388799613,
+          "analytic": 3.0,
+          "density": 1.0,
+          "extended": -4.9999084373351
+        },
+        {
+          "z": 0.25,
+          "D": 2.6204639973713513,
+          "potential": 1.3102472264305898,
+          "analytic": -89.36474662715212,
+          "density": 0.9922324107173224,
+          "extended": -5.317395288367228
+        },
+        {
+          "z": 1.0,
+          "D": 1.6506237627952565,
+          "potential": 0.8253266637469173,
+          "analytic": -0.036048964049772536,
+          "density": 0.8858046679092153,
+          "extended": -5.435813580478466
+        },
+        {
+          "z": 2.0,
+          "D": 0.7892363129928758,
+          "potential": 0.39463158295889733,
+          "analytic": 0.9155029306848603,
+          "density": 0.639979166762108,
+          "extended": -4.330597021103988
+        }
+      ]
+    },
+    "pair-8-36-256": {
+      "flags": [
+        "fermion"
+      ],
+      "max_error": 143.59424727440063,
+      "mass": 0.8,
+      "mu": 0.15999999999999998,
+      "alpha": 0.01,
+      "box": 36,
+      "mesh": 256,
+      "energy": -0.9999961853567735,
+      "matter": 0.9999866487730455,
+      "field": -0.9999923706904671,
+      "trace": -0.0000057219174221518435,
+      "points": [
+        {
+          "z": 0.0,
+          "D": 5.250007152649544,
+          "potential": 1.5000038147162975,
+          "analytic": 5.250000000000001,
+          "density": 0.9999999999999998,
+          "extended": -2.7499928473504545
+        },
+        {
+          "z": 0.25,
+          "D": 4.634132526025677,
+          "potential": 1.3048174335565381,
+          "analytic": -138.96011474837496,
+          "density": 0.9987511645532692,
+          "extended": -3.355876790400476
+        },
+        {
+          "z": 1.0,
+          "D": 2.9886536970540623,
+          "potential": 0.8027346848029615,
+          "analytic": 0.29354315174424056,
+          "density": 0.9802959506732654,
+          "extended": -4.853713908332061
+        },
+        {
+          "z": 2.0,
+          "D": 1.682361618892329,
+          "potential": 0.43282242378660757,
+          "analytic": 1.8015996713255884,
+          "density": 0.9245558512837962,
+          "extended": -5.714085191378041
+        }
+      ]
+    },
+    "pair-2-36-64": {
+      "flags": [],
+      "max_error": 143.59430817341212,
+      "mass": 0.2,
+      "mu": 0.16000000000000003,
+      "alpha": 0.01,
+      "box": 36,
+      "mesh": 64,
+      "energy": -0.9999389722920066,
+      "matter": 0.9997864325895656,
+      "field": -0.9998779520348056,
+      "trace": -0.00009151944524025187,
+      "points": [
+        {
+          "z": 0.0,
+          "D": 5.25011446202104,
+          "potential": 1.5000610388799613,
+          "analytic": 5.249999999999999,
+          "density": 1.0,
+          "extended": -2.74988553797896
+        },
+        {
+          "z": 0.25,
+          "D": 4.634193425037171,
+          "potential": 1.3048598750466343,
+          "analytic": -138.96011474837493,
+          "density": 0.9802944696711067,
+          "extended": -3.208162332331683
+        },
+        {
+          "z": 1.0,
+          "D": 2.9886122277738933,
+          "potential": 0.8027447368128316,
+          "analytic": 0.2935431517442416,
+          "density": 0.7431462175894148,
+          "extended": -2.956557512941425
+        },
+        {
+          "z": 2.0,
+          "D": 1.6822912076745429,
+          "potential": 0.4328211132823744,
+          "analytic": 1.8015996713255873,
+          "density": 0.3717788827904959,
+          "extended": -1.2919398546494245
+        }
+      ]
+    },
+    "pair-5-24-128": {
+      "flags": [],
+      "max_error": 91.9851646702961,
+      "mass": 0.5,
+      "mu": 0.25,
+      "alpha": 0.01,
+      "box": 24,
+      "mesh": 128,
+      "energy": -0.9999847416749521,
+      "matter": 0.999946597722075,
+      "field": -0.9999694838182136,
+      "trace": -0.000022886096139173097,
+      "points": [
+        {
+          "z": 0.0,
+          "D": 3.0000228888061415,
+          "potential": 1.5000152590230154,
+          "analytic": 3.0,
+          "density": 0.9999999999999998,
+          "extended": -4.999977111193857
+        },
+        {
+          "z": 0.25,
+          "D": 2.6204180431439785,
+          "potential": 1.3102128287414208,
+          "analytic": -89.36474662715212,
+          "density": 0.992232882009792,
+          "extended": -5.317445012934357
+        },
+        {
+          "z": 1.0,
+          "D": 1.6506294477952916,
+          "potential": 0.8253184197200872,
+          "analytic": -0.036048964049772536,
+          "density": 0.8858110285648348,
+          "extended": -5.435858780723387
+        },
+        {
+          "z": 2.0,
+          "D": 0.7892705932597871,
+          "potential": 0.3946386534842113,
+          "analytic": 0.9155029306848603,
+          "density": 0.6399947916722322,
+          "extended": -4.33068774011807
+        }
+      ]
+    },
+    "pair-2-24-128": {
+      "flags": [],
+      "max_error": 143.59425945122888,
+      "mass": 0.2,
+      "mu": 0.16000000000000003,
+      "alpha": 0.01,
+      "box": 24,
+      "mesh": 128,
+      "energy": -0.9999847416749521,
+      "matter": 0.999946597722075,
+      "field": -0.9999694838182138,
+      "trace": -0.00002288609613912818,
+      "points": [
+        {
+          "z": 0.0,
+          "D": 5.250028611550912,
+          "potential": 1.5000152590230154,
+          "analytic": 5.249999999999999,
+          "density": 0.9999999999999997,
+          "extended": -2.7499713884490857
+        },
+        {
+          "z": 0.25,
+          "D": 4.634144702853946,
+          "potential": 1.3048259213286104,
+          "analytic": -138.96011474837493,
+          "density": 0.9802956544727937,
+          "extended": -3.2082205329284035
+        },
+        {
+          "z": 1.0,
+          "D": 2.988645400148324,
+          "potential": 0.8027366946620224,
+          "analytic": 0.2935431517442416,
+          "density": 0.7431587303639329,
+          "extended": -2.956624442763139
+        },
+        {
+          "z": 2.0,
+          "D": 1.6823475336643752,
+          "potential": 0.43282216116672295,
+          "analytic": 1.8015996713255873,
+          "density": 0.37179659462269943,
+          "extended": -1.2920252233172203
+        }
+      ]
+    },
+    "pair-5-36-256": {
+      "flags": [
+        "fermion"
+      ],
+      "max_error": 91.98515318348953,
+      "mass": 0.5,
+      "mu": 0.25,
+      "alpha": 0.01,
+      "box": 36,
+      "mesh": 256,
+      "energy": -0.9999961853567735,
+      "matter": 0.9999866487730455,
+      "field": -0.9999923706904671,
+      "trace": -0.000005721917422147235,
+      "points": [
+        {
+          "z": 0.0,
+          "D": 3.000005722091826,
+          "potential": 1.5000038147162975,
+          "analytic": 3.0,
+          "density": 0.9999999999999998,
+          "extended": -4.999994277908172
+        },
+        {
+          "z": 0.25,
+          "D": 2.6204065563374153,
+          "potential": 1.310204229976469,
+          "analytic": -89.36474662715212,
+          "density": 0.9922329998328975,
+          "extended": -5.317457442325765
+        },
+        {
+          "z": 1.0,
+          "D": 1.6506308708195694,
+          "potential": 0.8253163593808754,
+          "analytic": -0.036048964049772536,
+          "density": 0.8858126187320416,
+          "extended": -5.435870079036764
+        },
+        {
+          "z": 2.0,
+          "D": 0.7892791651323996,
+          "potential": 0.3946404217953717,
+          "analytic": 0.9155029306848603,
+          "density": 0.6399986979154841,
+          "extended": -4.330710418191473
+        }
+      ]
+    },
+    "tests": {
+      "tests": 18,
+      "flags": [
+        [
+          "quantum.electron_current.radiation.moving.transport.stress.transverse.test_response.TransverseTests.test_field_stress_and_source_freedom",
+          "Traceback (most recent call last):\n  File \"/project/quantum/electron_current/radiation/moving/transport/stress/transverse/test_response.py\", line 51, in test_field_stress_and_source_freedom\n    self.assertAlmostEqual(p[\"analytic\"], p[\"D\"], delta=.002)\nAssertionError: -89.36474662715212 != 2.6204065563369205 within 0.002 delta (91.98515318348903 difference)\n"
+        ]
+      ]
+    },
+    "pair-8-36-64": {
+      "flags": [],
+      "max_error": 143.59430817341214,
+      "mass": 0.8,
+      "mu": 0.15999999999999998,
+      "alpha": 0.01,
+      "box": 36,
+      "mesh": 64,
+      "energy": -0.9999389722920066,
+      "matter": 0.9997864325895656,
+      "field": -0.9998779520348056,
+      "trace": -0.00009151944524030749,
+      "points": [
+        {
+          "z": 0.0,
+          "D": 5.250114462021042,
+          "potential": 1.5000610388799613,
+          "analytic": 5.250000000000001,
+          "density": 1.0,
+          "extended": -2.749885537978958
+        },
+        {
+          "z": 0.25,
+          "D": 4.6341934250371715,
+          "potential": 1.3048598750466343,
+          "analytic": -138.96011474837496,
+          "density": 0.9987510693644397,
+          "extended": -3.355815129878346
+        },
+        {
+          "z": 1.0,
+          "D": 2.988612227773893,
+          "potential": 0.8027447368128313,
+          "analytic": 0.29354315174424056,
+          "density": 0.9802944696711067,
+          "extended": -4.8537435295949605
+        },
+        {
+          "z": 2.0,
+          "D": 1.6822912076745435,
+          "potential": 0.4328211132823743,
+          "analytic": 1.8015996713255884,
+          "density": 0.9245504252910546,
+          "extended": -5.714112194653893
+        }
+      ]
+    },
+    "pair-5-24-64": {
+      "flags": [],
+      "max_error": 91.98521062452383,
+      "mass": 0.5,
+      "mu": 0.25,
+      "alpha": 0.01,
+      "box": 24,
+      "mesh": 64,
+      "energy": -0.999938972293256,
+      "matter": 0.9997864325892243,
+      "field": -0.9998779520346281,
+      "trace": -0.00009151944540419194,
+      "points": [
+        {
+          "z": 0.0,
+          "D": 3.0000915626654607,
+          "potential": 1.5000610388803148,
+          "analytic": 3.0,
+          "density": 1.0,
+          "extended": -4.99990843733454
+        },
+        {
+          "z": 0.25,
+          "D": 2.6204639973717203,
+          "potential": 1.310247226430848,
+          "analytic": -89.36474662715212,
+          "density": 0.9922324107173184,
+          "extended": -5.317395288366827
+        },
+        {
+          "z": 1.0,
+          "D": 1.6506237627951963,
+          "potential": 0.8253266637469582,
+          "analytic": -0.036048964049772536,
+          "density": 0.885804667909162,
+          "extended": -5.4358135804781
+        },
+        {
+          "z": 2.0,
+          "D": 0.7892363129926249,
+          "potential": 0.3946315829588286,
+          "analytic": 0.9155029306848603,
+          "density": 0.6399791667619874,
+          "extended": -4.330597021103275
+        }
+      ]
+    }
+  }
+}

@@ -1,5 +1,11 @@
 # Verification of measurement routing
 
+## Binding and transverse stress
+
+**26 December 2026 · [Transverse review](transverse-review.json).** The [new contract](specs/transverse-stress.v1.json) preserves the [failed finite-transfer comparison](../../quantum/electron_current/radiation/moving/transport/stress/transverse/discrepancy.json) alongside a [separately registered challenge](../../quantum/electron_current/radiation/moving/transport/stress/transverse/challenge.md). The [portable verifier](transverse.py) checks the scalar subtraction and pressure sum and recomputes an angular integral from the exponential ground state. It compares all 33 fine radial readings including nine additional points. The archived spectra and radial eigenstates come from [separate integrations](../../quantum/electron_current/radiation/moving/transport/stress/transverse/runs.md).
+
+All 1,054 simulator and 68 domain tests passed. Each preparation replayed 9,284 observations with all 261 case digests, aggregate report and priority summary matching the [bound-clock baseline](bound-review.json). The [other arithmetic variant](arithmetic.md#whole-register-control) remains recorded in the radial review. Scores in each preparation remain 132 joint passes, 83 joint gaps, 33 reference-only passes and 13 candidate-only passes. No new measurement or law removal is credited.
+
 ## Radial exterior and operational spacing
 
 **26 December 2026 · [Radial review](radial-review.json).** The [fixed-ruler comparison](../../gravity/orbits/radial/runs.md) adds a mathematical contract, ten versioned assumptions and two observational equivalences. The lab verifies 144 saved station triples and fits both bending coefficients independently. The [intervention](assumptions.md#controlled-interventions) replaces the ruler for nine clocks with the same central load and operational spacing. The verifier rejects a moved station, an edited contrast, a changed ray, a changed delay or a changed support residual.

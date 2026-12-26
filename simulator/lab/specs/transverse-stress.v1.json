@@ -1,0 +1,57 @@
+{
+  "id": "transverse-stress.v1",
+  "study": "transverse-stress",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Check a one-dimensional lattice reference, independent planar stress and a three-dimensional leading Coulomb singlet. Preserve the failed finite-transfer reference.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/transverse/protocol.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/transverse/forecast-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/transverse/evidence.json",
+  "sha256": "cadc33557d926d480dc558daa27d5e2b1488a149159202c54d4938a36351bbdd",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/transverse/README.md",
+  "requires": [
+    "emitter-stability.v1"
+  ],
+  "assumptions": [],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/transverse/challenge.md",
+    "quantum/electron_current/radiation/moving/transport/stress/transverse/amend-push.json",
+    "quantum/electron_current/radiation/moving/transport/stress/transverse/discrepancy.json"
+  ],
+  "models": {
+    "baseline": [
+      "scalar-curvature"
+    ],
+    "planar": [
+      "transverse-bubble.v4",
+      "breit-resolution.v4"
+    ],
+    "minimal": [
+      "minimal-scalar-stress.v4"
+    ],
+    "half": [
+      "improved-scalar-stress.v4"
+    ],
+    "extraPole": [
+      "kinetic-subtraction.v4"
+    ],
+    "atom": [
+      "coulomb-ground.v4",
+      "maxwell-subtraction.v4",
+      "coulomb-units.v4",
+      "trace-comparison.v4"
+    ],
+    "higherDimension": [
+      "density-curvature.v4"
+    ]
+  },
+  "resources": {
+    "components": "One-dimensional scalar reference, planar contact pair, or two point fermions with electrostatic field",
+    "preparation": "Hold the rest pole in the planar trial. Fix masses and alpha before each Coulomb calculation.",
+    "precision": "Two tensor and pressure quadratures, three radial pitches and two domains, analytic closed trace",
+    "energy": "Rest binding and opposite pole slopes. Electrostatic self contacts subtracted. External probe cost open.",
+    "duration": null,
+    "robustness": "Separate curvature insertions, missing stresses, sign and mass exchange, printed expression retained",
+    "reuse": null
+  }
+}

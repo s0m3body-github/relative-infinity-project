@@ -119,6 +119,8 @@ In the Breit frame the unnormalized temporal kernel divided by $2E$ reduces to $
 
 At rest the temporal model has $H(s)=\Pi_h(s,0)-\Pi_h(M^2,0)-h^4T(s-M^2)$ for $s=E^2$. The [second study](records/stability.json) found $H(0)<0$ at all five pitches. As $s\to-\infty$, $H$ diverges positively. Since $H''>0$ below threshold, the negative zero has $H'<0$. This instability concerns the extrapolation of the low-energy expression to an exact law.
 
+Two diagnostics have distinct meanings. For a propagator proportional to $1/H$, the opposite slopes give opposite residues, the ghost-like feature. Negative $s$ at rest gives an exponentially growing solution. The subtraction is linear in $E^2$ in a nonpolynomial inverse bubble. A general higher-time-derivative instability does not follow just from that power. A perturbative expansion around the massive pole need never use the extra root. The [fresh check](stress/transverse/runs.md) also explains why there is no independent transverse pressure diagnostic in this dimension.
+
 Replace that term with the neutral filter $g(t)=1-\alpha\sin^6(t/2)$ and a spatially hopping coupling $\lambda_P=\lambda-\lambda^2 h^4 A_g\kappa(P)^2$. Retain the same rest calibration procedure with the filtered weight. The [stability forecast](stability-protocol.md) defines the two convergent integrals. In the added integrals one must keep the spectator momentum fixed. Expanding $L(t-hP)$ with the other momentum at $t$ gives $(1+7v^2-3LL'')/(16L^5)$ in place of the centered $G_L$. Using the centered coefficient without translating the filter would give a different answer. The integrals give
 
 $$

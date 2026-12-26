@@ -59,7 +59,8 @@ class EvidenceTest(unittest.TestCase):
                          {"emitter-transport.v1", "emitter-stability.v1", "emitter-frame.v1",
                           "emitter-stress.v1", "emitter-splitting.v1", "emitter-interval.v1",
                           "emitter-metric.v1", "emitter-pitch.v1", "bound-beat.v1",
-                          "bound-fall.v1", "bound-source.v1", "bound-interval.v1"})
+                          "bound-fall.v1", "bound-source.v1", "bound-interval.v1",
+                          "transverse-stress.v1"})
         targets = self.catalogue.impact(["conformal-source"])["experiments"]
         self.assertCountEqual(targets,
                               ["emitter-stress.v1", "emitter-splitting.v1", "emitter-interval.v1",
@@ -77,6 +78,26 @@ class EvidenceTest(unittest.TestCase):
             ordered({"a": ["b"], "b": ["a"]})
         with self.assertRaises(ValueError):
             ordered({"a": ["missing"]})
+
+    def test_transverse_control_preserves_the_failed_expression(self):
+        trial = replay(self.catalogue, "transverse-stress.v1")
+        self.assertEqual(trial["evidence_mode"], "archive_verification")
+        self.assertLess(trial["printed"], -89)
+        self.assertGreater(trial["trace"], 2.6)
+        for path in (("pair-5-24-256", "points", 1, "printed"),
+                     ("pair-2-36-256", "field"),
+                     ("check-1-36-256", "points", 2, "analytic"),
+                     ("reference", "branches", 1, "extra"),
+                     ("pressure-minimal-1-192", "disks", 1, "integral"),
+                     ("tensor-3-32", "raw", "yy")):
+            data = deepcopy(self.catalogue.studies["transverse-stress.v1"].record)
+            node = data["results"]
+            for key in path[:-1]:
+                node = node[key]
+            node[path[-1]] += .1
+            from .transverse import verify
+            with self.assertRaises(ValueError, msg=str(path)):
+                verify(data)
 
     def test_failed_controls_are_mandatory(self):
         study = self.catalogue.studies["emitter-stability.v1"]

@@ -13,7 +13,7 @@ We develop mathematical models, publish predictions that can be proved wrong and
 | [Extended Clocks](cosmology/emergent/extended-clocks/README.md) · Physical timekeeping | If two clocks tick alike, must they move alike? |
 | [Active Observability](cosmology/emergent/observability/README.md) · Physical intervention | What can a probe reveal that a resting measurement misses, and what does the probe change in the process? |
 
-**Open calculation · [How does binding energy travel?](quantum/electron_current/radiation/moving/transport/README.md)** A simulated pair passed a charge test while hiding an unstable mode. A failed control then helped us predict how the charge calculation changes between two reference frames. [Reproduce the two-frame calculation](quantum/electron_current/radiation/moving/transport/README.md#try-the-test) and challenge the stability argument.
+**Open calculation · [A bound pair on a spatial lattice](quantum/electron_current/radiation/moving/transport/README.md)** Relativistic motion is built into the continuum reference. A sixth-order spatial approximation for each particle leaves a fourth-order error for the pair. One correction passed a charge test while introducing an unstable mode. [Reproduce the two-frame calculation](quantum/electron_current/radiation/moving/transport/README.md#try-the-test) and challenge the stability argument.
 
 [**Current research statement**](research.md) · [A test with a physical detector](cosmology/emergent/observability/local-forecast.md) · [Research contributions](repo/publication/evidence/contributions.md)
 

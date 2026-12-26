@@ -2,7 +2,7 @@
 from math import isclose
 
 from .binding import frames, interval, metric, pitch, splitting, stability, stress, transport
-from . import bound, radial
+from . import bound, radial, transverse
 from .catalogue import ROOT, read
 from .ions import clocks
 from .validation import compare
@@ -60,7 +60,8 @@ FRESH = {"emitter-ring": clocks, "emitter-angle": directions}
 ARCHIVES = {"emitter-transport": transport, "emitter-stability": stability, "emitter-frame": frames,
             "emitter-stress": stress, "emitter-splitting": splitting, "emitter-interval": interval,
             "emitter-pitch": pitch, "bound-beat": bound.beat, "bound-fall": bound.fall,
-            "bound-source": bound.source, "radial-exterior": radial.verify}
+            "bound-source": bound.source, "radial-exterior": radial.verify,
+            "transverse-stress": transverse.verify}
 
 
 def replay(catalogue, name):

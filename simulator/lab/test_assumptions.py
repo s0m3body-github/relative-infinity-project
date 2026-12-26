@@ -84,7 +84,18 @@ class AssumptionTest(unittest.TestCase):
         self.assertTrue(any(r["after"]["verdict"] == "GAP"
                             for r in intervene(self.lab, "boost-vertex", "lab-vertex")["comparisons"]))
         self.assertFalse(result["credit"])
-        self.assertEqual(len(equivalences(self.lab)), 5)
+        self.assertEqual(len(equivalences(self.lab)), 6)
+
+    def test_either_sign_with_or_without_the_second_pole(self):
+        result = intervene(self.lab, "minimal-scalar-stress.v4", "improved-scalar-stress.v4")
+        self.assertFalse(result["credit"])
+        self.assertFalse(result["unimplemented"])
+        a, b = result["comparisons"]
+        self.assertIsNone(a["extra"])
+        self.assertLess(b["extra"], 0)
+        for item in (a, b):
+            self.assertLess(item["before"], 0)
+            self.assertGreater(item["after"], 0)
 
     def test_ruler_changes_with_fixed_load(self):
         trial = intervene(self.lab, "radial-inverse.v3", "radial-harmonic.v3")
