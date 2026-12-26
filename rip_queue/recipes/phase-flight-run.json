@@ -1,0 +1,61 @@
+{
+  "title": "Compare both Hidden Phase tables with two direct propagators and five phases",
+  "description": "Compare both Hidden Phase tables with two direct propagators and five phases",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "old-wave",
+        "old-balls",
+        "fourth-90-26",
+        "fourth-90-27",
+        "fourth-90-28",
+        "fourth-90-29",
+        "fourth-90-30",
+        "fourth-90-0",
+        "fourth-60-26",
+        "fourth-60-27",
+        "fourth-60-28",
+        "fourth-60-29",
+        "fourth-60-30",
+        "fourth-60-0",
+        "fourth-30-26",
+        "fourth-30-27",
+        "fourth-30-28",
+        "fourth-30-29",
+        "fourth-30-30",
+        "fourth-30-0",
+        "fourth-15-26",
+        "fourth-15-27",
+        "fourth-15-28",
+        "fourth-15-29",
+        "fourth-15-30",
+        "fourth-15-0",
+        "second-80-26",
+        "second-80-28",
+        "second-80-30",
+        "second-40-26",
+        "second-40-28",
+        "second-40-30",
+        "second-20-26",
+        "second-20-28",
+        "second-20-30",
+        "second-10-26",
+        "second-10-28",
+        "second-10-30"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run one control",
+      "module": "foundations.process_budget.realization.flight_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Find certified position measurements or obstructions at all five numerical phases",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "phase-five-run",
+      "grid": {
+        "part": [
+          "tests",
+          "60-1",
+          "60-2",
+          "90-1",
+          "90-2",
+          "both-1",
+          "both-2"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "phase-five-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

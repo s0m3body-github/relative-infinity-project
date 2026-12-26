@@ -1,0 +1,35 @@
+{
+  "title": "Audit reduction by a common source and replay the integer measurement proofs",
+  "description": "Audit reduction by a common source and replay the integer measurement proofs",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "verify",
+        "proofs",
+        "old-internal",
+        "old-medium",
+        "old-direction",
+        "old-doublet",
+        "local-1",
+        "local-2",
+        "local-3",
+        "internal-1",
+        "internal-2",
+        "internal-3"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run one control",
+      "module": "foundations.process_budget.realization.matching_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

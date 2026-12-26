@@ -1,0 +1,29 @@
+{
+  "title": "Find certified position measurements or obstructions at all five numerical phases",
+  "description": "Find certified position measurements or obstructions at all five numerical phases",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "60-1",
+        "60-2",
+        "90-1",
+        "90-2",
+        "both-1",
+        "both-2"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run one control",
+      "module": "foundations.process_budget.realization.five_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

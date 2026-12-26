@@ -1,0 +1,41 @@
+{
+  "title": "Test the calibrated quantum receivers on new phases and changed resolution",
+  "description": "Test the calibrated quantum receivers on new phases and changed resolution",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "fixed-1",
+        "fixed-2",
+        "fine-1",
+        "fine-2",
+        "band-1",
+        "band-2",
+        "40-1-0",
+        "40-1-2",
+        "40-2-0",
+        "40-2-2",
+        "40b-1-0",
+        "40b-1-2",
+        "40b-2-0",
+        "40b-2-2",
+        "refit-1-0",
+        "refit-1-2",
+        "refit-2-0",
+        "refit-2-2"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run one control",
+      "module": "foundations.process_budget.realization.transfer_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

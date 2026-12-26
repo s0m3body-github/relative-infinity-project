@@ -1,0 +1,48 @@
+{
+  "title": "Separate prediction from one position law and from a fixed analyzer",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "phase-source-run",
+      "grid": {
+        "part": [
+          "tests",
+          "rates",
+          "caps",
+          "gram-10",
+          "gram-10b",
+          "gram-20",
+          "gram-20b",
+          "gram-40",
+          "gram-40b",
+          "count-40-1-0",
+          "count-40-1-2",
+          "count-40-2-0",
+          "count-40-2-2",
+          "count-40b-1-0",
+          "count-40b-1-2",
+          "count-40b-2-0",
+          "count-40b-2-2",
+          "profile-0",
+          "profile-1",
+          "profile-2",
+          "profile-3",
+          "profile-4",
+          "profile-5",
+          "profile-6",
+          "profile-7",
+          "profile-8",
+          "profile-9"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "phase-source-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}
