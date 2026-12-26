@@ -12,6 +12,7 @@ ARCHIVE = Path(__file__).with_name("internal.json")
 TYPES = ("local", "internal")
 GRAPHS = ("locked", "unequal", "cut", "pin", "frozen")
 RADII = (1, 3, 10, 30, 100)
+SHELLS = tuple((r, a) for a in (2, 8) for r in RADII if r > 2*a)
 
 
 @lru_cache(None)
@@ -59,9 +60,38 @@ def modes(sample, variant):
     return np.sqrt(s), u, q
 
 
-def radial(gaps, r, force=False):
+def free_components(h):
+    """A pinned connected component has no freely translating coordinate."""
+    unseen = set(range(len(h)))
+    free = 0
+    while unseen:
+        todo, pinned = [unseen.pop()], False
+        while todo:
+            i = todo.pop()
+            pinned |= bool(h[i].sum() > 1e-12)
+            for j in np.flatnonzero(h[i] < 0):
+                if j in unseen:
+                    unseen.remove(j)
+                    todo.append(j)
+        free += int(not pinned)
+    return free
+
+
+def radial(gaps, r, a=0, force=False):
+    if r <= 2*a:
+        raise ValueError("shells overlap")
     x = gaps*r
-    return np.exp(-x)*(1+x if force else 1.)
+    y = gaps*a
+    size = np.divide(np.sinh(y), y, out=np.ones_like(y), where=y != 0)
+    return np.exp(-x)*size**2*(1+x if force else 1.)
+
+
+def integrate(gaps, r, a):
+    """Rotate the second integration axis to the first point on the source."""
+    t, w = np.polynomial.legendre.leggauss(48)
+    z = np.sqrt(r*r+a*a+2*r*a*t)[:, None]
+    d = np.sqrt(z*z+a*a+2*z*a*t)
+    return np.array([r/4*w@(np.exp(-mu*d)/d)@w for mu in gaps])
 
 
 def summarize(pot, force, masses):
@@ -93,35 +123,45 @@ def scan(sample, variant):
     resolvent = max(np.max(abs(green(1/(k*k+gaps**2))-
                                   d*q@np.linalg.solve(h+k*k*np.eye(d), q.T)))
                     for k in (.125, .5, 1.))
-    samples, closure, reciprocal = {}, 0., 0.
-    for r in RADII:
-        potential = green(radial(gaps, r))
-        force = green(radial(gaps, r, True))
+    samples, shells, closure, reciprocal, quadrature = {}, {}, 0., 0., 0.
+    for r, radius in (*((r, 0) for r in RADII), *SHELLS):
+        potential = green(radial(gaps, r, radius))
+        force = green(radial(gaps, r, radius, True))
         def energy(x):
-            return -green(radial(gaps, x))/x
+            return -green(radial(gaps, x, radius))/x
         a = r*1e-4
         def diff(t):
             return r*r*(energy(r+t)-energy(r-t))/(2*t)
         closure = max(closure, np.max(abs((4*diff(a/2)-diff(a))/3-force)))
         reciprocal = max(reciprocal, np.max(abs(potential-potential.T)),
                          np.max(abs(force-force.T)))
-        samples[str(r)] = summarize(potential, force, masses)
+        result = summarize(potential, force, masses)
+        if radius:
+            trial = integrate(gaps, r, radius)
+            quadrature = max(quadrature, np.max(abs(potential-green(trial))))
+            shells[f"{r}-{radius}"] = result
+        else:
+            samples[str(r)] = result
     size = int(zero.sum())
     flags = []
-    if size != {"pin": 0, "cut": 2}.get(variant, 1):
+    components = free_components(h)
+    if size != components or size != {"pin": 0, "cut": 3 if sample["count"] == 1 else 2}.get(variant, 1):
         flags.append("nullity")
-    if max(closure, reciprocal, resolvent) > 1e-7:
+    if max(closure, reciprocal, resolvent) > 1e-7 or quadrature >= 1e-10:
         flags.append("green")
-    last = samples["100"]
     if variant in ("locked", "unequal"):
-        if (pole_error >= 1e-6 or not last["resolved"] or not last["attractive"] or
-                max(last[k] for k in ("ratio_error", "mean_error", "force_error", "beat_error")) >= .01):
-            flags.append("long-range")
+        for last in (samples["100"], shells["100-2"], shells["100-8"]):
+            if (pole_error >= 1e-6 or not last["resolved"] or not last["attractive"] or
+                    max(last[k] for k in ("ratio_error", "mean_error", "force_error", "beat_error")) >= .01):
+                flags.append("long-range")
+        if shells["30-8"]["beat_error"] <= samples["30"]["beat_error"]:
+            flags.append("support")
     elif pole_error <= .01:
         flags.append("adverse")
     return dict(gaps=gaps.tolist(), nullity=size, variant=variant, residue=residue.tolist(),
                 pole_error=pole_error, samples=samples, force_error=closure, reciprocal=reciprocal,
-                resolvent_error=resolvent, flags=flags)
+                resolvent_error=resolvent, free_components=components, shells=shells,
+                quadrature=quadrature, flags=flags)
 
 
 def probe(sample, held):
@@ -129,9 +169,9 @@ def probe(sample, held):
     n, g = sample["count"], sample["g"]
     gaps, u, q = modes(sample, "locked")
     cases, flags = [], []
-    for r in (3, 30, 100):
+    for r, a_shell in ((10, 2), (30, 8), (100, 8)):
         # Direction per positive 1/(4 pi r), including a negative potential.
-        field = -len(gaps)*u@(radial(gaps, r)*(u.T@q[held]))
+        field = -len(gaps)*u@(radial(gaps, r, a_shell)*(u.T@q[held]))
         # Rescale the step, never the material derivatives.
         h = 2e-4/max(1., np.max(abs(field)))
         def value(t):
@@ -144,7 +184,7 @@ def probe(sample, held):
         ratios = [source.ratio(sample["masses"][i:i+2], actual[i:i+2]) for i in range(0, 2*n, 2)]
         if error >= 1e-6 or (r == 100 and np.max(abs(np.array(ratios)-1)) >= .01):
             flags.append(f"field-{r}")
-        cases.append(dict(radius=r, h=h, field=field.tolist(), samples=samples.tolist(),
+        cases.append(dict(radius=r, size=a_shell, h=h, field=field.tolist(), samples=samples.tolist(),
                           predicted=expected.tolist(), read=actual.tolist(), error=error, ratios=ratios))
     return dict(count=n, held=held, local=sample["local"], cases=cases,
                 error=max(c["error"] for c in cases), flags=flags)

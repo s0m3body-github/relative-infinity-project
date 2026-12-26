@@ -8,9 +8,11 @@ class ScaleMotion(unittest.TestCase):
     def test_graph_nullity_and_normalization(self):
         for n in (1, 2, 3):
             sample = m.preparation(n, "local")
-            for name, count in (("locked", 1), ("unequal", 1), ("cut", 2), ("pin", 0)):
+            for name, count in (("locked", 1), ("unequal", 1),
+                                ("cut", 3 if n == 1 else 2), ("pin", 0)):
                 run = m.scan(sample, name)
                 self.assertEqual(run["nullity"], count)
+                self.assertEqual(run["free_components"], count)
                 if count == 1:
                     np.testing.assert_allclose(run["residue"], 1., atol=1e-7)
                 if count == 0:
@@ -28,3 +30,13 @@ class ScaleMotion(unittest.TestCase):
         self.assertLess(trial["force_error"], 1e-7)
         self.assertLess(trial["reciprocal"], 1e-10)
         self.assertLess(m.probe(s, 1)["error"], 1e-6)
+
+    def test_two_disjoint_shells(self):
+        gaps = np.array([0., .1, .9, 2.])
+        for r, a in m.SHELLS:
+            exact = m.radial(gaps, r, a)
+            self.assertEqual(exact[0], 1.)
+            self.assertGreater(exact[1], m.radial(gaps, r)[1])
+            np.testing.assert_allclose(m.integrate(gaps, r, a), exact, atol=1e-11)
+        with self.assertRaises(ValueError):
+            m.radial(gaps, 4, 2)

@@ -1,4 +1,5 @@
 """Forward clock, source, radial force and finite range failures."""
+import json
 from pathlib import Path
 import numpy as np
 from synthesis.consolidation.world.relational.reflector.batch import run, tests
@@ -6,7 +7,7 @@ from . import medium
 from .internal_study import CORE
 
 HERE = Path(__file__).parent
-FILES = [*CORE, medium.ARCHIVE,
+FILES = [*CORE, medium.ARCHIVE, HERE/"first.json", HERE/"sizes.md", HERE/"size-push.json",
          *(HERE/n for n in ("medium.py", "internal_study.py", "test_medium.py", "test_internal.py"))]
 PARTS = ["tests", "control"]
 for kind in medium.TYPES:
@@ -27,15 +28,26 @@ def evaluate(part):
 
 def review(rows):
     flags, comparison = [], {}
+    prior = json.loads((HERE/"first.json").read_bytes())["results"]
+    point_error = 0.
     for kind in medium.TYPES:
         for n in (1, 2, 3):
             prefix = f"{kind}-{n}-"
             base = rows[prefix+"locked"]
             for s in range(2*n):
                 for record in rows[prefix+f"source{s}"]["cases"]:
-                    potential = base["samples"][str(record["radius"])]["potential"][s]
+                    key = f'{record["radius"]}-{record["size"]}'
+                    potential = base["shells"][key]["potential"][s]
                     if np.max(abs(np.add(record["read"], potential))) >= 1e-6:
                         flags.append(prefix+str(s))
+            for tag in medium.GRAPHS:
+                for r, current in rows[prefix+tag]["samples"].items():
+                    old = prior[prefix+tag]["samples"][r]
+                    for quantity in ("potential", "force"):
+                        delta = np.max(abs(np.subtract(current[quantity], old[quantity])))
+                        if delta >= 1e-9:
+                            flags.append(f"{prefix}{tag}-{r}-{quantity}")
+                        point_error = max(point_error, delta)
             comparison[prefix[:-1]] = {
                 name: dict(gaps=rows[prefix+name]["gaps"],
                            pole=rows[prefix+name]["pole_error"],
@@ -43,7 +55,8 @@ def review(rows):
                                       for r, data in rows[prefix+name]["samples"].items()})
                 for name in medium.GRAPHS}
     fields = [r for r in rows.values() if "held" in r]
-    return dict(comparison=comparison,
+    return dict(comparison=comparison, point_error=point_error,
+                integrated=max(r["quadrature"] for r in rows.values() if "quadrature" in r),
                 source_error=max(r["error"] for r in fields),
                 ratio_error=max(max(abs(t-1) for t in r["cases"][-1]["ratios"]) for r in fields),
                 force_check=max(r["force_error"] for r in rows.values() if "force_error" in r),
