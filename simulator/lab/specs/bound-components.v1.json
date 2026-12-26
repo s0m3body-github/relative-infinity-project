@@ -1,0 +1,39 @@
+{
+  "id": "bound-components.v1",
+  "study": "bound-components",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Resolve lapse and strain at the signed zero and check the frozen binding response.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/protocol.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/forecast-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/spectra.json",
+  "sha256": "8bb4452933b2382416c5c7e804d4844bb779944c423054f7dfba7159902ef1e9",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/README.md",
+  "requires": [
+    "maxwell-pitch.v1",
+    "bound-dressing.v1"
+  ],
+  "assumptions": [
+    "canonical-standing.v7",
+    "metric-components.v7"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/transverse/maxwell/refined.json",
+    "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/results.json"
+  ],
+  "models": {
+    "metric": [
+      "scalar-curvature.v1"
+    ],
+    "frozen": []
+  },
+  "resources": {
+    "components": "Scalar doublet with a neutral source or a diagonal metric probe",
+    "preparation": "Hold the rest calibration 0.98 and the relative conversion 0.01 fixed.",
+    "precision": "96 and 144 sites, two parities, signed fields and a cyclic derivative up to 1536 sites",
+    "energy": "Positive isolated poles and static responses. External preparation is supplied.",
+    "duration": null,
+    "robustness": "Contact frozen separately and parameter-free exchange compared at fixed poles",
+    "reuse": null
+  }
+}

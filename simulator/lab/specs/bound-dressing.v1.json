@@ -1,0 +1,43 @@
+{
+  "id": "bound-dressing.v1",
+  "study": "bound-dressing",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Vary the matched binding contact at both ends of a neutral exchange and certify the level-slope obstruction.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/protocol.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/forecast-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/results.json",
+  "sha256": "1db24ebd668d460f79b0318b1e7819f2c534d902eab006eacf0611bf68c1d8ae",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/README.md",
+  "requires": [
+    "bound-source.v1"
+  ],
+  "assumptions": [
+    "flat-match.v7",
+    "equal-flavour.v5"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/records/source.json"
+  ],
+  "models": {
+    "direct": [
+      "neutral-insertion.v5"
+    ],
+    "matched": [
+      "local-binding.v7",
+      "reciprocal-dressing.v7"
+    ],
+    "signed": [
+      "signed-binding.v7"
+    ]
+  },
+  "resources": {
+    "components": "Scalar doublet with a neutral source or a diagonal metric probe",
+    "preparation": "Hold the rest calibration 0.98 and the relative conversion 0.01 fixed.",
+    "precision": "All levels of three distinct charged catalogues, signed derivatives and interval cofactors",
+    "energy": "Positive isolated poles and static responses. External preparation is supplied.",
+    "duration": null,
+    "robustness": "Contact frozen separately and parameter-free exchange compared at fixed poles",
+    "reuse": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "interval-readout.v1",
+  "study": "interval-readout",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Read the signed interval from probabilities with a sudden or dressed preparation. Keep the 120 sudden failures.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/protocol.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/forecast-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/readings.json",
+  "sha256": "778b803b10f63c642075e76afe57c38796b50e655e0faa8f359f686e34ad34dc",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/README.md",
+  "requires": [
+    "bound-components.v1",
+    "bound-beat.v1"
+  ],
+  "assumptions": [
+    "reflected-pair.v7",
+    "standing-gate.v7",
+    "beat-quadrature.v5"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/results.json",
+    "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/spectra.json"
+  ],
+  "models": {
+    "flat": [
+      "positive-generator.v2"
+    ],
+    "matched": [
+      "reciprocal-dressing.v7"
+    ]
+  },
+  "resources": {
+    "components": "Two reflected momentum sectors, all relative waves and a fresh channel receiver",
+    "preparation": "Hold the rest calibration 0.98 and the relative conversion 0.01 fixed.",
+    "precision": "All relative modes on four grids. Two signed source steps and a time derivative.",
+    "energy": "Prescribed source and blank. The full source cost is open.",
+    "duration": "A quarter of the moving period and a unit detector gate.",
+    "robustness": "Signed step limits, inactive receivers, repeated phases and a separate initial state",
+    "reuse": "Fresh blank and preparation for each exposure"
+  }
+}

@@ -11,6 +11,7 @@ SPECS = Path(__file__).with_name("specs")
 RESOURCES = {"components", "preparation", "precision", "energy", "duration", "robustness", "reuse"}
 MATRIX = "simulator/lab/specs/matrix.v1.json"
 PINS = {
+    "assumptions.v7.json": "963636157b1f07f245061bd4187f1e87f53642e28e402ef977a41f43a93e6084",
     "assumptions.v6.json": "7ccc769bc5bf06d4e967024fb9c7dd260d03d023438d46e369a51bae9a58b82e",
     "assumptions.v5.json": "ed0e4a28100a3bdb55bca99fc8c73588b31d359b298f0e3a5b8dad33c895c1aa",
     "assumptions.v4.json": "f8394c2a80979942caaf6b753a7688e9b54c21a775f6471d237164be3ad8f281",
@@ -238,6 +239,8 @@ def load(*, verify=True):
             paths.add("simulator/lab/transverse.py")
         elif s["study"] in ("maxwell-clock", "maxwell-pitch"):
             paths.update(f"simulator/lab/{p}.py" for p in ("maxwell", "binding", "transverse"))
+        elif s["study"] in ("bound-dressing", "bound-components", "interval-readout", "interval-switch"):
+            paths.update(f"simulator/lab/{p}.py" for p in ("dressing", "bound", "binding", "receiver"))
         elif s["mode"] == "archive":
             paths.add("simulator/lab/binding.py")
             if s["study"].startswith("bound-"):

@@ -1,0 +1,36 @@
+{
+  "id": "interval-switch.v1",
+  "study": "interval-switch",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Challenge a finite ramp with a first-order bound for arbitrary common waits on the same detector.",
+  "protocol": "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/switch.md",
+  "receipt": "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/switch-push.json",
+  "archive": "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/switched.json",
+  "sha256": "b86864423b6ad3e74b386ea8d1e8e69d7a3aa62393428beb2c5e61a907e740ab",
+  "publication": "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/README.md",
+  "requires": [
+    "interval-readout.v1"
+  ],
+  "assumptions": [
+    "ramp-input.v7",
+    "waiting-bound.v7"
+  ],
+  "inputs": [
+    "quantum/electron_current/radiation/moving/transport/stress/clock/dressing/readings.json"
+  ],
+  "models": {
+    "flat": [
+      "standing-gate.v7"
+    ]
+  },
+  "resources": {
+    "components": "Two reflected momentum sectors, all relative waves and a fresh channel receiver",
+    "preparation": "Hold the rest calibration 0.98 and the relative conversion 0.01 fixed.",
+    "precision": "Two switch shapes, four durations, two receiver compositions and all 120 grid cases",
+    "energy": "Prescribed source and blank. The full source cost is open.",
+    "duration": "Switch for up to four flat periods, then a quarter period between exposures.",
+    "robustness": "Signed step limits, inactive receivers, repeated phases and a separate initial state",
+    "reuse": "Fresh blank and preparation for each exposure"
+  }
+}

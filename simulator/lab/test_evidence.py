@@ -61,12 +61,14 @@ class EvidenceTest(unittest.TestCase):
                           "emitter-metric.v1", "emitter-pitch.v1", "bound-beat.v1",
                           "bound-fall.v1", "bound-source.v1", "bound-interval.v1",
                           "transverse-stress.v1", "bound-receiver.v1", "bound-refine.v1",
-                          "maxwell-clock.v1", "maxwell-pitch.v1"})
+                          "maxwell-clock.v1", "maxwell-pitch.v1", "bound-dressing.v1",
+                          "bound-components.v1", "interval-readout.v1", "interval-switch.v1"})
         targets = self.catalogue.impact(["conformal-source"])["experiments"]
         self.assertCountEqual(targets,
                               ["emitter-stress.v1", "emitter-splitting.v1", "emitter-interval.v1",
                                "emitter-metric.v1", "emitter-pitch.v1", "bound-interval.v1",
-                               "maxwell-clock.v1", "maxwell-pitch.v1"])
+                               "maxwell-clock.v1", "maxwell-pitch.v1", "bound-components.v1",
+                               "interval-readout.v1", "interval-switch.v1"])
         for name in targets:
             for parent in self.catalogue.studies[name].spec["requires"]:
                 if parent in targets:
@@ -80,6 +82,26 @@ class EvidenceTest(unittest.TestCase):
             ordered({"a": ["b"], "b": ["a"]})
         with self.assertRaises(ValueError):
             ordered({"a": ["missing"]})
+
+    def test_contact_and_switch(self):
+        lab = self.catalogue
+        self.assertGreater(replay(lab, "bound-dressing.v1")["free"], .019)
+        self.assertLess(replay(lab, "bound-components.v1")["frozen"], -1.)
+        self.assertEqual(replay(lab, "interval-readout.v1")["misses"], 120)
+        self.assertEqual(replay(lab, "interval-switch.v1")["samples"], 120)
+        for name, path in (("bound-dressing", ("cert-free", "weights", 1)),
+                           ("bound-dressing", ("mid-2", "groups", "induced", "field", 2, 0)),
+                           ("bound-components", ("strain-mid-144-99", "samples", 4, "odd")),
+                           ("interval-readout", ("half-left-96-4", "observations", 2,
+                                                 "records", 0, 0, 1)),
+                           ("interval-switch", ("lapse-mid-96-4", "cosine", 3, "bound"))):
+            copy = deepcopy(lab)
+            node = copy.studies[name+".v1"].record["results"]
+            for key in path[:-1]:
+                node = node[key]
+            node[path[-1]] = "1000" if isinstance(node[path[-1]], str) else node[path[-1]]+1
+            with self.assertRaises(ValueError, msg=str(path)):
+                replay(copy, name+".v1")
 
     def test_maxwell_projections_and_clock_signs(self):
         trial = replay(self.catalogue, "maxwell-clock.v1")
@@ -163,7 +185,8 @@ class EvidenceTest(unittest.TestCase):
         self.assertCountEqual(lab.impact(["exchange-doublet.v2"])["experiments"],
                               ["bound-beat.v1", "bound-fall.v1", "bound-interval.v1",
                                "bound-source.v1", "bound-receiver.v1", "bound-refine.v1",
-                               "maxwell-clock.v1", "maxwell-pitch.v1"])
+                               "maxwell-clock.v1", "maxwell-pitch.v1", "bound-dressing.v1",
+                               "bound-components.v1", "interval-readout.v1", "interval-switch.v1"])
         self.assertEqual(lab.impact(["local-branch.v2"])["experiments"], ["bound-fall.v1"])
         self.assertEqual(replay(lab, "bound-interval.v1")["doublets"], 126)
         self.assertLess(replay(lab, "bound-source.v1")["composition_ceiling"], 1.)
