@@ -103,6 +103,7 @@ class EvidenceTest(unittest.TestCase):
                 ("scale-copies.v1", ("local-2-1536", "cases", "local-shared-1-prepared-32",
                                      "relative", "dark", "111", "excitation")),
                 ("scale-transfer.v1", ("transfer-local-shared-1-32-1536", "source", "setting", "force")),
+                ("scale-transfer.v2", ("transfer-internal-shared-1-16-1536", "source", "setting", "steps")),
                 ("scale-transfer.v2", ("transfer-internal-free-0-16-1152", "readings", 2, "mechanical",
                                        "mean", 0))):
             node = lab.studies[name].record["results"]
@@ -110,7 +111,7 @@ class EvidenceTest(unittest.TestCase):
                 node = node[key]
             old = node[path[-1]]
             try:
-                node[path[-1]] = old+1
+                node[path[-1]] = old*(1+1e-10) if path[-1] == "force" else old+1
                 with self.assertRaises(ValueError, msg=str(path)):
                     replay(lab, name)
             finally:

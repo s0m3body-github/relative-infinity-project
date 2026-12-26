@@ -123,7 +123,14 @@ def transfer(data, first):
         energy(s)
         if k.startswith("transfer-"):
             reference = rows[f'transfer-local-shared-0-{s["n"]}-{r["order"]}']["source"]
-            require(s["setting"] == reference["setting"] and "fraction" not in s, "drive changed")
+            # The same reference eigenproblem is solved independently on
+            # three machines. Preserve integer timings and the input values
+            # to 12 relative decimal places, including the small drive.
+            actual, baseline = s["setting"], reference["setting"]
+            require(actual["steps"] == baseline["steps"] == s["steps"] and "fraction" not in s,
+                    "drive changed")
+            for name in ("spring", "angle", "force"):
+                check(actual[name]/baseline[name], 1., 1e-12)
             check(reference["work"], 5e-5, 1e-14)
         for v in r["readings"]:
             reading(v, v["gap"])
