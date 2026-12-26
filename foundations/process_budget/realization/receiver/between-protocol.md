@@ -1,0 +1,7 @@
+# What remains between the sampled phases?
+
+**Post-transfer check.** The 33-mean transfer successes for both collective devices and the failures for three of the four count devices are known. The finite targets leave a continuum question. Without changing any device, test the following sufficient premise for the two collective receivers. Every true classical mean at a sampled phase lies within 0.00006 of its 90-point grid target. Between samples the true mean has a fourth derivative of magnitude at most 100,000 per radian to the fourth power. No such error bounds are assumed to have been proved.
+
+Use four consecutive phase samples per subinterval, including the end subintervals. Bound the signed error of the cubic interpolant on each subinterval. Charge its amplification of arbitrary knot errors. Bound the quantum fourth derivative from the central moments of the original product number operator. Bound the fourth-order remainder with the actual step and both edge configurations. Use a separate weight for the moving pointer clock tail. Check the original strict lower witnesses on the 90 grid. For lower bounds distinguish an uncertainty of 0.00006 from 0.00001. Report a larger unproven error control, and retain every missed interval. An insufficient certificate cannot establish a physical failure.
+
+Give the measured fourth differences and changes with spatial pitch as diagnostics only. If the sampled curvature already contradicts the premise, flag it. An agreement of sampled differences cannot close the continuum proof.

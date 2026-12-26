@@ -1,0 +1,29 @@
+{
+  "title": "Bound the particle cost of all seventeen inputs including discarded occupations",
+  "description": "Bound the particle cost of all seventeen inputs including discarded occupations",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "joint-1",
+        "joint-2",
+        "count-1-0",
+        "count-1-16",
+        "count-2-0",
+        "count-2-16"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run one control",
+      "module": "foundations.process_budget.realization.receiver.limit",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

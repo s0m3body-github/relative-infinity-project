@@ -1,0 +1,28 @@
+{
+  "title": "Bound the particle cost of all seventeen inputs including discarded occupations",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "pointer-limit-run",
+      "grid": {
+        "part": [
+          "tests",
+          "joint-1",
+          "joint-2",
+          "count-1-0",
+          "count-1-16",
+          "count-2-0",
+          "count-2-16"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "pointer-limit-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

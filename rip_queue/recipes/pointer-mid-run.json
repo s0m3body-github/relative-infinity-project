@@ -1,0 +1,55 @@
+{
+  "title": "Propagate the sixteen withheld phase midpoints on both comparison grids",
+  "description": "Propagate the sixteen withheld phase midpoints on both comparison grids",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "90-209",
+        "90-211",
+        "90-213",
+        "90-215",
+        "90-217",
+        "90-219",
+        "90-221",
+        "90-223",
+        "90-225",
+        "90-227",
+        "90-229",
+        "90-231",
+        "90-233",
+        "90-235",
+        "90-237",
+        "90-239",
+        "60-209",
+        "60-211",
+        "60-213",
+        "60-215",
+        "60-217",
+        "60-219",
+        "60-221",
+        "60-223",
+        "60-225",
+        "60-227",
+        "60-229",
+        "60-231",
+        "60-233",
+        "60-235",
+        "60-237",
+        "60-239"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run one control",
+      "module": "foundations.process_budget.realization.receiver.reserve",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

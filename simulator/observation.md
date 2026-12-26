@@ -81,6 +81,8 @@ Move the start of prediction back through the preparation. Identify what initial
 
 Ask whether one preparation and one physical measurement can produce all the records that an inference rule predicts. A decoder can copy a reflection-symmetric answer to the other side. A spatial detector on each side must share a normalized probability distribution. In the [finite-source experiment](../foundations/process_budget/realization/finite.md) this increases the smallest admissible input from 16 to 33 particles for three phases. An inference label assumes an encoder already knows the phase. The physical receiver receives only the prepared state. Neither task guarantees that one noisy sample identifies its source.
 
+In the [physical receiver test](../foundations/process_budget/realization/receiver/README.md) a fixed local interaction leaves a position record. Ask separately whether the signal can be returned with the record still present. Test the returned state against a reference that could initially have been entangled with the signal. Account for the clock, the outcome copy, the remaining work registers and all detector states. Agreement on individual return probabilities can conceal a loss of coherence.
+
 ## Which physical distinctions can we remove?
 
 Martin Hajduch adds a fourth question to Obj, Obs and Infer. **What physical intervention can turn an inaccessible distinction into an accessible record?** Implement that intervention as dynamics within Obj. Include the preparation, alignment, energy, disturbance and possible reuse of the apparatus. Merely granting the decoder more variables cannot establish physical accessibility.

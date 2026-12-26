@@ -1,0 +1,43 @@
+{
+  "title": "Construct six fixed devices and compare coherent returns with a retained record",
+  "description": "Construct six fixed devices and compare coherent returns with a retained record",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "price-1",
+        "price-2",
+        "old-joint-1",
+        "new-joint-1",
+        "return-joint-1",
+        "old-joint-2",
+        "new-joint-2",
+        "return-joint-2",
+        "old-count-1-0",
+        "new-count-1-0",
+        "return-count-1-0",
+        "old-count-2-0",
+        "new-count-2-0",
+        "return-count-2-0",
+        "old-count-1-16",
+        "new-count-1-16",
+        "return-count-1-16",
+        "old-count-2-16",
+        "new-count-2-16",
+        "return-count-2-16"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run one control",
+      "module": "foundations.process_budget.realization.receiver.return_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

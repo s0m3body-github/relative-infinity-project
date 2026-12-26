@@ -1,0 +1,36 @@
+{
+  "title": "Bound cubic interpolation slack conditional on explicit field accuracy and smoothness",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "pointer-between-run",
+      "grid": {
+        "part": [
+          "tests",
+          "lower-1",
+          "lower-2",
+          "1-0",
+          "1-1",
+          "1-2",
+          "1-3",
+          "2-0",
+          "2-1",
+          "2-2",
+          "2-3",
+          "2-4",
+          "2-5",
+          "2-6",
+          "2-7"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "pointer-between-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

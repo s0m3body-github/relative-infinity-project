@@ -1,0 +1,29 @@
+{
+  "title": "Score frozen pointer forecasts against four meshes and bound the cost of a record",
+  "description": "Score frozen pointer forecasts against four meshes and bound the cost of a record",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "labels",
+        "tables",
+        "3-1",
+        "3-2",
+        "5-1",
+        "5-2"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Run one control",
+      "module": "foundations.process_budget.realization.receiver.audit",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

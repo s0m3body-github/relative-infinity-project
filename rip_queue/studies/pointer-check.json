@@ -1,0 +1,30 @@
+{
+  "title": "Verify all seventeen design rows and score the sixteen withheld rows without fitting",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "pointer-check-run",
+      "grid": {
+        "part": [
+          "tests",
+          "labels",
+          "regress",
+          "joint-1",
+          "joint-2",
+          "count-1-0",
+          "count-2-0",
+          "count-1-16",
+          "count-2-16"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "pointer-check-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}
