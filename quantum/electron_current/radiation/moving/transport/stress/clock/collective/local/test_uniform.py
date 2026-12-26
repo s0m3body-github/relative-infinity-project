@@ -9,6 +9,8 @@ class ConstantSpring(unittest.TestCase):
         row = s.design()
         self.assertLess(row["unsupported"], 0.)
         self.assertGreater(row["floor"], 0.)
+        # This is the scale of the independently integrated static reaction.
+        self.assertTrue(-4e-5 < row["unsupported"] < -1e-6)
         self.assertGreater(abs(row["shift"]), 1e-10)
         self.assertGreater(row["spread"], 1e-9)
         self.assertLess(row["residual"], 1e-9)

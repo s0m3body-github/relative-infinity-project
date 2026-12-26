@@ -24,7 +24,9 @@ class Adaptive(chain.Chain):
             return (np.sin(k*lo)*np.exp(1j*k*hi)/(n*n*np.sin(k/n))).real
 
         def relaxed(w):
-            G = sum(b*green(mu, w) for mu, b in zip(self.mat["mu"], self.beta))
+            # D acts on mass-normalized displacements, but has the field
+            # normalization stripped off. Restore it on BOTH legs.
+            G = sum(s*s*green(mu, w) for mu, s in zip(self.mat["mu"], self.scale))
             return links-D.T@G@D
 
         def shape(w):
