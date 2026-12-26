@@ -20,11 +20,21 @@ One stage with the harmonic ruler is the Schwarzschild exterior in isotropic coo
 
 ## What Mercury measures
 
+The symmetry explains the common leading coefficient. Reversing the bookkeeping transfer gives $g(-x)g(x)=1$, so $\log g$ is odd near zero. Its normalized slope is $-1$. Any fixed additive split preserves both facts. Under the receding-source convention for [Bondi’s Doppler factor](https://people.maths.ox.ac.uk/lmason/Sr/sr06.pdf#page=15), $k(v)=\sqrt{(1+v)/(1-v)}$, we have
+
+$$
+g(x)=k(x/2)^{-2}=\exp[-2\operatorname{artanh}(x/2)].
+$$
+
+Ratios therefore compose by adding rapidities. Identifying $x/2$ with a physical velocity would require another assumption. The symmetry argument applies to the smooth transfer law. The two independent checks break it.
+
 Expand $f^2=1-2u+2\beta u^2+O(u^3)$ and $h^2=1+2\gamma u+O(u^2)$. Every split has $\log f=-u-(\sum_i w_i^3)u^3/12+O(u^5)$. Thus $\beta=\gamma=1$ for every split and its limit. In particular the cubic coefficients of the single and limiting clocks are $-1/4$ and $-1/6$. The two-check control has $\beta=3/4$, $\gamma=1$. The older linear-clock tracking control has $\beta=3/2$ under its original motion law. Keep these two failures separate.
 
 [Park et al.](https://doi.org/10.3847/1538-3881/aa5be2) give $\beta-1=(-2.7\pm3.9)10^{-5}$ with a Cassini constraint. We compare prediction minus estimate with twice the quoted width. This is a reduced parameter test. It reuses the tracking campaign below. A match at this order cannot resolve higher powers of $u$.
 
 ## How one orbit gives two records
+
+Here $\beta,\gamma$ describe a static spherical expansion. A source theory needs the other potentials for moving and extended matter before one can assign a full set of [ten post-Newtonian parameters](https://arxiv.org/pdf/1403.7377#page=29) or predict radiation. The [follow-up](../radial/derivation.md#what-a-dynamical-model-must-supply) sets out the missing source and signal tests.
 
 Use $d\tau/dt=\sqrt{f^2-h^2 v^2/c^2}$ along a material trajectory with coordinate velocity $\mathbf v$. Varying $-mc^2\int d\tau$ gives, with $A=-d\log f/du$ and $B=d\log h/du$,
 
@@ -42,6 +52,8 @@ For the comparison here, take the covariance $C$ of the first half of each archi
 
 ## A bound for every nonnegative split
 
+The rapidity form also gives the short proof. For $0\le y<1$, $\operatorname{artanh}y\ge y$. Applying this to each $w_i u/2$ gives $-\log f\ge u$. The physical content lies in the prescribed load, the fixed weights and the choice of ruler.
+
 The optical index in these coordinates is $h/f$. For a null ray with a turning point at $r$, the impact parameter there is $rh/f$ by conservation of energy and angular momentum. Assume a transparent exterior extending through the outer unstable circular ray and an absorbing interior inside it. The threshold is $b_{\rm crit}/q=\min_u h/(u f)$. At the minimum $u(A+B)=1$. For fixed weights $uA$ is a sum of increasing terms $u w_i/[1-(uw_i/2)^2]$. Also $uB$ is either $uA$ or $u/(1+u/2)$. The limiting and two-check clocks give $uA=u$ and $u/(1-u/2)$ respectively. This proves uniqueness in the stated domain since the sum starts at zero and exceeds one by $u=1$.
 
 For $0\le x<2$, $d\log g/dx=-1/(1-x^2/4)\le-1$. Integrate from zero and sum over the stages. Then $f\le e^{-u}$. With a reciprocal ruler,
@@ -54,6 +66,19 @@ $$
 Equality is approached by arbitrarily fine equal stages at $u=1/2$. Thus **no additive division of the load, including an unequal one, can reduce this ruler’s fractional excess below $2e/(3\sqrt3)-1$**. With one stage the impact is $(11+5\sqrt5)/4$. With that very same clock and the harmonic ruler the impact is $3\sqrt3$. This is an explicit counterexample to blaming the clock alone. Spin, material emission, a different ruler, nonadditive loads or a reflecting surface need their own calculations. This inequality concerns a predicted critical ray. Inferring one from an image requires additional physics.
 
 ## How far can either family move?
+
+The [finite station and ray tests](../radial/README.md) extend this comparison at fixed mass. For $x=q/b$ with invariant impact parameter $b$ and $p_3=\sum_i w_i^3$, bending from and to infinity is
+
+$$
+\begin{aligned}
+\alpha_{\rm reciprocal}&=4x+4\pi x^2+(48+2p_3/3)x^3+O(x^4),\\
+\alpha_{\rm harmonic}&=4x+(15\pi/4)x^2+((127+p_3)/3)x^3+O(x^4).
+\end{aligned}
+$$
+
+The reciprocal areal radius reaches a minimum at $uA=1$, deeper than the ray at $2uA=1$, if the surface permits both. Only one transfer in the product family has zero limiting lapse at $u=2$. In that reciprocal example the radial curvature projection diverges there at finite affine distance. A global horizon, collapse and emitted brightness require [additional physical information](../radial/derivation.md#minimum-area-capture-and-the-source).
+
+### The critical impact interval
 
 There is a complementary upper bound. The derivative of $-\log g$ increases for nonnegative loads. Integrating from $x$ to $x+y$ gives at least the integral from zero to $y$, so $g(x+y)\le g(x)g(y)$. Iteration gives $g(u)\le f\le e^{-u}$. At a fixed radius the critical-ray objective decreases with $f$ for both rulers. Taking minima preserves the inequalities. Every fixed split therefore lies between the exponential limit and one transfer **for each ruler separately**. This sandwiches a continuum of laws. It does not assert that every intermediate impact is realized by a specific microscopic rule.
 

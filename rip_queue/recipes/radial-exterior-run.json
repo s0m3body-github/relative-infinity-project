@@ -1,0 +1,60 @@
+{
+  "title": "Compare the radial distance, ray and support implications of fixed clocks and rulers",
+  "description": "Compare the radial distance, ray and support implications of fixed clocks and rulers",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "reference",
+        "station-one-inverse",
+        "ray-one-inverse",
+        "station-one-harmonic",
+        "ray-one-harmonic",
+        "station-two-inverse",
+        "ray-two-inverse",
+        "station-two-harmonic",
+        "ray-two-harmonic",
+        "station-four-inverse",
+        "ray-four-inverse",
+        "station-four-harmonic",
+        "ray-four-harmonic",
+        "station-sixteen-inverse",
+        "ray-sixteen-inverse",
+        "station-sixteen-harmonic",
+        "ray-sixteen-harmonic",
+        "station-unequal-inverse",
+        "ray-unequal-inverse",
+        "station-unequal-harmonic",
+        "ray-unequal-harmonic",
+        "station-near-inverse",
+        "ray-near-inverse",
+        "station-near-harmonic",
+        "ray-near-harmonic",
+        "station-closer-inverse",
+        "ray-closer-inverse",
+        "station-closer-harmonic",
+        "ray-closer-harmonic",
+        "station-limit-inverse",
+        "ray-limit-inverse",
+        "station-limit-harmonic",
+        "ray-limit-harmonic",
+        "station-checks-inverse",
+        "ray-checks-inverse",
+        "station-checks-harmonic",
+        "ray-checks-harmonic"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Test an exterior with fixed calibration",
+      "module": "gravity.orbits.radial.study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

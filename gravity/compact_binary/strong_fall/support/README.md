@@ -1,5 +1,7 @@
 # Can the clock also set the ruler?
 
+**External consistency test.** On the same connected weak interval, the exponential reciprocal pair selected by exact universal fall in this action gives [strictly positive circumference contrast](../../../orbits/radial/derivation.md#why-material-support-matters-even-at-weak-load). Einstein vacuum requires zero. One harmonic stage restores zero but fails the two-surface work test. Both conclusions depend on the stated support and metric hypotheses.
+
 The [next comparison](elastic/README.md) tests the inertia of a material specified before looking at pulsar fall. The related [growing network study](../../../../foundations/local_dynamics/cell_growth/README.md) counts distinct connections along closed trips.
 
 20 December 2026 · [Assumptions register](../../../../repo/publication/diligence/assumptions.md) · [Frozen choices](protocol.md) · [Derivation](derivation.md) · [Transport test](links.md) · [Scheduler record](runs.md)

@@ -81,6 +81,15 @@ def intervene(lab, original, replacement=None):
         else:
             report["limitations"].append("No laboratory-only angular partition in this trial.")
         remaining -= {"emitter-ring.v1", "emitter-angle.v1"}
+    elif (term, other) == ("radial-inverse.v3", "radial-harmonic.v3"):
+        run = replay(lab, "radial-exterior.v1")
+        report.update(comparisons=[
+            dict(clock=k, before=v["inverse"], after=v["harmonic"], evidence_mode=run["evidence_mode"])
+            for k, v in run["preparations"].items()],
+            limitations=["Fixed central isotropic load and clock, with the same affine spacing.",
+                         "The other ruler changes the coordinate positions of the outer stations.",
+                         "No measured circumference triples or source evolution."])
+        remaining.discard(run["id"])
     elif (term, other) == ("scale-conversion.v2", "fixed-conversion.v2"):
         run = replay(lab, "bound-fall.v1")
         rows = lab.studies[run["id"]].record["results"]
@@ -129,6 +138,8 @@ def equivalences(lab):
     """Only assert equality on named observables. A new measurement can split each pair."""
     ion = intervene(lab, "boost-vertex", "uniform-lab")
     clock = intervene(lab, "scale-conversion.v2", "fixed-conversion.v2")
+    radial = replay(lab, "radial-exterior.v1")
+    first = radial["preparations"]["one"]
     grav = replay(lab, "emitter-stress.v1")
     rows = lab.studies[grav["id"]].record["results"]["stress"]["rows"]
     forward, central = rows[0], rows[6]
@@ -151,5 +162,15 @@ def equivalences(lab):
              same="Zero-source masses and flat dispersion in the branch approximation.",
              distinguishing="Held beat and signed differential acceleration",
              predictions=clock["comparisons"], evidence_mode="archive_verification",
-             gravitational_measurement=False)
+             gravitational_measurement=False),
+        dict(experiment=radial["id"], models=["radial-inverse.v3", "radial-harmonic.v3"],
+             same="Static beta and gamma for the one-transfer clock.",
+             distinguishing="Equal affine station spacing at u=0.2 and z=1/16.",
+             predictions={r: v["contrast"] for r, v in first.items()},
+             evidence_mode=radial["evidence_mode"], gravitational_measurement=False),
+        dict(experiment=radial["id"], models=["one inverse", "two checks harmonic"],
+             same="Complete static optical index at fixed mass.",
+             distinguishing="Material clock response at second order in load.",
+             predictions=radial["beta"],
+             evidence_mode=radial["evidence_mode"], gravitational_measurement=False)
     ]

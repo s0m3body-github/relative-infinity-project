@@ -20,6 +20,12 @@ Every proposed microscopic interaction needs a separate answer to each of five q
 
 Eliminate a variable only after establishing equivalence under [every admissible future interaction within the declared scope](observation.md#which-physical-distinctions-can-we-remove). Reopen the test when a new probe becomes admissible. In the [binding stress experiment](../quantum/electron_current/radiation/moving/transport/stress/README.md), two theories agree on flat motion, charge and total mass. A periodic metric distinguishes them. The imposed field leaves gravitational dynamics open.
 
+### What a gravitational explanation must predict
+
+For a static clock and ruler, separate the load law, spatial response, motion and optical assumptions. State the valid radii and observer, and specify what can be calibrated independently. Check the [station distances and weak bending](../gravity/orbits/radial/README.md) together with [one and two supported surfaces](../gravity/compact_binary/strong_fall/support/README.md). Record the curvature required outside the source and what carries the corresponding stress under the proposed field equations. A static match to two coefficients leaves the other post-Newtonian potentials open.
+
+Before inferring a horizon or an image, supply the interior or surface evolution, signal paths, energy storage and return or emission rules. Test perturbations and regularity with local quantities and affine intervals as well as distant time. For a common gravity mechanism require the same dynamics for support, free motion, multiple moving sources, radiation and the receiver. Preserve the [pulsar controls](../gravity/compact_binary/strong_fall/moving_shell/stress/README.md) with their separate calibrations. Name any additional assumption used only for one observation.
+
 ## Simplification must preserve robustness
 
 Trace an assumption to the experiments, evidence and publications that use it through the [architecture and dependency guide](../ARCHITECTURE.md). The [ion comparison](lab/specs/emitter-ring.v1.json) records the costs that remain unknown when one magnetic coupling replaces another.

@@ -4,7 +4,7 @@
 
 A clock has a supply of work and a cost for each tick. Move some of the supply into the cost and it ticks more slowly. Now put the clock near a mass. If we specify how much work is transferred at every radius, have we also specified how light travels?
 
-**No. We can keep the clock fixed and move the predicted shadow from agreement with Schwarzschild to a diameter 6.72% larger.** The missing ingredient is a rule for how local distances relate to the coordinates. We call it the ruler. Our result tells us which part of the physical proposal needs a derivation.
+**No. Holding the clock fixed, the predicted critical diameter can grow by 6.72% from the Schwarzschild value.** The missing ingredient is a rule for how local distances relate to the coordinates. We call it the ruler. Interpreting this diameter as a capture shadow assumes a transparent exterior and an absorbing interior inside the critical orbit. A luminous or reflecting surface needs its own energy and signal model.
 
 [![Shadow predictions for two rulers against two published reductions of the same image](shadow.svg)](math.md)
 
@@ -36,6 +36,8 @@ Each row below keeps one clock and one ruler across the three tests. The Sun and
 All measurements were public when we designed this test. The [protocol](protocol.md) fixed the comparisons before the new runs. The analytic interpretation and the additional decimal rounding check are follow-ups. The 12 versions are competing hypotheses. The dated 261-case register stays unchanged.
 
 ## Why the shadow helps, and where it stops helping
+
+**Follow-up · [Can three radial stations distinguish the exterior?](../radial/README.md)** Yes, conditionally, even well outside the critical orbit. At equal clock-weighted distances the middle circumference equals the average of its neighbours in the Schwarzschild control. Every reciprocal transfer gives a smaller middle circumference. Finite errors can conceal the difference. Light bending also separates the rulers at second order. The [derivation](../radial/derivation.md) relates the leading agreement to transfer symmetry and explains why a minimum area or a distant delay cannot decide whether a horizon forms. These are mathematical checks. The measured scores below retain the original protocol.
 
 The [Event Horizon Telescope, Paper VI, Table 2](https://arxiv.org/pdf/2311.09484#page=12) reports an inferred deviation from a Schwarzschild shadow. The fiducial image analysis with a GRMHD emission calibration gives **−17% to +1% with the VLTI prior** and **−14% to +5% with Keck**. These are reductions of the same Sgr A* image with different stellar estimates of the angular mass scale. They are correlated with stellar work. The image is not a direct measurement of a critical ray. [Two nominal intervals](data/sgra.csv) · [22 other reductions](data/shadow_variants.csv)
 

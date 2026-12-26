@@ -1,0 +1,53 @@
+{
+  "id": "radial-exterior.v1",
+  "study": "radial-exterior",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Test radial null focusing, invariant bending and static material support on the same calibrated exterior, with independent station and impact errors.",
+  "protocol": "gravity/orbits/radial/protocol.md",
+  "receipt": "gravity/orbits/radial/forecast-push.json",
+  "archive": "gravity/orbits/radial/evidence.json",
+  "sha256": "d964da8ebccaf130bb9c0ec4a8111f532cf64b6f19fc30e2b5e8ee9f603dd2dd",
+  "publication": "gravity/orbits/radial/README.md",
+  "requires": [],
+  "assumptions": [
+    "radial-metric.v3",
+    "radial-stations.v3",
+    "radial-support.v3",
+    "radial-source.v3",
+    "radial-impact.v3",
+    "radial-focusing.v3"
+  ],
+  "inputs": [
+    "repo/publication/clock_case/results/grid.json",
+    "repo/publication/clock_case/results/direct.json",
+    "repo/publication/clock_case/results/tracking.json"
+  ],
+  "models": {
+    "inverse": [
+      "radial-load.v3",
+      "radial-inverse.v3"
+    ],
+    "harmonic": [
+      "radial-load.v3",
+      "radial-harmonic.v3"
+    ],
+    "checksInverse": [
+      "radial-checks.v3",
+      "radial-inverse.v3"
+    ],
+    "checksHarmonic": [
+      "radial-checks.v3",
+      "radial-harmonic.v3"
+    ]
+  },
+  "resources": {
+    "components": "Three stationary test spheres, one or two supported surfaces and a null ray in a prescribed exterior",
+    "preparation": "Independent mass and isotropic load, fixed source cuts and asymptotic impact parameter",
+    "precision": "Joint station errors at 1e-6 and 1e-4. Relative impact errors at 1e-8 and 1e-6.",
+    "energy": "Complete stationary surface work under a separate support assumption. No energy budget for source formation or test apparatus.",
+    "duration": "Radial coordinate and affine intervals for three edge cutoffs. No station construction time.",
+    "robustness": "Wrong spacing, nontransfer clock, optical degeneracy, precision and order controls",
+    "reuse": null
+  }
+}

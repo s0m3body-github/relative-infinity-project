@@ -14,6 +14,8 @@ python3 -S -m simulator.lab list
 python3 -S -m simulator.lab cases madison-strontium-clock-gradient
 python3 -S -m simulator.lab verify
 python3 -S -m simulator.lab verify emitter-stability.v1 emitter-frame.v1
+python3 -S -m simulator.lab verify radial-exterior.v1
+python3 -S -m simulator.lab intervene radial-inverse.v3 --replace-with radial-harmonic.v3
 ```
 
 `lint` checks the archived digests, declared paths, trial coverage, dependency graph, selected module import rules, measurement register and scheduler definitions. The public checkout contains the operator recipe descriptions but omits their deployment code. The structural report identifies those exceptions. The import rules are static engineering checks. They do not prove physical isolation.
@@ -37,8 +39,11 @@ python3 -S -m simulator.lab verify emitter-stability.v1 emitter-frame.v1
 | [Bound clock](specs/bound-beat.v1.json) | Check four relative phases, a switched bias and receiver populations. | Identity, no contact, dephasing and disturbance. |
 | [Held and released levels](specs/bound-fall.v1.json) | Extract rates from held phases and motion from centroids. | Fixed conversion reverses the clock shift and leaves only a small acceleration difference. |
 | [Neutral source](specs/bound-source.v1.json) | Verify static packet forces and range, and bracket positive density couplings with rational arithmetic. | The tuned pole fails composition and further strengthening loses stability. |
+| [Three radial stations](specs/radial-exterior.v1.json) | Reintegrate distances from saved station coordinates. Reconstruct the bending coefficients from signed angles. | Equal coordinate spacing fakes a signal. A two-check clock is optically degenerate with a different ruler. |
 
 ## Full measurement replay
+
+The [radial review](radial-review.json) checks 16 experiments and 143 assumptions. It retains two known arithmetic variants of the complete reports. The [station study](../../gravity/orbits/radial/runs.md) separates the fresh integrations from the archive checks and records the failed receiver preparation.
 
 The [clock and source review](bound-review.json) checks 15 experiments and 133 assumptions. The [reproduction guide](../../quantum/electron_current/radiation/moving/transport/stress/clock/runs.md) separates four new integrations, the subsequent archive checks, the rational source certificate and failed review attempts.
 

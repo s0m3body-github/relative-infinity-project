@@ -84,7 +84,35 @@ class AssumptionTest(unittest.TestCase):
         self.assertTrue(any(r["after"]["verdict"] == "GAP"
                             for r in intervene(self.lab, "boost-vertex", "lab-vertex")["comparisons"]))
         self.assertFalse(result["credit"])
-        self.assertEqual(len(equivalences(self.lab)), 3)
+        self.assertEqual(len(equivalences(self.lab)), 5)
+
+    def test_ruler_changes_with_fixed_load(self):
+        trial = intervene(self.lab, "radial-inverse.v3", "radial-harmonic.v3")
+        self.assertFalse(trial["credit"])
+        self.assertFalse(trial["unimplemented"])
+        self.assertEqual(len(trial["comparisons"]), 9)
+        first = trial["comparisons"][0]
+        self.assertEqual(first["evidence_mode"], "archive_verification")
+        self.assertEqual(first["clock"], "one")
+        self.assertGreater(first["before"]["contrast"], .00017)
+        self.assertLess(abs(first["after"]["contrast"]), 1e-12)
+        self.assertLess(first["after"]["double"], 0)
+        self.assertEqual(trial["impact"]["experiments"], ["radial-exterior.v1"])
+
+    def test_radial_verifier_rejects_moved_stations_and_edited_signals(self):
+        for path in (("station-one-harmonic", "cases", 3, "stations", 0, "r"),
+                     ("station-limit-inverse", "cases", 3, "contrast"),
+                     ("ray-two-inverse", "angles", 0, 4),
+                     ("ray-one-inverse", "travel", 2, "time"),
+                     ("station-one-harmonic", "work", "double")):
+            data = deepcopy(self.lab.studies["radial-exterior.v1"].record)
+            node = data["results"]
+            for key in path[:-1]:
+                node = node[key]
+            node[path[-1]] += .001
+            from .radial import verify
+            with self.assertRaises(ValueError, msg=str(path)):
+                verify(data)
 
     def test_fixed_conversion_only_changes_the_environmental_response(self):
         trial = intervene(self.lab, "scale-conversion.v2", "fixed-conversion.v2")

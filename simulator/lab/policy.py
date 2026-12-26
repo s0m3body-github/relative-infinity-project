@@ -15,6 +15,7 @@ IMPORTS = {
     "observation": {"math", "contracts"},
     "binding": {"math", "decimal"},
     "bound": {"math", "binding", "fractions"},
+    "radial": {"math", "fractions"},
 }
 NAME = re.compile(r"[a-z][a-z0-9-]{0,62}")
 # Their recipe descriptions are public, while deployment code stays on the cluster.

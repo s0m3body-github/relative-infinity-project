@@ -11,6 +11,7 @@ SPECS = Path(__file__).with_name("specs")
 RESOURCES = {"components", "preparation", "precision", "energy", "duration", "robustness", "reuse"}
 MATRIX = "simulator/lab/specs/matrix.v1.json"
 PINS = {
+    "assumptions.v3.json": "4d2b535c5479346f77dea73dcf251b9638388c4f73d2adc510f1c13868e7c278",
     "assumptions.v2.json": "e76c46f9a5283f2df3c51d7025ef1529570f7695ba719a2dab5a3849da58c6a1",
     "assumptions.v1.json": "26c4034af6cc3aff6adf82c896f68425f6fd27057c775b4cd1d01dc9f7581b72",
     "matrix.v1.json": "bd42d023c3bb52adf03b68a312781eedb438a0d25e36989c34cace49fbd9966a",
@@ -228,7 +229,9 @@ def load(*, verify=True):
             for name in paths - retired:
                 contained(ROOT, name)
         paths.update({"simulator/lab/catalogue.py", "simulator/lab/experiments.py"})
-        if s["mode"] == "archive":
+        if s["study"] == "radial-exterior":
+            paths.add("simulator/lab/radial.py")
+        elif s["mode"] == "archive":
             paths.add("simulator/lab/binding.py")
             if s["study"].startswith("bound-"):
                 paths.add("simulator/lab/bound.py")

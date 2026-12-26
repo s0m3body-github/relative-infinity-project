@@ -31,6 +31,7 @@ def run(part):
                     adverse=intervene(lab, "boost-vertex", "lab-vertex"),
                     frozen=intervene(lab, "volume-contact"),
                     conversion=intervene(lab, "scale-conversion.v2", "fixed-conversion.v2"),
+                    ruler=intervene(lab, "radial-inverse.v3", "radial-harmonic.v3"),
                     equivalences=equivalences(lab))
     if part == "impact":
         probe = "simulator/lab/index.py"
@@ -53,6 +54,7 @@ def run(part):
         names.extend(MOVING+".transport.stress.test_"+s for s in ("stress", "ring", "edges", "pitch", "metric"))
         names.extend(MOVING+".transport.stress.clock.test_"+s
                      for s in ("clock", "fall", "interval", "source"))
+        names.extend(["gravity.orbits.radial.test_exterior", "repo.publication.clock_case.test_case"])
         suite = unittest.defaultTestLoader.loadTestsFromNames(names)
         result = unittest.TextTestRunner().run(suite)
         if not result.wasSuccessful() or result.skipped or not result.testsRun:

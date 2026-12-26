@@ -1,5 +1,11 @@
 # Verification of measurement routing
 
+## Radial exterior and operational spacing
+
+**26 December 2026 · [Radial review](radial-review.json).** The [fixed-ruler comparison](../../gravity/orbits/radial/runs.md) adds a mathematical contract, ten versioned assumptions and two observational equivalences. The lab verifies 144 saved station triples and fits both bending coefficients independently. The [intervention](assumptions.md#controlled-interventions) replaces the ruler for nine clocks with the same central load and operational spacing. The verifier rejects a moved station, an edited contrast, a changed ray, a changed delay or a changed support residual.
+
+All 1,052 simulator and 61 domain tests passed. Each preparation had 9,284 observations with the same criteria, counts and verdicts on 261 cases. The reducer retained a gap against the binding baseline. Stanford narrow Bragg, three-cloud gravity phase and tungsten-source phase differed in both preparations. Both aggregate digests and priority reports agree exactly with the [assumption review](assumption-review.json) below. See the [independent arithmetic controls](arithmetic.md#whole-register-control). All 33 reference-only cases remain open. No new measurement or verified law removal is credited.
+
 ## Scientific dependencies and controlled changes
 
 **26 December 2026 · [Assumption review](assumption-review.json).** The [new matrix](assumptions.md) gives all 261 cases a first physical justification and records an individual control for each of the 33 reference-only gaps. The two original inventory links remain separate. The study `a7bb3ec2717c4d6687c3082f2cd8afd0` ran at research revision `6165c114`. Its eleven jobs include the dependent review `59f58180e7e64f91a0fbd946f4d9a5ea`.

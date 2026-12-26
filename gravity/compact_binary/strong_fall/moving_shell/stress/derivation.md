@@ -80,6 +80,8 @@ The pulse width is $w=1/16$, and $D(s)=30(s/w)^2(1-s/w)^2$ over $0\le s\le w$. E
 
 ## A finite obstruction to joining the two calculations
 
+The [fixed-split extension](../../../../orbits/radial/derivation.md#three-exterior-stations) proves the exponential reading below is the lower endpoint for every reciprocal transfer at the same central load and spacing. For harmonic rulers the equal steps have to be set by integrating the lapse against proper distance. Equal isotropic steps give a false positive even for Schwarzschild.
+
 In isotropic radial coordinate the exponential metric has $g_{tt}=-e^{-2x}$ and $g_{RR}=e^{2x}$. A radial null ray therefore has constant $|dR/d\lambda|$ in affine parameter. Mark three static shells at equal increments of lapse-weighted proper radial length on either side of $R_0$. Operationally, multiply local radial ruler elements by their clock rate relative to a common stationary clock. Any common normalization gives the same equal-spacing condition. Measure the circumference at each station. With $R/R_0=1-h,1,1+h$, $\ell=Re^{GM/R}$ is strictly convex for $M>0$ because $d^2\ell/dR^2=e^x x^2/R$. The finite reading is
 
 $$\frac{\ell_+-2\ell_0+\ell_-}{\ell_0}=(1+h)e^{x/(1+h)-x}+(1-h)e^{x/(1-h)-x}-2.$$
