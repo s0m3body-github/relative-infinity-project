@@ -1,0 +1,13 @@
+# Can a separate root count and a field evolution recover the hidden speed?
+
+**Known targets.** The paper and the later [speed argument](https://github.com/s0m3body-github/relative-infinity-project/blob/c70365e84f2b21a07d08e4d1c1916d6b66446fd1/foundations/hidden_phase/review/speed.md) already give a count and strict monotonicity. The incoming review supplied the endpoint roots and a characteristic simulation at step 0.025. These are reproduction targets. No new experimental measurement, proof of uniform scattering or priority claim follows.
+
+## Validated direct problem
+
+Keep the three bumps, charge 2.4, sign convention, disjoint supports, phase interval and analytic tail argument of the [original certificate](../certificate.md). Use python-flint Arb/Acb balls. Integrate the normalized transfer by a Taylor method with a separate analytic truncation bound. Change variables on the imaginary axis and use polynomial interpolation with a complex neighbourhood error bound. Require a zero-free boundary throughout the cosine interval and total winding two. Independently enclose both endpoint roots and certify a simple positive-height branch by parameter-dependent complex Krawczyk inclusion on at least 64 closed cosine panels. Require positive speed derivative throughout. Do not use any archived transfer samples, fitted trajectory or previously computed roots as evidence. Check both reflection and a deliberately insufficient enclosure. Recompute the stronger linear counts 149 and 10 at absolute error 0.01.
+
+## Direct field control
+
+Use a separate symmetric characteristic evolution with unit Courant number. Check phases $13,14,15$ in units $\pi/16$ through time 600 at 20, 40 and 80 steps per unit. Track the right density maximum within the same cone $0.04t\le x\le0.11t$ every ten units from 400 to 600. Estimate speed by an ordinary line fit including the intercept. Integrate the final density within 12 and 18 units of the peak. These moving diagnostics have access to the field and do not replace the paper's fixed receivers. Keep raw fixed-site readings at time 600 for the installed sites in the cone. Test a separation above 0.02 in charge fractions at one common site for the two endpoints.
+
+Compare with the exact Section 2 moving wave at $a=\pi/6,b=3/8$ after 40 units. Require decreasing relative complex field error and fine error below 0.002. At the finest spacing require initial intensity differences below $10^{-12}$, charge drift below $10^{-8}$, speed agreement within 0.002, and radius-18 charge agreement within 0.04 of $4a$. These generous deviations include finite-time radiation. Retain all refinements. A finite trajectory cannot certify the asymptotic remainder.
