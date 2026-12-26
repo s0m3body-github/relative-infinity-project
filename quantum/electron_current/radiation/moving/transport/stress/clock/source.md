@@ -2,6 +2,8 @@
 
 [Study](README.md) · [Registered source test](source-protocol.md) · [Neutral kernel](neutral.py) · [Scan and packet sum](source_study.py) · [All ordered pairs](records/source.json)
 
+The [source-driven experiment](response/README.md) restores both level masses in the potential and follows the resulting perturbations through a switched receiver. The [signed extension](response/derivation.md) keeps the nonnegative result below and allows a different pair of real density weights for each level across three compositions.
+
 ## Three different questions
 
 The uniform-source test asks how the mass of one body **responds** to an externally supplied scale. The source test switches off that scale and all electromagnetic exchanges. It asks whether the same interaction can **transmit** a force between two massive bodies. A separate control asks whether a force made long range by hand has the correct composition dependence.

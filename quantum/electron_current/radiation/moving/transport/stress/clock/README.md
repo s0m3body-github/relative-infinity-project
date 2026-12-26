@@ -8,7 +8,9 @@ A single interaction matrix couples two internal channels. A switched receiver r
 
 [How the clock works](clock.md) · [Range, composition and a bound on positive density couplings](source.md) · [Runs, adverse controls and reproduction](runs.md)
 
-## Four tests
+**[Can this attraction operate the clock?](response/README.md)** The same static exchange now drives the full relative-wave Hamiltonian and a receiver. The two original critical ratios are −15.0082 and −35.2941 against a unit target. The [equal-mass proof and signed minimax test](response/derivation.md) identify what changing density weights alone can accomplish.
+
+## Four original tests
 
 | Test | Result | Scope |
 | --- | --- | --- |

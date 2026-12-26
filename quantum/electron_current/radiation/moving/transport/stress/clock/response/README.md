@@ -2,7 +2,11 @@
 
 **The direct neutral exchange attracts both levels and fails the clock test.** At the artificially tuned long-range pole a positive source lowers the mean mass and increases the frequency. An evolved receiver sees the same sign reversal. At finite distances in the original short-range model, even the sign depends on the distance. A successful reading on one clock need not transfer to its neighbour.
 
+[Equal-mass proof, signed density limit and binding response](derivation.md) · [Source, evolution and resolution](experiment.md) · [Checks and reproduction](runs.md)
+
 [Initial protocol](protocol.md) · [First reduction](results.json) · [Refinement plan](refinement.md) · [Second reduction](refined.json) · [Original force law](../source.md) · [Free clock and release](../clock.md)
+
+For equal masses, any pair of level-independent constituent squared-mass slopes gives **$D<-1$** whenever the mean responds. Even with separate real weights for each level, the best common density fit across all three compositions misses by at least 8.48% at each level. Within the four specified microscopic derivatives, the exact unit mean and beat constraints uniquely require scaling the interaction strength with the squared mass. The density ladder does not supply that change.
 
 ## Reading the same source two ways
 
