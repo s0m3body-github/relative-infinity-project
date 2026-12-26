@@ -1,0 +1,131 @@
+{
+  "scope": "Candidate comparison 1. Dependency inventory for the declared readouts only. No simultaneous implementation of all families.",
+  "predecessor": "../../synthesis/consolidation/world/relational/inventory.json",
+  "protocol": "protocol.md",
+  "dependencies": {
+    "chase": [
+      "law",
+      "Straight propagation at unit speed in the laboratory, constant common drift, transverse height one."
+    ],
+    "clock": [
+      "apparatus",
+      "Transverse light clock. Material ticks track it with a possible quadratic velocity coefficient."
+    ],
+    "ruler": [
+      "preparation",
+      "Unit rest arms. Either equal light return times or rigid length. One independent quadratic perturbation."
+    ],
+    "display": [
+      "calibration",
+      "Remote midpoint setting plus one possible signed offset proportional to velocity."
+    ],
+    "ion": [
+      "calibration",
+      "Four published frequencies and widths, common multiplicative rate, two standard Doppler denominators, independent errors and a two-width score."
+    ],
+    "sphere": [
+      "law",
+      "Static spherical isotropic geometry, distant time normalization, additive load and constant nonnegative stage weights or the two-check rule."
+    ],
+    "optics": [
+      "law",
+      "Reciprocal or harmonic ruler, metric motion, geometric optics and the reduced Cassini-constrained tracking comparison."
+    ],
+    "lists": [
+      "preparation",
+      "Two independent continuous isotropic unit vectors shared by all stations. Settings chosen independently."
+    ],
+    "path": [
+      "law",
+      "One designated sender, one ordinary three-edge path and zero to two extra paths initialized empty at preparation. One hop per step. Identical bit on each path."
+    ],
+    "endpoint": [
+      "apparatus",
+      "Synchronized deadline, earliest message retained. Conceal directions and index. Local maximum on a miss. First entry wins a tie."
+    ],
+    "selection": [
+      "law",
+      "Send the larger absolute projection index and measure the sign along the chosen direction."
+    ],
+    "mask": [
+      "control",
+      "One extra route transmits a setting. A single shared fair sign masks the parity rule."
+    ],
+    "triple": [
+      "control",
+      "Two one-bit routes to C, three independent fair signs and a parity rule for the eight X/Y setting triples."
+    ],
+    "pair_tables": [
+      "constraint",
+      "Common single A outcome, two fair sign pairs independent of the unused setting. Arbitrary joint tables subject to positivity and normalization."
+    ],
+    "reservation": [
+      "calibration",
+      "Two frozen absolute calibrations, correlated forecasts and one future independent two-bin covariance. See the acoustic reservation for all inputs and opening conditions."
+    ]
+  },
+  "uses": {
+    "boosts": [
+      "chase",
+      "clock",
+      "ruler",
+      "display"
+    ],
+    "lithium": [
+      "chase",
+      "clock",
+      "ion"
+    ],
+    "static": [
+      "sphere",
+      "optics"
+    ],
+    "links": [
+      "lists",
+      "path",
+      "endpoint",
+      "selection"
+    ],
+    "copied_selector": [
+      "lists",
+      "path",
+      "endpoint",
+      "selection"
+    ],
+    "masked": [
+      "mask"
+    ],
+    "three": [
+      "triple"
+    ],
+    "joint_bound": [
+      "pair_tables"
+    ],
+    "future_acoustic": [
+      "reservation"
+    ]
+  },
+  "attempted_removals": [
+    {
+      "remove": "independent moving ruler assumption",
+      "outcome": "Conditional on imposed equality of the two optical round trips. The speed bound alone permits a rigid arm."
+    },
+    {
+      "remove": "second extra route",
+      "outcome": "Saves one route and one transmitted copy for the intact pair. A cut distinguishes the candidates."
+    },
+    {
+      "remove": "distinct interaction for three parties",
+      "outcome": "Copying the pair rule fails the joint readout check. The parity control supplies a new rule."
+    }
+  ],
+  "unpriced": [
+    "origin of the graph and its step clock",
+    "preparation precision and loss of hidden state",
+    "energy, momentum and reset of routes",
+    "material dynamics of the arm",
+    "moving sources and collapse"
+  ],
+  "retired_assumptions": [],
+  "target_fitted_constants": []
+}

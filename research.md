@@ -8,6 +8,10 @@
 
 Relative Infinity is the research programme for testing that thesis. We construct competing simulations, map them to measured quantities and look for the simplest rules that survive the same tests. A successful benchmark can also follow from established physics.
 
+Hajduch proposes that time compares changes and that bodies do not travel along an independent temporal direction. He also proposes that an objective state can exist beyond any embedded observer's direct access. A single evolving world can include many local clocks. Observers who reunite can agree on their different accumulated counts. A preferred order of distant changes, if supplied, needs a separate test.
+
+[Which simulations can we rule out?](simulator/candidates/README.md) starts with two such tests. A second light path distinguishes changes in a clock from changes in a ruler. A third detector exposes a proposed connection that two detectors alone could miss. We state the cost of each alternative before pruning and [reserve new observations](cosmology/expansion_rate/acoustic/reservation.md) for a separate test.
+
 ## The universal physics simulator
 
 Our central project is to build an [executable theory of physics](simulator/programme.md). We propose that the same local exchanges that change matter should also explain what a clock counts, how a body moves and what a detector receives. A candidate mechanism must account for conserved quantities, reproduce established measurements and make predictions that can distinguish it from alternative explanations.

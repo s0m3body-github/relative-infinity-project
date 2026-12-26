@@ -4,6 +4,8 @@
 
 Hajduch asks for physical records at both detectors. Suppose a source supplies the same list of m isotropic directions in dimension d before either analyzer is set. Each end can measure the signed projection onto its analyzer. It can keep the entry with the largest absolute projection. Does the observed correlation require both ends to use the same entry?
 
+**Extension.** [Send the choice along a path with a deadline](../../../../../simulator/candidates/README.md#how-many-connections-are-needed) or [give the same choice to two receivers](coalition/README.md). A third detector makes the distinction between fair individual signs and a setting-independent joint record experimentally meaningful in the model.
+
 ## Physical assumptions
 
 Use [Degorre, Laplante and Roland's choice method, Theorems 6 and 10](https://arxiv.org/pdf/quant-ph/0507120#page=5) as a known benchmark. See also [Toner and Bacon](https://arxiv.org/pdf/quant-ph/0304076). With d = 3 and m = 2 a single end selects the larger absolute projection. For either independent direction, its absolute projection x is uniform on [0,1]. Selection changes this density to 2x. If both detectors use that index, their sign correlation is cos θ before the singlet sign. Integrating sgn(a·u) sgn(b·u) with weight 2|a·u| gives the dot product by rotational symmetry. This reproduces the calibrated quadratic law for these measurements.

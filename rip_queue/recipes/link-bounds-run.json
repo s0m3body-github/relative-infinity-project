@@ -1,0 +1,38 @@
+{
+  "title": "Minimize changes visible to two receivers at fixed marginal correlations",
+  "description": "Minimize changes visible to two receivers at fixed marginal correlations",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "stripe-0",
+        "stripe-1",
+        "stripe-2",
+        "stripe-3",
+        "stripe-4",
+        "stripe-5",
+        "stripe-6",
+        "stripe-7",
+        "stripe-8",
+        "stripe-9",
+        "stripe-10",
+        "stripe-11",
+        "stripe-12",
+        "stripe-13",
+        "stripe-14"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Test marginal constraints",
+      "module": "rip_queue.link_bounds",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

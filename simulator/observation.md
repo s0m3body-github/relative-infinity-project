@@ -13,6 +13,12 @@ Martin Hajduch proposes a distinction between the **observer model** and the **o
 
 These are commitments for constructing and testing models. Whether all objective reality is calculable remains a separate hypothesis. A program that computes a chosen model cannot settle that question.
 
+## Who can compare records?
+
+Specify the observers that can bring their records together, the physical route, the delay and which internal variables they can read. A common update order in the simulation gives no observer a clock or a view of distant events. A connection outside ordinary space, if proposed, needs endpoints, a creation rule, a propagation bound, a cost and a test for unintended signalling.
+
+In the [three-detector example](../foundations/local_dynamics/entanglement/connectivity/choice/coalition/README.md), neither receiver can infer the sender's setting from its own sign. Their agreement rate depends on that setting. For a no-signalling claim, test the distribution of **every accessible joint record** against changes in settings outside that group, including any accessible apparatus state. State which separations and time windows the claim covers.
+
 ## One evolution, three questions
 
 For separately prepared systems we can write $E=\operatorname{Obj}(P_E)$ and $O=\operatorname{Obj}(P_O)$. The shorthand $R=\operatorname{Obs}(E,O)$ leaves out the channel. To predict an actual encounter, include the intervening fields and environment $F$, the initial correlations and the boundary conditions. Evolve the joint state once.

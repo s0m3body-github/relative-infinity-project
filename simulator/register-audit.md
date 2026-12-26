@@ -55,6 +55,10 @@ Keep this register as the history of the search. For a common predictive score, 
 
 The [ion comparison](../quantum/particle_love/methods.md#one-fixed-law-on-the-longer-chains) demonstrates the scoring step retrospectively. One cosine law and three short-chain calibrations predict 21 longer chains. Propagating the calibration error gives a quadratic cost of 34.13 for independent plotted errors and 266.82 under the strongest assumed correlation. The same reference gives the same costs. Neither the old CSV nor this example supplies a new blinded sample or a justified covariance across the register.
 
+## What will stay outside model development?
+
+[Acoustic transfer v1](../cosmology/expansion_rate/acoustic/reservation.md) reserves the first two eligible bins from one independent future release. The rules exclude the observations and sources used for development and require a documented independent opening. The [executable comparison](../cosmology/expansion_rate/acoustic/reservation.py) propagates calibration errors across both bins and reports one quadratic cost per predictor. Only synthetic controls have run. The two future cases contribute nothing to current totals.
+
 ## Reproduce the audit
 
 From the repository root, an external reviewer can run

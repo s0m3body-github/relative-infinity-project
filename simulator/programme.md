@@ -6,6 +6,12 @@
 
 The central project is to build an executable physical theory. Martin Hajduch asks whether a common set of exchanges can generate matter, clocks, motion, signals and observation. The strongest test is to remove a rule, keep the same independently calibrated experiments and find out whether every reading survives.
 
+## Search over competing explanations
+
+Start with Hajduch’s thesis and specify a family of candidate simulations. Map the family to common observable parameters. Declare the cost of the law, initial information, precision and instrument before testing which candidates survive. Compare only under the same interventions. [The first comparison](candidates/README.md) tests motion, static gravity and communication. Its [dependency inventory](candidates/inventory.json) keeps additional assumptions and failed removals alongside the original two-clock inventory.
+
+Treat every measurement used to revise a rule as development data. Keep complete source groups apart from current work. [The expansion reservation](../cosmology/expansion_rate/acoustic/reservation.md) fixes two eligible future cases, the two predictions and a joint covariance score before access to outcomes.
+
 ## Tests of a microscopic interaction
 
 Every proposed microscopic interaction needs a separate answer to each of five questions. Record the tested domain, strongest counterexample and remaining uncertainty. Mark an unanswered question open.

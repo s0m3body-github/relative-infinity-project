@@ -10,6 +10,12 @@ A candidate mechanism must account for energy and momentum throughout the intera
 
 Imagine two wave clocks that tick at the same frequency and show the same brightness. Can we predict where each will be after a change in its surroundings? If their positions could separate, a short pulse might reveal a difference that resting measurements miss. The pulse also changes the clock. To predict the undisturbed motion we would need either a reproducibly prepared copy or a justified way to infer the undisturbed history from the disturbed one.
 
+### What the thesis asks us to test
+
+Hajduch’s thesis posits one evolving world whose local states follow common rules. Local regions can exchange influences through their neighbours. A maximum propagation rate needs a definition of adjacency and a clock. Whether ordinary spatial distance accounts for every possible connection is an open question. The [finite path comparison](../../simulator/candidates/README.md#how-many-connections-are-needed) tests an additional connection as an explicit assumption.
+
+The same standard applies to a hidden order of events, a capacity for local change and any other unobserved variable. State what future physical operation could distinguish it. If two descriptions have identical consequences under every permitted operation, keep them together for that comparison. Lack of access today cannot decide what exists. The [moving-clock control](../../simulator/candidates/README.md#can-a-speed-limit-determine-clocks-length-and-simultaneity) shows where an extra material law enters the proposed explanation of time dilation.
+
 ### What changes in the 5D proposal
 
 The [earlier 5D model](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice) starts with three spatial dimensions, a fourth **computational** dimension and a fifth called **gravitational potential**. We keep the question of what sets the rate of physical change open. We can test a proposed mechanism without first settling how many dimensions nature has.

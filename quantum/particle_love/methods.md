@@ -91,6 +91,10 @@ The prediction minus observation is $r=By$. Its covariance $BCB^\top$ includes t
 
 Be–Be plus dominates at every assumed correlation. The [predictions, signed residuals and covariance matrices](transfer.json) show how much depends on an unmeasured covariance. Treat these as sensitivity checks. A calibrated probability would require a justified error model. A prospective test would additionally require genuinely unseen data and a frozen prediction protocol.
 
+### Can two receivers use the same choice?
+
+A [three-detector check](../../foundations/local_dynamics/entanglement/connectivity/choice/coalition/README.md) fixes the same outcome at A and asks both AB and AC to retain the coordinated 45° correlations. Every individual sign can remain balanced. When B and C compare signs, however, changing A's setting must change a joint event probability by at least 41.42 percentage points for some settings. The copying rule reaches the minimum. The result limits that extension of the model. The two-detector observations and fits above are unchanged.
+
 ## The paired replay
 
 At 45° we used the same two directions in each of two alternative histories. Only the identity of the selector changes. These are counterfactual model records. They cannot both be observed for one physical pair.

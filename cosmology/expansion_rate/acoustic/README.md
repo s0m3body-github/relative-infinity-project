@@ -8,6 +8,28 @@ Sound travelled through the hot early universe until ordinary matter decoupled f
 
 The plotted bars show each survey reading's own one-standard-error interval. The test uses the full survey covariance and adds the correlated calibration error once. It treats the local, microwave and DESI likelihoods as independent across experiments. DESI's radial and transverse measurements at the same redshift can be substantially correlated. The plot uses the microwave prediction as its denominator. [Survey vector and covariance](https://github.com/CobayaSampler/bao_data/tree/bb0c1c9009dc76d1391300e169e8df38fd1096db/desi_bao_dr2)
 
+## A test the models have yet to see
+
+All the DESI distances discussed here are development evidence. [Acoustic transfer v1](reservation.md) reserves two bins from the first qualifying independent future release. **Pending.** No new survey outcome has been opened. [The example](reserved-example.json) uses invented data equal to one of the forecasts to test the score. It offers no evidence for that forecast.
+
+The [scorer](reservation.py) separates prediction from opening. The [tests](test_reservation.py) use temporary ledgers. An independent custodian must verify eligibility, document exclusions, check shared calibrations and aliases, and keep the original deposit and opening record. The local ledger can prevent accidental reuse within one checkout. A fresh checkout or a false attestation defeats that protection.
+
+For an eligible release, supply only the fields in `example.design` of the synthetic file, with the actual group identifier, source list, two ordered redshifts and four verified attestations. From the project root the preparation command is
+
+```sh
+mkdir -p build
+python3 -S -m cosmology.expansion_rate.acoustic.reservation prepare metadata.json > build/deposit.json
+sha256sum build/deposit.json
+```
+
+Publish the deposit, revision, digest and eligibility record before requesting values. At the single authorized opening, the measurement file must repeat `design` and `order` exactly and add `values` (four entries) and `covariance` (the full survey matrix in that order). Use the digest fixed at deposit.
+
+```sh
+python3 -S -m cosmology.expansion_rate.acoustic.reservation open build/deposit.json "$DEPOSIT_SHA256" measurements.json
+```
+
+The opening consumes the group before reading the outcomes. Preserve `build/acoustic-transfer.v1/opening.jsonl` even on failure. Never reopen the group to validate a revised law.
+
 ## What the galaxies require
 
 | How the ruler is inferred | Comoving drag ruler |
