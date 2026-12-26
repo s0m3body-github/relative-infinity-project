@@ -36,9 +36,11 @@ A simulated observer obtains its record by interacting with its surroundings. Th
 | Execution | [Study definition](rip_queue/studies/architecture-review.json) and [queue adapter](rip_queue/architecture_review.py) | Jobs and receipts stay outside the portable calculation. All research runs use the shared scheduler in the project environment. |
 | Publication | [Catalogue](repo/publication/catalog.md) and study ledgers | Cite the exact forecast, preparation, revision and evidence. Keep released editions reproducible. |
 
-## Current migration boundary
+## Measurement registry and evidence
 
-The 261 historical comparisons now have named providers in five groups. The [original positional dispatch](simulator/evidence.py) remains a frozen reproduction target. For every preparation the review compares complete normalized reports by case and in aggregate. The two paths share physical implementations. Agreement verifies migration fidelity.
+The [named registry](simulator/lab/providers) is the sole dispatch path for the 261 historical comparisons. The simulator, command line, laboratory tools and scheduler use it. A name selects the calculation. The published table determines the output order. Each preparation is compared against the archived case and aggregate digests, including signed residuals. The [last paired review](quantum/electron_current/radiation/moving/transport/stress/records/README.md#measurement-register-at-this-checkpoint) checked the original implementation before retirement.
+
+Maintain one active layout. Move callers and documentation with the implementation. Preserve historical results through immutable records, source digests and pinned Git revisions. The [verification guide](simulator/lab/README.md#adding-studies) describes how to preserve issued source files when the live implementation changes.
 
 Nine studies also have explicit versioned contracts. They cover measured ion clocks, four microwave comparisons and seven mathematical binding studies. The portable ion replay separates two couplings, two integration methods, an external reference and the target. The binding adapters check archived numerical evidence, including the failed box and pitch criteria. Follow the [original binding reproduction](quantum/electron_current/radiation/moving/transport/README.md#try-the-test) and [external field evidence](quantum/electron_current/radiation/moving/transport/stress/records/README.md) to integrate again.
 
@@ -46,7 +48,7 @@ The historical [assumption inventory](synthesis/consolidation/world/relational/i
 
 ## Change policy
 
-1. Work on `main`. Synchronize before editing and again before publishing. Retain the current public path for each issued forecast and dataset. Keep disposable runs, plots and checkout material in ignored `build/`.
+1. Work on `main`. Synchronize before editing and again before publishing. Keep the published forecasts and datasets verifiable. Keep disposable runs, plots and checkout material in ignored `build/`.
 2. Fix the physical preparation, calibration, target, uncertainty, applicable domain and rejection test. Timestamp prospective forecasts before testing. Write the adverse test first.
 3. Put new physical calculations beside their domain. Give each new study a stable ID and a portable adapter. Keep imports pointing from execution toward the calculation. The [structural check](.github/workflows/structure.yml) checks published files, import boundaries, queue definitions and existing versioned specifications.
 4. Review the [impact plan](simulator/lab/README.md#trace-a-change). Verify the affected studies and their controls. Compare all historical cases in both preparations when changing a shared rule. Retain both the initial failure and the successor.

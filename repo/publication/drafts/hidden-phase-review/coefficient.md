@@ -4,11 +4,11 @@
 
 **The reviewer’s factor of 70.59 works.** Comparing both sides of the same edge improves the factor to **71.64**. There is also a way to count the labels without choosing an arbitrary common separation. Each speed contributes according to its own detector resolution and the time left after its signal travels back.
 
-[Illustrated addendum](Hidden-Phase-Addendum.pdf) · [Question for the reviewer](question.md) · [Original paper](../paper.md) · [Proof of speed ordering](speed.md) · [Proposed uniform limit](uniform.md)
+[Illustrated addendum](../hidden-phase/Hidden-Phase-Addendum.pdf) · [Question for the reviewer](question.md) · [Original paper](../hidden-phase/paper.md) · [Proof of speed ordering](speed.md) · [Proposed uniform limit](uniform.md)
 
 ## 1. Three claims with different assumptions
 
-The initial state is the compact three-packet family in [Sections 4–5](../paper.md). The common outer phase ranges over $I=[13\pi/16,15\pi/16]$. In the massive Thirring evolution the right-moving pulse has speed $b=b(\theta)$ with image $V$. Time and speed refer to the laboratory frame with characteristic speed one. Window readings are fractions of the original total charge 2.4.
+The initial state is the compact three-packet family in [Sections 4–5](../hidden-phase/paper.md). The common outer phase ranges over $I=[13\pi/16,15\pi/16]$. In the massive Thirring evolution the right-moving pulse has speed $b=b(\theta)$ with image $V$. Time and speed refer to the laboratory frame with characteristic speed one. Window readings are fractions of the original total charge 2.4.
 
 One preparation label must predict **every** preinstalled reading with error at most $\epsilon=0.01$. The full record contains the radius-12 windows centred at $X=12k$ for every real time $t\ge0$ satisfying
 
@@ -46,7 +46,7 @@ $$
 
 It is even and strictly decreasing on $x>0$ because $f'$ is positive, even and strictly decreasing on the positive half-line. Suppose the two trial centres are at least $D$ apart and choose a reference distance $r\ge0$. Label the profiles so $W_1(r)\ge W_2(r)$. Put the first centre at signed distance $+r$ if it is on the left, or $-r$ if on the right, with the other centre farther outside. The contrast is at least $W_2(r)-W_2(r+D)$. This avoids subtracting unrelated extrema of two shapes.
 
-**Why either sign is available.** Repeat the [closed cover of Section 7](../paper.md#7-from-the-tail-integral-to-a-common-start) for the chosen error $\eta$. Keep its first $m$ sets with compact speed images $E_i$, rational offsets $p_i$, bounded by $P$ in absolute value, and finite onset times. At $t=(T-12)/1.11$ take trial centres divided by $t$ in
+**Why either sign is available.** Repeat the [closed cover of Section 7](../hidden-phase/paper.md#7-from-the-tail-integral-to-a-common-start) for the chosen error $\eta$. Keep its first $m$ sets with compact speed images $E_i$, rational offsets $p_i$, bounded by $P$ in absolute value, and finite onset times. At $t=(T-12)/1.11$ take trial centres divided by $t$ in
 
 $$
 U_m(t)=\bigcup_{i\le m}(E_i+p_i/t).
@@ -82,7 +82,7 @@ $$
 | Reviewer’s edge | 0.68 | 0.0001 | ≥ 0.020224563371 | ≥ 0.020024563371 |
 | Centred displacement | 0.67 | 0.000001 | ≥ 0.020051529986 | ≥ 0.020049529986 |
 
-[The rational check](edges.py) uses a lower sine bound for $K$ in both expressions and rounds final lower bounds down. The proof uses all times. The [original snapshot argument](history.md) keeps separation 48. The improvement factors compare $48/D$ with the same conservative reporting factor 1.11.
+[The rational check](edges.py) uses a lower sine bound for $K$ in both expressions and rounds final lower bounds down. The proof uses all times. The [original snapshot argument](https://github.com/s0m3body-github/relative-infinity-project/blob/e468f0138bc2bef11bba999172c09d7e37258ce7/foundations/hidden_phase/review/history.md) keeps separation 48. The improvement factors compare $48/D$ with the same conservative reporting factor 1.11.
 
 **The detector’s intrinsic resolution.** For a profile $W_b$ at speed $b$ define
 

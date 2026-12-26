@@ -3,8 +3,9 @@ from copy import deepcopy
 from pathlib import Path
 import tempfile
 import unittest
+from zipfile import ZipFile
 
-from .catalogue import ROOT, load, verify_pin, ordered
+from .catalogue import ROOT, load, verify_pin, verify_sources, ordered
 from .experiments import replay
 from .binding import stability, splitting
 from .validation import check_register, register_index
@@ -24,6 +25,26 @@ class EvidenceTest(unittest.TestCase):
                 verify_pin(root, "result", "0"*64)
             with self.assertRaises(ValueError):
                 verify_pin(root, "../result", "0"*64)
+
+    def test_retired_source_is_data_and_cannot_replace_an_input_or_change_its_hash(self):
+        study = self.catalogue.studies["mirror-hoi.v1"]
+        pins = study.record["sources"]
+        self.assertIn("simulator/lab/issued/mirror-hoi.v1.zip", study.paths)
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder)/"archive.zip"
+            name = "simulator/test_hoi.py"
+            entry = {name: pins[name]}
+            with ZipFile(path, "w") as archive, ZipFile(ROOT/"simulator/lab/issued/mirror-hoi.v1.zip") as original:
+                archive.writestr("simulator/", b"")
+                archive.writestr(name, original.read(name))
+            self.assertEqual(verify_sources(ROOT, entry, path), {name})
+            with self.assertRaises(ValueError):
+                verify_sources(ROOT, entry, path, required={name})
+            for name in ("simulator/evidence.py", study.spec["protocol"], "unknown.py"):
+                with ZipFile(path, "w") as archive:
+                    archive.writestr(name, b"changed")
+                with self.assertRaises(ValueError):
+                    verify_sources(ROOT, pins, path)
 
     def test_theory_and_solver_cannot_import_fixtures_or_queue(self):
         for source in ("from .experiments import replay", "import rip_queue",

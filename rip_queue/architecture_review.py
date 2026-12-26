@@ -22,10 +22,6 @@ def run(part):
         return portable("lint")
     if part == "portable":
         return portable("verify")
-    if part in ("routes-ideal", "routes-stage-survival"):
-        return json.loads(subprocess.check_output([
-            sys.executable, "-m", "simulator.lab", "register", part.removeprefix("routes-")
-        ]))
     if part == "impact":
         report = portable("plan", "scalar-pole", "simulator/lab/models.py",
                           "quantum/electron_current/radiation/moving/transport/precision.py")
@@ -47,29 +43,18 @@ def run(part):
     raise ValueError(part)
 
 
-def paired(preparation, case):
-    """Keep process isolation and the original measurement verdict across dispatchers."""
-    if preparation not in ("ideal", "stage-survival") or case != "all":
-        raise ValueError("Both dispatchers require a complete historical register")
-    subprocess.run([sys.executable, "-m", "rip_queue.science", "measure", preparation, case],
-                   check=True)
-    evidence("check", run("routes-" + preparation))
-
-
 def collect():
     from .parallel_reductions import parents
     from simulator.lab.catalogue import ROOT, SPECS, load, read
-    from simulator.lab.validation import check_register
+    from simulator.lab.validation import check_register, compare_reports
 
-    packets, inputs = parents(("simulator-tests", "architecture-pair", "parity-register",
+    packets, inputs = parents(("simulator-tests", "measurement-replay", "parity-register",
                                "architecture-check"))
     extras = {params["part"]: files["check.json"] for params, files in packets if "part" in params}
     if set(extras) != PARTS or len(packets) != 5 + len(PARTS):
         raise ValueError("Missing or duplicate review inputs")
     contract = read(SPECS/"register.json")
     baseline = read(ROOT/contract["priorities"])
-    archived = {r["audit"]["preparation"]: r["audit"]["report_sha256"]
-                for r in read(ROOT/contract["reports"]) if r["job"]["recipe"] == "measurement-replay"}
     suite = {}
     measurements = {}
     priorities = {}
@@ -81,16 +66,9 @@ def collect():
             prep = params["preparation"]
             if sample["preparation"] != prep or params["case"] != "all":
                 raise ValueError("Mismatched preparation")
-            alternate = files["check.json"]
-            expected = {r["case"]: r["report_sha256"] for r in sample["readings"]}
-            changed = [key for key, digest in expected.items() if alternate["by_case"].get(key) != digest]
-            if (changed or alternate["preparation"] != prep or len(alternate["by_case"]) != len(expected)
-                    or alternate["report_sha256"] != sample["report_sha256"]):
-                raise ValueError(f"Different named dispatch reports for {prep} {changed}")
+            digests = {r["case"]: r["report_sha256"] for r in sample["readings"]}
             measurements[prep] = dict(**check_register(prep, sample["readings"]),
-                                      matched_case_digests=len(expected),
-                                      report_sha256=sample["report_sha256"],
-                                      same_report=sample["report_sha256"] == archived[prep])
+                                      **compare_reports(prep, sample["report_sha256"], digests))
         elif "preparation" in params:
             prep = params["preparation"]
             priorities[prep] = files["parity.json"]
@@ -106,7 +84,9 @@ def collect():
     environments = {r["environment"] for r in receipts}
     if len(environments) != 1:
         raise ValueError("Mixed dependency locks")
-    sources = [Path(__file__), *Path("simulator/lab").rglob("*.py"),
+    sources = [Path(__file__), Path("rip_queue/science.py"), Path("simulator/evidence.py"),
+               Path("simulator/__main__.py"), Path("simulator/test_hoi.py"),
+               *Path("simulator/lab/issued").glob("*.zip"), *Path("simulator/lab").rglob("*.py"),
                *Path("simulator/lab/specs").glob("*.json")]
     return dict(inputs=inputs, python=platform.python_version(), environment=environments.pop(),
                 revision=receipts[0]["run"]["revision"],
@@ -118,9 +98,7 @@ def collect():
 
 
 if __name__ == "__main__":
-    if sys.argv[1:2] == ["pair"]:
-        paired(*sys.argv[2:])
-    elif len(sys.argv) > 1:
+    if len(sys.argv) > 1:
         evidence("check", run(sys.argv[1]))
         verdict("diagnostic")
     else:

@@ -1,4 +1,23 @@
-# Verification of the simulator migration
+# Verification of measurement routing
+
+## One active registry
+
+**26 December 2026 · [Current review](registry-review.json).** The simulator, command line and scheduled measurement replay now use one [named registry](providers). The [last paired run](../../quantum/electron_current/radiation/moving/transport/stress/records/README.md#measurement-register-at-this-checkpoint) compared both implementations on the same host before the positional code was retired. Use [that revision](https://github.com/s0m3body-github/relative-infinity-project/commit/e468f0138bc2bef11bba999172c09d7e37258ce7) to reproduce the comparison.
+
+The [current review study](../../rip_queue/studies/architecture-review.json) runs one measurement replay per preparation. The [reducer](../../rip_queue/architecture_review.py) checks each signed report against the independently archived digests, including the complete ordered report. In this receipt `matched_case_digests` compares with the binding archive. The threshold for a match is byte equality after the original JSON normalization.
+
+| Preparation | Observations | Matching case digests | Both pass | Both gap | Reference alone passes | Candidate alone passes |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Ideal | 9,284 | 258/261 | 132 | 83 | 33 | 13 |
+| Stage survival | 9,284 | 258/261 | 132 | 83 | 33 | 13 |
+
+Both runs matched a previously recorded full report variant. The three IDs in each `changed_cases` list are the Stanford narrow arm, three-cloud gravity phase and tungsten-source phase discussed below. **The strict result remains GAP.** Neither preparation changed any verdict, criterion, source or observation count.
+
+* Study `9a0d6fbf3dff41e2b992baaa31625447` at `09555937` caught a change to the original microwave test input. The [issued sources](issued/mirror-hoi.v1.zip) preserve the three affected files for verification without a second live dispatcher.
+* Study `a9b43317cc7f4c979b58b4adc37d1aec` at `32a28e1b` rejected an empty directory entry from Git archive. The new reader skips empty directory entries. It checks every file against the original receipt.
+* Study `5135537a2df44dd6b8560b2c63ac0f49` at `7fbcbbc86887432483709505c43a830b301fc969` completed all ten jobs. Reduction `5c697ef3664447c1a40f3b05e1dc8a6e` records 1,038 simulator tests and 35 domain tests passing, nine versioned experiment checks and both priority registers.
+
+## Historical migration comparison
 
 **26 December 2026.** The named and original dispatchers gave identical normalized reports for **all 261 cases in both preparations**. The stricter comparison with the previous research checkpoint remains **GAP**. Three ideal-preparation reports have a known second numerical version. Both dispatchers returned that version. No measurement verdict changed.
 
@@ -6,7 +25,7 @@
 
 ## What was compared
 
-The [review study](../../rip_queue/studies/architecture-review.json) ran 11 checks and one dependent reduction. The original dispatcher and the named providers were run separately. Both use the same underlying physical calculations. The [reducer](../../rip_queue/architecture_review.py) required equality by case ID and equality of the complete ordered report, including signed residuals. It also checked the published source captions, criteria, verdicts, observation counts and the [reference priority register](../../cosmology/emergent/observability/sequence_regression.json).
+The [review study](https://github.com/s0m3body-github/relative-infinity-project/blob/e91824a5b5b1815167a1f0ad9045f6ebc63dbfbf/rip_queue/studies/architecture-review.json) ran 11 checks and one dependent reduction. The original dispatcher and the named providers were run separately. Both use the same underlying physical calculations. The [reducer](https://github.com/s0m3body-github/relative-infinity-project/blob/e91824a5b5b1815167a1f0ad9045f6ebc63dbfbf/rip_queue/architecture_review.py) required equality by case ID and equality of the complete ordered report, including signed residuals. It also checked the published source captions, criteria, verdicts, observation counts and the [reference priority register](../../cosmology/emergent/observability/sequence_regression.json).
 
 | Preparation | Observations | Named vs original case hashes | Each vs [prior checkpoint](../../quantum/electron_current/radiation/moving/transport/records/regression.json) | Both pass | Both gap | Reference alone passes | Candidate alone passes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -17,7 +36,7 @@ In [review.json](review.json), `matched_case_digests` compares the two dispatche
 
 ## The unresolved numerical difference
 
-The [follow-up audit](../../rip_queue/architecture_history.py) took the four existing report receipts and looked for an exact match to the [earlier archived reports and case hashes](../../synthesis/consolidation/world/relational/observer/isolation-legacy-inputs.json). The ideal report from both dispatchers on D2 matched the earlier variant beginning `d529d765`. The binding study on Brain recorded `1bdfa0a6`. The stage-survival report matched `d847c001` throughout.
+The [follow-up audit](https://github.com/s0m3body-github/relative-infinity-project/blob/e91824a5b5b1815167a1f0ad9045f6ebc63dbfbf/rip_queue/architecture_history.py) took the four existing report receipts and looked for an exact match to the [earlier archived reports and case hashes](../../synthesis/consolidation/world/relational/observer/isolation-legacy-inputs.json). The ideal report from both dispatchers on D2 matched the earlier variant beginning `d529d765`. The binding study on Brain recorded `1bdfa0a6`. The stage-survival report matched `d847c001` throughout.
 
 The [earlier field audit](../../synthesis/consolidation/world/relational/observer/observer-isolation-audit.json) records the differences between these variants. The following values come from its `reading_shift_in_errors` field.
 
@@ -27,7 +46,7 @@ The [earlier field audit](../../synthesis/consolidation/world/relational/observe
 | `three-cloud-gravity-phase` | 2.22 × 10⁻¹² |
 | `tungsten-source-phase` | 7.05 × 10⁻¹¹ |
 
-The audit locates the discrepancy without identifying the operation that caused it. No fields were rounded away or excluded to pass the check. Resolving the gap requires tracing the first differing intermediate value across execution environments. The original and named dispatchers both remain available for that investigation.
+The audit locates the discrepancy without identifying the operation that caused it. No fields were rounded away or excluded to pass the check. Resolving the gap requires tracing the first differing intermediate value across execution environments. Both dispatchers remain available at the [final paired revision](https://github.com/s0m3body-github/relative-infinity-project/commit/e468f0138bc2bef11bba999172c09d7e37258ce7).
 
 ## Scientific controls and coverage
 

@@ -46,7 +46,7 @@ In one spatial dimension a boost multiplies the two chiral amplitudes by recipro
 
 There is a useful additional control. The change in energy density is exactly $\epsilon[\mathrm{Im}(u^*v)]^2$. It vanishes for our separated initial packets. We can therefore start the different laws with the same fields **and the same energy**, without fitting a new preparation to each law.
 
-The [first numerical checks](synthesis/consolidation/returns/pattern/test_integrals.py) passed on D2. They tested the separated preparations, time reversal, exact profile integrals and the evolution of the additional Thirring integral. In a separate nonstationary Gaussian control the numerical drift of that integral shrank upon refinement at the Thirring endpoint. At the scalar endpoint its change persisted. This tests the loss of one particular conservation law. It does not prove that every intermediate theory lacks every possible integrable structure.
+The [first numerical checks](../../../../synthesis/consolidation/returns/pattern/test_integrals.py) passed on D2. They tested the separated preparations, time reversal, exact profile integrals and the evolution of the additional Thirring integral. In a separate nonstationary Gaussian control the numerical drift of that integral shrank upon refinement at the Thirring endpoint. At the scalar endpoint its change persisted. This tests the loss of one particular conservation law. It does not prove that every intermediate theory lacks every possible integrable structure.
 
 ## Why a continuous family survives
 
@@ -82,7 +82,7 @@ $$
 | Thirring, $\epsilon=0$ | $4a$ | $4\sin a$ | $\cos a$ |
 | Scalar, $\epsilon=1$ | $4\tan a$ | $4\,\mathrm{artanh}(\sin a)$ | $\cos a$ |
 
-This gives a useful answer to our earlier discussion of computational capacity. At one endpoint the relation is $(E_0/4)^2+\omega^2=1$. At the other it is $\tanh^2(E_0/4)+\omega^2=1$. The upper frequency still comes from the supplied reversal rate. **The energy derivative survives the change of interaction. The circular budget relation does not.** That makes the derivative the stronger candidate for a common principle. It has a familiar explanation in the phase symmetry of steady travelling fields. [The two-receiver calculation and its limits](synthesis/consolidation/returns/pattern/frequency.md)
+This gives a useful answer to our earlier discussion of computational capacity. At one endpoint the relation is $(E_0/4)^2+\omega^2=1$. At the other it is $\tanh^2(E_0/4)+\omega^2=1$. The upper frequency still comes from the supplied reversal rate. **The energy derivative survives the change of interaction. The circular budget relation does not.** That makes the derivative the stronger candidate for a common principle. It has a familiar explanation in the phase symmetry of steady travelling fields. [The two-receiver calculation and its limits](../../../../synthesis/consolidation/returns/pattern/frequency.md)
 
 The exact solutions establish existence. They do not establish which solutions are stable, which can be reached from ordinary initial conditions, or how often a given state occurs.
 

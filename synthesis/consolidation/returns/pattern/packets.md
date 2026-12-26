@@ -2,7 +2,7 @@
 
 **Update.** The [new handoff](receivers.md) supersedes the moving spectral scan and joint phase review below. Use the replacement IDs there. The other studies continue unchanged.
 
-22 December 2026 · [Reply and readings](../../../../Where-did-the-waves-go.md) · [Integrability objection](../../../../Reply-to-colleague-on-integrability.md) · [Original experiment](runs.md#equal-energy-comparison)
+22 December 2026 · [Reply and readings](../../../../repo/publication/drafts/hidden-phase/Where-did-the-waves-go.md) · [Integrability objection](../../../../repo/publication/drafts/hidden-phase/Reply-to-colleague-on-integrability.md) · [Original experiment](runs.md#equal-energy-comparison)
 
 **A density-only state loses a measurable distinction.** Rotating the outer packets changes no local phase-invariant quantity at preparation. After overlap, even the linear field distinguishes these preparations. The stronger question is which nonlinear structures remain recognizable. This is a one-dimensional classical field test. It makes no change to the measurement or relativity register.
 

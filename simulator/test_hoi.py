@@ -3,7 +3,8 @@ from math import isclose
 import unittest
 
 from . import hoi
-from .evidence import CASES, evaluate
+from .evidence import evaluate
+from .lab.providers import routes
 
 
 class Microwave(unittest.TestCase):
@@ -36,7 +37,7 @@ class Microwave(unittest.TestCase):
                 self.assertTrue(isclose(rows[-1][0],7300.,abs_tol=.2))
 
     def test_extra_cases_and_preserved_scores(self):
-        self.assertTrue(set(hoi.CASES).isdisjoint(CASES))
+        self.assertTrue(set(hoi.CASES).isdisjoint(routes("ideal")))
         for name in hoi.CASES:
             row, = evaluate(case=name)
             self.assertEqual(row["case"], name)

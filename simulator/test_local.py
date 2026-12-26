@@ -14,6 +14,7 @@ from quantum.electron_current.hajduch_electron_current import (
 )
 
 from . import evidence, measurement_tests, protocols, standard
+from .lab.providers import routes
 from .local import ZERO, exchange, phase_shift, rotation
 from .protocols import ramsey_receiver, two_photon_probabilities
 
@@ -148,7 +149,7 @@ class EvidenceRunnerTests(TestCase):
             result = suite.run(TestResult())
         self.assertTrue(result.wasSuccessful(), result.errors + result.failures)
         self.assertCountEqual(
-            [call.args[0] for call in record.call_args_list], evidence.CASES
+            [call.args[0] for call in record.call_args_list], list(routes("ideal"))
         )
 
     def test_changing_only_the_second_rung_is_detected(self):

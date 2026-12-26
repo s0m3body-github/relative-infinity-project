@@ -1,6 +1,6 @@
 # Two temporal frequencies and a prospective comparison
 
-22 December 2026 · [Internal reply](../../../../Reply-on-the-two-frequencies.md) · [Earlier packet study](packets.md) · [Detector rules](frozen.md) · [All forecasts](forecast.json) · [Study assignments](receiver-jobs.json)
+22 December 2026 · [Internal reply](../../../../repo/publication/drafts/hidden-phase/Reply-on-the-two-frequencies.md) · [Earlier packet study](packets.md) · [Detector rules](frozen.md) · [All forecasts](forecast.json) · [Study assignments](receiver-jobs.json)
 
 The user wants to wait for the full results before considering publication. Keep the work internal. No change to measured GR/SR parity.
 

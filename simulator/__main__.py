@@ -13,8 +13,9 @@ from pathlib import Path
 from gravity.static_fields.finite_gravity import rational
 from quantum.electron_current.hajduch_electron_current import ONE, norm
 
-from .evidence import CASES, evaluate
+from .evidence import evaluate
 from .hoi import CASES as MICROWAVE
+from .lab.providers import routes
 from .local import ZERO, exchange
 
 
@@ -70,7 +71,8 @@ def main():
         "--preparation", choices=["ideal", "stage-survival"], default="ideal"
     )
     selection = check.add_mutually_exclusive_group()
-    selection.add_argument("--case", choices=CASES+MICROWAVE, help="run a single measurement fixture")
+    selection.add_argument("--case", choices=(*routes("ideal"), *MICROWAVE),
+                           help="run a single measurement fixture")
     selection.add_argument("--include-supplements", action="store_true",
                            help="include the microwave supplement alongside the frozen register")
     output = check.add_mutually_exclusive_group()

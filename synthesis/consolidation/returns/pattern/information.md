@@ -1,8 +1,8 @@
 # Phase information and temporal weighting
 
-**22 December update.** [Interim reply and simultaneous detectors](../../../../Reply-on-temporary-indistinguishability.md) · [Results and new scheduler handoff](visibility.md). Collect the original frozen score first. The temporal diagnostic and eight independent binary phases are already queued behind it.
+**22 December update.** [Interim reply and simultaneous detectors](../../../../repo/publication/drafts/hidden-phase/Reply-on-temporary-indistinguishability.md) · [Results and new scheduler handoff](visibility.md). Collect the original frozen score first. The temporal diagnostic and eight independent binary phases are already queued behind it.
 
-22 December 2026 · [Reply and results](../../../../Reply-on-retained-information.md) · [Study assignments](information-jobs.json) · [Earlier prospective protocol](frozen.md) · [Previous study IDs](receivers.md)
+22 December 2026 · [Reply and results](../../../../repo/publication/drafts/hidden-phase/Reply-on-retained-information.md) · [Study assignments](information-jobs.json) · [Earlier prospective protocol](frozen.md) · [Previous study IDs](receivers.md)
 
 **Keep this internal.** The owner wants to wait for the pending numerical results before deciding on publication. All results are simulations. The model, packet geometry, amplitude and decoding rule are assumed known. Count the fixed-length label needed to predict the specified observations. This excludes computation, calibration and shared memory. Distinguish the sampled observation times from every instant in a continuous interval.
 
@@ -13,7 +13,7 @@
 * [Rational check](circle-margin.json) `d2a34f48280e40c09b89a230d2c9c599` at `67c2f21d237b1f626b5fd1efa77efb0cce26dc02`. The [verifier](circle_margin.py) treats the returned decimal readings as exact inputs. It uses 256 rational half-angle parameters per quadrant including the start, excluding the end, and a 1/256 bound on angular distance to the nearest sample. An explicit packing and partition verify five bits for every listed history containing both 200 and 400 even with 0.05 percentage points of componentwise variation. The maximum fitted response differences versus 1/64 are bounded by 0.03511 and 0.00702 percentage points at 1/16 and 1/32. The allowance is a sensitivity test. There is no certified field-continuum error.
 * [Moving projections](projection.json) have no conservation flags. Retain the nonzero phase drift and the finite-aperture dependence. The [bounded spectrum](moving-zeros-bounded.json) flagged 11 of the 96 original settings. These are separate from the two unresolved initial spectra among the twelve prospective cases. Keep both sets in their respective denominators.
 
-The [standalone checker](verify_bits.py) passed on D1 as `6fa931ca226d4e129942e1d3b226658c` at `44ad640c790e16066ab0e13e03f47dae2c93ae37`. Its [output](verified-bits.json) includes a pair that agrees at 200 and separates at 400. See the [short letter](../../../../For-my-colleague.md) and [verification guide](check-the-labels.md).
+The [standalone checker](verify_bits.py) passed on D1 as `6fa931ca226d4e129942e1d3b226658c` at `44ad640c790e16066ab0e13e03f47dae2c93ae37`. Its [output](verified-bits.json) includes a pair that agrees at 200 and separates at 400. See the [short letter](../../../../repo/publication/drafts/hidden-phase/For-my-colleague.md) and [verification guide](check-the-labels.md).
 
 ## Active experiments
 

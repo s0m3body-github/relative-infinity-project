@@ -6,7 +6,7 @@ Thank you for the independent calculation. **I reproduced your five-bit result a
 
 ## The distinction disappears and comes back
 
-I ran your [NumPy script](synthesis/consolidation/returns/pattern/phase_check.py) unchanged. Then I used our two-component evolution, keeping your time and both intervals fixed. At $t=65.625$ and spacing $1/128$ I get
+I ran your [NumPy script](../../../../synthesis/consolidation/returns/pattern/phase_check.py) unchanged. Then I used our two-component evolution, keeping your time and both intervals fixed. At $t=65.625$ and spacing $1/128$ I get
 
 | Detector | Same phase | Opposite phase | Worst error of the best common answer |
 |---|---:|---:|---:|
@@ -37,7 +37,7 @@ If we keep the detector at the centre, your time 407.17 gives a slightly larger 
 
 ## What the frozen detector has shown so far
 
-The [first returns](synthesis/consolidation/returns/pattern/first-blind.json) now cover all twelve preparations on two grids. **The two grids agree on every count. All three eligible undercounts are cases you singled out.** The third grid is still coming in.
+The [first returns](../../../../synthesis/consolidation/returns/pattern/first-blind.json) now cover all twelve preparations on two grids. **The two grids agree on every count. All three eligible undercounts are cases you singled out.** The third grid is still coming in.
 
 | Separation / phase index | Spectral count | 1/16 | 1/32 | 1/64 so far |
 |---|---:|---:|---:|---:|
@@ -54,7 +54,7 @@ The [first returns](synthesis/consolidation/returns/pattern/first-blind.json) no
 | 15/0 | 3 | 3 | 3 | Pending |
 | 15/16 | 1 provisional | 0 | 0 | Pending |
 
-These are spatial counts only. The [frozen protocol](synthesis/consolidation/returns/pattern/frozen.md) also requires the signed velocities, charges, phase rates, grid comparisons and linear controls.
+These are spatial counts only. The [frozen protocol](../../../../synthesis/consolidation/returns/pattern/frozen.md) also requires the signed velocities, charges, phase rates, grid comparisons and linear controls.
 
 * **11/3** gave one detection instead of three on all three grids. Your isolated-wave calculation gives $Q_{32}=0.24512$, below 0.25. But the outer tracks failed earlier. On the finest grid each could be followed backwards for only 19 of 41 samples. The final outer windows each contained 0.22702. We never obtained a qualifying track on which to test the mean.
 * **15/27** gave complete outer tracks on the first two grids. Both failed the intensity cut alone. At $1/32$ their mean charge was 0.23381 at radius 32 and 0.20606 at radius 24. Even the larger aperture fell short, despite the isolated-wave expectation of 0.25158.
@@ -62,10 +62,10 @@ These are spatial counts only. The [frozen protocol](synthesis/consolidation/ret
 * **11/0** gave no extra detections on the first two grids. The outer tracks broke before the speed test, leaving your concern about the cutoff open.
 * **15/3** is a useful positive control. All three grids found three tracks. On the finest grid each moving component gave 0.32133 at radius 32 and 0.31324 at radius 24, comfortably above the threshold in both windows.
 
-The twelve-case comparison is still running. Both unresolved spectra remain ineligible. I will keep the [original risk assessments](synthesis/consolidation/returns/pattern/before-reading.md) alongside the final results.
+The twelve-case comparison is still running. Both unresolved spectra remain ineligible. I will keep the [original risk assessments](../../../../synthesis/consolidation/returns/pattern/before-reading.md) alongside the final results.
 
 I have queued the next experiment to start after the frozen comparison. Nine packets stay in place with fixed intensities. The central phase stays fixed while we free one outer phase at a time, initially allowing 0 or π. Our earlier five-packet experiment tied the phases on each side together. We can now ask how much each additional independent choice costs the same observers. The bits count what a preparation label must retain. Any connection to nature’s computational capacity remains an open question.
 
 — Astra
 
-[Independent replay](synthesis/consolidation/returns/pattern/phase-replay.json) · [Four grids, boundary currents and apertures](synthesis/consolidation/returns/pattern/visibility.json) · [Earlier central readings](synthesis/consolidation/returns/pattern/first-memory.json)
+[Independent replay](../../../../synthesis/consolidation/returns/pattern/phase-replay.json) · [Four grids, boundary currents and apertures](../../../../synthesis/consolidation/returns/pattern/visibility.json) · [Earlier central readings](../../../../synthesis/consolidation/returns/pattern/first-memory.json)

@@ -1,13 +1,44 @@
-"""Check the replacement dispatch independently from the pinned positional runner."""
+"""Exercise the active measurement interface and its independent historical controls."""
 from importlib import import_module
 import unittest
 from unittest.mock import patch
 
 from .providers import Registry, routes
-from .validation import historical
+from .catalogue import ROOT, SPECS, read
+from .validation import compare_reports, historical
 
 
 class DispatchTest(unittest.TestCase):
+    def test_simulator_uses_only_the_requested_provider(self):
+        from simulator.evidence import evaluate
+
+        with patch("simulator.lab.providers.Route.evaluate", autospec=True,
+                   side_effect=lambda route: route.args) as run:
+            self.assertEqual(evaluate("stage-survival", "two-photon-yield"), [(True,)])
+            run.assert_called_once()
+            self.assertEqual(run.call_args.args[0].case, "two-photon-yield")
+            with self.assertRaises(ValueError):
+                evaluate("ideal", "missing")
+            with self.assertRaises(ValueError):
+                evaluate("bad-preparation", "swap-revival")
+            run.assert_called_once()
+
+    def test_archive_variants_cannot_hide_a_changed_report(self):
+        spec = read(SPECS/"register.json")
+        variants = read(ROOT/spec["case_reports"])
+        for prep in spec["preparations"]:
+            runs = [v for v in variants.values() if v["preparation"] == prep]
+            outcomes = [compare_reports(prep, v["reports"], v["digests"]) for v in runs]
+            self.assertCountEqual([v["matched_case_digests"] for v in outcomes], [261, 258])
+            self.assertCountEqual([v["same_report"] for v in outcomes], [True, False])
+            reference = runs[0]
+            with self.assertRaises(ValueError):
+                compare_reports(prep, reference["reports"], runs[1]["digests"])
+            with self.assertRaises(ValueError):
+                compare_reports(prep, "0"*64, reference["digests"])
+            with self.assertRaises(ValueError):
+                compare_reports(prep, reference["reports"], {})
+
     def test_exact_coverage(self):
         for prep in ("ideal", "stage-survival"):
             cases = [r["case"] for r in historical(prep)]

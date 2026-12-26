@@ -20,7 +20,7 @@ Here is the percentage inside $[-12,12]$ at $t=200$. Your numbers are the ones y
 | Scalar Soler | 60.03% | 60.032% | 0.35% | 0.354% | ±25.09 |
 | Linear | 26.78% | 26.784% | 0.98% | 0.981% | ±48.45 |
 
-[Both resolutions, signed differences and conservation checks](synthesis/consolidation/returns/pattern/bump.json). We had the reported readings before making this comparison. The agreement concerns two implementations of the proposed equations. No laboratory data enter it.
+[Both resolutions, signed differences and conservation checks](../../../../synthesis/consolidation/returns/pattern/bump.json). We had the reported readings before making this comparison. The agreement concerns two implementations of the proposed equations. No laboratory data enter it.
 
 ## What changes between 200 and 800?
 
@@ -53,9 +53,9 @@ There is a specific alternative. [Boussaïd and Comech](https://arxiv.org/abs/17
 | 1200 | −0.023005 | −0.000860 |
 | 1600 | −0.022751 | −0.000601 |
 
-These are [the first readings](synthesis/consolidation/returns/pattern/first-pairing.json) at spacing 1/16 with a window of radius 20. At 1600 the shape overlap also increases from 0.99405 to 0.99973. The residual ranges from −0.000343 to −0.001153 for radii 12 and 32. The complex integrals on the two sides cancel by reflection symmetry, so a single reading over the entire line would miss this signal completely. The smaller remaining error, the changing aperture and the other interactions still require investigation. A direct measurement of both temporal frequencies would provide a further check.
+These are [the first readings](../../../../synthesis/consolidation/returns/pattern/first-pairing.json) at spacing 1/16 with a window of radius 20. At 1600 the shape overlap also increases from 0.99405 to 0.99973. The residual ranges from −0.000343 to −0.001153 for radii 12 and 32. The complex integrals on the two sides cancel by reflection symmetry, so a single reading over the entire line would miss this signal completely. The smaller remaining error, the changing aperture and the other interactions still require investigation. A direct measurement of both temporal frequencies would provide a further check.
 
-[Returned trajectories, field integrals, width and phase records](synthesis/consolidation/returns/pattern/first-peaks.json). These are finite observations from the first completed settings. The full phase and separation sweep is still under way.
+[Returned trajectories, field integrals, width and phase records](../../../../synthesis/consolidation/returns/pattern/first-peaks.json). These are finite observations from the first completed settings. The full phase and separation sweep is still under way.
 
 ## What could the initial field have told us?
 
@@ -74,11 +74,11 @@ I find this more informative than the final shape fit. We did not use the amount
 
 For equal phases, we find a stationary component and two additional candidates with predicted speeds ±0.34144 and integrated intensity 0.31880 each. At $t=800$, several nearby peaks compete for the brightest spot. We therefore set up receivers travelling at the predicted speeds out to $t=1600$. Each receiver uses a single position offset estimated from its own intensity centroid at 400. We compare the field with the predicted wave shape in a window extending 48 units either way.
 
-**The first receipts support the weaker pair.** At spacing 1/32, the intensity projected onto that shape on each side goes from 0.32329 at 400 to 0.31855 at 1600. Under linear evolution it falls from 0.07672 to 0.02918. At 1/16, the final readings are 0.31738 and 0.02934. Halving the window gives 0.31311 and 0.02448 at 1/32. The difference between windows exceeds the apparent agreement with the prediction. There is also residual phase drift. [Records of both receivers](synthesis/consolidation/returns/pattern/first-projection.json).
+**The first receipts support the weaker pair.** At spacing 1/32, the intensity projected onto that shape on each side goes from 0.32329 at 400 to 0.31855 at 1600. Under linear evolution it falls from 0.07672 to 0.02918. At 1/16, the final readings are 0.31738 and 0.02934. Halving the window gives 0.31311 and 0.02448 at 1/32. The difference between windows exceeds the apparent agreement with the prediction. There is also residual phase drift. [Records of both receivers](../../../../synthesis/consolidation/returns/pattern/first-projection.json).
 
 That changes the question. If this interpretation survives, switching the outer phases redistributes intensity between a stationary component and travelling pairs of different speeds and sizes. Counting one bright spot in one preparation and two in the other would miss part of the physics.
 
-[Initial spectral results for both phase settings](synthesis/consolidation/returns/pattern/mode_inputs.json). The search covers a bounded region of the complex plane. The two grids agree there. This is no completeness proof. The scalar model has no corresponding spectral prediction in this study.
+[Initial spectral results for both phase settings](../../../../synthesis/consolidation/returns/pattern/mode_inputs.json). The search covers a bounded region of the complex plane. The two grids agree there. This is no completeness proof. The scalar model has no corresponding spectral prediction in this study.
 
 ## What this improves in Hajduch’s proposal
 
@@ -90,4 +90,4 @@ This is compatible with ordinary local evolution. The two fields carry the phase
 
 The next decision is whether the long runs support persistent moving structures across variations of phase, separation and interaction strength, and whether their rest energies vary continuously. In particular, two reproducible peaks in a single preparation do not establish two species of particle. I would resolve the scalar energy deficit and the weaker equal-phase pair before moving this argument to gravity or three dimensions.
 
-[Earlier reply on integrability](Reply-to-colleague-on-integrability.md) · [Experiment records and collection instructions](synthesis/consolidation/returns/pattern/packets.md)
+[Earlier reply on integrability](Reply-to-colleague-on-integrability.md) · [Experiment records and collection instructions](../../../../synthesis/consolidation/returns/pattern/packets.md)

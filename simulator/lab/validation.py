@@ -2,7 +2,7 @@
 from collections import Counter
 import csv
 
-from .catalogue import ROOT, SPECS, read
+from .catalogue import ROOT, SPECS, read, verify_pin
 
 
 def historical(preparation):
@@ -70,8 +70,30 @@ def check_register(preparation, readings):
                 scores=dict(Counter(f"{a}/{b}" for a, b, *_ in actual.values())))
 
 
+def compare_reports(preparation, digest, by_case):
+    """Compare against immutable observations, including the signed numerical reports."""
+    spec = read(SPECS/"register.json")
+    def pinned(field):
+        return read(verify_pin(ROOT, spec[field], spec[field + "_sha256"]))
+
+    reference, = (r["audit"]["report_sha256"] for r in pinned("reports")
+                  if r["job"]["recipe"] == "measurement-replay"
+                  and r["audit"]["preparation"] == preparation)
+    variants = {v["reports"]: v["digests"] for v in pinned("case_reports").values()
+                if v["preparation"] == preparation}
+    expected = variants[reference]
+    if len(by_case) != spec["cases"] or by_case.keys() != expected.keys():
+        raise ValueError(f"Incomplete measurement digest set for {preparation}")
+    changed = sorted(k for k in expected if by_case[k] != expected[k])
+    if variants.get(digest) != by_case:
+        raise ValueError(f"Unrecognized full or case reports for {preparation} {changed}")
+    # A previously observed numerical difference is still a strict regression gap.
+    return dict(report_sha256=digest, previous_sha256=reference, same_report=digest == reference,
+                matched_case_digests=len(expected)-len(changed), changed_cases=changed)
+
+
 def replay_register(preparation, case=None):
-    """Compare the complete reports with the original runner, including signed residuals."""
+    """Read one signed report or check the whole ordered measurement register."""
     from hashlib import sha256
     import json
     from simulator.job_budget import enter

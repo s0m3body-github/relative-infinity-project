@@ -4,8 +4,10 @@ The table supplies output order only. A case's name selects its computation.
 No import or function name is read from an external data file.
 """
 from dataclasses import dataclass
+from functools import lru_cache
 from importlib import import_module
 from math import isfinite
+from types import MappingProxyType
 
 from ..validation import historical
 from . import cosmology, foundations, gravity, quantum, simulator
@@ -46,6 +48,7 @@ class Registry:
         return add
 
 
+@lru_cache(maxsize=2)
 def routes(preparation):
     order = [r["case"] for r in historical(preparation)]
     registry = Registry()
@@ -55,4 +58,4 @@ def routes(preparation):
     by_id = registry.by_id
     if len(order) != len(by_id) or set(order) != by_id.keys():
         raise ValueError(f"Registration mismatch {set(order) ^ by_id.keys()}")
-    return {key: by_id[key] for key in order}
+    return MappingProxyType({key: by_id[key] for key in order})

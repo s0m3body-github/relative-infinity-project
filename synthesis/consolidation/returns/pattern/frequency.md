@@ -1,6 +1,6 @@
 # What frequency does the clock measure?
 
-22 December 2026 · [The colleague’s question and the model](../../../../What-keeps-a-particle-together.md) · [Calculation](frequency.py) · [Signed results](frequency.json) · [Preparation study](identity.py)
+22 December 2026 · [The colleague’s question and the model](../../../../repo/publication/drafts/hidden-phase/What-keeps-a-particle-together.md) · [Calculation](frequency.py) · [Signed results](frequency.json) · [Preparation study](identity.py)
 
 **The receivers follow the energy change per unit of conserved amount at fixed momentum.** On this family of waves the distinction from total rest energy is large enough that the two interpretations predict opposite changes when we increase the size of the pattern. All the numbers here are dimensionless model results.
 

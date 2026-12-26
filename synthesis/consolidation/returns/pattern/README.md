@@ -1,12 +1,14 @@
 # Can a travelling pattern carry its own clock?
 
-**[From hidden phase to outgoing speed](compact/handoff.md)** · [Contour certificate](compact/certificate.md) · [Prediction cost](compact/aperture.md) · [Review package](../../../../Compact-Contour-Audit.zip). The integer contour count isolates two simple roots for the proposed interval. The compact-packet argument gives a lower bound for the full array and matching rates on smaller families, subject to independent review.
+[Observer proposal](../../../../foundations/Relative-Infinity-Observer-Proposal.md) · [Frozen growth forecast](growth-protocol.md). The forecast preserves the original relative path in its hashed text. Use the proposal link here for the current location.
 
-**[When one detector loses the distinction](../../../../Reply-on-temporary-indistinguishability.md)** · [Two observers and the frozen comparison](visibility.md). At one instant, two preparations give essentially the same central amount and differ by 28.91 percentage points in a displaced window. The central reading distinguishes them both earlier and later.
+**[From hidden phase to outgoing speed](compact/handoff.md)** · [Contour certificate](compact/certificate.md) · [Prediction cost](compact/aperture.md) · [Review package](../../../../repo/publication/drafts/hidden-phase/Compact-Contour-Audit.zip). The integer contour count isolates two simple roots for the proposed interval. The compact-packet argument gives a lower bound for the full array and matching rates on smaller families, subject to independent review.
 
-**[How many bits does a detector need?](../../../../Reply-on-retained-information.md)** · [Working record](information.md). For continuously variable phase in the calibrated linear control, one-percentage-point accuracy requires two bits for the final central reading or five bits for all four readings. The nonlinear phase sweeps are pending.
+**[When one detector loses the distinction](../../../../repo/publication/drafts/hidden-phase/Reply-on-temporary-indistinguishability.md)** · [Two observers and the frozen comparison](visibility.md). At one instant, two preparations give essentially the same central amount and differ by 28.91 percentage points in a displaced window. The central reading distinguishes them both earlier and later.
 
-**[Twelve predictions fixed before evolution](frozen.md)** · [Tests and collection](receivers.md) · [Reply on the two frequencies](../../../../Reply-on-the-two-frequencies.md). The temporal results are retrospective. Two of the new spectra have unresolved cells. Retain all twelve preparations.
+**[How many bits does a detector need?](../../../../repo/publication/drafts/hidden-phase/Reply-on-retained-information.md)** · [Working record](information.md). For continuously variable phase in the calibrated linear control, one-percentage-point accuracy requires two bits for the final central reading or five bits for all four readings. The nonlinear phase sweeps are pending.
+
+**[Twelve predictions fixed before evolution](frozen.md)** · [Tests and collection](receivers.md) · [Reply on the two frequencies](../../../../repo/publication/drafts/hidden-phase/Reply-on-the-two-frequencies.md). The temporal results are retrospective. Two of the new spectra have unresolved cells. Retain all twelve preparations.
 
 **[Where did the waves go?](packets.md)** With three separated packets, a change in relative phase redistributes the intensity. The first moving receivers distinguish narrow nonlinear peaks from the broadening linear wave. The first scalar run suggests two opposite frequencies may explain most of the energy discrepancy.
 

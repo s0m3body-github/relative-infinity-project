@@ -2,7 +2,7 @@
 
 **Later returns.** The [full score](blind.json) is now available. The [compact-packet handoff](compact/handoff.md) records the seven eligible recoveries, three eligible misses, two unresolved cases, the conditional linear continuum audit and the remaining dependent jobs. The interim record below preserves what was available at first inspection.
 
-22 December 2026 · [Interim reply](../../../../Reply-on-temporary-indistinguishability.md) · [Earlier information study](information.md) · [Frozen protocol](frozen.md) · [Assessments recorded before inspection](before-reading.md)
+22 December 2026 · [Interim reply](../../../../repo/publication/drafts/hidden-phase/Reply-on-temporary-indistinguishability.md) · [Earlier information study](information.md) · [Frozen protocol](frozen.md) · [Assessments recorded before inspection](before-reading.md)
 
 Internal mathematical experiments. Hold publication. No change to measured parity. The colleague’s forecast was recorded at `791b114` after submission of the blind experiment and before reading its returns. The [first field records](first-blind.json) include all twelve nonlinear cases at 1/16 and 1/32 plus the available 1/64 results at the time of the reply. Host names come from the scheduler assignments. These examples do not replace the complete 72-parent score. Keep the two unresolved initial spectra ineligible and retain every linear control, count miss, rejection reason and signed difference in the original order.
 

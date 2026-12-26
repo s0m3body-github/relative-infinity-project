@@ -4,6 +4,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import re
+from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[2]
 SPECS = Path(__file__).with_name("specs")
@@ -35,6 +36,24 @@ def verify_pin(root, name, digest):
     if sha256(path.read_bytes()).hexdigest() != digest:
         raise ValueError(f"Changed input {name}. Preserve the original and issue a new version.")
     return path
+
+
+def verify_sources(root, pins, issued=None, required=()):
+    """Hash retired Python sources in place. Never extract or import archive members."""
+    live = dict(pins)
+    if issued is not None:
+        with ZipFile(issued) as archive:
+            for entry in archive.infolist():
+                if entry.is_dir() and entry.file_size == 0:
+                    continue
+                name = entry.filename
+                if name not in live or name in required or not name.endswith(".py"):
+                    raise ValueError(f"Unexpected or duplicate issued source {name}")
+                if sha256(archive.read(entry)).hexdigest() != live.pop(name):
+                    raise ValueError(f"Changed issued source {name}")
+    for name, digest in live.items():
+        verify_pin(root, name, digest)
+    return pins.keys() - live.keys()
 
 
 def ordered(graph):
@@ -100,7 +119,7 @@ def load(*, verify=True):
     baseline = read(SPECS/"register.json")
     if verify:
         verify_pin(ROOT, baseline["table"], baseline["sha256"])
-        for field in ("priorities", "reports", "source_labels"):
+        for field in ("priorities", "reports", "case_reports", "source_labels"):
             verify_pin(ROOT, baseline[field], baseline[field + "_sha256"])
         contained(ROOT, baseline["inventory"])
     specs = {p.stem: read(p) for p in sorted(SPECS.glob("*.v*.json"))}
@@ -124,11 +143,14 @@ def load(*, verify=True):
         archive = verify_pin(ROOT, s["archive"], s["sha256"])
         data = read(archive)
         pins = data["sources"]
-        if not {s["protocol"], s["receipt"], *s.get("inputs", [])} <= pins.keys():
+        required = {s["protocol"], s["receipt"], *s.get("inputs", [])}
+        if not required <= pins.keys():
             raise ValueError(f"Unpinned forecast or input in {key}")
+        issued = f"simulator/lab/issued/{key}.zip"
+        has_archive = (ROOT/issued).is_file()
+        retired = set()
         if verify:
-            for name, digest in pins.items():
-                verify_pin(ROOT, name, digest)
+            retired = verify_sources(ROOT, pins, contained(ROOT, issued) if has_archive else None, required)
         study_path = "rip_queue/studies/" + s["study"] + ".json"
         stages = read(contained(ROOT, study_path))["stages"]
         trials = stages[0]["grid"]["part"]
@@ -145,10 +167,12 @@ def load(*, verify=True):
             raise ValueError(f"Unaccounted flags in {key}")
         paths = {study_path, s["archive"], s["publication"], *pins,
                  f"simulator/lab/specs/{key}.json", "simulator/lab/specs/assumptions.json"}
+        if has_archive:
+            paths.add(issued)
         for step in stages:
             paths.add("rip_queue/recipes/" + step["recipe"] + ".json")
         if verify:
-            for name in paths:
+            for name in paths - retired:
                 contained(ROOT, name)
         paths.update({"simulator/lab/catalogue.py", "simulator/lab/experiments.py"})
         if s["mode"] == "archive":

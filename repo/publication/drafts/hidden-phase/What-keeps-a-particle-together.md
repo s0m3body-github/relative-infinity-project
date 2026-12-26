@@ -2,7 +2,7 @@
 
 *A reply to a colleague about Hajduch’s universe · 22 December 2026*
 
-**Follow-up after the colleague’s Fourier simulation** · [What frequency does the clock measure?](synthesis/consolidation/returns/pattern/frequency.md) compares the reported numbers with our raw results, explains why the phase rate decreases as rest energy rises and identifies a difference in starting energy between the Gaussian preparations. The full formation comparison has now finished. A new experiment holds the starting energy fixed.
+**Follow-up after the colleague’s Fourier simulation** · [What frequency does the clock measure?](../../../../synthesis/consolidation/returns/pattern/frequency.md) compares the reported numbers with our raw results, explains why the phase rate decreases as rest energy rises and identifies a difference in starting energy between the Gaussian preparations. The full formation comparison has now finished. A new experiment holds the starting energy fixed.
 
 You put your finger on the question I would start with. If a particle is a recurring pattern, **what turns the outward motion back inward?** Drawing a loop would quietly supply the very thing we want to explain.
 
@@ -29,7 +29,7 @@ The table shows how much of the original integrated wave intensity remained with
 | 1.4 | 89.20% | 9.84% | 0.86018 | 0.86203 |
 | 2.8 | 95.98% | 19.52% | 0.83872 | 0.83884 |
 
-These are [twelve numerical runs at three resolutions](synthesis/consolidation/returns/pattern/gaussian.json), in dimensionless units. The table uses the finest grid at $t=192$. For the narrower wave, the retained fraction was 89.21%, 89.20% and 89.20% as we refined the grid. The conversion on opposite sides had the predicted opposite signs. These twelve runs cover one choice of initial relative phase and total intensity. At 03:00 UTC the broader formation study was still running.
+These are [twelve numerical runs at three resolutions](../../../../synthesis/consolidation/returns/pattern/gaussian.json), in dimensionless units. The table uses the finest grid at $t=192$. For the narrower wave, the retained fraction was 89.21%, 89.20% and 89.20% as we refined the grid. The conversion on opposite sides had the predicted opposite signs. These twelve runs cover one choice of initial relative phase and total intensity. At 03:00 UTC the broader formation study was still running.
 
 There is encouraging news here and a problem worth keeping. A recognizable, rotating core can persist without us prescribing its exact shape. Yet changing only the initial width changes how much stays behind and how fast the core ticks. We have no explanation yet for why electrons made in different circumstances have the same mass. A finite run also cannot establish permanent stability. The initial wave may already contain a component that propagates as a solitary wave.
 
@@ -67,7 +67,7 @@ $$
 
 This goes beyond a light clock with prescribed mirrors in one respect. The same equations hold the pattern together and govern its motion. There is also a substantial caveat. The chosen equations already possess relativistic structure. We have yet to explain why nature would choose them.
 
-We tested alternatives that give exactly the same shape at rest. Allowing either wave to change its own phase as well produced different moving-clock rates and inertias. Within the family tested, requiring the local energy flux to equal the momentum density for every preparation selects the opposite-direction interaction alone. That requirement is an extra physical assumption. [Derivation, alternatives and limitations](synthesis/consolidation/returns/pattern/derivation.md)
+We tested alternatives that give exactly the same shape at rest. Allowing either wave to change its own phase as well produced different moving-clock rates and inertias. Within the family tested, requiring the local energy flux to equal the momentum density for every preparation selects the opposite-direction interaction alone. That requirement is an extra physical assumption. [Derivation, alternatives and limitations](../../../../synthesis/consolidation/returns/pattern/derivation.md)
 
 ## Can an outside observer actually read the clock?
 
@@ -80,7 +80,7 @@ We then let a separately prepared moving pattern emit weak signals in both direc
 | Speed | 0.371361 | 0.371357 |
 | Clock rate | 0.766318 | 0.766325 |
 
-[The receiver study](synthesis/consolidation/returns/pattern/emission.json) also records failures. Stronger emission disturbed the coasting solution, and a sudden push left a phase that a single frequency described poorly. The next decisive test is to let the receivers listen to a core that formed from simple waves. So far formation and remote readout have been tested separately.
+[The receiver study](../../../../synthesis/consolidation/returns/pattern/emission.json) also records failures. Stronger emission disturbed the coasting solution, and a sudden push left a phase that a single frequency described poorly. The next decisive test is to let the receivers listen to a core that formed from simple waves. So far formation and remote readout have been tested separately.
 
 ## What is still missing?
 
@@ -89,10 +89,10 @@ We then let a separately prepared moving pattern emit weak signals in both direc
 * **Gravity.** If we impose a weak external field that changes the reversal rate alone, different pattern sizes fall alike in the slow-motion limit. Changing the phase interaction as well generally spoils that equality. We can say something about how matter would have to respond to gravity. We have yet to show how one pattern generates a field that attracts another.
 * **Quantum behaviour.** Complex waves interfere. That fact alone gives us neither entanglement nor a rule for the probabilities of individual detector outcomes.
 
-The conditional comparisons with two lithium clock experiments and rubidium free fall reproduce the standard reference values under an assumed mapping from waves to atoms. They cannot establish that real atoms are these patterns. [Measurements, uncertainties and data sources](synthesis/consolidation/returns/pattern/README.md#what-transfers-to-measurements)
+The conditional comparisons with two lithium clock experiments and rubidium free fall reproduce the standard reference values under an assumed mapping from waves to atoms. They cannot establish that real atoms are these patterns. [Measurements, uncertainties and data sources](../../../../synthesis/consolidation/returns/pattern/README.md#what-transfers-to-measurements)
 
 I would keep pursuing this direction because it gives us a practical way to challenge the proposal. Can we start with ordinary waves, watch an object form, push it, bring it back and read its clock from a distance using the same local rules throughout? Then can we explain which features survive changes in preparation?
 
 If we can do that, we will have earned the right to remove a particle from the list of things we had to assume. For now we have a mechanism for a recurring pattern in one dimension, and a much clearer account of what still separates that pattern from a particle in our universe.
 
-[Research record and reproduction instructions](synthesis/consolidation/returns/pattern/runs.md)
+[Research record and reproduction instructions](../../../../synthesis/consolidation/returns/pattern/runs.md)
