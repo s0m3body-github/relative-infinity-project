@@ -36,6 +36,12 @@ The [simulator architecture](ARCHITECTURE.md) connects a proposed rule to the ca
 
 **Can this work without an independently observable universal time?** We can use a parameter to advance the equations and then change that parameter or use a different clock. The test is whether the same physical records follow once calibration, missed cycles and the disturbance caused by measurement are accounted for. A hidden variable earns empirical support when it has a distinguishable consequence.
 
+## The physical cost of a prediction
+
+What is the smallest physical system capable of producing specified observations? Vary the observer, allowed interactions, accuracy and deadline. Keep the resources needed to create the observations separate from the information required to predict them. The [Hidden Phase source test](foundations/process_budget/realization/README.md) makes that distinction measurable in a model. Three and five preparations both fit in two predictive bits, yet a common spatial measurement needs more particles for the larger set.
+
+For each substantial investigation [declare the intended achievement](simulator/programme.md#what-kind-of-progress-would-this-be) before interpreting its score. Reproduction, a new theoretical contribution and a distinctive fundamental prediction require different evidence.
+
 ## Expand coverage and simplify together
 
 We keep every [experimental comparison](simulator/measurement-results.md), including the discrepancies. Alongside it we ask which observations share one physical mechanism, what it predicted on withheld measurements and which independent assumptions it can remove. Every proposed addition must identify a possible simplification and account for any new information in the preparation, apparatus or fitted inputs. [Evidence levels and working rules](simulator/programme.md#keep-two-assessments)

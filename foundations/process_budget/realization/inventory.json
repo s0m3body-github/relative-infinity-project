@@ -1,0 +1,81 @@
+{
+  "scope": "Physical realization of Hidden Phase, plus two source consistency tests",
+  "predecessor": "../../../simulator/candidates/inventory.json",
+  "protocol": "protocol.md",
+  "dependencies": {
+    "target": [
+      "law",
+      "Classical massive Thirring equation with charge 2.4 and the original compact preparation. Spectral and scattering assumptions enter the horizon argument only."
+    ],
+    "input": [
+      "preparation",
+      "Fixed number in two disjoint orbitals. Outer mean N/3. Only the source receives the unknown phase through exp(i theta n_O)."
+    ],
+    "product": [
+      "preparation",
+      "All particles occupy the specified one-particle orbital. Zero orbital loss."
+    ],
+    "loss": [
+      "preparation",
+      "Number correlations with bounded one-particle loss. Sine profile, integral occupation centre, Fourier reference and exact amplitudes in the construction."
+    ],
+    "distribution": [
+      "apparatus",
+      "One position law per requested time. No discarded trials. Unrestricted processing, ancillary preparation independent of phase, no hardware or energy optimum."
+    ],
+    "finite": [
+      "calibration",
+      "Half-width 12, half-edge weights, phases and times in finite.md. Retrospective effects depend on the target tables. One analyzer angle per count task."
+    ],
+    "count": [
+      "apparatus",
+      "Rotation, total port occupation, calibrated per-count probabilities, independent randomness and position preparation. No conditional input tag."
+    ],
+    "horizon": [
+      "special case",
+      "T-dependent receiver, accurate clock, phase estimation and exact sampling from a prepared classical solution allowed. Fixed phase set and accuracy. No history joint law."
+    ],
+    "slowdown": [
+      "law",
+      "Positive common multiplier, autonomous canonical Hamiltonian with regular actions. Reciprocal comparison term g J1 J2 is supplied."
+    ],
+    "soft": [
+      "law",
+      "Positive scalar exterior, reciprocal vertices, common source normalization, two input kernels, matched rest masses. Static weak limit."
+    ],
+    "correction": [
+      "correction",
+      "No adjustment to wave law. Replacement measurement matrices are fitted separately. A derivative vertex is an analytical counterexample only."
+    ]
+  },
+  "alternatives": [
+    {
+      "remove": "second spatial side",
+      "survives": "predictive labels by symmetry",
+      "lost": "spatial normalization constraint and corresponding lower bound"
+    },
+    {
+      "remove": "collective measurement",
+      "survives": "three calibrated means per window given enough particles and a rotated count",
+      "lost": "minimum source size"
+    },
+    {
+      "remove": "pure orbital constraint",
+      "survives": "initial normalized intensity",
+      "lost": "exact one-particle coherence and product horizon bound"
+    },
+    {
+      "remove": "relative rates",
+      "survives": "common reparametrization",
+      "lost": "new clock ratio"
+    },
+    {
+      "remove": "binding derivative",
+      "survives": "same rest data",
+      "lost": "common massless response on frozen control"
+    }
+  ],
+  "removed_shared_assumptions": [],
+  "withheld_success": false,
+  "evidence": "runs.md"
+}

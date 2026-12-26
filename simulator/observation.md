@@ -77,6 +77,10 @@ In the [moving collector](../synthesis/consolidation/world/relational/observer/c
 
 Move the start of prediction back through the preparation. Identify what initializes the predictor and how that information reaches it. Record [five separate costs](predictive-states.md#five-quantities-to-record-separately) and the minimum predictive state count under the declared input contract. A common observed history that requires conflicting answers is evidence of missing input. Increasing memory alone cannot resolve it. The [first-writer and whole-train comparison](../synthesis/consolidation/world/relational/observer/writer.md) gives both a physical remedy under constant gain and a drift control that defeats it.
 
+## Producing a reading and predicting it
+
+Ask whether one preparation and one physical measurement can produce all the records that an inference rule predicts. A decoder can copy a reflection-symmetric answer to the other side. A spatial detector on each side must share a normalized probability distribution. In the [finite-source experiment](../foundations/process_budget/realization/finite.md) this increases the smallest admissible input from 16 to 33 particles for three phases. An inference label assumes an encoder already knows the phase. The physical receiver receives only the prepared state. Neither task guarantees that one noisy sample identifies its source.
+
 ## Which physical distinctions can we remove?
 
 Martin Hajduch adds a fourth question to Obj, Obs and Infer. **What physical intervention can turn an inaccessible distinction into an accessible record?** Implement that intervention as dynamics within Obj. Include the preparation, alignment, energy, disturbance and possible reuse of the apparatus. Merely granting the decoder more variables cannot establish physical accessibility.

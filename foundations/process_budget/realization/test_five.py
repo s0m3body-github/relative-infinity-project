@@ -5,7 +5,15 @@ from . import five as f
 class Five(TestCase):
     def test_positions(self):
         self.assertEqual(f.F,((1,0,0,0),(1,1,0,0),(0,1,1,0),(0,0,1,1),(0,0,0,1)))
-        self.assertEqual(f.labels("both"),5)
+        # 14.5 and 15 share a label even across the two grids.
+        self.assertEqual(f.labels("both"),4)
+
+    def test_witness_tampering(self):
+        x = f.archive()["both-1"]
+        with self.assertRaises(ArithmeticError):
+            f.lower(x["n"]-1,1,"both",[0]*20,x["h"])
+        with self.assertRaises(ArithmeticError):
+            f.upper(x["n"]-1,1,"both",x["raw"])
 
     def test_empty_measurement(self):
         raw = [[0]*25]*5

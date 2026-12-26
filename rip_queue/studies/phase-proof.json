@@ -1,0 +1,25 @@
+{
+  "title": "Check the six receiver certificates with pivots, leading minors and corrected row diameters",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "phase-proof-run",
+      "grid": {
+        "part": [
+          "tests",
+          "pivots",
+          "minors-1",
+          "minors-2"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "phase-proof-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

@@ -23,11 +23,19 @@ def targets(mode):
 
 
 def labels(mode):
-    for y in targets(mode):
+    tables = targets(mode)
+    for y in tables:
         for i,j in PAIRS:
+            if (i,j)==(3,4):
+                continue
             if not any(abs(y[4*i+k]-y[4*j+k])>arb(".02") for k in range(4)):
-                raise ArithmeticError("Overlapping rows")
-    return 5
+                raise ArithmeticError("Missing incompatible pair")
+    for group in ((0,), (1,), (2,), (3,4)):
+        for k in range(4):
+            entries = [y[4*i+k] for y in tables for i in group]
+            if not all(abs(a-b)<arb(".02") for a,b in combinations(entries,2)):
+                raise ArithmeticError("Diameter exceeds label tolerance")
+    return 4
 
 
 def unpack(v,unit=SCALE):
@@ -84,15 +92,21 @@ def lower(n,r,mode,d,h):
 def check(name,row):
     mode,side = name.split("-")
     n,r = row["n"],int(side)
-    if row["flags"] or labels(mode)!=5:
+    if row["flags"] or labels(mode)!=4:
         raise ValueError("Incomplete outcome")
     return [n,upper(n,r,mode,row["raw"]),lower(n-1,r,mode,row["d"],row["h"])]
 
 
+def archive():
+    return json.loads((c.HERE/"five.json").read_text())["results"]
+
+
 def verify():
-    data = json.loads((c.HERE/"five.json").read_text())
-    return {k:check(k,data["results"][k]) for k in
-            (m+"-"+s for m in ("60","90","both") for s in ("1","2"))}
+    data = archive()
+    keys = [m+"-"+s for m in ("60","90","both") for s in ("1","2")]
+    if set(keys)!=set(data):
+        raise ValueError("Five-phase table coverage")
+    return {k:check(k,data[k]) for k in keys}
 
 
 if __name__=="__main__":

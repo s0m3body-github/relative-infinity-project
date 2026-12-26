@@ -24,6 +24,8 @@ Imagine three separated pulses. Turn the outer two by the same phase. You could 
 
 The predictor gets one message before the field evolves. After that it can ask for no further information. It knows the equation, the clock and the positions of the detectors. Each predicted reading must be within one percentage point of the total intensity. Give the predictor a later deadline, and it has to answer for every earlier reading as well.
 
+**[How many particles can produce these readings?](../process_budget/realization/README.md)** The follow-up asks a different question about the same wave. It tests a finite quantum source and one normalized position measurement. The numerical targets and the conditional horizon bound are separate from the paper's spectral result.
+
 ## Four bits forever, or more bits with time?
 
 Start with the same continuously variable phase in the interval from 13π/16 to 15π/16. Under linear Dirac evolution **ten labels fit in four bits and suffice forever**. That is true even if we allow a much more powerful receiver that can coherently recombine distant signals. Ten is exact for that larger measurement class. Ordinary spatial windows might need fewer.

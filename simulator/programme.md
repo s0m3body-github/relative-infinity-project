@@ -50,6 +50,24 @@ Use the same predictions, error contract and adverse controls before and after e
 
 For near-critical events preserve signed decision margins alongside conservation diagnostics. Require independent evidence for the branch and enough time to finish. Keep unresolved intervals and every wrong coarse branch. A change to the physical reader may alter the earliest usable isolation time even when acquisition is held fixed. The [regeneration and single-counter study](../synthesis/consolidation/world/relational/observer/regeneration.md) and [instrument manufacturing checks](../synthesis/consolidation/world/relational/observer/regeneration-runs.md) test these criteria.
 
+## What kind of progress would this be?
+
+Declare an aim when opening a substantial study. Record the achieved result separately, with the evidence level and remaining objections. A useful negative result can meet the first or second aim.
+
+| Aim | Evidence to record |
+| --- | --- |
+| Reproduction | Declared inputs, named reference, independent reconstruction or replay, discrepancies and error bounds |
+| Original theoretical contribution | A previously unresolved bound, theorem, mechanism or counterexample, with explicit hypotheses, comparison to earlier work and independent scrutiny. Mark originality as proposed until reviewed. |
+| Distinctive fundamental prediction | A signed, measurable difference from a calibrated competing theory, fixed before inspecting the test data. Report prospective status separately from independent confirmation. |
+
+These classifications supplement the six evidence levels. A result derived under established physical laws can advance the second aim. Numerical agreement alone cannot establish priority or new fundamental physics.
+
+## Minimum physical realization
+
+Ask what the smallest physical world is that can supply a declared set of records. Fix the permissible preparations, joint distribution or means, observer access, interaction range, allowed error, horizon and reuse rules. Identify which resources are minimized and which remain free. Charge for the input channel, phase references, apparatus, correlations, energy, processing, delivery and reset wherever constrained. Pair a constructive upper bound with an obstruction for cheaper mechanisms. Vary one assumption at a time and preserve every lost prediction.
+
+In [Hidden Phase](../foundations/process_budget/realization/README.md) the cost of a normalized spatial measurement changes even when the number of predictive bits stays fixed. The [assumption inventory](../foundations/process_budget/realization/inventory.json) keeps the unrestricted receiver distinct from a proposed autonomous local mechanism.
+
 ## Prediction is a central simulator test
 
 **Working hypothesis.** The physical cost of prediction depends jointly on the evolution of the world, the interventions available to the observer, how accurately it acquires its inputs and how far ahead it must predict. Charge for the time, physical channels and prepared supplies used to obtain each record. Report the moment a decision becomes reliable separately from the end of the interaction. The [calibrated observer](../synthesis/consolidation/world/relational/observer/cost.md) demonstrates why those two times can differ.

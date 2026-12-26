@@ -6,7 +6,7 @@ from synthesis.consolidation.world.relational.reflector.batch import run, tests
 
 PARTS = ["tests"]+[m+"-"+s for m,s in product(("60","90","both"),("1","2"))]
 FILES = [*(f.c.HERE/p for p in ("five-protocol.md","test_five.py","five.py","propagation.json",
-                                  "certificate.py","counting.py","transfer.py")),
+                                  "five.json","test_transfer.py","certificate.py","counting.py","transfer.py")),
          "rip_queue/recipes/phase-five-run.json","rip_queue/recipes/phase-five-score.json",
          "rip_queue/studies/phase-five.json"]
 
