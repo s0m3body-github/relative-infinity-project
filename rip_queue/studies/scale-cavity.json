@@ -1,0 +1,71 @@
+{
+  "title": "Test a breathing shell at a zero of its outgoing field",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "scale-cavity-run",
+      "grid": {
+        "part": [
+          "tests",
+          "control",
+          "local-free-0-6-48",
+          "local-free-0-6-96",
+          "local-free-0-8-48",
+          "local-free-0-8-96",
+          "local-free-0-12-48",
+          "local-free-0-12-96",
+          "local-free-1-6-48",
+          "local-free-1-6-96",
+          "local-free-1-8-48",
+          "local-free-1-8-96",
+          "local-free-1-12-48",
+          "local-free-1-12-96",
+          "local-shared-0-6-48",
+          "local-shared-0-6-96",
+          "local-shared-0-8-48",
+          "local-shared-0-8-96",
+          "local-shared-0-12-48",
+          "local-shared-0-12-96",
+          "local-shared-1-6-48",
+          "local-shared-1-6-96",
+          "local-shared-1-8-48",
+          "local-shared-1-8-96",
+          "local-shared-1-12-48",
+          "local-shared-1-12-96",
+          "internal-free-0-6-48",
+          "internal-free-0-6-96",
+          "internal-free-0-8-48",
+          "internal-free-0-8-96",
+          "internal-free-0-12-48",
+          "internal-free-0-12-96",
+          "internal-free-1-6-48",
+          "internal-free-1-6-96",
+          "internal-free-1-8-48",
+          "internal-free-1-8-96",
+          "internal-free-1-12-48",
+          "internal-free-1-12-96",
+          "internal-shared-0-6-48",
+          "internal-shared-0-6-96",
+          "internal-shared-0-8-48",
+          "internal-shared-0-8-96",
+          "internal-shared-0-12-48",
+          "internal-shared-0-12-96",
+          "internal-shared-1-6-48",
+          "internal-shared-1-6-96",
+          "internal-shared-1-8-48",
+          "internal-shared-1-8-96",
+          "internal-shared-1-12-48",
+          "internal-shared-1-12-96"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "scale-cavity-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
