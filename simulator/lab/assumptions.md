@@ -33,6 +33,8 @@ The narrower `unmapped` list contains inputs absent from both graphs. In the [re
 
 ## Controlled interventions
 
+The [collective field tests](../../quantum/electron_current/radiation/moving/transport/stress/clock/collective/README.md) add [fourteen definitions](specs/assumptions.v8.json). Keep the single unsplit calibration when changing the internal transfer, and keep the relative-mode cost when equating the variations of two levels. Compare an absolute pin and cut links before crediting a common pole. A successful rest response leaves the speed of light and current exchange open. The optical comparison uses two existing reductions.
+
 The [binding and receiver experiments](../../quantum/electron_current/radiation/moving/transport/stress/clock/dressing/README.md) add [ten definitions](specs/assumptions.v7.json). The charged-pole calibration stays fixed when the neutral exchange supplies the binding term. Test the original interaction and the recalibrated interaction with its binding variation frozen separately. For the receiver, a transient can persist in the limit of small amplitude. Keep the four extra clock cycles needed by the tested gradual preparation in its cost.
 The [microscopic actions and static clock test](../../quantum/electron_current/radiation/moving/transport/stress/transverse/maxwell/action.md) add [six definitions](specs/assumptions.v6.json). A renormalizable Dirac–Maxwell action fixes the stress in its stated operator basis. The scalar doublet permits additional responses on both masses and the contact. The two numerical studies hold the contact curvature coefficient at zero and keep the metric volume factor. These mathematical checks add no measured case or verified removal.
 

@@ -21,6 +21,7 @@ python3 -S -m simulator.lab intervene radial-inverse.v3 --replace-with radial-ha
 python3 -S -m simulator.lab verify transverse-stress.v1
 python3 -S -m simulator.lab verify maxwell-clock.v1 maxwell-pitch.v1
 python3 -S -m simulator.lab verify bound-dressing.v1 bound-components.v1 interval-readout.v1 interval-switch.v1
+python3 -S -m simulator.lab verify internal-transfer.v1 scale-medium.v1 scale-direction.v1 scale-doublet.v1
 python3 -S -m simulator.lab intervene minimal-scalar-stress.v4 --replace-with improved-scalar-stress.v4
 ```
 
@@ -55,8 +56,14 @@ python3 -S -m simulator.lab intervene minimal-scalar-stress.v4 --replace-with im
 | [Two metric components](specs/bound-components.v1.json) | Reconstruct the signed lower and upper spectra at the fixed interval zero. | The finite-grid strain shrinks on refinement. Freezing the contact leaves a large shift. |
 | [Standing receiver](specs/interval-readout.v1.json) | Extract both phase readings from the blank probabilities on four grids. | Every sudden preparation misses the original stationary tolerance. |
 | [Gradual switch](specs/interval-switch.v1.json) | Bound the first-order transient using the smallest excitation frequency and total weights. | The linear switch still misses the bound in 104 cases after four cycles. |
+| [Internal transfer](specs/internal-transfer.v1.json) | Recover the sourced derivatives and moving dispersion errors. | The original sign survives momentum transfer and the instantaneous kernel loses boost invariance. |
+| [Common motion](specs/scale-medium.v1.json) | Check the free modes, signed re-solves and finite shell response. | A split graph changes the residue and a pin removes it. |
+| [Shared doublet](specs/scale-doublet.v1.json) | Reconstruct the individual source ratios at four conversion values. | The unrestricted beat error grows inversely with the small gap. |
+| [Direction and current](specs/scale-direction.v1.json) | Recompute 1,728 tensor numerators and the optical residuals. | No single scalar handles the null limits. Current-free and cubic controls disagree. |
 
 ## Full measurement replay
+
+The [collective field review](collective-review.json) covers 29 contracts, 192 assumptions, 1,067 simulator tests and 107 study tests. The two complete reports match [known arithmetic variants](arithmetic.md#whole-register-control), with 258 of 261 case digests equal to the binding checkpoint in each. The [study record](../../quantum/electron_current/radiation/moving/transport/stress/clock/collective/runs.md) keeps the incorrect count after a cut and the shorter-distance discrepancies.
 
 The [binding and receiver review](dressing-review.json) covers 25 contracts, 178 assumptions, 1,066 simulator tests and 93 study tests. Both preparations reproduced [known arithmetic variants](arithmetic.md#whole-register-control), with 258 of 261 case digests equal to the binding checkpoint and unchanged scores. The [study record](../../quantum/electron_current/radiation/moving/transport/stress/clock/dressing/runs.md) keeps the empty launch, 120 sudden misses and the separate finite switching test.
 

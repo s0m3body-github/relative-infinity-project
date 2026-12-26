@@ -1,5 +1,7 @@
 # Can changes in relative energy scales mediate a common attraction?
 
+[Binding and the common mode](scales.md) · [Light, motion and six directions](motion.md) · [Results and reproduction](runs.md)
+
 A source can change several properties of a body. Which of those changes can propagate far? In this example neighboring regions exchange disturbances in the local masses and binding strengths. An energy cost for *relative* changes leaves one common change free. The same derivatives of the bound levels determine how a body excites it and how another body responds.
 
 **The common motion gives the right long-range response of stationary clocks under these assumptions.** The finite-distance result depends strongly on whether the two levels share a neutral mass. The underlying [neutral interaction](../dressing/README.md) alone still fails. We have introduced new physical variables, their energy and a three-dimensional exterior. The calculation does not generate those laws from the original pair.
