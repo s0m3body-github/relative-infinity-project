@@ -30,6 +30,14 @@ python3 -S -m simulator.lab plan neutral-insertion.v5
 
 For fresh calculations use the [first study](../../../../../../../../rip_queue/studies/bound-receiver.json) and the [follow-up](../../../../../../../../rip_queue/studies/bound-refine.json) with NumPy, SciPy and python-flint 0.9.0. The independent calculations use the original parameters. The supplied interval table is used only for the comparison. The tables of published tests and records remain immutable when changing the model.
 
+## Shared verification
+
+The first review at `3d2a77b2` failed the old assertion that exactly four studies use the exchange doublet. The test now requires all six by name. At `9ed67ae0` the clock tests passed and the suite failed to import concurrent candidate modules that had yet to land. Neither attempt produced a final reduction. The next combined revision included those modules.
+
+The [shared review](../../../../../../../../simulator/lab/receiver-review.json) at `d3eb70a0bf09180caaa4ce536adee98cd6e4ca46` ran all eleven jobs, study `cdc2a26e0cd447acbf5880562be1a99b`, reduction `064446cb41944f2f9642491c0006d094`. All 1,064 simulator and 75 domain tests passed. The portable checks cover 19 experiments. The original scaling versus fixed conversion intervention still has no paired implementation for the new neutral receiver experiments.
+
+Both preparations retained all 261 decisions, 9,284 observations and the reference-only failures. The strict replay returned **gap**. Stage survival matched all 261 historical case digests. Ideal matched 258. The three exceptions were the narrow Stanford Bragg result, three-cloud gravity phase and tungsten source phase. The complete ideal digest `d529d765` matches the [previously diagnosed arithmetic variant](../../../../../../../../simulator/lab/arithmetic.md#whole-register-control). The strict criterion stays unchanged.
+
 ## Remaining tests
 
 The contact derivative is fixed only within the tested parameter family. An extension needs a derivation of the new interaction operator, a stable range without an independent critical tuning, time-dependent source and receiver evolution with recoil, and a consistent account of moving energy and stress. Applying the same externally supplied scale everywhere would bypass the question. The [dependency record](../../../../../../../../simulator/lab/specs/assumptions.v5.json) retains apparatus, limiting assumptions and independent changes of regulator.

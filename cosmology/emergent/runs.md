@@ -13,6 +13,8 @@ Collected the [earlier cosmic standards tests](../../synthesis/consolidation/wor
 
 ## Fourth-order clock response
 
+For a byte-level audit, the first receipt pins the [analytic appendix before GitHub math formatting](https://github.com/s0m3body-github/relative-infinity-project/blob/7aac83371d787c6a21baf9732ad1de807c853800/cosmology/emergent/analytic_response.md), SHA-256 `a75e1094855d0a1f2e100595de940186940561a5f8f581613c68076207ee57f4`. Its GitHub display copy uses different math delimiters. All source hashes in the [rational record](clock_bounds_results.json) and [sign audit](clock_sign_results.json) use the current files at the [verification checkpoint](https://github.com/s0m3body-github/relative-infinity-project/commit/7893e6f39a3d7a94fcf244da8b4ce8943a8137b0).
+
 The [sign audit](clock_sign_results.json) at `43c8216e29139357b8ac7bf0bd5ffb9de3e5d1a2` used study `2a375dc6f8d848919021cac7115a9239`, reduction `afc4902f0d9b4fb6ac56bb162299b90e`. Six jobs completed with no flags. The [elementary proof](clock_signs.md) preceded this audit. The [standalone checker](clock_fourth_checks.md#check-the-proof-and-both-numerical-certificates) compares each integer bound, runs a higher-precision cover and retains the signed second-tone readings. The three tests include corruptions of individual cells and a deliberately false resolution label.
 
 **26 December 2026 · Collected.** [Conformal coupling](extended_clocks.md) · [Maxwell relation](clock_mechanics.md) · [Closed form and sign proof](clock_fourth.md) · [Numerical comparisons and controls](clock_fourth_checks.md)
