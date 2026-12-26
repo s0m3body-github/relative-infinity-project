@@ -1,0 +1,48 @@
+{
+  "title": "Mix the constituents of two copies and read total output parity",
+  "description": "Mix the constituents of two copies and read total output parity",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "control",
+        "local-0-576",
+        "local-0-768",
+        "local-0-1152",
+        "local-0-1536",
+        "local-1-576",
+        "local-1-768",
+        "local-1-1152",
+        "local-1-1536",
+        "local-2-576",
+        "local-2-768",
+        "local-2-1152",
+        "local-2-1536",
+        "internal-0-576",
+        "internal-0-768",
+        "internal-0-1152",
+        "internal-0-1536",
+        "internal-1-576",
+        "internal-1-768",
+        "internal-1-1152",
+        "internal-1-1536",
+        "internal-2-576",
+        "internal-2-768",
+        "internal-2-1152",
+        "internal-2-1536"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Mix the constituents of two copies and read total output parity",
+      "module": "quantum.electron_current.radiation.moving.transport.stress.clock.collective.local.copies_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
