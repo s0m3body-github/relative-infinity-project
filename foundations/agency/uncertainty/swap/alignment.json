@@ -1,0 +1,831 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/uncertainty/swap/alignment_study.py": "4d081c0915d9d99d955bda66ee842074acc81530781f58b90de370a63cd447d5",
+    "foundations/agency/uncertainty/swap/__init__.py": "8c2d0b6aa1746a89785b24f182af516ff6aa76d0f4db45c3dbaf22b2f3cc81c3",
+    "foundations/agency/uncertainty/swap/protocol.md": "715f27872e60e14c88a7a399d9d2e984e38c384e2e514ec9137fb678756f0093",
+    "foundations/agency/uncertainty/swap/cycle.py": "f9fa9ec96d5ceddbdb3d4514a7d99dd8ab3257acbe6f91a00da275ac26a34b48",
+    "foundations/agency/uncertainty/swap/cycle_study.py": "d6501ff9c0814a36bdcc0dd09429081cff8ece01c509a18147874718fc600a77",
+    "foundations/agency/uncertainty/swap/beyond-plan.md": "c8e10fe96acd0045d046a5dfd38ebefa338a0fb4660adce8d7a701bbd60bcd3e",
+    "foundations/agency/uncertainty/swap/beyond-plan-push.json": "768bce1967e594096bed8c9ff361944f892f9ea2987224ec555bdcbab3cefb9f",
+    "foundations/agency/uncertainty/swap/alignment.py": "22f7e50f57c705ba220c979ebc49b68c025567ea57f2054ca4600649893f37cd",
+    "foundations/agency/uncertainty/swap/test_alignment.py": "ff12ab80d9ca76d59e1af20adc1137be51a14acf1c176307edeee4183b70378c",
+    "rip_queue/studies/agency-alignment.json": "32c8ea0f19fa17844c95c0b86f7c05743309bb716ff586faaebd769fd388b9c9",
+    "rip_queue/recipes/agency-alignment-run.json": "7c4de5146663a3039f0866d0e88a8ac8e029f2a1faec5bc5ad2ecc276eef22f0",
+    "rip_queue/recipes/agency-alignment-score.json": "4efb177d66c6442648cd0f8cee60f20ce133153b0419e396811fa34a492f814b"
+  },
+  "inputs": {
+    "1b11d04007c2440d9d0e28a166aa3da5": "5a184d3e2f54a6689c3c064c2b6aa99c5187cfe8a8762aac304db1de8c46d92f",
+    "1b3d8782aab6452290b90ff0c63f19d1": "1f5b66cfb897fb0494da26a282643c99f096a28c43b3481161e4f614d2beab16",
+    "2203429da90544b8986776aa06b527df": "ddf1f28f566a6959840a15a986749ec3a70850be2e48600089f3198b578b0429",
+    "2ce4d1c76a6a4d8da8b577c79c15b815": "aca96f56a3094fae1f6a0aa7dba638659c9355005783f4f0be1b38af06e3ffc0",
+    "2e6989559f0b44cfbcf9e91d74df2a9a": "da2c4965b627cf903a0f14b803d3f865dd555f4d1dcb8eeba970be5c21a1bc24",
+    "304b96b393654789b73b86bbd7e1cf3e": "e75dba123fb8187ec3039f1907522bc64bae87da7e11b13381bcae80dfee0157",
+    "3c0903bc80ca47d286a313c067949fe4": "488788359c492789d77e1b846bf4462d18c92670dd3b603873d73633f477457e",
+    "3d1fb1baae1b48108216f8c040483dc0": "8781cee3df970100225969edadf5ff4c5c3fbc6f8dc117dbb7fe9a5b93db5f29",
+    "3ed7554fc35b44e9926f62c042e37cf3": "8ab11811849d1a59d6977c489a0ab4faf1cc3f90f0cab3f449972ea0f733150c",
+    "3fda34ba59bc421f86ed048b07d9fe0b": "a29ef0ffa9dbafd75483ac73636ee150b4e9fb1c5a2b2ec3d5ad99cd525583df",
+    "42117d62a3844fb2b24d82b0943e8164": "ff8c4b86a3890d42bea69555dc9c5eb75faadc45274328a59c1a396a83551f61",
+    "4bf8ac0bd05e4b4289d4fc007dc12a3b": "707f55c23ee3d4fea9b5b34440bc998f784e0a5d607fb6d8130988112d05c9e5",
+    "4fa9769d5b134a4396f9ecc497434848": "290e041ea8936a099b346b1576944f77a21b896342685f1777e49e615100f92a",
+    "6b90a0af07a54c38bfb3b63cb1463d15": "6206bdbab136f27993dddc0db18d1c7ccfe5ee0725a57e8b3a9b5a7a28e88983",
+    "6fb1efc6f76143d6b84e54ff6e61acfa": "336f8d8443e29811bd89f9612a2dbd1bcd8353dae68bb1b0726b03a65fee7c3b",
+    "714cc4d8512b4dfd8b930dbb06c41107": "7a9183e9ea15369bced0634eb9217cef7f3b2d1c8b56658b27e6622344047845",
+    "850bf336f1454d599cff0e081e026380": "541985b670cfea91800d413924e956641d6449564353e181138ec6b26193a066",
+    "8979d0776f8746a4a6cbd80b75d5ff39": "6f394f754008a8533bdd3a8a0d850d4e98e7f7a333bf015fb64bdb624d0965f3",
+    "9531c6de2892482795dbca6f97a128ec": "46631afb52cedc7b8c01f23073883b5aa89de9a63bf68e00a639af16b5a584e6",
+    "9756f060350445d79217365429df4ebd": "a170284b4947d21bfb7277f3d6483f027b1f1fb47f9858e779a54bec466a1a13",
+    "98eeeb99b2cd47f6bf7376d3fef3ec5c": "261cdcf17e8e3f4a25da47fd7b8003006245e294004dbb4bd86abc5907daf1be",
+    "991fb5ef18a346c6893e52fbb7fc4438": "74a64b217d865cf5a5905583e718f90af465edc53a3cc969eda593b2408fdd8a",
+    "9ed487e1693f4d9dbfe6e30d316018b3": "5123a5241b4485fcd44e8eb0472a790ce311d92edce2f0707c60685f391702b9",
+    "9f4f2bf95f9048c6bff09fb0615a6bd0": "e3e9e8dcc6d80ecf56d5cedac18550d8ac86dfa86e54f7717af9dfb2c9d0f4ef",
+    "9fa51be66061424987c92945dfb55ae6": "af53d303e51928a70db006ac240fb7004a8a38ddd399dd241c316d1679ef17f4",
+    "a48a7e8663674487a956e7b4bdb24dc1": "24af313f1d70e80b72c99ab1e7acae1bc63a68ed4095347053fd0f3d7a7b649e",
+    "aebf01455c1844458b3bc278149c664a": "24c2164c487f56cb6f4ccfc6e1390fc3903044a60f0dfd5648475df092ca69d1",
+    "aee3b7ed97834b558b73e2c5df3cc258": "401e70615d9ae19895be9ee2828e38a4c5993cb38fe8b5627bb5f89ed53a8939",
+    "aef7ce58957b45d6bccbe866ca81710e": "29c1af4536acf48acd6b6fbfca728c0280266b13f7475763f019b8fa869c5a1f",
+    "b0d1e5ef1815406792dbe3573aaeafa0": "1d7418b10feac1a0173d102edf8d8429371c9f66debf60fa68eb290f673d9518",
+    "b1c9fd6d48564cd8ae0eb4893e9b242c": "4ec025aaffdd0b0294dd2f81002f383cc03289d25d65528f30ce96ae25234e3c",
+    "b205e3c943df402e8f5594bc3db5c9a6": "51705b6138cc665a3265017c15e79e16c863222bf02ec9210dd01338e4ed01bc",
+    "b3fe5996b5a541e4b79e4b4c56e0b1b2": "c1fa414f509529f24fca8c39905d78a99a60ec2cf2b9665a4584e740db928677",
+    "bb27eae5501c47498730b9900e5835a1": "bc68d3b87db755532a21094eea24987ac3f1c6ea287f3cee77722725e92d75bc",
+    "cb33d0637e4b4f5ba149908978a5041d": "ba19edc5f05fbdc80aee4e6efad789b54c55c6319667c278050c852155bd0abf",
+    "d9bed2f6ad8844c3abf1e171beb24998": "740bd76c6fffe9285a57f5ab6c389635c666019dc5f617e98c21e0c38991caf3",
+    "dde1eaad07e34634a06ef5d810182bc6": "8ac758b89ce41bc33f3f94db23e1e15272510cdd3cfb9f1ce7d5fcc045188a9a",
+    "eabf09e241d44c348ddf5e6b5d727134": "8e3e0587330df7501a7d31fd7c2f0c9650465229e9d4f4ffa701ad21e6a44bbc",
+    "f30d02a5e68a437289e93cdbb15c3c16": "e8b9082c89dc1ae0870aa99409a6973b0b5207be10f29f37182a7fdda7dd217e",
+    "f6f78ad01b484dc3a0da1d5b9f79d4f3": "c7bb277680cb29390ccdc263e332160f1924c0a8b9e2105bac75e760a9254dbe",
+    "fe5d147b1d5f42b299cf59462ee44cb1": "7d73468acbc2f717b09b836b783c82506a7b8afed22c58fb3a061e670f5f5d80"
+  },
+  "results": {
+    "multiple-2": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 574848,
+      "worst": 1.1102230246251565E-16,
+      "table": [
+        [
+          4,
+          1,
+          16
+        ],
+        [
+          1,
+          4,
+          1
+        ]
+      ]
+    },
+    "binary-0": {
+      "flags": [],
+      "tables": 15,
+      "independent": 15,
+      "cases": 420,
+      "edges": 1335,
+      "ties": 420,
+      "records": 805920,
+      "worst": 0.0
+    },
+    "multiple-6": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 574848,
+      "worst": 2.220446049250313E-16,
+      "table": [
+        [
+          1,
+          16,
+          4
+        ],
+        [
+          64,
+          4,
+          4
+        ]
+      ]
+    },
+    "multiple-19": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 6294348,
+      "worst": 5.551115123125783E-17,
+      "table": [
+        [
+          64,
+          16,
+          64
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          64
+        ]
+      ]
+    },
+    "multiple-14": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 574848,
+      "worst": 2.220446049250313E-16,
+      "table": [
+        [
+          64,
+          4,
+          4
+        ],
+        [
+          0,
+          64,
+          0
+        ]
+      ]
+    },
+    "multiple-22": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 574848,
+      "worst": 2.7755575615628914E-16,
+      "table": [
+        [
+          4,
+          4,
+          64
+        ],
+        [
+          1,
+          4,
+          0
+        ]
+      ]
+    },
+    "multiple-21": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 6294348,
+      "worst": 1.6653345369377348E-16,
+      "table": [
+        [
+          1,
+          1,
+          16
+        ],
+        [
+          64,
+          0,
+          16
+        ],
+        [
+          1,
+          16,
+          4
+        ]
+      ]
+    },
+    "binary-2": {
+      "flags": [],
+      "tables": 16,
+      "independent": 4,
+      "cases": 448,
+      "edges": 1424,
+      "ties": 448,
+      "records": 859648,
+      "worst": 0.0
+    },
+    "binary-1": {
+      "flags": [],
+      "tables": 16,
+      "independent": 4,
+      "cases": 448,
+      "edges": 1424,
+      "ties": 448,
+      "records": 859648,
+      "worst": 0.0
+    },
+    "binary-5": {
+      "flags": [],
+      "tables": 16,
+      "independent": 4,
+      "cases": 448,
+      "edges": 1424,
+      "ties": 448,
+      "records": 859648,
+      "worst": 0.0
+    },
+    "multiple-1": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 6294348,
+      "worst": 6.661338147750939E-16,
+      "table": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          16
+        ]
+      ]
+    },
+    "multiple-9": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 6294348,
+      "worst": 6.106226635438361E-16,
+      "table": [
+        [
+          64,
+          1,
+          0
+        ],
+        [
+          0,
+          16,
+          16
+        ],
+        [
+          0,
+          64,
+          0
+        ]
+      ]
+    },
+    "binary-11": {
+      "flags": [],
+      "tables": 16,
+      "independent": 2,
+      "cases": 448,
+      "edges": 1424,
+      "ties": 448,
+      "records": 859648,
+      "worst": 0.0
+    },
+    "multiple-15": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 6294348,
+      "worst": 1.1102230246251565E-16,
+      "table": [
+        [
+          0,
+          64,
+          0
+        ],
+        [
+          4,
+          4,
+          64
+        ],
+        [
+          16,
+          64,
+          4
+        ]
+      ]
+    },
+    "multiple-16": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 574848,
+      "worst": 1.1102230246251565E-16,
+      "table": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          64,
+          64,
+          1
+        ]
+      ]
+    },
+    "multiple-4": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 574848,
+      "worst": 3.3306690738754696E-16,
+      "table": [
+        [
+          64,
+          0,
+          16
+        ],
+        [
+          0,
+          4,
+          1
+        ]
+      ]
+    },
+    "multiple-13": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 6294348,
+      "worst": 2.7755575615628914E-16,
+      "table": [
+        [
+          16,
+          1,
+          1
+        ],
+        [
+          16,
+          4,
+          16
+        ],
+        [
+          4,
+          4,
+          64
+        ]
+      ]
+    },
+    "binary-14": {
+      "flags": [],
+      "tables": 16,
+      "independent": 2,
+      "cases": 448,
+      "edges": 1424,
+      "ties": 448,
+      "records": 859648,
+      "worst": 0.0
+    },
+    "binary-15": {
+      "flags": [],
+      "tables": 16,
+      "independent": 4,
+      "cases": 448,
+      "edges": 1424,
+      "ties": 448,
+      "records": 859648,
+      "worst": 0.0
+    },
+    "multiple-8": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 574848,
+      "worst": 4.440892098500626E-16,
+      "table": [
+        [
+          16,
+          0,
+          64
+        ],
+        [
+          16,
+          1,
+          1
+        ]
+      ]
+    },
+    "binary-9": {
+      "flags": [],
+      "tables": 16,
+      "independent": 2,
+      "cases": 448,
+      "edges": 1424,
+      "ties": 448,
+      "records": 859648,
+      "worst": 0.0
+    },
+    "binary-8": {
+      "flags": [],
+      "tables": 16,
+      "independent": 4,
+      "cases": 448,
+      "edges": 1424,
+      "ties": 448,
+      "records": 859648,
+      "worst": 0.0
+    },
+    "binary-13": {
+      "flags": [],
+      "tables": 16,
+      "independent": 2,
+      "cases": 448,
+      "edges": 1424,
+      "ties": 448,
+      "records": 859648,
+      "worst": 0.0
+    },
+    "binary-12": {
+      "flags": [],
+      "tables": 16,
+      "independent": 4,
+      "cases": 448,
+      "edges": 1424,
+      "ties": 448,
+      "records": 859648,
+      "worst": 0.0
+    },
+    "multiple-11": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 6294348,
+      "worst": 3.3306690738754696E-16,
+      "table": [
+        [
+          1,
+          64,
+          64
+        ],
+        [
+          64,
+          16,
+          64
+        ],
+        [
+          1,
+          1,
+          16
+        ]
+      ]
+    },
+    "multiple-23": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 6294348,
+      "worst": 3.3306690738754696E-16,
+      "table": [
+        [
+          16,
+          16,
+          0
+        ],
+        [
+          16,
+          64,
+          4
+        ],
+        [
+          4,
+          64,
+          16
+        ]
+      ]
+    },
+    "multiple-7": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 6294348,
+      "worst": 3.3306690738754696E-16,
+      "table": [
+        [
+          4,
+          64,
+          16
+        ],
+        [
+          1,
+          64,
+          64
+        ],
+        [
+          64,
+          16,
+          64
+        ]
+      ]
+    },
+    "multiple-20": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 574848,
+      "worst": 2.220446049250313E-16,
+      "table": [
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          4,
+          16,
+          1
+        ]
+      ]
+    },
+    "multiple-18": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 574848,
+      "worst": 1.6653345369377348E-16,
+      "table": [
+        [
+          16,
+          4,
+          16
+        ],
+        [
+          16,
+          16,
+          0
+        ]
+      ]
+    },
+    "multiple-0": {
+      "flags": [],
+      "tables": 1,
+      "independent": 1,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 6294348,
+      "worst": 3.3306690738754696E-16,
+      "table": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "binary-4": {
+      "flags": [],
+      "tables": 16,
+      "independent": 4,
+      "cases": 448,
+      "edges": 1424,
+      "ties": 448,
+      "records": 859648,
+      "worst": 0.0
+    },
+    "binary-3": {
+      "flags": [],
+      "tables": 16,
+      "independent": 4,
+      "cases": 448,
+      "edges": 1424,
+      "ties": 448,
+      "records": 859648,
+      "worst": 0.0
+    },
+    "binary-6": {
+      "flags": [],
+      "tables": 16,
+      "independent": 2,
+      "cases": 448,
+      "edges": 1424,
+      "ties": 448,
+      "records": 859648,
+      "worst": 0.0
+    },
+    "multiple-10": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 574848,
+      "worst": 1.1102230246251565E-16,
+      "table": [
+        [
+          0,
+          16,
+          16
+        ],
+        [
+          4,
+          1,
+          4
+        ]
+      ]
+    },
+    "binary-10": {
+      "flags": [],
+      "tables": 16,
+      "independent": 4,
+      "cases": 448,
+      "edges": 1424,
+      "ties": 448,
+      "records": 859648,
+      "worst": 0.0
+    },
+    "binary-7": {
+      "flags": [],
+      "tables": 16,
+      "independent": 2,
+      "cases": 448,
+      "edges": 1424,
+      "ties": 448,
+      "records": 859648,
+      "worst": 0.0
+    },
+    "tests": {
+      "tests": 2,
+      "flags": []
+    },
+    "multiple-5": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 6294348,
+      "worst": 2.220446049250313E-16,
+      "table": [
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          16,
+          4,
+          16
+        ]
+      ]
+    },
+    "multiple-12": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 574848,
+      "worst": 5.551115123125783E-17,
+      "table": [
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "multiple-17": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 6294348,
+      "worst": 6.661338147750939E-16,
+      "table": [
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          1,
+          1,
+          16
+        ],
+        [
+          64,
+          0,
+          16
+        ]
+      ]
+    },
+    "multiple-3": {
+      "flags": [],
+      "tables": 1,
+      "independent": 0,
+      "cases": 28,
+      "edges": 89,
+      "ties": 28,
+      "records": 6294348,
+      "worst": 5.551115123125783E-17,
+      "table": [
+        [
+          16,
+          64,
+          4
+        ],
+        [
+          16,
+          0,
+          64
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "audit": {
+    "flags": [],
+    "tests": 2,
+    "worst": 6.661338147750939E-16,
+    "tables": 279,
+    "independent": 64,
+    "cases": 7812,
+    "edges": 24831,
+    "ties": 7812,
+    "records": 101850492
+  },
+  "flags": {}
+}

@@ -21,6 +21,8 @@ When testing the [origin of uncertainty](../foundations/agency/uncertainty/READM
 
 For a [route the observer must discover](../foundations/agency/uncertainty/routes/README.md), state which events precede each choice and who can receive the setting. Charge the observer's private preparations even if they are written in advance. Test copies made before and after the intervention. For repeated uses, compare renewal with persistent faults at equal single-use response. An average reliability measured across preparations need not hold conditional on the record already acquired.
 
+When [exchanging sources and receivers](../foundations/agency/uncertainty/swap/README.md), keep both halves of each local record. Compare new preparations with continued use of the same apparatus. Allow common drift and give a detached receiver the entire permitted past. State what keeps its current reply independent of the private setting, including the setting's preparation. Charge uninformative records, lost trials and the final check. A response to a setting does not identify which path carried it.
+
 In the [three-detector example](../foundations/local_dynamics/entanglement/connectivity/choice/coalition/README.md), neither receiver can infer the sender's setting from its own sign. Their agreement rate depends on that setting. For a no-signalling claim, test the distribution of **every accessible joint record** against changes in settings outside that group, including any accessible apparatus state. State which separations and time windows the claim covers.
 
 ## One evolution, three questions

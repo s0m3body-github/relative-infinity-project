@@ -12,5 +12,5 @@ class Private(TestCase):
 
     def test_horizon(self):
         self.assertEqual(w.price({3:1},8)["blocks"],2)
-        self.assertIsNone(w.price({1:2},8)["blocks"])
+        self.assertIsNone(w.price({1:2},8))
         self.assertEqual(w.price({10:1},100)["blocks"],2)
