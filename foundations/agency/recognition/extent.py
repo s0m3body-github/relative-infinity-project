@@ -97,7 +97,7 @@ def restore(n, b, mode):
 
 
 def formed(n, b, mode, old):
-    flags, stages = [], []
+    flags, stages = [], {}
     g = restore(n, b, mode)
     if ring.measure(g) != old:
         flags.append("prior")

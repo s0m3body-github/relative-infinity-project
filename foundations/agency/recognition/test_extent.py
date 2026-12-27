@@ -5,6 +5,12 @@ from . import extent as e
 
 
 class Size(unittest.TestCase):
+    def test_record_all_rechecks(self):
+        state = e.restore(4, 1, "live")
+        row = e.formed(4, 1, "live", e.ring.measure(state))
+        self.assertEqual(list(row["challenges"]), ["0", "1", "2", "3"])
+        self.assertFalse(row["flags"])
+
     def test_partial(self):
         g = np.array([[[True, True], [True, False], [True, True], [True, False]]])
         tag = np.array([[0, 0, 1, 0]])
