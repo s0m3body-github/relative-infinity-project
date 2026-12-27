@@ -1,0 +1,46 @@
+{
+  "title": "Bound the cost of a finite reversible memory for repeated local repair",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "repair-store-run",
+      "grid": {
+        "part": [
+          "tests",
+          "large",
+          "depth1",
+          "depth2",
+          "depth3",
+          "depth4",
+          "depth5",
+          "F0",
+          "F1",
+          "F2",
+          "F3",
+          "F4",
+          "F5",
+          "F6",
+          "F7",
+          "F8",
+          "P0",
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "repair-store-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
