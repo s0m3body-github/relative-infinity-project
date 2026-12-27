@@ -1,0 +1,2741 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry_study.py": "f1e4b803841ee6fdb461f11781dd111d9f7aa968348dd6a04c8870dcc7ffeab2",
+    "quantum/energy_exchange/assembly/memory/transfer/__init__.py": "282897ab316239d1ebf1efc1906bd0c9055f96fdcb4a7dc921f254c7b7e9aff5",
+    "quantum/energy_exchange/assembly/memory/transfer/protocol.md": "7a54c02d8021069c85898ecdc82e4a8b6ceb4bf68e4bb20600cdd2bd04cc4c10",
+    "quantum/energy_exchange/assembly/memory/transfer/plan-push.json": "e47574c422451f45b3d2c1b968f9cf9ec1ac9a9272776dbf6856995177bb77f4",
+    "quantum/energy_exchange/assembly/memory/transfer/passage.py": "acba62b890c312fd220b148d1196313ac9ecf730c949415fdc9d154f3b1bb773",
+    "quantum/energy_exchange/assembly/memory/transfer/test_passage.py": "fbeac3aac683c981ee47cec72abd9128f59471b98a9549564b82e8fdeb28d7c2",
+    "quantum/energy_exchange/assembly/memory/order.py": "120768f35a53e354280047a43572e443205dbac2e9656bc1f77491f7aa993c5c",
+    "quantum/energy_exchange/assembly/memory/order.json": "019f9710d0f656a30e0cc387b3c21a7ec731100a3724297d1a8fadcb614c3a72",
+    "quantum/energy_exchange/assembly/memory/timing.py": "5bd52ae9527264b1ded35cb12262b592561614051559b5cbec03cfbd09118b48",
+    "quantum/energy_exchange/assembly/memory/timing.json": "6eddcf84e56a0401d048ab5c8f37d61eee2945b75e43e77397479f09dfb7e3b5",
+    "quantum/energy_exchange/assembly/memory/motion.json": "1140ab37958af27d0f24453a0a32480ca4d4307215a9c3ae7a451f2e7d4de13c",
+    "rip_queue/studies/memory-passage.json": "72f7a758182766c6830fdcc08d5bce4fda03cf70ccd4120a2991454ca55103ad",
+    "rip_queue/recipes/memory-passage-run.json": "cd469e8af5dbc8fe35a4dc12cd2ae42ac8f4e5e808bc1ceae58dcf99985e1293",
+    "rip_queue/recipes/memory-passage-score.json": "57aa6f60c536c20c5d9f7404371db9ae089401c098c04d0f9b0b5d31ce61e86d",
+    "quantum/energy_exchange/assembly/memory/transfer/passage_study.py": "f5611bc6f810c96b8ee91aadb7429b0fbe0cad6990c57f0af114e6a9c72f42de",
+    "quantum/energy_exchange/assembly/memory/transfer/passage.json": "1d405403321bf8dd9194a41088b5188dae8483e50b85860552bad8e943b3765a",
+    "quantum/energy_exchange/assembly/memory/transfer/channel.py": "26f8ae6f2b0926c073d1bdac631f5e88718e20332ec80c7a757741a9e024db8b",
+    "quantum/energy_exchange/assembly/memory/transfer/test_channel.py": "9863b6b7df257d56f6927ba622cb1003fd96b0e74be51ba558ec510a7acc1b80",
+    "rip_queue/studies/memory-channel.json": "a08e770e055bcfebc7a8329c8d01321481c0f735640094fd4fb881d6dc96e50a",
+    "rip_queue/recipes/memory-channel-run.json": "92b47a6fa5036418e484e93be242507e1da3396287b8999b7a68a8ace4589946",
+    "rip_queue/recipes/memory-channel-score.json": "f774a05be4d5b57b5d882a612ac60654b3e56191a2983f6a27180d72d9834d98",
+    "quantum/energy_exchange/assembly/memory/transfer/channel_study.py": "6cea64c9be0b683c3e78fb7b1dfb97924e441aaf0520cc7fd4bac07825ca1e13",
+    "quantum/energy_exchange/assembly/memory/transfer/channel.json": "162d43b9296929b17c5f09974986a4b5eb3c24b1264af69ea3a5ac098669dd98",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry-plan.md": "db62f2f3187de2e4bec13152754cddd9f5d0237e2e77b7c0bf045437204067b6",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry-push.json": "20b49e20fb4e28f016026a95874aef37c31f4d5909edccb96c1351843ec2dcd4",
+    "quantum/energy_exchange/assembly/memory/transfer/test_geometry.py": "68ccbf192357358e58d1ebc7bdbaa1d890c8bcbfe4117e197a9d42c364aec560",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry.py": "a9d9d185269ce853a75784a94126df70f4594443874f41aaa2d0ae3a96e4ceda",
+    "rip_queue/studies/memory-geometry.json": "352af59d82a55865c994d1e7e9fb2c2107fd58aec2a90d6cf8bf8e1c9ae7eb5b",
+    "rip_queue/recipes/memory-geometry-run.json": "ed889b0d33206a4985dc630daeb61f92f193bd089dae31e4e730f9aefc45b6ad",
+    "rip_queue/recipes/memory-geometry-score.json": "5570a6fbac910215459f3b4fbe22f7cacd2c0e9b98a0e36a9941b9db84e62775"
+  },
+  "inputs": {
+    "02c0ae66099f41a69bdafaefe005a171": "599504c1f7d3c6954e1ae54bbb9137bb170b884412f98d995c9091a35c82c85a",
+    "09753cc40b6e46ee9bb3dc411901d0ed": "d25859232b1c51e51c1b60400ddd1254673c12c5d17f1bc430aaa92c41c37670",
+    "0ca92352f6114558bbe670e8c3d206f9": "c03ae4ab733b1b472ed8a07f56cba08cf5bbb41f5a781c6ebc4751181cd93d69",
+    "0d96793befcd4dd3ba4e350874f0a4ae": "f38f6145f6835eaf61fff595e494ab1e8d6bfafabfb15d581f11ed198177272d",
+    "1173947c513d449bba862f223de99452": "cd97a964837f252bc7f1142d99a9c21f7dadc2be5284fcd4ec9ac2b6806b6080",
+    "117b2da072e3473197b01b2bda7c22d3": "2ce8d32759cf51f406813a2cb712123dedf7999c90523cbe27b687aac48ad7a1",
+    "1469d4af5939435294087aee9205d4a2": "75988575f1912f9e360f45a63646763489f50d5644aded0fd0e2b33b652a71d3",
+    "176a4739808c4adca12238d0ad07285b": "7cea1f913b4c77530576282bd4ad32bab715ec8a0e428b19f7de03d002572387",
+    "218f89621f6e41318d3bc4df161eb168": "e8cbfc7380578b4c5d75c259644c187ec3fe96dc82331f61705189bffe9b55a3",
+    "2cc805a5237845af8d9b38e98b8d3b86": "dc52d3a053e7f37f65d799b3706dc5347ea65cae23a1f49efe5b57653743f4fe",
+    "2d14a98ec0ee49fdae1dd213a8c8cacd": "a527982b1e9065f74cc28de2cd7a07fe487fac6f36f4514b5de4491f7ff13081",
+    "30d6299c0d4144dab1e658adb3df3c73": "70d2b303efac4f5f8d9dbbabf68ff0087f3112ee1c6aa381e174b364d5b66f9e",
+    "473e8de5cc6c4ce399f3e18c0734c8ed": "9af899ced079d701a25dc393efdd8a214c8c41555527622f4aa91ea4db32a50d",
+    "49c3cca67f7949c1934deacf7581daa0": "68a65e07d43a255ab2060ab665f0008de2adfb2565cc63ac786ffed1f257ff2d",
+    "50c3fb08455142438c6764d60734bf1a": "d97b8e88a6571314fb9740891ff3de7dc6eb9d9f146334ece562b65935e1b1be",
+    "54539c0a57114c7ebd6e1c683eba1047": "5582142280c7123eac2e01e8bcb57b0076fb00a8a1963cdae2ca021149a2e39c",
+    "550b96ff53a04d97ac4ce72b97c9fff8": "89c250bd7261456f2c5f28a542bdce211de94373306188525829ca74a12ec64c",
+    "693011e4244c40948c3afb42cb9bb6d5": "3512bf9766b60ed1ac17c844c9a81833a7c5c05936c3a18192ad6b77d3d38c4a",
+    "6d134d07ac34465e8cbb9bbcac1e350b": "cc6322e159e900d4cdfbcdea1713a18f7413c26af177347af0ddf1fe79dc4005",
+    "7317e64eca844532b6eee5a1e3a45db4": "a864ec958c1ca67822876db6332a54f37ee8b966dbea074ae70d0dcb7e42d77b",
+    "7ea6cf01177145cbac80cf14df41da78": "f238872b3110ad8a80dbd6d5171d5c1647c940319e4c1abcef264536372c634d",
+    "7fd1e6159509443c93bb8d5ae70dcd06": "790c2423b271fb8127e04b20af6d9a901f76cf99047198a24babe993785bf350",
+    "86e45fc37e8144feb7ce711ed2939821": "bf3abb53022b307d791a1d49f6f4c46c8065a90aa2f407c231365f1d23400fab",
+    "8b2fc2948caf4cb1a1742cf45bef0378": "bc9204a3a8e76271ec95b4c71a9bb327c0633d2aa6a1acac313f37294bc7d760",
+    "95544edba51643b2a37b05f9d8778d09": "6bac992aadf9929e35e92d82bca37a3dfc2bf0f48f8e928b753587e2ee4f38d1",
+    "a7de0ab35e9a44d78ad396648b7290da": "049577347e8fef24afe49e7e218e204085fb94588d6d2ef3f71022871bb6e91f",
+    "b11fa8cedb4048dca327286fc56823ba": "e595386e7171ddd384948dc329d6fda407a452298c51f4d127e486fbe650e042",
+    "b289c065698d4bfe98b04edea6b8b3f9": "5056242c8bcaee1b996367a5ba2904c0ead1005cb95d54937baf9c3d603b9d9d",
+    "b95a82bfbc944df09ce51694eea88c59": "f8cd217a0df5a6de46a3279c0cc5f0c1a0f2c41d19a6af7aba17ee295ee3bbeb",
+    "bb54dae1838644318d7dcae35e62e732": "cdf41ed827326e8b759a63781c34f311388061979bd323bef571ce7ab83f7022",
+    "c792887f78e94a378320ae2470b69b66": "2df453091134335173a0ba478026872073aa5c0b1e17b445768b43c7472b1e4a",
+    "cd23242856264cbd91ff7157712f1129": "d87d27b24f69939706cb32f212c8f97daed0c4615c1962b104d3f82413e32bfb",
+    "cd4610ecd1654f79a02f9f01eea3f76e": "e5e86467e53e4cc2516aa9a4ca13a24b8457a0f84a12311c1e0267ab7bb51f66",
+    "d00fdc81f6684ec181907068a86bf625": "11e586705ae5a04f6e2a5e7e5853526dee13e7a46d434d8218db54a0106f3e0c",
+    "e557885bdde4426dbb771b1053ab816f": "0e706408c47470020d2fcc6007c6233c0ae3b1d4dc0ffd057f820aaf1bf8030c",
+    "e6b3534ac5a7467f9aeb6a1647d17173": "3138d5e5bb75dccf8c5e5f166805230e5b1c02f87d64a526d38ca42ddfc4bf60",
+    "ef203e0df0a741bb9111511492b46c3b": "7df2a7f96f06d0e6ea555efa0bf98b951c35147e5ef8ee4e7e16de4ba15396f8",
+    "f2ae8e4da25144208f2318f76d13ae5f": "ea028c77d99d2f22b9ff01879e69f837627c180b9d2b0053f58ed9db0a2a2c08",
+    "fcfc72f2458745c08c9c2583afff2817": "379e1091c1715ec75a36e6a4a1d0ca1dc607bf91866ecfbdad88293a38aaee62",
+    "fde12955f05d4e5bacb5596efd5c7821": "690d69b4b87094669ddee57517a2a658ca81d093bd9c30015f523de96e75cc58",
+    "ffe375711bf24215bba89e61731679c8": "2d54c083815105901ed195bb9c8c38c3a3c7ecb9a38c07f5d1c5a5924b81cdf9"
+  },
+  "results": {
+    "speeds15": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            3,
+            2,
+            4,
+            1
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            1,
+            0,
+            4,
+            3
+          ],
+          "regions": 8,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/34/donor": "1"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            4,
+            2,
+            1,
+            0
+          ],
+          "regions": 66,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "29/800",
+            "gates/13.3/donor": "29/800",
+            "gates/13.3/fresh": "67/12096",
+            "gates/13.3/unrelated": "67/12096",
+            "gates/8.6/donor": "29/800",
+            "gates/9.11/donor": "29/800",
+            "gates/9.11/fresh": "67/12096",
+            "gates/9.11/unrelated": "67/12096",
+            "positions/01/donor": "1/8",
+            "positions/04/donor": "19/80",
+            "positions/12/fresh": "335/6048",
+            "positions/12/right": "335/6048",
+            "positions/12/unrelated": "335/6048"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds7": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            2,
+            1,
+            4,
+            3
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            1,
+            4,
+            3,
+            2,
+            0
+          ],
+          "regions": 14,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/80",
+            "gates/13.3/donor": "3/80",
+            "gates/8.6/donor": "3/80",
+            "gates/9.11/donor": "3/80",
+            "positions/01/donor": "1/4",
+            "positions/04/donor": "1/8"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            2,
+            1,
+            4,
+            0
+          ],
+          "regions": 24,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "2/45",
+            "gates/13.3/donor": "2/45",
+            "gates/8.6/donor": "2/45",
+            "gates/9.11/donor": "2/45",
+            "positions/34/donor": "4/9"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds13": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            3,
+            1,
+            4,
+            2
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            0,
+            4,
+            3,
+            1
+          ],
+          "regions": 8,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/01/donor": "1"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            4,
+            1,
+            2,
+            0
+          ],
+          "regions": 28,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds28": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            0,
+            4,
+            2,
+            3
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            4,
+            1,
+            0,
+            3
+          ],
+          "regions": 8,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/40",
+            "gates/13.3/donor": "3/40",
+            "gates/8.6/donor": "3/40",
+            "gates/9.11/donor": "3/40",
+            "positions/04/donor": "3/4"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            2,
+            0,
+            1,
+            3
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "7/90",
+            "gates/13.3/donor": "7/90",
+            "gates/8.6/donor": "7/90",
+            "gates/9.11/donor": "7/90",
+            "positions/34/donor": "7/9"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds10": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            2,
+            4,
+            1,
+            3
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            0,
+            3,
+            1,
+            4
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            4,
+            0,
+            1,
+            2
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds14": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            3,
+            2,
+            1,
+            4
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/04/donor": "1"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            1,
+            0,
+            3,
+            4
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/34/donor": "1"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            4,
+            2,
+            0,
+            1
+          ],
+          "regions": 30,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/15",
+            "gates/13.3/donor": "1/15",
+            "gates/8.6/donor": "1/15",
+            "gates/9.11/donor": "1/15",
+            "positions/04/donor": "2/3"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds17": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            3,
+            4,
+            2,
+            1
+          ],
+          "regions": 4,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/40",
+            "gates/13.3/donor": "3/40",
+            "gates/8.6/donor": "3/40",
+            "gates/9.11/donor": "3/40",
+            "positions/01/donor": "3/4"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            1,
+            3,
+            4,
+            0
+          ],
+          "regions": 4,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            0,
+            1,
+            3,
+            2
+          ],
+          "regions": 4,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds9": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            2,
+            3,
+            4,
+            1
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            0,
+            1,
+            4,
+            3
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            2,
+            4,
+            1,
+            0
+          ],
+          "regions": 37,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/15",
+            "gates/12.11/fresh": "29/270",
+            "gates/13.3/donor": "1/15",
+            "gates/13.3/fresh": "841/7560",
+            "gates/13.3/unrelated": "29/7560",
+            "gates/8.6/donor": "1/15",
+            "gates/8.6/fresh": "29/270",
+            "gates/9.11/donor": "1/15",
+            "gates/9.11/fresh": "841/7560",
+            "gates/9.11/unrelated": "29/7560",
+            "positions/01/donor": "2/3",
+            "positions/04/fresh": "29/108",
+            "positions/04/right": "29/108",
+            "positions/12/fresh": "29/756",
+            "positions/12/left": "29/756",
+            "positions/12/unrelated": "29/756",
+            "positions/14/fresh": "29/108",
+            "positions/14/right": "29/108",
+            "positions/24/fresh": "29/108",
+            "positions/24/right": "29/108",
+            "positions/34/fresh": "29/108",
+            "positions/34/right": "29/108"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds0": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            1,
+            3,
+            4,
+            0,
+            2
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            1,
+            2,
+            0,
+            4
+          ],
+          "regions": 4,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds27": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            0,
+            3,
+            4,
+            2
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            4,
+            0,
+            3,
+            1
+          ],
+          "regions": 11,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            1,
+            3,
+            2,
+            0
+          ],
+          "regions": 34,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/64",
+            "gates/12.11/fresh": "41/480",
+            "gates/13.3/donor": "3/64",
+            "gates/13.3/fresh": "41/480",
+            "gates/8.6/donor": "3/64",
+            "gates/8.6/fresh": "41/480",
+            "gates/9.11/donor": "3/64",
+            "gates/9.11/fresh": "41/480",
+            "positions/01/donor": "15/32",
+            "positions/04/fresh": "41/192",
+            "positions/04/right": "41/192",
+            "positions/14/fresh": "41/192",
+            "positions/14/right": "41/192",
+            "positions/24/fresh": "41/192",
+            "positions/24/right": "41/192",
+            "positions/34/fresh": "41/192",
+            "positions/34/right": "41/192"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds5": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            1,
+            4,
+            3,
+            2
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/01/donor": "1"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            1,
+            4,
+            2,
+            3,
+            0
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            2,
+            0,
+            4,
+            1
+          ],
+          "regions": 12,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "7/80",
+            "gates/13.3/donor": "7/80",
+            "gates/8.6/donor": "7/80",
+            "gates/9.11/donor": "7/80",
+            "positions/34/donor": "7/8"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds12": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            3,
+            1,
+            2,
+            4
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            0,
+            4,
+            1,
+            3
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            4,
+            1,
+            0,
+            2
+          ],
+          "regions": 13,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "19/360",
+            "gates/13.3/donor": "19/360",
+            "gates/8.6/donor": "19/360",
+            "gates/9.11/donor": "19/360",
+            "positions/04/donor": "19/36"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds16": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            3,
+            4,
+            1,
+            2
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            1,
+            3,
+            0,
+            4
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            0,
+            1,
+            2,
+            3
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds6": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            2,
+            1,
+            3,
+            4
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            1,
+            4,
+            3,
+            0,
+            2
+          ],
+          "regions": 8,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/40",
+            "gates/13.3/donor": "3/40",
+            "gates/8.6/donor": "3/40",
+            "gates/9.11/donor": "3/40",
+            "positions/04/donor": "3/4"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            2,
+            1,
+            0,
+            4
+          ],
+          "regions": 12,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "2/45",
+            "gates/13.3/donor": "2/45",
+            "gates/8.6/donor": "2/45",
+            "gates/9.11/donor": "2/45",
+            "positions/04/donor": "2/9",
+            "positions/34/donor": "2/9"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds24": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            0,
+            2,
+            3,
+            4
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            3,
+            4,
+            0,
+            1
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            1,
+            2,
+            0,
+            3
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds26": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            0,
+            3,
+            2,
+            4
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            4,
+            0,
+            1,
+            3
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            1,
+            3,
+            0,
+            2
+          ],
+          "regions": 21,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds25": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            0,
+            2,
+            4,
+            3
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            3,
+            4,
+            1,
+            0
+          ],
+          "regions": 8,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/18",
+            "gates/13.3/donor": "1/18",
+            "gates/8.6/donor": "1/18",
+            "gates/9.11/donor": "1/18",
+            "positions/01/donor": "5/9"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            1,
+            2,
+            3,
+            0
+          ],
+          "regions": 10,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds30": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            2,
+            0,
+            3,
+            4
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            4,
+            3,
+            0,
+            1
+          ],
+          "regions": 13,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "19/360",
+            "gates/13.3/donor": "19/360",
+            "gates/8.6/donor": "19/360",
+            "gates/9.11/donor": "19/360",
+            "positions/04/donor": "19/36"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            2,
+            1,
+            0,
+            3
+          ],
+          "regions": 14,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/80",
+            "gates/13.3/donor": "3/80",
+            "gates/8.6/donor": "3/80",
+            "gates/9.11/donor": "3/80",
+            "positions/04/donor": "1/8",
+            "positions/34/donor": "1/4"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds21": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            4,
+            2,
+            3,
+            1
+          ],
+          "regions": 4,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            3,
+            0,
+            4,
+            1
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            0,
+            3,
+            2,
+            1
+          ],
+          "regions": 24,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "2/45",
+            "gates/13.3/donor": "2/45",
+            "gates/8.6/donor": "2/45",
+            "gates/9.11/donor": "2/45",
+            "positions/01/donor": "4/9"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds36": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            3,
+            0,
+            2,
+            4
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            0,
+            4,
+            1,
+            2
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            3,
+            1,
+            0,
+            2
+          ],
+          "regions": 22,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/20",
+            "gates/13.3/donor": "1/20",
+            "gates/8.6/donor": "1/20",
+            "gates/9.11/donor": "1/20",
+            "positions/04/donor": "1/4",
+            "positions/34/donor": "1/4"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds20": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            4,
+            2,
+            1,
+            3
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/04/donor": "1"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            3,
+            0,
+            1,
+            4
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            0,
+            3,
+            1,
+            2
+          ],
+          "regions": 8,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds37": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            3,
+            0,
+            4,
+            2
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            0,
+            4,
+            2,
+            1
+          ],
+          "regions": 12,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "7/80",
+            "gates/13.3/donor": "7/80",
+            "gates/8.6/donor": "7/80",
+            "gates/9.11/donor": "7/80",
+            "positions/01/donor": "7/8"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            3,
+            1,
+            2,
+            0
+          ],
+          "regions": 70,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "29/640",
+            "gates/12.11/fresh": "1417/19200",
+            "gates/12.11/unrelated": "17/19200",
+            "gates/13.3/donor": "29/640",
+            "gates/13.3/fresh": "761/10080",
+            "gates/13.3/unrelated": "13/5040",
+            "gates/8.6/donor": "29/640",
+            "gates/8.6/fresh": "1417/19200",
+            "gates/8.6/unrelated": "17/19200",
+            "gates/9.11/donor": "29/640",
+            "gates/9.11/fresh": "761/10080",
+            "gates/9.11/unrelated": "13/5040",
+            "positions/01/fresh": "35/192",
+            "positions/01/left": "35/192",
+            "positions/02/fresh": "35/192",
+            "positions/02/left": "35/192",
+            "positions/03/fresh": "35/192",
+            "positions/03/left": "35/192",
+            "positions/04/fresh": "35/192",
+            "positions/04/left": "35/192",
+            "positions/23/fresh": "13/504",
+            "positions/23/right": "13/504",
+            "positions/23/unrelated": "13/504",
+            "positions/34/donor": "29/64"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds29": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            0,
+            4,
+            3,
+            2
+          ],
+          "regions": 8,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/01/donor": "1"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            4,
+            1,
+            3,
+            0
+          ],
+          "regions": 21,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            2,
+            0,
+            3,
+            1
+          ],
+          "regions": 16,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "5/54",
+            "gates/12.11/fresh": "8/45",
+            "gates/13.3/donor": "5/54",
+            "gates/13.3/fresh": "8/45",
+            "gates/8.6/donor": "5/54",
+            "gates/8.6/fresh": "8/45",
+            "gates/9.11/donor": "5/54",
+            "gates/9.11/fresh": "8/45",
+            "positions/01/fresh": "4/9",
+            "positions/01/left": "4/9",
+            "positions/02/fresh": "4/9",
+            "positions/02/left": "4/9",
+            "positions/03/fresh": "4/9",
+            "positions/03/left": "4/9",
+            "positions/04/fresh": "4/9",
+            "positions/04/left": "4/9",
+            "positions/34/donor": "25/27"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds2": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            1,
+            3,
+            2,
+            4
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            1,
+            4,
+            0,
+            2,
+            3
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            1,
+            4,
+            0,
+            2
+          ],
+          "regions": 11,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "tests": {
+      "tests": 4,
+      "flags": [
+        [
+          "quantum.energy_exchange.assembly.memory.transfer.test_geometry.Geometry.test_calibration",
+          "Traceback (most recent call last):\n  File \"/project/quantum/energy_exchange/assembly/memory/transfer/test_geometry.py\", line 24, in test_calibration\n    self.assertEqual(g.move((1, 1, 1), p.TRI, act), (0, 0, 1))\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/project/quantum/energy_exchange/assembly/memory/transfer/geometry.py\", line 123, in move\n    out[i], out[j] = gate[out[i]][out[j]]\n                     ~~~~~~~~~~~~^^^^^^^^\nIndexError: string index out of range\n"
+        ]
+      ]
+    },
+    "speeds8": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            2,
+            3,
+            1,
+            4
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            0,
+            1,
+            3,
+            4
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            2,
+            4,
+            0,
+            1
+          ],
+          "regions": 15,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds34": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            2,
+            4,
+            0,
+            3
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            0,
+            2,
+            1,
+            4
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            3,
+            0,
+            1,
+            2
+          ],
+          "regions": 8,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/18",
+            "gates/13.3/donor": "1/18",
+            "gates/8.6/donor": "1/18",
+            "gates/9.11/donor": "1/18",
+            "positions/34/donor": "5/9"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds18": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            4,
+            1,
+            2,
+            3
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            1,
+            4,
+            0,
+            3
+          ],
+          "regions": 11,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            0,
+            2,
+            1,
+            3
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds22": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            4,
+            3,
+            1,
+            2
+          ],
+          "regions": 4,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/40",
+            "gates/13.3/donor": "3/40",
+            "gates/8.6/donor": "3/40",
+            "gates/9.11/donor": "3/40",
+            "positions/04/donor": "3/4"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            3,
+            1,
+            0,
+            4
+          ],
+          "regions": 4,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/40",
+            "gates/13.3/donor": "3/40",
+            "gates/8.6/donor": "3/40",
+            "gates/9.11/donor": "3/40",
+            "positions/04/donor": "3/4"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            1,
+            0,
+            2,
+            3
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/40",
+            "gates/13.3/donor": "3/40",
+            "gates/8.6/donor": "3/40",
+            "gates/9.11/donor": "3/40",
+            "positions/34/donor": "3/4"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds4": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            1,
+            4,
+            2,
+            3
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            1,
+            4,
+            2,
+            0,
+            3
+          ],
+          "regions": 4,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/04/donor": "1"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            2,
+            0,
+            1,
+            4
+          ],
+          "regions": 4,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/40",
+            "gates/13.3/donor": "3/40",
+            "gates/8.6/donor": "3/40",
+            "gates/9.11/donor": "3/40",
+            "positions/34/donor": "3/4"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds38": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            3,
+            2,
+            0,
+            4
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/04/donor": "1"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            1,
+            0,
+            2,
+            4
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/34/donor": "1"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            3,
+            2,
+            0,
+            1
+          ],
+          "regions": 66,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "29/800",
+            "gates/13.3/donor": "29/800",
+            "gates/13.3/fresh": "67/12096",
+            "gates/13.3/unrelated": "67/12096",
+            "gates/8.6/donor": "29/800",
+            "gates/9.11/donor": "29/800",
+            "gates/9.11/fresh": "67/12096",
+            "gates/9.11/unrelated": "67/12096",
+            "positions/04/donor": "19/80",
+            "positions/23/fresh": "335/6048",
+            "positions/23/left": "335/6048",
+            "positions/23/unrelated": "335/6048",
+            "positions/34/donor": "1/8"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds33": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            2,
+            3,
+            4,
+            0
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            0,
+            1,
+            4,
+            2
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            2,
+            3,
+            1,
+            0
+          ],
+          "regions": 70,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "29/640",
+            "gates/12.11/fresh": "1417/19200",
+            "gates/12.11/unrelated": "17/19200",
+            "gates/13.3/donor": "29/640",
+            "gates/13.3/fresh": "761/10080",
+            "gates/13.3/unrelated": "13/5040",
+            "gates/8.6/donor": "29/640",
+            "gates/8.6/fresh": "1417/19200",
+            "gates/8.6/unrelated": "17/19200",
+            "gates/9.11/donor": "29/640",
+            "gates/9.11/fresh": "761/10080",
+            "gates/9.11/unrelated": "13/5040",
+            "positions/01/donor": "29/64",
+            "positions/04/fresh": "35/192",
+            "positions/04/right": "35/192",
+            "positions/12/fresh": "13/504",
+            "positions/12/left": "13/504",
+            "positions/12/unrelated": "13/504",
+            "positions/14/fresh": "35/192",
+            "positions/14/right": "35/192",
+            "positions/24/fresh": "35/192",
+            "positions/24/right": "35/192",
+            "positions/34/fresh": "35/192",
+            "positions/34/right": "35/192"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds19": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            4,
+            1,
+            3,
+            2
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            1,
+            4,
+            3,
+            0
+          ],
+          "regions": 13,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/complete": "1/320",
+            "gates/12.11/donor": "7/80",
+            "gates/12.11/fresh": "1/10",
+            "gates/12.11/staged": "1/320",
+            "gates/13.3/complete": "1/320",
+            "gates/13.3/donor": "7/80",
+            "gates/13.3/fresh": "1/10",
+            "gates/13.3/staged": "1/320",
+            "gates/8.6/complete": "1/320",
+            "gates/8.6/donor": "7/80",
+            "gates/8.6/fresh": "1/10",
+            "gates/8.6/staged": "1/320",
+            "gates/9.11/complete": "1/320",
+            "gates/9.11/donor": "7/80",
+            "gates/9.11/fresh": "1/10",
+            "gates/9.11/staged": "1/320",
+            "positions/01/complete": "1/32",
+            "positions/01/donor": "7/8",
+            "positions/01/fresh": "1/32",
+            "positions/01/left": "1/32",
+            "positions/01/staged": "1/32",
+            "positions/02/fresh": "1/32",
+            "positions/02/left": "1/32",
+            "positions/03/fresh": "1/32",
+            "positions/03/left": "1/32",
+            "positions/04/fresh": "1/4",
+            "positions/04/left": "1/32",
+            "positions/04/right": "7/32",
+            "positions/14/fresh": "7/32",
+            "positions/14/right": "7/32",
+            "positions/24/fresh": "7/32",
+            "positions/24/right": "7/32",
+            "positions/34/fresh": "7/32",
+            "positions/34/right": "7/32"
+          },
+          "staged": [
+            {
+              "places": [
+                0,
+                1
+              ],
+              "x": [
+                0,
+                7,
+                8,
+                9,
+                13
+              ],
+              "v": [
+                2,
+                1,
+                4,
+                3,
+                0
+              ],
+              "edges": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  4
+                ]
+              ],
+              "weight": "1/32",
+              "fresh": "D",
+              "donor": "C",
+              "lost": false
+            }
+          ]
+        },
+        {
+          "speeds": [
+            4,
+            0,
+            2,
+            3,
+            1
+          ],
+          "regions": 7,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds31": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            2,
+            0,
+            4,
+            3
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            4,
+            3,
+            1,
+            0
+          ],
+          "regions": 22,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/20",
+            "gates/13.3/donor": "1/20",
+            "gates/8.6/donor": "1/20",
+            "gates/9.11/donor": "1/20",
+            "positions/01/donor": "1/4",
+            "positions/04/donor": "1/4"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            2,
+            1,
+            3,
+            0
+          ],
+          "regions": 34,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/64",
+            "gates/12.11/fresh": "41/480",
+            "gates/13.3/donor": "3/64",
+            "gates/13.3/fresh": "41/480",
+            "gates/8.6/donor": "3/64",
+            "gates/8.6/fresh": "41/480",
+            "gates/9.11/donor": "3/64",
+            "gates/9.11/fresh": "41/480",
+            "positions/01/fresh": "41/192",
+            "positions/01/left": "41/192",
+            "positions/02/fresh": "41/192",
+            "positions/02/left": "41/192",
+            "positions/03/fresh": "41/192",
+            "positions/03/left": "41/192",
+            "positions/04/fresh": "41/192",
+            "positions/04/left": "41/192",
+            "positions/34/donor": "15/32"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds32": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            2,
+            3,
+            0,
+            4
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            0,
+            1,
+            2,
+            4
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            2,
+            3,
+            0,
+            1
+          ],
+          "regions": 28,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds35": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            2,
+            4,
+            3,
+            0
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/40",
+            "gates/13.3/donor": "3/40",
+            "gates/8.6/donor": "3/40",
+            "gates/9.11/donor": "3/40",
+            "positions/01/donor": "3/4"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            0,
+            2,
+            4,
+            1
+          ],
+          "regions": 6,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            3,
+            0,
+            2,
+            1
+          ],
+          "regions": 37,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/15",
+            "gates/12.11/fresh": "29/270",
+            "gates/13.3/donor": "1/15",
+            "gates/13.3/fresh": "841/7560",
+            "gates/13.3/unrelated": "29/7560",
+            "gates/8.6/donor": "1/15",
+            "gates/8.6/fresh": "29/270",
+            "gates/9.11/donor": "1/15",
+            "gates/9.11/fresh": "841/7560",
+            "gates/9.11/unrelated": "29/7560",
+            "positions/01/fresh": "29/108",
+            "positions/01/left": "29/108",
+            "positions/02/fresh": "29/108",
+            "positions/02/left": "29/108",
+            "positions/03/fresh": "29/108",
+            "positions/03/left": "29/108",
+            "positions/04/fresh": "29/108",
+            "positions/04/left": "29/108",
+            "positions/23/fresh": "29/756",
+            "positions/23/right": "29/756",
+            "positions/23/unrelated": "29/756",
+            "positions/34/donor": "2/3"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds1": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            1,
+            2,
+            4,
+            3
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            1,
+            3,
+            4,
+            2,
+            0
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "7/90",
+            "gates/13.3/donor": "7/90",
+            "gates/8.6/donor": "7/90",
+            "gates/9.11/donor": "7/90",
+            "positions/01/donor": "7/9"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            1,
+            2,
+            4,
+            0
+          ],
+          "regions": 7,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds3": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            1,
+            3,
+            4,
+            2
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            1,
+            4,
+            0,
+            3,
+            2
+          ],
+          "regions": 11,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            1,
+            4,
+            2,
+            0
+          ],
+          "regions": 16,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "5/54",
+            "gates/12.11/fresh": "8/45",
+            "gates/13.3/donor": "5/54",
+            "gates/13.3/fresh": "8/45",
+            "gates/8.6/donor": "5/54",
+            "gates/8.6/fresh": "8/45",
+            "gates/9.11/donor": "5/54",
+            "gates/9.11/fresh": "8/45",
+            "positions/01/donor": "25/27",
+            "positions/04/fresh": "4/9",
+            "positions/04/right": "4/9",
+            "positions/14/fresh": "4/9",
+            "positions/14/right": "4/9",
+            "positions/24/fresh": "4/9",
+            "positions/24/right": "4/9",
+            "positions/34/fresh": "4/9",
+            "positions/34/right": "4/9"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds23": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            4,
+            3,
+            2,
+            1
+          ],
+          "regions": 12,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "2/45",
+            "gates/13.3/donor": "2/45",
+            "gates/8.6/donor": "2/45",
+            "gates/9.11/donor": "2/45",
+            "positions/01/donor": "2/9",
+            "positions/04/donor": "2/9"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            3,
+            1,
+            4,
+            0
+          ],
+          "regions": 8,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            1,
+            0,
+            3,
+            2
+          ],
+          "regions": 13,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/complete": "1/320",
+            "gates/12.11/donor": "7/80",
+            "gates/12.11/fresh": "1/10",
+            "gates/12.11/staged": "1/320",
+            "gates/13.3/complete": "1/320",
+            "gates/13.3/donor": "7/80",
+            "gates/13.3/fresh": "1/10",
+            "gates/13.3/staged": "1/320",
+            "gates/8.6/complete": "1/320",
+            "gates/8.6/donor": "7/80",
+            "gates/8.6/fresh": "1/10",
+            "gates/8.6/staged": "1/320",
+            "gates/9.11/complete": "1/320",
+            "gates/9.11/donor": "7/80",
+            "gates/9.11/fresh": "1/10",
+            "gates/9.11/staged": "1/320",
+            "positions/01/fresh": "7/32",
+            "positions/01/left": "7/32",
+            "positions/02/fresh": "7/32",
+            "positions/02/left": "7/32",
+            "positions/03/fresh": "7/32",
+            "positions/03/left": "7/32",
+            "positions/04/fresh": "1/4",
+            "positions/04/left": "7/32",
+            "positions/04/right": "1/32",
+            "positions/14/fresh": "1/32",
+            "positions/14/right": "1/32",
+            "positions/24/fresh": "1/32",
+            "positions/24/right": "1/32",
+            "positions/34/complete": "1/32",
+            "positions/34/donor": "7/8",
+            "positions/34/fresh": "1/32",
+            "positions/34/right": "1/32",
+            "positions/34/staged": "1/32"
+          },
+          "staged": [
+            {
+              "places": [
+                3,
+                4
+              ],
+              "x": [
+                0,
+                4,
+                5,
+                6,
+                13
+              ],
+              "v": [
+                4,
+                1,
+                0,
+                3,
+                2
+              ],
+              "edges": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  3
+                ],
+                [
+                  0,
+                  4
+                ],
+                [
+                  3,
+                  4
+                ]
+              ],
+              "weight": "1/32",
+              "fresh": "E",
+              "donor": "A",
+              "lost": false
+            }
+          ]
+        }
+      ],
+      "flags": []
+    },
+    "speeds11": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            2,
+            4,
+            3,
+            1
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/01/donor": "1"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            2,
+            0,
+            3,
+            4,
+            1
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            4,
+            0,
+            2,
+            1
+          ],
+          "regions": 15,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds39": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            3,
+            2,
+            4,
+            0
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": []
+        },
+        {
+          "speeds": [
+            3,
+            1,
+            0,
+            4,
+            2
+          ],
+          "regions": 8,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/34/donor": "1"
+          },
+          "staged": []
+        },
+        {
+          "speeds": [
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "regions": 272,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "19/400",
+            "gates/12.11/fresh": "187/4320",
+            "gates/12.11/unrelated": "5/864",
+            "gates/13.3/donor": "19/400",
+            "gates/13.3/fresh": "643/15120",
+            "gates/13.3/unrelated": "19/3780",
+            "gates/8.6/donor": "19/400",
+            "gates/8.6/fresh": "187/4320",
+            "gates/8.6/unrelated": "5/864",
+            "gates/9.11/donor": "19/400",
+            "gates/9.11/fresh": "643/15120",
+            "gates/9.11/unrelated": "19/3780",
+            "positions/01/donor": "3/16",
+            "positions/01/fresh": "3/64",
+            "positions/01/left": "3/64",
+            "positions/02/fresh": "3/64",
+            "positions/02/left": "3/64",
+            "positions/03/fresh": "3/64",
+            "positions/03/left": "3/64",
+            "positions/04/donor": "1/10",
+            "positions/04/fresh": "3/32",
+            "positions/04/left": "3/64",
+            "positions/04/right": "3/64",
+            "positions/12/fresh": "19/756",
+            "positions/12/right": "19/756",
+            "positions/12/unrelated": "19/756",
+            "positions/14/fresh": "3/64",
+            "positions/14/right": "3/64",
+            "positions/23/fresh": "19/756",
+            "positions/23/left": "19/756",
+            "positions/23/unrelated": "19/756",
+            "positions/24/fresh": "3/64",
+            "positions/24/right": "3/64",
+            "positions/34/donor": "3/16",
+            "positions/34/fresh": "3/64",
+            "positions/34/right": "3/64"
+          },
+          "staged": []
+        }
+      ],
+      "flags": []
+    }
+  },
+  "audit": {
+    "flags": [],
+    "tests": 4,
+    "cells": 1443,
+    "positions": {
+      "01": {
+        "fresh": "2429/207360",
+        "donor": "21733/207360",
+        "staged": "1/3840",
+        "complete": "1/3840",
+        "unrelated": "0",
+        "left": "2429/207360",
+        "right": "0",
+        "both": "0"
+      },
+      "02": {
+        "fresh": "2429/207360",
+        "donor": "0",
+        "staged": "0",
+        "complete": "0",
+        "unrelated": "0",
+        "left": "2429/207360",
+        "right": "0",
+        "both": "0"
+      },
+      "03": {
+        "fresh": "2429/207360",
+        "donor": "0",
+        "staged": "0",
+        "complete": "0",
+        "unrelated": "0",
+        "left": "2429/207360",
+        "right": "0",
+        "both": "0"
+      },
+      "04": {
+        "fresh": "2429/103680",
+        "donor": "1259/14400",
+        "staged": "0",
+        "complete": "0",
+        "unrelated": "0",
+        "left": "2429/207360",
+        "right": "2429/207360",
+        "both": "0"
+      },
+      "12": {
+        "fresh": "25/20736",
+        "donor": "0",
+        "staged": "0",
+        "complete": "0",
+        "unrelated": "25/20736",
+        "left": "97/181440",
+        "right": "487/725760",
+        "both": "0"
+      },
+      "13": {
+        "fresh": "0",
+        "donor": "0",
+        "staged": "0",
+        "complete": "0",
+        "unrelated": "0",
+        "left": "0",
+        "right": "0",
+        "both": "0"
+      },
+      "14": {
+        "fresh": "2429/207360",
+        "donor": "0",
+        "staged": "0",
+        "complete": "0",
+        "unrelated": "0",
+        "left": "0",
+        "right": "2429/207360",
+        "both": "0"
+      },
+      "23": {
+        "fresh": "25/20736",
+        "donor": "0",
+        "staged": "0",
+        "complete": "0",
+        "unrelated": "25/20736",
+        "left": "487/725760",
+        "right": "97/181440",
+        "both": "0"
+      },
+      "24": {
+        "fresh": "2429/207360",
+        "donor": "0",
+        "staged": "0",
+        "complete": "0",
+        "unrelated": "0",
+        "left": "0",
+        "right": "2429/207360",
+        "both": "0"
+      },
+      "34": {
+        "fresh": "2429/207360",
+        "donor": "21733/207360",
+        "staged": "1/3840",
+        "complete": "1/3840",
+        "unrelated": "0",
+        "left": "0",
+        "right": "2429/207360",
+        "both": "0"
+      }
+    },
+    "average": {
+      "fresh": "1661/172800",
+      "donor": "153989/5184000",
+      "staged": "1/19200",
+      "complete": "1/19200",
+      "unrelated": "5/20736",
+      "left": "1661/345600",
+      "right": "1661/345600",
+      "both": "0"
+    },
+    "gates": {
+      "8.6": {
+        "fresh": "97813/10368000",
+        "donor": "153989/5184000",
+        "staged": "1/19200",
+        "complete": "1/19200",
+        "unrelated": "653/10368000"
+      },
+      "9.11": {
+        "fresh": "1661/172800",
+        "donor": "153989/5184000",
+        "staged": "1/19200",
+        "complete": "1/19200",
+        "unrelated": "5/20736"
+      },
+      "12.11": {
+        "fresh": "97813/10368000",
+        "donor": "153989/5184000",
+        "staged": "1/19200",
+        "complete": "1/19200",
+        "unrelated": "653/10368000"
+      },
+      "13.3": {
+        "fresh": "1661/172800",
+        "donor": "153989/5184000",
+        "staged": "1/19200",
+        "complete": "1/19200",
+        "unrelated": "5/20736"
+      }
+    },
+    "fixed_left": "347261/691200",
+    "fixed_label": "347261/691200",
+    "stages": [
+      {
+        "places": [
+          0,
+          1
+        ],
+        "x": [
+          0,
+          7,
+          8,
+          9,
+          13
+        ],
+        "v": [
+          2,
+          1,
+          4,
+          3,
+          0
+        ],
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "weight": "1/32",
+        "fresh": "D",
+        "donor": "C",
+        "lost": false
+      },
+      {
+        "places": [
+          3,
+          4
+        ],
+        "x": [
+          0,
+          4,
+          5,
+          6,
+          13
+        ],
+        "v": [
+          4,
+          1,
+          0,
+          3,
+          2
+        ],
+        "edges": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "weight": "1/32",
+        "fresh": "E",
+        "donor": "A",
+        "lost": false
+      }
+    ]
+  },
+  "flags": {
+    "tests": [
+      [
+        "quantum.energy_exchange.assembly.memory.transfer.test_geometry.Geometry.test_calibration",
+        "Traceback (most recent call last):\n  File \"/project/quantum/energy_exchange/assembly/memory/transfer/test_geometry.py\", line 24, in test_calibration\n    self.assertEqual(g.move((1, 1, 1), p.TRI, act), (0, 0, 1))\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/project/quantum/energy_exchange/assembly/memory/transfer/geometry.py\", line 123, in move\n    out[i], out[j] = gate[out[i]][out[j]]\n                     ~~~~~~~~~~~~^^^^^^^^\nIndexError: string index out of range\n"
+      ]
+    ]
+  }
+}

@@ -20,8 +20,15 @@ class Geometry(unittest.TestCase):
 
     def test_calibration(self):
         self.assertEqual(len(g.actions()), 4)
-        for act in g.actions():
+        for act in g.actions().values():
             self.assertEqual(g.move((1, 1, 1), p.TRI, act), (0, 0, 1))
+
+    def test_reflection(self):
+        x = (0, 7, 8, 9, 13)
+        v = (2, 1, 4, 3, 0)
+        for direction in (1, -1):
+            e = p.events([direction*r for r in x], [direction*r+5 for r in v])
+            self.assertEqual(g.rename(e, (0, 1)), p.PATH)
 
     def test_actual_law(self):
         for turn in (p.PATH, p.PATH[::-1], p.PATH[:3]):

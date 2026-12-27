@@ -152,7 +152,7 @@ def outcomes(edges, gate):
 
 def trial(v):
     summary = defaultdict(F)
-    staged = []
+    staged, independent = [], []
     cells = 0
     mass = F(0)
     variants = actions()
@@ -180,7 +180,12 @@ def trial(v):
                         summary["gates/"+key+"/"+name] += weight/10
             if signals["staged"]:
                 staged.append(dict(places=places, x=x, v=v, edges=path, weight=str(weight),
-                                   fresh=z["fresh"], donor=z["donor"], lost=z["old_joint"]))
+                                   fresh=z["fresh"], donor=z["donor"], old_joint=z["old_joint"]))
+            if signals["unrelated"]:
+                trace = ["".join(p.push("XXXII", path[:j])[1]) for j in range(len(path)+1)]
+                independent.append(dict(places=places, x=x, v=v, edges=path, weight=str(weight),
+                                        fresh=z["unrelated"], trace=trace, sign=z["products"][0][0]))
     assert mass == 1
     return dict(speeds=v, regions=cells, volume=str(mass),
-                scores={k: str(v) for k, v in sorted(summary.items())}, staged=staged)
+                scores={k: str(v) for k, v in sorted(summary.items())}, staged=staged,
+                independent=independent)
