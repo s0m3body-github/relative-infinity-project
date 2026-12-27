@@ -34,8 +34,17 @@ class Sequence(unittest.TestCase):
         for v in (0., .6, 1.):
             self.assertLess(q.exhaust(.31, v, .03, .07, 4), 1e-12)
 
-    def test_complete_match(self):
-        for h in (0, 1):
-            for m in (0, 1):
-                np.testing.assert_allclose(q.matrix(h, .1, 1., 0., 0.)[:, m],
-                                           q.matrix(h, .1, 1., 0., 0.)@np.eye(2)[m])
+    def test_condition_on_source(self):
+        x = q.matrix(0, .1, .6, .03, 0)
+        # With H=0 the even fractions are .8 and .2 for the two visitor colours.
+        y = np.array([[.96, .01], [.04, .99]])
+        y = np.array([[.97, .03], [.03, .97]])@y
+        np.testing.assert_allclose(x, y)
+        np.testing.assert_allclose(q.matrix(1, .1, .6, .03, 0), x[::-1, ::-1])
+
+    def test_normalization_after_a_long_run(self):
+        for key in q.archive("writes.json"):
+            if key != "tests":
+                p = q.source(key)[0]["even"]["mark"]
+                for start in (0., .5, 1.):
+                    self.assertTrue(0 <= q.track(p, 16384, 1., 0., 0., start) <= 1)

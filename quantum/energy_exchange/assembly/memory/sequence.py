@@ -44,7 +44,8 @@ def matrix(h, p, visibility, noise, switch):
 
 def track(p, count, visibility, noise, switch, start=.5):
     m = matrix(0, p, visibility, noise, switch)
-    return float((np.linalg.matrix_power(m, count)@np.array([1-start, start]))[1])
+    state = np.linalg.matrix_power(m, count)@np.array([1-start, start])
+    return float(state[1]/state.sum())
 
 
 def exhaust(p, v, noise, switch, steps):
@@ -118,7 +119,8 @@ def stopped(key, count):
         t[m, m] -= (r["mark"]+r["intermediate"])/2
         t[1-m, m] += r["mark"]/2
         t[2, m] += r["intermediate"]/2
-    return (np.linalg.matrix_power(t, count)@np.array([.5, .5, 0.])).tolist()
+    state = np.linalg.matrix_power(t, count)@np.array([.5, .5, 0.])
+    return (state/state.sum()).tolist()
 
 
 def screen(key, v, noise, switch):
@@ -180,6 +182,13 @@ def joint(h, m, first, second):
     after = apply(start, 1)
     final = apply(after, 2)
     ret = apply(apply(final, 2, True), 1, True)
+    tagged = final.copy()
+    tagged[1] *= -1
+    phase_return = apply(apply(tagged, 2, True), 1, True)
+    observed_echo = abs(np.vdot(start, phase_return))**2
+    # A retained orthogonal copy of the carrier dephases the two return paths.
+    # The unlabelled return is the equal mixture of the identity and Z experiments.
+    copied_echo = .5*(abs(np.vdot(start, ret))**2+observed_echo)
     spin = final.reshape(2, -1)
     reduced = spin@spin.conj().T
     dist = np.eye(2)[m].copy()
@@ -187,7 +196,9 @@ def joint(h, m, first, second):
         a = dist[bit]*p if h == bit else 0.
         dist[bit] -= a
         dist[1-bit] += a
-    errors = dict(returned=float(np.linalg.norm(ret-start)),
+    errors = dict(returned=float(np.linalg.norm(ret-start)), tagged=abs(observed_echo-(dist[0]-dist[1])**2),
+                  copied=abs(copied_echo-dist@dist),
                   reduced=float(np.linalg.norm(reduced-np.diag(dist))))
     return dict(source=h, carrier=m, visitors=[first, second], p=p, observed=reduced[1, 1].real,
-                forecast=dist[1], checks=errors, flags=[k for k, v in errors.items() if v > 1e-10])
+                forecast=dist[1], phase_echo=observed_echo, copied_echo=copied_echo,
+                checks=errors, flags=[k for k, v in errors.items() if v > 1e-10])

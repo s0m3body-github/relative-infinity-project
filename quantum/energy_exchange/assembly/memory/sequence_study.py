@@ -47,7 +47,7 @@ def review(rows):
                 match=match, target=x["learned"]["accuracy"] >= .95,
                 before=x["plain"], after=x["learned"], flip=x["flipped"], alternating=x["alternating"],
                 joint={k: max(t.get("checks", {}).get(k, 0.) for t in rows.values())
-                       for k in ("reduced", "returned")},
+                       for k in ("reduced", "returned", "tagged", "copied")},
                 stopped=rows["stopped"]["report"]["on-55-512"]["1024"],
                 accurate={j: {s: v["history"]["1024"]["accuracy"] for s, v in data["scans"].items()}
                           for j, data in rows.items() if "scans" in data})
