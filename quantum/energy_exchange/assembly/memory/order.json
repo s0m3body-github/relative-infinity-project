@@ -1,0 +1,1305 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "quantum/energy_exchange/assembly/memory/order_study.py": "f28fca4800fc56cc7f4028f8bd33ba39c9228573f09cb446810a444c4c335ba1",
+    "quantum/energy_exchange/assembly/memory/__init__.py": "9de5d6fe953be6d58165a1df43cf97b9c65ddaddd2f8f886c021e124b8083850",
+    "quantum/energy_exchange/assembly/memory/protocol.md": "6338f8a431625f21bf470bed7fc03c58c1486aec37766b878358ed5e5df80c84",
+    "quantum/energy_exchange/assembly/memory/order-plan.md": "93e02906632f7cebb134a25f1a7ad98b084fa445022ac6606d9168c02f51bc4f",
+    "quantum/energy_exchange/assembly/memory/order-push.json": "f5a9fa3528c30ba1cef2b100f550de7181924bd40f1ff3a7767a5990d1a81d77",
+    "quantum/energy_exchange/assembly/memory/loops.json": "ac2296b935dcda16371fc8ca03d0b7368da9922c840d4b04e5b22476082ad638",
+    "quantum/energy_exchange/assembly/memory/test_order.py": "474261e511dbeb801037483043dae65bab7fe802d6f81a470a9e455a69732a14",
+    "quantum/energy_exchange/assembly/memory/order.py": "120768f35a53e354280047a43572e443205dbac2e9656bc1f77491f7aa993c5c",
+    "rip_queue/studies/memory-order.json": "606d9cbc7503a7d21a9a89b04295a05bbcb6578740aa8267b7bf61437519551a",
+    "rip_queue/recipes/memory-order-run.json": "ae9977b3769ded5ebd5c0b7ff203e7959616a10ac5463f48de6ca32ce3470b26",
+    "rip_queue/recipes/memory-order-score.json": "a7dc4019a644099a8be3808dc42116298b72d7337c1be0a9614f295d3ccc6cfb"
+  },
+  "inputs": {
+    "00a6b0058cee42f7b2feac8bf2e37c8b": "a3bfcb23561a20ffb12d2f5960d422e326757ae42a616aee88d575f9cd4c085d",
+    "06b35699e9d744e093af40bf127b8f91": "b85e82596ca2ded40f050a19ed428c13926d1451e09bc8b915e10a55bd2ac4e2",
+    "0b128f0c3a204980a0a100529b5534d1": "9524ec0b0458c8ff1610cc827bdc51787e7001179a8ecc2f46ecff7ae02681d7",
+    "128393521404434e94a623838efce861": "d156a59a760731246057602cabacf11b7b3de4565ff2e3eadb352e3b924e7b88",
+    "1bd30c68ad4349d2b8493b0bd7aaffb9": "238c1744ab75f790666108a70a66220ecaa4c6e8f97e648742c0ce1d5149e35e",
+    "24d23f9f7b4f42e79db295106f83c97f": "c4919b8ec31f98e47d85eb1ac8d6f29c660aacd31d72f9bea2b1eef24ae53d76",
+    "24ea611e7f1e4678b3cfa5afcf819fd2": "bba3f217c2c9683bcfb96a187eb11f3d76039ede3a3324861fa318397de3fd8c",
+    "26bdeacbfe904c77b096f2f5902673e5": "881a71acb4a1b1682915e1e3508f66b6fb2a574489032fa27b6d9a41d3cab29e",
+    "2b1f31946a5b44939e8944c6a7644d54": "f734e95434fdd5ebfdbde0f09b85992291cc12b0dbf11074fbb2979550b0f415",
+    "42ab7ebdb6464fa997013597928a72d7": "6097adb41f51c04289d80d4e93f5615e531cbab6e91d7d653bcf053526b43732",
+    "49b4125f3fcf41a38166a34c3607de2c": "8c69c323e77c1a5ebb39dbe73c7b2fdd901a42e1778787301be0c3f000a402ae",
+    "4b38f1c27117448b887863816d989073": "5d4f131d07828886d22db94c9a3137a4492740f016e4dce874f3fafc90611e8b",
+    "5d8df9d3bf4b4c0b846b07e0c71f1f67": "42b7676bac285ca39b30e2eef14607994b09dff1fb743450bc41ea1909760f23",
+    "5ec2d6e650e54100a9e234d255b6939e": "4164cd9ec8c8b94783829241568252f6f4eaafb54f0c20eb20fc10073ffc04e0",
+    "6af2ae1ebe59417b9d61dba100e23cec": "720e649976bffce50b0882752a02559082d5b3fa2540ea7e43e79ae9b309dc75",
+    "82ccd74f30514f5089161b4bca48824c": "fe57ba7a96a765d1fa86eec4e5cbc3a72d335edff252b40872a34c883e234b0d",
+    "8b2b2c86fa7b46e7b358027781a0d3f8": "eaeb2ef1dffd877f36a9ec86b51fc622cc7e20d5c5d379c03161899dbac66f34",
+    "a79d588c3e5f4f67a7b65a314f06164d": "fa4a3b41d87891b11219b847ea7bea2da3f53980061ebcf9de033d1b78c85c1d",
+    "a9194333d68d4df19ba9b0f50d4492ad": "82beb0bfe3c29ba77cf1d5353bb9dae2a79fb5d8d9dff21a48782297a53b8ad2",
+    "a922e8a9039c48819d8cea819fcbf97b": "bac86170dd2248f7eca8fa472f93fbe9075c823df1f54b7b7cce95fec2d9d638",
+    "a932e79a30fe4d9ca853091fd9d3f221": "61094ed389dd4c13e437205d3f59895233a7261db6e08a98b28c871578af5941",
+    "aa8659ec77464302b9b2614bd3ced5e5": "e41817d402201572e230cb8975fa5e4898c87bc4fd91120f75321d974ad4302e",
+    "bb07687c55f545a5b212b0861810d086": "d1e65820ef5da29613c17b63a386f35fcdbd3752efb2b0d42b660d43dc1df19a",
+    "c241d9aeeb844676aae05c1396d5eebc": "6fa3b420109047111a4c9771c28c0292ecb040f49fad19fe624e821e815bdedc",
+    "c470cb3331664ff39e9171372fdabbd3": "588e0fe57ac2aa4990ce59bfe9b71d439fd907306beeb71ab9d6bc3bb4a96918",
+    "c6209de9b12f4319a94c418adad7c232": "19bdf1c1468169610afd3b2c6cf7b8edbcf4b23a1232b951f07967cf553b1a76",
+    "ca36171eb4db4e27a230d752b449147c": "33dd9816d6e9dcac8e6c4832ecbd2de6155752eb0940f20e28d418e80b6791eb",
+    "cfed87002ad44487bdf4e053d45e5b6a": "94c67e55d125fdc8c8dce29a9d57b5c5bbec63b035c329b02f0d6008c7a06848",
+    "d9c0cd6ffdbc4977a1653462cd8b8cd5": "85fc771cc9f1b7d55293e30fd1f0fd07d4390f19b116894050a1131d7fb8466f",
+    "dec1e6c99a8a4260a8c74f61bce5f0b5": "0fab49961609acc890e751a7936769e7660bbe7f226a2e294fdb244b2dc5dc87",
+    "eacd53268f93488ba279886afd3ef699": "ea5e91996397e6f04b5a43fd13b17c17ec567dcc9e7c80dde3b996cac3ae705e",
+    "ec5e0a7b575944f2ad4d254ea5c2bdd4": "f04e1ad8c0013e3accdbe311210f7be58ed6153b41297b4485408bdf8ee6ad96",
+    "f554033303734e6099e4b8157b16e230": "c85ae37536896cfbdc2704bb3d386757bca378258b0a853a864c42c7402da0f0"
+  },
+  "results": {
+    "delay8": {
+      "all": {
+        "flights": 32,
+        "retained": 0.25,
+        "read": 0.25,
+        "first_changes": 0.25,
+        "second_changes": null,
+        "flags": []
+      },
+      "single": [
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.5625,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.6875,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.6875,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.8125,
+          "read": 0.8125,
+          "first_changes": 0.5625,
+          "second_changes": null,
+          "flags": []
+        }
+      ],
+      "flights": 160,
+      "flags": []
+    },
+    "delay-7": {
+      "all": {
+        "flights": 32,
+        "retained": 0.5,
+        "read": 0.5,
+        "first_changes": 0.0,
+        "second_changes": null,
+        "flags": []
+      },
+      "single": [
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        }
+      ],
+      "flights": 160,
+      "flags": []
+    },
+    "independent": {
+      "flights": 64,
+      "retained": 0.5,
+      "read": 0.5,
+      "first_changes": 0.5,
+      "second_changes": null,
+      "flags": []
+    },
+    "delay5": {
+      "all": {
+        "flights": 32,
+        "retained": 0.5,
+        "read": 0.5,
+        "first_changes": 0.0,
+        "second_changes": null,
+        "flags": []
+      },
+      "single": [
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        }
+      ],
+      "flights": 160,
+      "flags": []
+    },
+    "delay7": {
+      "all": {
+        "flights": 32,
+        "retained": 0.25,
+        "read": 0.25,
+        "first_changes": 0.25,
+        "second_changes": null,
+        "flags": []
+      },
+      "single": [
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.5625,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.6875,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.6875,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.8125,
+          "read": 0.8125,
+          "first_changes": 0.5625,
+          "second_changes": null,
+          "flags": []
+        }
+      ],
+      "flights": 160,
+      "flags": []
+    },
+    "delay-3": {
+      "all": {
+        "flights": 32,
+        "retained": 0.5,
+        "read": 0.5,
+        "first_changes": 0.0,
+        "second_changes": null,
+        "flags": []
+      },
+      "single": [
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        }
+      ],
+      "flights": 160,
+      "flags": []
+    },
+    "size3": {
+      "by_colour": {
+        "000": {
+          "minimum": 0.6875,
+          "maximum": 0.75,
+          "optimal": 3
+        },
+        "001": {
+          "minimum": 0.875,
+          "maximum": 0.9375,
+          "optimal": 2
+        },
+        "010": {
+          "minimum": 0.875,
+          "maximum": 0.9375,
+          "optimal": 2
+        },
+        "011": {
+          "minimum": 0.875,
+          "maximum": 0.9375,
+          "optimal": 2
+        },
+        "100": {
+          "minimum": 0.875,
+          "maximum": 0.9375,
+          "optimal": 2
+        },
+        "101": {
+          "minimum": 0.875,
+          "maximum": 0.9375,
+          "optimal": 2
+        },
+        "110": {
+          "minimum": 0.875,
+          "maximum": 0.9375,
+          "optimal": 2
+        },
+        "111": {
+          "minimum": 0.6875,
+          "maximum": 0.75,
+          "optimal": 3
+        }
+      },
+      "best": 0.9375,
+      "flights": 512,
+      "flags": []
+    },
+    "one": {
+      "flights": 32,
+      "retained": 0.5,
+      "read": 0.5,
+      "first_changes": 0.0,
+      "second_changes": null,
+      "flags": []
+    },
+    "mute": {
+      "flights": 32,
+      "retained": 1.0,
+      "read": 0.5,
+      "first_changes": 0.5,
+      "second_changes": null,
+      "flags": []
+    },
+    "size1": {
+      "by_colour": {
+        "0": {
+          "minimum": 0.6875,
+          "maximum": 0.6875,
+          "optimal": 1
+        },
+        "1": {
+          "minimum": 0.6875,
+          "maximum": 0.6875,
+          "optimal": 1
+        }
+      },
+      "best": 0.6875,
+      "flights": 32,
+      "flags": []
+    },
+    "arrival": {
+      "flights": 32,
+      "retained": 0.5,
+      "read": 0.5,
+      "first_changes": 3.5,
+      "second_changes": null,
+      "flags": []
+    },
+    "tests": {
+      "tests": 5,
+      "flags": []
+    },
+    "switch": {
+      "flights": 128,
+      "retained": 1.0,
+      "read": 1.0,
+      "first_changes": 0.5,
+      "second_changes": 1.0,
+      "flags": []
+    },
+    "delay-8": {
+      "all": {
+        "flights": 32,
+        "retained": 0.0,
+        "read": 0.0,
+        "first_changes": 0.5,
+        "second_changes": null,
+        "flags": []
+      },
+      "single": [
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.8125,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.8125,
+          "read": 0.8125,
+          "first_changes": 0.9375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.8125,
+          "read": 0.8125,
+          "first_changes": 0.9375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.5625,
+          "read": 0.5625,
+          "first_changes": 0.8125,
+          "second_changes": null,
+          "flags": []
+        }
+      ],
+      "flights": 160,
+      "flags": []
+    },
+    "delay-6": {
+      "all": {
+        "flights": 32,
+        "retained": 0.5,
+        "read": 0.5,
+        "first_changes": 0.0,
+        "second_changes": null,
+        "flags": []
+      },
+      "single": [
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        }
+      ],
+      "flights": 160,
+      "flags": []
+    },
+    "delay2": {
+      "all": {
+        "flights": 32,
+        "retained": 0.5,
+        "read": 0.5,
+        "first_changes": 0.0,
+        "second_changes": null,
+        "flags": []
+      },
+      "single": [
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        }
+      ],
+      "flights": 160,
+      "flags": []
+    },
+    "delay-4": {
+      "all": {
+        "flights": 32,
+        "retained": 0.5,
+        "read": 0.5,
+        "first_changes": 0.0,
+        "second_changes": null,
+        "flags": []
+      },
+      "single": [
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        }
+      ],
+      "flights": 160,
+      "flags": []
+    },
+    "delay1": {
+      "all": {
+        "flights": 32,
+        "retained": 0.5,
+        "read": 0.5,
+        "first_changes": 0.0,
+        "second_changes": null,
+        "flags": []
+      },
+      "single": [
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        }
+      ],
+      "flights": 160,
+      "flags": []
+    },
+    "delay-1": {
+      "all": {
+        "flights": 32,
+        "retained": 1.0,
+        "read": 1.0,
+        "first_changes": 0.5,
+        "second_changes": null,
+        "flags": []
+      },
+      "single": [
+        {
+          "flights": 32,
+          "retained": 1.0,
+          "read": 1.0,
+          "first_changes": 0.5,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 1.0,
+          "read": 1.0,
+          "first_changes": 0.5,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 1.0,
+          "read": 1.0,
+          "first_changes": 0.5,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 1.0,
+          "read": 1.0,
+          "first_changes": 0.5,
+          "second_changes": null,
+          "flags": []
+        }
+      ],
+      "flights": 160,
+      "flags": []
+    },
+    "delay-2": {
+      "all": {
+        "flights": 32,
+        "retained": 0.5,
+        "read": 0.5,
+        "first_changes": 0.0,
+        "second_changes": null,
+        "flags": []
+      },
+      "single": [
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        }
+      ],
+      "flights": 160,
+      "flags": []
+    },
+    "delay4": {
+      "all": {
+        "flights": 32,
+        "retained": 0.5,
+        "read": 0.5,
+        "first_changes": 0.0,
+        "second_changes": null,
+        "flags": []
+      },
+      "single": [
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        }
+      ],
+      "flights": 160,
+      "flags": []
+    },
+    "delay6": {
+      "all": {
+        "flights": 32,
+        "retained": 0.5,
+        "read": 0.5,
+        "first_changes": 0.0,
+        "second_changes": null,
+        "flags": []
+      },
+      "single": [
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        }
+      ],
+      "flights": 160,
+      "flags": []
+    },
+    "delay3": {
+      "all": {
+        "flights": 32,
+        "retained": 0.5,
+        "read": 0.5,
+        "first_changes": 0.0,
+        "second_changes": null,
+        "flags": []
+      },
+      "single": [
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        }
+      ],
+      "flights": 160,
+      "flags": []
+    },
+    "delay0": {
+      "all": {
+        "flights": 32,
+        "retained": 1.0,
+        "read": 1.0,
+        "first_changes": 0.5,
+        "second_changes": null,
+        "flags": []
+      },
+      "single": [
+        {
+          "flights": 32,
+          "retained": 1.0,
+          "read": 1.0,
+          "first_changes": 0.5,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 1.0,
+          "read": 1.0,
+          "first_changes": 0.5,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 1.0,
+          "read": 1.0,
+          "first_changes": 0.5,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 1.0,
+          "read": 1.0,
+          "first_changes": 0.5,
+          "second_changes": null,
+          "flags": []
+        }
+      ],
+      "flights": 160,
+      "flags": []
+    },
+    "flip": {
+      "flights": 32,
+      "retained": 1.0,
+      "read": 0.0,
+      "first_changes": 0.5,
+      "second_changes": null,
+      "flags": []
+    },
+    "repeat": {
+      "flights": 128,
+      "retained": 1.0,
+      "read": 1.0,
+      "first_changes": 0.5,
+      "second_changes": 0.0,
+      "flags": []
+    },
+    "delay-5": {
+      "all": {
+        "flights": 32,
+        "retained": 0.5,
+        "read": 0.5,
+        "first_changes": 0.0,
+        "second_changes": null,
+        "flags": []
+      },
+      "single": [
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        },
+        {
+          "flights": 32,
+          "retained": 0.9375,
+          "read": 0.9375,
+          "first_changes": 0.4375,
+          "second_changes": null,
+          "flags": []
+        }
+      ],
+      "flights": 160,
+      "flags": []
+    },
+    "size2": {
+      "by_colour": {
+        "00": {
+          "minimum": 0.6875,
+          "maximum": 0.75,
+          "optimal": 1
+        },
+        "01": {
+          "minimum": 0.875,
+          "maximum": 0.875,
+          "optimal": 2
+        },
+        "10": {
+          "minimum": 0.875,
+          "maximum": 0.875,
+          "optimal": 2
+        },
+        "11": {
+          "minimum": 0.6875,
+          "maximum": 0.75,
+          "optimal": 1
+        }
+      },
+      "best": 0.875,
+      "flights": 128,
+      "flags": []
+    },
+    "size4": {
+      "by_colour": {
+        "0000": {
+          "minimum": 0.6875,
+          "maximum": 0.75,
+          "optimal": 7
+        },
+        "0001": {
+          "minimum": 0.875,
+          "maximum": 0.9375,
+          "optimal": 6
+        },
+        "0010": {
+          "minimum": 0.875,
+          "maximum": 0.9375,
+          "optimal": 6
+        },
+        "0011": {
+          "minimum": 0.875,
+          "maximum": 1.0,
+          "optimal": 2
+        },
+        "0100": {
+          "minimum": 0.875,
+          "maximum": 0.9375,
+          "optimal": 6
+        },
+        "0101": {
+          "minimum": 0.875,
+          "maximum": 1.0,
+          "optimal": 2
+        },
+        "0110": {
+          "minimum": 0.875,
+          "maximum": 1.0,
+          "optimal": 2
+        },
+        "0111": {
+          "minimum": 0.875,
+          "maximum": 0.9375,
+          "optimal": 6
+        },
+        "1000": {
+          "minimum": 0.875,
+          "maximum": 0.9375,
+          "optimal": 6
+        },
+        "1001": {
+          "minimum": 0.875,
+          "maximum": 1.0,
+          "optimal": 2
+        },
+        "1010": {
+          "minimum": 0.875,
+          "maximum": 1.0,
+          "optimal": 2
+        },
+        "1011": {
+          "minimum": 0.875,
+          "maximum": 0.9375,
+          "optimal": 6
+        },
+        "1100": {
+          "minimum": 0.875,
+          "maximum": 1.0,
+          "optimal": 2
+        },
+        "1101": {
+          "minimum": 0.875,
+          "maximum": 0.9375,
+          "optimal": 6
+        },
+        "1110": {
+          "minimum": 0.875,
+          "maximum": 0.9375,
+          "optimal": 6
+        },
+        "1111": {
+          "minimum": 0.6875,
+          "maximum": 0.75,
+          "optimal": 7
+        }
+      },
+      "best": 1.0,
+      "flights": 2048,
+      "flags": []
+    },
+    "size0": {
+      "by_colour": {
+        "empty": {
+          "minimum": 0.5,
+          "maximum": 0.5,
+          "optimal": 1
+        }
+      },
+      "best": 0.5,
+      "flights": 16,
+      "flags": []
+    },
+    "reverse": {
+      "flights": 32,
+      "retained": 1.0,
+      "read": 0.5,
+      "first_changes": 0.5,
+      "second_changes": null,
+      "flags": []
+    },
+    "blank": {
+      "flights": 32,
+      "retained": 1.0,
+      "read": 0.5,
+      "first_changes": 0.5,
+      "second_changes": null,
+      "flags": []
+    },
+    "normal": {
+      "flights": 32,
+      "retained": 1.0,
+      "read": 1.0,
+      "first_changes": 0.5,
+      "second_changes": null,
+      "flags": []
+    }
+  },
+  "audit": {
+    "flags": [],
+    "tests": 5,
+    "optimum": [
+      0.5,
+      0.6875,
+      0.875,
+      0.9375,
+      1.0
+    ],
+    "flights": 6000,
+    "modes": {
+      "normal": [
+        1.0,
+        1.0,
+        0.5,
+        null
+      ],
+      "blank": [
+        1.0,
+        0.5,
+        0.5,
+        null
+      ],
+      "flip": [
+        1.0,
+        0.0,
+        0.5,
+        null
+      ],
+      "mute": [
+        1.0,
+        0.5,
+        0.5,
+        null
+      ],
+      "one": [
+        0.5,
+        0.5,
+        0.0,
+        null
+      ],
+      "reverse": [
+        1.0,
+        0.5,
+        0.5,
+        null
+      ],
+      "arrival": [
+        0.5,
+        0.5,
+        3.5,
+        null
+      ],
+      "repeat": [
+        1.0,
+        1.0,
+        0.5,
+        0.0
+      ],
+      "switch": [
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "independent": [
+        0.5,
+        0.5,
+        0.5,
+        null
+      ]
+    },
+    "delay": {
+      "8": [
+        0.25,
+        0.9375,
+        0.9375,
+        0.9375,
+        0.8125
+      ],
+      "-7": [
+        0.5,
+        0.9375,
+        0.9375,
+        0.9375,
+        0.9375
+      ],
+      "5": [
+        0.5,
+        0.9375,
+        0.9375,
+        0.9375,
+        0.9375
+      ],
+      "7": [
+        0.25,
+        0.9375,
+        0.9375,
+        0.9375,
+        0.8125
+      ],
+      "-3": [
+        0.5,
+        0.9375,
+        0.9375,
+        0.9375,
+        0.9375
+      ],
+      "-8": [
+        0.0,
+        0.9375,
+        0.8125,
+        0.8125,
+        0.5625
+      ],
+      "-6": [
+        0.5,
+        0.9375,
+        0.9375,
+        0.9375,
+        0.9375
+      ],
+      "2": [
+        0.5,
+        0.9375,
+        0.9375,
+        0.9375,
+        0.9375
+      ],
+      "-4": [
+        0.5,
+        0.9375,
+        0.9375,
+        0.9375,
+        0.9375
+      ],
+      "1": [
+        0.5,
+        0.9375,
+        0.9375,
+        0.9375,
+        0.9375
+      ],
+      "-1": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "-2": [
+        0.5,
+        0.9375,
+        0.9375,
+        0.9375,
+        0.9375
+      ],
+      "4": [
+        0.5,
+        0.9375,
+        0.9375,
+        0.9375,
+        0.9375
+      ],
+      "6": [
+        0.5,
+        0.9375,
+        0.9375,
+        0.9375,
+        0.9375
+      ],
+      "3": [
+        0.5,
+        0.9375,
+        0.9375,
+        0.9375,
+        0.9375
+      ],
+      "0": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "-5": [
+        0.5,
+        0.9375,
+        0.9375,
+        0.9375,
+        0.9375
+      ]
+    }
+  },
+  "flags": {}
+}
