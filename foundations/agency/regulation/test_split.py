@@ -31,4 +31,9 @@ class Access(unittest.TestCase):
         self.assertFalse(row["flags"])
         self.assertEqual(row["error"][0], "1")
         self.assertEqual(row["active"][1][0], 4096)
-        self.assertEqual(row["borrowed"][1], [0]*11)
+        # Active includes the error at the forced stage. Borrowed counts
+        # only subsequent actions, e.g. ten after stage two of twelve.
+        self.assertEqual(len(row["active"][1]), 11)
+        self.assertEqual(row["borrowed"][1], [0]*10)
+        for t, later in enumerate(row["borrowed"]):
+            self.assertEqual(later, [0]*(12-t-1))
