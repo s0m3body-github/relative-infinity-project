@@ -22,6 +22,8 @@ An objective law could determine each next state or specify computable probabili
 
 Hajduch further asks whether an individual emerges by regulating how elementary alternatives influence its own future. A remembered error can open or close a route by which the next fluctuation affects an action. [Experiments with regulated uncertainty](../agency/regulation/README.md) distinguish this feedback from a supply of unpredictable inputs. They also exhibit a deterministic replay that retains the feedback. Which physical histories, if any, carry a unified subjective perspective remains an independent question.
 
+In this conjecture, elementary freedom supplies possible alternatives. Integration lets a system relate what it remembers doing to what it senses next. Continuity preserves useful distinctions and self-regulation changes which alternatives can affect future actions. The [self-recognition tests](../agency/recognition/README.md) keep these four questions distinct. They show how an organized group can recognize its own influence and retain a working boundary under stated physical assumptions. Whether such a group has a unified perspective remains a founding conjecture.
+
 ### What changes in the 5D proposal
 
 The [earlier 5D model](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice) starts with three spatial dimensions, a fourth **computational** dimension and a fifth called **gravitational potential**. We keep the question of what sets the rate of physical change open. We can test a proposed mechanism without first settling how many dimensions nature has.

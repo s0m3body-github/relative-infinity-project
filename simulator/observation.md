@@ -99,6 +99,8 @@ Distinguish a revisable record that eventually stabilizes, a request issued by a
 
 When an observer controls how a new input affects its own action, distinguish replay of that input from replay of what passed the gate. Preserve the local feedback and then cut it at equal mean reward. [One-bit interventions](../foundations/agency/regulation/controller.md) can distinguish the histories. [Timed returns](../foundations/agency/regulation/boundary.md) can also give different boundaries from the endpoint partition. Account for all copies available before the next preparation, including [information present only jointly](../foundations/agency/regulation/handoff.md).
 
+For [self-recognition](../foundations/agency/recognition/return.md), record what the observer remembers emitting and what reaches it afterwards. Compare a real return with a shared earlier preparation that leaves the same ordinary record. Change the emission after storage. Keep the final decision distinct from the evidence that informed it. For [self-established contacts](../foundations/agency/recognition/ring.md), score payload propagation independently and test which group properties can also be measured by a site.
+
 ## Which physical distinctions can we remove?
 
 Martin Hajduch adds a fourth question to Obj, Obs and Infer. **What physical intervention can turn an inaccessible distinction into an accessible record?** Implement that intervention as dynamics within Obj. Include the preparation, alignment, energy, disturbance and possible reuse of the apparatus. Merely granting the decoder more variables cannot establish physical accessibility.

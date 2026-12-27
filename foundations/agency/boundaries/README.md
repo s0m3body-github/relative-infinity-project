@@ -2,6 +2,8 @@
 
 [Agency investigation](../README.md) · [Prediction before the tests](protocol.md) · [Assumptions](inventory.json) · [Runs and reproduction](runs.md)
 
+The [anonymous contact experiment](../recognition/ring.md) lets identical sites select and maintain their own contacts. The [size reading](../recognition/extent.md) then asks which facts the sites can discover without an external component map.
+
 **A group of four continuously connected predictive cells can appear to be one unit, two pairs or four independent cells.** The answer changes with the instant at which the experimenter looks. What can be inferred depends on which actions were recorded, what the experimenter could disturb and whether the receiver could retain the evidence.
 
 ### A physical question with a limited answer

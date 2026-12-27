@@ -38,3 +38,5 @@ We also tested a switch **before measurement** in the [isolated-station model](s
 A physical test would need independent bounds on the availability of prior records, the setting deadlines, communication and reset costs. The [earlier report comparisons](../reports.md) remain separate evidence about reported experience.
 
 A firm, considered decision can close an otherwise useful gate. Any score that rewards sheer unpredictability risks ranking a loss of control above deliberate restraint. Keep the five questions separate until an independent observation tells us how to combine them.
+
+The [recognition study](../recognition/README.md) adds a test that deliberately discards all information about the private probe from the decision. It compares memory with actual consequences, then removes the supplied group boundary and asks the sites to establish one themselves.

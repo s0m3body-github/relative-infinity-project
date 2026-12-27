@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/project/foundations/agency/recognition/extent_study.py", line 42, in <module>
+    run("agency-extent", PARTS, FILES, evaluate, review)
+  File "/project/synthesis/consolidation/world/relational/reflector/batch.py", line 26, in run
+    row = evaluate(part)
+          ^^^^^^^^^^^^^^
+  File "/project/foundations/agency/recognition/extent_study.py", line 25, in evaluate
+    return e.formed(int(n), int(b), mode, old)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/project/foundations/agency/recognition/extent.py", line 126, in formed
+    stages[str(t)] = dict(unilateral=int(unilateral.sum()), wrong_worlds=int(bad.any(axis=1).sum()),
+    ~~~~~~^^^^^^^^
+TypeError: list indices must be integers or slices, not str
