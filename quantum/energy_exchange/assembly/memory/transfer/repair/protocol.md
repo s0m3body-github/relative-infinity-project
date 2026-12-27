@@ -1,0 +1,19 @@
+# Can the moving memory repair its own phase errors?
+
+27 December 2026 UTC. [Selected orbit](../ring.md) · [Earlier tests of loss](../dependence.md). Keep the trajectories and gate fixed. Use speeds $(1,2,3,5)$ and gaps $(5,17,3,3)/28$ on a ring. On every crossing both spins receive the same $G=(R_x(\pi/2)\otimes R_x(\pi/2))CZ$. Each participant then suffers an independent Z flip with probability $r$. Read the return of a Bell half to 0 at period 12 and separately read the earlier three-spin X parity on 0 at period 11. Use the original relative phase and both time origins. Every result includes failures.
+
+## First try
+
+Enlarge each particle's internal spin to $n$ spins. At a meeting apply the original G to each aligned pair with no change of angles, orientations or path controls. The local code is the same on every body and must stay a code under every such gate. Assume a stabilizer subspace for one logical qubit. Even asking for correction of an unknown single phase error should require at least seven spins. Test this necessary condition by enumerating the induced binary row spaces up to seven and independently checking single-error recovery. Keep the known [Steane code](https://errorcorrectionzoo.org/c/steane) distinct from the question about this particular gate. A negative-control phase repetition code can store without providing the same interaction.
+
+Take the simplex rows given by the three bits of the seven nonzero binary columns. Use the equal superposition over their span for logical zero and the **negative** equal superposition of its complement for logical one. Predict that the unchanged physical gate acts as exactly the original logical G up to a common phase. Test all four two-body basis states and superpositions by direct amplitudes, the other choice of sign, a misaligned rail and a miscalibrated gate.
+
+Extract the three X checks into local clean two-state memories. Conditional on the three-bit value $s\ne0$, apply Z on column $s$. This is a fixed interaction, with no error labels available. Verify the joint amplitudes including unread outputs, inverse operations, erasure of the wrong spin and phase coherence. Keep failures involving two errors and a whole-body replacement. Compare the original observer and the same detector following a local read operation.
+
+## Competing schedules on the same orbit
+
+1. Original single spin, including all earlier probability points, the 13 dependency cuts and active phase counts 142, 160, 80 and 80.
+2. Seven aligned spins. At the final read only, do the three X and three Z checks on the receiving body. Price contamination elsewhere and test whether a **single** fault anywhere is correctable. Separately test a receiver that uses only phase checks.
+3. Repair each participant just after each crossing. No other clock or inspection input. Assume clean operations in this arm and charge all ancillary state, controls and outputs. A single phase flip in each participant at every encounter should be harmless under these assumptions. Resolve this separately from statistically independent flips and perfectly correlated flips. Check fault propagation through the complete sequence, including all single Pauli locations and the original undamaged transfer.
+
+Compare the full noise range including $r=0.001,0.01$ and the earlier severe controls, with an independent route calculation and a separately checked amplitude implementation. Account for disorder in the syndrome hardware, a common phase error across a body, a mismatched physical layer, and coherent error. Keep any result that worsens recovery. A finite source of low-entropy states must be identified. No feedback operation can read H, the reference, an error record in the environment or an inspection log. A different recovery family or a different resource budget needs a separate claim.
