@@ -1,0 +1,15 @@
+# Can regulation change future susceptibility without changing mean reward?
+
+Extension to the [first plan](protocol.md) before the regulator trials. Start with three zero bits $M,D,E$ holding last target, last change and error after quiet training. The action is $M\oplus D\oplus(E Z)$. The comparator sends the error after commitment. Set $M'$ to action XOR error, $D'=M\oplus M'$ and $E'$ to error. Twelve actions. Let $s_t$ indicate a change of regime, including the first transition away from the training regime. Then $E'=s_t\oplus E Z$. For independent Bernoulli alternatives with parameter $q$, predict
+
+$$
+p_{t+1}=s_t+(1-2s_t)q p_t,\quad p_0=0 .
+$$
+
+Forcing the alternative at $t$ should change the action $k$ steps later with probability $p_t q^k$ when later alternatives are coupled identically. For a fair source, borrowing an independent trajectory's recorded openings from the same regime schedule should retain each mean reward but cut that persistence. Keep joint action distributions. Compare a change to the true target at each single time using the same raw tape versus replay of post-gate pulses from the original history.
+
+* The deterministic benchmark keeps the gate shut. Also force inversion on error. Search all 256 deterministic action tables on the three memory bits with the same update. Select by total correct actions on block sizes 1, 2, 4 and the constant controls, breaking ties by smallest integer. Reserve 3 and 6 for transfer. Keep both starting regimes and report every result.
+* The finite source uses the top bit of a four-bit register, then replaces its value $x$ by $(5x+1)$ modulo 16. Test every starting state. Reserve four source bits on all devices in addition to the three controller bits. A fresh supply, prepared tape or pair preparation remains extra, with its own source cost.
+* For measured input prepare a balanced qubit and read in the computational basis. In the distributed design each module permits its fair binary event to affect its outgoing bit exactly when the error gate is open. The left module passes the gate to the right, which returns its perturbed $D$. The left combines this with its own perturbed $M$ and later sends the learned change to the right. Disable each of these routes separately. With an ideal coherent pair $(|00\rangle+e^{i\phi}|11\rangle)/\sqrt2$ and both outputs measured in the X basis the effective alternative is their XOR. Test $0,\pi/3,\pi/2,2\pi/3,\pi$ with intact phase and unread complete dephasing. Compare fixed one-port marginals, action probabilities and exact classical parity kernels. Time slots must accommodate both directions, the comparator and the slowest preparation. No measured time, energy or gate precision is assigned to these ideal controls.
+
+On the shared classical input interface no agent receives latent labels. No claim is made about operations on unused quantum systems or a private tape's physical storage. Decoding an action and measuring a change in its probability is a task-dependent readout. The simulator never labels an experience.
