@@ -1,0 +1,31 @@
+{
+  "title": "Move the ring seam at fixed bandwidth and flight time",
+  "description": "Move the ring seam at fixed bandwidth and flight time",
+  "memory_class": "medium",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "middle-plain",
+        "middle-shift",
+        "middle-hop",
+        "large-plain",
+        "large-shift",
+        "large-hop",
+        "away-plain",
+        "away-shift",
+        "away-hop"
+      ],
+      "default": "middle-plain"
+    }
+  },
+  "steps": [
+    {
+      "name": "Move the ring seam at fixed bandwidth and flight time",
+      "module": "quantum.energy_exchange.assembly.size_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

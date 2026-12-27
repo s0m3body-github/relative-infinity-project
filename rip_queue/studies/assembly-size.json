@@ -1,0 +1,30 @@
+{
+  "title": "Move the ring seam at fixed bandwidth and flight time",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "assembly-size-run",
+      "grid": {
+        "part": [
+          "middle-plain",
+          "middle-shift",
+          "middle-hop",
+          "large-plain",
+          "large-shift",
+          "large-hop",
+          "away-plain",
+          "away-shift",
+          "away-hop"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "assembly-size-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
