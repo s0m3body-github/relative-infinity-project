@@ -1,0 +1,70 @@
+{
+  "title": "Limit the information in all released degrees of freedom of a weakly disturbed moving memory",
+  "description": "Limit the information in all released degrees of freedom of a weakly disturbed moving memory",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "uniform-0",
+        "uniform-1",
+        "uniform-2",
+        "uniform-3",
+        "uniform-4",
+        "uniform-5",
+        "uniform-6",
+        "uniform-7",
+        "uniform-8",
+        "uniform-9",
+        "uniform-10",
+        "uniform-11",
+        "pair-0",
+        "pair-1",
+        "pair-2",
+        "pair-3",
+        "pair-4",
+        "pair-5",
+        "pair-6",
+        "pair-7",
+        "pair-8",
+        "pair-9",
+        "pair-10",
+        "pair-11",
+        "small-0",
+        "small-1",
+        "small-2",
+        "small-3",
+        "small-4",
+        "small-5",
+        "small-6",
+        "small-7",
+        "small-8",
+        "small-9",
+        "small-10",
+        "small-11",
+        "laps-1",
+        "laps-2",
+        "laps-3",
+        "laps-4",
+        "laps-5",
+        "laps-6",
+        "laps-7",
+        "laps-8",
+        "laps-9",
+        "laps-10",
+        "laps-11"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evolve and read the prepared systems",
+      "module": "foundations.agency.uncertainty.witness.scope_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Price a hidden test of the seven-setting prediction limit under trial feedback",
+  "description": "Price a hidden test of the seven-setting prediction limit under trial feedback",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "predictable",
+        "any-1",
+        "any-2",
+        "any-4",
+        "any-8",
+        "any-16",
+        "any-64",
+        "sum-1",
+        "sum-2",
+        "sum-4",
+        "sum-8",
+        "sum-16",
+        "sum-64",
+        "feedback-1",
+        "feedback-2",
+        "feedback-4",
+        "feedback-8",
+        "feedback-16",
+        "feedback-64"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evolve and read the prepared systems",
+      "module": "foundations.agency.uncertainty.witness.trials_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

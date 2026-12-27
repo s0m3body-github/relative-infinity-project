@@ -1,0 +1,779 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/uncertainty/witness/trials_study.py": "de1c98c2c073b1bfbe0e596bb765f918a2b3d99bf3428ceb569beeb6ba5168a1",
+    "quantum/energy_exchange/assembly/memory/transfer/__init__.py": "282897ab316239d1ebf1efc1906bd0c9055f96fdcb4a7dc921f254c7b7e9aff5",
+    "quantum/energy_exchange/assembly/memory/transfer/protocol.md": "7a54c02d8021069c85898ecdc82e4a8b6ceb4bf68e4bb20600cdd2bd04cc4c10",
+    "quantum/energy_exchange/assembly/memory/transfer/plan-push.json": "e47574c422451f45b3d2c1b968f9cf9ec1ac9a9272776dbf6856995177bb77f4",
+    "quantum/energy_exchange/assembly/memory/transfer/passage.py": "acba62b890c312fd220b148d1196313ac9ecf730c949415fdc9d154f3b1bb773",
+    "quantum/energy_exchange/assembly/memory/transfer/test_passage.py": "fbeac3aac683c981ee47cec72abd9128f59471b98a9549564b82e8fdeb28d7c2",
+    "quantum/energy_exchange/assembly/memory/order.py": "120768f35a53e354280047a43572e443205dbac2e9656bc1f77491f7aa993c5c",
+    "quantum/energy_exchange/assembly/memory/order.json": "019f9710d0f656a30e0cc387b3c21a7ec731100a3724297d1a8fadcb614c3a72",
+    "quantum/energy_exchange/assembly/memory/timing.py": "5bd52ae9527264b1ded35cb12262b592561614051559b5cbec03cfbd09118b48",
+    "quantum/energy_exchange/assembly/memory/timing.json": "6eddcf84e56a0401d048ab5c8f37d61eee2945b75e43e77397479f09dfb7e3b5",
+    "quantum/energy_exchange/assembly/memory/motion.json": "1140ab37958af27d0f24453a0a32480ca4d4307215a9c3ae7a451f2e7d4de13c",
+    "rip_queue/studies/memory-passage.json": "72f7a758182766c6830fdcc08d5bce4fda03cf70ccd4120a2991454ca55103ad",
+    "rip_queue/recipes/memory-passage-run.json": "cd469e8af5dbc8fe35a4dc12cd2ae42ac8f4e5e808bc1ceae58dcf99985e1293",
+    "rip_queue/recipes/memory-passage-score.json": "57aa6f60c536c20c5d9f7404371db9ae089401c098c04d0f9b0b5d31ce61e86d",
+    "quantum/energy_exchange/assembly/memory/transfer/passage_study.py": "f5611bc6f810c96b8ee91aadb7429b0fbe0cad6990c57f0af114e6a9c72f42de",
+    "quantum/energy_exchange/assembly/memory/transfer/passage.json": "1d405403321bf8dd9194a41088b5188dae8483e50b85860552bad8e943b3765a",
+    "quantum/energy_exchange/assembly/memory/transfer/channel.py": "26f8ae6f2b0926c073d1bdac631f5e88718e20332ec80c7a757741a9e024db8b",
+    "quantum/energy_exchange/assembly/memory/transfer/test_channel.py": "9863b6b7df257d56f6927ba622cb1003fd96b0e74be51ba558ec510a7acc1b80",
+    "rip_queue/studies/memory-channel.json": "a08e770e055bcfebc7a8329c8d01321481c0f735640094fd4fb881d6dc96e50a",
+    "rip_queue/recipes/memory-channel-run.json": "92b47a6fa5036418e484e93be242507e1da3396287b8999b7a68a8ace4589946",
+    "rip_queue/recipes/memory-channel-score.json": "f774a05be4d5b57b5d882a612ac60654b3e56191a2983f6a27180d72d9834d98",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry-first.json": "d3d15e3066cc3ebe3eeff84234a1eb1d4d801e645d638376f6ef24da54cc7d9c",
+    "quantum/energy_exchange/assembly/memory/transfer/channel_study.py": "6cea64c9be0b683c3e78fb7b1dfb97924e441aaf0520cc7fd4bac07825ca1e13",
+    "quantum/energy_exchange/assembly/memory/transfer/channel.json": "162d43b9296929b17c5f09974986a4b5eb3c24b1264af69ea3a5ac098669dd98",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry-plan.md": "db62f2f3187de2e4bec13152754cddd9f5d0237e2e77b7c0bf045437204067b6",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry-push.json": "20b49e20fb4e28f016026a95874aef37c31f4d5909edccb96c1351843ec2dcd4",
+    "quantum/energy_exchange/assembly/memory/transfer/test_geometry.py": "601b8da8f931cd67700aea679746817e011116ed51d7a2ae190dcdd8ef0ba5f3",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry.py": "138e30d5b8afff1a6ddbb5d52c21a91e08db812dd492065e83d435896c87e07c",
+    "rip_queue/studies/memory-geometry.json": "352af59d82a55865c994d1e7e9fb2c2107fd58aec2a90d6cf8bf8e1c9ae7eb5b",
+    "rip_queue/recipes/memory-geometry-run.json": "ed889b0d33206a4985dc630daeb61f92f193bd089dae31e4e730f9aefc45b6ad",
+    "rip_queue/recipes/memory-geometry-score.json": "5570a6fbac910215459f3b4fbe22f7cacd2c0e9b98a0e36a9941b9db84e62775",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry_study.py": "85ee5a38efc3e7b70998dea29b985cfbb77532f75b62fa1561ba06665cda10e7",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry.json": "6047303cddc59c1b7bd6485956784e728c2353165be52852c38e9aa898db82a4",
+    "quantum/energy_exchange/assembly/memory/transfer/return-plan.md": "eef5f0a4b5d565b56b5549c780e828b3d1a12a42a98c34a3840768aebc5f190d",
+    "quantum/energy_exchange/assembly/memory/transfer/return-push.json": "18c93ca7213ac559ad13b6f2bc184ccb67c804f580abadc5a48d8940a5b23f29",
+    "quantum/energy_exchange/assembly/memory/transfer/test_ring.py": "12e18cfe5cc9051fd0ad4fd6ba679e0600b405f053bdfe92adf0e909746d05ce",
+    "quantum/energy_exchange/assembly/memory/transfer/ring.py": "3bc8aef0ee0606af3ef775f23353cb28de4625d19a4034e6f1a3b740cebb28b7",
+    "rip_queue/studies/memory-return.json": "fe6e67d12f40a83f911628fca3616557748e9f0436db895ffc0a34bbc0898cb9",
+    "rip_queue/recipes/memory-return-run.json": "e2871880491712cabc11f1453b41d3a05847eae6a69d6ca5866536d5cb32fb16",
+    "rip_queue/recipes/memory-return-score.json": "8cd5c11a7d04e57a41776abda320890b14707bbd8577ea96e87789cb109c8502",
+    "quantum/energy_exchange/assembly/memory/transfer/ring_study.py": "13972902e5476129e8c960f55426ce01f4ccb2b927ca8ba0a6a193ad8dc19900",
+    "quantum/energy_exchange/assembly/memory/transfer/ring.json": "229218d282d7e48e08a8000f8d269e2dad85bf2965aef9effdcd96a825f3af1b",
+    "quantum/energy_exchange/assembly/memory/transfer/handoff-plan.md": "18ded05d55d643c9f274f36093879ea7eddaf897e4e70e761559d5fd391578e5",
+    "quantum/energy_exchange/assembly/memory/transfer/handoff-push.json": "2b2feb916a653056bef8643ec88e2493404279debe881af73adde0bfcc7935ae",
+    "quantum/energy_exchange/assembly/memory/transfer/test_handoff.py": "50d930651b13c4573df54ff143f46eda8460a64f98e8bb9947c9df11c191f89c",
+    "quantum/energy_exchange/assembly/memory/transfer/handoff.py": "d0f4b81181954c34dcfe346653ca2adc3d3219fcec9f63644fcad5b41a4462c2",
+    "rip_queue/studies/memory-handoff.json": "e612bc34803149d7df98ed200fb44505c1f2f7840838c9747f098e19c6d6d32c",
+    "rip_queue/recipes/memory-handoff-run.json": "feabb6921982e3e9628afb445fcbcb63222a7f830db5aa1ff3cd28d099f98f44",
+    "rip_queue/recipes/memory-handoff-score.json": "c0836509e18294fbf053ceed9a3d85f0546ffb1e9e2f53ef9782c6cdc826a03d",
+    "quantum/energy_exchange/assembly/memory/transfer/handoff_study.py": "18dd7da14987e16f270a604b23b924ad0254eb97748cbafe1fa41f202e17a359",
+    "quantum/energy_exchange/assembly/memory/transfer/handoff.json": "966af7868ae4ee645aa09c03c34da69b7c89a53e6ec812f5c44e253d5cae62bb",
+    "quantum/energy_exchange/assembly/memory/transfer/dependence-plan.md": "4f9e330a45eda923923ba9a858982a3c47ac4256ea3b51b962250f141a1a8b45",
+    "quantum/energy_exchange/assembly/memory/transfer/dependence-push.json": "d02250b45682a267b867d13d869c6da40612bd72664ed725c684ac5e6cfdae14",
+    "quantum/energy_exchange/assembly/memory/transfer/test_dependence.py": "0dc5fee6f29ebea3e2ee50de846b1d57a452aaac62d1e1061731f6a0737a4f12",
+    "quantum/energy_exchange/assembly/memory/transfer/dependence.py": "d5aff625bfefacf77a741079d201e3de66b539da9741cca31a51d65c764d8f99",
+    "rip_queue/studies/memory-dependence.json": "b42f0393e102dfc8407e8d783cf6123da928a8d75269ba718f7e01fb40160911",
+    "rip_queue/recipes/memory-dependence-run.json": "fab9b9b7c52b8126c3eb77e67e909f47fe32e237cdb896e153c1d17037434eba",
+    "rip_queue/recipes/memory-dependence-score.json": "d4fa16ba3a4697f3b6b5afc93fd96d965ddfb170c22f83b78b4356d90290e171",
+    "quantum/energy_exchange/assembly/memory/transfer/dependence_study.py": "b5cc46d0a600df0e45c4ca603eb87063f24ada92e1b748386a46932adcd508ac",
+    "quantum/energy_exchange/assembly/memory/transfer/dependence.json": "924d7dc3f3623e3ed553f598a674551c56ba79a3338c2ce76caae8e50354cbc8",
+    "foundations/agency/uncertainty/courier/__init__.py": "c01eb45ee5074839a101dbfd53a7b78b102b4f48367bfa7071ebeb3d7b71605a",
+    "foundations/agency/uncertainty/courier/protocol.md": "4b43b591edfe3f9a4cefd99a744a339941725ace9dc7208d220a5f53435f847d",
+    "foundations/agency/uncertainty/courier/plan-push.json": "a002d786449d5f3fe17fafed2ddd312b202e6f0dbb1fc67bf93a0672330e4f83",
+    "foundations/agency/uncertainty/courier/access.py": "e6da8b20f8d82b2abd6ce566093af1b54686810e2ab91a18e10252c8764284fe",
+    "foundations/agency/uncertainty/courier/test_access.py": "b9ad080ba9dbb640a6a83e000d2766c3c3bc07d3f9f86d9ca9b00f7e81dc80a4",
+    "rip_queue/studies/agency-visits.json": "55f2226d7a4334b188b4569b834cb4e2c7715bbe224e695dc716b80640e03b8b",
+    "rip_queue/recipes/agency-visits-run.json": "4a3ecf2e52a6788afdef6e68b0c35059e97894e98f79909150ce73689cb68c88",
+    "rip_queue/recipes/agency-visits-score.json": "7fd3e0149ad6b04eb180d1a1cf82571da19ff790359b17c491e66cc5d7bf5262",
+    "foundations/agency/uncertainty/courier/access_study.py": "513a6ecea6a194702b0970f0e9fb312c808497373a16b71262cb5db1f9bba419",
+    "foundations/agency/uncertainty/courier/access.json": "3896afe898a1aa1c20eef8ac42a2b90f350e1c074e07ecb85aec6dd592edfc7f",
+    "foundations/agency/uncertainty/courier/meter.py": "dc2c6fb8605c3fd3499b34c063b3007290b5e26035d342948dbc1528c339d0c8",
+    "foundations/agency/uncertainty/courier/test_meter.py": "f29552d8416cd48e3aec740dd51701798e49c656d30053cdcddcef8b15b3f5c8",
+    "foundations/agency/uncertainty/courier/joint-plan.md": "2df2f25959ba271b0256f251c5636985b096078ba6092c92ac3c4347864636e3",
+    "foundations/agency/uncertainty/courier/joint-plan-push.json": "eb05b7c7b97d77afdf21acfe59b27738fd273064904e37290449f2c190354ed1",
+    "rip_queue/studies/agency-visitors.json": "a13000e38066de42515bbe3ba87a2441b576cdaafd72d8173471165ee6d9186c",
+    "rip_queue/recipes/agency-visitors-run.json": "b248b3b17ac190538037beb4b33ad1725998667da343666b4fe638fddb4d0d8b",
+    "rip_queue/recipes/agency-visitors-score.json": "8fa5c18c5f209ad411be5d50e009610412a4cfda0e121ec6860b293673ff3872",
+    "foundations/agency/uncertainty/courier/meter_study.py": "8f8b2602aa693c41c0580a2397b4b71b74b2cee0715b79629928327c884094ac",
+    "foundations/agency/uncertainty/courier/returning.json": "76cfaae5bb66a3660b653d6b5ab54d5dc05c7d6990acbaf7d932e431b3ffbab5",
+    "foundations/agency/uncertainty/courier/reference-plan.md": "5d910bf2f4c19e5d81f5f5c9baa3b4ebe2d3467b9651c71ebee1b0325c1d77cb",
+    "foundations/agency/uncertainty/courier/reference-plan-push.json": "aa91d4614721063fbbe4603dedd7d0216dabee9ae856042b7f8cee7714105fb7",
+    "foundations/agency/uncertainty/courier/reference.py": "adc024444df316865c93fef53d58eeba6d771d5eccbeb9b77a627a1020a81546",
+    "foundations/agency/uncertainty/courier/test_reference.py": "a2edc0b98f7a940c59d7c181f9e507c919d54adfdc0b76e72230dd405511a617",
+    "rip_queue/studies/agency-reference.json": "49260f304582663df24a393d322de66bd5bb676aa202175371da3af2de29c6af",
+    "rip_queue/recipes/agency-reference-run.json": "ab742af6a003e026768e1ad1cdaef501321875dbbabadb61af73b36d4dba061c",
+    "rip_queue/recipes/agency-reference-score.json": "2f96473a8463831abb9b9ae19794b7ff4455a47420526e07612b064916d781e3",
+    "foundations/agency/uncertainty/courier/reference_study.py": "80743ea2ef28a44f48c928ae4e8238a7c3e4b87d8bf528bc24cf943ea0820568",
+    "foundations/agency/uncertainty/courier/reference.json": "61930d46050c4be6e44fffb352c9e2fa973fcfe81ef2022f2a7a048926d799f6",
+    "foundations/agency/uncertainty/witness/__init__.py": "a1afb8f48cc3e6a3eb9cc150a282a98e328b3cccf3b6706553c3accdcf67f3e7",
+    "foundations/agency/uncertainty/witness/protocol.md": "d78ac0b2dd4c654bf0c532eec4ea3b26825baa31aeb765b301e77651c8f210e9",
+    "foundations/agency/uncertainty/witness/plan-push.json": "a4373f73d17a8900f3b9111a2d7296b166061247be98caeebeaf0968d76e1827",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/__init__.py": "fa7da449e13a4ef6d88a9461f45e287baf5c986bb7e9c13345f6747acfa41c2b",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/protocol.md": "8f4430da040a34b84ff4bfca774c4a7c838661d42355cb8e966b06602c151aa9",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/plan-push.json": "7f2a5e6e6414b55e211fb4dad1dd68be1ca5e5e3bb672bbb6049c14746cbbf26",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/block.py": "b03d7a4efbbea57658068407f14686c94827e8d987f442ad3dd20a976816bf75",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/test_block.py": "ad6edf301938fefe20d7322eee0509f38d787792d156a322cbe2064a268e1215",
+    "rip_queue/studies/repair-block.json": "d5140138b861e2b7cbc2063c5514bc39dd482fcdea388147fef6ce578e242f05",
+    "rip_queue/recipes/repair-block-run.json": "1fb6baefc911e4c83c442e79997095f36689912c4140f4ac7b193f726133fd57",
+    "rip_queue/recipes/repair-block-score.json": "910ccdc605fce3032b0989bc2af3cac15c3358d569d2ec7ad11b1a6224d4d757",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/block_study.py": "77b1b3e6848d846e16516e1a628b9514fefad7620597c800aed973d6792d0cc7",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/block.json": "360fc215561b412d41d284b574c4576be782c9aacf91472ddd5cabc747051387",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/test_flight.py": "084af5b160e8583dd442096d279e61920dbd165d84852d4eca25753c2c1de111",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/flight.py": "d4bcb1369f509279f5042309555889a525527b41b07a38f3c9c8083aa35827bd",
+    "rip_queue/studies/repair-flight.json": "470133fb44ca4fcb85f1e90c717fccbcee5d4fec9e4eacc2729e45675231d2ed",
+    "rip_queue/recipes/repair-flight-run.json": "cea6eabb7fe8826660f8c2c9de0d5711c59613a49cb27fd9f95bdca3ffeec0b3",
+    "rip_queue/recipes/repair-flight-score.json": "742a6894ce85c2e3870648b6b7be1f9422c5c1de223114be35f85ac19dcc2b7f",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/flight_study.py": "142646211cd0158d4ad853eeb5ea08cab3a8df6580c11c2a0081076a77f29318",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/flight.json": "6e28efb733a558f18f9fff2f477b40e9f5134fc11938c28f58935bf4dfa1531f",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/schedule-plan.md": "ca8997e0cb78a9bcfc17fb549f623028dce7951cb92d71e95ccc71daf6ed20d3",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/schedule-push.json": "e2071d9d13cc594a6bf2978015bf7a26994a40fe22d3c7c571403b7877b2122b",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/segment.py": "7d025938d69ad36af6e1203398f79e7dbc38633b099bdbb6748b05f6f0ce5161",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/test_segment.py": "324901041b6a55b8719b4c07677472cd83eff2f42c6953d3f2b253db5de26598",
+    "rip_queue/studies/repair-segment.json": "e3c8178fbdd9ad948a76963dbe38ac51dc62f6cf5242de5352fd8acaafc9c96c",
+    "rip_queue/recipes/repair-segment-run.json": "a23944f8528aaceb20bf27bbb6989b7396b4a193dfec2ca67c2f5108433b6fa3",
+    "rip_queue/recipes/repair-segment-score.json": "c7ec50943ddff07b81a901fdf128bcbdd9fc991fd2515e465b6426d3dd843598",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/segment_study.py": "e730a6cc9522c3593caac6c39a063aa3e7b8f589369fe8a1abefd552ec918f35",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/segment.json": "0c529b1d81fff01817b7bb96a26deb58dee855ec33276b84ef54474c27a3e62a",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/schedule.py": "bc0c0180aa6d91a8bb1e53551451ccb6b04c3cbef7a659b7badbefaceef7f9ad",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/test_schedule.py": "41c5d3826a28f4ba8abcd531a511256c9c977cca2447426e13892a3af03d72c4",
+    "rip_queue/studies/repair-schedule.json": "09df61ee87db54de74287451bbe88637c2cdcb79983860ca63a4c076f31be6ad",
+    "rip_queue/recipes/repair-schedule-run.json": "c27296ac9bcc30ed6c8b50d4cd962fd258dd85fbd4bb02949dd49a36f64f8903",
+    "rip_queue/recipes/repair-schedule-score.json": "d31f95c0d0fabde10cd6897e4a511b18b352154cfbc88f2326e147023284b9bd",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/schedule_study.py": "b1de93822500a94a87341c4cb8ed937275b84daff950a5c5a9ca921e16aae9c4",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/schedule.json": "7de8cb6f3d7aa97aac0c1cafb3c1ae67a4af808fcaa643c7ebadd1ccef12dbd4",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/store-plan.md": "72c2e590abf229a406f520cce7e2050a85fab33eb5f15eebbad2b6d2ab5ecce7",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/store-push.json": "cd1ecb026bf2adae788dc245d7274e207645647c11d8c31c4ec59a8ee9096831",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/store.py": "0f776e027ca0265cb06d134c76a2cabeb7f11360cf85addeaf7da5f44e28a891",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/test_store.py": "c4ca35ae519646296bcc3a277935db8ee5b525025cecb5d5216d8f1d272d71cb",
+    "rip_queue/studies/repair-store.json": "8f3699b410471a060b1b267d995b149c90b405abfcc663737a8f2ab815b79878",
+    "rip_queue/recipes/repair-store-run.json": "b35b227d640498971a26a2fdbb91de2bb52b48294aa800278a6b898650739ce8",
+    "rip_queue/recipes/repair-store-score.json": "370c79e5759f1ccc9ff67bca84700fa81c661a56461bdfddeb8da8c4e0e99947",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/store_study.py": "3f4d22eb97fde1ce29ecd151e4a6419b9e8516765487c64628b50de268ea8e67",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/store.json": "d650be049a76af500cc1a9636bcdf97addfc200bb83bb5d2e7820a3c55273c2b",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/witness.py": "8528b717f705f18ef342d1f54ea664eba6868899ed7abd59b04be3085f38d671",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/test_witness.py": "45c9ada261ad7e26c0049f022ada48f28b153a1491e769a946dda110d848fac5",
+    "rip_queue/studies/repair-witness.json": "0f1ca91f468849923d528f7289924ef963ecb6abc6a90872f91b468edb0e0d73",
+    "rip_queue/recipes/repair-witness-run.json": "fca8b17ce3a88f3f9a2028ab1b5c78a615fb2b72f9adff527b0faa201b1e05c8",
+    "rip_queue/recipes/repair-witness-score.json": "5202d1f5fff4e92da85f983874fb42c17909cd0f6bb305250f2fee3fda538e5d",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/witness_study.py": "3465e12cbac75d4140cd1ec0974e8f11530617c38e2f031da9885e67715ac64e",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/witness.json": "33004363feb383956193e24e8a75244cb0d740a3d414d5197b5ce017d66ac922",
+    "rip_queue/studies/agency-repairs.json": "4776db7aefb8f9d22dabc875c510255254ac557a38c30f395bcbf175ffc98a7a",
+    "rip_queue/recipes/agency-repairs-run.json": "463401d00feb52d34a3851e7a3e13553952dbce0f25ad60371c8312691bbc03c",
+    "rip_queue/recipes/agency-repairs-score.json": "223e7c9020dbbf1bfbab7d478d3e5e950aa62821f7be90a953a37dbb3f476e2e",
+    "foundations/agency/uncertainty/witness/baseline_study.py": "7a4dc8a6cb9c792bd07ca2effed402320ea2ef773f89c18e1cb1a72b9ea0ca52",
+    "foundations/agency/uncertainty/witness/scope-plan.md": "f8b994f42519f5210f7214f7795bd8ea790c938b87029f4aeedca61f012365a7",
+    "foundations/agency/uncertainty/witness/scope-plan-push.json": "22b17799f2d67cd0339d1351390d89e1494bff9b0cac3d5a872ebe72704ab30f",
+    "foundations/agency/uncertainty/witness/trials.py": "18e8c712b919de7292544edd32807e1a90c49995d01644e525dbbe57faeb2ae6",
+    "foundations/agency/uncertainty/witness/test_trials.py": "6c81d1b0adc71c4e6cc7fb02745bbe5497c6ecea70205c4cc099ff389d6bb31b",
+    "rip_queue/studies/agency-samplecost.json": "7377c7592db7fdc776fff547655304567ce72746d48c7c1c565ae9491388fc2a",
+    "rip_queue/recipes/agency-samplecost-run.json": "4a817d5c57664dd23dbd89fc0a57077ade271bd7510e6b29465e22fd6459238b",
+    "rip_queue/recipes/agency-samplecost-score.json": "71e70a506937f95e4611008bfe2379775a5d8e7885494a73d01b625f89e9e7f4"
+  },
+  "inputs": {
+    "014ecd8143d94b7499ff6662b478853d": "6d74f6df56b09d2c0ec9a4044a60f233de9bd4c3afec117b37d4a0077a37c09a",
+    "07b961f922bf4948b290a3e75aaf3a51": "3c13fa08a7b17f103a7f4084813d26ed1637026bd4b19797f4a4ab9ab2fa6973",
+    "2745b7746ea3477880f38fb0fd893c69": "91161786fc74c63e22bcd45d2d3c59c8fe43886730f08e6b49d539095764b18a",
+    "2fa079a0f6fe4023827b33ee8db4bee1": "ed73608f640e50ee235f7c4e7726829a532be4c1b4ffb38544940a376f3cd9a3",
+    "36092d1299d446be9b6c722aa19750b8": "f90661b998e0d3e6123d16e614880b9de61aa1cecfa2f455f5d7484f0bdc4411",
+    "3d44a12ddfb34bdbadd82ca38ace064e": "3dbde71ddf2261ce748f9adcc5704185964a45bb19424536184d17bac852415f",
+    "3ee0c1b959ef4cd7b78fc45edcbf1072": "c9522f88d78ba3526d02b9a67e1b19d0f7c601545034355e49417e5e674589e8",
+    "4d87cd48479b4fd0bb23d3806b2d37c9": "8e2d4ea95305a8f1dd72301efcb78dc182ffc899a096353be9d6374a85333863",
+    "655651d214774995b7bbd14aa781b1c9": "94cc034ab82e28385cc2d445dde9501af140d868b9edbe9ce36e0827fd6c8e8a",
+    "8d50aec084cb413fa290cbc39fc72f7f": "c82f3aca6112607afdb81e7034e3aedc5aa249dc5adfdc6958fa291c7144e6e3",
+    "8d8d19f6fddd480b9e4fe7b5366617e4": "acb96aa43ae9b5aa3373faefe31e1f1c7b7579def412b5e6908be443f7f3d7d4",
+    "8dee743f18ec407c9278862e71159115": "24576b622757be8db98db0992d455320c7c3b0650527a87ccbeae90cb425db97",
+    "905958e003694bf29ffcbf17d18e2694": "1302d526ae1b5395bb0bee2f17335b70f3d8a8dc192db68e6661222ae858e847",
+    "964f2bda6f5e4042921957c71bf38c13": "a6ea6bcbaf6dd4eea58bca42be0b1995e33e9af6d15d9a9b6df5814f9a307d4b",
+    "97327b2475144eb6be626b3a9780c67b": "f17c091450a6aac92125f3e576bd62093eacf7bdab89b773da951dbda3d627da",
+    "bce9b0ae2af54381a2138b96b669d7c3": "e1d4aad6e89f66cb750ef0300c13e6d4ba685df9c338bce7002560b54f5559c9",
+    "c82fd12fd8bd416bb6cf773f0b201ec6": "2319a0236319200324fab26764c89f91d6e908309a7db8f3b204b1c4db318814",
+    "dd47fd09e0814813bc631e59a46e30bd": "d4a9c3cf51784d82ee3c2808295d590481fc72377969612940f24dc2212ab22f",
+    "e9bd74df4a0a404c82b9c27b109f29d1": "77a0f06f175be75ede1923619bec7fb1e5492990e591027e351541a6d195b172",
+    "ef5780cb78284df3b99f30c6145196f4": "deff5b920235d3af632a6d67988dd14e61d3d2b5b65b656f2c1fb0a52152ec59"
+  },
+  "results": {
+    "feedback-4": {
+      "flags": [],
+      "checked": 75,
+      "survive": 0.386189163633803
+    },
+    "any-1": {
+      "flags": [],
+      "10": {
+        "trials": 16926,
+        "pairs": 118482,
+        "prior": 0.10000719315634529,
+        "tail": 0.0999935889064257,
+        "exact": [
+          "62504495722715808046298779656227733369/625000000000000000000000000000000000000",
+          "999935889064257119200264706301257253209/10000000000000000000000000000000000000000"
+        ]
+      },
+      "20": {
+        "trials": 22021,
+        "pairs": 154147,
+        "prior": 0.05000422132511341,
+        "tail": 0.04999741911771532,
+        "exact": [
+          "250021106625567061690371710072990528711/5000000000000000000000000000000000000000",
+          "249987095588576574643822386813837601149/5000000000000000000000000000000000000000"
+        ]
+      },
+      "100": {
+        "trials": 33852,
+        "pairs": 236964,
+        "prior": 0.010000078158468258,
+        "tail": 0.009998717822387263,
+        "exact": [
+          "25000195396170646359060335388018600017/2500000000000000000000000000000000000000",
+          "99987178223872632022832029362926017379/10000000000000000000000000000000000000000"
+        ]
+      },
+      "1000": {
+        "trials": 50777,
+        "pairs": 355439,
+        "prior": 0.0010000797479724848,
+        "tail": 0.0009999437047485387,
+        "exact": [
+          "5000398739862424324977543248765516211/5000000000000000000000000000000000000000",
+          "9999437047485387155349098343213335149/10000000000000000000000000000000000000000"
+        ]
+      }
+    },
+    "sum-8": {
+      "flags": [],
+      "10": {
+        "trials": 324019,
+        "pairs": 2268133,
+        "prior": 0.10000002629161563,
+        "tail": 0.09999931566488929,
+        "exact": [
+          "250000065729039053860082102868415238653/2500000000000000000000000000000000000000",
+          "99999315664889286345930214166924088951/1000000000000000000000000000000000000000"
+        ]
+      },
+      "20": {
+        "trials": 421558,
+        "pairs": 2950906,
+        "prior": 0.05000006582960491,
+        "tail": 0.04999971051673824,
+        "exact": [
+          "125000164574012269962101292954755266449/2500000000000000000000000000000000000000",
+          "499997105167382404168283807892688318813/10000000000000000000000000000000000000000"
+        ]
+      },
+      "100": {
+        "trials": 648037,
+        "pairs": 4536259,
+        "prior": 0.010000005258323815,
+        "tail": 0.009999934196211103,
+        "exact": [
+          "100000052583238155578585592476935496823/10000000000000000000000000000000000000000",
+          "99999341962111023890363784772589157271/10000000000000000000000000000000000000000"
+        ]
+      },
+      "1000": {
+        "trials": 972055,
+        "pairs": 6804385,
+        "prior": 0.001000000788748676,
+        "tail": 0.0009999936825933968,
+        "exact": [
+          "2500001971871690052636891485651966497/2500000000000000000000000000000000000000",
+          "1999987365186793538416671803909745763/2000000000000000000000000000000000000000"
+        ]
+      }
+    },
+    "tests": {
+      "tests": 2,
+      "flags": []
+    },
+    "any-4": {
+      "flags": [],
+      "10": {
+        "trials": 67706,
+        "pairs": 473942,
+        "prior": 0.10000193470585494,
+        "tail": 0.09999853383490062,
+        "exact": [
+          "500009673529274726178007756905098781677/5000000000000000000000000000000000000000",
+          "249996334587251546788545685859852113693/2500000000000000000000000000000000000000"
+        ]
+      },
+      "20": {
+        "trials": 88087,
+        "pairs": 616609,
+        "prior": 0.05000165963024113,
+        "tail": 0.04999995917376867,
+        "exact": [
+          "500016596302411255091147798264745324533/10000000000000000000000000000000000000000",
+          "499999591737686692162657241311978453429/10000000000000000000000000000000000000000"
+        ]
+      },
+      "100": {
+        "trials": 135412,
+        "pairs": 947884,
+        "prior": 0.010000046849546243,
+        "tail": 0.009999706769129764,
+        "exact": [
+          "25000117123865606741596263812766859309/2500000000000000000000000000000000000000",
+          "49998533845648819208636934814797436207/5000000000000000000000000000000000000000"
+        ]
+      },
+      "1000": {
+        "trials": 203117,
+        "pairs": 1421819,
+        "prior": 0.0010000240321038137,
+        "tail": 0.000999990023573477,
+        "exact": [
+          "5000120160519069067185694083043788853/5000000000000000000000000000000000000000",
+          "9999900235734769228377732419888991349/10000000000000000000000000000000000000000"
+        ]
+      }
+    },
+    "feedback-16": {
+      "flags": [],
+      "checked": 75,
+      "survive": 0.9324545425561552
+    },
+    "any-16": {
+      "flags": [],
+      "10": {
+        "trials": 270826,
+        "pairs": 1895782,
+        "prior": 0.10000062015783932,
+        "tail": 0.09999976996397213,
+        "exact": [
+          "1000006201578393281444203937450707857027/10000000000000000000000000000000000000000",
+          "999997699639721294268246474494566400323/10000000000000000000000000000000000000000"
+        ]
+      },
+      "20": {
+        "trials": 352353,
+        "pairs": 2466471,
+        "prior": 0.050000169008020526,
+        "tail": 0.04999974391483402,
+        "exact": [
+          "500001690080205260536099536649850587219/10000000000000000000000000000000000000000",
+          "499997439148340227519008318833901598557/10000000000000000000000000000000000000000"
+        ]
+      },
+      "100": {
+        "trials": 541652,
+        "pairs": 3791564,
+        "prior": 0.010000039010345803,
+        "tail": 0.009999953992847343,
+        "exact": [
+          "100000390103458036165459295503580866737/10000000000000000000000000000000000000000",
+          "24999884982118356148708501521477439407/2500000000000000000000000000000000000000"
+        ]
+      },
+      "1000": {
+        "trials": 812478,
+        "pairs": 5687346,
+        "prior": 0.00100000160049606,
+        "tail": 0.0009999930989350388,
+        "exact": [
+          "2000003200992119821756968030631404977/2000000000000000000000000000000000000000",
+          "9999930989350388428675622403617201089/10000000000000000000000000000000000000000"
+        ]
+      }
+    },
+    "any-8": {
+      "flags": [],
+      "10": {
+        "trials": 135413,
+        "pairs": 947891,
+        "prior": 0.10000049152474755,
+        "tail": 0.09999879112227368,
+        "exact": [
+          "500002457623737712433001836632804866477/5000000000000000000000000000000000000000",
+          "999987911222736846021366445651675392057/10000000000000000000000000000000000000000"
+        ]
+      },
+      "20": {
+        "trials": 176176,
+        "pairs": 1233232,
+        "prior": 0.05000038246751561,
+        "tail": 0.04999953226650187,
+        "exact": [
+          "500003824675156143167851712119043671971/10000000000000000000000000000000000000000",
+          "249997661332509330875172826475889582603/5000000000000000000000000000000000000000"
+        ]
+      },
+      "100": {
+        "trials": 270825,
+        "pairs": 1895775,
+        "prior": 0.010000098305191106,
+        "tail": 0.009999928265800597,
+        "exact": [
+          "20000196610382210149533557305198733921/2000000000000000000000000000000000000000",
+          "99999282658005960296947346386565740223/10000000000000000000000000000000000000000"
+        ]
+      },
+      "1000": {
+        "trials": 406237,
+        "pairs": 2843659,
+        "prior": 0.0010000147458149053,
+        "tail": 0.0009999977419615433,
+        "exact": [
+          "1250018432268631708228399140754450017/1250000000000000000000000000000000000000",
+          "9999977419615433896052671774998214179/10000000000000000000000000000000000000000"
+        ]
+      }
+    },
+    "feedback-64": {
+      "flags": [],
+      "checked": 75,
+      "survive": 0.9953804214669667
+    },
+    "sum-2": {
+      "flags": [],
+      "10": {
+        "trials": 81004,
+        "pairs": 567028,
+        "prior": 0.10000183567677576,
+        "tail": 0.09999899310108,
+        "exact": [
+          "250004589191939380026631729024108694267/2500000000000000000000000000000000000000",
+          "999989931010799936926707189033785261929/10000000000000000000000000000000000000000"
+        ]
+      },
+      "20": {
+        "trials": 105389,
+        "pairs": 737723,
+        "prior": 0.050000245756638764,
+        "tail": 0.049998824488765865,
+        "exact": [
+          "500002457566387667331211886031181908099/10000000000000000000000000000000000000000",
+          "124997061221914666196251045966380591779/2500000000000000000000000000000000000000"
+        ]
+      },
+      "100": {
+        "trials": 162008,
+        "pairs": 1134056,
+        "prior": 0.010000082875358612,
+        "tail": 0.009999798621229844,
+        "exact": [
+          "100000828753586123646836209596395317683/10000000000000000000000000000000000000000",
+          "49998993106149220868220059333790930751/5000000000000000000000000000000000000000"
+        ]
+      },
+      "1000": {
+        "trials": 243011,
+        "pairs": 1701077,
+        "prior": 0.0010000266444557511,
+        "tail": 0.0009999982185789364,
+        "exact": [
+          "1250033305569688909577157802669677557/1250000000000000000000000000000000000000",
+          "4999991092894682166591045177264124697/5000000000000000000000000000000000000000"
+        ]
+      }
+    },
+    "feedback-2": {
+      "flags": [],
+      "checked": 75,
+      "survive": 0.033375348878045
+    },
+    "sum-4": {
+      "flags": [],
+      "10": {
+        "trials": 162009,
+        "pairs": 1134063,
+        "prior": 0.10000062941401673,
+        "tail": 0.09999920814620605,
+        "exact": [
+          "1000006294140167339980981268925165544123/10000000000000000000000000000000000000000",
+          "499996040731030300294299894439507181861/5000000000000000000000000000000000000000"
+        ]
+      },
+      "20": {
+        "trials": 210778,
+        "pairs": 1475446,
+        "prior": 0.050000599567732354,
+        "tail": 0.04999988893064929,
+        "exact": [
+          "500005995677323540398613647365862436827/10000000000000000000000000000000000000000",
+          "124999722326623235551246933201803519231/2500000000000000000000000000000000000000"
+        ]
+      },
+      "100": {
+        "trials": 324017,
+        "pairs": 2268119,
+        "prior": 0.010000125883199509,
+        "tail": 0.009999983756102483,
+        "exact": [
+          "100001258831995088040808510163988830833/10000000000000000000000000000000000000000",
+          "49999918780512414061190791530783238091/5000000000000000000000000000000000000000"
+        ]
+      },
+      "1000": {
+        "trials": 486026,
+        "pairs": 3402182,
+        "prior": 0.001000004669624469,
+        "tail": 0.0009999904570851717,
+        "exact": [
+          "10000046696244689421773381403305895567/10000000000000000000000000000000000000000",
+          "4999952285425858368448861694764483191/5000000000000000000000000000000000000000"
+        ]
+      }
+    },
+    "predictable": {
+      "flags": [],
+      "hidden": [
+        1.0,
+        0.0078125
+      ],
+      "announced": [
+        1.0,
+        1.0
+      ],
+      "same_copy": [
+        0.0078125,
+        1.0
+      ]
+    },
+    "feedback-8": {
+      "flags": [],
+      "checked": 75,
+      "survive": 0.7693079808930482
+    },
+    "any-64": {
+      "flags": [],
+      "10": {
+        "trials": 1083307,
+        "pairs": 7583149,
+        "prior": 0.10000007897287329,
+        "tail": 0.09999986643825179,
+        "exact": [
+          "12500009871609161436612250611130673583/125000000000000000000000000000000000000",
+          "199999732876503581359087703679067377173/2000000000000000000000000000000000000000"
+        ]
+      },
+      "20": {
+        "trials": 1409415,
+        "pairs": 9865905,
+        "prior": 0.05000000891400398,
+        "tail": 0.04999990264930593,
+        "exact": [
+          "125000022285009954062218226513748752853/2500000000000000000000000000000000000000",
+          "499999026493059273756459845972245314483/10000000000000000000000000000000000000000"
+        ]
+      },
+      "100": {
+        "trials": 2166613,
+        "pairs": 15166291,
+        "prior": 0.010000015794580895,
+        "tail": 0.009999994542794629,
+        "exact": [
+          "50000078972904475066477575850615649771/5000000000000000000000000000000000000000",
+          "99999945427946287611504442193691070829/10000000000000000000000000000000000000000"
+        ]
+      },
+      "1000": {
+        "trials": 3249920,
+        "pairs": 22749440,
+        "prior": 0.0010000002436692306,
+        "tail": 0.0009999981186627096,
+        "exact": [
+          "625000152293269210312126371389858811/625000000000000000000000000000000000000",
+          "9999981186627096568002028947220285861/10000000000000000000000000000000000000000"
+        ]
+      }
+    },
+    "feedback-1": {
+      "flags": [],
+      "checked": 75,
+      "survive": 0.000028272774843121065
+    },
+    "sum-16": {
+      "flags": [],
+      "10": {
+        "trials": 648038,
+        "pairs": 4536266,
+        "prior": 0.10000008004910683,
+        "tail": 0.09999972473844569,
+        "exact": [
+          "1000000800491068318961234641635590676469/10000000000000000000000000000000000000000",
+          "499998623692228429494785820237814020589/5000000000000000000000000000000000000000"
+        ]
+      },
+      "20": {
+        "trials": 843116,
+        "pairs": 5901812,
+        "prior": 0.0500001542802552,
+        "tail": 0.04999997662538955,
+        "exact": [
+          "2500007714012759814467963372119933523/50000000000000000000000000000000000000",
+          "499999766253895475421859327029744949561/10000000000000000000000000000000000000000"
+        ]
+      },
+      "100": {
+        "trials": 1296075,
+        "pairs": 9072525,
+        "prior": 0.010000016009827774,
+        "tail": 0.009999980479311823,
+        "exact": [
+          "50000080049138871193646385756701042607/5000000000000000000000000000000000000000",
+          "99999804793118227286117738707517737587/10000000000000000000000000000000000000000"
+        ]
+      },
+      "1000": {
+        "trials": 1944112,
+        "pairs": 13608784,
+        "prior": 0.0010000024014751273,
+        "tail": 0.0009999988484785485,
+        "exact": [
+          "2500006003687818288120056626353854041/2500000000000000000000000000000000000000",
+          "4999994242392742817782207562289468697/5000000000000000000000000000000000000000"
+        ]
+      }
+    },
+    "sum-1": {
+      "flags": [],
+      "10": {
+        "trials": 40502,
+        "pairs": 283514,
+        "prior": 0.10000140558365993,
+        "tail": 0.09999572045093333,
+        "exact": [
+          "31250439244893729100007338025442335257/312500000000000000000000000000000000000",
+          "999957204509333310743630001879160909287/10000000000000000000000000000000000000000"
+        ]
+      },
+      "20": {
+        "trials": 52694,
+        "pairs": 368858,
+        "prior": 0.0500009594238708,
+        "tail": 0.0499981168437887,
+        "exact": [
+          "250004797119353978077184207750452722237/5000000000000000000000000000000000000000",
+          "499981168437887013758013601814510886461/10000000000000000000000000000000000000000"
+        ]
+      },
+      "100": {
+        "trials": 81003,
+        "pairs": 567021,
+        "prior": 0.010000281118707653,
+        "tail": 0.009999712598022664,
+        "exact": [
+          "20000562237415304098151362263873805819/2000000000000000000000000000000000000000",
+          "99997125980226641589095315965788856763/10000000000000000000000000000000000000000"
+        ]
+      },
+      "1000": {
+        "trials": 121504,
+        "pairs": 850528,
+        "prior": 0.0010000421681025005,
+        "tail": 0.0009999853152927592,
+        "exact": [
+          "2500105420256250995212597159341795827/2500000000000000000000000000000000000000",
+          "78123852757246815245200992641703289/78125000000000000000000000000000000000"
+        ]
+      }
+    },
+    "any-2": {
+      "flags": [],
+      "10": {
+        "trials": 33853,
+        "pairs": 236971,
+        "prior": 0.10000142012700884,
+        "tail": 0.0999946184031731,
+        "exact": [
+          "40000568050803537264791439506915201229/400000000000000000000000000000000000000",
+          "249986546007932744076331029697454425877/2500000000000000000000000000000000000000"
+        ]
+      },
+      "20": {
+        "trials": 44043,
+        "pairs": 308301,
+        "prior": 0.050002513513787046,
+        "tail": 0.049999112531752835,
+        "exact": [
+          "500025135137870476841141659349613080183/10000000000000000000000000000000000000000",
+          "499991125317528372273226720764469243337/10000000000000000000000000000000000000000"
+        ]
+      },
+      "100": {
+        "trials": 67705,
+        "pairs": 473935,
+        "prior": 0.01000028402741853,
+        "tail": 0.009999603847068292,
+        "exact": [
+          "100002840274185293536415460140221775789/10000000000000000000000000000000000000000",
+          "49998019235341455747865137688605602617/5000000000000000000000000000000000000000"
+        ]
+      },
+      "1000": {
+        "trials": 101557,
+        "pairs": 710899,
+        "prior": 0.0010000426044152963,
+        "tail": 0.0009999745855835973,
+        "exact": [
+          "2500106511038240938223691141003132927/2500000000000000000000000000000000000000",
+          "9999745855835972799199133479021628091/10000000000000000000000000000000000000000"
+        ]
+      }
+    },
+    "sum-64": {
+      "flags": [],
+      "10": {
+        "trials": 2592153,
+        "pairs": 18145071,
+        "prior": 0.10000003153765329,
+        "tail": 0.09999994271437063,
+        "exact": [
+          "1000000315376532837404957147030620192257/10000000000000000000000000000000000000000",
+          "999999427143706325777227739045572984409/10000000000000000000000000000000000000000"
+        ]
+      },
+      "20": {
+        "trials": 3372468,
+        "pairs": 23607276,
+        "prior": 0.05000004295930395,
+        "tail": 0.04999999854850937,
+        "exact": [
+          "25000021479651976536281851648236064747/500000000000000000000000000000000000000",
+          "499999985485093640493756227679370588397/10000000000000000000000000000000000000000"
+        ]
+      },
+      "100": {
+        "trials": 5184305,
+        "pairs": 36290135,
+        "prior": 0.010000006307531652,
+        "tail": 0.009999997425779191,
+        "exact": [
+          "100000063075316513716737883682847090983/10000000000000000000000000000000000000000",
+          "99999974257791906996549534672795996883/10000000000000000000000000000000000000000"
+        ]
+      },
+      "1000": {
+        "trials": 7776458,
+        "pairs": 54435206,
+        "prior": 0.0010000000578386495,
+        "tail": 0.0009999991697217728,
+        "exact": [
+          "10000000578386495192432107940905386687/10000000000000000000000000000000000000000",
+          "1249998962152216077002393213951595687/1250000000000000000000000000000000000000"
+        ]
+      }
+    }
+  },
+  "audit": {
+    "flags": [],
+    "tests": 2,
+    "switch": {
+      "flags": [],
+      "hidden": [
+        1.0,
+        0.0078125
+      ],
+      "announced": [
+        1.0,
+        1.0
+      ],
+      "same_copy": [
+        0.0078125,
+        1.0
+      ]
+    },
+    "counts": {
+      "any-1": 22021,
+      "sum-8": 421558,
+      "any-4": 88087,
+      "any-16": 352353,
+      "any-8": 176176,
+      "sum-2": 105389,
+      "sum-4": 210778,
+      "any-64": 1409415,
+      "sum-16": 843116,
+      "sum-1": 52694,
+      "any-2": 44043,
+      "sum-64": 3372468
+    }
+  },
+  "flags": {}
+}

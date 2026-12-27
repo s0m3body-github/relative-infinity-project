@@ -25,6 +25,8 @@ When [exchanging sources and receivers](../foundations/agency/uncertainty/swap/R
 
 For [moving records](../foundations/agency/uncertainty/courier/README.md), specify all allowed contact times, the memory that can persist between them and which other observers are present in the same history. Equal single-visit states need not imply equal records after repeated visits. Distinguish the launch, the actual later setting and any surviving guess. A [reference comparison](../foundations/agency/uncertainty/courier/reference.md) bounds usable agreement at a common cut. A record may already have returned and been undone by then.
 
+When replacing a [physical repair memory](../foundations/agency/uncertainty/witness/records.md) with an address log, compare its phases, escaped copies and joint state with every system the receiver may later collect. Even agreement on the entire memory and on each allowed set of bodies separately can miss a decisive correlation. State which inputs the observer can vary, whether records can return and what extra access would expose the proposed [reuse of hidden choices](../foundations/agency/uncertainty/witness/choices.md).
+
 In the [three-detector example](../foundations/local_dynamics/entanglement/connectivity/choice/coalition/README.md), neither receiver can infer the sender's setting from its own sign. Their agreement rate depends on that setting. For a no-signalling claim, test the distribution of **every accessible joint record** against changes in settings outside that group, including any accessible apparatus state. State which separations and time windows the claim covers.
 
 ## One evolution, three questions

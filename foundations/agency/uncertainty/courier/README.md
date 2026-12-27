@@ -2,6 +2,8 @@
 
 [Origin of uncertainty](../README.md) · [Experimental record](runs.md) · [Assumptions](inventory.json) · [Physical observer](../../../../simulator/observation.md)
 
+The [next experiment](../witness/README.md) follows the information that leaves during a repair. It also gives a [finite trial design](../witness/sampling.md) for the seven-setting comparison.
+
 **A passing reference test can limit what another observer still knows. It cannot say that the observer never had the answer.** In this model a moving probe learns a binary choice perfectly. Repeating the interaction restores the original entanglement. Sending even one unchanged copy of the answer away prevents that restoration.
 
 This matters for Martin Hajduch's question about genuine uncertainty and an embedded generator. A [previous experiment](../swap/README.md) used seven private settings to test whether a detector really responded to its source. Its strongest control assumed those settings were inaccessible. We tested that assumption in a world where a spin travels through four moving bodies. The same interaction occurs at each crossing.

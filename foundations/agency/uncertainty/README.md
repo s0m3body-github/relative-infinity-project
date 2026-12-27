@@ -34,4 +34,6 @@ This construction moves the uncertainty into a distribution of initial preparati
 
 **When was the choice accessible?** A [moving probe](courier/README.md) can acquire a perfect answer from three contacts, then lose the record again. An [isolated reference](courier/reference.md) bounds prediction of a whole word of settings by any surviving record. It leaves the earlier history open.
 
+**How many independent choices can the observer test?** The [repair-memory experiment](witness/README.md) gives a source with 310 preloaded bits that matches 312 independent rotation signs on the complete record and any three of four returning bodies. Four local comparisons together expose the reuse. A full preloaded sequence still matches renewed signs. The [access bound](witness/choices.md) states the preparation, allowed observer and wiring cost.
+
 A parallel [three-particle investigation](../../../quantum/energy_exchange/assembly/phase-plan.md) asks whether identical one- and two-particle states can conceal a phase that changes a later joint event. It provides a physical reason to ask which collective records were left outside a proposed state budget. Its quantum state is outside the classical constructions here. No experimental evidence here selects a metaphysics or a new law of fundamental physics.

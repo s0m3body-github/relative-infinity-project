@@ -1,0 +1,23 @@
+diff --git b/foundations/agency/uncertainty/witness/decode.py a/foundations/agency/uncertainty/witness/decode.py
+index 0077b977..653c7c87 100644
+--- b/foundations/agency/uncertainty/witness/decode.py
++++ a/foundations/agency/uncertainty/witness/decode.py
+@@ -79,4 +79 @@ def network(mode):
+-            load = [("swap",(EVENT[t,i],j)) for _,t,i,j in collect() if t<=13]
+-            gates.extend(load)
+-            gates.extend(read_into(5,EARLY[1:]))
+-            gates.extend(reversed(load))
++            gates.extend(read_into(5,EARLY[:1]))
+@@ -134 +130,0 @@ def swaps(mode):
+-                copy_X=mean(ops,{4:"X",5:"Z"}),
+diff --git b/foundations/agency/uncertainty/witness/test_decode.py a/foundations/agency/uncertainty/witness/test_decode.py
+index 15e0a11c..c33bec95 100644
+--- b/foundations/agency/uncertainty/witness/test_decode.py
++++ a/foundations/agency/uncertainty/witness/test_decode.py
+@@ -6,6 +5,0 @@ class Pair(unittest.TestCase):
+-    def test_return(self):
+-        trial = d.swaps("reverse-copy")
+-        self.assertEqual(trial["home"],.5)
+-        self.assertEqual(trial["copy_X"],1.)
+-        self.assertEqual(d.swaps("reverse")["home"],1.)
+-

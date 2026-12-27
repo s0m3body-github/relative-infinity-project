@@ -1,0 +1,49 @@
+{
+  "title": "Transfer ten local records to two receiving spins and check both partners in one history",
+  "description": "Transfer ten local records to two receiving spins and check both partners in one history",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "clean",
+        "classical",
+        "transpose",
+        "flip",
+        "reverse",
+        "reverse-copy",
+        "miss0",
+        "miss1",
+        "miss2",
+        "miss3",
+        "miss4",
+        "miss5",
+        "miss6",
+        "miss7",
+        "miss8",
+        "miss9",
+        "mark0",
+        "mark1",
+        "mark2",
+        "mark3",
+        "mark4",
+        "mark5",
+        "mark6",
+        "mark7",
+        "mark8",
+        "mark9"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evolve and read the prepared systems",
+      "module": "foundations.agency.uncertainty.witness.decode_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
