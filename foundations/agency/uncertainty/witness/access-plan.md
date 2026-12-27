@@ -1,0 +1,9 @@
+# Can we choose which physical comparison first exposes a reused sign?
+
+27 December 2026 UTC. This follow-up knows the [304-sign solution](polarity.json). In particular the last eight repairs may all use the first sign. The joint record alone looks exactly renewed, yet access to a spin could expose the difference.
+
+Use 12 laps, initially mixed logical spins and the same two-rail fault at each repair. No other sources of loss or hidden variation. A classical supply of independent fair bits feeds a fixed wiring that sets each of the 312 polarities by a binary sum. Count independent bits, placements and wiring separately. The observer retains all coherent addresses. It may now also collect **any** $k$ of the four returned spins. No feedback or other access to a spin. Compare the entire joint state for every allowed subset with that under independent renewal.
+
+* Predict a tight minimum of $304+2k$ hidden bits for $0\le k\le4$, simultaneously over all subsets of size at most $k$. Use a dimension bound, then constrain surviving output Pauli patterns to have at least $k+1$ nonidentity factors by two binary checks per additional site. Ensure every individual rotation sign remains fair. Also compare with one bit removed.
+* Predict that if $k<4$, any $k+1$ bodies will expose two independent checks. Verify by amplitude evolution. Keep an untreated and a copied address history. Test the original last-two-record X measurement under actual signed rotations for $k=0$ and under renewal. Keep a test of a short witness for the per-body source. Check separately what changes if only reference halves are available instead of the corresponding output bodies.
+* This experiment concerns the smallest random variation required inside one supplied physical model. The observer has no free record of the chosen signs. No claim about the intrinsic origin of the input bits, the microscopic origin of the rotations or a physically free observer.
