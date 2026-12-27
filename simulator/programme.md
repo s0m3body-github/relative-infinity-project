@@ -26,6 +26,8 @@ Every proposed microscopic interaction needs a separate answer to each of five q
 
 Eliminate a variable only after establishing equivalence under [every admissible future interaction within the declared scope](observation.md#which-physical-distinctions-can-we-remove). Reopen the test when a new probe becomes admissible. In the [binding stress experiment](../quantum/electron_current/radiation/moving/transport/stress/README.md), two theories agree on flat motion, charge and total mass. A periodic metric distinguishes them. The imposed field leaves gravitational dynamics open.
 
+A [three-particle collision](../quantum/energy_exchange/assembly/README.md) gives two complementary counterexamples. Fix the law and match every initial one- and two-particle state. A later count of doubles can still differ. Fix the preparation and change only hops involving a triple. All isolated-pair predictions survive while the three-particle result changes. [Limits and dependencies](../quantum/energy_exchange/assembly/inventory.json)
+
 For bound states, record which dispersion is assumed in the continuum and which errors come from the regulator. Specify the allowed metric operators, spacetime dimension and subtraction of self stresses. Check pole locations and residues separately from total stress conservation and resolved pressure. The [transverse comparison](../quantum/electron_current/radiation/moving/transport/stress/transverse/README.md) gives examples where the sign of a pressure moment changes with the probe while the spectrum stays fixed.
 
 ### What a gravitational explanation must predict

@@ -1,5 +1,7 @@
 # A local count of energy exchanged with one mode
 
+[Can a pair form without training?](assembly/README.md) A third particle can carry energy away. Two launches that agree on all initial pair measurements give distinct later double counts. [Measured two-atom walks](assembly/walks.md) constrain the hopping model but leave these three-body alternatives open.
+
 The [rubidium weak-measurement study](excitation_time/README.md) follows every exchange forward and compares seven signed excitation ratios and an earlier fitted peak. The transmitted output can have a negative phase response while the total stored excitation remains nonnegative. [Three-page explanation](excitation_time/Hajduch-forward-change.pdf)
 
 The silicon-spin experiment tests two neighbouring drives operating together. The measured phase rules out halving the available service time for each drive. [One spectator spin, two simultaneous drives](simultaneous_drives/README.md)

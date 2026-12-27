@@ -1,0 +1,664 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "quantum/energy_exchange/assembly/size_study.py": "86b8835fb291a02cb34de7f44d3df6850f930f797586cfed0c5cd7ab1bfc9939",
+    "quantum/energy_exchange/assembly/__init__.py": "3b9021f99f334d4a68f43a2decf16dfd98c9119c9aa786029df9b2efa3dd01d1",
+    "quantum/energy_exchange/assembly/protocol.md": "30102f2a960feacfca83cefc86d38732f47a069da7289cb193f6bdb2c93c109f",
+    "quantum/energy_exchange/assembly/plan-push.json": "760b9bb6b4b8544e7163c66945532cf805ad74af5b77ab56077c29e9f65fe6d7",
+    "quantum/energy_exchange/assembly/collision-plan.md": "4cd0193e5f0fb884ff8f2932fa5cdbc3140fa6dfa7da173c66caa80949d2a5fe",
+    "quantum/energy_exchange/assembly/collision-push.json": "a16b34e56780b4ac1c8c6172a0958bd29609d04885823098b6320aed6172192f",
+    "quantum/energy_exchange/assembly/test_collision.py": "c8cd72facd337ae1acb3fb0c66ab6977e3dfabe46bca728aa927cb630a8c2bd9",
+    "quantum/energy_exchange/assembly/collision.py": "615a0b60d01f9e6829bf79359198c4b319e916830ed4934547066348684e966d",
+    "rip_queue/studies/assembly-collision.json": "489dbc59cb361b72e5c6c947dcdacbee0b20c5a0da3df8e6bc87d118c28adde3",
+    "rip_queue/recipes/assembly-collision-run.json": "506470e48d9784a67d2af005045f1cda53b97814f4197bfeac9174b57cd870d8",
+    "rip_queue/recipes/assembly-collision-score.json": "8aa92179e6cc2b92210d6fb511c0902de3e4645cb3dcad2ad9f16fe6639d7fdc",
+    "quantum/energy_exchange/assembly/collision_study.py": "2408c4607904ff53e4ec80eab634e49b4b6d90f04f086d3b37163c53357d9985",
+    "quantum/energy_exchange/assembly/encounters.json": "1216c62abf4bc6d6f4b117872e46b35206a4dc288be72da399ceef988b8b29e2",
+    "quantum/energy_exchange/assembly/phase-plan.md": "35977aee18289ce1171e98cd6fdd99dd1bf1e809bec22d2e0e4beb82dd0f215a",
+    "quantum/energy_exchange/assembly/phase-push.json": "d57411e603f5168378402299228582acddfbeb674ad86f6cf49ea9547e526d1d",
+    "quantum/energy_exchange/assembly/phase.py": "8a7c783e64f5260791c52b09e7cf6dd2c189ad16535cbbd7b96585b8893e5ad7",
+    "quantum/energy_exchange/assembly/test_phase.py": "93ee512826ed8dd01365296a1f609af6b3523a84157782e7ca99a30f5d0292fd",
+    "rip_queue/studies/assembly-phase.json": "cedb698a880c09c39ae32a40af113e236db5a75f8400980534e2cae7a7f8bad7",
+    "rip_queue/recipes/assembly-phase-run.json": "573792c998e156bfc6cce8b40cc2c154ac6dffb0036e8bdde84f7a80d61243e9",
+    "rip_queue/recipes/assembly-phase-score.json": "d76f8beb097ae20f0d32a670f1e2ea066afad7f88228cc96b38dfd5ee1d4cf8f",
+    "quantum/energy_exchange/assembly/phase_study.py": "ac2a68f1d07296a0c92ad0e2db31c19040633c393e30b7d1d0568501dbee5d6c",
+    "quantum/energy_exchange/assembly/phases.json": "92dffd849d83a62a5d864896c0f012b35f663bb2ec37b00c8f155237d2afe70d",
+    "quantum/energy_exchange/assembly/node-plan.md": "1be54a7263b8023a53860b76fb698d1f58112a7dc488fee1d11a1b2da4b898b1",
+    "quantum/energy_exchange/assembly/node-push.json": "4b9c2974d0a3883a967af7424d6fcf8ef08b6cf588e40ab54dfc95697c2b7a01",
+    "quantum/energy_exchange/assembly/node.py": "8071fa56fa3f8885ecdb9cb2832b3477958a28c0bb19f5d5289150452e261f5e",
+    "quantum/energy_exchange/assembly/test_node.py": "615c4e99926b2179a16478bf9008f90cbf51dbe8d8bd3fce79b79ef5aac22ffd",
+    "rip_queue/studies/assembly-node.json": "912dbf971e13724dc478507d15b84c576fab712db6b434c539c6deacb5204ebe",
+    "rip_queue/recipes/assembly-node-run.json": "70b9bdc8b406c907a6a1385cd243e25af1033dc165e7e7c6a41b2140fa6bc350",
+    "rip_queue/recipes/assembly-node-score.json": "7f329c177c45a2b05bdd389d5f619c226d836f1c4b4249576ad72118d0196637",
+    "quantum/energy_exchange/assembly/node_study.py": "fb86c12d0309b04f84a05561b8cdf59f145ea31ef3efac42fc88d230587bcc4c",
+    "quantum/energy_exchange/assembly/nodes.json": "d7af1f83902e92c9d29fb9dcb4a72e758c466e727e0bfbab3d2abe297b93a15a",
+    "quantum/energy_exchange/assembly/filter-plan.md": "e75fed0e32b42d9b93b62941dd7272384e84d700d8d7f5bed7c07f9abc49403d",
+    "quantum/energy_exchange/assembly/filter-push.json": "681fbf70e0765633f72118cc093f98694c70d67ab5eacf6fc271dc26d5bf2a53",
+    "quantum/energy_exchange/assembly/energy_filter.py": "425ba5ccd61622f250128f31b55b485f47e7fada2d133ddebe5dbb64c48a6a69",
+    "quantum/energy_exchange/assembly/test_filter.py": "b58b311f64242f6a29dd7a0b875ebb910534f0f520d4e59cbfa481c1f2e504e1",
+    "rip_queue/studies/assembly-filter.json": "0501ac0372999c06e9b89c13bb19193758266239d46bb615a3b1d45d621e2753",
+    "rip_queue/recipes/assembly-filter-run.json": "960b07fea081bd6e356602351b66bc7dae86e4b41bb43a3d2d9269f0a9206f8b",
+    "rip_queue/recipes/assembly-filter-score.json": "834b92aa24fd1dd1180741aea173aa837ddca53194b1e0683a01d70aba388059",
+    "quantum/energy_exchange/assembly/filter_study.py": "2dcc08c51f29aa2bc605c7f0fd469368d7c86d9d6ff97b883b495fd631d699a2",
+    "quantum/energy_exchange/assembly/filter.json": "238e2ada1f520f82335a782fb4f26f63afe2265d073861d22fee92236267408e",
+    "quantum/energy_exchange/assembly/bandwidth.md": "f1225e848bbd9c521d73b0206d78345cf40e638b4dc24d267edc1f3281318cf0",
+    "quantum/energy_exchange/assembly/limit-plan.md": "a2b2854637a57d994ac4c931a8c0fa1bc7ff7cb0021bf92bf98cd368fa369d94",
+    "quantum/energy_exchange/assembly/limit-push.json": "4ba5ceeab9fac3881c58341b8c84b8c051e05a6ae2e19f1e1f7c7d9f753fc9f5",
+    "rip_queue/studies/assembly-limit.json": "856925f5eb4f42c2bec653854785804e7c45fe9595849d32622b4b3de0981588",
+    "rip_queue/recipes/assembly-limit-run.json": "fd085bd6dd97b930b7e7c8469d11d463cbd7f8bf4ac004d1c106fd3230458e2d",
+    "rip_queue/recipes/assembly-limit-score.json": "62e6d225758672b98011a2a16cd0cfb690d1bdef937934cdc7ab90f192a99277",
+    "quantum/energy_exchange/assembly/limit_study.py": "1ab66621275aa1dad24cb6d9eabbd808e77e34bd9e2c4a211e35850e567a865e",
+    "quantum/energy_exchange/assembly/limit.json": "cbbc7743c850e88acf38a81ffc9d593f76002573d3f1e323a8a8b19ad7f04191",
+    "rip_queue/studies/assembly-size.json": "2d801da7e1593f03e6e41056eafe24e9ead68f2ad8d8e3195f79bdde152cd275",
+    "rip_queue/recipes/assembly-size-run.json": "28c6b01b0fd1a369f1ac199b35c8aea22b7d3b4375d680915219bc3a33629539",
+    "rip_queue/recipes/assembly-size-score.json": "2fa7da0bf333e71490a5556881ad8e35548db8b64d53eb8215317a563780b800"
+  },
+  "inputs": {
+    "22c4cc3b028543e5a1ca91d329c9c209": "8d3156af4d4be17724f9e1d0ce5e67e53847f34c6a80a3309b9dd106e424888d",
+    "30242f4748a54f1db8fa10a817c50cb3": "9090a437f7f335bcc39f4bfc1490f2f928ad84f7fd71e37aa347cba98f074401",
+    "34d9596d420743c1b488c8d2b197150e": "a5478c6c93b28f0da04855654ac7f430055fff64994fad290c722ab06c165136",
+    "3ef4f0816cfe498fa7b85898c7265d09": "8832794a655236184d0bf3c1130dadd4861409db9028cb2a833649c9cea0d201",
+    "c1b03f360a4549c38c2221834a3b3ab5": "a9526b38b5599e442ae6079d9159f625249bfe0a7b7b6ba5c30a304ae5b5411d",
+    "ca4392d70ef34d5ebac944ca64234083": "3c5122e3ec29171a1be415b16fecd2f20c40f9f6dc0a7a05a206d403a7d250c3",
+    "d3181c79304d460fb3c5fbc3cc8f3584": "0ac39e3f6f7536e52b116d831d6b839be2d35e4c1aba81954c58bbe5e33bc88c",
+    "d31b0eac1058424284177182ed87b6c9": "829318384e352d024dd47ff8b15f06251baa44a471d91edd03524897351973bb",
+    "f2f23d90ea1f41c693c1c9e8ff07036d": "a1bf3a8da795e3c83173c73cde3d05e6072f9e0709f9491617df6973ca32b2a1"
+  },
+  "results": {
+    "large-hop": {
+      "n": 1792,
+      "t": 144,
+      "e0": -2.0,
+      "width": 0.035,
+      "law": "hop",
+      "trace": [
+        {
+          "contact": 1.9870493302632278E-13,
+          "triple": 2.2838363985090035E-24,
+          "remote": 1.9870493295240113E-13,
+          "signed": 1.0321940415950347E-24,
+          "projected": 1.0268177307124317E-12,
+          "separated": 1.0268177305025365E-12,
+          "outward": -3.2487553857812097E-12,
+          "overlap": 6.275552422435335E-24,
+          "seam": 6.338324496641122E-10,
+          "energy": -1.9913347922194005
+        },
+        {
+          "contact": 0.0000026818135169231293,
+          "triple": 9.781207939099144E-10,
+          "remote": 0.000002539764443125039,
+          "signed": -1.9648930988645875E-19,
+          "projected": 3.3540517857876943E-9,
+          "separated": 1.0002068679736316E-9,
+          "outward": 3.0041650835575003E-9,
+          "overlap": 2.1986968832030063E-9,
+          "seam": 4.512399353510984E-27,
+          "energy": -1.991334792219622
+        },
+        {
+          "contact": 6.946400359737412E-10,
+          "triple": 5.935891602090373E-25,
+          "remote": 6.946400359737097E-10,
+          "signed": 1.5700578689756204E-23,
+          "projected": 1.0005014052796786E-9,
+          "separated": 1.0005014052772713E-9,
+          "outward": 3.005053999591981E-9,
+          "overlap": 1.1542754534275985E-23,
+          "seam": 6.552064946373754E-10,
+          "energy": -1.9913347922193099
+        }
+      ],
+      "energy": {
+        "mean": -1.9913347922193199,
+        "spread": 0.03427974585448989,
+        "second": 0.001250186801731074,
+        "fourth": 0.000004678911767863663
+      },
+      "checks": {
+        "tail": 8.40360367669666E-92,
+        "invariant": 2.3359092438113294E-13
+      },
+      "flags": []
+    },
+    "away-shift": {
+      "n": 1536,
+      "t": 96,
+      "e0": -1.65,
+      "width": 0.05,
+      "law": "shift",
+      "trace": [
+        {
+          "contact": 4.3780216603725534E-10,
+          "triple": 1.2449484277736213E-21,
+          "remote": 4.378021659688655E-10,
+          "signed": 4.990588722839717E-22,
+          "projected": 1.8095255715881673E-9,
+          "separated": 1.8095255714086697E-9,
+          "outward": -5.662106782978367E-9,
+          "overlap": 2.9950106718905684E-21,
+          "seam": 3.5556249482512123E-17,
+          "energy": -1.6588609262504352
+        },
+        {
+          "contact": 0.00041182727145230223,
+          "triple": 1.3824140473646757E-8,
+          "remote": 0.00041080182863978084,
+          "signed": 2.0754954185690528E-19,
+          "projected": 0.0004931004052214726,
+          "separated": 0.0004930631467448673,
+          "outward": 0.001417897233120627,
+          "overlap": 1.3119930051928531E-8,
+          "seam": 2.5344031901346976E-18,
+          "energy": -1.658860926250501
+        },
+        {
+          "contact": 0.00035841798247628434,
+          "triple": 1.1972404312964434E-22,
+          "remote": 0.0003584179824762844,
+          "signed": 1.6381278055847022E-19,
+          "projected": 0.0004930790439482678,
+          "separated": 0.0004930790439481296,
+          "outward": 0.0014179431063932712,
+          "overlap": 2.430657473529286E-21,
+          "seam": 4.165402137569326E-17,
+          "energy": -1.658860926250417
+        }
+      ],
+      "energy": {
+        "mean": -1.6588609253749549,
+        "spread": 0.048191195806970163,
+        "second": 0.11869825958934839,
+        "fourth": 0.015181183703855964
+      },
+      "checks": {
+        "tail": 4.1970067659056544E-57,
+        "invariant": 8.837375276016246E-14
+      },
+      "flags": []
+    },
+    "large-plain": {
+      "n": 1792,
+      "t": 144,
+      "e0": -2.0,
+      "width": 0.035,
+      "law": "plain",
+      "trace": [
+        {
+          "contact": 1.9870493302616927E-13,
+          "triple": 2.28383584023253E-24,
+          "remote": 1.9870493295224765E-13,
+          "signed": 1.2247629592670361E-24,
+          "projected": 1.026817730712081E-12,
+          "separated": 1.0268177305021855E-12,
+          "outward": -3.248755385780092E-12,
+          "overlap": 6.2755508703853664E-24,
+          "seam": 6.338324496640177E-10,
+          "energy": -1.9913347922194007
+        },
+        {
+          "contact": 0.015689644839649235,
+          "triple": 8.95383654724001E-10,
+          "remote": 0.015689457003408437,
+          "signed": -2.308418312125716E-18,
+          "projected": 0.02270871013841598,
+          "separated": 0.02270866305529594,
+          "outward": 0.0684877477673339,
+          "overlap": 2.296788211570983E-9,
+          "seam": 4.482342154157639E-27,
+          "energy": -1.9913347922195554
+        },
+        {
+          "contact": 0.01568696861274125,
+          "triple": 6.22561238832944E-25,
+          "remote": 0.01568696861274125,
+          "signed": -1.587754981359712E-18,
+          "projected": 0.02270871895523997,
+          "separated": 0.022708718955178685,
+          "outward": 0.06848791663336407,
+          "overlap": 8.325245152730713E-24,
+          "seam": 6.377192799145213E-10,
+          "energy": -1.991334792219381
+        }
+      ],
+      "energy": {
+        "mean": -1.99133479221932,
+        "spread": 0.03427974585448988,
+        "second": 0.001250186801731074,
+        "fourth": 0.000004678911767863663
+      },
+      "checks": {
+        "tail": 4.088639217430171E-83,
+        "invariant": 1.9051427102567686E-13
+      },
+      "flags": []
+    },
+    "large-shift": {
+      "n": 1792,
+      "t": 144,
+      "e0": -2.0,
+      "width": 0.035,
+      "law": "shift",
+      "trace": [
+        {
+          "contact": 1.9870493302632278E-13,
+          "triple": 2.2838363985090035E-24,
+          "remote": 1.9870493295240113E-13,
+          "signed": 1.0321940415950347E-24,
+          "projected": 1.0268177307124317E-12,
+          "separated": 1.0268177305025365E-12,
+          "outward": -3.2487553857812097E-12,
+          "overlap": 6.275552422435335E-24,
+          "seam": 6.338324496641122E-10,
+          "energy": -1.9913347922194005
+        },
+        {
+          "contact": 0.000005597673094328974,
+          "triple": 2.1347936501484745E-9,
+          "remote": 0.0000054537980082021814,
+          "signed": -1.9758821933023544E-19,
+          "projected": 0.0000042091343507930875,
+          "separated": 0.000004205674491077795,
+          "outward": 0.000012656336302843587,
+          "overlap": 1.9647153788492883E-9,
+          "seam": 4.413652920968074E-27,
+          "energy": -1.9913347922195805
+        },
+        {
+          "contact": 0.000002913142802182044,
+          "triple": 6.07717476077767E-25,
+          "remote": 0.0000029131428021820445,
+          "signed": 2.2320176360036338E-21,
+          "projected": 0.00000420589809241021,
+          "separated": 0.000004205898092399708,
+          "outward": 0.000012657011461929544,
+          "overlap": 2.5983009749849444E-24,
+          "seam": 6.532155300175545E-10,
+          "energy": -1.9913347922194173
+        }
+      ],
+      "energy": {
+        "mean": -1.9913347922193199,
+        "spread": 0.03427974585448989,
+        "second": 0.001250186801731074,
+        "fourth": 0.000004678911767863663
+      },
+      "checks": {
+        "tail": 5.60690271482991E-76,
+        "invariant": 2.0228263508670352E-13
+      },
+      "flags": []
+    },
+    "away-plain": {
+      "n": 1536,
+      "t": 96,
+      "e0": -1.65,
+      "width": 0.05,
+      "law": "plain",
+      "trace": [
+        {
+          "contact": 4.3780216603725534E-10,
+          "triple": 1.2449484277736213E-21,
+          "remote": 4.378021659688655E-10,
+          "signed": 4.990588722839717E-22,
+          "projected": 1.8095255715881673E-9,
+          "separated": 1.8095255714086697E-9,
+          "outward": -5.662106782978367E-9,
+          "overlap": 2.9950106718905684E-21,
+          "seam": 3.5556249482512123E-17,
+          "energy": -1.6588609262504352
+        },
+        {
+          "contact": 0.016932062657084794,
+          "triple": 4.5827522888108114E-9,
+          "remote": 0.016930497333846464,
+          "signed": -8.337980574534519E-19,
+          "projected": 0.023271860115974468,
+          "separated": 0.02327138229826133,
+          "outward": 0.06708339799811311,
+          "overlap": 1.2832819498862706E-8,
+          "seam": 2.5344031911187334E-18,
+          "energy": -1.6588609262504548
+        },
+        {
+          "contact": 0.01687849677870462,
+          "triple": 5.2180860619922375E-23,
+          "remote": 0.01687849677870462,
+          "signed": -9.33056422237365E-19,
+          "projected": 0.023271907564435344,
+          "separated": 0.02327190756442806,
+          "outward": 0.06708491690172308,
+          "overlap": 7.319295383328616E-21,
+          "seam": 4.1654085196216517E-17,
+          "energy": -1.658860926250437
+        }
+      ],
+      "energy": {
+        "mean": -1.6588609253749549,
+        "spread": 0.048191195806970163,
+        "second": 0.11869825958934839,
+        "fourth": 0.015181183703855964
+      },
+      "checks": {
+        "tail": 8.635582172225271E-62,
+        "invariant": 9.237055564881302E-14
+      },
+      "flags": []
+    },
+    "away-hop": {
+      "n": 1536,
+      "t": 96,
+      "e0": -1.65,
+      "width": 0.05,
+      "law": "hop",
+      "trace": [
+        {
+          "contact": 4.3780216603724986E-10,
+          "triple": 1.2449484042276224E-21,
+          "remote": 4.378021659688599E-10,
+          "signed": 4.965882281080877E-22,
+          "projected": 1.8095255715881528E-9,
+          "separated": 1.8095255714086548E-9,
+          "outward": -5.662106782978319E-9,
+          "overlap": 2.9950106155177202E-21,
+          "seam": 3.5556249481605494E-17,
+          "energy": -1.6588609262504357
+        },
+        {
+          "contact": 0.00005641804324094052,
+          "triple": 6.2853498698695E-9,
+          "remote": 0.00005542133061637798,
+          "signed": -1.1522295060618654E-19,
+          "projected": 0.0000041918600414783295,
+          "separated": 0.000004176217518387415,
+          "outward": 0.000011984214613994201,
+          "overlap": 1.3013110202761745E-8,
+          "seam": 2.5344031901075216E-18,
+          "energy": -1.6588609262504423
+        },
+        {
+          "contact": 0.0000030416947803272005,
+          "triple": 4.451665768885383E-22,
+          "remote": 0.0000030416947803271734,
+          "signed": 5.324981655658651E-21,
+          "projected": 0.000004176370376805509,
+          "separated": 0.000004176370376804391,
+          "outward": 0.000011984654940293187,
+          "overlap": 7.088434216826539E-21,
+          "seam": 4.165404763873956E-17,
+          "energy": -1.6588609262504668
+        }
+      ],
+      "energy": {
+        "mean": -1.658860925374955,
+        "spread": 0.04819119580697018,
+        "second": 0.11869825958934842,
+        "fourth": 0.015181183703855966
+      },
+      "checks": {
+        "tail": 1.1024301715380128E-67,
+        "invariant": 8.071321389024888E-14
+      },
+      "flags": []
+    },
+    "middle-shift": {
+      "n": 1536,
+      "t": 144,
+      "e0": -2.0,
+      "width": 0.035,
+      "law": "shift",
+      "trace": [
+        {
+          "contact": 1.9870493301463464E-13,
+          "triple": 2.2836659971622582E-24,
+          "remote": 1.9870493294071615E-13,
+          "signed": 2.707793782055026E-24,
+          "projected": 1.0268177306749632E-12,
+          "separated": 1.0268177304650714E-12,
+          "outward": -3.2487553838462105E-12,
+          "overlap": 6.275144966010376E-24,
+          "seam": 0.000026555471507730902,
+          "energy": -1.9913347922195355
+        },
+        {
+          "contact": 0.000005597673094327165,
+          "triple": 2.134793650146025E-9,
+          "remote": 0.000005453798008200397,
+          "signed": 5.722435477641845E-20,
+          "projected": 0.000004209134350793102,
+          "separated": 0.000004205674491077818,
+          "outward": 0.000012656336302843655,
+          "overlap": 1.964715378842453E-9,
+          "seam": 3.065773416002474E-18,
+          "energy": -1.9913347922195743
+        },
+        {
+          "contact": 0.0000029131428021820563,
+          "triple": 6.076449473255736E-25,
+          "remote": 0.0000029131428021820563,
+          "signed": 6.960527753003393E-21,
+          "projected": 0.000004205898092410233,
+          "separated": 0.0000042058980923997344,
+          "outward": 0.00001265701146006349,
+          "overlap": 2.5979999504223073E-24,
+          "seam": 0.000027102622830334845,
+          "energy": -1.9913347922195406
+        }
+      ],
+      "energy": {
+        "mean": -1.9913347922193139,
+        "spread": 0.03427974585448981,
+        "second": 0.0012501868017310703,
+        "fourth": 0.000004678911767863646
+      },
+      "checks": {
+        "tail": 5.60690271482991E-76,
+        "invariant": 1.0702549957386509E-13
+      },
+      "flags": []
+    },
+    "middle-plain": {
+      "n": 1536,
+      "t": 144,
+      "e0": -2.0,
+      "width": 0.035,
+      "law": "plain",
+      "trace": [
+        {
+          "contact": 1.9870493301463464E-13,
+          "triple": 2.2836659971622582E-24,
+          "remote": 1.9870493294071615E-13,
+          "signed": 2.707793782055026E-24,
+          "projected": 1.0268177306749632E-12,
+          "separated": 1.0268177304650714E-12,
+          "outward": -3.2487553838462105E-12,
+          "overlap": 6.275144966010376E-24,
+          "seam": 0.000026555471507730902,
+          "energy": -1.9913347922195355
+        },
+        {
+          "contact": 0.015689644839649214,
+          "triple": 8.953836547222884E-10,
+          "remote": 0.015689457003408416,
+          "signed": 1.2975568678813069E-18,
+          "projected": 0.02270871013841595,
+          "separated": 0.022708663055295918,
+          "outward": 0.06848774776733385,
+          "overlap": 2.296788211561567E-9,
+          "seam": 3.004339153404361E-18,
+          "energy": -1.9913347922195492
+        },
+        {
+          "contact": 0.01568696861274123,
+          "triple": 6.2251143420364345E-25,
+          "remote": 0.015686968612741232,
+          "signed": 1.6841173351202886E-19,
+          "projected": 0.022708718955239956,
+          "separated": 0.02270871895517868,
+          "outward": 0.06848791663336005,
+          "overlap": 8.324336934610662E-24,
+          "seam": 0.000026491910510486364,
+          "energy": -1.9913347922195839
+        }
+      ],
+      "energy": {
+        "mean": -1.9913347922193139,
+        "spread": 0.03427974585448981,
+        "second": 0.0012501868017310703,
+        "fourth": 0.000004678911767863646
+      },
+      "checks": {
+        "tail": 4.088639217430171E-83,
+        "invariant": 1.0702549957386509E-13
+      },
+      "flags": []
+    },
+    "middle-hop": {
+      "n": 1536,
+      "t": 144,
+      "e0": -2.0,
+      "width": 0.035,
+      "law": "hop",
+      "trace": [
+        {
+          "contact": 1.9870493301463464E-13,
+          "triple": 2.2836659971622582E-24,
+          "remote": 1.9870493294071615E-13,
+          "signed": 2.707793782055026E-24,
+          "projected": 1.0268177306749632E-12,
+          "separated": 1.0268177304650714E-12,
+          "outward": -3.2487553838462105E-12,
+          "overlap": 6.275144966010376E-24,
+          "seam": 0.000026555471507730902,
+          "energy": -1.9913347922195355
+        },
+        {
+          "contact": 0.000002681813516921665,
+          "triple": 9.781207939089908E-10,
+          "remote": 0.0000025397644431236,
+          "signed": 4.8992253320290723E-20,
+          "projected": 3.3540517857834377E-9,
+          "separated": 1.0002068679736593E-9,
+          "outward": 3.0041650835575586E-9,
+          "overlap": 2.198696883198672E-9,
+          "seam": 3.0782939479396733E-18,
+          "energy": -1.9913347922196138
+        },
+        {
+          "contact": 6.946400359740435E-10,
+          "triple": 5.935383459140331E-25,
+          "remote": 6.946400359740118E-10,
+          "signed": -1.6318060884659968E-22,
+          "projected": 1.0005014052797404E-9,
+          "separated": 1.000501405277333E-9,
+          "outward": 3.0050521903346216E-9,
+          "overlap": 1.154188027291136E-23,
+          "seam": 0.00002715031485486574,
+          "energy": -1.9913347922194404
+        }
+      ],
+      "energy": {
+        "mean": -1.9913347922193139,
+        "spread": 0.03427974585448981,
+        "second": 0.0012501868017310703,
+        "fourth": 0.000004678911767863646
+      },
+      "checks": {
+        "tail": 8.40360367669666E-92,
+        "invariant": 1.580957587066223E-13
+      },
+      "flags": []
+    }
+  },
+  "audit": {
+    "flags": [],
+    "comparisons": {
+      "large-hop": {
+        "prior_seam": 0.007818033635490402,
+        "seam": 6.552064946373754E-10,
+        "prior": 1.0005014052776477E-9,
+        "weight": 1.0005014052772713E-9,
+        "difference": -3.763671787116276E-22,
+        "relative": -3.7614356074300304E-13,
+        "remote_change": -6.263825188557802E-22
+      },
+      "away-shift": {
+        "prior_seam": 0.00007986422075190506,
+        "seam": 4.165402137569326E-17,
+        "prior": 0.0004930790443930684,
+        "weight": 0.0004930790439481296,
+        "difference": -4.4493879067242226E-13,
+        "relative": -9.023680691555569E-10,
+        "remote_change": -3.2543710564922335E-13
+      },
+      "large-plain": {
+        "prior_seam": 0.0077470935152222555,
+        "seam": 6.377192799145213E-10,
+        "prior": 0.022708718955178637,
+        "weight": 0.022708718955178685,
+        "difference": 4.85722573273506E-17,
+        "relative": 2.220446049250313E-15,
+        "remote_change": 4.163336342344337E-17
+      },
+      "large-shift": {
+        "prior_seam": 0.00781282374167832,
+        "seam": 6.532155300175545E-10,
+        "prior": 0.000004205898092399823,
+        "weight": 0.000004205898092399708,
+        "difference": -1.1519648082658485E-19,
+        "relative": -2.7422508708241367E-14,
+        "remote_change": -7.284483346386983E-20
+      },
+      "away-plain": {
+        "prior_seam": 0.00007924045347569963,
+        "seam": 4.1654085196216517E-17,
+        "prior": 0.023271907580675023,
+        "weight": 0.02327190756442806,
+        "difference": -1.6246962109001117E-11,
+        "relative": -6.98136215504519E-10,
+        "remote_change": -1.1861567283943941E-11
+      },
+      "away-hop": {
+        "prior_seam": 0.00008008693617450279,
+        "seam": 4.165404763873956E-17,
+        "prior": 0.000004176370381505114,
+        "weight": 0.000004176370376804391,
+        "difference": -4.700722843202672E-15,
+        "relative": -1.1255522069930635E-9,
+        "remote_change": -3.4269801081100726E-15
+      },
+      "middle-shift": {
+        "prior_seam": 0.00781282374167832,
+        "seam": 0.000027102622830334845,
+        "prior": 0.000004205898092399823,
+        "weight": 0.0000042058980923997344,
+        "difference": -8.893845946170154E-20,
+        "relative": -2.1094237467877974E-14,
+        "remote_change": -6.098637220230962E-20
+      },
+      "middle-plain": {
+        "prior_seam": 0.0077470935152222555,
+        "seam": 0.000026555471507730902,
+        "prior": 0.022708718955178637,
+        "weight": 0.02270871895517868,
+        "difference": 4.163336342344337E-17,
+        "relative": 1.7763568394002505E-15,
+        "remote_change": 2.42861286636753E-17
+      },
+      "middle-hop": {
+        "prior_seam": 0.007818033635490402,
+        "seam": 0.00002715031485486574,
+        "prior": 1.0005014052776477E-9,
+        "weight": 1.000501405277333E-9,
+        "difference": -3.1474222307642703E-22,
+        "relative": -3.1463720517876936E-13,
+        "remote_change": -3.2425480012078685E-22
+      }
+    },
+    "checks": {
+      "tail": 4.1970067659056544E-57,
+      "invariant": 2.3359092438113294E-13
+    }
+  },
+  "flags": {}
+}
