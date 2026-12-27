@@ -1,0 +1,29 @@
+{
+  "title": "Compare local records and carry one spin result to its neighbour",
+  "description": "Compare local records and carry one spin result to its neighbour",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "X-first",
+        "X-compatible",
+        "Y-first",
+        "Y-compatible",
+        "Z-first",
+        "Z-compatible"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evolve and read the prepared systems",
+      "module": "foundations.agency.uncertainty.courier.agreement_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

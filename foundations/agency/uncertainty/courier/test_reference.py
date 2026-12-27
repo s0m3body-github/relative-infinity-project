@@ -4,6 +4,10 @@ from . import reference as r
 
 
 class Reference(TestCase):
+    def test_small_shift(self):
+        for n,mode in ((2,"any"),(4,"sum")):
+            self.assertLess(r.spectrum(n,mode,F(1,10000)),1e-9)
+
     def test_solo(self):
         for a in (F(1,8),F(1),F(3)):
             d,p = r.pair(1,"sum",a)

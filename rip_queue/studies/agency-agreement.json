@@ -1,0 +1,28 @@
+{
+  "title": "Compare local records and carry one spin result to its neighbour",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-agreement-run",
+      "grid": {
+        "part": [
+          "tests",
+          "X-first",
+          "X-compatible",
+          "Y-first",
+          "Y-compatible",
+          "Z-first",
+          "Z-compatible"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-agreement-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

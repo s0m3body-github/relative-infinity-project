@@ -23,6 +23,8 @@ For a [route the observer must discover](../foundations/agency/uncertainty/route
 
 When [exchanging sources and receivers](../foundations/agency/uncertainty/swap/README.md), keep both halves of each local record. Compare new preparations with continued use of the same apparatus. Allow common drift and give a detached receiver the entire permitted past. State what keeps its current reply independent of the private setting, including the setting's preparation. Charge uninformative records, lost trials and the final check. A response to a setting does not identify which path carried it.
 
+For [moving records](../foundations/agency/uncertainty/courier/README.md), specify all allowed contact times, the memory that can persist between them and which other observers are present in the same history. Equal single-visit states need not imply equal records after repeated visits. Distinguish the launch, the actual later setting and any surviving guess. A [reference comparison](../foundations/agency/uncertainty/courier/reference.md) bounds usable agreement at a common cut. A record may already have returned and been undone by then.
+
 In the [three-detector example](../foundations/local_dynamics/entanglement/connectivity/choice/coalition/README.md), neither receiver can infer the sender's setting from its own sign. Their agreement rate depends on that setting. For a no-signalling claim, test the distribution of **every accessible joint record** against changes in settings outside that group, including any accessible apparatus state. State which separations and time windows the claim covers.
 
 ## One evolution, three questions

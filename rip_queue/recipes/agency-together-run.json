@@ -1,0 +1,68 @@
+{
+  "title": "Test simultaneous local observers with all single and joint return controls",
+  "description": "Test simultaneous local observers with all single and joint return controls",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "X-1",
+        "X-2",
+        "X-3",
+        "X-4",
+        "X-5",
+        "X-6",
+        "X-7",
+        "X-8",
+        "X-9",
+        "X-10",
+        "X-11",
+        "X-12",
+        "X-13",
+        "X-14",
+        "X-15",
+        "Y-1",
+        "Y-2",
+        "Y-3",
+        "Y-4",
+        "Y-5",
+        "Y-6",
+        "Y-7",
+        "Y-8",
+        "Y-9",
+        "Y-10",
+        "Y-11",
+        "Y-12",
+        "Y-13",
+        "Y-14",
+        "Y-15",
+        "Z-1",
+        "Z-2",
+        "Z-3",
+        "Z-4",
+        "Z-5",
+        "Z-6",
+        "Z-7",
+        "Z-8",
+        "Z-9",
+        "Z-10",
+        "Z-11",
+        "Z-12",
+        "Z-13",
+        "Z-14",
+        "Z-15"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evolve and read the prepared systems",
+      "module": "foundations.agency.uncertainty.courier.joint_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

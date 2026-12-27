@@ -32,4 +32,6 @@ This construction moves the uncertainty into a distribution of initial preparati
 
 **Which part remembers?** In [the exchange experiments](swap/README.md), a clock slip can erase the signal of an otherwise optimal wiring. A choice based on the retained first pattern can recover a distinction in the presence of unknown drift and a damaged bit. Its statistical force depends on what the instrument could know about the private setting before committing a reply.
 
+**When was the choice accessible?** A [moving probe](courier/README.md) can acquire a perfect answer from three contacts, then lose the record again. An [isolated reference](courier/reference.md) bounds prediction of a whole word of settings by any surviving record. It leaves the earlier history open.
+
 A parallel [three-particle investigation](../../../quantum/energy_exchange/assembly/phase-plan.md) asks whether identical one- and two-particle states can conceal a phase that changes a later joint event. It provides a physical reason to ask which collective records were left outside a proposed state budget. Its quantum state is outside the classical constructions here. No experimental evidence here selects a metaphysics or a new law of fundamental physics.

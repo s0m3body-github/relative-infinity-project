@@ -1,0 +1,22 @@
+diff --git b/foundations/agency/uncertainty/courier/copies.py a/foundations/agency/uncertainty/courier/copies.py
+index bc9091b8..46415a2e 100644
+--- b/foundations/agency/uncertainty/courier/copies.py
++++ a/foundations/agency/uncertainty/courier/copies.py
+@@ -62,5 +62 @@ def follow(v,x,meter):
+-        # A second perfect record dephases the home channel. Its uncorrected
+-        # overlap also depends on the polarity of the home X reading.
+-        if out["0"][1]!="X":
+-            raise ValueError("the selected home comparison uses X")
+-        worst = max(worst,abs(bell-(.5 if out["0"][0]=="+" else 0.)))
++        worst = max(worst,abs(bell-.5))
+diff --git b/foundations/agency/uncertainty/courier/test_copies.py a/foundations/agency/uncertainty/courier/test_copies.py
+index 2d652182..4ad4d514 100644
+--- b/foundations/agency/uncertainty/courier/test_copies.py
++++ a/foundations/agency/uncertainty/courier/test_copies.py
+@@ -7,6 +6,0 @@ class Duplication(unittest.TestCase):
+-    def test_inverted_return(self):
+-        trial = c.follow(-140,F(45,56),"+Z")
+-        self.assertEqual(trial["where"]["12"]["0"],["-XIIII"])
+-        self.assertAlmostEqual(trial["bell"],0.)
+-        self.assertFalse(trial["flags"])
+-

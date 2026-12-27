@@ -1,0 +1,26 @@
+diff --git b/foundations/agency/uncertainty/courier/reference.py a/foundations/agency/uncertainty/courier/reference.py
+index e7fcc91d..83b365ef 100644
+--- b/foundations/agency/uncertainty/courier/reference.py
++++ a/foundations/agency/uncertainty/courier/reference.py
+@@ -83 +82,0 @@ def spectrum(n,rule,a):
+-    perfect = np.linalg.multi_dot(projectors) if n>1 else projectors[0]
+@@ -87,5 +86,2 @@ def spectrum(n,rule,a):
+-        loss = eye-perfect
+-    # Lift the common nullspace by one, then restore its exact inverse weight.
+-    shifted = loss+float(a)*eye
+-    inverse = np.linalg.inv(shifted+perfect)+float(1/a-1/(1+a))*perfect
+-    residual = float(np.linalg.norm(shifted@inverse-eye,ord=np.inf))
++        loss = eye-np.linalg.multi_dot(projectors) if n>1 else eye-projectors[0]
++    inverse = np.linalg.inv(loss+float(a)*eye)
+@@ -98 +94 @@ def spectrum(n,rule,a):
+-    return max(residual,max(abs(y-float(p/(a+d))) for y in result))
++    return max(abs(y-float(p/(a+d))) for y in result)
+diff --git b/foundations/agency/uncertainty/courier/test_reference.py a/foundations/agency/uncertainty/courier/test_reference.py
+index ed08ca17..3f3c7f23 100644
+--- b/foundations/agency/uncertainty/courier/test_reference.py
++++ a/foundations/agency/uncertainty/courier/test_reference.py
+@@ -7,4 +6,0 @@ class Reference(TestCase):
+-    def test_small_shift(self):
+-        for n,mode in ((2,"any"),(4,"sum")):
+-            self.assertLess(r.spectrum(n,mode,F(1,10000)),1e-9)
+-

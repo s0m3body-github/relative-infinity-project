@@ -1,0 +1,4765 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/uncertainty/courier/speed_study.py": "8d1c809b219b07686ed6322cc57d43c50f22611aafa9825bf4a7ba65299e05ee",
+    "quantum/energy_exchange/assembly/memory/transfer/__init__.py": "282897ab316239d1ebf1efc1906bd0c9055f96fdcb4a7dc921f254c7b7e9aff5",
+    "quantum/energy_exchange/assembly/memory/transfer/protocol.md": "7a54c02d8021069c85898ecdc82e4a8b6ceb4bf68e4bb20600cdd2bd04cc4c10",
+    "quantum/energy_exchange/assembly/memory/transfer/plan-push.json": "e47574c422451f45b3d2c1b968f9cf9ec1ac9a9272776dbf6856995177bb77f4",
+    "quantum/energy_exchange/assembly/memory/transfer/passage.py": "acba62b890c312fd220b148d1196313ac9ecf730c949415fdc9d154f3b1bb773",
+    "quantum/energy_exchange/assembly/memory/transfer/test_passage.py": "fbeac3aac683c981ee47cec72abd9128f59471b98a9549564b82e8fdeb28d7c2",
+    "quantum/energy_exchange/assembly/memory/order.py": "120768f35a53e354280047a43572e443205dbac2e9656bc1f77491f7aa993c5c",
+    "quantum/energy_exchange/assembly/memory/order.json": "019f9710d0f656a30e0cc387b3c21a7ec731100a3724297d1a8fadcb614c3a72",
+    "quantum/energy_exchange/assembly/memory/timing.py": "5bd52ae9527264b1ded35cb12262b592561614051559b5cbec03cfbd09118b48",
+    "quantum/energy_exchange/assembly/memory/timing.json": "6eddcf84e56a0401d048ab5c8f37d61eee2945b75e43e77397479f09dfb7e3b5",
+    "quantum/energy_exchange/assembly/memory/motion.json": "1140ab37958af27d0f24453a0a32480ca4d4307215a9c3ae7a451f2e7d4de13c",
+    "rip_queue/studies/memory-passage.json": "72f7a758182766c6830fdcc08d5bce4fda03cf70ccd4120a2991454ca55103ad",
+    "rip_queue/recipes/memory-passage-run.json": "cd469e8af5dbc8fe35a4dc12cd2ae42ac8f4e5e808bc1ceae58dcf99985e1293",
+    "rip_queue/recipes/memory-passage-score.json": "57aa6f60c536c20c5d9f7404371db9ae089401c098c04d0f9b0b5d31ce61e86d",
+    "quantum/energy_exchange/assembly/memory/transfer/passage_study.py": "f5611bc6f810c96b8ee91aadb7429b0fbe0cad6990c57f0af114e6a9c72f42de",
+    "quantum/energy_exchange/assembly/memory/transfer/passage.json": "1d405403321bf8dd9194a41088b5188dae8483e50b85860552bad8e943b3765a",
+    "quantum/energy_exchange/assembly/memory/transfer/channel.py": "26f8ae6f2b0926c073d1bdac631f5e88718e20332ec80c7a757741a9e024db8b",
+    "quantum/energy_exchange/assembly/memory/transfer/test_channel.py": "9863b6b7df257d56f6927ba622cb1003fd96b0e74be51ba558ec510a7acc1b80",
+    "rip_queue/studies/memory-channel.json": "a08e770e055bcfebc7a8329c8d01321481c0f735640094fd4fb881d6dc96e50a",
+    "rip_queue/recipes/memory-channel-run.json": "92b47a6fa5036418e484e93be242507e1da3396287b8999b7a68a8ace4589946",
+    "rip_queue/recipes/memory-channel-score.json": "f774a05be4d5b57b5d882a612ac60654b3e56191a2983f6a27180d72d9834d98",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry-first.json": "d3d15e3066cc3ebe3eeff84234a1eb1d4d801e645d638376f6ef24da54cc7d9c",
+    "quantum/energy_exchange/assembly/memory/transfer/channel_study.py": "6cea64c9be0b683c3e78fb7b1dfb97924e441aaf0520cc7fd4bac07825ca1e13",
+    "quantum/energy_exchange/assembly/memory/transfer/channel.json": "162d43b9296929b17c5f09974986a4b5eb3c24b1264af69ea3a5ac098669dd98",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry-plan.md": "db62f2f3187de2e4bec13152754cddd9f5d0237e2e77b7c0bf045437204067b6",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry-push.json": "20b49e20fb4e28f016026a95874aef37c31f4d5909edccb96c1351843ec2dcd4",
+    "quantum/energy_exchange/assembly/memory/transfer/test_geometry.py": "601b8da8f931cd67700aea679746817e011116ed51d7a2ae190dcdd8ef0ba5f3",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry.py": "138e30d5b8afff1a6ddbb5d52c21a91e08db812dd492065e83d435896c87e07c",
+    "rip_queue/studies/memory-geometry.json": "352af59d82a55865c994d1e7e9fb2c2107fd58aec2a90d6cf8bf8e1c9ae7eb5b",
+    "rip_queue/recipes/memory-geometry-run.json": "ed889b0d33206a4985dc630daeb61f92f193bd089dae31e4e730f9aefc45b6ad",
+    "rip_queue/recipes/memory-geometry-score.json": "5570a6fbac910215459f3b4fbe22f7cacd2c0e9b98a0e36a9941b9db84e62775",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry_study.py": "85ee5a38efc3e7b70998dea29b985cfbb77532f75b62fa1561ba06665cda10e7",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry.json": "6047303cddc59c1b7bd6485956784e728c2353165be52852c38e9aa898db82a4",
+    "quantum/energy_exchange/assembly/memory/transfer/return-plan.md": "eef5f0a4b5d565b56b5549c780e828b3d1a12a42a98c34a3840768aebc5f190d",
+    "quantum/energy_exchange/assembly/memory/transfer/return-push.json": "18c93ca7213ac559ad13b6f2bc184ccb67c804f580abadc5a48d8940a5b23f29",
+    "quantum/energy_exchange/assembly/memory/transfer/test_ring.py": "12e18cfe5cc9051fd0ad4fd6ba679e0600b405f053bdfe92adf0e909746d05ce",
+    "quantum/energy_exchange/assembly/memory/transfer/ring.py": "3bc8aef0ee0606af3ef775f23353cb28de4625d19a4034e6f1a3b740cebb28b7",
+    "rip_queue/studies/memory-return.json": "fe6e67d12f40a83f911628fca3616557748e9f0436db895ffc0a34bbc0898cb9",
+    "rip_queue/recipes/memory-return-run.json": "e2871880491712cabc11f1453b41d3a05847eae6a69d6ca5866536d5cb32fb16",
+    "rip_queue/recipes/memory-return-score.json": "8cd5c11a7d04e57a41776abda320890b14707bbd8577ea96e87789cb109c8502",
+    "quantum/energy_exchange/assembly/memory/transfer/ring_study.py": "13972902e5476129e8c960f55426ce01f4ccb2b927ca8ba0a6a193ad8dc19900",
+    "quantum/energy_exchange/assembly/memory/transfer/ring.json": "229218d282d7e48e08a8000f8d269e2dad85bf2965aef9effdcd96a825f3af1b",
+    "quantum/energy_exchange/assembly/memory/transfer/handoff-plan.md": "18ded05d55d643c9f274f36093879ea7eddaf897e4e70e761559d5fd391578e5",
+    "quantum/energy_exchange/assembly/memory/transfer/handoff-push.json": "2b2feb916a653056bef8643ec88e2493404279debe881af73adde0bfcc7935ae",
+    "quantum/energy_exchange/assembly/memory/transfer/test_handoff.py": "50d930651b13c4573df54ff143f46eda8460a64f98e8bb9947c9df11c191f89c",
+    "quantum/energy_exchange/assembly/memory/transfer/handoff.py": "d0f4b81181954c34dcfe346653ca2adc3d3219fcec9f63644fcad5b41a4462c2",
+    "rip_queue/studies/memory-handoff.json": "e612bc34803149d7df98ed200fb44505c1f2f7840838c9747f098e19c6d6d32c",
+    "rip_queue/recipes/memory-handoff-run.json": "feabb6921982e3e9628afb445fcbcb63222a7f830db5aa1ff3cd28d099f98f44",
+    "rip_queue/recipes/memory-handoff-score.json": "c0836509e18294fbf053ceed9a3d85f0546ffb1e9e2f53ef9782c6cdc826a03d",
+    "quantum/energy_exchange/assembly/memory/transfer/handoff_study.py": "18dd7da14987e16f270a604b23b924ad0254eb97748cbafe1fa41f202e17a359",
+    "quantum/energy_exchange/assembly/memory/transfer/handoff.json": "966af7868ae4ee645aa09c03c34da69b7c89a53e6ec812f5c44e253d5cae62bb",
+    "quantum/energy_exchange/assembly/memory/transfer/dependence-plan.md": "4f9e330a45eda923923ba9a858982a3c47ac4256ea3b51b962250f141a1a8b45",
+    "quantum/energy_exchange/assembly/memory/transfer/dependence-push.json": "d02250b45682a267b867d13d869c6da40612bd72664ed725c684ac5e6cfdae14",
+    "quantum/energy_exchange/assembly/memory/transfer/test_dependence.py": "0dc5fee6f29ebea3e2ee50de846b1d57a452aaac62d1e1061731f6a0737a4f12",
+    "quantum/energy_exchange/assembly/memory/transfer/dependence.py": "d5aff625bfefacf77a741079d201e3de66b539da9741cca31a51d65c764d8f99",
+    "rip_queue/studies/memory-dependence.json": "b42f0393e102dfc8407e8d783cf6123da928a8d75269ba718f7e01fb40160911",
+    "rip_queue/recipes/memory-dependence-run.json": "fab9b9b7c52b8126c3eb77e67e909f47fe32e237cdb896e153c1d17037434eba",
+    "rip_queue/recipes/memory-dependence-score.json": "d4fa16ba3a4697f3b6b5afc93fd96d965ddfb170c22f83b78b4356d90290e171",
+    "quantum/energy_exchange/assembly/memory/transfer/dependence_study.py": "b5cc46d0a600df0e45c4ca603eb87063f24ada92e1b748386a46932adcd508ac",
+    "quantum/energy_exchange/assembly/memory/transfer/dependence.json": "924d7dc3f3623e3ed553f598a674551c56ba79a3338c2ce76caae8e50354cbc8",
+    "foundations/agency/uncertainty/courier/__init__.py": "c01eb45ee5074839a101dbfd53a7b78b102b4f48367bfa7071ebeb3d7b71605a",
+    "foundations/agency/uncertainty/courier/protocol.md": "4b43b591edfe3f9a4cefd99a744a339941725ace9dc7208d220a5f53435f847d",
+    "foundations/agency/uncertainty/courier/plan-push.json": "a002d786449d5f3fe17fafed2ddd312b202e6f0dbb1fc67bf93a0672330e4f83",
+    "foundations/agency/uncertainty/courier/access.py": "e6da8b20f8d82b2abd6ce566093af1b54686810e2ab91a18e10252c8764284fe",
+    "foundations/agency/uncertainty/courier/test_access.py": "b9ad080ba9dbb640a6a83e000d2766c3c3bc07d3f9f86d9ca9b00f7e81dc80a4",
+    "rip_queue/studies/agency-visits.json": "55f2226d7a4334b188b4569b834cb4e2c7715bbe224e695dc716b80640e03b8b",
+    "rip_queue/recipes/agency-visits-run.json": "4a3ecf2e52a6788afdef6e68b0c35059e97894e98f79909150ce73689cb68c88",
+    "rip_queue/recipes/agency-visits-score.json": "7fd3e0149ad6b04eb180d1a1cf82571da19ff790359b17c491e66cc5d7bf5262",
+    "foundations/agency/uncertainty/courier/access_study.py": "513a6ecea6a194702b0970f0e9fb312c808497373a16b71262cb5db1f9bba419",
+    "foundations/agency/uncertainty/courier/access.json": "3896afe898a1aa1c20eef8ac42a2b90f350e1c074e07ecb85aec6dd592edfc7f",
+    "foundations/agency/uncertainty/courier/ballistic-plan.md": "60297abff5fdb69ba3e460b9e0b50ea40155ccafdf55a2b46377ddc3990f4f22",
+    "foundations/agency/uncertainty/courier/ballistic-plan-push.json": "64535551bf1a91f8a634f9d0abee07c6344d04c08b6ba7468d2078174547933b",
+    "foundations/agency/uncertainty/courier/ballistic.py": "00a5a06100adf53bc65792487971e320acb6f48a0315f9dd1d57e63cd219e878",
+    "foundations/agency/uncertainty/courier/test_ballistic.py": "633d8c1af0658d81ee4645d33f5c008cd47d4c7bb5ad5404269a51b02cdde770",
+    "rip_queue/studies/agency-fifth.json": "d3cd4c57b8365715a94c058d2509bb3eddbd57fabefac6e2307d5887b412b0b1",
+    "rip_queue/recipes/agency-fifth-run.json": "42921d5262e11f58f8a11f4416d5ed474a68d4a66524c944a251e4a0dc6fce0d",
+    "rip_queue/recipes/agency-fifth-score.json": "f4163ad125523ec1912401208205073e50457a9dcc3cfc5567c422ac2844d075",
+    "foundations/agency/uncertainty/courier/ballistic_study.py": "86c9bd569462d7c0de812aec3303fa63fccec67130bb506b26702f7c160ac85e",
+    "foundations/agency/uncertainty/courier/ballistic.json": "6c2ea381d81611cdb37b065a6aa583838416490fb6cc3d969e9a95d4d61c70c0",
+    "foundations/agency/uncertainty/courier/speed-plan.md": "004897ec0d63b51dbae91622c3902388eaebd9d053b1545be9f825880a982b8c",
+    "foundations/agency/uncertainty/courier/speed-plan-push.json": "396aaf349a0fce0e48e4a7f6acf4cd75c5e0ce6788fd058cc031ee8a94140722",
+    "foundations/agency/uncertainty/courier/speed.py": "7a8235911275375456732c44e3fb6f8151a30b09e5a62511410a0d22de676973",
+    "foundations/agency/uncertainty/courier/test_speed.py": "7e053464a4fa8ff5b1957f50129a7ce55280250eb4d363c6692e10f2e2e04ba6",
+    "rip_queue/studies/agency-speeds.json": "df167f10e2f23428f271d26d163fce6539e2619599290d99f2b9f3d1af8a78fe",
+    "rip_queue/recipes/agency-speeds-run.json": "bafdbc9e4221d499d93c41bb5bd4ccdd22999c04085a38df39ca8e3e1a2e8c55",
+    "rip_queue/recipes/agency-speeds-score.json": "59923d13313299b4f58888a19464d1ccb4d8ef9713b01651a893d6c6b69be697"
+  },
+  "inputs": {
+    "01cf72887a6041a8b6f4602636e82df3": "8d11fbb3da793b37683dab4a72a8762fd197222f294370b1134bdfef0a25faf0",
+    "0436b737a09543b699c831fef03c76b3": "3027e8daeb23d7eeaa66e6a6c8d765225448411eac174818aceb9bd632eb1a11",
+    "052de7a012364373a6735e2ba4ac08fd": "6ea57f03b8d0a121f61e5c3b8c9fb61ed94f3e46882b5b5eb11ed6a0c1a89464",
+    "07fb6820cfd44a699dfe7336fdcfec1e": "2e6d415f2918586647f1ce4073b8e21254afe4b4fe5d38b15461c1b25905344a",
+    "0fd3b152bd6a46299263da3d09548cb9": "91a20b523517e5cdba1002f28d9abbd62b13381f23b07966881f386cd775ab49",
+    "15c0ff838d6e4273a0c33c627b9c270b": "64c76dafdeba199afe7c497fe005e0f346824e6a0ef3347d9ab3a8bcf94a99e9",
+    "169065da9fcf476b9dd3ae0acc6c0665": "da87520fb131a14dca80dcbbf053e56cfb8e26e49535bec1342f8ac52e562958",
+    "234acdc75db94f47926b5c4b0fa5977c": "122fef9c840c4cd8711f447ef3cdde3194c3f289e9f515780eb7197c834c3a5d",
+    "23dc72198cca4daab2da0667eb5d8238": "47a7ecc6432c903c04d7f17e0eca6658993f729484c0d5b242719b4c9fd1dc3d",
+    "2588dc64a0124407b01f5d135424bac2": "0e99ca9df59957874d92439d8b554829e55e34df4d837c9f0b2d0b24b45a0f6b",
+    "26c39eb694974b68881dd5a89e44e667": "1ebaa709dcc7b04ef0ca255b4111f68e34cfa6463c0f32ca1ed2a5da54701792",
+    "2b18ee3fbdaa4f21bac4637b72134082": "c159d4a30165f227b7771e655e441010e80b4dbcbac37e72ec6c3438364819b3",
+    "2c8a1161bc494761bcc02e9d71e173df": "a9af6cbb9c0e85fec5f19ff1da947852a021b3564b2463983611df6bac951f15",
+    "2cf0635a7dff4104bf451a1f52038ef8": "6f51251bee31a1a84c663df31f25be760e8893b1c7a225fbe0cd1d54fec35bc5",
+    "30a175168f494891b4e802fa52bb51ec": "ea144e2d589c8adacee3930a0349cb990e47fd11ffec150b76d6e8d8e565ccaa",
+    "319db8ff5c0b46adb49127ea7458ebb8": "0a2cdcc969e5851b51049325f2e030edca4395be679da1a4ba0058d7f1d664d2",
+    "335751c45f9a4ab49759f57c99d975c4": "bf0341f7ba04ba42bf509dac1f6dc552c2891e9a0c952f2886ae2443946f54bd",
+    "33612caf914f443dbf8df3215f2728e1": "372f6bb5efa45f68510b1e6bc89ecec0b88428e9dd7552b00d95f80fc4120dca",
+    "33ca9d65e4ee4850bcc9d94ec7d51666": "b17aba2ee1b910d527da53e8b2ff470f2bd920965c64bbcc163f9fa9aa553c8f",
+    "343c82ed98104ddd831b0636d3aaefe3": "b9420dc9186561f7cc1f1aafcc1b239fce954e32576032f0366d11ca808fda3b",
+    "36035a20b5b04d869dd9d3ebfcb17bd3": "f5d851fce52612d6531fb6940d5b02ee2c3efe75dca998723448cbeb289eafa4",
+    "36630ccf0a60473986c91b368d53b845": "1171400306fdda4ebb52b81bdebbbdeca63b35d30ec1c77238a50afaca24a1e1",
+    "36df6436a90943929f25e5559c861d77": "a9d5be75be9cfde33065aae2a413347d1c484f6368b71173522ba84ffae58902",
+    "39e551900d1e4166b3b2ebf606ef3225": "d0778b3fb800ab9e7916f46b4b716f48cd29bc72f169ab43167f9fea2cebd8a5",
+    "3ba6de1f9a934e9c8c770c99a19786e4": "994f3de018381f4d54f35dc184c364ce88d1d6342d0ddbff8a245538bfa1f944",
+    "3c6d354952224b13aa3c3a7a43dd019e": "bf961d32000835235ad605e3540e72cfe29a8f627ab92b0f7690625c50f28ee7",
+    "3d3992b1125c42cda34b96a954a1f25b": "d1327acc5fb616443e6cbd82cd0d759ac603ae2ff452089b0ac52d0ec396f427",
+    "3e06aaada63340eaae5e47dfa5bb0e16": "de1f5c0aac0a63ad05170b49e332f3932c80a5a15746bfb965fcdbe63c5c0bca",
+    "3e816236456d4670b44c8a2334eb0e46": "90ba4ef7bb91b80813eadb70caea9aa55c7fd180834228eb5571dfbe5f0c167e",
+    "4377ed51d3bb4ddfb427f6d9cfd8394f": "a4df80025367cd470650614780a9b185997a2a075c78986d08984912648674c1",
+    "45ab528a484c4e958c13f8e789cde836": "5faa06773817055b67192263f0baab65864488bce31a909760c6bd6f62eff538",
+    "4b5fd97ce77846c28af6ce7f186278d1": "83963ebc0c88eb34de87573818af5c1f668c3ab4372777b57b801a797b985e9b",
+    "53381729db3541ef97366a2cc7e3760e": "4050e7f758b53c0142edcb0285d0b630075620864fd41ca387d81ae5ba126614",
+    "5e31e792470e490d923bc6f511c1e47e": "fd7df6401e1110ccc458f3f596340093b0885e6526dc32f1756f67058e9302aa",
+    "62cd87ee23e14eb5ac97b691b00940ef": "bdd675cf3f66b1ebaf7be5138972e2d4cbaaeaa070cf3967d47951b0bbea263b",
+    "65a2b2b2acaf4aafa1e0699650fb3d34": "000a45de6e36c49d38511710f02d2a63610f9c7dac7cba5c36c93ebe818e0aa2",
+    "6655b1881fec434c92db9f7cfeb12d81": "6a4f1a6f56be76acbef8aa058f411f81bac14396de1c95c98361788e988adde5",
+    "693029fabf2c4193bfd228f7f3fd8a1c": "dfb943f0045375c8581789c3534054cfa1d919f46a3c07ce764f63b4b56c60a1",
+    "69c1ecb154ea4d52a8a34a201c6e7a3b": "5a37a5c685e5eb97fd45da62470b2dc584f8d55229848c67322151531cae8fb7",
+    "6d849186f1bf430f956335d25082cb96": "94480ec27ded1cb09e7d01afe8f3324bfeac004e2a3f4d2717513c832fd5e29b",
+    "71bd1be4bea24688a1f3fe81e0a240e9": "6ca30bc63c62d33a5f93b50e3074d4226a05d6553139173952aed072979fd7a4",
+    "782814d3c8544db8a0184618c5312356": "519c48fc95807b3513dea88e330f92156a5efb5295b72e0e1e471a0ab54ec690",
+    "7838eed115e34a48afcf813ef2ab1f53": "a4f771c295fdfafba8a045190dbe1be7b62f1224bcbc0a5479ba03fd9a9c19da",
+    "78ffe4fc4d54406e945a2ade02f19ee3": "10634db91a405c3e2f18ce8ac5fb9942162d026d34063ce4ac4fa8d2bc8f4e24",
+    "799cbed92155411ba8307a2d006a1ca5": "10323dc5eb97cf36ba0bf18ab2051906e2cbb4234234e35c7749aa08c693bb38",
+    "807d78944f2e4c6eb2138a4742c9f48f": "825285114e7f430e730bb689418d760b7e4d3fc53e5645b307dd3b61513d937b",
+    "8657d2f497e44626bf3e850624cd1708": "84f46ecd4cab73270e9d8e66538c56ed6849c818bfee45c16beab6bdc51ffb8c",
+    "8825a4019f754a3898485632c2de47f1": "4a8152df81ab25d903a19bff0ec6c46a07e3e4b512a9f0cb0b135e03d8ad4bab",
+    "89776be8c42c497c9dcd0813fff8a712": "a493ac4d37daf03d481f1e2d04fc455bab0f5a896003b587d7d36d32f42371ba",
+    "8e346288addd4f89813acaf065cbbde7": "59e0a1ef889986c8a4c3179bc88d985a0f896a63a4a636f996af7554ac26e738",
+    "8e38ccc69f254e3eab9280189a38d1e2": "b9c6678b1dad44cf2783e2d6cfca228fc862e2d36588af433efb9b9519ac0c7a",
+    "8f311d2ba4914112ae33172bed698f14": "95bb3a22ce647ff65e5a10b7ee3c918db32c32f758e906b45d6e10003ed69d36",
+    "8fa7c810b3ff4b518aba5274310baf01": "549faa128f2f2f8d701a2acae28b206d1da16001aa90de4d3e67d128f920e447",
+    "914025ab645345558caf4629763c42b0": "0aff84117cb0f82daa508006b8fa8de7650f635aefc2aff68e977c8b012d5846",
+    "91633bbca06e43e2b2e495fc45954fd8": "6f721e0a39e345c01e6f8cf0147cfbc0124c2245d415f0b9d59525381435d45a",
+    "968a8428afee4f88ab0e0a6614547126": "d5d94e31ca6fb696418a89e2b7dcd4bd425d97c4fcc22bbaefe55a576e9fb5b8",
+    "990fb1a83bc64cf197b0bca0e6ee80d9": "bb2e93bc39e15e0b5805d1323786a84031778402200f6907c8c08d04ac019f7f",
+    "9caed97effe74c189b3054ddb91bb44e": "66aaaf2028da1eed2ccb791a567b87945a45a1a93a7c9c0c0f96555f9db5ee59",
+    "9f31b70680704dbeaae8213dc756ae2d": "be0560caf94e04e9994aa46a8fc0b4fd29ffc47b1ce4dc97a7ffd202ce8af3b9",
+    "a016ee51ca3b43d2ac989bbc132661e4": "26fe5a22abf763c4499587155fc55f40c75fd2a9ae324fb7209614df1d364efc",
+    "a2d701c738ed47a083fe6a917296c42c": "091f2cbbcce779f29a089947b7675e0a2c7cdb70731f659f9de8664902b5820f",
+    "a3b04b6d66c044ff847a1465609f107a": "82c8955aac6f09eb1d60ade491c9c751d04774ffcd2d9be7dc9b14dc274fdc77",
+    "a4ca1c2e90524412bc778c6f387fbeca": "2d9643999a734d5af09a3a08afe807afefd0f8748aa2c32a83cfb1146ec9580a",
+    "a544241b5bcc495ba0c8dd25eb69a6ae": "06c8d4e91b10e34690a133d9bb89bb906231033f06417566568fa61e962ff4b1",
+    "a7c5d1d419724ec78ba0fda4884e7b1a": "603f0d61abf74c4a73094c630626cc9b9afecb3384f612f58f389e107e686518",
+    "a933ae20dca6422b9ba540392e590c53": "8d2147448ff0e648e83b1c2c625f0a4890dd941ed283b4239e0a1bbb5fd758df",
+    "ab6a794c1fca4a93a1e3a6af54737ef7": "8d141b7e3895244dc159a17f020754dace9b98a83663b8c56bd9e5a20425628e",
+    "ac482764b0134ba08af40d25038eec26": "cb62ee66e820ff09aab325ff20cda133d2dec22749bbc9e873e15887802da08d",
+    "b22d4ec3aed6457f8c59e3bf63c0d330": "40370210bcfe27db23f35b498b08796ace474cb76024e43a7b04258eed815761",
+    "b4f421f68fa54f718c158bf82dc3b00d": "7352fa0ea19d33bcff55ec32e60d8d9fcab14e1a61a86b962e6584858b958cf7",
+    "b5fa185333464056adc5edd4297753eb": "b9e3f079786e3594a1889a95a9ee64054f2c371983c37b53a8de1d5223e40565",
+    "b700c32e1fac4bc8988d6b717959a4bd": "b654fda87341134ab692d62ff53821e910288c1d8eac4e98470211c68165d40a",
+    "b7508b1ad8964093bcdadfc7c65c2a3b": "b7db1e0bdb2f5fc1eb028050a1a2a1e983f58f18a2833fb25b766037dd393e54",
+    "b7c49eb5e1c8424e9efe2cdbfd6bece6": "49de3f32d5a96bcd857673f3f115d56afde0c118fba065174588215ae1b3a35c",
+    "c0a47ef795a3418fa3eb1391088e92f1": "4f46855969f165a2389403a07a967aca38605e80edad24843145858b422cce3a",
+    "c137c03d7ee64a9aac7164d0e4f0dafc": "492415b6d7e12174ef3767fb542d843ac01299d7e4f10ba57ca508617bc798c2",
+    "c1a13b9a7cc9460f8a5c34e04fe35a4d": "a00f8cfd956248b4b0a9987db5a4c0fb11c62a9c79cadbda1ebf2aede8386e8e",
+    "c1ff2a93c5264cf694c2d10b4d80a1e1": "ece5bab8fc0af2ecd26d78b391ecca627c450a5612f176b94e0056f331ec1183",
+    "c39f034d85ae443c8788844bc8b61b5a": "0fdb1555874e3f72b84a3963e952dbbf03e4da8bab4e162a4dc79e10324c02a0",
+    "c4f0468020b942eaafb6134fa29c1224": "0d8e48a4d2813176a18ffeaa134475e1d10c4a8c95e042e5cf24f150abbd656e",
+    "c697a099ed514f05a619fd7525656687": "4e1f4446931e4ec1185bd1600bce45985a6bf73a3c9786806e6a4a6673374a46",
+    "c796d56627ae44a099921a58cdf7aa18": "71dad3801299500ee070a173432f4cf549f8804315e1ce29270d6875fe9506c2",
+    "c993da42ba2d49fdacd34ebf693503da": "5ad7e7f7460ab03e4a54f67a08b08ddb3940e3d959a1a52452c2cbd6dd7d1f39",
+    "c9c4779fd1444d5e9d171d0fde33bd02": "340bf27bb875df6cd73b1ad3396e6a18bd43d1d2fb86e81620dc373076965862",
+    "cc4457a4852e4e0ba08a75e7f4a1457e": "d71c4120f459de00d452176e9cc96ece2db21289a9333b0da6d9f8b83f2a7df8",
+    "cf2eefd2ae7b45b2bb15aacb4de78459": "483b56b74e5cd51dfd2321872ce079a8cd5a3bd46993c3f4675dae0faada464d",
+    "cff862b607fb4dfb860fac5be4fd1eae": "d82d8ae6cda4b94c7b72f7b7508211f508c627d3505bbfd830f1ab176863eca2",
+    "d287b832a0d44c23b437f000e0e2ee15": "8919413a6ec1b79d2f3ea83b95c5bcf4f824c149eeac7101648f961da3107458",
+    "d326bdb8070a409096321f8fc562cebe": "fc1d43a334ff76f2142fcc99b613768311d20cac39826d62d313beca42120dd3",
+    "d8c0c94c438a44d9a7d3301c364c51f0": "27167699b661de13c09f20f08c3d3e2994441c8e91ebba3672ed1d7cb0ca879c",
+    "df19bb9367304b17bda30c00827adfd8": "3bdbc39dfa143fbcc7ad55aa3382dea8e4dd2c85a770e934b63b195599f1133e",
+    "df248d78011c4f87a097c15333206b39": "0659b99c67b77d577c84d18ffcb678b2761b8cadb9077102ead5f58fcb47dfc2",
+    "df90b78fd7d5414da58406c328fb4577": "1ed9cc2827dade1e9ef8ac659b488b06d80c20dd02a978a31ff6c7a249e65c16",
+    "e1a860c5079444c0b97c1321bc38cc26": "fa607c6fcf6f511c1270b7ca46802c0798e5530ea0cf775bac6e6a7a88c0b038",
+    "e2482d56ae3249ed8e0719fdb923bc74": "c90745dee7c0575f61cdaeee709d27947d92a2dcca4af819ab064d217f3884be",
+    "e2b3e58cfaa64904ae64ff60fb69b86d": "3e28e49297099e7bc03ca9482add99cc7a3f854145566a6a212d24c0745aa1e1",
+    "e33ea0e057ac4ea7bb164ec0069c35ee": "29f01c172e45367e13b900385d6a1917a92666f441d2d6c57655fb514ea1ffa7",
+    "e562fb6eb8e04571b9a448194097cf62": "1dbe1082173cfd446d8745d2136c2de7fd91f6404c58bb05a5136893cf44373b",
+    "e5e773c1b7e048e681f3ed593ef0347f": "439892417cca92f01a6b22b7c6287d34617aa2208c799b7376a529a17082138a",
+    "e95750189004422192d8716996d8dedd": "d4262d18bb38ba5556988fb8606d9b87131bb254a687ef1091350140b0692d35",
+    "ea05b3f42b4e42c1a51119930f5af11c": "9167c7d5371a09edcb830ca45b32891ae5039989b5c87bea687984dc305b9d45",
+    "ec5afd6608b0443c8fc8fb01e3055960": "0c980f2320473ada52a6c594f477d6afc171962f7cbc7ce27c027bcfd3881064",
+    "edc57e3766f649618cf3803691807d55": "d19a4a433a1f4d0657bbe86203924d6c35b119aa624c1e72a3fa1f7970d8c876",
+    "eded13aa2b534f6b9926f2cf6b8921af": "353d22b351597251e1f7380720e6f2c4ab5df3955aaee10628cecd0eedc55088",
+    "eebd796d97df44b19d01bb176f885556": "240ef76677429301b359f771299fb62da8fe737671cea73f88d10ff6447b3013",
+    "f38b3c7940514dcb9f16900e3881927b": "d20e4270a2ea4780deb794a753400bb08b02bb055d0affc4ca69e5022c24357f",
+    "f551ee7cb371494d999e8a1daec7ced5": "54800cdd8f130a8bc7a6acf948d2ac45268f76f25ddc9d07ac7a81df826e7302",
+    "f5ca24d9bb8e426a85f960b92ad5bab6": "7a29da51dcf34f260cdce25f5336039612f9bd03f93498cffc7ff79d1eaacdbf",
+    "f8047b3f913c4ee6b5101ab20b81d29e": "bcddf7ada8a906b9b42995a3acfbc058bcdb38342364fa54b6998fc8b06223cc",
+    "f85fd5cd4e52466bb0f9334e8f64648d": "ad197bd71ca27b2e1dadbdfc9da2a0596a6a6dbf89b148fccfb025e424438d81",
+    "fb39e5f4b34648d1b10ffcf0154c8e99": "4beae02c00245e8a9419bd7e2b681d467257241b23b080956617beb901beb747",
+    "fd6b8d66197e4fcaa9ccc0ba4731d77a": "dd18e452bdca7b767454139375187d8302397849c048efd1a2047cabf764b997",
+    "fd9d18084faf451a91b414d2e27db02f": "e1672d9c3ef5fdaa7c88cd72b7f48912ab9bdd07540a747743752fabb261ed0c",
+    "fef7b56082ff4a0db3fe45e4a8562b79": "1465ff1f517d5b93e6a9f33b7aaf67c1405cee84a8edbb6182cbf06165d43e45"
+  },
+  "results": {
+    "L2": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 15,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 186,
+        "polarized-strong": 0,
+        "polarized-copy": 4,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          842,
+          -842,
+          "+X",
+          "13/28",
+          "29/56",
+          "55/112"
+        ],
+        "mixed-both": [
+          1570,
+          -1570,
+          "+I",
+          "65/112",
+          "3/4",
+          "149/224"
+        ],
+        "polarized-copy": [
+          3306,
+          -3306,
+          "+X",
+          "5/28",
+          "19/84",
+          "17/84"
+        ]
+      },
+      "cells": 4692,
+      "small": 16,
+      "speeds": 306
+    },
+    "R44": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 7,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 98,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          722,
+          722,
+          "+X",
+          "1/4",
+          "17/56",
+          "31/112"
+        ],
+        "mixed-both": [
+          2346,
+          2346,
+          "+I",
+          "79/84",
+          "1",
+          "163/168"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "L31": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 8,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 109,
+        "polarized-strong": 0,
+        "polarized-copy": 3,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "mixed-both": [
+          2215,
+          -2215,
+          "+I",
+          "25/28",
+          "27/28",
+          "13/14"
+        ],
+        "polarized-both": [
+          2215,
+          -2215,
+          "+X",
+          "25/28",
+          "27/28",
+          "13/14"
+        ],
+        "polarized-copy": [
+          3447,
+          -3447,
+          "+Y",
+          "2/7",
+          "9/28",
+          "17/56"
+        ]
+      },
+      "cells": 3468,
+      "small": 0,
+      "speeds": 306
+    },
+    "L43": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 8,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 108,
+        "polarized-strong": 0,
+        "polarized-copy": 4,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          155,
+          -155,
+          "+Y",
+          "11/84",
+          "1/7",
+          "23/168"
+        ],
+        "mixed-both": [
+          435,
+          -435,
+          "+I",
+          "11/84",
+          "1/7",
+          "23/168"
+        ],
+        "polarized-copy": [
+          5475,
+          -5475,
+          "+X",
+          "67/84",
+          "6/7",
+          "139/168"
+        ]
+      },
+      "cells": 3315,
+      "small": 0,
+      "speeds": 306
+    },
+    "R47": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 12,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 110,
+        "polarized-strong": 0,
+        "polarized-copy": 1,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "mixed-both": [
+          165,
+          165,
+          "+I",
+          "55/84",
+          "11/14",
+          "121/168"
+        ],
+        "polarized-both": [
+          165,
+          165,
+          "+X",
+          "55/84",
+          "11/14",
+          "121/168"
+        ],
+        "polarized-copy": [
+          8677,
+          8677,
+          "-Z",
+          "25/28",
+          "83/84",
+          "79/84"
+        ]
+      },
+      "cells": 3468,
+      "small": 0,
+      "speeds": 306
+    },
+    "L34": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 7,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 151,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          146,
+          -146,
+          "+X",
+          "15/16",
+          "79/84",
+          "631/672"
+        ],
+        "mixed-both": [
+          4962,
+          -4962,
+          "+I",
+          "1/4",
+          "23/84",
+          "11/42"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "L6": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 8,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 143,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          62,
+          -62,
+          "+X",
+          "15/16",
+          "79/84",
+          "631/672"
+        ],
+        "mixed-both": [
+          1574,
+          -1574,
+          "+I",
+          "11/14",
+          "45/56",
+          "89/112"
+        ]
+      },
+      "cells": 4692,
+      "small": 16,
+      "speeds": 306
+    },
+    "L41": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 6,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 113,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          265,
+          -265,
+          "+X",
+          "5/8",
+          "11/14",
+          "79/112"
+        ],
+        "mixed-both": [
+          265,
+          -265,
+          "+I",
+          "5/8",
+          "11/14",
+          "79/112"
+        ],
+        "polarized-copy": [
+          6201,
+          -6201,
+          "+Z",
+          "23/84",
+          "3/7",
+          "59/168"
+        ]
+      },
+      "cells": 3468,
+      "small": 0,
+      "speeds": 306
+    },
+    "R14": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 11,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 160,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          412,
+          412,
+          "+Y",
+          "5/28",
+          "11/56",
+          "3/16"
+        ],
+        "mixed-both": [
+          524,
+          524,
+          "+I",
+          "27/112",
+          "11/28",
+          "71/224"
+        ],
+        "polarized-copy": [
+          6460,
+          6460,
+          "+Y",
+          "55/112",
+          "39/56",
+          "19/32"
+        ]
+      },
+      "cells": 4692,
+      "small": 14,
+      "speeds": 306
+    },
+    "R43": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 9,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 115,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          217,
+          217,
+          "+Y",
+          "1/4",
+          "31/84",
+          "13/42"
+        ],
+        "mixed-both": [
+          889,
+          889,
+          "+I",
+          "5/28",
+          "3/14",
+          "11/56"
+        ],
+        "polarized-copy": [
+          2457,
+          2457,
+          "+X",
+          "1/28",
+          "5/28",
+          "3/28"
+        ]
+      },
+      "cells": 3315,
+      "small": 0,
+      "speeds": 306
+    },
+    "L7": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 10,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 96,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          119,
+          -119,
+          "+X",
+          "4/7",
+          "59/84",
+          "107/168"
+        ],
+        "mixed-both": [
+          119,
+          -119,
+          "+I",
+          "4/7",
+          "59/84",
+          "107/168"
+        ]
+      },
+      "cells": 3315,
+      "small": 10,
+      "speeds": 306
+    },
+    "L38": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 11,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 146,
+        "polarized-strong": 0,
+        "polarized-copy": 6,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "mixed-both": [
+          1270,
+          -1270,
+          "+I",
+          "61/112",
+          "33/56",
+          "127/224"
+        ],
+        "polarized-both": [
+          486,
+          -486,
+          "+X",
+          "61/112",
+          "33/56",
+          "127/224"
+        ],
+        "polarized-copy": [
+          9950,
+          -9950,
+          "+X",
+          "0",
+          "1/28",
+          "1/56"
+        ]
+      },
+      "cells": 4386,
+      "small": 0,
+      "speeds": 306
+    },
+    "R5": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 7,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 86,
+        "polarized-strong": 0,
+        "polarized-copy": 4,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          179,
+          179,
+          "+Z",
+          "13/14",
+          "1",
+          "27/28"
+        ],
+        "mixed-both": [
+          403,
+          403,
+          "+I",
+          "13/56",
+          "9/28",
+          "31/112"
+        ],
+        "polarized-copy": [
+          5107,
+          5107,
+          "+Z",
+          "9/14",
+          "55/84",
+          "109/168"
+        ]
+      },
+      "cells": 3468,
+      "small": 10,
+      "speeds": 306
+    },
+    "R23": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 5,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 52,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          1205,
+          1205,
+          "+Z",
+          "17/28",
+          "3/4",
+          "19/28"
+        ],
+        "mixed-both": [
+          2941,
+          2941,
+          "+I",
+          "5/28",
+          "1/4",
+          "3/14"
+        ]
+      },
+      "cells": 2550,
+      "small": 0,
+      "speeds": 306
+    },
+    "L44": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 8,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 148,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          156,
+          -156,
+          "+X",
+          "43/56",
+          "11/14",
+          "87/112"
+        ],
+        "mixed-both": [
+          604,
+          -604,
+          "+I",
+          "11/14",
+          "23/28",
+          "45/56"
+        ],
+        "polarized-copy": [
+          16340,
+          -16340,
+          "+X",
+          "51/112",
+          "47/84",
+          "341/672"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "L16": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 11,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 132,
+        "polarized-strong": 0,
+        "polarized-copy": 5,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          800,
+          -800,
+          "+Z",
+          "0",
+          "5/28",
+          "5/56"
+        ],
+        "mixed-both": [
+          1808,
+          -1808,
+          "+I",
+          "1/4",
+          "15/56",
+          "29/112"
+        ],
+        "polarized-copy": [
+          1024,
+          -1024,
+          "+Y",
+          "79/112",
+          "43/56",
+          "165/224"
+        ]
+      },
+      "cells": 4692,
+      "small": 14,
+      "speeds": 306
+    },
+    "R12": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 14,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 154,
+        "polarized-strong": 1,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "mixed-both": [
+          2706,
+          2706,
+          "+I",
+          "1/28",
+          "5/112",
+          "9/224"
+        ],
+        "polarized-both": [
+          298,
+          298,
+          "+X",
+          "1/28",
+          "5/112",
+          "9/224"
+        ],
+        "polarized-strong": [
+          4778,
+          4778,
+          "-Y",
+          "61/112",
+          "33/56",
+          "127/224"
+        ],
+        "polarized-copy": [
+          4162,
+          4162,
+          "+Y",
+          "55/84",
+          "19/28",
+          "2/3"
+        ]
+      },
+      "cells": 4386,
+      "small": 15,
+      "speeds": 306
+    },
+    "L52": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 8,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 140,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          164,
+          -164,
+          "+X",
+          "55/84",
+          "75/112",
+          "445/672"
+        ],
+        "mixed-both": [
+          2012,
+          -2012,
+          "+I",
+          "11/28",
+          "47/112",
+          "13/32"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "L30": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 9,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 150,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          30,
+          -30,
+          "+X",
+          "47/84",
+          "65/112",
+          "383/672"
+        ],
+        "mixed-both": [
+          702,
+          -702,
+          "+I",
+          "19/84",
+          "9/28",
+          "23/84"
+        ],
+        "polarized-copy": [
+          7534,
+          -7534,
+          "+X",
+          "65/112",
+          "3/4",
+          "149/224"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "R25": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 5,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 68,
+        "polarized-strong": 1,
+        "polarized-copy": 3,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          255,
+          255,
+          "+X",
+          "39/56",
+          "3/4",
+          "81/112"
+        ],
+        "polarized-copy": [
+          4735,
+          4735,
+          "+Z",
+          "11/56",
+          "2/7",
+          "27/112"
+        ],
+        "mixed-both": [
+          255,
+          255,
+          "+I",
+          "39/56",
+          "3/4",
+          "81/112"
+        ],
+        "polarized-strong": [
+          3335,
+          3335,
+          "+Y",
+          "11/56",
+          "2/7",
+          "27/112"
+        ]
+      },
+      "cells": 3162,
+      "small": 0,
+      "speeds": 306
+    },
+    "R2": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 7,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 125,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          8,
+          8,
+          "+Y",
+          "31/56",
+          "9/16",
+          "125/224"
+        ],
+        "mixed-both": [
+          1464,
+          1464,
+          "+I",
+          "9/16",
+          "17/28",
+          "131/224"
+        ],
+        "polarized-copy": [
+          1576,
+          1576,
+          "+X",
+          "3/4",
+          "11/14",
+          "43/56"
+        ]
+      },
+      "cells": 4692,
+      "small": 14,
+      "speeds": 306
+    },
+    "R36": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 7,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 136,
+        "polarized-strong": 0,
+        "polarized-copy": 4,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          98,
+          98,
+          "+Z",
+          "7/8",
+          "25/28",
+          "99/112"
+        ],
+        "mixed-both": [
+          154,
+          154,
+          "+I",
+          "101/112",
+          "1",
+          "213/224"
+        ],
+        "polarized-copy": [
+          12026,
+          12026,
+          "+X",
+          "13/28",
+          "17/28",
+          "15/28"
+        ]
+      },
+      "cells": 4998,
+      "small": 0,
+      "speeds": 306
+    },
+    "L12": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 12,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 148,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          460,
+          -460,
+          "+X",
+          "11/112",
+          "5/28",
+          "31/224"
+        ],
+        "mixed-both": [
+          460,
+          -460,
+          "+I",
+          "11/112",
+          "5/28",
+          "31/224"
+        ],
+        "polarized-copy": [
+          10316,
+          -10316,
+          "+Z",
+          "5/28",
+          "39/112",
+          "59/224"
+        ]
+      },
+      "cells": 4080,
+      "small": 14,
+      "speeds": 306
+    },
+    "R33": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 5,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 84,
+        "polarized-strong": 0,
+        "polarized-copy": 4,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          319,
+          319,
+          "+X",
+          "13/14",
+          "55/56",
+          "107/112"
+        ],
+        "mixed-both": [
+          1271,
+          1271,
+          "+I",
+          "25/28",
+          "13/14",
+          "51/56"
+        ],
+        "polarized-copy": [
+          2503,
+          2503,
+          "+X",
+          "9/28",
+          "27/56",
+          "45/112"
+        ]
+      },
+      "cells": 3468,
+      "small": 0,
+      "speeds": 306
+    },
+    "L20": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 17,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 186,
+        "polarized-strong": 0,
+        "polarized-copy": 3,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          468,
+          -468,
+          "+X",
+          "11/14",
+          "13/16",
+          "179/224"
+        ],
+        "mixed-both": [
+          468,
+          -468,
+          "+I",
+          "11/14",
+          "13/16",
+          "179/224"
+        ],
+        "polarized-copy": [
+          14020,
+          -14020,
+          "-Z",
+          "23/28",
+          "25/28",
+          "6/7"
+        ]
+      },
+      "cells": 4692,
+      "small": 16,
+      "speeds": 306
+    },
+    "L46": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 7,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 139,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          46,
+          -46,
+          "+Z",
+          "57/112",
+          "15/28",
+          "117/224"
+        ],
+        "mixed-both": [
+          3854,
+          -3854,
+          "+I",
+          "57/112",
+          "15/28",
+          "117/224"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "L47": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 8,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 95,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "mixed-both": [
+          327,
+          -327,
+          "+I",
+          "11/14",
+          "71/84",
+          "137/168"
+        ],
+        "polarized-both": [
+          327,
+          -327,
+          "+X",
+          "11/14",
+          "71/84",
+          "137/168"
+        ]
+      },
+      "cells": 2703,
+      "small": 0,
+      "speeds": 306
+    },
+    "R37": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 10,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 110,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "mixed-both": [
+          3291,
+          3291,
+          "+I",
+          "25/28",
+          "13/14",
+          "51/56"
+        ],
+        "polarized-both": [
+          939,
+          939,
+          "+X",
+          "7/8",
+          "25/28",
+          "99/112"
+        ]
+      },
+      "cells": 3468,
+      "small": 0,
+      "speeds": 306
+    },
+    "R0": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 9,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 165,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          118,
+          118,
+          "+X",
+          "41/112",
+          "25/56",
+          "13/32"
+        ],
+        "mixed-both": [
+          902,
+          902,
+          "+I",
+          "41/112",
+          "25/56",
+          "13/32"
+        ]
+      },
+      "cells": 4386,
+      "small": 15,
+      "speeds": 306
+    },
+    "R9": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 10,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 110,
+        "polarized-strong": 0,
+        "polarized-copy": 6,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-copy": [
+          4103,
+          4103,
+          "+X",
+          "1/14",
+          "1/8",
+          "11/112"
+        ],
+        "polarized-both": [
+          71,
+          71,
+          "+Z",
+          "3/7",
+          "1/2",
+          "13/28"
+        ],
+        "mixed-both": [
+          183,
+          183,
+          "+I",
+          "79/84",
+          "1",
+          "163/168"
+        ]
+      },
+      "cells": 3468,
+      "small": 12,
+      "speeds": 306
+    },
+    "L32": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 11,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 156,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          424,
+          -424,
+          "+X",
+          "71/112",
+          "3/4",
+          "155/224"
+        ],
+        "mixed-both": [
+          424,
+          -424,
+          "+I",
+          "71/112",
+          "3/4",
+          "155/224"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "R10": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 17,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 176,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "mixed-both": [
+          464,
+          464,
+          "+I",
+          "11/112",
+          "5/28",
+          "31/224"
+        ],
+        "polarized-both": [
+          464,
+          464,
+          "+X",
+          "11/112",
+          "5/28",
+          "31/224"
+        ],
+        "polarized-copy": [
+          15080,
+          15080,
+          "+Z",
+          "39/112",
+          "11/28",
+          "83/224"
+        ]
+      },
+      "cells": 4080,
+      "small": 14,
+      "speeds": 306
+    },
+    "R6": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 15,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 171,
+        "polarized-strong": 1,
+        "polarized-copy": 6,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          12,
+          12,
+          "+Y",
+          "5/28",
+          "23/112",
+          "43/224"
+        ],
+        "polarized-copy": [
+          7572,
+          7572,
+          "+Z",
+          "23/28",
+          "25/28",
+          "6/7"
+        ],
+        "mixed-both": [
+          68,
+          68,
+          "+I",
+          "5/28",
+          "23/112",
+          "43/224"
+        ],
+        "polarized-strong": [
+          3652,
+          3652,
+          "+Z",
+          "15/56",
+          "9/28",
+          "33/112"
+        ]
+      },
+      "cells": 4692,
+      "small": 16,
+      "speeds": 306
+    },
+    "L33": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 11,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 147,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          257,
+          -257,
+          "+Y",
+          "5/28",
+          "23/56",
+          "33/112"
+        ],
+        "mixed-both": [
+          593,
+          -593,
+          "+I",
+          "71/84",
+          "6/7",
+          "143/168"
+        ],
+        "polarized-copy": [
+          10673,
+          -10673,
+          "+X",
+          "11/14",
+          "71/84",
+          "137/168"
+        ]
+      },
+      "cells": 3162,
+      "small": 0,
+      "speeds": 306
+    },
+    "L28": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 16,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 197,
+        "polarized-strong": 0,
+        "polarized-copy": 3,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          1260,
+          -1260,
+          "+X",
+          "1/28",
+          "3/28",
+          "1/14"
+        ],
+        "mixed-both": [
+          1596,
+          -1596,
+          "+I",
+          "59/84",
+          "87/112",
+          "71/96"
+        ],
+        "polarized-copy": [
+          140,
+          -140,
+          "-Z",
+          "11/14",
+          "23/28",
+          "45/56"
+        ]
+      },
+      "cells": 4998,
+      "small": 0,
+      "speeds": 306
+    },
+    "R3": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 5,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 73,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          9,
+          9,
+          "+X",
+          "5/28",
+          "3/7",
+          "17/56"
+        ],
+        "mixed-both": [
+          2921,
+          2921,
+          "+I",
+          "3/7",
+          "11/14",
+          "17/28"
+        ]
+      },
+      "cells": 2703,
+      "small": 9,
+      "speeds": 306
+    },
+    "R13": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 5,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 91,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          1363,
+          1363,
+          "+X",
+          "9/14",
+          "11/14",
+          "5/7"
+        ],
+        "mixed-both": [
+          2651,
+          2651,
+          "+I",
+          "25/28",
+          "1",
+          "53/56"
+        ],
+        "polarized-copy": [
+          2147,
+          2147,
+          "+X",
+          "29/56",
+          "9/14",
+          "65/112"
+        ]
+      },
+      "cells": 3468,
+      "small": 12,
+      "speeds": 306
+    },
+    "R41": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 7,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 108,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          495,
+          495,
+          "+Z",
+          "25/28",
+          "1",
+          "53/56"
+        ],
+        "mixed-both": [
+          831,
+          831,
+          "+I",
+          "1/2",
+          "47/84",
+          "89/168"
+        ],
+        "polarized-copy": [
+          4303,
+          4303,
+          "+Z",
+          "11/14",
+          "25/28",
+          "47/56"
+        ]
+      },
+      "cells": 3468,
+      "small": 0,
+      "speeds": 306
+    },
+    "R48": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 13,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 175,
+        "polarized-strong": 0,
+        "polarized-copy": 10,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          110,
+          110,
+          "+Z",
+          "37/112",
+          "13/28",
+          "89/224"
+        ],
+        "polarized-copy": [
+          11870,
+          11870,
+          "+X",
+          "93/112",
+          "25/28",
+          "193/224"
+        ],
+        "mixed-both": [
+          558,
+          558,
+          "+I",
+          "11/14",
+          "23/28",
+          "45/56"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "R34": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 10,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 136,
+        "polarized-strong": 1,
+        "polarized-copy": 1,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          432,
+          432,
+          "+X",
+          "19/84",
+          "1/4",
+          "5/21"
+        ],
+        "mixed-both": [
+          936,
+          936,
+          "+I",
+          "1/4",
+          "15/56",
+          "29/112"
+        ],
+        "polarized-strong": [
+          4128,
+          4128,
+          "+Y",
+          "107/112",
+          "27/28",
+          "215/224"
+        ],
+        "polarized-copy": [
+          544,
+          544,
+          "+Z",
+          "0",
+          "5/28",
+          "5/56"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "R4": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 13,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 170,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          458,
+          458,
+          "+X",
+          "11/14",
+          "25/28",
+          "47/56"
+        ],
+        "mixed-both": [
+          4210,
+          4210,
+          "+I",
+          "1/12",
+          "9/56",
+          "41/336"
+        ]
+      },
+      "cells": 4692,
+      "small": 16,
+      "speeds": 306
+    },
+    "R18": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 8,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 125,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          248,
+          248,
+          "+Z",
+          "23/56",
+          "15/28",
+          "53/112"
+        ],
+        "mixed-both": [
+          5008,
+          5008,
+          "+I",
+          "23/56",
+          "5/12",
+          "139/336"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "R27": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 7,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 88,
+        "polarized-strong": 0,
+        "polarized-copy": 4,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          593,
+          593,
+          "+X",
+          "11/28",
+          "4/7",
+          "27/56"
+        ],
+        "mixed-both": [
+          593,
+          593,
+          "+I",
+          "11/28",
+          "4/7",
+          "27/56"
+        ],
+        "polarized-copy": [
+          6641,
+          6641,
+          "+X",
+          "5/7",
+          "11/14",
+          "3/4"
+        ]
+      },
+      "cells": 2856,
+      "small": 0,
+      "speeds": 306
+    },
+    "R55": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 4,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 69,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          61,
+          61,
+          "+X",
+          "25/28",
+          "1",
+          "53/56"
+        ],
+        "mixed-both": [
+          677,
+          677,
+          "+I",
+          "5/28",
+          "4/7",
+          "3/8"
+        ]
+      },
+      "cells": 2397,
+      "small": 0,
+      "speeds": 306
+    },
+    "R40": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 8,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 137,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          438,
+          438,
+          "+Y",
+          "83/84",
+          "1",
+          "167/168"
+        ],
+        "mixed-both": [
+          1782,
+          1782,
+          "+I",
+          "89/112",
+          "25/28",
+          "27/32"
+        ]
+      },
+      "cells": 4386,
+      "small": 0,
+      "speeds": 306
+    },
+    "R38": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 4,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 96,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          492,
+          492,
+          "+Y",
+          "19/28",
+          "11/14",
+          "41/56"
+        ],
+        "mixed-both": [
+          6148,
+          6148,
+          "+I",
+          "71/84",
+          "95/112",
+          "569/672"
+        ],
+        "polarized-copy": [
+          13764,
+          13764,
+          "+X",
+          "25/28",
+          "55/56",
+          "15/16"
+        ]
+      },
+      "cells": 4080,
+      "small": 0,
+      "speeds": 306
+    },
+    "R1": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 13,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 146,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          735,
+          735,
+          "+Y",
+          "3/14",
+          "19/56",
+          "31/112"
+        ],
+        "mixed-both": [
+          2863,
+          2863,
+          "+I",
+          "0",
+          "1/28",
+          "1/56"
+        ]
+      },
+      "cells": 3468,
+      "small": 12,
+      "speeds": 306
+    },
+    "L24": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 12,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 148,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          1200,
+          -1200,
+          "+X",
+          "11/14",
+          "47/56",
+          "13/16"
+        ],
+        "mixed-both": [
+          2656,
+          -2656,
+          "+I",
+          "11/14",
+          "47/56",
+          "13/16"
+        ],
+        "polarized-copy": [
+          4560,
+          -4560,
+          "+X",
+          "83/84",
+          "1",
+          "167/168"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "R28": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 10,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 154,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          146,
+          146,
+          "+Y",
+          "13/112",
+          "5/28",
+          "33/224"
+        ],
+        "mixed-both": [
+          1042,
+          1042,
+          "+I",
+          "25/28",
+          "53/56",
+          "103/112"
+        ]
+      },
+      "cells": 4386,
+      "small": 0,
+      "speeds": 306
+    },
+    "L45": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 11,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 122,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          381,
+          -381,
+          "+X",
+          "0",
+          "5/28",
+          "5/56"
+        ],
+        "mixed-both": [
+          773,
+          -773,
+          "+I",
+          "55/84",
+          "41/56",
+          "233/336"
+        ]
+      },
+      "cells": 3468,
+      "small": 0,
+      "speeds": 306
+    },
+    "L51": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 4,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 57,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "mixed-both": [
+          1675,
+          -1675,
+          "+I",
+          "11/14",
+          "25/28",
+          "47/56"
+        ],
+        "polarized-both": [
+          1507,
+          -1507,
+          "+X",
+          "4/7",
+          "5/7",
+          "9/14"
+        ]
+      },
+      "cells": 2397,
+      "small": 0,
+      "speeds": 306
+    },
+    "L53": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 4,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 76,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          501,
+          -501,
+          "+Z",
+          "11/14",
+          "25/28",
+          "47/56"
+        ],
+        "mixed-both": [
+          1901,
+          -1901,
+          "+I",
+          "1/12",
+          "5/28",
+          "11/84"
+        ],
+        "polarized-copy": [
+          15845,
+          -15845,
+          "+X",
+          "5/12",
+          "25/56",
+          "145/336"
+        ]
+      },
+      "cells": 2856,
+      "small": 0,
+      "speeds": 306
+    },
+    "L13": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 8,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 100,
+        "polarized-strong": 0,
+        "polarized-copy": 4,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          13,
+          -13,
+          "+Y",
+          "0",
+          "1/14",
+          "1/28"
+        ],
+        "polarized-copy": [
+          3597,
+          -3597,
+          "+Y",
+          "5/28",
+          "23/84",
+          "19/84"
+        ],
+        "mixed-both": [
+          3485,
+          -3485,
+          "+I",
+          "13/14",
+          "79/84",
+          "157/168"
+        ]
+      },
+      "cells": 3468,
+      "small": 10,
+      "speeds": 306
+    },
+    "L39": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 9,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 104,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          1719,
+          -1719,
+          "+Y",
+          "1/14",
+          "1/12",
+          "13/168"
+        ],
+        "mixed-both": [
+          2447,
+          -2447,
+          "+I",
+          "1/12",
+          "5/28",
+          "11/84"
+        ],
+        "polarized-copy": [
+          5583,
+          -5583,
+          "+Z",
+          "4/7",
+          "3/4",
+          "37/56"
+        ]
+      },
+      "cells": 3162,
+      "small": 0,
+      "speeds": 306
+    },
+    "L15": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 6,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 89,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          351,
+          -351,
+          "+Z",
+          "25/28",
+          "1",
+          "53/56"
+        ],
+        "polarized-copy": [
+          2367,
+          -2367,
+          "+Z",
+          "0",
+          "11/84",
+          "11/168"
+        ],
+        "mixed-both": [
+          1415,
+          -1415,
+          "+I",
+          "11/84",
+          "1/7",
+          "23/168"
+        ]
+      },
+      "cells": 3468,
+      "small": 12,
+      "speeds": 306
+    },
+    "R15": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 8,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 132,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "mixed-both": [
+          4781,
+          4781,
+          "+I",
+          "11/14",
+          "6/7",
+          "23/28"
+        ],
+        "polarized-both": [
+          77,
+          77,
+          "+Y",
+          "3/4",
+          "11/14",
+          "43/56"
+        ],
+        "polarized-copy": [
+          10549,
+          10549,
+          "+X",
+          "25/28",
+          "1",
+          "53/56"
+        ]
+      },
+      "cells": 3468,
+      "small": 0,
+      "speeds": 306
+    },
+    "R45": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 7,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 106,
+        "polarized-strong": 1,
+        "polarized-copy": 4,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          275,
+          275,
+          "+X",
+          "9/14",
+          "37/56",
+          "73/112"
+        ],
+        "mixed-both": [
+          4475,
+          4475,
+          "+I",
+          "13/14",
+          "1",
+          "27/28"
+        ],
+        "polarized-copy": [
+          1451,
+          1451,
+          "+X",
+          "5/28",
+          "5/14",
+          "15/56"
+        ],
+        "polarized-strong": [
+          5931,
+          5931,
+          "+Y",
+          "0",
+          "9/56",
+          "9/112"
+        ]
+      },
+      "cells": 3162,
+      "small": 0,
+      "speeds": 306
+    },
+    "R17": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 3,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 80,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          135,
+          135,
+          "+X",
+          "43/84",
+          "9/14",
+          "97/168"
+        ],
+        "mixed-both": [
+          5623,
+          5623,
+          "+I",
+          "51/56",
+          "13/14",
+          "103/112"
+        ]
+      },
+      "cells": 3162,
+      "small": 0,
+      "speeds": 306
+    },
+    "R32": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 17,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 205,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "mixed-both": [
+          262,
+          262,
+          "+I",
+          "25/28",
+          "1",
+          "53/56"
+        ],
+        "polarized-both": [
+          262,
+          262,
+          "+X",
+          "25/28",
+          "1",
+          "53/56"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "R21": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 14,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 152,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "mixed-both": [
+          1203,
+          1203,
+          "+I",
+          "13/28",
+          "9/14",
+          "31/56"
+        ],
+        "polarized-both": [
+          1035,
+          1035,
+          "+Y",
+          "13/28",
+          "9/14",
+          "31/56"
+        ],
+        "polarized-copy": [
+          7027,
+          7027,
+          "+X",
+          "5/28",
+          "3/14",
+          "11/56"
+        ]
+      },
+      "cells": 3774,
+      "small": 0,
+      "speeds": 306
+    },
+    "R16": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 10,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 150,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          134,
+          134,
+          "+X",
+          "17/56",
+          "9/28",
+          "5/16"
+        ],
+        "mixed-both": [
+          750,
+          750,
+          "+I",
+          "11/14",
+          "45/56",
+          "89/112"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "R31": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 10,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 114,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          877,
+          877,
+          "+X",
+          "0",
+          "1/7",
+          "1/14"
+        ],
+        "mixed-both": [
+          877,
+          877,
+          "+I",
+          "0",
+          "1/7",
+          "1/14"
+        ]
+      },
+      "cells": 2856,
+      "small": 0,
+      "speeds": 306
+    },
+    "R11": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 4,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 68,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          1641,
+          1641,
+          "+X",
+          "5/28",
+          "2/7",
+          "13/56"
+        ],
+        "mixed-both": [
+          1641,
+          1641,
+          "+I",
+          "5/28",
+          "2/7",
+          "13/56"
+        ],
+        "polarized-copy": [
+          13625,
+          13625,
+          "+Y",
+          "6/7",
+          "25/28",
+          "7/8"
+        ]
+      },
+      "cells": 3162,
+      "small": 9,
+      "speeds": 306
+    },
+    "R19": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 5,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 123,
+        "polarized-strong": 0,
+        "polarized-copy": 1,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          585,
+          585,
+          "+X",
+          "5/14",
+          "3/7",
+          "11/28"
+        ],
+        "mixed-both": [
+          3833,
+          3833,
+          "+I",
+          "0",
+          "1/7",
+          "1/14"
+        ],
+        "polarized-copy": [
+          249,
+          249,
+          "-Z",
+          "55/84",
+          "11/14",
+          "121/168"
+        ]
+      },
+      "cells": 3468,
+      "small": 0,
+      "speeds": 306
+    },
+    "L21": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 11,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 142,
+        "polarized-strong": 0,
+        "polarized-copy": 8,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          77,
+          -77,
+          "+Y",
+          "1/28",
+          "1/14",
+          "3/56"
+        ],
+        "mixed-both": [
+          133,
+          -133,
+          "+I",
+          "0",
+          "1/28",
+          "1/56"
+        ],
+        "polarized-copy": [
+          2653,
+          -2653,
+          "+X",
+          "5/28",
+          "3/14",
+          "11/56"
+        ]
+      },
+      "cells": 3774,
+      "small": 0,
+      "speeds": 306
+    },
+    "L55": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 5,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 64,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          1959,
+          -1959,
+          "+X",
+          "17/28",
+          "19/28",
+          "9/14"
+        ],
+        "mixed-both": [
+          3583,
+          -3583,
+          "+I",
+          "17/28",
+          "19/28",
+          "9/14"
+        ],
+        "polarized-copy": [
+          2519,
+          -2519,
+          "+X",
+          "11/14",
+          "25/28",
+          "47/56"
+        ]
+      },
+      "cells": 2703,
+      "small": 0,
+      "speeds": 306
+    },
+    "L25": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 4,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 96,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          25,
+          -25,
+          "+X",
+          "3/4",
+          "11/14",
+          "43/56"
+        ],
+        "mixed-both": [
+          8201,
+          -8201,
+          "+I",
+          "11/56",
+          "2/7",
+          "27/112"
+        ],
+        "polarized-copy": [
+          5457,
+          -5457,
+          "+Z",
+          "11/56",
+          "2/7",
+          "27/112"
+        ]
+      },
+      "cells": 3162,
+      "small": 0,
+      "speeds": 306
+    },
+    "R8": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 11,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 140,
+        "polarized-strong": 0,
+        "polarized-copy": 4,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          70,
+          70,
+          "+X",
+          "73/112",
+          "59/84",
+          "65/96"
+        ],
+        "mixed-both": [
+          1134,
+          1134,
+          "+I",
+          "11/14",
+          "7/8",
+          "93/112"
+        ],
+        "polarized-copy": [
+          5334,
+          5334,
+          "+X",
+          "1/28",
+          "3/28",
+          "1/14"
+        ]
+      },
+      "cells": 4998,
+      "small": 15,
+      "speeds": 306
+    },
+    "R30": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 9,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 120,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          148,
+          148,
+          "+Y",
+          "13/16",
+          "23/28",
+          "183/224"
+        ],
+        "mixed-both": [
+          2500,
+          2500,
+          "+I",
+          "1/4",
+          "23/84",
+          "11/42"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "L10": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 7,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 122,
+        "polarized-strong": 0,
+        "polarized-copy": 4,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          458,
+          -458,
+          "+X",
+          "1/28",
+          "5/112",
+          "9/224"
+        ],
+        "mixed-both": [
+          458,
+          -458,
+          "+I",
+          "1/28",
+          "5/112",
+          "9/224"
+        ],
+        "polarized-copy": [
+          2306,
+          -2306,
+          "+Y",
+          "5/28",
+          "33/112",
+          "53/224"
+        ]
+      },
+      "cells": 4386,
+      "small": 13,
+      "speeds": 306
+    },
+    "R42": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 11,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 165,
+        "polarized-strong": 0,
+        "polarized-copy": 4,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "mixed-both": [
+          496,
+          496,
+          "+I",
+          "27/28",
+          "111/112",
+          "219/224"
+        ],
+        "polarized-both": [
+          160,
+          160,
+          "+X",
+          "11/14",
+          "67/84",
+          "19/24"
+        ],
+        "polarized-copy": [
+          11024,
+          11024,
+          "+X",
+          "13/28",
+          "55/112",
+          "107/224"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "L26": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 7,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 106,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          194,
+          -194,
+          "+X",
+          "81/112",
+          "41/56",
+          "163/224"
+        ],
+        "mixed-both": [
+          3218,
+          -3218,
+          "+I",
+          "53/112",
+          "43/84",
+          "331/672"
+        ]
+      },
+      "cells": 3774,
+      "small": 0,
+      "speeds": 306
+    },
+    "L54": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 7,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 118,
+        "polarized-strong": 0,
+        "polarized-copy": 4,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "mixed-both": [
+          1062,
+          -1062,
+          "+I",
+          "5/28",
+          "25/112",
+          "45/224"
+        ],
+        "polarized-both": [
+          166,
+          -166,
+          "+X",
+          "25/28",
+          "109/112",
+          "209/224"
+        ],
+        "polarized-copy": [
+          16238,
+          -16238,
+          "+X",
+          "13/56",
+          "11/28",
+          "5/16"
+        ]
+      },
+      "cells": 3774,
+      "small": 0,
+      "speeds": 306
+    },
+    "L17": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 14,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 154,
+        "polarized-strong": 0,
+        "polarized-copy": 4,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "mixed-both": [
+          353,
+          -353,
+          "+I",
+          "0",
+          "5/28",
+          "5/56"
+        ],
+        "polarized-both": [
+          353,
+          -353,
+          "+X",
+          "0",
+          "5/28",
+          "5/56"
+        ],
+        "polarized-copy": [
+          3601,
+          -3601,
+          "+Y",
+          "11/14",
+          "25/28",
+          "47/56"
+        ]
+      },
+      "cells": 3468,
+      "small": 12,
+      "speeds": 306
+    },
+    "L14": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 10,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 151,
+        "polarized-strong": 1,
+        "polarized-copy": 6,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          462,
+          -462,
+          "+X",
+          "0",
+          "1/28",
+          "1/56"
+        ],
+        "polarized-copy": [
+          9982,
+          -9982,
+          "+Y",
+          "45/112",
+          "13/28",
+          "97/224"
+        ],
+        "mixed-both": [
+          3822,
+          -3822,
+          "+I",
+          "17/28",
+          "73/112",
+          "141/224"
+        ],
+        "polarized-strong": [
+          4942,
+          -4942,
+          "-Y",
+          "11/14",
+          "7/8",
+          "93/112"
+        ]
+      },
+      "cells": 4998,
+      "small": 17,
+      "speeds": 306
+    },
+    "R26": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 7,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 140,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          1096,
+          1096,
+          "+Z",
+          "83/84",
+          "1",
+          "167/168"
+        ],
+        "mixed-both": [
+          4008,
+          4008,
+          "+I",
+          "47/112",
+          "15/28",
+          "107/224"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "L42": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 13,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 188,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "mixed-both": [
+          770,
+          -770,
+          "+I",
+          "17/112",
+          "5/28",
+          "37/224"
+        ],
+        "polarized-both": [
+          770,
+          -770,
+          "+X",
+          "17/112",
+          "5/28",
+          "37/224"
+        ]
+      },
+      "cells": 4998,
+      "small": 0,
+      "speeds": 306
+    },
+    "L37": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 11,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 114,
+        "polarized-strong": 0,
+        "polarized-copy": 8,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "mixed-both": [
+          429,
+          -429,
+          "+I",
+          "47/84",
+          "9/14",
+          "101/168"
+        ],
+        "polarized-both": [
+          429,
+          -429,
+          "+X",
+          "25/28",
+          "1",
+          "53/56"
+        ],
+        "polarized-copy": [
+          4293,
+          -4293,
+          "+Z",
+          "3/14",
+          "19/84",
+          "37/168"
+        ]
+      },
+      "cells": 3468,
+      "small": 0,
+      "speeds": 306
+    },
+    "L36": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 9,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 144,
+        "polarized-strong": 0,
+        "polarized-copy": 6,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-copy": [
+          4908,
+          -4908,
+          "+Z",
+          "5/28",
+          "11/56",
+          "3/16"
+        ],
+        "polarized-both": [
+          1492,
+          -1492,
+          "+X",
+          "25/28",
+          "27/28",
+          "13/14"
+        ],
+        "mixed-both": [
+          2388,
+          -2388,
+          "+I",
+          "25/28",
+          "27/28",
+          "13/14"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "L23": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 5,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 77,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          303,
+          -303,
+          "+X",
+          "11/28",
+          "47/84",
+          "10/21"
+        ],
+        "mixed-both": [
+          303,
+          -303,
+          "+I",
+          "11/28",
+          "47/84",
+          "10/21"
+        ],
+        "polarized-copy": [
+          15535,
+          -15535,
+          "+X",
+          "4/7",
+          "5/7",
+          "9/14"
+        ]
+      },
+      "cells": 2856,
+      "small": 0,
+      "speeds": 306
+    },
+    "R50": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 11,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 138,
+        "polarized-strong": 0,
+        "polarized-copy": 4,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          560,
+          560,
+          "+X",
+          "1/28",
+          "3/28",
+          "1/14"
+        ],
+        "polarized-copy": [
+          2464,
+          2464,
+          "+Y",
+          "31/112",
+          "31/84",
+          "31/96"
+        ],
+        "mixed-both": [
+          2576,
+          2576,
+          "+I",
+          "5/28",
+          "31/112",
+          "51/224"
+        ]
+      },
+      "cells": 4998,
+      "small": 0,
+      "speeds": 306
+    },
+    "L29": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 6,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 95,
+        "polarized-strong": 0,
+        "polarized-copy": 1,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          85,
+          -85,
+          "+X",
+          "9/14",
+          "11/14",
+          "5/7"
+        ],
+        "polarized-copy": [
+          14477,
+          -14477,
+          "+Y",
+          "9/14",
+          "11/14",
+          "5/7"
+        ],
+        "mixed-both": [
+          1709,
+          -1709,
+          "+I",
+          "67/84",
+          "45/56",
+          "269/336"
+        ]
+      },
+      "cells": 3774,
+      "small": 0,
+      "speeds": 306
+    },
+    "R20": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 16,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 156,
+        "polarized-strong": 0,
+        "polarized-copy": 4,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          26,
+          26,
+          "+X",
+          "9/112",
+          "5/28",
+          "29/224"
+        ],
+        "mixed-both": [
+          26,
+          26,
+          "+I",
+          "9/112",
+          "5/28",
+          "29/224"
+        ],
+        "polarized-copy": [
+          11226,
+          11226,
+          "+X",
+          "9/28",
+          "37/112",
+          "73/224"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "R54": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 7,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 170,
+        "polarized-strong": 0,
+        "polarized-copy": 6,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "mixed-both": [
+          732,
+          732,
+          "+I",
+          "0",
+          "19/112",
+          "19/224"
+        ],
+        "polarized-both": [
+          396,
+          396,
+          "+Y",
+          "15/28",
+          "55/84",
+          "25/42"
+        ],
+        "polarized-copy": [
+          3308,
+          3308,
+          "+X",
+          "75/112",
+          "19/28",
+          "151/224"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "R29": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 6,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 96,
+        "polarized-strong": 0,
+        "polarized-copy": 4,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          763,
+          763,
+          "+X",
+          "25/28",
+          "1",
+          "53/56"
+        ],
+        "polarized-copy": [
+          3059,
+          3059,
+          "+Y",
+          "1/2",
+          "33/56",
+          "61/112"
+        ],
+        "mixed-both": [
+          1659,
+          1659,
+          "+I",
+          "11/14",
+          "25/28",
+          "47/56"
+        ]
+      },
+      "cells": 3774,
+      "small": 0,
+      "speeds": 306
+    },
+    "R49": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 6,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 110,
+        "polarized-strong": 0,
+        "polarized-copy": 4,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          447,
+          447,
+          "+X",
+          "4/7",
+          "9/14",
+          "17/28"
+        ],
+        "mixed-both": [
+          1623,
+          1623,
+          "+I",
+          "25/28",
+          "1",
+          "53/56"
+        ],
+        "polarized-copy": [
+          5655,
+          5655,
+          "+X",
+          "11/14",
+          "67/84",
+          "19/24"
+        ]
+      },
+      "cells": 3774,
+      "small": 0,
+      "speeds": 306
+    },
+    "L9": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 5,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 96,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          9,
+          -9,
+          "+X",
+          "19/84",
+          "15/56",
+          "83/336"
+        ],
+        "mixed-both": [
+          4601,
+          -4601,
+          "+I",
+          "1/14",
+          "1/7",
+          "3/28"
+        ]
+      },
+      "cells": 3468,
+      "small": 12,
+      "speeds": 306
+    },
+    "L0": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 9,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 158,
+        "polarized-strong": 0,
+        "polarized-copy": 6,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          616,
+          -616,
+          "+X",
+          "59/112",
+          "17/28",
+          "127/224"
+        ],
+        "mixed-both": [
+          616,
+          -616,
+          "+I",
+          "59/112",
+          "17/28",
+          "127/224"
+        ],
+        "polarized-copy": [
+          6552,
+          -6552,
+          "+Y",
+          "17/28",
+          "5/8",
+          "69/112"
+        ]
+      },
+      "cells": 4998,
+      "small": 17,
+      "speeds": 306
+    },
+    "L27": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 7,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 84,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "mixed-both": [
+          475,
+          -475,
+          "+I",
+          "4/7",
+          "17/28",
+          "33/56"
+        ],
+        "polarized-both": [
+          363,
+          -363,
+          "+Z",
+          "25/28",
+          "79/84",
+          "11/12"
+        ]
+      },
+      "cells": 2550,
+      "small": 0,
+      "speeds": 306
+    },
+    "L48": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 9,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 145,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          160,
+          -160,
+          "+X",
+          "13/16",
+          "23/28",
+          "183/224"
+        ],
+        "mixed-both": [
+          2064,
+          -2064,
+          "+I",
+          "23/28",
+          "25/28",
+          "6/7"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "tests": {
+      "tests": 3,
+      "flags": []
+    },
+    "L40": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 9,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 128,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 1
+      },
+      "wins": {
+        "mixed-both": [
+          824,
+          -824,
+          "+I",
+          "27/56",
+          "43/84",
+          "167/336"
+        ],
+        "polarized-both": [
+          96,
+          -96,
+          "+X",
+          "43/84",
+          "67/112",
+          "373/672"
+        ],
+        "polarized-copy": [
+          880,
+          -880,
+          "+Y",
+          "11/112",
+          "5/28",
+          "31/224"
+        ],
+        "polarized-triple": [
+          880,
+          -880,
+          "-Y",
+          "11/112",
+          "5/28",
+          "31/224"
+        ]
+      },
+      "cells": 4080,
+      "small": 0,
+      "speeds": 306
+    },
+    "L18": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 10,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 141,
+        "polarized-strong": 1,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "mixed-both": [
+          634,
+          -634,
+          "+I",
+          "25/28",
+          "1",
+          "53/56"
+        ],
+        "polarized-both": [
+          634,
+          -634,
+          "+X",
+          "25/28",
+          "1",
+          "53/56"
+        ],
+        "polarized-strong": [
+          16146,
+          -16146,
+          "-Z",
+          "25/28",
+          "1",
+          "53/56"
+        ],
+        "polarized-copy": [
+          14690,
+          -14690,
+          "+Y",
+          "11/14",
+          "25/28",
+          "47/56"
+        ]
+      },
+      "cells": 4692,
+      "small": 16,
+      "speeds": 306
+    },
+    "L35": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 10,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 116,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          1211,
+          -1211,
+          "+X",
+          "5/7",
+          "3/4",
+          "41/56"
+        ],
+        "mixed-both": [
+          1211,
+          -1211,
+          "+I",
+          "5/7",
+          "3/4",
+          "41/56"
+        ]
+      },
+      "cells": 3468,
+      "small": 0,
+      "speeds": 306
+    },
+    "R24": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 8,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 118,
+        "polarized-strong": 0,
+        "polarized-copy": 4,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          478,
+          478,
+          "+X",
+          "53/112",
+          "43/84",
+          "331/672"
+        ],
+        "mixed-both": [
+          4006,
+          4006,
+          "+I",
+          "41/56",
+          "11/14",
+          "85/112"
+        ],
+        "polarized-copy": [
+          2102,
+          2102,
+          "+X",
+          "25/28",
+          "109/112",
+          "209/224"
+        ]
+      },
+      "cells": 3774,
+      "small": 0,
+      "speeds": 306
+    },
+    "L3": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 6,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 80,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          675,
+          -675,
+          "+Z",
+          "25/28",
+          "83/84",
+          "79/84"
+        ],
+        "mixed-both": [
+          4371,
+          -4371,
+          "+I",
+          "11/14",
+          "25/28",
+          "47/56"
+        ]
+      },
+      "cells": 3468,
+      "small": 12,
+      "speeds": 306
+    },
+    "inside": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 1,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 8,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          1,
+          1,
+          "+X",
+          "4/7",
+          "17/28",
+          "33/56"
+        ],
+        "mixed-both": [
+          4,
+          4,
+          "+I",
+          "75/112",
+          "19/28",
+          "151/224"
+        ]
+      },
+      "cells": 52,
+      "small": 52,
+      "speeds": 5
+    },
+    "L19": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 11,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 115,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          299,
+          -299,
+          "+Z",
+          "3/7",
+          "43/84",
+          "79/168"
+        ],
+        "mixed-both": [
+          4107,
+          -4107,
+          "+I",
+          "3/7",
+          "43/84",
+          "79/168"
+        ],
+        "polarized-copy": [
+          9707,
+          -9707,
+          "+Z",
+          "5/28",
+          "3/7",
+          "17/56"
+        ]
+      },
+      "cells": 2856,
+      "small": 8,
+      "speeds": 306
+    },
+    "R46": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 13,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 138,
+        "polarized-strong": 0,
+        "polarized-copy": 6,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          556,
+          556,
+          "+X",
+          "15/28",
+          "71/112",
+          "131/224"
+        ],
+        "mixed-both": [
+          1228,
+          1228,
+          "+I",
+          "15/112",
+          "5/28",
+          "5/32"
+        ],
+        "polarized-copy": [
+          556,
+          556,
+          "+X",
+          "15/28",
+          "71/112",
+          "131/224"
+        ]
+      },
+      "cells": 4692,
+      "small": 0,
+      "speeds": 306
+    },
+    "L8": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 13,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 190,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          64,
+          -64,
+          "+X",
+          "11/28",
+          "13/28",
+          "3/7"
+        ],
+        "mixed-both": [
+          64,
+          -64,
+          "+I",
+          "11/28",
+          "13/28",
+          "3/7"
+        ]
+      },
+      "cells": 4692,
+      "small": 16,
+      "speeds": 306
+    },
+    "L49": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 13,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 136,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          553,
+          -553,
+          "+X",
+          "25/28",
+          "1",
+          "53/56"
+        ],
+        "mixed-both": [
+          553,
+          -553,
+          "+I",
+          "25/28",
+          "1",
+          "53/56"
+        ]
+      },
+      "cells": 3468,
+      "small": 0,
+      "speeds": 306
+    },
+    "R39": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 16,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 178,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "mixed-both": [
+          1389,
+          1389,
+          "+I",
+          "1/12",
+          "5/28",
+          "11/84"
+        ],
+        "polarized-both": [
+          661,
+          661,
+          "+X",
+          "11/14",
+          "6/7",
+          "23/28"
+        ],
+        "polarized-copy": [
+          14437,
+          14437,
+          "+Z",
+          "9/28",
+          "5/12",
+          "31/84"
+        ]
+      },
+      "cells": 3162,
+      "small": 0,
+      "speeds": 306
+    },
+    "R35": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 6,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 105,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          321,
+          321,
+          "+X",
+          "5/28",
+          "3/7",
+          "17/56"
+        ],
+        "mixed-both": [
+          321,
+          321,
+          "+I",
+          "5/28",
+          "3/7",
+          "17/56"
+        ]
+      },
+      "cells": 3468,
+      "small": 0,
+      "speeds": 306
+    },
+    "L5": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 5,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 92,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          5,
+          -5,
+          "+Y",
+          "5/28",
+          "5/14",
+          "15/56"
+        ],
+        "mixed-both": [
+          901,
+          -901,
+          "+I",
+          "5/14",
+          "9/14",
+          "1/2"
+        ]
+      },
+      "cells": 3162,
+      "small": 11,
+      "speeds": 306
+    },
+    "R22": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 9,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 144,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          28,
+          28,
+          "+X",
+          "23/28",
+          "25/28",
+          "6/7"
+        ],
+        "mixed-both": [
+          6580,
+          6580,
+          "+I",
+          "31/112",
+          "31/84",
+          "31/96"
+        ],
+        "polarized-copy": [
+          12404,
+          12404,
+          "+X",
+          "0",
+          "3/112",
+          "3/224"
+        ]
+      },
+      "cells": 4998,
+      "small": 0,
+      "speeds": 306
+    },
+    "L22": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 7,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 99,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          694,
+          -694,
+          "+X",
+          "17/28",
+          "69/112",
+          "137/224"
+        ],
+        "mixed-both": [
+          1086,
+          -1086,
+          "+I",
+          "5/28",
+          "41/112",
+          "61/224"
+        ]
+      },
+      "cells": 4386,
+      "small": 0,
+      "speeds": 306
+    },
+    "L1": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 11,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 130,
+        "polarized-strong": 1,
+        "polarized-copy": 4,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          225,
+          -225,
+          "+X",
+          "5/14",
+          "13/28",
+          "23/56"
+        ],
+        "mixed-both": [
+          225,
+          -225,
+          "+I",
+          "5/14",
+          "13/28",
+          "23/56"
+        ],
+        "polarized-copy": [
+          9185,
+          -9185,
+          "+X",
+          "9/14",
+          "11/14",
+          "5/7"
+        ],
+        "polarized-strong": [
+          5601,
+          -5601,
+          "+Z",
+          "67/84",
+          "25/28",
+          "71/84"
+        ]
+      },
+      "cells": 3774,
+      "small": 11,
+      "speeds": 306
+    },
+    "R7": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 4,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 81,
+        "polarized-strong": 2,
+        "polarized-copy": 3,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          69,
+          69,
+          "+X",
+          "1/7",
+          "5/28",
+          "9/56"
+        ],
+        "mixed-both": [
+          3429,
+          3429,
+          "+I",
+          "67/84",
+          "6/7",
+          "139/168"
+        ],
+        "polarized-strong": [
+          3765,
+          3765,
+          "+Y",
+          "5/7",
+          "11/14",
+          "3/4"
+        ],
+        "polarized-copy": [
+          4549,
+          4549,
+          "+Y",
+          "67/84",
+          "6/7",
+          "139/168"
+        ]
+      },
+      "cells": 3315,
+      "small": 12,
+      "speeds": 306
+    },
+    "L11": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 8,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 98,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          179,
+          -179,
+          "+X",
+          "6/7",
+          "25/28",
+          "7/8"
+        ],
+        "mixed-both": [
+          403,
+          -403,
+          "+I",
+          "6/7",
+          "25/28",
+          "7/8"
+        ],
+        "polarized-copy": [
+          2531,
+          -2531,
+          "+X",
+          "23/28",
+          "6/7",
+          "47/56"
+        ]
+      },
+      "cells": 3162,
+      "small": 11,
+      "speeds": 306
+    },
+    "R53": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 3,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 72,
+        "polarized-strong": 0,
+        "polarized-copy": 2,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          955,
+          955,
+          "+Y",
+          "5/14",
+          "5/12",
+          "65/168"
+        ],
+        "mixed-both": [
+          7619,
+          7619,
+          "+I",
+          "53/56",
+          "1",
+          "109/112"
+        ],
+        "polarized-copy": [
+          1123,
+          1123,
+          "+X",
+          "0",
+          "1/12",
+          "1/24"
+        ]
+      },
+      "cells": 2856,
+      "small": 0,
+      "speeds": 306
+    },
+    "R51": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 5,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 90,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          281,
+          281,
+          "+Z",
+          "1/2",
+          "4/7",
+          "15/28"
+        ],
+        "mixed-both": [
+          5713,
+          5713,
+          "+I",
+          "25/28",
+          "79/84",
+          "11/12"
+        ]
+      },
+      "cells": 2703,
+      "small": 0,
+      "speeds": 306
+    },
+    "L50": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 6,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 134,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          498,
+          -498,
+          "+Z",
+          "13/112",
+          "11/84",
+          "83/672"
+        ],
+        "mixed-both": [
+          3018,
+          -3018,
+          "+I",
+          "13/28",
+          "17/28",
+          "15/28"
+        ]
+      },
+      "cells": 4386,
+      "small": 0,
+      "speeds": 306
+    },
+    "L4": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 12,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 175,
+        "polarized-strong": 0,
+        "polarized-copy": 4,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          60,
+          -60,
+          "+X",
+          "51/56",
+          "1",
+          "107/112"
+        ],
+        "mixed-both": [
+          60,
+          -60,
+          "+I",
+          "51/56",
+          "1",
+          "107/112"
+        ],
+        "polarized-copy": [
+          6948,
+          -6948,
+          "+X",
+          "15/112",
+          "5/28",
+          "5/32"
+        ]
+      },
+      "cells": 4692,
+      "small": 14,
+      "speeds": 306
+    },
+    "R52": {
+      "flags": [],
+      "counts": {
+        "mixed-both": 5,
+        "mixed-strong": 0,
+        "mixed-copy": 0,
+        "mixed-triple": 0,
+        "polarized-both": 89,
+        "polarized-strong": 0,
+        "polarized-copy": 0,
+        "polarized-triple": 0
+      },
+      "wins": {
+        "polarized-both": [
+          1346,
+          1346,
+          "+X",
+          "5/28",
+          "25/112",
+          "45/224"
+        ],
+        "mixed-both": [
+          5602,
+          5602,
+          "+I",
+          "41/56",
+          "11/14",
+          "85/112"
+        ]
+      },
+      "cells": 3774,
+      "small": 0,
+      "speeds": 306
+    }
+  },
+  "audit": {
+    "flags": [],
+    "tests": 3,
+    "times": 336,
+    "order": 51,
+    "speeds": 34277,
+    "cells": 438346,
+    "replay": 525,
+    "counts": {
+      "mixed-both": 994,
+      "mixed-strong": 0,
+      "mixed-copy": 0,
+      "mixed-triple": 0,
+      "polarized-both": 13950,
+      "polarized-strong": 10,
+      "polarized-copy": 238,
+      "polarized-triple": 1
+    },
+    "wins": {
+      "polarized-both": [
+        1,
+        1,
+        "+X",
+        "4/7",
+        "17/28",
+        "33/56"
+      ],
+      "mixed-both": [
+        4,
+        4,
+        "+I",
+        "75/112",
+        "19/28",
+        "151/224"
+      ],
+      "polarized-copy": [
+        140,
+        -140,
+        "-Z",
+        "11/14",
+        "23/28",
+        "45/56"
+      ],
+      "polarized-strong": [
+        3335,
+        3335,
+        "+Y",
+        "11/56",
+        "2/7",
+        "27/112"
+      ],
+      "polarized-triple": [
+        880,
+        -880,
+        "-Y",
+        "11/112",
+        "5/28",
+        "31/224"
+      ]
+    }
+  },
+  "flags": {}
+}

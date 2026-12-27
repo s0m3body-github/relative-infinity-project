@@ -27,4 +27,6 @@ These are analytical and computational results about accessible records. The phy
 
 ## What would push this further?
 
+The [moving observer study](../courier/README.md) tests the other half of the design, the private setting itself. An observer can learn a choice from a body that reveals nothing in any single inspection. An isolated reference limits how often a surviving record can agree with the choices that actually arrive. A temporary record can have existed even after perfect restoration.
+
 In the [parallel study of moving records](../../../../quantum/energy_exchange/assembly/memory/transfer/dependence-plan.md) a joint record can evade individual detectors. Replace the trusted classical first word with a locally acquired record spread across several carriers. Count the necessary contacts, the record disturbance and any return path from the controller. Test the same choices with the control register carried by a finite device subject to the same losses as the source. It is still an open question how a physical observer can constrain the independence of that register using only its own records.

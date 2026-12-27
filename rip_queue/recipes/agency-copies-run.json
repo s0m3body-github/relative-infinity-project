@@ -1,0 +1,62 @@
+{
+  "title": "Locate duplicate signs and verify the long orbits with full amplitudes",
+  "description": "Locate duplicate signs and verify the long orbits with full amplitudes",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "backup0",
+        "backup1",
+        "backup2",
+        "backup3",
+        "backup4",
+        "backup5",
+        "backup6",
+        "backup7",
+        "backup8",
+        "backup9",
+        "backup10",
+        "backup11",
+        "backup12",
+        "backup13",
+        "backup14",
+        "backup15",
+        "backup16",
+        "backup17",
+        "backup18",
+        "backup19",
+        "backup20",
+        "polarized-copy-lo",
+        "polarized-copy-mid",
+        "polarized-copy-hi",
+        "polarized-copy-mix",
+        "polarized-copy-invert",
+        "polarized-copy-repeat",
+        "polarized-strong-lo",
+        "polarized-strong-mid",
+        "polarized-strong-hi",
+        "polarized-strong-mix",
+        "polarized-strong-invert",
+        "polarized-strong-repeat",
+        "polarized-triple-lo",
+        "polarized-triple-mid",
+        "polarized-triple-hi",
+        "polarized-triple-mix",
+        "polarized-triple-invert",
+        "polarized-triple-repeat"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evolve and read the prepared systems",
+      "module": "foundations.agency.uncertainty.courier.copies_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+diff --git b/foundations/agency/uncertainty/courier/copies.py a/foundations/agency/uncertainty/courier/copies.py
+index 46415a2e..51efcb01 100644
+--- b/foundations/agency/uncertainty/courier/copies.py
++++ a/foundations/agency/uncertainty/courier/copies.py
+@@ -1,0 +2,2 @@
++from math import floor
++from fractions import Fraction as F
+@@ -13 +15 @@ def visible(row,meter):
+-        out.setdefault(subset,[]).append(("+" if sign==1 else "-")+word)
++        out[subset] = ("+" if sign==1 else "-")+word
+@@ -49 +51 @@ def follow(v,x,meter):
+-                       for group in where[str(t)].values() for label in group)/32
++                       for label in where[str(t)].values())/32
+@@ -57 +59 @@ def follow(v,x,meter):
+-        out = {k:labels[0] for k,labels in where["12"].items()}
++        out = where["12"]
+@@ -76,0 +79 @@ def period_check(v,x):
++    d = 1 if v>5 else -1
+diff --git b/foundations/agency/uncertainty/courier/test_copies.py a/foundations/agency/uncertainty/courier/test_copies.py
+index 4ad4d514..fdb17cdc 100644
+--- b/foundations/agency/uncertainty/courier/test_copies.py
++++ a/foundations/agency/uncertainty/courier/test_copies.py
+@@ -7,4 +6,0 @@ class Duplication(unittest.TestCase):
+-    def test_equal_support(self):
+-        state = c.visible([(1,"XXIII"),(-1,"ZZIII")],"+Y")
+-        self.assertEqual(state,{"01":["+XXIII","-ZZIII"]})
+-
