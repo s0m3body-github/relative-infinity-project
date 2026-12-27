@@ -1,0 +1,4786 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "quantum/energy_exchange/assembly/memory/swap_study.py": "cb4581e3ab73c414642b595041142162ebca979fbed7116e8888cd9623e8b801",
+    "quantum/energy_exchange/assembly/__init__.py": "3b9021f99f334d4a68f43a2decf16dfd98c9119c9aa786029df9b2efa3dd01d1",
+    "quantum/energy_exchange/assembly/protocol.md": "30102f2a960feacfca83cefc86d38732f47a069da7289cb193f6bdb2c93c109f",
+    "quantum/energy_exchange/assembly/plan-push.json": "760b9bb6b4b8544e7163c66945532cf805ad74af5b77ab56077c29e9f65fe6d7",
+    "quantum/energy_exchange/assembly/collision-plan.md": "4cd0193e5f0fb884ff8f2932fa5cdbc3140fa6dfa7da173c66caa80949d2a5fe",
+    "quantum/energy_exchange/assembly/collision-push.json": "a16b34e56780b4ac1c8c6172a0958bd29609d04885823098b6320aed6172192f",
+    "quantum/energy_exchange/assembly/test_collision.py": "c8cd72facd337ae1acb3fb0c66ab6977e3dfabe46bca728aa927cb630a8c2bd9",
+    "quantum/energy_exchange/assembly/collision.py": "615a0b60d01f9e6829bf79359198c4b319e916830ed4934547066348684e966d",
+    "rip_queue/studies/assembly-collision.json": "489dbc59cb361b72e5c6c947dcdacbee0b20c5a0da3df8e6bc87d118c28adde3",
+    "rip_queue/recipes/assembly-collision-run.json": "506470e48d9784a67d2af005045f1cda53b97814f4197bfeac9174b57cd870d8",
+    "rip_queue/recipes/assembly-collision-score.json": "8aa92179e6cc2b92210d6fb511c0902de3e4645cb3dcad2ad9f16fe6639d7fdc",
+    "quantum/energy_exchange/assembly/collision_study.py": "2408c4607904ff53e4ec80eab634e49b4b6d90f04f086d3b37163c53357d9985",
+    "quantum/energy_exchange/assembly/encounters.json": "1216c62abf4bc6d6f4b117872e46b35206a4dc288be72da399ceef988b8b29e2",
+    "quantum/energy_exchange/assembly/phase-plan.md": "35977aee18289ce1171e98cd6fdd99dd1bf1e809bec22d2e0e4beb82dd0f215a",
+    "quantum/energy_exchange/assembly/phase-push.json": "d57411e603f5168378402299228582acddfbeb674ad86f6cf49ea9547e526d1d",
+    "quantum/energy_exchange/assembly/phase.py": "8a7c783e64f5260791c52b09e7cf6dd2c189ad16535cbbd7b96585b8893e5ad7",
+    "quantum/energy_exchange/assembly/test_phase.py": "93ee512826ed8dd01365296a1f609af6b3523a84157782e7ca99a30f5d0292fd",
+    "rip_queue/studies/assembly-phase.json": "cedb698a880c09c39ae32a40af113e236db5a75f8400980534e2cae7a7f8bad7",
+    "rip_queue/recipes/assembly-phase-run.json": "573792c998e156bfc6cce8b40cc2c154ac6dffb0036e8bdde84f7a80d61243e9",
+    "rip_queue/recipes/assembly-phase-score.json": "d76f8beb097ae20f0d32a670f1e2ea066afad7f88228cc96b38dfd5ee1d4cf8f",
+    "quantum/energy_exchange/assembly/phase_study.py": "ac2a68f1d07296a0c92ad0e2db31c19040633c393e30b7d1d0568501dbee5d6c",
+    "quantum/energy_exchange/assembly/phases.json": "92dffd849d83a62a5d864896c0f012b35f663bb2ec37b00c8f155237d2afe70d",
+    "quantum/energy_exchange/assembly/node-plan.md": "1be54a7263b8023a53860b76fb698d1f58112a7dc488fee1d11a1b2da4b898b1",
+    "quantum/energy_exchange/assembly/node-push.json": "4b9c2974d0a3883a967af7424d6fcf8ef08b6cf588e40ab54dfc95697c2b7a01",
+    "quantum/energy_exchange/assembly/node.py": "8071fa56fa3f8885ecdb9cb2832b3477958a28c0bb19f5d5289150452e261f5e",
+    "quantum/energy_exchange/assembly/test_node.py": "615c4e99926b2179a16478bf9008f90cbf51dbe8d8bd3fce79b79ef5aac22ffd",
+    "rip_queue/studies/assembly-node.json": "912dbf971e13724dc478507d15b84c576fab712db6b434c539c6deacb5204ebe",
+    "rip_queue/recipes/assembly-node-run.json": "70b9bdc8b406c907a6a1385cd243e25af1033dc165e7e7c6a41b2140fa6bc350",
+    "rip_queue/recipes/assembly-node-score.json": "7f329c177c45a2b05bdd389d5f619c226d836f1c4b4249576ad72118d0196637",
+    "quantum/energy_exchange/assembly/node_study.py": "fb86c12d0309b04f84a05561b8cdf59f145ea31ef3efac42fc88d230587bcc4c",
+    "quantum/energy_exchange/assembly/nodes.json": "d7af1f83902e92c9d29fb9dcb4a72e758c466e727e0bfbab3d2abe297b93a15a",
+    "quantum/energy_exchange/assembly/memory/__init__.py": "9de5d6fe953be6d58165a1df43cf97b9c65ddaddd2f8f886c021e124b8083850",
+    "quantum/energy_exchange/assembly/memory/protocol.md": "6338f8a431625f21bf470bed7fc03c58c1486aec37766b878358ed5e5df80c84",
+    "quantum/energy_exchange/assembly/memory/plan-push.json": "a93bc1867cc6f28180f979709315525e7f4bae0b35d8a3f0083cadeb5243c0f0",
+    "quantum/energy_exchange/assembly/memory/write.py": "42b65adbc1e28007706168f7e20de70e7904380ceb5a650423b546ce25218d8a",
+    "quantum/energy_exchange/assembly/memory/test_write.py": "3ccd7711a12d0da36acecd7f48822972433017cf9be889e335f2ba536a400972",
+    "rip_queue/studies/memory-write.json": "8538830810e8a416d9e6411d1a54e5fe76233611e0d860ccc5f57c2683d3653f",
+    "rip_queue/recipes/memory-write-run.json": "7081cc34b6045f9b15d6cb5e1ceb93604d9a43a225c71c38302246eb04302a36",
+    "rip_queue/recipes/memory-write-score.json": "f94fe6b7bc01aa353582867ec54908757a7c1ebc0a880354a0bdf80c6254d491",
+    "quantum/energy_exchange/assembly/memory/write_study.py": "ff75448fb5e1cb0f241368b0fa5f82880e441b7b9845e6f8e1606e4bfefbb245",
+    "quantum/energy_exchange/assembly/memory/links.json": "6d4da60881d72495f61b056dc47401d55e93e47dc287e1d6271b2212b2bc4f90",
+    "quantum/energy_exchange/assembly/memory/swap-plan.md": "3c305bebe12b52ba1e66791960e7066178fadd98330be37a5cfb37321ef3c6f8",
+    "quantum/energy_exchange/assembly/memory/swap-push.json": "f5c32e88b4a7fa9ad421beed6c6ba63987ade59a6c3b5f07ca23e4df49176954",
+    "quantum/energy_exchange/assembly/memory/test_swap.py": "da79c0b3f895b2e44d46f529b0eb999cb97a6f38fc8c3031f13ebc2a1d719137",
+    "quantum/energy_exchange/assembly/memory/swap.py": "e6d2db8072cb471085c04cc9631f9c03b82844c9412c9abdc06111eaa8f1e38b",
+    "rip_queue/studies/memory-swap.json": "1f8d1d2f373b8a9f0e5285c2d4d035e4839b6f995d6e50ceda8ea0302ffeb8ee",
+    "rip_queue/recipes/memory-swap-run.json": "e31a7b9367bf23a1c58157247d298b0cee0fa678e4799b81c9bffe9e58a5679c",
+    "rip_queue/recipes/memory-swap-score.json": "e17572381f6bea7952c3313e77d7098880d707117ce8de8ae5ffc992c08405c2"
+  },
+  "inputs": {
+    "01976487fb7c493b9327d16d5fa70b39": "d509f656ed86f6c5ed6a1f4878a00440743f05211179f5919fb1b59648c75793",
+    "073883f39d2d464e857cea6ec1168c52": "0a874968d48524c2a0df67cbd401425436cb884afb47fbe48683c7cfb118453a",
+    "07edfa36ad88458096d746fea1f54cd0": "1c7f135884dc1b0cae53f93e3a8ae8eff7e3cac08efacedd4eacbfd62708e959",
+    "099f08ddbdc248eca869e20959dcf6e8": "cbf025854b80b3ca5bd2af06a5a1e87a9b322488f5f8cec37cbfb8c4379ede27",
+    "0a02661c06f44ee8ba7a7040dd4093ef": "73cbf1bcc89f16736e5ef6e0f28d62b182d66e914adace5ed1f5b178206fb43c",
+    "13698906b4e34ef18c28efda9bc1c478": "887f3e81f5dfe13f79f2e15d86fe5a74bdb13c86c699a8ddce3616b64118f4e2",
+    "138b83671cca4870b13405d7b07c8ec8": "afe5db60545d88ae28b08db2a64fbaadcb5f6d59b93e083b17434e2e55f92a25",
+    "13f333627f1a489e90c22e29bc5f5417": "4d32821d18d8b82a647e60646eace840b6590d29031326060aea0812dbb0f1df",
+    "14bd56b1c90b4ba292ca1f275cea479d": "793ca43bdbf40b84aab57921c3bbce9aa256a8f7675e4545b456881398f31854",
+    "1b32de4ff70b45208e7a7f7412c2420e": "0a929548d7cb5c14ba890eee143aafd085648c5a7ea527c5c2f382454ec745b9",
+    "233c338e29744e6cab508fd88fca5ca0": "14b5ff0dd64558fd277e8af2d6f28d9feacb2e685d99bd9b8429d0d5d69ff476",
+    "2381fd9432864194886d85182486cbf8": "245a4b4695d6523ece2731dd9e325a884f436e0247cac6867fef2302f26b7bcd",
+    "250cf5a1bf7f469f8bd974657ee1c24d": "86b58d3bc80dd4c51f64c53415bdb719f54f503cc11487d63098dd1af961759b",
+    "294f03d045834336b35afc4f39866817": "5a8ac186f0edab0572e8ca2ff4327cb2e6138081d6a9c9d6e4d87f67b36a543f",
+    "32b2e128c38b44f88bc1c77318734045": "d0d08c8cfe7a6377125392e82dcc6a8858c98faae9f459a8609650847f55046d",
+    "375d89d24891404ea322cfea710f0852": "7d1282a690f18b977434de654c8733b29f513a8fee6f51258a14634096663a57",
+    "381830f7b899408e85fce00d9c75208a": "5979c56b2031b118af9f5fa46e25fb2cea7e151a96d018ce369dcf3c5850fcbe",
+    "38e4ead54406496f8fcf9482425ec04e": "6f66d5732362296929db8cf2b26b3690075be14dd8f8039b4cd20827ea3eec8f",
+    "3a00cd9b8bcc434fa39055a591c0ab6e": "c518aa419155d06773309b8b57495ab48262ae7af4a4d7b9bc19a3e895a7ba75",
+    "4613707059314d9e81f9ad9c4d298f8f": "93f9485eae38d561be2e4263d29cfbc719faf4a254180cc85b791af6fc4e6508",
+    "499a28aa037445e09d67c014dc3b6ba3": "2010dab8c463238658a3ea372a15db015c5a676b2230f8708e46493cc8c7b5d5",
+    "50d420761a514131a59813ee3481d9e2": "774196f109d677f5701ec44d7f73a3b88d7a8ecf18b23a70a199666d9d5aeb6d",
+    "50f86068160940afa3f8633b81cd1cf6": "2242d788cec6f1a2cb4064ea24965c0ccb682cd85a9761b71b790241f337a92b",
+    "58520337ed1e4fce9bcee60f3c65866f": "11d5ea59cd396cb56fab89a7ed26913ff0a9eee15205d2897d86190a62e0d98e",
+    "5af98168a3f54ed0a2177aa4bd0116cb": "3daeaa65312931040473d4bcc7360d08170d7208c85ae71315fce48ac1cf21ed",
+    "5cf4d07d5e1b4ea19c8d7f9c02f0f0cb": "0fb4e4d34d74e36bcd4b6a3663afe19ae8cacdddac4fab55f45d0b598c395e7e",
+    "5d354cc7fdc94147a4b508eb108f950a": "e8444788a1ef6ed8b52bf0e93ea007c6a2d27b840520d7bdaf531d31a23db909",
+    "61f04b70c6cf4ea6b6aca775edb2d48c": "3f8c446a4773dd758ad7cb45cc2360aae38c719fa750707e6da2fe03fcd44dfe",
+    "61f51a70d20342c8a35da0add0d3d7ec": "0220580471c12c872035bccfde045482b9f69a44ebeab552f0b85a4bd79f6efc",
+    "6b432dd28f944c709cd5976d18e584ad": "2274bfe497a9997d04ff4974640013a069dc72526342dc935d6ea4c657a77fc5",
+    "7066af3d889f4bfe9cec68893e335c94": "9ad2629b9af1a1c7eecbc9e8dec36f3c1df40f3e75dac85c76d1bb699830bb9e",
+    "75696e3d244249d9ab9796a4b15a0704": "037da9db1c396193010c2b868fe7c43fe4ed00f56bebfd3616c087c2d5c8572e",
+    "796b80a6cae94bc7b32b00d27ed5d053": "fe143d875869be47d021929883e13c7e0925e726c1086c8d8770a8a9c3c75c4b",
+    "8aefccc1dc954e8e838bfc588ce04d31": "4e15464d2223feddcdacb45a347e39f02491304cac5e124e25654cf76f4ed741",
+    "90f064045a1d4499955fb75d3885991e": "b3b68f2c853bace9030e0eadde0678348b9b127a87616036d9a4926ead88fbc7",
+    "924667b489314d4086d4ba1ccf3cceda": "a56fafcfb0babcb34ea1c26aa8abb95ef09b2c8f917b723333e562f3f68dfad0",
+    "96c86018330146858b588ddfa34419f1": "47bf199821c2ba629b408b878f9422d40fd38c1c401b00de3a41f5afc32235a5",
+    "9b27796d57214817a16b9787b50daa42": "05aeb95bc908a314eb96742adceeef2aa647d2c72a122f98adf6a23bd7dc3640",
+    "9b7365421c0d4d66a1e2c995434d5fed": "1ea606d88e1a8273005b034622e3f74276f6e28df4b43ab0f74534ca6b621f35",
+    "9b94da27987e4e4e9215a4ee0a787d82": "7a92f1e201ab9d6aa22174572f0842d02ef7f564361c301ef462f103f18afc68",
+    "a1fd39b5547d4f1ab4e6c2360867c7e2": "6cf56307d1356e4d0dc121ae9a2c743b4940a24a814ce1d5be27fe2b00326d36",
+    "a7d610c8125042c1960e116e92d0d12a": "9a7aad2a1a336e3ab9ac4b81dc320a5736f673c96292c5e2fced042601c1c85f",
+    "b0c76ec2e5bc40d581b23a3306b29869": "c1e8d64b3e0498b53b93f466e9b8bca20de91efea0693b7e41251af2bb6c59e7",
+    "b126708f348e4b3588af2716c55ad720": "626872276d46d8c8562ef259abf8d50d2c2b75a85eefad4683fe675ae40fb977",
+    "bc16346d671f4a1bbe6624f0bdc39516": "60f8214315b66cad9db078a7e264de016e9a1b9f8e298591af20d23c7595820b",
+    "bdd0ae2297114332af8fbf6a53698190": "f2ea47d5bcd2b30a5e879293fa174847943ab3dbdcefbdba1f956088e8bafaff",
+    "cee1d77790654ba38b04d6772192767f": "62b3b7cdd74a5fb6f1c39c0bd82903dea58824a530296000c2659ce31f7f7b1c",
+    "dd77d12cb76642978ffa113d8a7b8d59": "2992c2b2cd3d1cf2cd4860d74c013131dfb34ccae1522bd9133ab66aaaed0681",
+    "e527d20ae93546aabb5358ee007ad5bd": "8517e7e3d413b99936449bfeebf2633cebc231c745ea12fd6edf9e454a65aa61",
+    "e5b1f3aa6b654d2ba91e30c930ce7f8d": "5bdba54e2e054028ed8dda3bdc87ead50f7d61f354a4c925b4c17e81c0c19279",
+    "e9f3842f37a6467fbe492c764118cc21": "265aee230d941e13ab071b4959cad3ce95bf37f8cf4b777e6500f8de1f56e7c2",
+    "eaf8404af3b543cfa9993738ac89237e": "f19a3651405eeeebdf2f932aaa6ba777915990ae2f4aa89958a71e999fdd0cba",
+    "f0c8bf1dbc2d449a911b2badbdf53234": "137055d22a36cdbb8dd508f1435ee369d7b4ebf40192172f444579a0455ce2a1",
+    "f56471ad3cc749abb82423290f2a83dc": "a3afc51559406f784e8ca0885341a17aa6c10107c53a401c40937bb7d61a88b9",
+    "fa729c41bca74a9a8e72481b03e4d2d7": "b5cf00956587842511ecddcfc91815758a45e59167d1c058b31e36ebea9396ad",
+    "fd6767f10a2f4617969dbd4f2b29d77a": "eb959ad6c710a07ed4a7417add02020a51e84a183477cf4667c41744e0818283",
+    "ff6c71fbdf024af6a705391dfb8e5787": "73ca356a90e5d6de58f31a14f5528c013ddec56a55658428792b4af55947a8aa"
+  },
+  "results": {
+    "far-40-120-0": {
+      "n": 768,
+      "t": 96,
+      "theta": 0.4,
+      "width": 0.12,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.00007813174181686018,
+        "prior_contact": 2.4298234039740826E-9,
+        "removed_contact": 2.0074163954061034E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 4.6650543495122236E-38,
+        "invariant": 2.05613304160579E-13,
+        "exchange": 2.490961452416848E-15,
+        "dark": 2.1962568270129896E-16,
+        "fringe": 9.575673587391975E-16,
+        "support": 1.416833227802801E-17
+      },
+      "even": [
+        {
+          "raw": 0.07989807986113837,
+          "decoded": 0.07990564082143124,
+          "energy": -1.1205028285113736,
+          "contact": 0.000978144720596791,
+          "aligned_contact": 7.067978427159554E-7,
+          "visitor_pair": 0.001085587160797369,
+          "aligned_pair": 0.000012512710772352662,
+          "triple": 6.522767592723679E-9,
+          "seam": 2.892863136980413E-12
+        },
+        {
+          "raw": 0.07990610967910285,
+          "decoded": 0.07990656538967453,
+          "energy": -1.1205028285113166,
+          "contact": 0.0004866676806489318,
+          "aligned_contact": 2.4402668916459727E-9,
+          "visitor_pair": 0.0005455704658502436,
+          "aligned_pair": 2.758256657000718E-7,
+          "triple": 9.867943809997323E-10,
+          "seam": 2.2139392677386055E-10
+        }
+      ],
+      "odd": [
+        {
+          "raw": 7.067978427159535E-7,
+          "decoded": 2.9935689288684904E-32,
+          "energy": -1.1205028285113454,
+          "contact": 7.067978427159535E-7,
+          "aligned_contact": 7.067978427159531E-7,
+          "visitor_pair": 0.000012512710772352707,
+          "aligned_pair": 0.000012512710772352706,
+          "triple": 0.0,
+          "seam": 2.8928631369745267E-12
+        },
+        {
+          "raw": 2.440266891646079E-9,
+          "decoded": 4.8235440502011644E-32,
+          "energy": -1.1205028285113454,
+          "contact": 2.4402668916460786E-9,
+          "aligned_contact": 2.4402668916461613E-9,
+          "visitor_pair": 2.758256657000729E-7,
+          "aligned_pair": 2.7582566570007157E-7,
+          "triple": 0.0,
+          "seam": 2.2139392646688504E-10
+        }
+      ],
+      "flags": []
+    },
+    "long-55-45-2": {
+      "n": 512,
+      "t": 72,
+      "theta": 0.55,
+      "width": 0.045,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.000946920434818112,
+        "prior_contact": 3.6853760842095663E-7,
+        "removed_contact": 2.4457132250074086E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 5.032585334349096E-44,
+        "invariant": 9.126033262418787E-14,
+        "exchange": 3.780561064557729E-15,
+        "dark": 1.1032462593927028E-16,
+        "fringe": 1.1275702593849246E-17,
+        "support": 1.5638776246904388E-17
+      },
+      "even": [
+        {
+          "raw": 0.011532411314216342,
+          "decoded": 0.007601523992812468,
+          "energy": -1.120433602516671,
+          "contact": 0.010780258330196715,
+          "aligned_contact": 0.016609912120950754,
+          "visitor_pair": 0.001258269019534339,
+          "aligned_pair": 0.0013072692761732666,
+          "triple": 2.853538474822244E-7,
+          "seam": 1.0457031279851672E-7
+        },
+        {
+          "raw": 0.011664052860694106,
+          "decoded": 0.007599115771848885,
+          "energy": -1.1204336025166302,
+          "contact": 0.01090154440614193,
+          "aligned_contact": 0.016725119260125737,
+          "visitor_pair": 0.00063587099074185,
+          "aligned_pair": 0.0006744513874531364,
+          "triple": 1.6418040564401412E-7,
+          "seam": 1.505343581028749E-7
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0002332136769310621,
+          "decoded": 8.62036997011827E-33,
+          "energy": -1.1204336025166697,
+          "contact": 0.00023321367693106222,
+          "aligned_contact": 0.00023321367693106228,
+          "visitor_pair": 0.0005289972033462179,
+          "aligned_pair": 0.0005289972033462175,
+          "triple": 0.0,
+          "seam": 1.0456870511568762E-7
+        },
+        {
+          "raw": 5.461719429892873E-7,
+          "decoded": 1.2171523088639909E-32,
+          "energy": -1.1204336025166368,
+          "contact": 5.461719429892873E-7,
+          "aligned_contact": 5.461719429892782E-7,
+          "visitor_pair": 0.00011799205329359572,
+          "aligned_pair": 0.00011799205329359575,
+          "triple": 0.0,
+          "seam": 1.5053359698105593E-7
+        }
+      ],
+      "flags": []
+    },
+    "far-55-45-0": {
+      "n": 768,
+      "t": 96,
+      "theta": 0.55,
+      "width": 0.045,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.00002371923585221899,
+        "prior_contact": 2.345558858979665E-10,
+        "removed_contact": 1.5463204087507938E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 4.6650543495122236E-38,
+        "invariant": 1.5265566588595902E-13,
+        "exchange": 2.491496016161342E-15,
+        "dark": 1.7253188375157668E-16,
+        "fringe": 8.951173136040325E-16,
+        "support": 1.2435113223251302E-17
+      },
+      "even": [
+        {
+          "raw": 0.03528263568590735,
+          "decoded": 0.03515930857646934,
+          "energy": -1.1203754224006728,
+          "contact": 0.0005747314434147758,
+          "aligned_contact": 0.00011718351683704509,
+          "visitor_pair": 0.0014214192485568077,
+          "aligned_pair": 0.0008748443493180013,
+          "triple": 5.4656118010767165E-9,
+          "seam": 4.453048619775862E-14
+        },
+        {
+          "raw": 0.0351632748100829,
+          "decoded": 0.035160167630950825,
+          "energy": -1.1203754224006155,
+          "contact": 0.00022292593847622984,
+          "aligned_contact": 2.3271783471477543E-10,
+          "visitor_pair": 0.0003409635926636503,
+          "aligned_pair": 4.4344582065510856E-7,
+          "triple": 8.993532748365454E-10,
+          "seam": 1.621835773242563E-11
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.00011718351683704517,
+          "decoded": 2.00767390741795E-32,
+          "energy": -1.120375422400713,
+          "contact": 0.00011718351683704515,
+          "aligned_contact": 0.00011718351683704516,
+          "visitor_pair": 0.0008748443493180018,
+          "aligned_pair": 0.0008748443493180021,
+          "triple": 0.0,
+          "seam": 4.4530486196923816E-14
+        },
+        {
+          "raw": 2.3271783471465797E-10,
+          "decoded": 2.976725091086757E-32,
+          "energy": -1.1203754224007312,
+          "contact": 2.3271783471465792E-10,
+          "aligned_contact": 2.3271783471465606E-10,
+          "visitor_pair": 4.434458206551094E-7,
+          "aligned_pair": 4.434458206551093E-7,
+          "triple": 0.0,
+          "seam": 1.621835773244439E-11
+        }
+      ],
+      "flags": []
+    },
+    "far-40-120-2": {
+      "n": 768,
+      "t": 96,
+      "theta": 0.4,
+      "width": 0.12,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.00007813174181686018,
+        "prior_contact": 2.4298234039740826E-9,
+        "removed_contact": 2.0074163954061034E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 3.554949447123363E-52,
+        "invariant": 5.728750807065808E-14,
+        "exchange": 4.397643279743781E-15,
+        "dark": 1.529092507291641E-16,
+        "fringe": 1.491862189340054E-16,
+        "support": 1.416833227802801E-17
+      },
+      "even": [
+        {
+          "raw": 0.02554441544568608,
+          "decoded": 0.01641075522866931,
+          "energy": -1.1205033801603126,
+          "contact": 0.021927748621064315,
+          "aligned_contact": 0.0308041271652048,
+          "visitor_pair": 0.0009967360891690994,
+          "aligned_pair": 0.0010715648382779316,
+          "triple": 0.00002057789783254991,
+          "seam": 5.58708326877027E-10
+        },
+        {
+          "raw": 0.025419737154230244,
+          "decoded": 0.01617518312654023,
+          "energy": -1.1205033801603577,
+          "contact": 0.021496841415667482,
+          "aligned_contact": 0.03081829036197871,
+          "visitor_pair": 0.0009571962757450939,
+          "aligned_pair": 0.0010490839766683988,
+          "triple": 0.000007088844698408004,
+          "seam": 8.730250606385193E-10
+        }
+      ],
+      "odd": [
+        {
+          "raw": 8.86595087962612E-8,
+          "decoded": 1.4417101136154794E-32,
+          "energy": -1.1205033801603828,
+          "contact": 8.865950879626121E-8,
+          "aligned_contact": 8.865950879626256E-8,
+          "visitor_pair": 0.000027465366469614802,
+          "aligned_pair": 0.00002746536646961481,
+          "triple": 0.0,
+          "seam": 5.586848270142105E-10
+        },
+        {
+          "raw": 2.869473077754288E-9,
+          "decoded": 2.338123895855437E-32,
+          "energy": -1.120503380160396,
+          "contact": 2.8694730777542883E-9,
+          "aligned_contact": 2.8694730777542916E-9,
+          "visitor_pair": 0.0000046679440127098405,
+          "aligned_pair": 0.000004667944012709843,
+          "triple": 0.0,
+          "seam": 8.729638778994886E-10
+        }
+      ],
+      "flags": []
+    },
+    "long-40-75-2": {
+      "n": 512,
+      "t": 72,
+      "theta": 0.4,
+      "width": 0.075,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.000480911060114165,
+        "prior_contact": 1.0008250342037386E-7,
+        "removed_contact": 3.201539566906881E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 5.032585334349096E-44,
+        "invariant": 5.340172748447003E-14,
+        "exchange": 3.777287099657234E-15,
+        "dark": 1.1547071067490652E-16,
+        "fringe": 2.2551405187698492E-17,
+        "support": 1.7892846522861815E-17
+      },
+      "even": [
+        {
+          "raw": 0.018008583098816082,
+          "decoded": 0.0070096142145076624,
+          "energy": -1.1797524450840422,
+          "contact": 0.01714410290070429,
+          "aligned_contact": 0.023419512284085234,
+          "visitor_pair": 0.001202364040089868,
+          "aligned_pair": 0.0012877099321510186,
+          "triple": 1.91828868403547E-7,
+          "seam": 9.857534030439102E-11
+        },
+        {
+          "raw": 0.017837730682191355,
+          "decoded": 0.007007815630923233,
+          "energy": -1.17975244508402,
+          "contact": 0.016963768477947533,
+          "aligned_contact": 0.023239346582911897,
+          "visitor_pair": 0.000796778496988415,
+          "aligned_pair": 0.0008830506363691659,
+          "triple": 9.725258785673734E-8,
+          "seam": 9.760734260069428E-9
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.00005836651079471648,
+          "decoded": 9.55308863897579E-33,
+          "energy": -1.1797524450840484,
+          "contact": 0.00005836651079471645,
+          "aligned_contact": 0.000058366510794716396,
+          "visitor_pair": 0.00021352645590650104,
+          "aligned_pair": 0.00021352645590650107,
+          "triple": 0.0,
+          "seam": 9.85996518280599E-11
+        },
+        {
+          "raw": 9.634957775150124E-8,
+          "decoded": 1.333348502376797E-32,
+          "energy": -1.1797524450840324,
+          "contact": 9.634957775150126E-8,
+          "aligned_contact": 9.634957775150252E-8,
+          "visitor_pair": 0.0000027662219134983286,
+          "aligned_pair": 0.00000276622191349833,
+          "triple": 0.0,
+          "seam": 9.760700777855E-9
+        }
+      ],
+      "flags": []
+    },
+    "fast-55-75-2": {
+      "n": 512,
+      "t": 72,
+      "theta": 0.55,
+      "width": 0.075,
+      "u": -2.0,
+      "motion": 1.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.0033174499175028533,
+        "prior_contact": 0.000004277930041487569,
+        "removed_contact": 1.6859322039542664E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 3.702245743535115E-51,
+        "invariant": 9.57012247226885E-14,
+        "exchange": 2.3304073232398332E-15,
+        "dark": 0.0,
+        "fringe": 4.440892098500626E-15,
+        "support": 1.2984345204723519E-17
+      },
+      "even": [
+        {
+          "raw": 0.753694746005213,
+          "decoded": 0.7536898031128769,
+          "energy": -1.6407718366904152,
+          "contact": 0.004681904478509769,
+          "aligned_contact": 0.007610873693562409,
+          "visitor_pair": 0.005178651999091306,
+          "aligned_pair": 0.0038062051893009013,
+          "triple": 2.069595209413726E-12,
+          "seam": 4.3570430123075343E-7
+        },
+        {
+          "raw": 0.7537348165368438,
+          "decoded": 0.753734859018132,
+          "energy": -1.6407718366904516,
+          "contact": 0.004590428136709148,
+          "aligned_contact": 0.007531525975284011,
+          "visitor_pair": 0.005006634101607164,
+          "aligned_pair": 0.0037642697298320427,
+          "triple": 2.440797870285016E-13,
+          "seam": 0.03425250427733315
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.7604550103559263,
+          "decoded": 0.7604412132959391,
+          "energy": -1.6407718366904127,
+          "contact": 0.0008917135967663875,
+          "aligned_contact": 0.0002173613192917034,
+          "visitor_pair": 0.00015189988615603816,
+          "aligned_pair": 0.00011330590825220577,
+          "triple": 0.0,
+          "seam": 4.3569529319082635E-7
+        },
+        {
+          "raw": 0.7604940277174908,
+          "decoded": 0.7604939781076547,
+          "energy": -1.6407718366904431,
+          "contact": 0.0007785548958531125,
+          "aligned_contact": 0.000004842032341750559,
+          "visitor_pair": 0.000012483211352811587,
+          "aligned_pair": 0.000004794048250393779,
+          "triple": 0.0,
+          "seam": 0.03420501578494568
+        }
+      ],
+      "flags": []
+    },
+    "far-55-75-0": {
+      "n": 768,
+      "t": 96,
+      "theta": 0.55,
+      "width": 0.075,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 6.117632276089247E-7,
+        "prior_contact": 1.330834829907708E-13,
+        "removed_contact": 1.833922012655783E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 4.6650543495122236E-38,
+        "invariant": 1.511013536514838E-13,
+        "exchange": 2.473652038484451E-15,
+        "dark": 1.9081948510738767E-16,
+        "fringe": 2.0816681711721685E-16,
+        "support": 1.3542237675715867E-17
+      },
+      "even": [
+        {
+          "raw": 0.05586752101124886,
+          "decoded": 0.05586586183923199,
+          "energy": -1.0938618283505201,
+          "contact": 0.0006971836754475325,
+          "aligned_contact": 2.4479891394970774E-7,
+          "visitor_pair": 0.0009759168981984574,
+          "aligned_pair": 0.00013475711811143952,
+          "triple": 6.181528175714734E-9,
+          "seam": 7.917758923414288E-16
+        },
+        {
+          "raw": 0.05586990151785086,
+          "decoded": 0.05586673446885254,
+          "energy": -1.0938618283505588,
+          "contact": 0.00034577003657015784,
+          "aligned_contact": 1.33874491226066E-13,
+          "visitor_pair": 0.00043954047664516055,
+          "aligned_pair": 6.991230611346898E-8,
+          "triple": 9.291536512695215E-10,
+          "seam": 2.1302687360737664E-14
+        }
+      ],
+      "odd": [
+        {
+          "raw": 2.447989139497149E-7,
+          "decoded": 2.3385457677408557E-32,
+          "energy": -1.0938618283505486,
+          "contact": 2.4479891394971483E-7,
+          "aligned_contact": 2.447989139497157E-7,
+          "visitor_pair": 0.00013475711811144,
+          "aligned_pair": 0.00013475711811143957,
+          "triple": 0.0,
+          "seam": 7.917758921304321E-16
+        },
+        {
+          "raw": 1.3387449122632373E-13,
+          "decoded": 3.6412075896648544E-32,
+          "energy": -1.093861828350562,
+          "contact": 1.3387449122632373E-13,
+          "aligned_contact": 1.3387449122644733E-13,
+          "visitor_pair": 6.991230611346819E-8,
+          "aligned_pair": 6.991230611346858E-8,
+          "triple": 0.0,
+          "seam": 2.130268748344414E-14
+        }
+      ],
+      "flags": []
+    },
+    "main-55-120-2": {
+      "n": 384,
+      "t": 48,
+      "theta": 0.55,
+      "width": 0.12,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.00014566374604646438,
+        "prior_contact": 8.123256380135148E-9,
+        "removed_contact": 3.364265346911324E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 6.232082296453507E-36,
+        "invariant": 4.7628567756419216E-14,
+        "exchange": 3.1623260652912086E-15,
+        "dark": 1.3190345731501431E-16,
+        "fringe": 1.0061396160665481E-16,
+        "support": 1.834193377730746E-17
+      },
+      "even": [
+        {
+          "raw": 0.025544398112828513,
+          "decoded": 0.022929387208860404,
+          "energy": -1.0406113063760998,
+          "contact": 0.01869728343229362,
+          "aligned_contact": 0.022363735706484058,
+          "visitor_pair": 0.0018947966051447013,
+          "aligned_pair": 0.0017221967986543153,
+          "triple": 0.00013047366565120382,
+          "seam": 0.0000012767182231576236
+        },
+        {
+          "raw": 0.02546458492245672,
+          "decoded": 0.02232172019829441,
+          "energy": -1.0406113063760918,
+          "contact": 0.017195272737653613,
+          "aligned_contact": 0.022391667883601286,
+          "visitor_pair": 0.001404827073124837,
+          "aligned_pair": 0.0012495511853305823,
+          "triple": 0.00006373060753818912,
+          "seam": 0.0000012712654166347833
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0000383939321256386,
+          "decoded": 1.1231576874746602E-32,
+          "energy": -1.040611306376105,
+          "contact": 0.000038393932125638594,
+          "aligned_contact": 0.00003839393212563845,
+          "visitor_pair": 0.001619536761114899,
+          "aligned_pair": 0.0016195367611148987,
+          "triple": 0.0,
+          "seam": 0.0000012767330686405721
+        },
+        {
+          "raw": 0.0000015100334024718937,
+          "decoded": 1.7398522051653805E-32,
+          "energy": -1.040611306376109,
+          "contact": 0.000001510033402471894,
+          "aligned_contact": 0.0000015100334024719047,
+          "visitor_pair": 0.0010025872400912387,
+          "aligned_pair": 0.0010025872400912389,
+          "triple": 0.0,
+          "seam": 0.0000012708856779228348
+        }
+      ],
+      "flags": []
+    },
+    "main-55-75-2": {
+      "n": 384,
+      "t": 48,
+      "theta": 0.55,
+      "width": 0.075,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.0007707873398729006,
+        "prior_contact": 2.447982358959466E-7,
+        "removed_contact": 3.7457454722975167E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 6.232082296453507E-36,
+        "invariant": 2.6645352591003757E-14,
+        "exchange": 3.1250394948696787E-15,
+        "dark": 1.2567600413751772E-16,
+        "fringe": 4.5102810375396984E-17,
+        "support": 1.935392847020345E-17,
+        "reverse": 8.14523011344565E-14
+      },
+      "even": [
+        {
+          "raw": 0.018713231991036604,
+          "decoded": 0.014668432401994783,
+          "energy": -1.0941298402525614,
+          "contact": 0.016064761584770385,
+          "aligned_contact": 0.02285685528473924,
+          "visitor_pair": 0.0013927428033656862,
+          "aligned_pair": 0.0014778276056239582,
+          "triple": 0.000029747554635102038,
+          "seam": 5.83976746779701E-7
+        },
+        {
+          "raw": 0.01895175453904561,
+          "decoded": 0.014510424103247693,
+          "energy": -1.0941298402525677,
+          "contact": 0.01590606875872776,
+          "aligned_contact": 0.02310186473124242,
+          "visitor_pair": 0.001037097934771503,
+          "aligned_pair": 0.0010261205478620276,
+          "triple": 0.00001752840205183842,
+          "seam": 6.10141628668884E-7
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.00026135931878216567,
+          "decoded": 1.1417623784166963E-32,
+          "energy": -1.0941298402525514,
+          "contact": 0.00026135931878216567,
+          "aligned_contact": 0.000261359318782166,
+          "visitor_pair": 0.0008912109648119502,
+          "aligned_pair": 0.0008912109648119505,
+          "triple": 0.0,
+          "seam": 5.83911295215222E-7
+        },
+        {
+          "raw": 9.609354184782402E-7,
+          "decoded": 1.5794458015973372E-32,
+          "energy": -1.0941298402525543,
+          "contact": 9.6093541847824E-7,
+          "aligned_contact": 9.609354184782241E-7,
+          "visitor_pair": 0.0004332600698932397,
+          "aligned_pair": 0.00043326006989323994,
+          "triple": 0.0,
+          "seam": 6.103060159467024E-7
+        }
+      ],
+      "flags": []
+    },
+    "long-55-45-0": {
+      "n": 512,
+      "t": 72,
+      "theta": 0.55,
+      "width": 0.045,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.000946920434818112,
+        "prior_contact": 3.6853760842095663E-7,
+        "removed_contact": 2.4457132250074086E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 1.4163175313710815E-33,
+        "invariant": 5.795364188543317E-14,
+        "exchange": 2.169997314798842E-15,
+        "dark": 1.6205885236259744E-16,
+        "fringe": 1.214306433183765E-16,
+        "support": 1.5638776246904388E-17
+      },
+      "even": [
+        {
+          "raw": 0.03610629046218535,
+          "decoded": 0.03515854941568088,
+          "energy": -1.1203733015074224,
+          "contact": 0.001570226753052171,
+          "aligned_contact": 0.0009620613643789328,
+          "visitor_pair": 0.0038740880824888525,
+          "aligned_pair": 0.003065080149357046,
+          "triple": 2.6199082970404057E-7,
+          "seam": 3.3949215470197563E-10
+        },
+        {
+          "raw": 0.0351634668820601,
+          "decoded": 0.03515972933105549,
+          "energy": -1.12037330150745,
+          "contact": 0.0002988694198156676,
+          "aligned_contact": 3.694661053846437E-7,
+          "visitor_pair": 0.000491509682228492,
+          "aligned_pair": 0.000030172934182420556,
+          "triple": 1.9417930135876864E-9,
+          "seam": 2.8164368774114334E-8
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0009620613643789317,
+          "decoded": 1.8017743034291542E-32,
+          "energy": -1.1203733015074313,
+          "contact": 0.0009620613643789324,
+          "aligned_contact": 0.0009620613643789324,
+          "visitor_pair": 0.003065080149357045,
+          "aligned_pair": 0.0030650801493570428,
+          "triple": 0.0,
+          "seam": 3.3949215470199373E-10
+        },
+        {
+          "raw": 3.694661053846439E-7,
+          "decoded": 2.6263071629082154E-32,
+          "energy": -1.12037330150743,
+          "contact": 3.694661053846438E-7,
+          "aligned_contact": 3.69466105384644E-7,
+          "visitor_pair": 0.00003017293418242049,
+          "aligned_pair": 0.00003017293418242048,
+          "triple": 0.0,
+          "seam": 2.8163947756276384E-8
+        }
+      ],
+      "flags": []
+    },
+    "far-55-45-2": {
+      "n": 768,
+      "t": 96,
+      "theta": 0.55,
+      "width": 0.045,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.00002371923585221899,
+        "prior_contact": 2.345558858979665E-10,
+        "removed_contact": 1.5463204087507938E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 3.554949447123363E-52,
+        "invariant": 1.2811973704174306E-13,
+        "exchange": 4.339383154740402E-15,
+        "dark": 1.2010913906450598E-16,
+        "fringe": 2.0816681711721685E-17,
+        "support": 1.2435113223251302E-17
+      },
+      "even": [
+        {
+          "raw": 0.011668931316847677,
+          "decoded": 0.007587987067888529,
+          "energy": -1.1203763092985894,
+          "contact": 0.010910763250002396,
+          "aligned_contact": 0.016726189662904473,
+          "visitor_pair": 0.0008016747641758836,
+          "aligned_pair": 0.0008445215193604834,
+          "triple": 2.5294200236493985E-7,
+          "seam": 9.56627657444898E-10
+        },
+        {
+          "raw": 0.01164157759721918,
+          "decoded": 0.007584793809438116,
+          "energy": -1.1203763092985777,
+          "contact": 0.010883018445262621,
+          "aligned_contact": 0.016697941688128527,
+          "visitor_pair": 0.000517854390357707,
+          "aligned_pair": 0.0005700727985967111,
+          "triple": 1.034597245332487E-7,
+          "seam": 9.618634019275427E-10
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.000028451811056491014,
+          "decoded": 1.0250583591389494E-32,
+          "energy": -1.1203763092986654,
+          "contact": 0.000028451811056490993,
+          "aligned_contact": 0.000028451811056490922,
+          "visitor_pair": 0.0002594877246744669,
+          "aligned_pair": 0.00025948772467446695,
+          "triple": 0.0,
+          "seam": 9.566612665841787E-10
+        },
+        {
+          "raw": 1.8612978809967525E-9,
+          "decoded": 1.4426205286816838E-32,
+          "energy": -1.120376309298685,
+          "contact": 1.8612978809967516E-9,
+          "aligned_contact": 1.8612978809969332E-9,
+          "visitor_pair": 0.000012304085709071414,
+          "aligned_pair": 0.000012304085709071414,
+          "triple": 0.0,
+          "seam": 9.618637047551631E-10
+        }
+      ],
+      "flags": []
+    },
+    "long-55-120-2": {
+      "n": 512,
+      "t": 72,
+      "theta": 0.55,
+      "width": 0.12,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.000027128856594548204,
+        "prior_contact": 2.653075827087889E-10,
+        "removed_contact": 3.2988756475239933E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 5.032585334349096E-44,
+        "invariant": 3.519406988061746E-14,
+        "exchange": 3.843401514860895E-15,
+        "dark": 1.5064044221117898E-16,
+        "fringe": 1.0061396160665481E-16,
+        "support": 1.8162807182602565E-17
+      },
+      "even": [
+        {
+          "raw": 0.02538365086905162,
+          "decoded": 0.022472922537146105,
+          "energy": -1.0401147469278555,
+          "contact": 0.017745387752057917,
+          "aligned_contact": 0.022235545073071197,
+          "visitor_pair": 0.0012241264421002094,
+          "aligned_pair": 0.0011736903387831853,
+          "triple": 0.00008747592339674615,
+          "seam": 2.0539390998390628E-7
+        },
+        {
+          "raw": 0.025074374041274564,
+          "decoded": 0.021745821202541177,
+          "energy": -1.0401147469278458,
+          "contact": 0.016212104034272874,
+          "aligned_contact": 0.02215156887999499,
+          "visitor_pair": 0.000873066543769409,
+          "aligned_pair": 0.0008690000608575226,
+          "triple": 0.000036892628900705796,
+          "seam": 2.0508854896589525E-7
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0000023822953637469275,
+          "decoded": 1.4230930228336558E-32,
+          "energy": -1.0401147469278862,
+          "contact": 0.0000023822953637469275,
+          "aligned_contact": 0.0000023822953637469232,
+          "visitor_pair": 0.0003605227269839771,
+          "aligned_pair": 0.0003605227269839775,
+          "triple": 0.0,
+          "seam": 2.053542575224043E-7
+        },
+        {
+          "raw": 1.9913512570667273E-7,
+          "decoded": 2.2692542829579555E-32,
+          "energy": -1.0401147469278749,
+          "contact": 1.9913512570667262E-7,
+          "aligned_contact": 1.9913512570667667E-7,
+          "visitor_pair": 0.00020400458189806194,
+          "aligned_pair": 0.000204004581898062,
+          "triple": 0.0,
+          "seam": 2.0511796290444965E-7
+        }
+      ],
+      "flags": []
+    },
+    "large-40-75-0": {
+      "n": 512,
+      "t": 48,
+      "theta": 0.4,
+      "width": 0.075,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.0074991605849977615,
+        "prior_contact": 0.000024047199177268075,
+        "removed_contact": 2.305964347404523E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 2.966246736681397E-29,
+        "invariant": 5.88418203051333E-14,
+        "exchange": 1.7971795562179044E-15,
+        "dark": 1.7368057565566232E-16,
+        "fringe": 9.71445146547012E-17,
+        "support": 1.5185402027620222E-17
+      },
+      "even": [
+        {
+          "raw": 0.05888679998781078,
+          "decoded": 0.055741082712257944,
+          "energy": -1.1796088997183005,
+          "contact": 0.00465812621382408,
+          "aligned_contact": 0.0032946243211241324,
+          "visitor_pair": 0.003692992515113588,
+          "aligned_pair": 0.0021196186913086416,
+          "triple": 0.000001662193528720682,
+          "seam": 5.216201198024338E-9
+        },
+        {
+          "raw": 0.05576019757269851,
+          "decoded": 0.05574337684990707,
+          "energy": -1.1796088997182592,
+          "contact": 0.0007239208808917473,
+          "aligned_contact": 0.00002384845625229886,
+          "visitor_pair": 0.0008022753346762057,
+          "aligned_pair": 0.0000034532986481405217,
+          "triple": 6.214516964625653E-9,
+          "seam": 1.0108613024808877E-8
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0032946243211241337,
+          "decoded": 2.1164909461878175E-32,
+          "energy": -1.1796088997183254,
+          "contact": 0.0032946243211241324,
+          "aligned_contact": 0.003294624321124132,
+          "visitor_pair": 0.0021196186913086416,
+          "aligned_pair": 0.0021196186913086446,
+          "triple": 0.0,
+          "seam": 5.2162011980243046E-9
+        },
+        {
+          "raw": 0.000023848456252298928,
+          "decoded": 3.016494236008224E-32,
+          "energy": -1.1796088997183323,
+          "contact": 0.000023848456252298928,
+          "aligned_contact": 0.000023848456252298918,
+          "visitor_pair": 0.000003453298648140542,
+          "aligned_pair": 0.000003453298648140543,
+          "triple": 0.0,
+          "seam": 1.010861302480909E-8
+        }
+      ],
+      "flags": []
+    },
+    "main-55-45-2": {
+      "n": 384,
+      "t": 48,
+      "theta": 0.55,
+      "width": 0.045,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.016985925159587006,
+        "prior_contact": 0.00011718235501906588,
+        "removed_contact": 6.5552420782160806E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 6.232082296453507E-36,
+        "invariant": 4.5075054799781356E-14,
+        "exchange": 3.0785186331495445E-15,
+        "dark": 1.0562447185727576E-16,
+        "fringe": 1.9949319973733282E-17,
+        "support": 2.5603206983141938E-17
+      },
+      "even": [
+        {
+          "raw": 0.012527139754815097,
+          "decoded": 0.00792717506157608,
+          "energy": -1.1214610867771138,
+          "contact": 0.011663687831875536,
+          "aligned_contact": 0.01767905134969484,
+          "visitor_pair": 0.002100319423704942,
+          "aligned_pair": 0.0017803330646430924,
+          "triple": 0.0000034334927191789414,
+          "seam": 0.000004259976572432799
+        },
+        {
+          "raw": 0.0122383965989738,
+          "decoded": 0.007967661991203488,
+          "energy": -1.121461086777108,
+          "contact": 0.011358201575946376,
+          "aligned_contact": 0.017473035750668713,
+          "visitor_pair": 0.0022050305819866925,
+          "aligned_pair": 0.0018534142346412932,
+          "triple": 2.395731959409387E-7,
+          "seam": 0.000027749430576314686
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0012160882863122972,
+          "decoded": 8.477860747292519E-33,
+          "energy": -1.121461086777101,
+          "contact": 0.0012160882863122972,
+          "aligned_contact": 0.0012160882863122972,
+          "visitor_pair": 0.002534938398023934,
+          "aligned_pair": 0.0025349383980239355,
+          "triple": 0.0,
+          "seam": 0.000004255672836428336
+        },
+        {
+          "raw": 0.00007385466577471016,
+          "decoded": 1.115652905512844E-32,
+          "energy": -1.1214610867771035,
+          "contact": 0.00007385466577471017,
+          "aligned_contact": 0.00007385466577471023,
+          "visitor_pair": 0.002735087346685242,
+          "aligned_pair": 0.002735087346685241,
+          "triple": 0.0,
+          "seam": 0.00002773477599918576
+        }
+      ],
+      "flags": []
+    },
+    "large-55-45-0": {
+      "n": 512,
+      "t": 48,
+      "theta": 0.55,
+      "width": 0.045,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.01695857373860518,
+        "prior_contact": 0.0001171823550203073,
+        "removed_contact": 5.895414143689826E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 2.966246736681397E-29,
+        "invariant": 2.8199664825478976E-14,
+        "exchange": 1.7903032981685854E-15,
+        "dark": 1.5318195403129833E-16,
+        "fringe": 6.938893903907228E-17,
+        "support": 2.4280473932132845E-17
+      },
+      "even": [
+        {
+          "raw": 0.0397484952355632,
+          "decoded": 0.03515957550496007,
+          "energy": -1.1197130662426305,
+          "contact": 0.005775356553088855,
+          "aligned_contact": 0.004696687426551601,
+          "visitor_pair": 0.009291933084590125,
+          "aligned_pair": 0.007676661455069985,
+          "triple": 0.00003871710458602485,
+          "seam": 2.8154545556547998E-8
+        },
+        {
+          "raw": 0.03530819872342408,
+          "decoded": 0.03518504213272059,
+          "energy": -1.119713066242628,
+          "contact": 0.0005748956555262089,
+          "aligned_contact": 0.00011700567866381964,
+          "visitor_pair": 0.0014178051934044384,
+          "aligned_pair": 0.0008718502722970697,
+          "triple": 7.404670043273057E-9,
+          "seam": 5.449577090759774E-8
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.004696687426551601,
+          "decoded": 1.6745927208137467E-32,
+          "energy": -1.119713066242649,
+          "contact": 0.004696687426551599,
+          "aligned_contact": 0.0046966874265516,
+          "visitor_pair": 0.007676661455069989,
+          "aligned_pair": 0.007676661455069992,
+          "triple": 0.0,
+          "seam": 2.815454555654722E-8
+        },
+        {
+          "raw": 0.0001170056786638196,
+          "decoded": 2.3464711040846794E-32,
+          "energy": -1.119713066242646,
+          "contact": 0.00011700567866381951,
+          "aligned_contact": 0.00011700567866381954,
+          "visitor_pair": 0.0008718502722970697,
+          "aligned_pair": 0.0008718502722970692,
+          "triple": 0.0,
+          "seam": 5.449577090759739E-8
+        }
+      ],
+      "flags": []
+    },
+    "far-40-75-0": {
+      "n": 768,
+      "t": 96,
+      "theta": 0.4,
+      "width": 0.075,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.000053275982364616994,
+        "prior_contact": 1.2087783483152144E-9,
+        "removed_contact": 2.1032097367984294E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 4.6650543495122236E-38,
+        "invariant": 2.2648549702353193E-13,
+        "exchange": 2.5255254266526367E-15,
+        "dark": 2.0099467946761637E-16,
+        "fringe": 2.7755575615628914E-16,
+        "support": 1.4502447161766974E-17
+      },
+      "even": [
+        {
+          "raw": 0.0557657388755436,
+          "decoded": 0.05574853194033353,
+          "energy": -1.1797530539733279,
+          "contact": 0.0007244827294266361,
+          "aligned_contact": 0.000024045783906257172,
+          "visitor_pair": 0.0008028004014416534,
+          "aligned_pair": 0.0000032672886026849667,
+          "triple": 6.188974339946356E-9,
+          "seam": 4.561847575637245E-13
+        },
+        {
+          "raw": 0.055744025075450745,
+          "decoded": 0.05574939970271547,
+          "energy": -1.1797530539732581,
+          "contact": 0.0003426311765740396,
+          "aligned_contact": 1.2142327373857751E-9,
+          "visitor_pair": 0.0004206895953465777,
+          "aligned_pair": 1.6695368821561946E-11,
+          "triple": 9.235028929074441E-10,
+          "seam": 8.373594479336883E-11
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.000024045783906257236,
+          "decoded": 2.6312446613238725E-32,
+          "energy": -1.1797530539735064,
+          "contact": 0.00002404578390625723,
+          "aligned_contact": 0.000024045783906257206,
+          "visitor_pair": 0.000003267288602684959,
+          "aligned_pair": 0.0000032672886026849574,
+          "triple": 0.0,
+          "seam": 4.561847575641593E-13
+        },
+        {
+          "raw": 1.2142327373856072E-9,
+          "decoded": 4.039886117428985E-32,
+          "energy": -1.1797530539735246,
+          "contact": 1.2142327373856076E-9,
+          "aligned_contact": 1.2142327373856244E-9,
+          "visitor_pair": 1.6695368821592697E-11,
+          "aligned_pair": 1.6695368821590677E-11,
+          "triple": 0.0,
+          "seam": 8.373594476473716E-11
+        }
+      ],
+      "flags": []
+    },
+    "far-40-45-2": {
+      "n": 768,
+      "t": 96,
+      "theta": 0.4,
+      "width": 0.045,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.0011425852182225039,
+        "prior_contact": 5.688204163074639E-7,
+        "removed_contact": 1.6692452617537068E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 3.554949447123363E-52,
+        "invariant": 1.0147438445073931E-13,
+        "exchange": 4.271248449695457E-15,
+        "dark": 1.074995320536895E-16,
+        "fringe": 1.3444106938820255E-17,
+        "support": 1.2919927483363469E-17
+      },
+      "even": [
+        {
+          "raw": 0.01197551177969625,
+          "decoded": 0.003293078259354935,
+          "energy": -1.209392575972374,
+          "contact": 0.011434800454897268,
+          "aligned_contact": 0.01458455641839657,
+          "visitor_pair": 0.0007872657401910903,
+          "aligned_pair": 0.0008448886757651171,
+          "triple": 9.913999377458325E-13,
+          "seam": 1.0117046930312551E-10
+        },
+        {
+          "raw": 0.011759574483541922,
+          "decoded": 0.0032930782626634267,
+          "energy": -1.2093925759723976,
+          "contact": 0.011219048783943487,
+          "aligned_contact": 0.014358972458006502,
+          "visitor_pair": 0.0005290233286496496,
+          "aligned_pair": 0.0005873962071607907,
+          "triple": 3.110488622139221E-14,
+          "seam": 6.092704105073487E-8
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.00014055751774018162,
+          "decoded": 8.5594090159723E-33,
+          "energy": -1.2093925759723914,
+          "contact": 0.00014055751774018162,
+          "aligned_contact": 0.00014055751774018176,
+          "visitor_pair": 0.00018641690920969908,
+          "aligned_pair": 0.00018641690920969908,
+          "triple": 0.0,
+          "seam": 1.0122093330111528E-10
+        },
+        {
+          "raw": 4.556075955624646E-7,
+          "decoded": 1.1556149391762217E-32,
+          "energy": -1.2093925759724145,
+          "contact": 4.556075955624648E-7,
+          "aligned_contact": 4.556075955624622E-7,
+          "visitor_pair": 0.0000017750282053638446,
+          "aligned_pair": 0.0000017750282053638477,
+          "triple": 0.0,
+          "seam": 6.092704115116087E-8
+        }
+      ],
+      "flags": []
+    },
+    "large-40-45-2": {
+      "n": 512,
+      "t": 48,
+      "theta": 0.4,
+      "width": 0.045,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.04686134966375551,
+        "prior_contact": 0.0009411452377260782,
+        "removed_contact": 3.643872247610952E-33,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 6.232082296453507E-36,
+        "invariant": 6.17284001691587E-14,
+        "exchange": 3.0278553952022118E-15,
+        "dark": 1.0983869899455019E-16,
+        "fringe": 5.204170427930421E-18,
+        "support": 6.036449492550196E-17
+      },
+      "even": [
+        {
+          "raw": 0.013536814339697964,
+          "decoded": 0.0033746958819150484,
+          "energy": -1.2042138543002148,
+          "contact": 0.012971875722399936,
+          "aligned_contact": 0.016146426733601626,
+          "visitor_pair": 0.0017924122194281347,
+          "aligned_pair": 0.0017521023779185096,
+          "triple": 6.383180468298008E-8,
+          "seam": 2.0170295692665975E-7
+        },
+        {
+          "raw": 0.012256700845794631,
+          "decoded": 0.0033789935727808564,
+          "energy": -1.2042138543002188,
+          "contact": 0.011690454798346307,
+          "aligned_contact": 0.014779190103708102,
+          "visitor_pair": 0.0009071071245785941,
+          "aligned_pair": 0.0010452966268020207,
+          "triple": 1.7357361070208396E-9,
+          "seam": 7.572152942922174E-7
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0021551423329114533,
+          "decoded": 9.92214166297295E-33,
+          "energy": -1.2042138543002041,
+          "contact": 0.0021551423329114533,
+          "aligned_contact": 0.002155142332911452,
+          "visitor_pair": 0.001223957348427769,
+          "aligned_pair": 0.0012239573484277692,
+          "triple": 0.0,
+          "seam": 2.0201853379039548E-7
+        },
+        {
+          "raw": 0.0007894673620346048,
+          "decoded": 1.2064539796815399E-32,
+          "energy": -1.204213854300205,
+          "contact": 0.0007894673620346051,
+          "aligned_contact": 0.0007894673620346044,
+          "visitor_pair": 0.0003407649142953473,
+          "aligned_pair": 0.00034076491429534724,
+          "triple": 0.0,
+          "seam": 7.589896830348842E-7
+        }
+      ],
+      "flags": []
+    },
+    "large-55-75-2": {
+      "n": 512,
+      "t": 48,
+      "theta": 0.55,
+      "width": 0.075,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.0007695628589440134,
+        "prior_contact": 2.4479862874633584E-7,
+        "removed_contact": 1.3148531563990794E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 6.232082296453507E-36,
+        "invariant": 3.019806626980426E-14,
+        "exchange": 3.1315706935466725E-15,
+        "dark": 1.2371138358445903E-16,
+        "fringe": 3.469446951953614E-17,
+        "support": 1.1466704654778022E-17
+      },
+      "even": [
+        {
+          "raw": 0.01871324625079448,
+          "decoded": 0.01466844640183317,
+          "energy": -1.094129845004011,
+          "contact": 0.016064773764479314,
+          "aligned_contact": 0.022856867537500127,
+          "visitor_pair": 0.0013927416830666352,
+          "aligned_pair": 0.0014778265028385792,
+          "triple": 0.00002974752180553251,
+          "seam": 1.7784975893073371E-10
+        },
+        {
+          "raw": 0.018951787678270906,
+          "decoded": 0.014510437934588259,
+          "energy": -1.0941298450040216,
+          "contact": 0.015906099718581264,
+          "aligned_contact": 0.023101905696748203,
+          "visitor_pair": 0.001037097338302201,
+          "aligned_pair": 0.0010261206311328512,
+          "triple": 0.000017528451253699615,
+          "seam": 5.308139058448686E-7
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0002613604169693861,
+          "decoded": 1.0772176642294396E-32,
+          "energy": -1.0941298450040096,
+          "contact": 0.0002613604169693861,
+          "aligned_contact": 0.0002613604169693861,
+          "visitor_pair": 0.0008912117075395212,
+          "aligned_pair": 0.0008912117075395218,
+          "triple": 0.0,
+          "seam": 1.7788165739815543E-10
+        },
+        {
+          "raw": 9.61080374240793E-7,
+          "decoded": 1.5304506428381158E-32,
+          "energy": -1.0941298450040127,
+          "contact": 9.610803742407924E-7,
+          "aligned_contact": 9.610803742407902E-7,
+          "visitor_pair": 0.0004332610503417146,
+          "aligned_pair": 0.00043326105034171474,
+          "triple": 0.0,
+          "seam": 5.308229198544222E-7
+        }
+      ],
+      "flags": []
+    },
+    "long-55-75-2": {
+      "n": 512,
+      "t": 72,
+      "theta": 0.55,
+      "width": 0.075,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.000007495254867338667,
+        "prior_contact": 2.3837263021510498E-11,
+        "removed_contact": 2.847190751654555E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 5.032585334349096E-44,
+        "invariant": 5.484501741648273E-14,
+        "exchange": 3.828991514829478E-15,
+        "dark": 1.2933332811027681E-16,
+        "fringe": 3.642919299551295E-17,
+        "support": 1.687362068927281E-17
+      },
+      "even": [
+        {
+          "raw": 0.018864294927010958,
+          "decoded": 0.01452274871826383,
+          "energy": -1.0938661061281088,
+          "contact": 0.016011070736397175,
+          "aligned_contact": 0.023002806779416095,
+          "visitor_pair": 0.001324677024101936,
+          "aligned_pair": 0.0013749760454623565,
+          "triple": 0.000022701680692375893,
+          "seam": 7.13910160141447E-9
+        },
+        {
+          "raw": 0.018805122684006186,
+          "decoded": 0.01432224120875352,
+          "energy": -1.093866106128074,
+          "contact": 0.015606868085027065,
+          "aligned_contact": 0.022988060047666264,
+          "visitor_pair": 0.000720878125923356,
+          "aligned_pair": 0.0007778579484795589,
+          "triple": 0.000010515708301033251,
+          "seam": 7.189676333777782E-9
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.000005787842280990943,
+          "decoded": 1.1021928035464888E-32,
+          "energy": -1.0938661061281474,
+          "contact": 0.000005787842280990944,
+          "aligned_contact": 0.000005787842280990941,
+          "visitor_pair": 0.00029909189610621736,
+          "aligned_pair": 0.00029909189610621736,
+          "triple": 0.0,
+          "seam": 7.139212254963897E-9
+        },
+        {
+          "raw": 7.811398274030975E-9,
+          "decoded": 1.672710976008052E-32,
+          "energy": -1.0938661061281345,
+          "contact": 7.811398274030973E-9,
+          "aligned_contact": 7.811398274030174E-9,
+          "visitor_pair": 0.000018504649317026983,
+          "aligned_pair": 0.000018504649317026983,
+          "triple": 0.0,
+          "seam": 7.189656142482414E-9
+        }
+      ],
+      "flags": []
+    },
+    "long-40-120-2": {
+      "n": 512,
+      "t": 72,
+      "theta": 0.4,
+      "width": 0.12,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.00022624332401230125,
+        "prior_contact": 2.0652878832191157E-8,
+        "removed_contact": 3.1288191755577706E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 5.032585334349096E-44,
+        "invariant": 8.815170815523743E-14,
+        "exchange": 3.8012643871104646E-15,
+        "dark": 1.415099840772472E-16,
+        "fringe": 1.3530843112619095E-16,
+        "support": 1.768846849096261E-17
+      },
+      "even": [
+        {
+          "raw": 0.025588482903808246,
+          "decoded": 0.01650404341999495,
+          "energy": -1.1205047289566898,
+          "contact": 0.02217954114869452,
+          "aligned_contact": 0.03088200924844045,
+          "visitor_pair": 0.0012815776313718577,
+          "aligned_pair": 0.0013479115348810054,
+          "triple": 0.000027139281069452982,
+          "seam": 3.3901623341437253E-9
+        },
+        {
+          "raw": 0.025475905426962583,
+          "decoded": 0.01626859372599048,
+          "energy": -1.1205047289566743,
+          "contact": 0.021657764416296667,
+          "aligned_contact": 0.03081587119807814,
+          "visitor_pair": 0.0009685925789628356,
+          "aligned_pair": 0.0010541000592521241,
+          "triple": 0.000012100609521034576,
+          "seam": 6.472183822962107E-9
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0000017004430826655613,
+          "decoded": 1.3053083529304435E-32,
+          "energy": -1.1205047289567265,
+          "contact": 0.0000017004430826655615,
+          "aligned_contact": 0.0000017004430826655543,
+          "visitor_pair": 0.00012001671348103852,
+          "aligned_pair": 0.00012001671348103849,
+          "triple": 0.0,
+          "seam": 3.376152029037448E-9
+        },
+        {
+          "raw": 1.6853689284832593E-8,
+          "decoded": 2.0025075593542756E-32,
+          "energy": -1.120504728956721,
+          "contact": 1.6853689284832593E-8,
+          "aligned_contact": 1.6853689284833725E-8,
+          "visitor_pair": 0.000008471065983129978,
+          "aligned_pair": 0.000008471065983129978,
+          "triple": 0.0,
+          "seam": 6.4731988849428065E-9
+        }
+      ],
+      "flags": []
+    },
+    "large-55-75-0": {
+      "n": 512,
+      "t": 48,
+      "theta": 0.55,
+      "width": 0.075,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.0007695628589440134,
+        "prior_contact": 2.4479862874633584E-7,
+        "removed_contact": 1.3148531563990794E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 2.966246736681397E-29,
+        "invariant": 3.108624468950438E-14,
+        "exchange": 1.7319911585149157E-15,
+        "dark": 1.6599445549626128E-16,
+        "fringe": 2.7755575615628914E-16,
+        "support": 1.1466704654778022E-17
+      },
+      "even": [
+        {
+          "raw": 0.05678477057508628,
+          "decoded": 0.05586438244432097,
+          "energy": -1.0938603305482588,
+          "contact": 0.0023972081156424423,
+          "aligned_contact": 0.0009434567532045758,
+          "visitor_pair": 0.007924349140906286,
+          "aligned_pair": 0.005651471691648288,
+          "triple": 0.0000011260437949139813,
+          "seam": 5.687038259062519E-11
+        },
+        {
+          "raw": 0.05586853335909105,
+          "decoded": 0.05586687154463871,
+          "energy": -1.0938603305482717,
+          "contact": 0.0006972041712360746,
+          "aligned_contact": 2.411418075276451E-7,
+          "visitor_pair": 0.000975916056844966,
+          "aligned_pair": 0.00013473528633238193,
+          "triple": 6.187107892131265E-9,
+          "seam": 1.1010121926420366E-10
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0009434567532045756,
+          "decoded": 1.8377762365716894E-32,
+          "energy": -1.0938603305482615,
+          "contact": 0.0009434567532045756,
+          "aligned_contact": 0.0009434567532045756,
+          "visitor_pair": 0.005651471691648292,
+          "aligned_pair": 0.00565147169164829,
+          "triple": 0.0,
+          "seam": 5.687038259063279E-11
+        },
+        {
+          "raw": 2.411418075276611E-7,
+          "decoded": 2.7554159255500263E-32,
+          "energy": -1.0938603305482606,
+          "contact": 2.411418075276611E-7,
+          "aligned_contact": 2.411418075276613E-7,
+          "visitor_pair": 0.00013473528633238204,
+          "aligned_pair": 0.000134735286332382,
+          "triple": 0.0,
+          "seam": 1.1010121926423055E-10
+        }
+      ],
+      "flags": []
+    },
+    "large-40-120-0": {
+      "n": 512,
+      "t": 48,
+      "theta": 0.4,
+      "width": 0.12,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.0013070053744019688,
+        "prior_contact": 7.064322584820927E-7,
+        "removed_contact": 1.2161806631763082E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 2.966246736681397E-29,
+        "invariant": 4.1300296516055823E-14,
+        "exchange": 1.809149944669822E-15,
+        "dark": 1.8095832537557953E-16,
+        "fringe": 2.7755575615628914E-16,
+        "support": 1.1028058139021159E-17
+      },
+      "even": [
+        {
+          "raw": 0.08006037038011624,
+          "decoded": 0.07990716024779765,
+          "energy": -1.1204982067175038,
+          "contact": 0.0021981498144333167,
+          "aligned_contact": 0.0003264114990855197,
+          "visitor_pair": 0.004003180677075975,
+          "aligned_pair": 0.001524903013668688,
+          "triple": 5.6854476924436486E-8,
+          "seam": 1.850019099451923E-10
+        },
+        {
+          "raw": 0.07990248865283733,
+          "decoded": 0.07991006775468307,
+          "energy": -1.1204982067174827,
+          "contact": 0.0009781737907637814,
+          "aligned_contact": 7.174487280209122E-7,
+          "visitor_pair": 0.001085534356007451,
+          "aligned_pair": 0.000012498472254325257,
+          "triple": 6.633551892386046E-9,
+          "seam": 4.3634269691602397E-10
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0003264114990855203,
+          "decoded": 2.1969035820958987E-32,
+          "energy": -1.120498206717527,
+          "contact": 0.00032641149908552023,
+          "aligned_contact": 0.0003264114990855202,
+          "visitor_pair": 0.0015249030136686883,
+          "aligned_pair": 0.0015249030136686883,
+          "triple": 0.0,
+          "seam": 1.850019099451348E-10
+        },
+        {
+          "raw": 7.174487280209057E-7,
+          "decoded": 3.274591552273411E-32,
+          "energy": -1.1204982067175258,
+          "contact": 7.174487280209058E-7,
+          "aligned_contact": 7.174487280209068E-7,
+          "visitor_pair": 0.000012498472254325323,
+          "aligned_pair": 0.000012498472254325324,
+          "triple": 0.0,
+          "seam": 4.363426969159581E-10
+        }
+      ],
+      "flags": []
+    },
+    "large-40-75-2": {
+      "n": 512,
+      "t": 48,
+      "theta": 0.4,
+      "width": 0.075,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.0074991605849977615,
+        "prior_contact": 0.000024047199177268075,
+        "removed_contact": 2.305964347404523E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 6.232082296453507E-36,
+        "invariant": 3.574918139293004E-14,
+        "exchange": 3.0870938630039582E-15,
+        "dark": 1.0798957613395136E-16,
+        "fringe": 2.42861286636753E-17,
+        "support": 1.5185402027620222E-17
+      },
+      "even": [
+        {
+          "raw": 0.018943939122010776,
+          "decoded": 0.007012010590751868,
+          "energy": -1.1796154388789515,
+          "contact": 0.018067108235823724,
+          "aligned_contact": 0.024306878949060563,
+          "visitor_pair": 0.0016142536650144577,
+          "aligned_pair": 0.0016996048733793345,
+          "triple": 2.8677489967187437E-7,
+          "seam": 5.135410007803277E-9
+        },
+        {
+          "raw": 0.017894134724764664,
+          "decoded": 0.007010768837175678,
+          "energy": -1.1796154388789601,
+          "contact": 0.017018420248131858,
+          "aligned_contact": 0.02329517452556481,
+          "visitor_pair": 0.000819370831803563,
+          "aligned_pair": 0.0008960309253297112,
+          "triple": 1.565535521524154E-7,
+          "seam": 2.3804102085337867E-8
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0005750715573205224,
+          "decoded": 8.88358356394452E-33,
+          "energy": -1.1796154388789446,
+          "contact": 0.0005750715573205223,
+          "aligned_contact": 0.0005750715573205223,
+          "visitor_pair": 0.0008718760910953825,
+          "aligned_pair": 0.0008718760910953816,
+          "triple": 0.0,
+          "seam": 5.13968460691E-9
+        },
+        {
+          "raw": 0.000020498082374707044,
+          "decoded": 1.1661748553590476E-32,
+          "energy": -1.1796154388789488,
+          "contact": 0.000020498082374707044,
+          "aligned_contact": 0.000020498082374707057,
+          "visitor_pair": 0.00005949065390456361,
+          "aligned_pair": 0.00005949065390456356,
+          "triple": 0.0,
+          "seam": 2.3656767455867064E-8
+        }
+      ],
+      "flags": []
+    },
+    "main-40-45-0": {
+      "n": 384,
+      "t": 48,
+      "theta": 0.4,
+      "width": 0.045,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.046933350459692255,
+        "prior_contact": 0.0009411452434426906,
+        "removed_contact": 2.634573333757685E-33,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 2.966246736681397E-29,
+        "invariant": 2.220446049250313E-14,
+        "exchange": 1.8016284187971926E-15,
+        "dark": 1.701464862833448E-16,
+        "fringe": 1.6653345369377348E-16,
+        "support": 5.1328094974951927E-17
+      },
+      "even": [
+        {
+          "raw": 0.04404740246130764,
+          "decoded": 0.03645080786110962,
+          "energy": -1.2039823642539824,
+          "contact": 0.008868960627203926,
+          "aligned_contact": 0.007344969197241173,
+          "visitor_pair": 0.005570250137498481,
+          "aligned_pair": 0.004405998393919046,
+          "triple": 0.00004322432691074569,
+          "seam": 6.862324914001807E-7
+        },
+        {
+          "raw": 0.03745203625544036,
+          "decoded": 0.03647853517861942,
+          "energy": -1.2039823642540006,
+          "contact": 0.0014524632810559211,
+          "aligned_contact": 0.0009453207056424948,
+          "visitor_pair": 0.0007265554979767923,
+          "aligned_pair": 0.0001133542157302534,
+          "triple": 3.4955776166694704E-9,
+          "seam": 0.0000983916664682854
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.007344969197241175,
+          "decoded": 2.1250397157836208E-32,
+          "energy": -1.2039823642540102,
+          "contact": 0.0073449691972411755,
+          "aligned_contact": 0.007344969197241175,
+          "visitor_pair": 0.0044059983939190445,
+          "aligned_pair": 0.0044059983939190445,
+          "triple": 0.0,
+          "seam": 6.862324914001857E-7
+        },
+        {
+          "raw": 0.0009453207056424949,
+          "decoded": 2.8949826794568443E-32,
+          "energy": -1.203982364254011,
+          "contact": 0.0009453207056424948,
+          "aligned_contact": 0.0009453207056424949,
+          "visitor_pair": 0.00011335421573025344,
+          "aligned_pair": 0.00011335421573025348,
+          "triple": 0.0,
+          "seam": 0.00009839165776560067
+        }
+      ],
+      "flags": []
+    },
+    "far-40-75-2": {
+      "n": 768,
+      "t": 96,
+      "theta": 0.4,
+      "width": 0.075,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.000053275982364616994,
+        "prior_contact": 1.2087783483152144E-9,
+        "removed_contact": 2.1032097367984294E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 3.554949447123363E-52,
+        "invariant": 8.149037000748649E-14,
+        "exchange": 4.40431118268197E-15,
+        "dark": 1.2170401295788182E-16,
+        "fringe": 2.6020852139652106E-17,
+        "support": 1.4502447161766974E-17
+      },
+      "even": [
+        {
+          "raw": 0.017876947382770417,
+          "decoded": 0.007008846961449016,
+          "energy": -1.1797530539946783,
+          "contact": 0.01700159809576722,
+          "aligned_contact": 0.023275087050324605,
+          "visitor_pair": 0.0008427975099031648,
+          "aligned_pair": 0.0009259168177895017,
+          "triple": 1.5634085066009754E-7,
+          "seam": 4.771534116785276E-13
+        },
+        {
+          "raw": 0.017834710607699193,
+          "decoded": 0.0070069514175213786,
+          "energy": -1.1797530539946735,
+          "contact": 0.016961530992096543,
+          "aligned_contact": 0.023239298607255453,
+          "visitor_pair": 0.0007930886884328695,
+          "aligned_pair": 0.0008794687035821494,
+          "triple": 5.974912143011404E-8,
+          "seam": 1.3149576429369438E-10
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.000003706203293298549,
+          "decoded": 9.986576389361484E-33,
+          "energy": -1.1797530539947212,
+          "contact": 0.000003706203293298548,
+          "aligned_contact": 0.0000037062032932985357,
+          "visitor_pair": 0.000054743837571969207,
+          "aligned_pair": 0.000054743837571969234,
+          "triple": 0.0,
+          "seam": 4.771230753402542E-13
+        },
+        {
+          "raw": 1.1984521228912414E-9,
+          "decoded": 1.4811866770052264E-32,
+          "energy": -1.179753053994746,
+          "contact": 1.1984521228912412E-9,
+          "aligned_contact": 1.1984521228909409E-9,
+          "visitor_pair": 0.000001264982385177408,
+          "aligned_pair": 0.0000012649823851774086,
+          "triple": 0.0,
+          "seam": 1.3149585236709978E-10
+        }
+      ],
+      "flags": []
+    },
+    "far-55-120-0": {
+      "n": 768,
+      "t": 96,
+      "theta": 0.55,
+      "width": 0.12,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.000010483890348031751,
+        "prior_contact": 3.9291459531784635E-11,
+        "removed_contact": 1.634006782639626E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 4.6650543495122236E-38,
+        "invariant": 1.6553425297161084E-13,
+        "exchange": 2.4648161503370448E-15,
+        "dark": 2.193322574751541E-16,
+        "fringe": 4.3021142204224816E-16,
+        "support": 1.2782827475326521E-17
+      },
+      "even": [
+        {
+          "raw": 0.08617870245817523,
+          "decoded": 0.0861599651880082,
+          "energy": -1.0399918491499793,
+          "contact": 0.0010636020397292855,
+          "aligned_contact": 8.127649680923421E-9,
+          "visitor_pair": 0.0015792494688044263,
+          "aligned_pair": 0.0003097572550031081,
+          "triple": 6.823972694329367E-9,
+          "seam": 1.8037663838848963E-13
+        },
+        {
+          "raw": 0.08617335915485133,
+          "decoded": 0.08616093299406077,
+          "energy": -1.0399918491499738,
+          "contact": 0.0005293279224614603,
+          "aligned_contact": 3.942026322830598E-11,
+          "visitor_pair": 0.0006464372745046832,
+          "aligned_pair": 0.000025236061035046365,
+          "triple": 1.0344793855915702E-9,
+          "seam": 6.037232268129179E-12
+        }
+      ],
+      "odd": [
+        {
+          "raw": 8.127649680922418E-9,
+          "decoded": 2.8840514147362815E-32,
+          "energy": -1.0399918491500377,
+          "contact": 8.12764968092242E-9,
+          "aligned_contact": 8.127649680922538E-9,
+          "visitor_pair": 0.0003097572550031078,
+          "aligned_pair": 0.00030975725500310763,
+          "triple": 0.0,
+          "seam": 1.8037663838961072E-13
+        },
+        {
+          "raw": 3.942026322826996E-11,
+          "decoded": 4.810663916914729E-32,
+          "energy": -1.0399918491500864,
+          "contact": 3.942026322826997E-11,
+          "aligned_contact": 3.9420263228269254E-11,
+          "visitor_pair": 0.00002523606103504639,
+          "aligned_pair": 0.000025236061035046405,
+          "triple": 0.0,
+          "seam": 6.037237626688009E-12
+        }
+      ],
+      "flags": []
+    },
+    "long-40-45-0": {
+      "n": 512,
+      "t": 72,
+      "theta": 0.4,
+      "width": 0.045,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.009098138331178503,
+        "prior_contact": 0.00003569904920221661,
+        "removed_contact": 3.158042196236301E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 1.416317531371001E-33,
+        "invariant": 5.551115123125783E-14,
+        "exchange": 2.224188212601652E-15,
+        "dark": 1.7533239519198978E-16,
+        "fringe": 8.326672684688674E-17,
+        "support": 1.7770881228111062E-17
+      },
+      "even": [
+        {
+          "raw": 0.03925664728428371,
+          "decoded": 0.03638160389842947,
+          "energy": -1.209189501905816,
+          "contact": 0.003535597466321304,
+          "aligned_contact": 0.0032423220224567133,
+          "visitor_pair": 0.0017425921298230616,
+          "aligned_pair": 0.0009302680899895262,
+          "triple": 3.254047860038544E-7,
+          "seam": 2.9587323360766965E-8
+        },
+        {
+          "raw": 0.036406276243086,
+          "decoded": 0.036382749533005715,
+          "energy": -1.2091895019058332,
+          "contact": 0.00033598994470500126,
+          "aligned_contact": 0.00003606050944835981,
+          "visitor_pair": 0.00042881225232780366,
+          "aligned_pair": 5.64993933825123E-7,
+          "triple": 1.907604880380103E-9,
+          "seam": 0.0000024832567122078772
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0032423220224567124,
+          "decoded": 2.1364713238354523E-32,
+          "energy": -1.2091895019058247,
+          "contact": 0.0032423220224567124,
+          "aligned_contact": 0.0032423220224567124,
+          "visitor_pair": 0.0009302680899895263,
+          "aligned_pair": 0.0009302680899895268,
+          "triple": 0.0,
+          "seam": 2.958732336076545E-8
+        },
+        {
+          "raw": 0.000036060509448359736,
+          "decoded": 3.074144880376008E-32,
+          "energy": -1.209189501905823,
+          "contact": 0.00003606050944835975,
+          "aligned_contact": 0.00003606050944835974,
+          "visitor_pair": 5.649939338251077E-7,
+          "aligned_pair": 5.649939338251059E-7,
+          "triple": 0.0,
+          "seam": 0.000002483256625011474
+        }
+      ],
+      "flags": []
+    },
+    "main-40-75-0": {
+      "n": 384,
+      "t": 48,
+      "theta": 0.4,
+      "width": 0.075,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.007510729946041974,
+        "prior_contact": 0.00002404723763889884,
+        "removed_contact": 4.440339613001547E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 2.966246736681397E-29,
+        "invariant": 3.708144902248023E-14,
+        "exchange": 1.7940688663006697E-15,
+        "dark": 1.7049344317732675E-16,
+        "fringe": 1.0408340855860843E-16,
+        "support": 2.107211335628571E-17
+      },
+      "even": [
+        {
+          "raw": 0.058888343520074105,
+          "decoded": 0.05574301050771566,
+          "energy": -1.1796084544106902,
+          "contact": 0.004657789848421479,
+          "aligned_contact": 0.003294306194212552,
+          "visitor_pair": 0.0036929823347829154,
+          "aligned_pair": 0.002119613546181124,
+          "triple": 0.0000016603214173539853,
+          "seam": 1.761967125064008E-8
+        },
+        {
+          "raw": 0.055762148885747445,
+          "decoded": 0.05574530395102445,
+          "energy": -1.179608454410692,
+          "contact": 0.0007239674406022563,
+          "aligned_contact": 0.000023885128407787484,
+          "visitor_pair": 0.000802272311094985,
+          "aligned_pair": 0.0000034554595069620537,
+          "triple": 6.1674150203087885E-9,
+          "seam": 0.000002527707678296279
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0032943061942125535,
+          "decoded": 2.0758091274517035E-32,
+          "energy": -1.1796084544107273,
+          "contact": 0.0032943061942125526,
+          "aligned_contact": 0.0032943061942125526,
+          "visitor_pair": 0.002119613546181127,
+          "aligned_pair": 0.0021196135461811288,
+          "triple": 0.0,
+          "seam": 1.761967125064052E-8
+        },
+        {
+          "raw": 0.000023885128407787495,
+          "decoded": 2.906801416646035E-32,
+          "energy": -1.1796084544107286,
+          "contact": 0.000023885128407787495,
+          "aligned_contact": 0.000023885128407787495,
+          "visitor_pair": 0.0000034554595069620508,
+          "aligned_pair": 0.0000034554595069620486,
+          "triple": 0.0,
+          "seam": 0.0000025277076817850663
+        }
+      ],
+      "flags": []
+    },
+    "main-40-120-0": {
+      "n": 384,
+      "t": 48,
+      "theta": 0.4,
+      "width": 0.12,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.0013089991041575991,
+        "prior_contact": 7.063662811407633E-7,
+        "removed_contact": 3.738158435015577E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 2.966246736681397E-29,
+        "invariant": 5.995204332975845E-14,
+        "exchange": 1.7905474691803155E-15,
+        "dark": 1.8371204034176078E-16,
+        "fringe": 1.3877787807814457E-16,
+        "support": 1.933431776664379E-17
+      },
+      "even": [
+        {
+          "raw": 0.08006065889147941,
+          "decoded": 0.07990747057876202,
+          "energy": -1.1204981921025072,
+          "contact": 0.002198136365280363,
+          "aligned_contact": 0.0003263900688688636,
+          "visitor_pair": 0.004003185300255581,
+          "aligned_pair": 0.0015249053199371384,
+          "triple": 5.680921885075289E-8,
+          "seam": 7.431385507130332E-10
+        },
+        {
+          "raw": 0.07990279845891127,
+          "decoded": 0.07991037812736018,
+          "energy": -1.120498192102474,
+          "contact": 0.0009781766124653337,
+          "aligned_contact": 7.174245501712125E-7,
+          "visitor_pair": 0.0010855337770463074,
+          "aligned_pair": 0.000012498465584564972,
+          "triple": 6.635515361156738E-9,
+          "seam": 8.209997439262513E-8
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.00032639006886886376,
+          "decoded": 2.200239144449985E-32,
+          "energy": -1.120498192102533,
+          "contact": 0.0003263900688688637,
+          "aligned_contact": 0.00032639006886886376,
+          "visitor_pair": 0.0015249053199371382,
+          "aligned_pair": 0.001524905319937138,
+          "triple": 0.0,
+          "seam": 7.43138550713108E-10
+        },
+        {
+          "raw": 7.174245501712152E-7,
+          "decoded": 3.375011376653274E-32,
+          "energy": -1.1204981921025343,
+          "contact": 7.174245501712151E-7,
+          "aligned_contact": 7.174245501712159E-7,
+          "visitor_pair": 0.000012498465584564915,
+          "aligned_pair": 0.000012498465584564915,
+          "triple": 0.0,
+          "seam": 8.209998320196487E-8
+        }
+      ],
+      "flags": []
+    },
+    "main-55-120-0": {
+      "n": 384,
+      "t": 48,
+      "theta": 0.55,
+      "width": 0.12,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.00014566374604646438,
+        "prior_contact": 8.123256380135148E-9,
+        "removed_contact": 3.364265346911324E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 2.966246736681397E-29,
+        "invariant": 9.070522111187529E-14,
+        "exchange": 1.7404777897976992E-15,
+        "dark": 1.770099498613025E-16,
+        "fringe": 6.938893903907228E-16,
+        "support": 1.834193377730746E-17
+      },
+      "even": [
+        {
+          "raw": 0.0861906438726221,
+          "decoded": 0.0861568493087679,
+          "energy": -1.039991791798903,
+          "contact": 0.0021921017694687198,
+          "aligned_contact": 0.00003577483705352083,
+          "visitor_pair": 0.007571243903848248,
+          "aligned_pair": 0.005347126510719334,
+          "triple": 5.881019690286823E-8,
+          "seam": 2.192440911434318E-11
+        },
+        {
+          "raw": 0.08617859122727414,
+          "decoded": 0.08615985296570365,
+          "energy": -1.0399917917988777,
+          "contact": 0.0010636000091917292,
+          "aligned_contact": 8.111147477666462E-9,
+          "visitor_pair": 0.0015792404073838979,
+          "aligned_pair": 0.00030975002648141203,
+          "triple": 6.825974654570666E-9,
+          "seam": 1.2406756525757703E-9
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.00003577483705352072,
+          "decoded": 2.0625219596766494E-32,
+          "energy": -1.0399917917989505,
+          "contact": 0.00003577483705352072,
+          "aligned_contact": 0.00003577483705352072,
+          "visitor_pair": 0.0053471265107193355,
+          "aligned_pair": 0.005347126510719333,
+          "triple": 0.0,
+          "seam": 2.1924409114371878E-11
+        },
+        {
+          "raw": 8.111147477665853E-9,
+          "decoded": 3.1332522349900827E-32,
+          "energy": -1.0399917917989516,
+          "contact": 8.111147477665852E-9,
+          "aligned_contact": 8.111147477666492E-9,
+          "visitor_pair": 0.0003097500264814119,
+          "aligned_pair": 0.00030975002648141203,
+          "triple": 0.0,
+          "seam": 1.2406781901589828E-9
+        }
+      ],
+      "flags": []
+    },
+    "main-55-45-0": {
+      "n": 384,
+      "t": 48,
+      "theta": 0.55,
+      "width": 0.045,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.016985925159587006,
+        "prior_contact": 0.00011718235501906588,
+        "removed_contact": 6.5552420782160806E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 2.966246736681397E-29,
+        "invariant": 1.587618925213974E-14,
+        "exchange": 1.7690011013866378E-15,
+        "dark": 1.531770557309205E-16,
+        "fringe": 3.122502256758253E-17,
+        "support": 2.5603206983141938E-17
+      },
+      "even": [
+        {
+          "raw": 0.03974709116975222,
+          "decoded": 0.035159431766634885,
+          "energy": -1.1197109286402915,
+          "contact": 0.005774005743072943,
+          "aligned_contact": 0.004695408060572214,
+          "visitor_pair": 0.009291990259154823,
+          "aligned_pair": 0.0076766578590671455,
+          "triple": 0.00003869439295524744,
+          "seam": 9.518868727131578E-8
+        },
+        {
+          "raw": 0.03530792070629579,
+          "decoded": 0.03518492746232117,
+          "energy": -1.1197109286403057,
+          "contact": 0.0005747337567388363,
+          "aligned_contact": 0.00011686813249786804,
+          "visitor_pair": 0.001417792684923707,
+          "aligned_pair": 0.000871850237461246,
+          "triple": 7.596429606373806E-9,
+          "seam": 0.000013579979081801991
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0046954080605722155,
+          "decoded": 1.6668446326028053E-32,
+          "energy": -1.1197109286403037,
+          "contact": 0.004695408060572216,
+          "aligned_contact": 0.004695408060572217,
+          "visitor_pair": 0.007676657859067141,
+          "aligned_pair": 0.007676657859067146,
+          "triple": 0.0,
+          "seam": 9.518868727131385E-8
+        },
+        {
+          "raw": 0.00011686813249786798,
+          "decoded": 2.3463210402393523E-32,
+          "energy": -1.1197109286402998,
+          "contact": 0.00011686813249786804,
+          "aligned_contact": 0.00011686813249786804,
+          "visitor_pair": 0.0008718502374612458,
+          "aligned_pair": 0.000871850237461246,
+          "triple": 0.0,
+          "seam": 0.000013579903686862205
+        }
+      ],
+      "flags": []
+    },
+    "large-55-120-2": {
+      "n": 512,
+      "t": 48,
+      "theta": 0.55,
+      "width": 0.12,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.00014543371404939629,
+        "prior_contact": 8.124645626522942E-9,
+        "removed_contact": 1.2985486845401252E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 6.232082296453507E-36,
+        "invariant": 5.162537064506978E-14,
+        "exchange": 3.1471327678736757E-15,
+        "dark": 1.307045635762055E-16,
+        "fringe": 4.85722573273506E-17,
+        "support": 1.1395388034376561E-17
+      },
+      "even": [
+        {
+          "raw": 0.02554438095081764,
+          "decoded": 0.022929368605644696,
+          "energy": -1.04061130656615,
+          "contact": 0.018697271154381273,
+          "aligned_contact": 0.02236372565432872,
+          "visitor_pair": 0.0018947960678163294,
+          "aligned_pair": 0.0017221959394455514,
+          "triple": 0.00013047348302713208,
+          "seam": 1.2994262662568724E-11
+        },
+        {
+          "raw": 0.025464566245734864,
+          "decoded": 0.022321702612228347,
+          "energy": -1.0406113065661415,
+          "contact": 0.0171952606924203,
+          "aligned_contact": 0.02239165370184038,
+          "visitor_pair": 0.0014048254454724586,
+          "aligned_pair": 0.0012495491282256779,
+          "triple": 0.00006373050937336554,
+          "seam": 0.00000110091988642902
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.00003839375924836725,
+          "decoded": 1.1082672692036791E-32,
+          "energy": -1.0406113065661504,
+          "contact": 0.00003839375924836726,
+          "aligned_contact": 0.000038393759248367325,
+          "visitor_pair": 0.0016195376204836084,
+          "aligned_pair": 0.0016195376204836084,
+          "triple": 0.0,
+          "seam": 1.2994302545618708E-11
+        },
+        {
+          "raw": 0.0000015100851058366155,
+          "decoded": 1.7083682939646346E-32,
+          "energy": -1.0406113065661486,
+          "contact": 0.0000015100851058366155,
+          "aligned_contact": 0.0000015100851058366274,
+          "visitor_pair": 0.0010025882633236628,
+          "aligned_pair": 0.0010025882633236615,
+          "triple": 0.0,
+          "seam": 0.0000011009217232297556
+        }
+      ],
+      "flags": []
+    },
+    "far-40-45-0": {
+      "n": 768,
+      "t": 96,
+      "theta": 0.4,
+      "width": 0.045,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.0011425852182225039,
+        "prior_contact": 5.688204163074639E-7,
+        "removed_contact": 1.6692452617537068E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 4.6650543495122236E-38,
+        "invariant": 6.705747068735946E-14,
+        "exchange": 2.5536028039196505E-15,
+        "dark": 1.854821024320799E-16,
+        "fringe": 6.245004513516506E-17,
+        "support": 1.2919927483363469E-17
+      },
+      "even": [
+        {
+          "raw": 0.037359311047804565,
+          "decoded": 0.036390192040628794,
+          "energy": -1.2093925756109911,
+          "contact": 0.0014475170229991297,
+          "aligned_contact": 0.000941415036372955,
+          "visitor_pair": 0.0007249043145383484,
+          "aligned_pair": 0.00010720945310211457,
+          "triple": 4.848054425546887E-9,
+          "seam": 9.823373573423931E-11
+        },
+        {
+          "raw": 0.03638656438668384,
+          "decoded": 0.03639103617026593,
+          "energy": -1.2093925756110329,
+          "contact": 0.00022822515142541044,
+          "aligned_contact": 5.725958934667764E-7,
+          "visitor_pair": 0.00032898741798758057,
+          "aligned_pair": 3.0709021676981215E-9,
+          "triple": 8.8392875189442E-10,
+          "seam": 3.599804295699717E-8
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0009414150363729553,
+          "decoded": 2.333844379504233E-32,
+          "energy": -1.2093925756109865,
+          "contact": 0.0009414150363729557,
+          "aligned_contact": 0.0009414150363729558,
+          "visitor_pair": 0.00010720945310211457,
+          "aligned_pair": 0.00010720945310211443,
+          "triple": 0.0,
+          "seam": 9.823373573427261E-11
+        },
+        {
+          "raw": 5.725958934667849E-7,
+          "decoded": 3.440361032262458E-32,
+          "energy": -1.2093925756110129,
+          "contact": 5.725958934667849E-7,
+          "aligned_contact": 5.725958934667842E-7,
+          "visitor_pair": 3.0709021676983887E-9,
+          "aligned_pair": 3.0709021676983817E-9,
+          "triple": 0.0,
+          "seam": 3.599804295699922E-8
+        }
+      ],
+      "flags": []
+    },
+    "far-55-120-2": {
+      "n": 768,
+      "t": 96,
+      "theta": 0.55,
+      "width": 0.12,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.000010483890348031751,
+        "prior_contact": 3.9291459531784635E-11,
+        "removed_contact": 1.634006782639626E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 3.554949447123363E-52,
+        "invariant": 4.3298697960381105E-14,
+        "exchange": 4.457129098974499E-15,
+        "dark": 1.7219683038999269E-16,
+        "fringe": 4.5102810375396984E-17,
+        "support": 1.2782827475326521E-17
+      },
+      "even": [
+        {
+          "raw": 0.02524983903556323,
+          "decoded": 0.022163011831401954,
+          "energy": -1.0400423212790058,
+          "contact": 0.01703376110216258,
+          "aligned_contact": 0.022105315637439428,
+          "visitor_pair": 0.0009014916175825224,
+          "aligned_pair": 0.0008863624912338304,
+          "triple": 0.00006427674935887314,
+          "seam": 5.1259196869978976E-8
+        },
+        {
+          "raw": 0.024885070829393667,
+          "decoded": 0.02144444496358237,
+          "energy": -1.0400423212790144,
+          "contact": 0.015698979071824465,
+          "aligned_contact": 0.022116301149763595,
+          "visitor_pair": 0.000778453425876671,
+          "aligned_pair": 0.000810685761161214,
+          "triple": 0.000021369579533201344,
+          "seam": 5.133351447815674E-8
+        }
+      ],
+      "odd": [
+        {
+          "raw": 4.5169299426092527E-7,
+          "decoded": 1.8033755450701297E-32,
+          "energy": -1.0400423212790382,
+          "contact": 4.5169299426092527E-7,
+          "aligned_contact": 4.5169299426091743E-7,
+          "visitor_pair": 0.00013269320387162105,
+          "aligned_pair": 0.00013269320387162105,
+          "triple": 0.0,
+          "seam": 5.125918027970899E-8
+        },
+        {
+          "raw": 6.154354696407088E-8,
+          "decoded": 2.965174839635991E-32,
+          "energy": -1.040042321279056,
+          "contact": 6.15435469640709E-8,
+          "aligned_contact": 6.154354696407211E-8,
+          "visitor_pair": 0.00008500430737078883,
+          "aligned_pair": 0.0000850043073707888,
+          "triple": 0.0,
+          "seam": 5.133345026232886E-8
+        }
+      ],
+      "flags": []
+    },
+    "tests": {
+      "tests": 5,
+      "flags": []
+    },
+    "mobile-55-75-0": {
+      "n": 512,
+      "t": 72,
+      "theta": 0.55,
+      "width": 0.075,
+      "u": -0.0,
+      "motion": 0.1,
+      "offset": 0,
+      "prep": {
+        "change": 0.00012870137227761436,
+        "prior_contact": 6.967903663342224E-9,
+        "removed_contact": 2.5598245525153706E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 4.372996369709047E-34,
+        "invariant": 1.0336176359260207E-13,
+        "exchange": 2.343340224197951E-15,
+        "dark": 0.0,
+        "fringe": 5.551115123125783E-16,
+        "support": 1.5999451717216345E-17,
+        "reverse": 7.084595592794428E-14
+      },
+      "even": [
+        {
+          "raw": 0.09146844914381802,
+          "decoded": 0.09139824021313003,
+          "energy": -1.1485548836199808,
+          "contact": 0.003730325244708783,
+          "aligned_contact": 0.00009691762149916728,
+          "visitor_pair": 0.0019700391325336714,
+          "aligned_pair": 0.0010322271594158786,
+          "triple": 3.258677967384931E-8,
+          "seam": 5.782066325658169E-12
+        },
+        {
+          "raw": 0.0911978704864864,
+          "decoded": 0.09105888780357166,
+          "energy": -1.1485548836199526,
+          "contact": 0.003386444450943376,
+          "aligned_contact": 6.952131136541965E-9,
+          "visitor_pair": 0.000285628279790166,
+          "aligned_pair": 0.0000021390090042673306,
+          "triple": 2.5700977623806246E-9,
+          "seam": 4.0476555865758245E-10
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.03661428099534268,
+          "decoded": 0.036535853333638665,
+          "energy": -1.148554883619993,
+          "contact": 0.00008806542222464085,
+          "aligned_contact": 0.00009691762149916758,
+          "visitor_pair": 0.00110004165912903,
+          "aligned_pair": 0.00103222715941588,
+          "triple": 0.0,
+          "seam": 5.7787277562180514E-12
+        },
+        {
+          "raw": 0.03654199897730959,
+          "decoded": 0.036542123135132956,
+          "energy": -1.148554883619961,
+          "contact": 0.000005236657850219249,
+          "aligned_contact": 6.9521311365435975E-9,
+          "visitor_pair": 0.00001155524235386779,
+          "aligned_pair": 0.0000021390090042673247,
+          "triple": 0.0,
+          "seam": 4.0422991978321666E-10
+        }
+      ],
+      "flags": []
+    },
+    "large-40-120-2": {
+      "n": 512,
+      "t": 48,
+      "theta": 0.4,
+      "width": 0.12,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.0013070053744019688,
+        "prior_contact": 7.064322584820927E-7,
+        "removed_contact": 1.2161806631763082E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 6.232082296453507E-36,
+        "invariant": 4.618527782440651E-14,
+        "exchange": 3.1309581227759264E-15,
+        "dark": 1.233629032932585E-16,
+        "fringe": 3.2959746043559335E-17,
+        "support": 1.1028058139021159E-17
+      },
+      "even": [
+        {
+          "raw": 0.025604311145235415,
+          "decoded": 0.016613026414782104,
+          "energy": -1.1205232326749428,
+          "contact": 0.02244410963841684,
+          "aligned_contact": 0.030823193825789717,
+          "visitor_pair": 0.0014174935984074257,
+          "aligned_pair": 0.0015184264164194237,
+          "triple": 0.00003819698772184348,
+          "seam": 1.827733762004801E-10
+        },
+        {
+          "raw": 0.02555871471154893,
+          "decoded": 0.016418455077465845,
+          "energy": -1.1205232326749583,
+          "contact": 0.02193953169758235,
+          "aligned_contact": 0.03082159119865709,
+          "visitor_pair": 0.0010164531100627216,
+          "aligned_pair": 0.0010848980526791433,
+          "triple": 0.000020578545696895852,
+          "seam": 4.656206877904507E-8
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.00006754902887736655,
+          "decoded": 1.0736739622885509E-32,
+          "energy": -1.1205232326749228,
+          "contact": 0.00006754902887736656,
+          "aligned_contact": 0.00006754902887736654,
+          "visitor_pair": 0.0005485069952061601,
+          "aligned_pair": 0.0005485069952061601,
+          "triple": 0.0,
+          "seam": 1.8285559611207764E-10
+        },
+        {
+          "raw": 8.002737519522343E-7,
+          "decoded": 1.5218405908941846E-32,
+          "energy": -1.1205232326749197,
+          "contact": 8.002737519522342E-7,
+          "aligned_contact": 8.002737519522452E-7,
+          "visitor_pair": 0.00006657777349688876,
+          "aligned_pair": 0.00006657777349688876,
+          "triple": 0.0,
+          "seam": 4.654586834291021E-8
+        }
+      ],
+      "flags": []
+    },
+    "large-55-120-0": {
+      "n": 512,
+      "t": 48,
+      "theta": 0.55,
+      "width": 0.12,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.00014543371404939629,
+        "prior_contact": 8.124645626522942E-9,
+        "removed_contact": 1.2985486845401252E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 2.966246736681397E-29,
+        "invariant": 9.126033262418787E-14,
+        "exchange": 1.7529993781012073E-15,
+        "dark": 1.7695402711092444E-16,
+        "fringe": 1.1518563880486E-15,
+        "support": 1.1395388034376561E-17
+      },
+      "even": [
+        {
+          "raw": 0.08619060933638499,
+          "decoded": 0.08615681727844965,
+          "energy": -1.0399917920040866,
+          "contact": 0.002192098594653236,
+          "aligned_contact": 0.00003577406251123233,
+          "visitor_pair": 0.007571242483987259,
+          "aligned_pair": 0.005347125619363697,
+          "triple": 5.880961300409308E-8,
+          "seam": 3.759385750449903E-12
+        },
+        {
+          "raw": 0.08617856076833971,
+          "decoded": 0.0861598209144872,
+          "energy": -1.0399917920040562,
+          "contact": 0.0010636012562244854,
+          "aligned_contact": 8.109741356871704E-9,
+          "visitor_pair": 0.001579240173545662,
+          "aligned_pair": 0.00030975003326092664,
+          "triple": 6.827474329492962E-9,
+          "seam": 1.2830439137413008E-11
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.00003577406251123235,
+          "decoded": 2.0745693557984183E-32,
+          "energy": -1.039991792004127,
+          "contact": 0.000035774062511232356,
+          "aligned_contact": 0.000035774062511232376,
+          "visitor_pair": 0.005347125619363706,
+          "aligned_pair": 0.005347125619363704,
+          "triple": 0.0,
+          "seam": 3.759385750443089E-12
+        },
+        {
+          "raw": 8.109741356872942E-9,
+          "decoded": 3.131272771077378E-32,
+          "energy": -1.0399917920041353,
+          "contact": 8.109741356872942E-9,
+          "aligned_contact": 8.109741356873193E-9,
+          "visitor_pair": 0.0003097500332609265,
+          "aligned_pair": 0.00030975003326092626,
+          "triple": 0.0,
+          "seam": 1.2830439137416134E-11
+        }
+      ],
+      "flags": []
+    },
+    "large-55-45-2": {
+      "n": 512,
+      "t": 48,
+      "theta": 0.55,
+      "width": 0.045,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.01695857373860518,
+        "prior_contact": 0.0001171823550203073,
+        "removed_contact": 5.895414143689826E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 6.232082296453507E-36,
+        "invariant": 5.684341886080802E-14,
+        "exchange": 3.1145673692136265E-15,
+        "dark": 1.0499562667679625E-16,
+        "fringe": 7.806255641895632E-18,
+        "support": 2.4280473932132845E-17
+      },
+      "even": [
+        {
+          "raw": 0.012527214022450517,
+          "decoded": 0.00792719742144388,
+          "energy": -1.1214632266141664,
+          "contact": 0.011663765327472143,
+          "aligned_contact": 0.017679116255199342,
+          "visitor_pair": 0.0021003169590665775,
+          "aligned_pair": 0.0017803309806992994,
+          "triple": 0.000003435403046744647,
+          "seam": 5.77337405695744E-8
+        },
+        {
+          "raw": 0.012238725479191578,
+          "decoded": 0.00796768336833111,
+          "energy": -1.1214632266141764,
+          "contact": 0.011358531871060156,
+          "aligned_contact": 0.017473391318870587,
+          "visitor_pair": 0.0022049976233653092,
+          "aligned_pair": 0.0018533707851243163,
+          "triple": 2.395413159837988E-7,
+          "seam": 0.0000031000330517699764
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0012162766717621826,
+          "decoded": 8.28795735959725E-33,
+          "energy": -1.1214632266141675,
+          "contact": 0.0012162766717621824,
+          "aligned_contact": 0.0012162766717621824,
+          "visitor_pair": 0.00253491018076717,
+          "aligned_pair": 0.00253491018076717,
+          "triple": 0.0,
+          "seam": 5.772219076296435E-8
+        },
+        {
+          "raw": 0.00007385541648292923,
+          "decoded": 1.1024081621253168E-32,
+          "energy": -1.1214632266141722,
+          "contact": 0.00007385541648292923,
+          "aligned_contact": 0.00007385541648292932,
+          "visitor_pair": 0.0027351047915982786,
+          "aligned_pair": 0.002735104791598276,
+          "triple": 0.0,
+          "seam": 0.0000030948431662639127
+        }
+      ],
+      "flags": []
+    },
+    "weak-55-75-0": {
+      "n": 512,
+      "t": 72,
+      "theta": 0.55,
+      "width": 0.075,
+      "u": -0.0,
+      "motion": 0.01,
+      "offset": 0,
+      "prep": {
+        "change": 0.000008359067043752112,
+        "prior_contact": 2.96603961425394E-11,
+        "removed_contact": 2.862893662975941E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 1.5676008934210392E-33,
+        "invariant": 1.1068923555512811E-13,
+        "exchange": 2.206659112359053E-15,
+        "dark": 0.0,
+        "fringe": 4.787836793695988E-16,
+        "support": 1.692008765632123E-17
+      },
+      "even": [
+        {
+          "raw": 0.0560679440875331,
+          "decoded": 0.056019269310854575,
+          "energy": -1.09933113732109,
+          "contact": 0.0010374027716693792,
+          "aligned_contact": 0.000022426580592428665,
+          "visitor_pair": 0.0023437825570761404,
+          "aligned_pair": 0.0010322269880777952,
+          "triple": 1.496410469871497E-8,
+          "seam": 4.1888813421783104E-14
+        },
+        {
+          "raw": 0.05601268875627226,
+          "decoded": 0.055987467808705796,
+          "energy": -1.0993311373210968,
+          "contact": 0.0005309404529250596,
+          "aligned_contact": 2.9980959000362125E-11,
+          "visitor_pair": 0.0005648835468447075,
+          "aligned_pair": 0.000002138967179179986,
+          "triple": 2.754548982627818E-9,
+          "seam": 2.15990830600451E-12
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0003959051043623518,
+          "decoded": 0.00037363223381812766,
+          "energy": -1.0993311373210932,
+          "contact": 0.00002234492321878037,
+          "aligned_contact": 0.000022426580592428838,
+          "visitor_pair": 0.0010342022339735928,
+          "aligned_pair": 0.0010322269880777956,
+          "triple": 0.0,
+          "seam": 4.188047922602796E-14
+        },
+        {
+          "raw": 0.00037364846649087823,
+          "decoded": 0.0003736486308635569,
+          "energy": -1.0993311373210934,
+          "contact": 3.141958859278747E-8,
+          "aligned_contact": 2.99809590005199E-11,
+          "visitor_pair": 0.0000018151597121440079,
+          "aligned_pair": 0.0000021389671791799808,
+          "triple": 0.0,
+          "seam": 2.1592961623163862E-12
+        }
+      ],
+      "flags": []
+    },
+    "mobile-55-75-2": {
+      "n": 512,
+      "t": 72,
+      "theta": 0.55,
+      "width": 0.075,
+      "u": -2.0,
+      "motion": 0.1,
+      "offset": 0,
+      "prep": {
+        "change": 0.00012870137227761436,
+        "prior_contact": 6.967903663342224E-9,
+        "removed_contact": 2.5598245525153706E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 1.290744754773639E-44,
+        "invariant": 1.2112533198660458E-13,
+        "exchange": 3.623716343668233E-15,
+        "dark": 0.0,
+        "fringe": 2.220446049250313E-16,
+        "support": 1.5999451717216345E-17,
+        "reverse": 1.4427830601077847E-13
+      },
+      "even": [
+        {
+          "raw": 0.04847083227062017,
+          "decoded": 0.048388344478224335,
+          "energy": -1.148559161550755,
+          "contact": 0.01929701849681109,
+          "aligned_contact": 0.021666182705451637,
+          "visitor_pair": 0.0014557807468314,
+          "aligned_pair": 0.0016903665224541542,
+          "triple": 0.0000034236070987171996,
+          "seam": 7.077934184320318E-9
+        },
+        {
+          "raw": 0.04780711795257847,
+          "decoded": 0.04970963798322443,
+          "energy": -1.1485591615508004,
+          "contact": 0.01920260186739512,
+          "aligned_contact": 0.021682861428081374,
+          "visitor_pair": 0.0011402536561217207,
+          "aligned_pair": 0.0012348090133916523,
+          "triple": 9.311761099606394E-7,
+          "seam": 8.074709662639835E-9
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.030493404731690314,
+          "decoded": 0.03058755394252312,
+          "energy": -1.148559161550756,
+          "contact": 0.00016709327311303072,
+          "aligned_contact": 0.00014003843829910674,
+          "visitor_pair": 0.00018941426906053375,
+          "aligned_pair": 0.00022808960378017704,
+          "triple": 0.0,
+          "seam": 7.014293461689446E-9
+        },
+        {
+          "raw": 0.030535884001802897,
+          "decoded": 0.030481997917510564,
+          "energy": -1.1485591615507968,
+          "contact": 0.000165235861866111,
+          "aligned_contact": 0.00015057350148369554,
+          "visitor_pair": 0.00007281639507206751,
+          "aligned_pair": 0.00008427731665206688,
+          "triple": 0.0,
+          "seam": 8.913637262250843E-9
+        }
+      ],
+      "flags": []
+    },
+    "main-40-120-2": {
+      "n": 384,
+      "t": 48,
+      "theta": 0.4,
+      "width": 0.12,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.0013089991041575991,
+        "prior_contact": 7.063662811407633E-7,
+        "removed_contact": 3.738158435015577E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 6.232082296453507E-36,
+        "invariant": 4.4075854077618715E-14,
+        "exchange": 3.1099008580785208E-15,
+        "dark": 1.2330452285344777E-16,
+        "fringe": 4.163336342344337E-17,
+        "support": 1.933431776664379E-17
+      },
+      "even": [
+        {
+          "raw": 0.02560435859432,
+          "decoded": 0.016613058286447636,
+          "energy": -1.1205232180434574,
+          "contact": 0.02244414996557744,
+          "aligned_contact": 0.030823254606982663,
+          "visitor_pair": 0.0014175055721482354,
+          "aligned_pair": 0.0015184394011286215,
+          "triple": 0.000038196972285502264,
+          "seam": 5.19681334577547E-8
+        },
+        {
+          "raw": 0.025558765885521896,
+          "decoded": 0.016418486587915726,
+          "energy": -1.1205232180434699,
+          "contact": 0.02193957569836779,
+          "aligned_contact": 0.03082165392197858,
+          "visitor_pair": 0.0010164607855659446,
+          "aligned_pair": 0.0010849067702966815,
+          "triple": 0.000020578604815700125,
+          "seam": 1.8063662533883888E-7
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.00006754643332907947,
+          "decoded": 1.0378200225883882E-32,
+          "energy": -1.1205232180434268,
+          "contact": 0.00006754643332907945,
+          "aligned_contact": 0.0000675464333290796,
+          "visitor_pair": 0.00054850680707874,
+          "aligned_pair": 0.0005485068070787398,
+          "triple": 0.0,
+          "seam": 5.1973458949572855E-8
+        },
+        {
+          "raw": 8.007408876909853E-7,
+          "decoded": 1.5204005356116422E-32,
+          "energy": -1.1205232180434341,
+          "contact": 8.007408876909852E-7,
+          "aligned_contact": 8.007408876909836E-7,
+          "visitor_pair": 0.00006657717813368484,
+          "aligned_pair": 0.00006657717813368484,
+          "triple": 0.0,
+          "seam": 1.8047909409948665E-7
+        }
+      ],
+      "flags": []
+    },
+    "long-40-45-2": {
+      "n": 512,
+      "t": 72,
+      "theta": 0.4,
+      "width": 0.045,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.009098138331178503,
+        "prior_contact": 0.00003569904920221661,
+        "removed_contact": 3.158042196236301E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 5.032585334349096E-44,
+        "invariant": 9.403589018575076E-14,
+        "exchange": 3.748744511212115E-15,
+        "dark": 9.83668182539582E-17,
+        "fringe": 1.3877787807814457E-17,
+        "support": 1.7770881228111062E-17
+      },
+      "even": [
+        {
+          "raw": 0.012445132631250092,
+          "decoded": 0.0032946781941417197,
+          "energy": -1.2091900962990372,
+          "contact": 0.011904148836456734,
+          "aligned_contact": 0.015062574431153112,
+          "visitor_pair": 0.0011327675517088208,
+          "aligned_pair": 0.0011994388543538697,
+          "triple": 1.1536299066329395E-9,
+          "seam": 3.175882998629108E-8
+        },
+        {
+          "raw": 0.011786000008591101,
+          "decoded": 0.0032946834525287316,
+          "energy": -1.2091900962990234,
+          "contact": 0.01124472496761954,
+          "aligned_contact": 0.014381597068592426,
+          "visitor_pair": 0.0005550871584463924,
+          "aligned_pair": 0.0006155839453808635,
+          "triple": 1.2884048122646043E-13,
+          "seam": 0.0000036585539737152836
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0005298060162441608,
+          "decoded": 7.209087148045615E-33,
+          "energy": -1.209190096299008,
+          "contact": 0.0005298060162441608,
+          "aligned_contact": 0.0005298060162441609,
+          "visitor_pair": 0.0005133970199002469,
+          "aligned_pair": 0.0005133970199002467,
+          "triple": 0.0,
+          "seam": 3.176554726924811E-8
+        },
+        {
+          "raw": 0.000025001789250494407,
+          "decoded": 9.676030933407244E-33,
+          "energy": -1.2091900962989848,
+          "contact": 0.000025001789250494407,
+          "aligned_contact": 0.000025001789250494414,
+          "visitor_pair": 0.000022003722234344378,
+          "aligned_pair": 0.00002200372223434437,
+          "triple": 0.0,
+          "seam": 0.0000036585457506400367
+        }
+      ],
+      "flags": []
+    },
+    "long-40-75-0": {
+      "n": 512,
+      "t": 72,
+      "theta": 0.4,
+      "width": 0.075,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.000480911060114165,
+        "prior_contact": 1.0008250342037386E-7,
+        "removed_contact": 3.201539566906881E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 1.4163175313710815E-33,
+        "invariant": 1.8207657603852567E-13,
+        "exchange": 2.1859602970248538E-15,
+        "dark": 1.8589650343982094E-16,
+        "fringe": 5.48172618408671E-16,
+        "support": 1.7892846522861815E-17
+      },
+      "even": [
+        {
+          "raw": 0.05596452091084789,
+          "decoded": 0.05574620892588529,
+          "energy": -1.1797524403021522,
+          "contact": 0.0011756856312924045,
+          "aligned_contact": 0.00034592758163688487,
+          "visitor_pair": 0.0010933669918112177,
+          "aligned_pair": 0.00011561067235532057,
+          "triple": 1.296835693376942E-8,
+          "seam": 8.750521692709641E-11
+        },
+        {
+          "raw": 0.055740096178902944,
+          "decoded": 0.0557475948945962,
+          "energy": -1.179752440302126,
+          "contact": 0.00045862220590033444,
+          "aligned_contact": 9.991643696749079E-8,
+          "visitor_pair": 0.0005493418279494084,
+          "aligned_pair": 3.082370035812685E-9,
+          "triple": 2.019636091880015E-9,
+          "seam": 7.003257134539799E-9
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0003459275816368848,
+          "decoded": 2.2913509982503277E-32,
+          "energy": -1.1797524403023023,
+          "contact": 0.00034592758163688476,
+          "aligned_contact": 0.0003459275816368848,
+          "visitor_pair": 0.00011561067235532071,
+          "aligned_pair": 0.00011561067235532057,
+          "triple": 0.0,
+          "seam": 8.750521692717312E-11
+        },
+        {
+          "raw": 9.99164369674904E-8,
+          "decoded": 3.455750999115136E-32,
+          "energy": -1.1797524403022934,
+          "contact": 9.991643696749039E-8,
+          "aligned_contact": 9.991643696749098E-8,
+          "visitor_pair": 3.0823700358120306E-9,
+          "aligned_pair": 3.0823700358120223E-9,
+          "triple": 0.0,
+          "seam": 7.0032642522209326E-9
+        }
+      ],
+      "flags": []
+    },
+    "long-55-120-0": {
+      "n": 512,
+      "t": 72,
+      "theta": 0.55,
+      "width": 0.12,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.000027128856594548204,
+        "prior_contact": 2.653075827087889E-10,
+        "removed_contact": 3.2988756475239933E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 1.416317531371001E-33,
+        "invariant": 1.2534417948018017E-13,
+        "exchange": 2.1348627916254034E-15,
+        "dark": 1.9833664168990397E-16,
+        "fringe": 2.609024107869118E-15,
+        "support": 1.8162807182602565E-17
+      },
+      "even": [
+        {
+          "raw": 0.08617873991052105,
+          "decoded": 0.08615913201282355,
+          "energy": -1.0399918475297316,
+          "contact": 0.0014252566146148095,
+          "aligned_contact": 2.5562401056870353E-7,
+          "visitor_pair": 0.0028106018800354016,
+          "aligned_pair": 0.0011109371838586074,
+          "triple": 1.500286766251244E-8,
+          "seam": 3.1730381952643516E-12
+        },
+        {
+          "raw": 0.08617586753707535,
+          "decoded": 0.08616066904519246,
+          "energy": -1.0399918475296883,
+          "contact": 0.0007066134549934791,
+          "aligned_contact": 2.6662845883117493E-10,
+          "visitor_pair": 0.0008923986882976712,
+          "aligned_pair": 0.00006144962807731776,
+          "triple": 2.2546209964919135E-9,
+          "seam": 8.619792751351868E-11
+        }
+      ],
+      "odd": [
+        {
+          "raw": 2.556240105687018E-7,
+          "decoded": 2.4968191844926587E-32,
+          "energy": -1.0399918475297865,
+          "contact": 2.5562401056870183E-7,
+          "aligned_contact": 2.5562401056870115E-7,
+          "visitor_pair": 0.0011109371838586074,
+          "aligned_pair": 0.0011109371838586074,
+          "triple": 0.0,
+          "seam": 3.1730381952844337E-12
+        },
+        {
+          "raw": 2.666284588309326E-10,
+          "decoded": 3.9337423436829355E-32,
+          "energy": -1.039991847529775,
+          "contact": 2.666284588309326E-10,
+          "aligned_contact": 2.6662845883092755E-10,
+          "visitor_pair": 0.00006144962807731786,
+          "aligned_pair": 0.00006144962807731775,
+          "triple": 0.0,
+          "seam": 8.619554218621947E-11
+        }
+      ],
+      "flags": []
+    },
+    "weak-55-75-2": {
+      "n": 512,
+      "t": 72,
+      "theta": 0.55,
+      "width": 0.075,
+      "u": -2.0,
+      "motion": 0.01,
+      "offset": 0,
+      "prep": {
+        "change": 0.000008359067043752112,
+        "prior_contact": 2.96603961425394E-11,
+        "removed_contact": 2.862893662975941E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 5.358267256664147E-44,
+        "invariant": 6.94999613415348E-14,
+        "exchange": 3.79161525669495E-15,
+        "dark": 0.0,
+        "fringe": 3.469446951953614E-17,
+        "support": 1.692008765632123E-17
+      },
+      "even": [
+        {
+          "raw": 0.017279894702143042,
+          "decoded": 0.019235200203393372,
+          "energy": -1.0993354152511654,
+          "contact": 0.016568919384467494,
+          "aligned_contact": 0.023324235992105112,
+          "visitor_pair": 0.001279219773079899,
+          "aligned_pair": 0.0013241880103456835,
+          "triple": 0.000018389849377347153,
+          "seam": 7.12843073813398E-9
+        },
+        {
+          "raw": 0.015618976252412771,
+          "decoded": 0.02287636627617315,
+          "energy": -1.0993354152511734,
+          "contact": 0.016210415794686177,
+          "aligned_contact": 0.023308505196412373,
+          "visitor_pair": 0.0007517565988891617,
+          "aligned_pair": 0.0008095141898896449,
+          "triple": 0.000007911266306559244,
+          "seam": 6.366890303147482E-9
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.000303156279347194,
+          "decoded": 0.0002974473837872272,
+          "energy": -1.0993354152511543,
+          "contact": 0.000007757737721828559,
+          "aligned_contact": 0.000008149177071515046,
+          "visitor_pair": 0.00039388038870319863,
+          "aligned_pair": 0.0004033530818105596,
+          "triple": 0.0,
+          "seam": 7.125429681841769E-9
+        },
+        {
+          "raw": 0.000297608750617609,
+          "decoded": 0.0002974871669590651,
+          "energy": -1.099335415251176,
+          "contact": 0.0000022186866467512065,
+          "aligned_contact": 0.0000027315709894250385,
+          "visitor_pair": 0.00002534030007430553,
+          "aligned_pair": 0.000025972583504269948,
+          "triple": 0.0,
+          "seam": 8.09652495280402E-9
+        }
+      ],
+      "flags": []
+    },
+    "long-55-75-0": {
+      "n": 512,
+      "t": 72,
+      "theta": 0.55,
+      "width": 0.075,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.000007495254867338667,
+        "prior_contact": 2.3837263021510498E-11,
+        "removed_contact": 2.847190751654555E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 1.4163175313710815E-33,
+        "invariant": 6.128431095930864E-14,
+        "exchange": 2.1322975973530545E-15,
+        "dark": 1.7979211985410202E-16,
+        "fringe": 1.6653345369377348E-16,
+        "support": 1.687362068927281E-17
+      },
+      "even": [
+        {
+          "raw": 0.05588661548402302,
+          "decoded": 0.055865100257262754,
+          "energy": -1.0938618281980306,
+          "contact": 0.0009619067672495599,
+          "aligned_contact": 0.000021847409826427463,
+          "visitor_pair": 0.002355174923960462,
+          "aligned_pair": 0.001032226905563313,
+          "triple": 1.3392616185484034E-8,
+          "seam": 3.367545240564016E-14
+        },
+        {
+          "raw": 0.05586970799049385,
+          "decoded": 0.05586649380931751,
+          "energy": -1.0938618281980328,
+          "contact": 0.0004619744450370993,
+          "aligned_contact": 2.410269323412578E-11,
+          "visitor_pair": 0.0005700512409103781,
+          "aligned_pair": 0.000002138964775860805,
+          "triple": 2.0295834560765467E-9,
+          "seam": 1.9239333758742683E-12
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.00002184740982642756,
+          "decoded": 2.076956112994347E-32,
+          "energy": -1.0938618281980443,
+          "contact": 0.000021847409826427558,
+          "aligned_contact": 0.000021847409826427554,
+          "visitor_pair": 0.001032226905563313,
+          "aligned_pair": 0.001032226905563313,
+          "triple": 0.0,
+          "seam": 3.367545240572534E-14
+        },
+        {
+          "raw": 2.4102693234063718E-11,
+          "decoded": 3.2325206361631787E-32,
+          "energy": -1.093861828198062,
+          "contact": 2.4102693234063708E-11,
+          "aligned_contact": 2.4102693234065382E-11,
+          "visitor_pair": 0.0000021389647758608027,
+          "aligned_pair": 0.0000021389647758608006,
+          "triple": 0.0,
+          "seam": 1.9239336779461427E-12
+        }
+      ],
+      "flags": []
+    },
+    "large-40-45-0": {
+      "n": 512,
+      "t": 48,
+      "theta": 0.4,
+      "width": 0.045,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.04686134966375551,
+        "prior_contact": 0.0009411452377260782,
+        "removed_contact": 3.643872247610952E-33,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 2.966246736681397E-29,
+        "invariant": 1.9761969838327786E-14,
+        "exchange": 1.8235033921454172E-15,
+        "dark": 1.7380860243930865E-16,
+        "fringe": 5.551115123125783E-17,
+        "support": 6.036449492550196E-17
+      },
+      "even": [
+        {
+          "raw": 0.04404135969855207,
+          "decoded": 0.03644308310888674,
+          "energy": -1.2039989832934652,
+          "contact": 0.008870509917264513,
+          "aligned_contact": 0.007346671293868196,
+          "visitor_pair": 0.005570675420766166,
+          "aligned_pair": 0.004406366374689905,
+          "triple": 0.000043306687655107487,
+          "seam": 2.0303493368261865E-7
+        },
+        {
+          "raw": 0.03744230831961753,
+          "decoded": 0.03647083317291587,
+          "energy": -1.2039989832934612,
+          "contact": 0.001450346955066054,
+          "aligned_contact": 0.0009432497533149163,
+          "visitor_pair": 0.00072650313026253,
+          "aligned_pair": 0.00011329567368712928,
+          "triple": 3.737400627314755E-9,
+          "seam": 3.9390998974822663E-7
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.007346671293868193,
+          "decoded": 2.2730728967237395E-32,
+          "energy": -1.2039989832934797,
+          "contact": 0.007346671293868193,
+          "aligned_contact": 0.007346671293868193,
+          "visitor_pair": 0.004406366374689908,
+          "aligned_pair": 0.0044063663746899025,
+          "triple": 0.0,
+          "seam": 2.030349336826214E-7
+        },
+        {
+          "raw": 0.000943249753314916,
+          "decoded": 3.020943028190565E-32,
+          "energy": -1.2039989832934812,
+          "contact": 0.0009432497533149154,
+          "aligned_contact": 0.0009432497533149156,
+          "visitor_pair": 0.00011329567368712927,
+          "aligned_pair": 0.0001132956736871293,
+          "triple": 0.0,
+          "seam": 3.939099897482274E-7
+        }
+      ],
+      "flags": []
+    },
+    "main-40-45-2": {
+      "n": 384,
+      "t": 48,
+      "theta": 0.4,
+      "width": 0.045,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.046933350459692255,
+        "prior_contact": 0.0009411452434426906,
+        "removed_contact": 2.634573333757685E-33,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 6.232082296453507E-36,
+        "invariant": 3.68594044175552E-14,
+        "exchange": 3.0470371787470767E-15,
+        "dark": 1.1051212646103161E-16,
+        "fringe": 4.7704895589362195E-18,
+        "support": 5.1328094974951927E-17
+      },
+      "even": [
+        {
+          "raw": 0.013538564685703478,
+          "decoded": 0.0033750733080901464,
+          "energy": -1.2041972435049597,
+          "contact": 0.012973610268448742,
+          "aligned_contact": 0.01614832819102062,
+          "visitor_pair": 0.0017923827457184043,
+          "aligned_pair": 0.001752083928622895,
+          "triple": 6.391797620548152E-8,
+          "seam": 0.000001247843950944624
+        },
+        {
+          "raw": 0.012258112194342134,
+          "decoded": 0.0033793702024025435,
+          "energy": -1.2041972435049595,
+          "contact": 0.011691850253088864,
+          "aligned_contact": 0.01478108077393352,
+          "visitor_pair": 0.0009071852885729542,
+          "aligned_pair": 0.001045434383664241,
+          "triple": 1.7233832954842673E-9,
+          "seam": 0.00017023322798558516
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0021540579044367395,
+          "decoded": 9.865745923414816E-33,
+          "energy": -1.2041972435049506,
+          "contact": 0.002154057904436739,
+          "aligned_contact": 0.0021540579044367386,
+          "visitor_pair": 0.00122398207885397,
+          "aligned_pair": 0.0012239820788539702,
+          "triple": 0.0,
+          "seam": 0.000001252035460149807
+        },
+        {
+          "raw": 0.0007900434637741013,
+          "decoded": 1.2212930094939045E-32,
+          "energy": -1.2041972435049557,
+          "contact": 0.0007900434637741013,
+          "aligned_contact": 0.0007900434637741014,
+          "visitor_pair": 0.00034079522490789365,
+          "aligned_pair": 0.0003407952249078938,
+          "triple": 0.0,
+          "seam": 0.0001702339069081606
+        }
+      ],
+      "flags": []
+    },
+    "far-55-75-2": {
+      "n": 768,
+      "t": 96,
+      "theta": 0.55,
+      "width": 0.075,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 6.117632276089247E-7,
+        "prior_contact": 1.330834829907708E-13,
+        "removed_contact": 1.833922012655783E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 3.554949447123363E-52,
+        "invariant": 1.3011813848606835E-13,
+        "exchange": 4.412904560142615E-15,
+        "dark": 1.4487666336539556E-16,
+        "fringe": 3.2959746043559335E-17,
+        "support": 1.3542237675715867E-17
+      },
+      "even": [
+        {
+          "raw": 0.018859253107515458,
+          "decoded": 0.014443844727112942,
+          "energy": -1.093861968175187,
+          "contact": 0.01583565467241267,
+          "aligned_contact": 0.022976535819650416,
+          "visitor_pair": 0.0008357720024815812,
+          "aligned_pair": 0.0008802537538116136,
+          "triple": 0.000017532539218591003,
+          "seam": 1.417011493365955E-10
+        },
+        {
+          "raw": 0.018755764855802416,
+          "decoded": 0.014239874084742908,
+          "energy": -1.0938619681752537,
+          "contact": 0.015465313249103815,
+          "aligned_contact": 0.02298729788880035,
+          "visitor_pair": 0.0006943200174593705,
+          "aligned_pair": 0.000757646069354288,
+          "triple": 0.000006222167107597188,
+          "seam": 1.413267685349112E-10
+        }
+      ],
+      "odd": [
+        {
+          "raw": 6.244906880194746E-8,
+          "decoded": 1.2969947799340526E-32,
+          "energy": -1.0938619681752155,
+          "contact": 6.244906880194748E-8,
+          "aligned_contact": 6.244906880194656E-8,
+          "visitor_pair": 0.00010024396390769561,
+          "aligned_pair": 0.00010024396390769565,
+          "triple": 0.0,
+          "seam": 1.4170081103311744E-10
+        },
+        {
+          "raw": 1.698805074973634E-10,
+          "decoded": 2.098924758789015E-32,
+          "energy": -1.0938619681752968,
+          "contact": 1.698805074973634E-10,
+          "aligned_contact": 1.6988050749735064E-10,
+          "visitor_pair": 0.00000316976299967266,
+          "aligned_pair": 0.000003169762999672656,
+          "triple": 0.0,
+          "seam": 1.413278776089275E-10
+        }
+      ],
+      "flags": []
+    },
+    "main-55-75-0": {
+      "n": 384,
+      "t": 48,
+      "theta": 0.55,
+      "width": 0.075,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.0007707873398729006,
+        "prior_contact": 2.447982358959466E-7,
+        "removed_contact": 3.7457454722975167E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 2.966246736681397E-29,
+        "invariant": 2.1760371282653068E-14,
+        "exchange": 1.7389019636925512E-15,
+        "dark": 1.6625670036363137E-16,
+        "fringe": 1.5265566588595902E-16,
+        "support": 1.935392847020345E-17,
+        "reverse": 3.633950541232339E-14
+      },
+      "even": [
+        {
+          "raw": 0.05678465230640015,
+          "decoded": 0.05586428929109091,
+          "energy": -1.0938603257799748,
+          "contact": 0.002397180800575489,
+          "aligned_contact": 0.0009434291618123696,
+          "visitor_pair": 0.007924347570778582,
+          "aligned_pair": 0.005651471701810724,
+          "triple": 0.0000011260518659614191,
+          "seam": 1.922254434202892E-10
+        },
+        {
+          "raw": 0.05586844076675805,
+          "decoded": 0.05586677858437092,
+          "energy": -1.0938603257799795,
+          "contact": 0.0006972035639311535,
+          "aligned_contact": 2.4121526989058275E-7,
+          "visitor_pair": 0.000975916354583702,
+          "aligned_pair": 0.00013473523346992458,
+          "triple": 6.196672222584613E-9,
+          "seam": 2.7531395625111374E-8
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0009434291618123686,
+          "decoded": 1.9042935911014078E-32,
+          "energy": -1.0938603257799837,
+          "contact": 0.0009434291618123684,
+          "aligned_contact": 0.0009434291618123684,
+          "visitor_pair": 0.005651471701810721,
+          "aligned_pair": 0.0056514717018107214,
+          "triple": 0.0,
+          "seam": 1.9222544342016092E-10
+        },
+        {
+          "raw": 2.4121526989057365E-7,
+          "decoded": 2.7641290415802306E-32,
+          "energy": -1.0938603257799855,
+          "contact": 2.412152698905737E-7,
+          "aligned_contact": 2.4121526989057386E-7,
+          "visitor_pair": 0.0001347352334699248,
+          "aligned_pair": 0.00013473523346992482,
+          "triple": 0.0,
+          "seam": 2.7531395579654676E-8
+        }
+      ],
+      "flags": []
+    },
+    "fast-55-75-0": {
+      "n": 512,
+      "t": 72,
+      "theta": 0.55,
+      "width": 0.075,
+      "u": -0.0,
+      "motion": 1.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.0033174499175028533,
+        "prior_contact": 0.000004277930041487569,
+        "removed_contact": 1.6859322039542664E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 1.5505720230346737E-40,
+        "invariant": 7.815970093361102E-14,
+        "exchange": 1.5717021813776474E-15,
+        "dark": 0.0,
+        "fringe": 1.4432899320127035E-15,
+        "support": 1.2984345204723519E-17
+      },
+      "even": [
+        {
+          "raw": 0.9629131092144886,
+          "decoded": 0.9628754385045832,
+          "energy": -1.6407675576711336,
+          "contact": 0.004217136198019189,
+          "aligned_contact": 0.0020759899175294035,
+          "visitor_pair": 0.0006755444182470528,
+          "aligned_pair": 0.0010322395527500687,
+          "triple": 1.8666777261544765E-8,
+          "seam": 3.5672927099501695E-7
+        },
+        {
+          "raw": 0.9624435598388239,
+          "decoded": 0.9624452390944889,
+          "energy": -1.6407675576711422,
+          "contact": 0.0015997262189873119,
+          "aligned_contact": 0.000004306909361615196,
+          "visitor_pair": 0.00006740273266542533,
+          "aligned_pair": 0.0000021391128658842706,
+          "triple": 2.1605594920475667E-9,
+          "seam": 0.04682783957092934
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.9608054697818479,
+          "decoded": 0.9608003537586368,
+          "energy": -1.6407675576711274,
+          "contact": 0.004874318643362186,
+          "aligned_contact": 0.0020759899175294035,
+          "visitor_pair": 0.0006264805899886849,
+          "aligned_pair": 0.0010322395527500672,
+          "triple": 0.0,
+          "seam": 3.567293700084998E-7
+        },
+        {
+          "raw": 0.9609040910577895,
+          "decoded": 0.96090464638564,
+          "energy": -1.6407675576711442,
+          "contact": 0.00142360691110572,
+          "aligned_contact": 0.000004306909361615173,
+          "visitor_pair": 0.00007144136430655973,
+          "aligned_pair": 0.0000021391128658842727,
+          "triple": 0.0,
+          "seam": 0.04004914379218519
+        }
+      ],
+      "flags": []
+    },
+    "main-40-75-2": {
+      "n": 384,
+      "t": 48,
+      "theta": 0.4,
+      "width": 0.075,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.007510729946041974,
+        "prior_contact": 0.00002404723763889884,
+        "removed_contact": 4.440339613001547E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 6.232082296453507E-36,
+        "invariant": 3.3639757646142243E-14,
+        "exchange": 3.146872679631335E-15,
+        "dark": 1.0775134212693517E-16,
+        "fringe": 8.673617379884035E-19,
+        "support": 2.107211335628571E-17
+      },
+      "even": [
+        {
+          "raw": 0.018944277034114165,
+          "decoded": 0.007012125978915369,
+          "energy": -1.1796149939616676,
+          "contact": 0.01806742365894394,
+          "aligned_contact": 0.024307284901218557,
+          "visitor_pair": 0.0016142289995741063,
+          "aligned_pair": 0.0016995800844155327,
+          "triple": 2.8672005651711987E-7,
+          "seam": 3.2876279129975124E-8
+        },
+        {
+          "raw": 0.017894529282188078,
+          "decoded": 0.007010884242591043,
+          "energy": -1.1796149939616751,
+          "contact": 0.017018792364004755,
+          "aligned_contact": 0.023295648032831157,
+          "visitor_pair": 0.0008193866204324089,
+          "aligned_pair": 0.0008960485709218827,
+          "triple": 1.5656932773375484E-7,
+          "seam": 0.000004291840568915935
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0005750553056295101,
+          "decoded": 8.921283594103722E-33,
+          "energy": -1.1796149939616578,
+          "contact": 0.0005750553056295101,
+          "aligned_contact": 0.00057505530562951,
+          "visitor_pair": 0.0008718748442556649,
+          "aligned_pair": 0.0008718748442556653,
+          "triple": 0.0,
+          "seam": 3.279184241754546E-8
+        },
+        {
+          "raw": 0.000020514405016979285,
+          "decoded": 1.1610351730155833E-32,
+          "energy": -1.179614993961661,
+          "contact": 0.000020514405016979292,
+          "aligned_contact": 0.00002051440501697932,
+          "visitor_pair": 0.00005949085378362924,
+          "aligned_pair": 0.00005949085378362922,
+          "triple": 0.0,
+          "seam": 0.000004291881636772328
+        }
+      ],
+      "flags": []
+    },
+    "off-55-75-2": {
+      "n": 512,
+      "t": 72,
+      "theta": 0.55,
+      "width": 0.075,
+      "u": -2.0,
+      "motion": 0.0,
+      "offset": 36,
+      "prep": {
+        "change": 0.00796840317747002,
+        "prior_contact": 0.000026353680322220122,
+        "removed_contact": 2.3742436466795698E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 5.032585334349096E-44,
+        "invariant": 1.0491607582707729E-13,
+        "exchange": 3.781829162832698E-15,
+        "dark": 8.696676988945252E-17,
+        "fringe": 6.098637220230962E-20,
+        "support": 1.5408580877808214E-17
+      },
+      "even": [
+        {
+          "raw": 0.0003982353659361361,
+          "decoded": 0.000014922267812102377,
+          "energy": -1.0937089550691514,
+          "contact": 0.00039419088029007634,
+          "aligned_contact": 0.0003913533848971189,
+          "visitor_pair": 0.0003085707160848676,
+          "aligned_pair": 0.0003478241787204703,
+          "triple": 9.05312039159367E-9,
+          "seam": 3.0768701310144624E-8
+        },
+        {
+          "raw": 0.00018050451171717298,
+          "decoded": 0.000014863562139135267,
+          "energy": -1.0937089550691539,
+          "contact": 0.00017635313624676606,
+          "aligned_contact": 0.00018097450726866127,
+          "visitor_pair": 0.0012482680399702084,
+          "aligned_pair": 0.0012878440575431643,
+          "triple": 3.4068127571436734E-9,
+          "seam": 0.0000029833213651191506
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.0000293198533746924,
+          "decoded": 6.779071151577816E-33,
+          "energy": -1.0937089550691184,
+          "contact": 0.00002931985337469238,
+          "aligned_contact": 0.000029319853374692392,
+          "visitor_pair": 0.0001358194704867742,
+          "aligned_pair": 0.0001358194704867742,
+          "triple": 0.0,
+          "seam": 3.066565731052595E-8
+        },
+        {
+          "raw": 0.000013087630264717915,
+          "decoded": 7.563219065004986E-33,
+          "energy": -1.0937089550691006,
+          "contact": 0.000013087630264717918,
+          "aligned_contact": 0.000013087630264717934,
+          "visitor_pair": 0.0004150845302692081,
+          "aligned_pair": 0.0004150845302692083,
+          "triple": 0.0,
+          "seam": 0.000002983348344418139
+        }
+      ],
+      "flags": []
+    },
+    "off-55-75-0": {
+      "n": 512,
+      "t": 72,
+      "theta": 0.55,
+      "width": 0.075,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 36,
+      "prep": {
+        "change": 0.00796840317747002,
+        "prior_contact": 0.000026353680322220122,
+        "removed_contact": 2.3742436466795698E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 1.4163175313710815E-33,
+        "invariant": 5.795364188543317E-14,
+        "exchange": 2.1227288721444114E-15,
+        "dark": 1.4644632082754163E-16,
+        "fringe": 1.5612511283791264E-17,
+        "support": 1.5408580877808214E-17
+      },
+      "even": [
+        {
+          "raw": 0.007880225278143246,
+          "decoded": 0.007705473131830275,
+          "energy": -1.0937046737477858,
+          "contact": 0.00026440474714525337,
+          "aligned_contact": 0.00020198200711832038,
+          "visitor_pair": 0.0009194989447620309,
+          "aligned_pair": 0.0010372988284805948,
+          "triple": 1.7867963914352368E-11,
+          "seam": 2.3949734578650287E-8
+        },
+        {
+          "raw": 0.007696313961288458,
+          "decoded": 0.00770547420340244,
+          "energy": -1.0937046737478058,
+          "contact": 0.00004456833276585978,
+          "aligned_contact": 3.068383813332521E-9,
+          "visitor_pair": 0.000010144180646953146,
+          "aligned_pair": 0.000002307946172943691,
+          "triple": 2.1979111847215937E-11,
+          "seam": 0.0000019823261012528975
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.00020198200711832038,
+          "decoded": 1.6751336116168022E-32,
+          "energy": -1.0937046737478116,
+          "contact": 0.00020198200711832038,
+          "aligned_contact": 0.00020198200711832038,
+          "visitor_pair": 0.0010372988284805952,
+          "aligned_pair": 0.0010372988284805948,
+          "triple": 0.0,
+          "seam": 2.3949734578650777E-8
+        },
+        {
+          "raw": 3.0683838133322594E-9,
+          "decoded": 2.1446524883923256E-32,
+          "energy": -1.093704673747805,
+          "contact": 3.0683838133322598E-9,
+          "aligned_contact": 3.0683838133322705E-9,
+          "visitor_pair": 0.0000023079461729437096,
+          "aligned_pair": 0.000002307946172943707,
+          "triple": 0.0,
+          "seam": 0.0000019823253433786786
+        }
+      ],
+      "flags": []
+    },
+    "long-40-120-0": {
+      "n": 512,
+      "t": 72,
+      "theta": 0.4,
+      "width": 0.12,
+      "u": -0.0,
+      "motion": 0.0,
+      "offset": 0,
+      "prep": {
+        "change": 0.00022624332401230125,
+        "prior_contact": 2.0652878832191157E-8,
+        "removed_contact": 3.1288191755577706E-34,
+        "forbidden": 0.0
+      },
+      "checks": {
+        "tail": 1.4163175313710815E-33,
+        "invariant": 1.249000902703301E-13,
+        "exchange": 2.1627237602347897E-15,
+        "dark": 2.0007257526421626E-16,
+        "fringe": 5.412337245047638E-16,
+        "support": 1.768846849096261E-17
+      },
+      "even": [
+        {
+          "raw": 0.07988785752652958,
+          "decoded": 0.07990518409374711,
+          "energy": -1.120502706652081,
+          "contact": 0.0013101364121282282,
+          "aligned_contact": 0.000010830292561449736,
+          "visitor_pair": 0.0015776501830952645,
+          "aligned_pair": 0.00010232900749398315,
+          "triple": 1.4566647066401661E-8,
+          "seam": 6.018527244167768E-11
+        },
+        {
+          "raw": 0.07990466641247723,
+          "decoded": 0.07990665363794171,
+          "energy": -1.1205027066520712,
+          "contact": 0.0006497858561941066,
+          "aligned_contact": 2.0804374554333095E-8,
+          "visitor_pair": 0.0007193731795061579,
+          "aligned_pair": 0.0000010110681272544602,
+          "triple": 2.1554769262921586E-9,
+          "seam": 2.537801647260739E-9
+        }
+      ],
+      "odd": [
+        {
+          "raw": 0.000010830292561449752,
+          "decoded": 2.601659813672992E-32,
+          "energy": -1.1205027066521116,
+          "contact": 0.00001083029256144975,
+          "aligned_contact": 0.00001083029256144977,
+          "visitor_pair": 0.00010232900749398338,
+          "aligned_pair": 0.00010232900749398334,
+          "triple": 0.0,
+          "seam": 6.018527244169037E-11
+        },
+        {
+          "raw": 2.080437455433378E-8,
+          "decoded": 4.002903537285548E-32,
+          "energy": -1.1205027066520987,
+          "contact": 2.0804374554333783E-8,
+          "aligned_contact": 2.0804374554333866E-8,
+          "visitor_pair": 0.0000010110681272544665,
+          "aligned_pair": 0.0000010110681272544661,
+          "triple": 0.0,
+          "seam": 2.5377952477125753E-9
+        }
+      ],
+      "flags": []
+    }
+  },
+  "audit": {
+    "flags": [],
+    "tests": 5,
+    "comparison": {
+      "main-40-45-0": {
+        "even": 0.03647853517861942,
+        "odd": 2.8949826794568443E-32,
+        "raw": 0.03745203625544036,
+        "raw_odd": 0.0009453207056424949,
+        "aligned": 0.0001133542157302534,
+        "changed": 0.0007265554979767923,
+        "late": 0.03645080786110962,
+        "seam": 0.0000983916664682854,
+        "change": 0.046933350459692255
+      },
+      "main-40-45-2": {
+        "even": 0.0033793702024025435,
+        "odd": 1.2212930094939045E-32,
+        "raw": 0.012258112194342134,
+        "raw_odd": 0.0007900434637741013,
+        "aligned": 0.001045434383664241,
+        "changed": 0.0009071852885729542,
+        "late": 0.0033750733080901464,
+        "seam": 0.0001702339069081606,
+        "change": 0.046933350459692255
+      },
+      "main-40-75-0": {
+        "even": 0.05574530395102445,
+        "odd": 2.906801416646035E-32,
+        "raw": 0.055762148885747445,
+        "raw_odd": 0.000023885128407787495,
+        "aligned": 0.0000034554595069620537,
+        "changed": 0.000802272311094985,
+        "late": 0.05574301050771566,
+        "seam": 0.0000025277076817850663,
+        "change": 0.007510729946041974
+      },
+      "main-40-75-2": {
+        "even": 0.007010884242591043,
+        "odd": 1.1610351730155833E-32,
+        "raw": 0.017894529282188078,
+        "raw_odd": 0.000020514405016979285,
+        "aligned": 0.0008960485709218827,
+        "changed": 0.0008193866204324089,
+        "late": 0.007012125978915369,
+        "seam": 0.000004291881636772328,
+        "change": 0.007510729946041974
+      },
+      "main-40-120-0": {
+        "even": 0.07991037812736018,
+        "odd": 3.375011376653274E-32,
+        "raw": 0.07990279845891127,
+        "raw_odd": 7.174245501712152E-7,
+        "aligned": 0.000012498465584564972,
+        "changed": 0.0010855337770463074,
+        "late": 0.07990747057876202,
+        "seam": 8.209998320196487E-8,
+        "change": 0.0013089991041575991
+      },
+      "main-40-120-2": {
+        "even": 0.016418486587915726,
+        "odd": 1.5204005356116422E-32,
+        "raw": 0.025558765885521896,
+        "raw_odd": 8.007408876909853E-7,
+        "aligned": 0.0010849067702966815,
+        "changed": 0.0010164607855659446,
+        "late": 0.016613058286447636,
+        "seam": 1.8063662533883888E-7,
+        "change": 0.0013089991041575991
+      },
+      "main-55-45-0": {
+        "even": 0.03518492746232117,
+        "odd": 2.3463210402393523E-32,
+        "raw": 0.03530792070629579,
+        "raw_odd": 0.00011686813249786798,
+        "aligned": 0.000871850237461246,
+        "changed": 0.001417792684923707,
+        "late": 0.035159431766634885,
+        "seam": 0.000013579979081801991,
+        "change": 0.016985925159587006
+      },
+      "main-55-45-2": {
+        "even": 0.007967661991203488,
+        "odd": 1.115652905512844E-32,
+        "raw": 0.0122383965989738,
+        "raw_odd": 0.00007385466577471016,
+        "aligned": 0.0018534142346412932,
+        "changed": 0.0022050305819866925,
+        "late": 0.00792717506157608,
+        "seam": 0.000027749430576314686,
+        "change": 0.016985925159587006
+      },
+      "main-55-75-0": {
+        "even": 0.05586677858437092,
+        "odd": 2.7641290415802306E-32,
+        "raw": 0.05586844076675805,
+        "raw_odd": 2.4121526989057365E-7,
+        "aligned": 0.00013473523346992458,
+        "changed": 0.000975916354583702,
+        "late": 0.05586428929109091,
+        "seam": 2.7531395625111374E-8,
+        "change": 0.0007707873398729006
+      },
+      "main-55-75-2": {
+        "even": 0.014510424103247693,
+        "odd": 1.5794458015973372E-32,
+        "raw": 0.01895175453904561,
+        "raw_odd": 9.609354184782402E-7,
+        "aligned": 0.0010261205478620276,
+        "changed": 0.001037097934771503,
+        "late": 0.014668432401994783,
+        "seam": 6.103060159467024E-7,
+        "change": 0.0007707873398729006
+      },
+      "main-55-120-0": {
+        "even": 0.08615985296570365,
+        "odd": 3.1332522349900827E-32,
+        "raw": 0.08617859122727414,
+        "raw_odd": 8.111147477665853E-9,
+        "aligned": 0.00030975002648141203,
+        "changed": 0.0015792404073838979,
+        "late": 0.0861568493087679,
+        "seam": 1.2406781901589828E-9,
+        "change": 0.00014566374604646438
+      },
+      "main-55-120-2": {
+        "even": 0.02232172019829441,
+        "odd": 1.7398522051653805E-32,
+        "raw": 0.02546458492245672,
+        "raw_odd": 0.0000015100334024718937,
+        "aligned": 0.0012495511853305823,
+        "changed": 0.001404827073124837,
+        "late": 0.022929387208860404,
+        "seam": 0.0000012712654166347833,
+        "change": 0.00014566374604646438
+      },
+      "large-40-45-0": {
+        "even": 0.03647083317291587,
+        "odd": 3.020943028190565E-32,
+        "raw": 0.03744230831961753,
+        "raw_odd": 0.000943249753314916,
+        "aligned": 0.00011329567368712928,
+        "changed": 0.00072650313026253,
+        "late": 0.03644308310888674,
+        "seam": 3.939099897482274E-7,
+        "change": 0.04686134966375551
+      },
+      "large-40-45-2": {
+        "even": 0.0033789935727808564,
+        "odd": 1.2064539796815399E-32,
+        "raw": 0.012256700845794631,
+        "raw_odd": 0.0007894673620346048,
+        "aligned": 0.0010452966268020207,
+        "changed": 0.0009071071245785941,
+        "late": 0.0033746958819150484,
+        "seam": 7.589896830348842E-7,
+        "change": 0.04686134966375551
+      },
+      "large-40-75-0": {
+        "even": 0.05574337684990707,
+        "odd": 3.016494236008224E-32,
+        "raw": 0.05576019757269851,
+        "raw_odd": 0.000023848456252298928,
+        "aligned": 0.0000034532986481405217,
+        "changed": 0.0008022753346762057,
+        "late": 0.055741082712257944,
+        "seam": 1.010861302480909E-8,
+        "change": 0.0074991605849977615
+      },
+      "large-40-75-2": {
+        "even": 0.007010768837175678,
+        "odd": 1.1661748553590476E-32,
+        "raw": 0.017894134724764664,
+        "raw_odd": 0.000020498082374707044,
+        "aligned": 0.0008960309253297112,
+        "changed": 0.000819370831803563,
+        "late": 0.007012010590751868,
+        "seam": 2.3804102085337867E-8,
+        "change": 0.0074991605849977615
+      },
+      "large-40-120-0": {
+        "even": 0.07991006775468307,
+        "odd": 3.274591552273411E-32,
+        "raw": 0.07990248865283733,
+        "raw_odd": 7.174487280209057E-7,
+        "aligned": 0.000012498472254325257,
+        "changed": 0.001085534356007451,
+        "late": 0.07990716024779765,
+        "seam": 4.3634269691602397E-10,
+        "change": 0.0013070053744019688
+      },
+      "large-40-120-2": {
+        "even": 0.016418455077465845,
+        "odd": 1.5218405908941846E-32,
+        "raw": 0.02555871471154893,
+        "raw_odd": 8.002737519522343E-7,
+        "aligned": 0.0010848980526791433,
+        "changed": 0.0010164531100627216,
+        "late": 0.016613026414782104,
+        "seam": 4.656206877904507E-8,
+        "change": 0.0013070053744019688
+      },
+      "large-55-45-0": {
+        "even": 0.03518504213272059,
+        "odd": 2.3464711040846794E-32,
+        "raw": 0.03530819872342408,
+        "raw_odd": 0.0001170056786638196,
+        "aligned": 0.0008718502722970697,
+        "changed": 0.0014178051934044384,
+        "late": 0.03515957550496007,
+        "seam": 5.449577090759774E-8,
+        "change": 0.01695857373860518
+      },
+      "large-55-45-2": {
+        "even": 0.00796768336833111,
+        "odd": 1.1024081621253168E-32,
+        "raw": 0.012238725479191578,
+        "raw_odd": 0.00007385541648292923,
+        "aligned": 0.0018533707851243163,
+        "changed": 0.0022049976233653092,
+        "late": 0.00792719742144388,
+        "seam": 0.0000031000330517699764,
+        "change": 0.01695857373860518
+      },
+      "large-55-75-0": {
+        "even": 0.05586687154463871,
+        "odd": 2.7554159255500263E-32,
+        "raw": 0.05586853335909105,
+        "raw_odd": 2.411418075276611E-7,
+        "aligned": 0.00013473528633238193,
+        "changed": 0.000975916056844966,
+        "late": 0.05586438244432097,
+        "seam": 1.1010121926423055E-10,
+        "change": 0.0007695628589440134
+      },
+      "large-55-75-2": {
+        "even": 0.014510437934588259,
+        "odd": 1.5304506428381158E-32,
+        "raw": 0.018951787678270906,
+        "raw_odd": 9.61080374240793E-7,
+        "aligned": 0.0010261206311328512,
+        "changed": 0.001037097338302201,
+        "late": 0.01466844640183317,
+        "seam": 5.308229198544222E-7,
+        "change": 0.0007695628589440134
+      },
+      "large-55-120-0": {
+        "even": 0.0861598209144872,
+        "odd": 3.131272771077378E-32,
+        "raw": 0.08617856076833971,
+        "raw_odd": 8.109741356872942E-9,
+        "aligned": 0.00030975003326092664,
+        "changed": 0.001579240173545662,
+        "late": 0.08615681727844965,
+        "seam": 1.2830439137416134E-11,
+        "change": 0.00014543371404939629
+      },
+      "large-55-120-2": {
+        "even": 0.022321702612228347,
+        "odd": 1.7083682939646346E-32,
+        "raw": 0.025464566245734864,
+        "raw_odd": 0.0000015100851058366155,
+        "aligned": 0.0012495491282256779,
+        "changed": 0.0014048254454724586,
+        "late": 0.022929368605644696,
+        "seam": 0.0000011009217232297556,
+        "change": 0.00014543371404939629
+      },
+      "long-40-45-0": {
+        "even": 0.036382749533005715,
+        "odd": 3.074144880376008E-32,
+        "raw": 0.036406276243086,
+        "raw_odd": 0.000036060509448359736,
+        "aligned": 5.64993933825123E-7,
+        "changed": 0.00042881225232780366,
+        "late": 0.03638160389842947,
+        "seam": 0.0000024832567122078772,
+        "change": 0.009098138331178503
+      },
+      "long-40-45-2": {
+        "even": 0.0032946834525287316,
+        "odd": 9.676030933407244E-33,
+        "raw": 0.011786000008591101,
+        "raw_odd": 0.000025001789250494407,
+        "aligned": 0.0006155839453808635,
+        "changed": 0.0005550871584463924,
+        "late": 0.0032946781941417197,
+        "seam": 0.0000036585539737152836,
+        "change": 0.009098138331178503
+      },
+      "long-40-75-0": {
+        "even": 0.0557475948945962,
+        "odd": 3.455750999115136E-32,
+        "raw": 0.055740096178902944,
+        "raw_odd": 9.99164369674904E-8,
+        "aligned": 3.082370035812685E-9,
+        "changed": 0.0005493418279494084,
+        "late": 0.05574620892588529,
+        "seam": 7.0032642522209326E-9,
+        "change": 0.000480911060114165
+      },
+      "long-40-75-2": {
+        "even": 0.007007815630923233,
+        "odd": 1.333348502376797E-32,
+        "raw": 0.017837730682191355,
+        "raw_odd": 9.634957775150124E-8,
+        "aligned": 0.0008830506363691659,
+        "changed": 0.000796778496988415,
+        "late": 0.0070096142145076624,
+        "seam": 9.760734260069428E-9,
+        "change": 0.000480911060114165
+      },
+      "long-40-120-0": {
+        "even": 0.07990665363794171,
+        "odd": 4.002903537285548E-32,
+        "raw": 0.07990466641247723,
+        "raw_odd": 2.080437455433378E-8,
+        "aligned": 0.0000010110681272544602,
+        "changed": 0.0007193731795061579,
+        "late": 0.07990518409374711,
+        "seam": 2.537801647260739E-9,
+        "change": 0.00022624332401230125
+      },
+      "long-40-120-2": {
+        "even": 0.01626859372599048,
+        "odd": 2.0025075593542756E-32,
+        "raw": 0.025475905426962583,
+        "raw_odd": 1.6853689284832593E-8,
+        "aligned": 0.0010541000592521241,
+        "changed": 0.0009685925789628356,
+        "late": 0.01650404341999495,
+        "seam": 6.4731988849428065E-9,
+        "change": 0.00022624332401230125
+      },
+      "long-55-45-0": {
+        "even": 0.03515972933105549,
+        "odd": 2.6263071629082154E-32,
+        "raw": 0.0351634668820601,
+        "raw_odd": 3.694661053846439E-7,
+        "aligned": 0.000030172934182420556,
+        "changed": 0.000491509682228492,
+        "late": 0.03515854941568088,
+        "seam": 2.8164368774114334E-8,
+        "change": 0.000946920434818112
+      },
+      "long-55-45-2": {
+        "even": 0.007599115771848885,
+        "odd": 1.2171523088639909E-32,
+        "raw": 0.011664052860694106,
+        "raw_odd": 5.461719429892873E-7,
+        "aligned": 0.0006744513874531364,
+        "changed": 0.00063587099074185,
+        "late": 0.007601523992812468,
+        "seam": 1.505343581028749E-7,
+        "change": 0.000946920434818112
+      },
+      "long-55-75-0": {
+        "even": 0.05586649380931751,
+        "odd": 3.2325206361631787E-32,
+        "raw": 0.05586970799049385,
+        "raw_odd": 2.4102693234063718E-11,
+        "aligned": 0.000002138964775860805,
+        "changed": 0.0005700512409103781,
+        "late": 0.055865100257262754,
+        "seam": 1.9239336779461427E-12,
+        "change": 0.000007495254867338667
+      },
+      "long-55-75-2": {
+        "even": 0.01432224120875352,
+        "odd": 1.672710976008052E-32,
+        "raw": 0.018805122684006186,
+        "raw_odd": 7.811398274030975E-9,
+        "aligned": 0.0007778579484795589,
+        "changed": 0.000720878125923356,
+        "late": 0.01452274871826383,
+        "seam": 7.189676333777782E-9,
+        "change": 0.000007495254867338667
+      },
+      "long-55-120-0": {
+        "even": 0.08616066904519246,
+        "odd": 3.9337423436829355E-32,
+        "raw": 0.08617586753707535,
+        "raw_odd": 2.666284588309326E-10,
+        "aligned": 0.00006144962807731776,
+        "changed": 0.0008923986882976712,
+        "late": 0.08615913201282355,
+        "seam": 8.619792751351868E-11,
+        "change": 0.000027128856594548204
+      },
+      "long-55-120-2": {
+        "even": 0.021745821202541177,
+        "odd": 2.2692542829579555E-32,
+        "raw": 0.025074374041274564,
+        "raw_odd": 1.9913512570667273E-7,
+        "aligned": 0.0008690000608575226,
+        "changed": 0.000873066543769409,
+        "late": 0.022472922537146105,
+        "seam": 2.0511796290444965E-7,
+        "change": 0.000027128856594548204
+      },
+      "far-40-45-0": {
+        "even": 0.03639103617026593,
+        "odd": 3.440361032262458E-32,
+        "raw": 0.03638656438668384,
+        "raw_odd": 5.725958934667849E-7,
+        "aligned": 3.0709021676981215E-9,
+        "changed": 0.00032898741798758057,
+        "late": 0.036390192040628794,
+        "seam": 3.599804295699922E-8,
+        "change": 0.0011425852182225039
+      },
+      "far-40-45-2": {
+        "even": 0.0032930782626634267,
+        "odd": 1.1556149391762217E-32,
+        "raw": 0.011759574483541922,
+        "raw_odd": 4.556075955624646E-7,
+        "aligned": 0.0005873962071607907,
+        "changed": 0.0005290233286496496,
+        "late": 0.003293078259354935,
+        "seam": 6.092704115116087E-8,
+        "change": 0.0011425852182225039
+      },
+      "far-40-75-0": {
+        "even": 0.05574939970271547,
+        "odd": 4.039886117428985E-32,
+        "raw": 0.055744025075450745,
+        "raw_odd": 1.2142327373856072E-9,
+        "aligned": 1.6695368821561946E-11,
+        "changed": 0.0004206895953465777,
+        "late": 0.05574853194033353,
+        "seam": 8.373594479336883E-11,
+        "change": 0.000053275982364616994
+      },
+      "far-40-75-2": {
+        "even": 0.0070069514175213786,
+        "odd": 1.4811866770052264E-32,
+        "raw": 0.017834710607699193,
+        "raw_odd": 1.1984521228912414E-9,
+        "aligned": 0.0008794687035821494,
+        "changed": 0.0007930886884328695,
+        "late": 0.007008846961449016,
+        "seam": 1.3149585236709978E-10,
+        "change": 0.000053275982364616994
+      },
+      "far-40-120-0": {
+        "even": 0.07990656538967453,
+        "odd": 4.8235440502011644E-32,
+        "raw": 0.07990610967910285,
+        "raw_odd": 2.440266891646079E-9,
+        "aligned": 2.758256657000718E-7,
+        "changed": 0.0005455704658502436,
+        "late": 0.07990564082143124,
+        "seam": 2.2139392677386055E-10,
+        "change": 0.00007813174181686018
+      },
+      "far-40-120-2": {
+        "even": 0.01617518312654023,
+        "odd": 2.338123895855437E-32,
+        "raw": 0.025419737154230244,
+        "raw_odd": 2.869473077754288E-9,
+        "aligned": 0.0010490839766683988,
+        "changed": 0.0009571962757450939,
+        "late": 0.01641075522866931,
+        "seam": 8.730250606385193E-10,
+        "change": 0.00007813174181686018
+      },
+      "far-55-45-0": {
+        "even": 0.035160167630950825,
+        "odd": 2.976725091086757E-32,
+        "raw": 0.0351632748100829,
+        "raw_odd": 2.3271783471465797E-10,
+        "aligned": 4.4344582065510856E-7,
+        "changed": 0.0003409635926636503,
+        "late": 0.03515930857646934,
+        "seam": 1.621835773244439E-11,
+        "change": 0.00002371923585221899
+      },
+      "far-55-45-2": {
+        "even": 0.007584793809438116,
+        "odd": 1.4426205286816838E-32,
+        "raw": 0.01164157759721918,
+        "raw_odd": 1.8612978809967525E-9,
+        "aligned": 0.0005700727985967111,
+        "changed": 0.000517854390357707,
+        "late": 0.007587987067888529,
+        "seam": 9.618637047551631E-10,
+        "change": 0.00002371923585221899
+      },
+      "far-55-75-0": {
+        "even": 0.05586673446885254,
+        "odd": 3.6412075896648544E-32,
+        "raw": 0.05586990151785086,
+        "raw_odd": 1.3387449122632373E-13,
+        "aligned": 6.991230611346898E-8,
+        "changed": 0.00043954047664516055,
+        "late": 0.05586586183923199,
+        "seam": 2.130268748344414E-14,
+        "change": 6.117632276089247E-7
+      },
+      "far-55-75-2": {
+        "even": 0.014239874084742908,
+        "odd": 2.098924758789015E-32,
+        "raw": 0.018755764855802416,
+        "raw_odd": 1.698805074973634E-10,
+        "aligned": 0.000757646069354288,
+        "changed": 0.0006943200174593705,
+        "late": 0.014443844727112942,
+        "seam": 1.413278776089275E-10,
+        "change": 6.117632276089247E-7
+      },
+      "far-55-120-0": {
+        "even": 0.08616093299406077,
+        "odd": 4.810663916914729E-32,
+        "raw": 0.08617335915485133,
+        "raw_odd": 3.942026322826996E-11,
+        "aligned": 0.000025236061035046365,
+        "changed": 0.0006464372745046832,
+        "late": 0.0861599651880082,
+        "seam": 6.037237626688009E-12,
+        "change": 0.000010483890348031751
+      },
+      "far-55-120-2": {
+        "even": 0.02144444496358237,
+        "odd": 2.965174839635991E-32,
+        "raw": 0.024885070829393667,
+        "raw_odd": 6.154354696407088E-8,
+        "aligned": 0.000810685761161214,
+        "changed": 0.000778453425876671,
+        "late": 0.022163011831401954,
+        "seam": 5.133351447815674E-8,
+        "change": 0.000010483890348031751
+      },
+      "off-55-75-0": {
+        "even": 0.00770547420340244,
+        "odd": 2.1446524883923256E-32,
+        "raw": 0.007696313961288458,
+        "raw_odd": 3.0683838133322594E-9,
+        "aligned": 0.000002307946172943691,
+        "changed": 0.000010144180646953146,
+        "late": 0.007705473131830275,
+        "seam": 0.0000019823261012528975,
+        "change": 0.00796840317747002
+      },
+      "off-55-75-2": {
+        "even": 0.000014863562139135267,
+        "odd": 7.563219065004986E-33,
+        "raw": 0.00018050451171717298,
+        "raw_odd": 0.000013087630264717915,
+        "aligned": 0.0012878440575431643,
+        "changed": 0.0012482680399702084,
+        "late": 0.000014922267812102377,
+        "seam": 0.000002983348344418139,
+        "change": 0.00796840317747002
+      },
+      "weak-55-75-0": {
+        "even": 0.055987467808705796,
+        "odd": 0.0003736486308635569,
+        "raw": 0.05601268875627226,
+        "raw_odd": 0.00037364846649087823,
+        "aligned": 0.000002138967179179986,
+        "changed": 0.0005648835468447075,
+        "late": 0.056019269310854575,
+        "seam": 2.15990830600451E-12,
+        "change": 0.000008359067043752112
+      },
+      "weak-55-75-2": {
+        "even": 0.02287636627617315,
+        "odd": 0.0002974871669590651,
+        "raw": 0.015618976252412771,
+        "raw_odd": 0.000297608750617609,
+        "aligned": 0.0008095141898896449,
+        "changed": 0.0007517565988891617,
+        "late": 0.019235200203393372,
+        "seam": 8.09652495280402E-9,
+        "change": 0.000008359067043752112
+      },
+      "mobile-55-75-0": {
+        "even": 0.09105888780357166,
+        "odd": 0.036542123135132956,
+        "raw": 0.0911978704864864,
+        "raw_odd": 0.03654199897730959,
+        "aligned": 0.0000021390090042673306,
+        "changed": 0.000285628279790166,
+        "late": 0.09139824021313003,
+        "seam": 4.0476555865758245E-10,
+        "change": 0.00012870137227761436
+      },
+      "mobile-55-75-2": {
+        "even": 0.04970963798322443,
+        "odd": 0.030481997917510564,
+        "raw": 0.04780711795257847,
+        "raw_odd": 0.030535884001802897,
+        "aligned": 0.0012348090133916523,
+        "changed": 0.0011402536561217207,
+        "late": 0.048388344478224335,
+        "seam": 8.913637262250843E-9,
+        "change": 0.00012870137227761436
+      },
+      "fast-55-75-0": {
+        "even": 0.9624452390944889,
+        "odd": 0.96090464638564,
+        "raw": 0.9624435598388239,
+        "raw_odd": 0.9609040910577895,
+        "aligned": 0.0000021391128658842706,
+        "changed": 0.00006740273266542533,
+        "late": 0.9628754385045832,
+        "seam": 0.04682783957092934,
+        "change": 0.0033174499175028533
+      },
+      "fast-55-75-2": {
+        "even": 0.753734859018132,
+        "odd": 0.7604939781076547,
+        "raw": 0.7537348165368438,
+        "raw_odd": 0.7604940277174908,
+        "aligned": 0.0037642697298320427,
+        "changed": 0.005006634101607164,
+        "late": 0.7536898031128769,
+        "seam": 0.03425250427733315,
+        "change": 0.0033174499175028533
+      }
+    },
+    "checks": {
+      "invariant": 2.2648549702353193E-13,
+      "support": 6.036449492550196E-17,
+      "tail": 2.966246736681397E-29,
+      "fringe": 4.440892098500626E-15,
+      "dark": 2.1962568270129896E-16,
+      "exchange": 4.457129098974499E-15,
+      "reverse": 1.4427830601077847E-13
+    }
+  },
+  "flags": {}
+}

@@ -1,0 +1,82 @@
+{
+  "title": "Test whether a stored spin controls a later physical reading",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "memory-loop-run",
+      "grid": {
+        "part": [
+          "tests",
+          "main-40-45-0",
+          "main-40-45-2",
+          "main-40-75-0",
+          "main-40-75-2",
+          "main-40-120-0",
+          "main-40-120-2",
+          "main-55-45-0",
+          "main-55-45-2",
+          "main-55-75-0",
+          "main-55-75-2",
+          "main-55-120-0",
+          "main-55-120-2",
+          "large-40-45-0",
+          "large-40-45-2",
+          "large-40-75-0",
+          "large-40-75-2",
+          "large-40-120-0",
+          "large-40-120-2",
+          "large-55-45-0",
+          "large-55-45-2",
+          "large-55-75-0",
+          "large-55-75-2",
+          "large-55-120-0",
+          "large-55-120-2",
+          "long-40-45-0",
+          "long-40-45-2",
+          "long-40-75-0",
+          "long-40-75-2",
+          "long-40-120-0",
+          "long-40-120-2",
+          "long-55-45-0",
+          "long-55-45-2",
+          "long-55-75-0",
+          "long-55-75-2",
+          "long-55-120-0",
+          "long-55-120-2",
+          "far-40-45-0",
+          "far-40-45-2",
+          "far-40-75-0",
+          "far-40-75-2",
+          "far-40-120-0",
+          "far-40-120-2",
+          "far-55-45-0",
+          "far-55-45-2",
+          "far-55-75-0",
+          "far-55-75-2",
+          "far-55-120-0",
+          "far-55-120-2",
+          "off-55-75-0",
+          "off-55-75-2",
+          "weak-55-75-0",
+          "weak-55-75-2",
+          "mobile-55-75-0",
+          "mobile-55-75-2",
+          "fast-55-75-0",
+          "fast-55-75-2",
+          "link-both",
+          "link-cross",
+          "link-triple",
+          "link-full"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "memory-loop-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
