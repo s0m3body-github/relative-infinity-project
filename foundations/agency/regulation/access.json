@@ -1,0 +1,5841 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/regulation/record_study.py": "efa68252cb82cea79ce84e82724f4d274e13e8cc979ed619a3f671384730c597",
+    "foundations/agency/boundaries/port/spacing-protocol.md": "339ea70152271460df5b9ae82d180ece7d7ff679430d617fa1d4499fcf64a751",
+    "foundations/agency/boundaries/port/spacing.py": "52c37543d0735d4e539be2252f59f4fcb7dedbef569956372a9ebbe95c3b24af",
+    "foundations/agency/boundaries/port/test_spacing.py": "a18abfe78b9c6553d9d1894d77154b1127cc552430a3781c00a7cc8c4f809423",
+    "foundations/agency/boundaries/port/marker_study.py": "166d4919ecdf757c941e558e31afc420553783e7b515af3a6d2ebbf89610f8eb",
+    "foundations/agency/boundaries/port/marker.json": "bcc4d0290b29d359f976fda0a09b11bde1487631d3008543c6d9bdb279a927c8",
+    "foundations/agency/boundaries/port/marker-protocol.md": "a4234a1950c6dee71129f4fa1c2c21393e24616ba19151b6dae81477f3fe0e9d",
+    "foundations/agency/boundaries/port/marker.py": "f3da5ef4f917fc37959d1c112fac3cdeed909a1c6063d890ea4e9202048b0e6d",
+    "foundations/agency/boundaries/port/test_marker.py": "5356a5625c1f85c388a88379898afeb2179fdd40d5c17b053e445700cd869fda",
+    "foundations/agency/boundaries/port/watch.py": "81a01a8523401b178034d2a3607c0ea53e98b501d272c305f07a1591e6397923",
+    "foundations/agency/boundaries/port/learn.py": "b4779053396c446dd8b3df337bdc3c5b9dc9f7d49c1f81fa162fb130dd41a9ec",
+    "foundations/agency/boundaries/port/learn_study.py": "540b6b2feb934650f236e470f34aac776c9c8b10caf1749cec4ab1827faba0a5",
+    "foundations/agency/boundaries/port/wire.py": "45c41fb86ac7288c4746d0270de058062f76486e4b265d94bff0af32dda3a617",
+    "foundations/agency/boundaries/port/watch.json": "8b7a56b04079a6280d44b671029ddc98c088c9689845af07a76fdd25b2a4b6f4",
+    "rip_queue/studies/agency-marker.json": "9bf766adc180687183ee7944dccffe86fb3df699db947463e3024567544377cb",
+    "rip_queue/recipes/agency-marker-run.json": "d2f2a5c9bcea46d1b73cad6c8d228fcad736a1dadc0c6e2885aa4745c3bc36e2",
+    "rip_queue/recipes/agency-marker-score.json": "08b840432d0c477b45002f2ea1b43778ceafdced364618af647a88cc2f3ecf97",
+    "rip_queue/studies/agency-spacing.json": "4288c0473d0f43d4f6a229233a281ec7b42b9b52bcd55f82c5c680ce50f3ebfc",
+    "rip_queue/recipes/agency-spacing-run.json": "23bf14eb5cbd48290410f8677533e70897de6c95b967766d150f81521ac4d751",
+    "rip_queue/recipes/agency-spacing-score.json": "3f9e3cccc5e424d17be973708c8b8f23f3b6b1fd6819c8f19148cf35154d9c33",
+    "foundations/agency/regulation/__init__.py": "55b43eaa334c8bf22af5246d1f28990104564d3b163080d8ecc8091e46555f3d",
+    "foundations/agency/regulation/protocol.md": "308cb03360a771a93afc06edef06678e728179f4f1551e411598a9f1aac14bb5",
+    "foundations/agency/regulation/forecast-push.json": "3b7608a24f354669afcc54609cfec6fe99a3912a98a1278bf6dd770238b1a8a7",
+    "foundations/agency/regulation/record.py": "e4d3ba98d548846da00e4006a3424b69957f9668b81772de8bae747803d34616",
+    "foundations/agency/regulation/test_record.py": "0a0d215380914b764d4fbe4f306d5589772bc1b9d46dcc98c561f7a08bd0100a",
+    "foundations/agency/boundaries/port/spacing_study.py": "bc6bddc3c71098979692898213467fc2794050fdcebf6532cfa2ce2e283ae995",
+    "foundations/agency/boundaries/port/spacing.json": "05b1d0b80200b62ae49eb518eb0ba1013dd31f6fe109215a3d3a54054dfd7407",
+    "foundations/agency/boundaries/port/private.md": "7429b243a264bd702be476a448958906a2add8b072be41811672d21ed812d72d",
+    "foundations/agency/boundaries/port/dynamics.md": "38878e1a6eb78d307427c3e4a2d47da69172474ac4b7c321b653db04b33d7f6c",
+    "rip_queue/studies/agency-record.json": "4ca8ba123091c31c970da6547d7a56609280c576db2c46dffcf0fb343c369e53",
+    "rip_queue/recipes/agency-record-run.json": "9059f64518c2168904e16be7347daccbf5e58e9f44137a1bdbf668767d1ef1e4",
+    "rip_queue/recipes/agency-record-score.json": "9e59780aa2377133c91c4ad3cef35406e1e4d5d9e980fe3520d0452ad7319b9e"
+  },
+  "inputs": {
+    "000cff0e99cd44fba6f8e1ab36f3ea04": "80fc47340073330f7229f34c3ef813fa9698b3fe0da6fd84c178af442746f913",
+    "0226f5be9a2742ce9f9fe7d32c56bba3": "d28e1a6da6c7f179ff7b6681fd3afecbd6bdff97e4d6d6a1d00545e200f48cfc",
+    "0325e19b39054d8886be7649e1c65fee": "a9d6ba9e6b03246457df3d0e66f6fa0f05272c10566a7d6641dea0733954da54",
+    "06d165b204c7462ab0b3ff41ed6144c0": "d017691d0ce79e315a29807bbd754d09ef0678492aeb9912e70c3a073800a465",
+    "08b24af0503942ba9f4c7b76898beac2": "0b30bfaeff815c52701baf8da3ef776f5f06c754784afb3196a5094dd029b295",
+    "0b608fabc40d4fcdba291ee637327c68": "2c100a528eab50986ca2454b81c39aceb1693e7da18a1670b14bf4f9fa3fcb00",
+    "0d19531aac0546b9b7eb8926666b974a": "6e0209c38c03198eb1e34849c516aa19bed0687a13078a0d2aba0622749d7d51",
+    "0e23f6ba1bd44184a737e3f9f3f547ff": "9ab7d099ceb1aea0819156764948cb1830ff51213c71facb2bb7c220393efdfb",
+    "10357c1a03ca4d65a9354d4f36bc44a7": "8c1e8050969ae8f93cf74e984eb15a56ca391538cfea2d9e29259e2527388123",
+    "10450a796e0b4c9698dbfb452a627479": "2ac349d929a3dfe64daf6b486926893a2b091491cd8b4a4c63a373c40b85f279",
+    "1047955dd29141aebeff02be47953659": "5cdd57cb9fb9926b99aa2bdcab652218a53471c26a366e47934c572af0a56b52",
+    "10e06cd5b0704c3fb3e88c47f3a475fd": "b788dd170d4cb1938560738031e5896512d110167cce1cb69b2f97b4a1b4c7c6",
+    "1136fd8372ec4171aa04adae32df5813": "08849fb8a69c705974d0c335fb6f08329bec28c62585cb7fe66716ac9db7bc9a",
+    "116b7f01b08d4d3aaafbfe99b5e7d5a7": "d53297b905d7d6130d3490ea0f999b5adeba7cf07a1fd1f3a4d5e64c08f316a6",
+    "11fa60f27edd4147bb82ceac9bc18238": "5397c8416a77cf7561dee7fa3a327d62f2aeeceb76efcb002d084c3a79ee188d",
+    "17f5795cdc6043e0831d51d3b7b5b22b": "3529ceb2536ad3f82234a410744c95ff579140257ae485eba41280dd381625c9",
+    "197d2bd870ef4f369a264c3d601c7c9a": "7d0a436b81b8022a02795191c4772f0b172c3981e8207e5d73c2e7765582e238",
+    "1ade43047f4f4995899fcaf324020436": "719f6adda627f7d600a5fd0236444b35dfffa6f91416e735b3aaf79f9b4b6998",
+    "1b5e51ac113d4b908d9ee59d98a660fe": "2d8cf8b524a6b38741b4f7b1a8d2bfc1d167115b040a40a3c6558f0ded3410b3",
+    "1c649bc9cd064201b1c41e28ee3fe5af": "6141016793c138e415da75bf82283aa6595ff048c32624b7aa95d02135b1950f",
+    "1e0fa1350ea24c1e9607da91a6e9c8c6": "846122153219268892df0697aaa0382a7b66b412c39a1047c0558347f4388591",
+    "1e348b32e7ec4539ae7509fc29202fc8": "bd67ecae9a3287620efe31db5ef8ccb13a346e71a8eaef506113283f00882813",
+    "20b7229f4fa04e65a3d30ed2c1108f7f": "248e254140197fadf870e16a8302c573a527a9a22443069532907431c5d223f1",
+    "217c2620e2aa45a9b09bdae973b0903a": "815b1369114718b83a7002abbb2addf26b0cdb5099d933da73fae9540654f804",
+    "22467e7e0d5e4992927af52dfc5c315d": "b41a11c0c1ec7071065e96c3ca12721417a089dd0be1c4851a0f52f8194ba088",
+    "235027ff09124045890bcc6f140f9eca": "0303524cccc013bf81e8a1784707469db01019e95bca6b9701a841af902bd8eb",
+    "23e39c42eaf74e86bb8fe6dce372bd6d": "72e5235832ea97cb35ddb81df520124145777667a2c29efc95b6c23f54f3b491",
+    "245149b1af3e4c3db73f8afb71482a6e": "b2e60febed0a90671a093913280007e43bd0d7b1fb10f361e0de1017dfaa3453",
+    "250167104f984642a3032070540d3ef5": "dd280c0fd0611d02f6a276c696b3b82cebc45643855650194675b21ced2b795b",
+    "259f11aef3d54656bcef446f28f6b2ee": "49811e2319af78da2df5f2505b3ff1dbac424ec0a59f85aa1f9fe96758197948",
+    "27dcdb41a1224645a17e3a010f3c66d4": "d42d8e2c2f4f972b2f39decdaf034b5d80925a25bd4864437daeacfa8c307efe",
+    "29ead924cd4c4903a965d2dcdbc70c4f": "8d95f16f0c3d96119baa5a7973328d609731ccbb666c5dbe43dfe79a91c8b41d",
+    "2b5800062d7f43d3b95f3b7a428aea5d": "27f672ca64a77a00b62e4a0fb97f44d1a40740a391048a4d78fd68500b745dca",
+    "2d55debc9df2477c969cd353a82a519e": "2967963639d732cac3aefb2df1aaa7b55599eaf2a11c5797fd21ca6acd8684d4",
+    "315882a9a2304630a05d9adb5aa3cc2a": "df51d85ed179265a061efd5f97e00cda3c252e789fe5d49fd5162f6b6eff6c21",
+    "32b478149cc04f1995df7efc6b936a23": "cef551b3be20976d1102db47e133094e3e16c8d137cef9f653c185971950111e",
+    "32ec19aaff224e1e91260c6a96fd0102": "340b7269c60bba7948134413efc380d04bb87bff7095ee97aed311c9d79ce915",
+    "3333af9fcda84c8f9f77f7315450a5f3": "c8654fefb5b9624972f1931a1ca3b083c7fac671f4264749e0b2d347214c8172",
+    "33baa979a5ed4efc9c88d146ee914caa": "00a3e556ec9cc1975e91da102d97b8b1349c86442f438957243cf27a97717649",
+    "351d359c8d1749818a041af0ea431bd5": "4195f76c03e27592637ae1dbfd391f0d1465d37a05ecf0a9caa437976fc5850b",
+    "35f4a76325e440acb0a59d2948577468": "837434af047a21c4554d754b597e236e7fbaa39718a713c841fa4b9a967b682e",
+    "3675ee5ae8cc4c8d8066985be68d2514": "bf17ebd64b0d56882742f1401f762a90f2faea36c59de4896446a2eb70ca7f5e",
+    "3b6bbbd635444f99b0b116a70445f805": "672ecc7c9701d3a6364620caf3143986758e8786976e4061718157a0d1ed1ff4",
+    "3efb8dd7defe431586a7ae0c8daa564e": "329b18a8c7edbc0f55c37e8deb11903bb5f75e3ad42b08faf84f1fd0062fa827",
+    "3f100a612fe84b9eae12374e60c8b6f3": "72d7e03c6471d885eb35ecc7a4d7e80d9051b303fac1e765cd4022550fecf729",
+    "414cd97df9bc4a358f9bda460d36fc75": "fdab3c65918ec27cfdced47627e68c1d1abb3e8f69182be833ba7645d7da48c5",
+    "44f2e10aa043455ea20e949e13e955ac": "a6f82adba9e94d043ac6a2faec93357371406afda50a777c8b7ac25e1ed46057",
+    "460e981789f34a50895d1ff39865b089": "8a0449c0bf64bbb866c45760db79f5470cb419b82eb1794f9dce71ebca3f4ed8",
+    "48f32fe5b3ba419898862ac3c87d427d": "7f1a7814b5f8adf7dbdc7376fc2efb971c822db5792e0fc1eaa2d598446d0d5e",
+    "49507dd1dc974d92b8e65f65cb03dced": "64667b2ba1375f7988cb0d6bc908c6b1cf008aa647664e3bfc1d1dd5e8f2d9c7",
+    "499620e9eaa640fe906284c8022f5a87": "4e84ad86ead44b15a695ad736fe17a20a797a0e8efbe41026e607887be7e06df",
+    "49fc20c445724916a9ac523d3273e505": "22fbb111050eb92eac34669ebe22dd56a5172f6f8593ed4879f6ff3f557b707b",
+    "4d611989ff784471a22347c9ae7a222e": "a9d839575c664c3fe6da40bae50aea117c0e98806425e1d8eef61a590d115d31",
+    "4d8b03217ca74e5287d4174f3ef4681e": "60ce13d64b60bca76cf24c70b9cfde3d376e26bb0c926d5a59f6ae5bbe36599a",
+    "4eafd2194c7e42d9a422459c118d4156": "54d35d06b3d8a3a2359d5f222d97deb0581fe728c5381b0e67c54b9ef734d7d3",
+    "502c336f024740a6adc82d10e943ac30": "19af77ed8c9b8f0c2b7400f85c3447839851ef6f61ed752c490b89c2485e370a",
+    "502deb0cb68140d4a522b3d309d47302": "2e869c9c8f5709cbcc69da3c4993bb37035c66eb64a1b1035cc4f719dc3549c0",
+    "51c70c40559b4e37a6b1be3860ec6445": "adf11a8d285ee3878e54395e8e2500def939b226e9b5d45dfa137decdcf0a89b",
+    "53c362dbb63940349c2e7b5870265a45": "b1700e76bfcec672e1b18fbe8b4227c0f85587aab2785d1f11a0dd20351e8103",
+    "5486cdaa61804711a84ef0bf8241dff2": "59a227a102c5afbae7c593063f0bd8b4612eaddef1ee6bf5818acd5c2de4ac29",
+    "55955e4996db4c1390eb32761d5c2032": "a485c4edd46c1ae6f92879c3562aef96bff8422246173840c385de08d2f16090",
+    "56767a694e25426b837d224f95c614db": "fa23c612a44043a80cd7ebf80f7b936846859fd03a248070bf277851f31b887a",
+    "5dc69ac18e7f42e2bf6bb04fdc09814e": "afd018116fb82de18ce7a787dbb734a8ad3d62a78b7229ec52df5aec77162752",
+    "5e15edea5e1f483cbe41cddae6d7688d": "c6e704de7385af98a22b8b7e3db9c4b28127b5f025defd77ac112d4baaf6bffd",
+    "615e2e65beff41d59a69f2cf60ae4152": "6a744ffd259591be377e9e7aeb34fef5ac82f8186f3cd6e62b1d9004bcd3830d",
+    "61a051eb96514ee4a8111ed1e2574785": "40424c3ddd3bff3f6757d4560cb87b520ef63139c81c8f55f4e2e5f7b4c61083",
+    "6391fcf202f54a64be5965ca8bb4b1e0": "176d5cb05cf7ee619d760100cb3056eb115f1b455efeb92280bb74d094dca8fc",
+    "640a476dacd64eea99db16112b2b4786": "8bc6b04bd765aa9711785018878b6fae665636bb3e4e384d7704efa4d6c85717",
+    "669b33b29fa64b6da549ec3f5949d569": "41388fbc17d3a965dfd3d36679a52e19b10a271312c26df9762affb67ae55c7e",
+    "69d514cd23a24fe6813573c85bb153e0": "a6aae10a428e6e4a39a7fed827e7506b61502a6e7ceb1a6bf1e9699a8613f022",
+    "69e9d0688b264b9ab7ef539417251bc3": "285f4c7533fe00a18c8911f4abbaa74f60438538264f38ed333ac27b6ad6b87a",
+    "6fc294fcc11e41bf977627bab3b4b4a6": "0013a3ab32c4a1cd68aecde6df5f0b676b08df1b7d625a212326654a5f2ea6a9",
+    "7305e16e5cc34c339aefb42e0a6ee70e": "11c2b2e747b8309695743ca073c86a959bdd42085321b6b0f0590940066fb95d",
+    "7422cd8beb9642c895e11ccf230fb411": "f7e8c46d92e73be3c15af631c7a3e03c5a59c1f448ae403cfaeabe51c717ddfe",
+    "748c553e2b4a4d59a966395f3a0add7f": "142fa9ae61b854973a8f7dc7dae05dbd7dd63c1fde1c3c70588acf73f2975fbe",
+    "75ad4e71bea544288b313df259d7842c": "fc46beea439004f595148c0b2adf47cc54465880d97af905b6b07ef06b2438db",
+    "78dce902554b4a9292ace7e070b01430": "b1195887f6610dbb1dd4b26bd602674024c322820af3822cb5e84a2b579bf39c",
+    "791d0c0363514c5382fb91dd34f66c2d": "55d0db1ef7841a8e0eca78ad629e63403b07e333b9f6f1f80aedd145ab38eea2",
+    "79337b64a6e046a1bb50ea9f0a066848": "4169f43fef869952e624f458642e971c8744b3459c29e79f437e238f43dc64b0",
+    "793acebcc49f47c1badd9638b85b617a": "40f42c3dd8da52e233e07f0be340340976ae2a0fb3f3a0e3d23ca44b1c945f35",
+    "7a5b4a98f78b429fa5fdfdf599dea836": "05d814d10fbc7fda027c168442c81ea413135a1f95d56eb2185908c3f82a21a1",
+    "7bba48d0d6be477bae5ab8930c8ad78f": "da7e57ee43c0212465eb7475e668b65e05e27af7274fe71af9577b654a7b54da",
+    "7bd0291b50bb47f4940dd4af3de5a3b5": "cdcd3d0ab4ae16d42e1c17b187d93c23ceffbb1dcd53780d048474ba763b6fad",
+    "7e71d6419576431e8d215c39f20270e8": "aaf540319a7a8369067fb7b7b66edcd1234bb2bc8f2bbe252a25be21f8a736e1",
+    "84626f9761ac4623acdee944f20c1ef3": "322399f31e589ce52e10012354883eb534c0d99335eec13f5a5f263732047acf",
+    "848e0fd223e6403e8d7836c5b344cf52": "0795bcd13c1a92206a0134c86ec86be74e03d3c57e4e64fd590ea838d3f60de7",
+    "888f8164ec2f4f36abda94b41fac09fe": "850eb5eabd5633889e4f777fd590591888aad3b1e1696379cd09fc66aea52482",
+    "8b8f11d0f83f4a23a603e4d3ecdf4e4a": "690f0a9def34ec4d4bcfa84ccc9db673235c9345a31900999bb70c44ec1b86f3",
+    "8c086ba61a944bc2adabbafb9ed03741": "38c6c796f2e46e487a3e07c23ef1d1d28cf192d439d72149c3dc7e64ecd24d9c",
+    "8c807218d58441e4bd7b0c70357121aa": "dfbe5893f04ca2143b0036eb9ee2985dbd81e77056fbf9e2b302cbbeb7f77352",
+    "8cce846cd4634e45abbf4f1ade36b9bf": "6a64ae763230ade2964c23cb111ba0fe084fb609dbf9020384bf1bb8a0be9e40",
+    "8e32f2d9de164aafb6535387c36b6c1f": "6601d334407dc0cd47de1464ae8f245c6f0bd3357c394d74cecb5cb14815325c",
+    "8e64b93826a74cbe8868b66c0a37fe6b": "cb14c6553b116eba220eae09b6e0efc720f04614a6ca9116968b99a368aaf788",
+    "8f49d6fbd0764f61a368a4c81a3a8cdf": "c3a6bdee64b369c83bed949cacf08a83cfb7d493d83d1936d5f2015432b92cdb",
+    "8fffcb24416b458db45a06f1d337fb6d": "69b76730180bccb9656c50ca1a9a4a07463cfed1c19a2a4db426cce33cd30eeb",
+    "919ae12fee9f4755aba558fb8fd5ad12": "952bfbdd4cf97a6bd0520eb64a55e70f0284fe6139fc4d66f5e69bcd0d32add3",
+    "961ad54845824727ae9b564576026640": "3432775d357f2ade0c6a9e42f96d5da341946e1702428881b0c34239bc16cebb",
+    "9911fcd567b2422daafb87c28c758e65": "67a4e5ca272777a83da23f4a9cc1bf83ea78c84309518b00945f472fc472436b",
+    "9b75fd339a6447d492847beb5cf6cd60": "b8f4f859958bafe6dbb5d461cfe5e33e454b1728ff9c079b00be470be22ecfb0",
+    "9c62443b0528468e96a8de13e7902de2": "ac923ef0d4d5187cfbfa95039bb9583221c9a9e093188372f466198b192c3dc0",
+    "9d1335b0b173499382ef6353554742cb": "6a850b710965a7591199eb837e8716dfd16d7c5e5a5b0dcf73000dda6dd8cb54",
+    "9d8ddbdefb2f4610a2d740e266fe68a7": "bd1cd5615cb33999aa7f0bc7cff4e734c461c5ed9ec52d39b1c0b061635b6bb5",
+    "9e17e44c74454663930e74d9357c2aff": "91f2933c4c71b18df5e5526960d9a2fdcec229db5d93b5a23aaff8515853e41e",
+    "9f8586db1a794ba2aff9041e0675d9e8": "183c1db623f4690146a3757876d304395bde1d0c10db3879931157586334b9ec",
+    "a03e67290dbd43b5b60d2c5f1a67028d": "f64cf7509a5fc29c5df5abe65c6cd386740172b166a3d68b27e1cacaf830745c",
+    "a07e0899732f4417a35736ee52cec3d5": "5ce0d16f675f7f8f3e76c65d2ad3888fcffc5011a3724ecd2a586d90c7cf6bf0",
+    "a0cfd19bab1a41969b6b083ce44b0f54": "6e466dca9de3a863ae151dead82dbf6f414b22499d63be37a69dfcf5375b0597",
+    "a4b2b02e06b6422282b7f64c3462d5d6": "0a15f26ccb461db30ee9fe10470831606fb42f65052e3c5813157bf2bcadd2b7",
+    "a4f3410ab754448db2b19756326a1357": "58274d998704a179aa2ac32043a95703d0fe628f6e027b2a8de2ee56b70863ed",
+    "a901d72e8679433a91526757f27c3c96": "626f8ace7eeacb0391b6db2caef66e9870b105dc2cae493ff2bc0ead001fd737",
+    "a9b233ff6cc84cf48de31254b0be4473": "fe7bab38e3e9be7d41ce6d023cc2ecc9da90b3e1f6f542b21c073bffb3ef4cf8",
+    "ab84dec52035499db605d30410f5cd0b": "8f4e1346392236eb28da69086d6614ac593c9efdce37280233b00cdda009fd20",
+    "ace4201468564e329aad40407a8be7b0": "63af53750498bdce9702440227a6b7e61d82adb4594e1337d92614f33ae865c0",
+    "ad55ac3f3e044a7bba94daa3c3089c83": "c0109bb3404e767236ae79f5fc4cab866dcd58c4f8423b363cb1484680a8cc02",
+    "ad7d4389e337434698817a63dd9b2772": "2b15c33a93e9a75ec06f18a440f8560716033150d32d5049b86c47777cc593d2",
+    "ad9f887d2a5b40cbb8a6e318aee11a7f": "b96e04bf4b42d98c6766068ba2fa666a1476edf4a2d5e9c5185b1a6ea8ef7afe",
+    "aed20ef08baf4d24823e41d4fe4f4222": "4eb43d235332799de902f626560983a58950106f18cb66036eb215bc9690fc79",
+    "af2121f802e945bf8aa2736756cfa4a1": "9b6a3e14287bf8d07dc11b23586c728a8f4553161e552bc50894b94ac0fe7f6b",
+    "b3096953c6e34f88961e2ff15b5caf1f": "b2eae1eaf3af7fcb9ea27be852a0eddbfd0548f69e4476f18f79cda9b2eb9b81",
+    "b7af3af50bbe443cada606d5c7a87405": "c7eb2a5303fd16992e3fe3cb385fa42c09b507e0d75d6da80b02849731fcc73a",
+    "b84af1eccc1a456fa9ae2d957278fedd": "1dd16a43d92656737780fe051a644a111da5fc276f63763f0c07ef8d6c6ba5ce",
+    "ba2dbd404e3f4fddbbd9768fc725e070": "b7d99ab0483718b98fff7d1007fef7871cc455289ae8c55042df3c3e53ae6c38",
+    "baf02ae464664b349b6cc66fa4dc5340": "d9c2bdcb62ffce3e6cb755f162e0d19c9d1c082cd8957537c72ec4946238e5c5",
+    "bd42dacb67404aa3974288e8442b6345": "cbf9791b06bd4c0708f2da80abcbf5c2363b9d187008218b55722b3fc85dbeb9",
+    "bde6bd7c744b45b18001ea06a94a1c38": "d22bd2bf0893931a77b83ac122e95bf5d6bc4d9452871b063e1ff9845cb1faa2",
+    "be1ab78395b04592900756e23d49c658": "5ae70c52925a76318810fe1afd89ecc4e6218a3f1ea6d57fa5d3adec3d8080b7",
+    "c159d483525243228649fb8008186219": "fbcb0088fdbe6caaeb9dc87c79a02201b740aa1813c8de0f00d66c0dc660188b",
+    "c1b62ba1fba94cbe81d5ff44128d1add": "26aba89aa06e67a86a92d978e59fa0975102bbbfc188bdba4155eeb369f4c74c",
+    "c2e653fa57b7433bb795f31ba446aecc": "051de387d87986ff3235e48c12345927e75153f1615285479d5cefb9533433e7",
+    "c50a2e79e9b0428d8b68d751b6687d91": "7d149ddd6bc70c011036ca46c8670493da03b0de2b270d70a2c18d066323e2ff",
+    "c57d9b6e9e894c7a9ffb933158c46138": "3e82de94bb459480d01570fa0c64d476d56ab872bcd30e8561abcbb4b30c9751",
+    "c7b91c632cae4bc38919bfff1df69922": "adbf94f82cf3cf5e05692712c50c4611cc3b71dd196b7530b7ac75ab27a39509",
+    "c82a4b664f4a4dce9848065f16d5eaa6": "ccbfc57903e22a48968d9b334b723fd24ce2e0b3eb1e32bc7559235af8825074",
+    "cc0a222a3e1049ddbbe96300ccffba14": "490d1d42a6851f51d2aaed902849dec1eb87e14292afaaa3c7da54d78cc6e022",
+    "cf5c818a923d4a2881bfe39064e5db52": "8ae0870403c36330da9a0e6e8f7a39a650f308dc404002871fbc7319b443d0de",
+    "d16dcc7efa63420a9c8b3ce01a794645": "c9aa44023f98acebf155cd3afdd07da7ca63e7c9a717fc2d7f7dc98abf2facaf",
+    "d1b654cf190c439fa59bc7affe909857": "9ae4034d523faa217ccc573790a230283a758d5f9642fd343cf72427b8866b4f",
+    "d26ee2d5422249f38b41f8178fd9f0e6": "2fbf56bd64ffbad8b60a0205e6064db4a350d6ee13e85e6a231da0389a6a45e8",
+    "d3809098b0ad47a0a388a6204337d79e": "7b5583aea3e95b0b15dde903dbf21f63f146b170eabffcc880c94e1f7a435152",
+    "d3c257e2de8845118339579765cba0da": "27e5a6ef5c3ffa85a96f922308b012ed1eec42c1563d716ca08c682c99a5e61f",
+    "d419792efa854de781defe642c519a12": "06ead6141530cae9c1b29f7520df208128df1b016ebd709a091972d11f734e82",
+    "d7feba739747494c8360bb5fcf19e38c": "d4640cb93495d99e0d7913160028bb8557c28369cd70fb475842939a37f259d5",
+    "d8916aeb94a64e7ca2cfe72f1a0324a4": "3218d60cef52fa9b5bd3db5d36614bc5ef6ac7c59f9728af5b18067857290b0c",
+    "d9f019f21e604350b58d2eb6048247ad": "4badf793178a6a3766450b81fb3b3870f98507dc62e945f2b0fa52ec44d49247",
+    "db2d7dc736f041249081849715c2f9ac": "0136c0fe127537349af2531cc4b0667a070f6bb9dab5d2a707522ecddef73149",
+    "dce3ce15443341deaace96154bed0fcd": "fe3ac21c075cdc19279f5c97242fbfd2e78abf20a40e64d790ef495d96a0d597",
+    "de9c72e1a34e4a7da9ac0d6dee42abc8": "1430670314a1604f76878b244526cd1ae8546e32413026a395ee7a06ef925c70",
+    "df2ce5c3c5ca4a42ad2d2c4e7cdc87ca": "8791e9c3a1db0d29ee6b2b8d2fc76f955ccec2784637c5884bc18321e982ff81",
+    "df6d705439204e9794af56420722603c": "0ba9dadc2e3dd54a9aaf5de3041a31da06dbda71b956a0c6d632a57c7d18ffab",
+    "e1b1148b544845c6a190e1677a1271bb": "1f49b288d06bfe1fd6a54830d8395a042a566d67b455e87575b8824c24062fda",
+    "e2743d263dcc45809e8ebef6a1277693": "fdf40e3c6f5a15f4ee2135c0ff93113d4bf8ebc258ee2651311bd892fdf49b5a",
+    "e3395ccb5d454fcda6716f97784a13b1": "bbc2f14ab64a8de199d6d8da0753619667e84dcfab1d8233d92d31ecad9d4451",
+    "e392da02ae074ff59771a3ea3e862fb8": "92bbb93965b05214727d84ae462be3ff1ca14a9f99d67294848bbc47d86a25a6",
+    "e3d15a915c934267acc49ffe0f686193": "662e22567efe819e0b67c2750bb7ec5e4a13c11a93dc5ae3c78b3d344c7820db",
+    "e53aefde0e3b4353a5514d6369dc98c4": "6af7b3dada55a733454d7d80de2e91f0f9781c348cb9cae4b1bb8b8a05c8a8b7",
+    "e9449c5f1c9a4ff4a61d9a1182254344": "f93bb9c1b82f3a5ed50ca7141f831e6991274975a1805348e51ec02800220816",
+    "eae8b11f013e457aaea1b923605e7d9f": "85a9f39bf0484df81a666c8613649891a1518e50e9fe17d1a89b1bb3dd7a6069",
+    "eb6e3ee381a64ce3857b92ac1eada4ea": "d7b11539607974a35be665351eaf1c52ecf190fa7abb74af96a6db220228871c",
+    "ecbf6b5a8f714303badfad44c398fa70": "ef8b43bc1186398c1e55463fc5d77b1e69394fb2d29e1ae4b62d074780a9e5ea",
+    "ee1b0815356b436fab89427fc63d3194": "f17790f6bac8aef77ea2d5717291f63c7ead7e1a950efa9a6dca6b4964b3cf1b",
+    "ee348dca4d954bc4bd75d99d1ca6a27f": "b70c70a0207a3679351a4b305bf49db13e239413442aaa02c124140f103e4c3b",
+    "ee414009473b424ca403326ecb4ac822": "13c1ebb199d682ea64b36baa4801d92beeaaf0bf20ec4be9d5cfd2b289c9a434",
+    "ef2449b230f04e67a3b355e8c18af4ab": "506c3dffebead2caa2315f060d3f09c6b0f131d298d94423672efb94d4e1751f",
+    "ef91cd01aa45412285277dc8355e33bf": "c2c55c740b14ceabd0e86cf58c824fd4c84966a8e6ee274b323cfe8e296c41ba",
+    "f04db77297ad441c9040f52bff968077": "f96e3a6e1bf9f5023ee264000283cfaa18db6de03b185b7e51e55db283373611",
+    "f135c54e510743ee80ac4c5160ea8e3c": "e2080a0dd16af65fb57b16a22557f150de4a9e5df8c328cdc1e3c263857f2147",
+    "f214d958b7284f3a968c09faf7cc97b9": "6591b4a94a3de059dab6b094d1679d4dc0c494feaf4bdad1b4529f5cbf86c6de",
+    "f8397a77e44845efa46c3f1c8cfd3683": "73de27974f54ad4dfe3c45413b79a82cdede94f4667a9a893c40be494cddebd8",
+    "f87bbfca88d64bfaaa12602dcf57970d": "acb15a19b6f73f073d5c8844945671cd23bf2d740e3f77d1a12c15b2c6f0c933",
+    "f944f30f298842c18ba01ee7e4e187f3": "b16abd78c14b0d140970a9e1512b3c3f4011fe8216c998f6683c4de8c064d8d4",
+    "ff823fe2ade34e378ac2d6f7aa6cc1d5": "f970842061c01cc39383a14cdbdc9e2dae074ae1b5d90006c47ab957ea5ab79f"
+  },
+  "results": {
+    "old-through-192-64": {
+      "mistakes": 13,
+      "flags": []
+    },
+    "old-arms-256-16": {
+      "mistakes": 21,
+      "flags": []
+    },
+    "through-triple-5": {
+      "kind": "through",
+      "label": "triple",
+      "chosen": 5,
+      "size": 256,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        128,
+        128
+      ],
+      "first": [
+        [
+          5,
+          "arms",
+          4
+        ],
+        [
+          573,
+          "arms",
+          998
+        ],
+        [
+          2045,
+          "through",
+          1024
+        ],
+        [
+          2042,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-four-8": {
+      "kind": "through",
+      "label": "four",
+      "chosen": 8,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          8,
+          "arms",
+          4
+        ],
+        [
+          1144,
+          "arms",
+          998
+        ],
+        [
+          2040,
+          "through",
+          1024
+        ],
+        [
+          2039,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-through-48-64": {
+      "mistakes": 3,
+      "flags": []
+    },
+    "arms-four-2": {
+      "kind": "arms",
+      "label": "four",
+      "chosen": 2,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          2,
+          "through",
+          4
+        ],
+        [
+          1138,
+          "through",
+          998
+        ],
+        [
+          2034,
+          "arms",
+          1024
+        ],
+        [
+          2045,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-bit9-0": {
+      "kind": "through",
+      "label": "bit9",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "arms",
+          4
+        ],
+        [
+          71,
+          "arms",
+          998
+        ],
+        [
+          1535,
+          "through",
+          1024
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-arms-1024-64": {
+      "mistakes": 72,
+      "flags": []
+    },
+    "old-through-128-64": {
+      "mistakes": 8,
+      "flags": []
+    },
+    "old-through-768-64": {
+      "mistakes": 54,
+      "flags": []
+    },
+    "through-bit6-0": {
+      "kind": "through",
+      "label": "bit6",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "arms",
+          4
+        ],
+        [
+          135,
+          "arms",
+          998
+        ],
+        [
+          1983,
+          "through",
+          1024
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-triple-3": {
+      "kind": "arms",
+      "label": "triple",
+      "chosen": 3,
+      "size": 256,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        128,
+        128
+      ],
+      "first": [
+        [
+          3,
+          "through",
+          4
+        ],
+        [
+          571,
+          "through",
+          998
+        ],
+        [
+          2043,
+          "arms",
+          1024
+        ],
+        [
+          2044,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-pair-3": {
+      "kind": "arms",
+      "label": "pair",
+      "chosen": 3,
+      "size": 512,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        256,
+        256
+      ],
+      "first": [
+        [
+          3,
+          "through",
+          4
+        ],
+        [
+          287,
+          "through",
+          998
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ],
+        [
+          2044,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-bit2-1": {
+      "kind": "through",
+      "label": "bit2",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          4,
+          "arms",
+          4
+        ],
+        [
+          143,
+          "arms",
+          998
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ],
+        [
+          2043,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-arms-768-64": {
+      "mistakes": 54,
+      "flags": []
+    },
+    "arms-bit9-0": {
+      "kind": "arms",
+      "label": "bit9",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "through",
+          4
+        ],
+        [
+          71,
+          "through",
+          998
+        ],
+        [
+          1535,
+          "arms",
+          1024
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-arms-512-64": {
+      "mistakes": 36,
+      "flags": []
+    },
+    "old-through-384-4": {
+      "mistakes": 31,
+      "flags": []
+    },
+    "through-pair-2": {
+      "kind": "through",
+      "label": "pair",
+      "chosen": 2,
+      "size": 512,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        256,
+        256
+      ],
+      "first": [
+        [
+          2,
+          "arms",
+          4
+        ],
+        [
+          286,
+          "arms",
+          998
+        ],
+        [
+          2046,
+          "through",
+          1024
+        ],
+        [
+          2045,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-bit3-0": {
+      "kind": "through",
+      "label": "bit3",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "arms",
+          4
+        ],
+        [
+          135,
+          "arms",
+          998
+        ],
+        [
+          2039,
+          "through",
+          1024
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-through-128-4": {
+      "mistakes": 10,
+      "flags": []
+    },
+    "old-arms-192-64": {
+      "mistakes": 13,
+      "flags": []
+    },
+    "through-bit3-1": {
+      "kind": "through",
+      "label": "bit3",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          8,
+          "arms",
+          4
+        ],
+        [
+          143,
+          "arms",
+          998
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ],
+        [
+          2039,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-four-10": {
+      "kind": "arms",
+      "label": "four",
+      "chosen": 10,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          10,
+          "through",
+          4
+        ],
+        [
+          1146,
+          "through",
+          998
+        ],
+        [
+          2042,
+          "arms",
+          1024
+        ],
+        [
+          2037,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-arms-384-4": {
+      "mistakes": 31,
+      "flags": []
+    },
+    "through-bit6-1": {
+      "kind": "through",
+      "label": "bit6",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          64,
+          "arms",
+          4
+        ],
+        [
+          199,
+          "arms",
+          998
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ],
+        [
+          1983,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-through-1024-64": {
+      "mistakes": 72,
+      "flags": []
+    },
+    "old-through-64-16": {
+      "mistakes": 5,
+      "flags": []
+    },
+    "old-arms-64-16": {
+      "mistakes": 5,
+      "flags": []
+    },
+    "arms-four-3": {
+      "kind": "arms",
+      "label": "four",
+      "chosen": 3,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          3,
+          "through",
+          4
+        ],
+        [
+          1139,
+          "through",
+          998
+        ],
+        [
+          2035,
+          "arms",
+          1024
+        ],
+        [
+          2044,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-pair-1": {
+      "kind": "through",
+      "label": "pair",
+      "chosen": 1,
+      "size": 512,
+      "slots": 72,
+      "counts": [
+        0,
+        72,
+        0,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        256,
+        256
+      ],
+      "first": [
+        [
+          1,
+          "arms",
+          4
+        ],
+        [
+          285,
+          "arms",
+          998
+        ],
+        [
+          2045,
+          "through",
+          1024
+        ],
+        [
+          2046,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-bit2-1": {
+      "kind": "arms",
+      "label": "bit2",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          4,
+          "through",
+          4
+        ],
+        [
+          143,
+          "through",
+          998
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ],
+        [
+          2043,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-triple-5": {
+      "kind": "arms",
+      "label": "triple",
+      "chosen": 5,
+      "size": 256,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        128,
+        128
+      ],
+      "first": [
+        [
+          5,
+          "through",
+          4
+        ],
+        [
+          573,
+          "through",
+          998
+        ],
+        [
+          2045,
+          "arms",
+          1024
+        ],
+        [
+          2042,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-four-0": {
+      "kind": "arms",
+      "label": "four",
+      "chosen": 0,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          0,
+          "through",
+          4
+        ],
+        [
+          1136,
+          "through",
+          998
+        ],
+        [
+          2032,
+          "arms",
+          1024
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-triple-0": {
+      "kind": "arms",
+      "label": "triple",
+      "chosen": 0,
+      "size": 256,
+      "slots": 72,
+      "counts": [
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        128,
+        128
+      ],
+      "first": [
+        [
+          0,
+          "through",
+          4
+        ],
+        [
+          568,
+          "through",
+          998
+        ],
+        [
+          2040,
+          "arms",
+          1024
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-through-96-64": {
+      "mistakes": 6,
+      "flags": []
+    },
+    "old-through-192-4": {
+      "mistakes": 15,
+      "flags": []
+    },
+    "old-arms-48-64": {
+      "mistakes": 3,
+      "flags": []
+    },
+    "through-triple-7": {
+      "kind": "through",
+      "label": "triple",
+      "chosen": 7,
+      "size": 256,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        128,
+        128
+      ],
+      "first": [
+        [
+          7,
+          "arms",
+          4
+        ],
+        [
+          575,
+          "arms",
+          998
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ],
+        [
+          2040,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-arms-48-4": {
+      "mistakes": 4,
+      "flags": []
+    },
+    "through-four-9": {
+      "kind": "through",
+      "label": "four",
+      "chosen": 9,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          9,
+          "arms",
+          4
+        ],
+        [
+          1145,
+          "arms",
+          998
+        ],
+        [
+          2041,
+          "through",
+          1024
+        ],
+        [
+          2038,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-four-3": {
+      "kind": "through",
+      "label": "four",
+      "chosen": 3,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          3,
+          "arms",
+          4
+        ],
+        [
+          1139,
+          "arms",
+          998
+        ],
+        [
+          2035,
+          "through",
+          1024
+        ],
+        [
+          2044,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-through-512-16": {
+      "mistakes": 36,
+      "flags": []
+    },
+    "arms-four-1": {
+      "kind": "arms",
+      "label": "four",
+      "chosen": 1,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          1,
+          "through",
+          4
+        ],
+        [
+          1137,
+          "through",
+          998
+        ],
+        [
+          2033,
+          "arms",
+          1024
+        ],
+        [
+          2046,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-bit4-1": {
+      "kind": "through",
+      "label": "bit4",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          16,
+          "arms",
+          4
+        ],
+        [
+          151,
+          "arms",
+          998
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ],
+        [
+          2031,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-four-13": {
+      "kind": "arms",
+      "label": "four",
+      "chosen": 13,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          13,
+          "through",
+          4
+        ],
+        [
+          1149,
+          "through",
+          998
+        ],
+        [
+          2045,
+          "arms",
+          1024
+        ],
+        [
+          2034,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-arms-96-16": {
+      "mistakes": 7,
+      "flags": []
+    },
+    "through-four-12": {
+      "kind": "through",
+      "label": "four",
+      "chosen": 12,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          12,
+          "arms",
+          4
+        ],
+        [
+          1148,
+          "arms",
+          998
+        ],
+        [
+          2044,
+          "through",
+          1024
+        ],
+        [
+          2035,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-four-10": {
+      "kind": "through",
+      "label": "four",
+      "chosen": 10,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          10,
+          "arms",
+          4
+        ],
+        [
+          1146,
+          "arms",
+          998
+        ],
+        [
+          2042,
+          "through",
+          1024
+        ],
+        [
+          2037,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-through-768-4": {
+      "mistakes": 63,
+      "flags": []
+    },
+    "old-arms-256-64": {
+      "mistakes": 18,
+      "flags": []
+    },
+    "old-through-48-16": {
+      "mistakes": 3,
+      "flags": []
+    },
+    "arms-bit1-0": {
+      "kind": "arms",
+      "label": "bit1",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "through",
+          4
+        ],
+        [
+          141,
+          "through",
+          998
+        ],
+        [
+          2045,
+          "arms",
+          1024
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-parity-0": {
+      "kind": "through",
+      "label": "parity",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "arms",
+          4
+        ],
+        [
+          143,
+          "arms",
+          998
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-bit1-1": {
+      "kind": "through",
+      "label": "bit1",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          2,
+          "arms",
+          4
+        ],
+        [
+          143,
+          "arms",
+          998
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ],
+        [
+          2045,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-pair-0": {
+      "kind": "arms",
+      "label": "pair",
+      "chosen": 0,
+      "size": 512,
+      "slots": 72,
+      "counts": [
+        72,
+        0,
+        0,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        256,
+        256
+      ],
+      "first": [
+        [
+          0,
+          "through",
+          4
+        ],
+        [
+          284,
+          "through",
+          998
+        ],
+        [
+          2044,
+          "arms",
+          1024
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-four-15": {
+      "kind": "arms",
+      "label": "four",
+      "chosen": 15,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          15,
+          "through",
+          4
+        ],
+        [
+          1151,
+          "through",
+          998
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ],
+        [
+          2032,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-four-7": {
+      "kind": "through",
+      "label": "four",
+      "chosen": 7,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          7,
+          "arms",
+          4
+        ],
+        [
+          1143,
+          "arms",
+          998
+        ],
+        [
+          2039,
+          "through",
+          1024
+        ],
+        [
+          2040,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-four-6": {
+      "kind": "through",
+      "label": "four",
+      "chosen": 6,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          6,
+          "arms",
+          4
+        ],
+        [
+          1142,
+          "arms",
+          998
+        ],
+        [
+          2038,
+          "through",
+          1024
+        ],
+        [
+          2041,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-four-7": {
+      "kind": "arms",
+      "label": "four",
+      "chosen": 7,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          7,
+          "through",
+          4
+        ],
+        [
+          1143,
+          "through",
+          998
+        ],
+        [
+          2039,
+          "arms",
+          1024
+        ],
+        [
+          2040,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-through-32-16": {
+      "mistakes": 2,
+      "flags": []
+    },
+    "through-four-4": {
+      "kind": "through",
+      "label": "four",
+      "chosen": 4,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          4,
+          "arms",
+          4
+        ],
+        [
+          1140,
+          "arms",
+          998
+        ],
+        [
+          2036,
+          "through",
+          1024
+        ],
+        [
+          2043,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-triple-2": {
+      "kind": "arms",
+      "label": "triple",
+      "chosen": 2,
+      "size": 256,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        128,
+        128
+      ],
+      "first": [
+        [
+          2,
+          "through",
+          4
+        ],
+        [
+          570,
+          "through",
+          998
+        ],
+        [
+          2042,
+          "arms",
+          1024
+        ],
+        [
+          2045,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-pair-0": {
+      "kind": "through",
+      "label": "pair",
+      "chosen": 0,
+      "size": 512,
+      "slots": 72,
+      "counts": [
+        72,
+        0,
+        0,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        256,
+        256
+      ],
+      "first": [
+        [
+          0,
+          "arms",
+          4
+        ],
+        [
+          284,
+          "arms",
+          998
+        ],
+        [
+          2044,
+          "through",
+          1024
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-arms-768-4": {
+      "mistakes": 63,
+      "flags": []
+    },
+    "old-arms-128-4": {
+      "mistakes": 10,
+      "flags": []
+    },
+    "through-four-2": {
+      "kind": "through",
+      "label": "four",
+      "chosen": 2,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          2,
+          "arms",
+          4
+        ],
+        [
+          1138,
+          "arms",
+          998
+        ],
+        [
+          2034,
+          "through",
+          1024
+        ],
+        [
+          2045,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-bit6-1": {
+      "kind": "arms",
+      "label": "bit6",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          64,
+          "through",
+          4
+        ],
+        [
+          199,
+          "through",
+          998
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ],
+        [
+          1983,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-parity-0": {
+      "kind": "arms",
+      "label": "parity",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "through",
+          4
+        ],
+        [
+          143,
+          "through",
+          998
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-pair-1": {
+      "kind": "arms",
+      "label": "pair",
+      "chosen": 1,
+      "size": 512,
+      "slots": 72,
+      "counts": [
+        0,
+        72,
+        0,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        256,
+        256
+      ],
+      "first": [
+        [
+          1,
+          "through",
+          4
+        ],
+        [
+          285,
+          "through",
+          998
+        ],
+        [
+          2045,
+          "arms",
+          1024
+        ],
+        [
+          2046,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-through-1024-4": {
+      "mistakes": 85,
+      "flags": []
+    },
+    "arms-four-6": {
+      "kind": "arms",
+      "label": "four",
+      "chosen": 6,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          6,
+          "through",
+          4
+        ],
+        [
+          1142,
+          "through",
+          998
+        ],
+        [
+          2038,
+          "arms",
+          1024
+        ],
+        [
+          2041,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-arms-64-64": {
+      "mistakes": 5,
+      "flags": []
+    },
+    "arms-bit2-0": {
+      "kind": "arms",
+      "label": "bit2",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "through",
+          4
+        ],
+        [
+          139,
+          "through",
+          998
+        ],
+        [
+          2043,
+          "arms",
+          1024
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-bit7-0": {
+      "kind": "through",
+      "label": "bit7",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "arms",
+          4
+        ],
+        [
+          71,
+          "arms",
+          998
+        ],
+        [
+          1919,
+          "through",
+          1024
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-arms-32-4": {
+      "mistakes": 2,
+      "flags": []
+    },
+    "arms-parity-1": {
+      "kind": "arms",
+      "label": "parity",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          1,
+          "through",
+          4
+        ],
+        [
+          142,
+          "through",
+          998
+        ],
+        [
+          2046,
+          "arms",
+          1024
+        ],
+        [
+          2046,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-through-64-4": {
+      "mistakes": 6,
+      "flags": []
+    },
+    "old-through-512-64": {
+      "mistakes": 36,
+      "flags": []
+    },
+    "through-four-11": {
+      "kind": "through",
+      "label": "four",
+      "chosen": 11,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          11,
+          "arms",
+          4
+        ],
+        [
+          1147,
+          "arms",
+          998
+        ],
+        [
+          2043,
+          "through",
+          1024
+        ],
+        [
+          2036,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-arms-1024-4": {
+      "mistakes": 85,
+      "flags": []
+    },
+    "arms-bit5-1": {
+      "kind": "arms",
+      "label": "bit5",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          32,
+          "through",
+          4
+        ],
+        [
+          167,
+          "through",
+          998
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ],
+        [
+          2015,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-parity-1": {
+      "kind": "through",
+      "label": "parity",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          1,
+          "arms",
+          4
+        ],
+        [
+          142,
+          "arms",
+          998
+        ],
+        [
+          2046,
+          "through",
+          1024
+        ],
+        [
+          2046,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-bit10-1": {
+      "kind": "through",
+      "label": "bit10",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        0,
+        1024
+      ],
+      "first": [
+        [
+          1024,
+          "arms",
+          4
+        ],
+        [
+          1095,
+          "arms",
+          998
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ],
+        [
+          1023,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-through-768-16": {
+      "mistakes": 54,
+      "flags": []
+    },
+    "arms-bit5-0": {
+      "kind": "arms",
+      "label": "bit5",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "through",
+          4
+        ],
+        [
+          135,
+          "through",
+          998
+        ],
+        [
+          2015,
+          "arms",
+          1024
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-through-512-4": {
+      "mistakes": 42,
+      "flags": []
+    },
+    "old-arms-32-64": {
+      "mistakes": 2,
+      "flags": []
+    },
+    "arms-bit3-0": {
+      "kind": "arms",
+      "label": "bit3",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "through",
+          4
+        ],
+        [
+          135,
+          "through",
+          998
+        ],
+        [
+          2039,
+          "arms",
+          1024
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-through-384-16": {
+      "mistakes": 27,
+      "flags": []
+    },
+    "through-bit10-0": {
+      "kind": "through",
+      "label": "bit10",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        1024,
+        0
+      ],
+      "first": [
+        [
+          0,
+          "arms",
+          4
+        ],
+        [
+          71,
+          "arms",
+          998
+        ],
+        [
+          1023,
+          "through",
+          1024
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-bit8-1": {
+      "kind": "arms",
+      "label": "bit8",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          256,
+          "through",
+          4
+        ],
+        [
+          327,
+          "through",
+          998
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ],
+        [
+          1791,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-triple-3": {
+      "kind": "through",
+      "label": "triple",
+      "chosen": 3,
+      "size": 256,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        128,
+        128
+      ],
+      "first": [
+        [
+          3,
+          "arms",
+          4
+        ],
+        [
+          571,
+          "arms",
+          998
+        ],
+        [
+          2043,
+          "through",
+          1024
+        ],
+        [
+          2044,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-bit0-1": {
+      "kind": "through",
+      "label": "bit0",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          1,
+          "arms",
+          4
+        ],
+        [
+          143,
+          "arms",
+          998
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ],
+        [
+          2046,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-triple-6": {
+      "kind": "through",
+      "label": "triple",
+      "chosen": 6,
+      "size": 256,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        128,
+        128
+      ],
+      "first": [
+        [
+          6,
+          "arms",
+          4
+        ],
+        [
+          574,
+          "arms",
+          998
+        ],
+        [
+          2046,
+          "through",
+          1024
+        ],
+        [
+          2041,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-through-64-64": {
+      "mistakes": 5,
+      "flags": []
+    },
+    "arms-bit7-0": {
+      "kind": "arms",
+      "label": "bit7",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "through",
+          4
+        ],
+        [
+          71,
+          "through",
+          998
+        ],
+        [
+          1919,
+          "arms",
+          1024
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-bit5-0": {
+      "kind": "through",
+      "label": "bit5",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "arms",
+          4
+        ],
+        [
+          135,
+          "arms",
+          998
+        ],
+        [
+          2015,
+          "through",
+          1024
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-bit7-1": {
+      "kind": "through",
+      "label": "bit7",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          128,
+          "arms",
+          4
+        ],
+        [
+          199,
+          "arms",
+          998
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ],
+        [
+          1919,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-triple-4": {
+      "kind": "through",
+      "label": "triple",
+      "chosen": 4,
+      "size": 256,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        128,
+        128
+      ],
+      "first": [
+        [
+          4,
+          "arms",
+          4
+        ],
+        [
+          572,
+          "arms",
+          998
+        ],
+        [
+          2044,
+          "through",
+          1024
+        ],
+        [
+          2043,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-four-5": {
+      "kind": "arms",
+      "label": "four",
+      "chosen": 5,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          5,
+          "through",
+          4
+        ],
+        [
+          1141,
+          "through",
+          998
+        ],
+        [
+          2037,
+          "arms",
+          1024
+        ],
+        [
+          2042,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-bit9-1": {
+      "kind": "arms",
+      "label": "bit9",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          512,
+          "through",
+          4
+        ],
+        [
+          583,
+          "through",
+          998
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ],
+        [
+          1535,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-bit4-1": {
+      "kind": "arms",
+      "label": "bit4",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          16,
+          "through",
+          4
+        ],
+        [
+          151,
+          "through",
+          998
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ],
+        [
+          2031,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-pair-2": {
+      "kind": "arms",
+      "label": "pair",
+      "chosen": 2,
+      "size": 512,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        256,
+        256
+      ],
+      "first": [
+        [
+          2,
+          "through",
+          4
+        ],
+        [
+          286,
+          "through",
+          998
+        ],
+        [
+          2046,
+          "arms",
+          1024
+        ],
+        [
+          2045,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-bit10-0": {
+      "kind": "arms",
+      "label": "bit10",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        1024,
+        0
+      ],
+      "first": [
+        [
+          0,
+          "through",
+          4
+        ],
+        [
+          71,
+          "through",
+          998
+        ],
+        [
+          1023,
+          "arms",
+          1024
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-bit4-0": {
+      "kind": "through",
+      "label": "bit4",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "arms",
+          4
+        ],
+        [
+          135,
+          "arms",
+          998
+        ],
+        [
+          2031,
+          "through",
+          1024
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-triple-1": {
+      "kind": "through",
+      "label": "triple",
+      "chosen": 1,
+      "size": 256,
+      "slots": 72,
+      "counts": [
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        128,
+        128
+      ],
+      "first": [
+        [
+          1,
+          "arms",
+          4
+        ],
+        [
+          569,
+          "arms",
+          998
+        ],
+        [
+          2041,
+          "through",
+          1024
+        ],
+        [
+          2046,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-bit8-0": {
+      "kind": "through",
+      "label": "bit8",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "arms",
+          4
+        ],
+        [
+          71,
+          "arms",
+          998
+        ],
+        [
+          1791,
+          "through",
+          1024
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-four-0": {
+      "kind": "through",
+      "label": "four",
+      "chosen": 0,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          0,
+          "arms",
+          4
+        ],
+        [
+          1136,
+          "arms",
+          998
+        ],
+        [
+          2032,
+          "through",
+          1024
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-through-256-4": {
+      "mistakes": 21,
+      "flags": []
+    },
+    "old-arms-256-4": {
+      "mistakes": 21,
+      "flags": []
+    },
+    "old-through-96-4": {
+      "mistakes": 7,
+      "flags": []
+    },
+    "through-triple-2": {
+      "kind": "through",
+      "label": "triple",
+      "chosen": 2,
+      "size": 256,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        128,
+        128
+      ],
+      "first": [
+        [
+          2,
+          "arms",
+          4
+        ],
+        [
+          570,
+          "arms",
+          998
+        ],
+        [
+          2042,
+          "through",
+          1024
+        ],
+        [
+          2045,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-triple-7": {
+      "kind": "arms",
+      "label": "triple",
+      "chosen": 7,
+      "size": 256,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        128,
+        128
+      ],
+      "first": [
+        [
+          7,
+          "through",
+          4
+        ],
+        [
+          575,
+          "through",
+          998
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ],
+        [
+          2040,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-triple-1": {
+      "kind": "arms",
+      "label": "triple",
+      "chosen": 1,
+      "size": 256,
+      "slots": 72,
+      "counts": [
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        128,
+        128
+      ],
+      "first": [
+        [
+          1,
+          "through",
+          4
+        ],
+        [
+          569,
+          "through",
+          998
+        ],
+        [
+          2041,
+          "arms",
+          1024
+        ],
+        [
+          2046,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-through-256-64": {
+      "mistakes": 18,
+      "flags": []
+    },
+    "arms-triple-6": {
+      "kind": "arms",
+      "label": "triple",
+      "chosen": 6,
+      "size": 256,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        128,
+        128
+      ],
+      "first": [
+        [
+          6,
+          "through",
+          4
+        ],
+        [
+          574,
+          "through",
+          998
+        ],
+        [
+          2046,
+          "arms",
+          1024
+        ],
+        [
+          2041,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-four-14": {
+      "kind": "through",
+      "label": "four",
+      "chosen": 14,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          14,
+          "arms",
+          4
+        ],
+        [
+          1150,
+          "arms",
+          998
+        ],
+        [
+          2046,
+          "through",
+          1024
+        ],
+        [
+          2033,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-arms-48-16": {
+      "mistakes": 3,
+      "flags": []
+    },
+    "old-through-32-4": {
+      "mistakes": 2,
+      "flags": []
+    },
+    "old-arms-96-4": {
+      "mistakes": 7,
+      "flags": []
+    },
+    "through-bit5-1": {
+      "kind": "through",
+      "label": "bit5",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          32,
+          "arms",
+          4
+        ],
+        [
+          167,
+          "arms",
+          998
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ],
+        [
+          2015,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-through-96-16": {
+      "mistakes": 7,
+      "flags": []
+    },
+    "through-bit8-1": {
+      "kind": "through",
+      "label": "bit8",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          256,
+          "arms",
+          4
+        ],
+        [
+          327,
+          "arms",
+          998
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ],
+        [
+          1791,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-four-5": {
+      "kind": "through",
+      "label": "four",
+      "chosen": 5,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          5,
+          "arms",
+          4
+        ],
+        [
+          1141,
+          "arms",
+          998
+        ],
+        [
+          2037,
+          "through",
+          1024
+        ],
+        [
+          2042,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-four-13": {
+      "kind": "through",
+      "label": "four",
+      "chosen": 13,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          13,
+          "arms",
+          4
+        ],
+        [
+          1149,
+          "arms",
+          998
+        ],
+        [
+          2045,
+          "through",
+          1024
+        ],
+        [
+          2034,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-arms-64-4": {
+      "mistakes": 6,
+      "flags": []
+    },
+    "arms-bit0-0": {
+      "kind": "arms",
+      "label": "bit0",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "through",
+          4
+        ],
+        [
+          142,
+          "through",
+          998
+        ],
+        [
+          2046,
+          "arms",
+          1024
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-through-128-16": {
+      "mistakes": 10,
+      "flags": []
+    },
+    "arms-four-8": {
+      "kind": "arms",
+      "label": "four",
+      "chosen": 8,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          8,
+          "through",
+          4
+        ],
+        [
+          1144,
+          "through",
+          998
+        ],
+        [
+          2040,
+          "arms",
+          1024
+        ],
+        [
+          2039,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "tests": {
+      "tests": 25,
+      "flags": []
+    },
+    "arms-four-14": {
+      "kind": "arms",
+      "label": "four",
+      "chosen": 14,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          14,
+          "through",
+          4
+        ],
+        [
+          1150,
+          "through",
+          998
+        ],
+        [
+          2046,
+          "arms",
+          1024
+        ],
+        [
+          2033,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-arms-384-16": {
+      "mistakes": 27,
+      "flags": []
+    },
+    "old-through-384-64": {
+      "mistakes": 27,
+      "flags": []
+    },
+    "old-arms-96-64": {
+      "mistakes": 6,
+      "flags": []
+    },
+    "arms-four-4": {
+      "kind": "arms",
+      "label": "four",
+      "chosen": 4,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          4,
+          "through",
+          4
+        ],
+        [
+          1140,
+          "through",
+          998
+        ],
+        [
+          2036,
+          "arms",
+          1024
+        ],
+        [
+          2043,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-bit1-0": {
+      "kind": "through",
+      "label": "bit1",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "arms",
+          4
+        ],
+        [
+          141,
+          "arms",
+          998
+        ],
+        [
+          2045,
+          "through",
+          1024
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-bit4-0": {
+      "kind": "arms",
+      "label": "bit4",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "through",
+          4
+        ],
+        [
+          135,
+          "through",
+          998
+        ],
+        [
+          2031,
+          "arms",
+          1024
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-bit0-1": {
+      "kind": "arms",
+      "label": "bit0",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          1,
+          "through",
+          4
+        ],
+        [
+          143,
+          "through",
+          998
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ],
+        [
+          2046,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-four-1": {
+      "kind": "through",
+      "label": "four",
+      "chosen": 1,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          1,
+          "arms",
+          4
+        ],
+        [
+          1137,
+          "arms",
+          998
+        ],
+        [
+          2033,
+          "through",
+          1024
+        ],
+        [
+          2046,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-bit10-1": {
+      "kind": "arms",
+      "label": "bit10",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        0,
+        1024
+      ],
+      "first": [
+        [
+          1024,
+          "through",
+          4
+        ],
+        [
+          1095,
+          "through",
+          998
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ],
+        [
+          1023,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-bit0-0": {
+      "kind": "through",
+      "label": "bit0",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "arms",
+          4
+        ],
+        [
+          142,
+          "arms",
+          998
+        ],
+        [
+          2046,
+          "through",
+          1024
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-bit1-1": {
+      "kind": "arms",
+      "label": "bit1",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          2,
+          "through",
+          4
+        ],
+        [
+          143,
+          "through",
+          998
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ],
+        [
+          2045,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-arms-128-64": {
+      "mistakes": 8,
+      "flags": []
+    },
+    "arms-bit3-1": {
+      "kind": "arms",
+      "label": "bit3",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          8,
+          "through",
+          4
+        ],
+        [
+          143,
+          "through",
+          998
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ],
+        [
+          2039,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-arms-384-64": {
+      "mistakes": 27,
+      "flags": []
+    },
+    "arms-triple-4": {
+      "kind": "arms",
+      "label": "triple",
+      "chosen": 4,
+      "size": 256,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        128,
+        128
+      ],
+      "first": [
+        [
+          4,
+          "through",
+          4
+        ],
+        [
+          572,
+          "through",
+          998
+        ],
+        [
+          2044,
+          "arms",
+          1024
+        ],
+        [
+          2043,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-bit9-1": {
+      "kind": "through",
+      "label": "bit9",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          512,
+          "arms",
+          4
+        ],
+        [
+          583,
+          "arms",
+          998
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ],
+        [
+          1535,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-four-12": {
+      "kind": "arms",
+      "label": "four",
+      "chosen": 12,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          12,
+          "through",
+          4
+        ],
+        [
+          1148,
+          "through",
+          998
+        ],
+        [
+          2044,
+          "arms",
+          1024
+        ],
+        [
+          2035,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-arms-512-16": {
+      "mistakes": 36,
+      "flags": []
+    },
+    "old-arms-32-16": {
+      "mistakes": 2,
+      "flags": []
+    },
+    "old-arms-128-16": {
+      "mistakes": 10,
+      "flags": []
+    },
+    "through-pair-3": {
+      "kind": "through",
+      "label": "pair",
+      "chosen": 3,
+      "size": 512,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        256,
+        256
+      ],
+      "first": [
+        [
+          3,
+          "arms",
+          4
+        ],
+        [
+          287,
+          "arms",
+          998
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ],
+        [
+          2044,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-triple-0": {
+      "kind": "through",
+      "label": "triple",
+      "chosen": 0,
+      "size": 256,
+      "slots": 72,
+      "counts": [
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        128,
+        128
+      ],
+      "first": [
+        [
+          0,
+          "arms",
+          4
+        ],
+        [
+          568,
+          "arms",
+          998
+        ],
+        [
+          2040,
+          "through",
+          1024
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-through-48-4": {
+      "mistakes": 4,
+      "flags": []
+    },
+    "old-arms-768-16": {
+      "mistakes": 54,
+      "flags": []
+    },
+    "old-arms-512-4": {
+      "mistakes": 42,
+      "flags": []
+    },
+    "old-through-1024-16": {
+      "mistakes": 72,
+      "flags": []
+    },
+    "arms-four-11": {
+      "kind": "arms",
+      "label": "four",
+      "chosen": 11,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          11,
+          "through",
+          4
+        ],
+        [
+          1147,
+          "through",
+          998
+        ],
+        [
+          2043,
+          "arms",
+          1024
+        ],
+        [
+          2036,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-bit8-0": {
+      "kind": "arms",
+      "label": "bit8",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "through",
+          4
+        ],
+        [
+          71,
+          "through",
+          998
+        ],
+        [
+          1791,
+          "arms",
+          1024
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-arms-192-16": {
+      "mistakes": 15,
+      "flags": []
+    },
+    "arms-bit7-1": {
+      "kind": "arms",
+      "label": "bit7",
+      "chosen": 1,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        0,
+        72
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          128,
+          "through",
+          4
+        ],
+        [
+          199,
+          "through",
+          998
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ],
+        [
+          1919,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-four-9": {
+      "kind": "arms",
+      "label": "four",
+      "chosen": 9,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          9,
+          "through",
+          4
+        ],
+        [
+          1145,
+          "through",
+          998
+        ],
+        [
+          2041,
+          "arms",
+          1024
+        ],
+        [
+          2038,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-four-15": {
+      "kind": "through",
+      "label": "four",
+      "chosen": 15,
+      "size": 128,
+      "slots": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72
+      ],
+      "lower": 64,
+      "blind": [
+        64,
+        64
+      ],
+      "first": [
+        [
+          15,
+          "arms",
+          4
+        ],
+        [
+          1151,
+          "arms",
+          998
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ],
+        [
+          2032,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "arms-bit6-0": {
+      "kind": "arms",
+      "label": "bit6",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "through",
+          4
+        ],
+        [
+          135,
+          "through",
+          998
+        ],
+        [
+          1983,
+          "arms",
+          1024
+        ],
+        [
+          2047,
+          "arms",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "through-bit2-0": {
+      "kind": "through",
+      "label": "bit2",
+      "chosen": 0,
+      "size": 1024,
+      "slots": 72,
+      "counts": [
+        72,
+        0
+      ],
+      "lower": 72,
+      "blind": [
+        512,
+        512
+      ],
+      "first": [
+        [
+          0,
+          "arms",
+          4
+        ],
+        [
+          139,
+          "arms",
+          998
+        ],
+        [
+          2043,
+          "through",
+          1024
+        ],
+        [
+          2047,
+          "through",
+          1024
+        ]
+      ],
+      "flags": []
+    },
+    "old-through-256-16": {
+      "mistakes": 21,
+      "flags": []
+    },
+    "old-through-192-16": {
+      "mistakes": 15,
+      "flags": []
+    },
+    "old-arms-192-4": {
+      "mistakes": 15,
+      "flags": []
+    },
+    "old-through-32-64": {
+      "mistakes": 2,
+      "flags": []
+    },
+    "old-arms-1024-16": {
+      "mistakes": 72,
+      "flags": []
+    }
+  },
+  "audit": {
+    "flags": [],
+    "risks": [
+      {
+        "g": "1/2",
+        "symmetric": "9/256",
+        "erasure": "9/256",
+        "late": "9/256",
+        "revealed": null,
+        "met": true
+      },
+      {
+        "g": "3/5",
+        "symmetric": "27/640",
+        "erasure": "27/640",
+        "late": "9/256",
+        "revealed": "9/128",
+        "met": true
+      },
+      {
+        "g": "3/4",
+        "symmetric": "27/512",
+        "erasure": "27/512",
+        "late": "9/256",
+        "revealed": "9/128",
+        "met": true
+      },
+      {
+        "g": "4/5",
+        "symmetric": "9/160",
+        "erasure": "9/160",
+        "late": "9/256",
+        "revealed": "9/128",
+        "met": true
+      },
+      {
+        "g": "8/9",
+        "symmetric": "1/16",
+        "erasure": "1/16",
+        "late": "9/256",
+        "revealed": "9/128",
+        "met": true
+      },
+      {
+        "g": "9/10",
+        "symmetric": "81/1280",
+        "erasure": "81/1280",
+        "late": "9/256",
+        "revealed": "9/128",
+        "met": false
+      },
+      {
+        "g": "1",
+        "symmetric": "9/128",
+        "erasure": "9/128",
+        "late": "9/256",
+        "revealed": "9/128",
+        "met": false
+      }
+    ],
+    "groups": {
+      "bit0": {
+        "size": 1024,
+        "lower": 72,
+        "parity": 72
+      },
+      "bit1": {
+        "size": 1024,
+        "lower": 72,
+        "parity": 72
+      },
+      "bit2": {
+        "size": 1024,
+        "lower": 72,
+        "parity": 72
+      },
+      "bit3": {
+        "size": 1024,
+        "lower": 72,
+        "parity": 72
+      },
+      "bit4": {
+        "size": 1024,
+        "lower": 72,
+        "parity": 72
+      },
+      "bit5": {
+        "size": 1024,
+        "lower": 72,
+        "parity": 72
+      },
+      "bit6": {
+        "size": 1024,
+        "lower": 72,
+        "parity": 72
+      },
+      "bit7": {
+        "size": 1024,
+        "lower": 72,
+        "parity": 72
+      },
+      "bit8": {
+        "size": 1024,
+        "lower": 72,
+        "parity": 72
+      },
+      "bit9": {
+        "size": 1024,
+        "lower": 72,
+        "parity": 72
+      },
+      "bit10": {
+        "size": 1024,
+        "lower": 72,
+        "parity": 72
+      },
+      "parity": {
+        "size": 1024,
+        "lower": 72,
+        "parity": 72
+      },
+      "pair": {
+        "size": 512,
+        "lower": 72,
+        "parity": 72
+      },
+      "triple": {
+        "size": 256,
+        "lower": 72,
+        "parity": 72
+      },
+      "four": {
+        "size": 128,
+        "lower": 64,
+        "parity": 72
+      }
+    },
+    "quantum": [
+      {
+        "square": "0",
+        "phase": 0.0,
+        "optimal": 0.0703125,
+        "fixed_error": 0.0703125,
+        "met": false,
+        "flags": [],
+        "channel": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "success": 1.0,
+        "fixed": 1.0,
+        "trace": 1.0,
+        "overlap": 0.0
+      },
+      {
+        "square": "0",
+        "phase": 0.7,
+        "optimal": 0.0703125,
+        "fixed_error": 0.07031249999999999,
+        "met": false,
+        "flags": [],
+        "channel": [
+          [
+            0.0,
+            0.9999999999999998
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "success": 0.9999999999999999,
+        "fixed": 0.9999999999999999,
+        "trace": 1.0,
+        "overlap": 0.0
+      },
+      {
+        "square": "0",
+        "phase": 2.4,
+        "optimal": 0.0703125,
+        "fixed_error": 0.07031249999999999,
+        "met": false,
+        "flags": [],
+        "channel": [
+          [
+            0.0,
+            0.9999999999999998
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "success": 0.9999999999999999,
+        "fixed": 0.9999999999999999,
+        "trace": 1.0,
+        "overlap": 0.0
+      },
+      {
+        "square": "1/4",
+        "phase": 0.0,
+        "optimal": 0.0656024556017967,
+        "fixed_error": 0.0615234375,
+        "met": false,
+        "flags": [],
+        "channel": [
+          [
+            0.06698729810778069,
+            0.9330127018922196
+          ],
+          [
+            0.9330127018922196,
+            0.06698729810778069
+          ]
+        ],
+        "success": 0.9330127018922196,
+        "fixed": 0.875,
+        "trace": 0.9330127018922193,
+        "overlap": 0.5
+      },
+      {
+        "square": "1/4",
+        "phase": 0.7,
+        "optimal": 0.0656024556017967,
+        "fixed_error": 0.0615234375,
+        "met": false,
+        "flags": [],
+        "channel": [
+          [
+            0.06698729810778066,
+            0.9330127018922199
+          ],
+          [
+            0.9330127018922196,
+            0.06698729810778072
+          ]
+        ],
+        "success": 0.9330127018922197,
+        "fixed": 0.875,
+        "trace": 0.9330127018922194,
+        "overlap": 0.5
+      },
+      {
+        "square": "1/4",
+        "phase": 2.4,
+        "optimal": 0.0656024556017967,
+        "fixed_error": 0.061523437499999986,
+        "met": false,
+        "flags": [],
+        "channel": [
+          [
+            0.06698729810778066,
+            0.9330127018922199
+          ],
+          [
+            0.9330127018922196,
+            0.06698729810778069
+          ]
+        ],
+        "success": 0.9330127018922197,
+        "fixed": 0.8749999999999998,
+        "trace": 0.9330127018922193,
+        "overlap": 0.5
+      },
+      {
+        "square": "319999/810000",
+        "phase": 0.0,
+        "optimal": 0.0625000279017715,
+        "fixed_error": 0.05642365451388889,
+        "met": false,
+        "flags": [],
+        "channel": [
+          [
+            0.1111107142859168,
+            0.8888892857140835
+          ],
+          [
+            0.8888892857140835,
+            0.11111071428591676
+          ]
+        ],
+        "success": 0.8888892857140835,
+        "fixed": 0.8024697530864198,
+        "trace": 0.8888892857140832,
+        "overlap": 0.62853837896119
+      },
+      {
+        "square": "319999/810000",
+        "phase": 0.7,
+        "optimal": 0.06250002790177152,
+        "fixed_error": 0.05642365451388889,
+        "met": false,
+        "flags": [],
+        "channel": [
+          [
+            0.1111107142859168,
+            0.888889285714084
+          ],
+          [
+            0.8888892857140835,
+            0.11111071428591673
+          ]
+        ],
+        "success": 0.8888892857140838,
+        "fixed": 0.8024697530864198,
+        "trace": 0.8888892857140832,
+        "overlap": 0.62853837896119
+      },
+      {
+        "square": "319999/810000",
+        "phase": 2.4,
+        "optimal": 0.0625000279017715,
+        "fixed_error": 0.05642365451388889,
+        "met": false,
+        "flags": [],
+        "channel": [
+          [
+            0.11111071428591665,
+            0.8888892857140838
+          ],
+          [
+            0.8888892857140835,
+            0.1111107142859168
+          ]
+        ],
+        "success": 0.8888892857140837,
+        "fixed": 0.8024697530864198,
+        "trace": 0.8888892857140833,
+        "overlap": 0.62853837896119
+      },
+      {
+        "square": "32/81",
+        "phase": 0.0,
+        "optimal": 0.06250000000000001,
+        "fixed_error": 0.05642361111111111,
+        "met": true,
+        "flags": [],
+        "channel": [
+          [
+            0.11111111111111113,
+            0.8888888888888891
+          ],
+          [
+            0.8888888888888891,
+            0.11111111111111113
+          ]
+        ],
+        "success": 0.8888888888888891,
+        "fixed": 0.8024691358024691,
+        "trace": 0.8888888888888888,
+        "overlap": 0.6285393610547089
+      },
+      {
+        "square": "32/81",
+        "phase": 0.7,
+        "optimal": 0.06250000000000001,
+        "fixed_error": 0.056423611111111105,
+        "met": true,
+        "flags": [],
+        "channel": [
+          [
+            0.1111111111111111,
+            0.8888888888888891
+          ],
+          [
+            0.8888888888888891,
+            0.11111111111111113
+          ]
+        ],
+        "success": 0.8888888888888891,
+        "fixed": 0.802469135802469,
+        "trace": 0.8888888888888888,
+        "overlap": 0.6285393610547089
+      },
+      {
+        "square": "32/81",
+        "phase": 2.4,
+        "optimal": 0.06250000000000001,
+        "fixed_error": 0.056423611111111105,
+        "met": true,
+        "flags": [],
+        "channel": [
+          [
+            0.1111111111111111,
+            0.8888888888888891
+          ],
+          [
+            0.8888888888888891,
+            0.11111111111111113
+          ]
+        ],
+        "success": 0.8888888888888891,
+        "fixed": 0.802469135802469,
+        "trace": 0.8888888888888888,
+        "overlap": 0.6285393610547089
+      },
+      {
+        "square": "106667/270000",
+        "phase": 0.0,
+        "optimal": 0.06249997209820006,
+        "fixed_error": 0.05642356770833333,
+        "met": true,
+        "flags": [],
+        "channel": [
+          [
+            0.11111150793671044,
+            0.8888884920632899
+          ],
+          [
+            0.8888884920632897,
+            0.11111150793671033
+          ]
+        ],
+        "success": 0.8888884920632898,
+        "fixed": 0.8024685185185185,
+        "trace": 0.8888884920632896,
+        "overlap": 0.6285403431466933
+      },
+      {
+        "square": "106667/270000",
+        "phase": 0.7,
+        "optimal": 0.06249997209820006,
+        "fixed_error": 0.05642356770833333,
+        "met": true,
+        "flags": [],
+        "channel": [
+          [
+            0.1111115079367104,
+            0.8888884920632899
+          ],
+          [
+            0.8888884920632897,
+            0.11111150793671033
+          ]
+        ],
+        "success": 0.8888884920632898,
+        "fixed": 0.8024685185185185,
+        "trace": 0.8888884920632896,
+        "overlap": 0.6285403431466933
+      },
+      {
+        "square": "106667/270000",
+        "phase": 2.4,
+        "optimal": 0.06249997209820006,
+        "fixed_error": 0.05642356770833333,
+        "met": true,
+        "flags": [],
+        "channel": [
+          [
+            0.11111150793671044,
+            0.8888884920632899
+          ],
+          [
+            0.8888884920632897,
+            0.11111150793671029
+          ]
+        ],
+        "success": 0.8888884920632898,
+        "fixed": 0.8024685185185185,
+        "trace": 0.8888884920632896,
+        "overlap": 0.6285403431466933
+      },
+      {
+        "square": "1/2",
+        "phase": 0.0,
+        "optimal": 0.06001547277608956,
+        "fixed_error": 0.052734375,
+        "met": true,
+        "flags": [],
+        "channel": [
+          [
+            0.14644660940672624,
+            0.8535533905932737
+          ],
+          [
+            0.8535533905932737,
+            0.1464466094067263
+          ]
+        ],
+        "success": 0.8535533905932737,
+        "fixed": 0.75,
+        "trace": 0.8535533905932737,
+        "overlap": 0.7071067811865476
+      },
+      {
+        "square": "1/2",
+        "phase": 0.7,
+        "optimal": 0.06001547277608957,
+        "fixed_error": 0.05273437499999999,
+        "met": true,
+        "flags": [],
+        "channel": [
+          [
+            0.1464466094067262,
+            0.853553390593274
+          ],
+          [
+            0.8535533905932737,
+            0.14644660940672624
+          ]
+        ],
+        "success": 0.8535533905932738,
+        "fixed": 0.7499999999999999,
+        "trace": 0.8535533905932737,
+        "overlap": 0.7071067811865476
+      },
+      {
+        "square": "1/2",
+        "phase": 2.4,
+        "optimal": 0.06001547277608956,
+        "fixed_error": 0.052734375,
+        "met": true,
+        "flags": [],
+        "channel": [
+          [
+            0.1464466094067262,
+            0.8535533905932737
+          ],
+          [
+            0.8535533905932737,
+            0.1464466094067263
+          ]
+        ],
+        "success": 0.8535533905932737,
+        "fixed": 0.75,
+        "trace": 0.8535533905932737,
+        "overlap": 0.7071067811865476
+      },
+      {
+        "square": "3/4",
+        "phase": 0.0,
+        "optimal": 0.05273437500000001,
+        "fixed_error": 0.0439453125,
+        "met": true,
+        "flags": [],
+        "channel": [
+          [
+            0.25,
+            0.7500000000000001
+          ],
+          [
+            0.7500000000000001,
+            0.24999999999999994
+          ]
+        ],
+        "success": 0.7500000000000001,
+        "fixed": 0.625,
+        "trace": 0.75,
+        "overlap": 0.8660254037844386
+      },
+      {
+        "square": "3/4",
+        "phase": 0.7,
+        "optimal": 0.052734375000000014,
+        "fixed_error": 0.0439453125,
+        "met": true,
+        "flags": [],
+        "channel": [
+          [
+            0.25,
+            0.7500000000000003
+          ],
+          [
+            0.7500000000000001,
+            0.2499999999999999
+          ]
+        ],
+        "success": 0.7500000000000002,
+        "fixed": 0.625,
+        "trace": 0.75,
+        "overlap": 0.8660254037844386
+      },
+      {
+        "square": "3/4",
+        "phase": 2.4,
+        "optimal": 0.05273437500000001,
+        "fixed_error": 0.0439453125,
+        "met": true,
+        "flags": [],
+        "channel": [
+          [
+            0.2499999999999999,
+            0.7500000000000001
+          ],
+          [
+            0.7500000000000001,
+            0.25
+          ]
+        ],
+        "success": 0.7500000000000001,
+        "fixed": 0.625,
+        "trace": 0.75,
+        "overlap": 0.8660254037844386
+      },
+      {
+        "square": "1",
+        "phase": 0.0,
+        "optimal": 0.03515625,
+        "fixed_error": 0.03515625,
+        "met": true,
+        "flags": [],
+        "channel": [
+          [
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "success": 0.5,
+        "fixed": 0.5,
+        "trace": 0.5,
+        "overlap": 1.0
+      },
+      {
+        "square": "1",
+        "phase": 0.7,
+        "optimal": 0.03515625,
+        "fixed_error": 0.03515625,
+        "met": true,
+        "flags": [],
+        "channel": [
+          [
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "success": 0.5,
+        "fixed": 0.5,
+        "trace": 0.5,
+        "overlap": 1.0
+      },
+      {
+        "square": "1",
+        "phase": 2.4,
+        "optimal": 0.03515625,
+        "fixed_error": 0.03515625,
+        "met": true,
+        "flags": [],
+        "channel": [
+          [
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "success": 0.5,
+        "fixed": 0.5,
+        "trace": 0.5,
+        "overlap": 1.0
+      }
+    ],
+    "routes": [
+      {
+        "distance": 1,
+        "close": 0,
+        "received": [
+          0,
+          0
+        ],
+        "risk": "9/256"
+      },
+      {
+        "distance": 1,
+        "close": 1,
+        "received": [
+          0,
+          1
+        ],
+        "risk": "9/128"
+      },
+      {
+        "distance": 4,
+        "close": 3,
+        "received": [
+          0,
+          0
+        ],
+        "risk": "9/256"
+      },
+      {
+        "distance": 4,
+        "close": 4,
+        "received": [
+          0,
+          1
+        ],
+        "risk": "9/128"
+      },
+      {
+        "distance": 17,
+        "close": 16,
+        "received": [
+          0,
+          0
+        ],
+        "risk": "9/256"
+      },
+      {
+        "distance": 17,
+        "close": 17,
+        "received": [
+          0,
+          1
+        ],
+        "risk": "9/128"
+      },
+      {
+        "distance": 64,
+        "close": 63,
+        "received": [
+          0,
+          0
+        ],
+        "risk": "9/256"
+      },
+      {
+        "distance": 64,
+        "close": 64,
+        "received": [
+          0,
+          1
+        ],
+        "risk": "9/128"
+      }
+    ],
+    "old": 66,
+    "tests": 25
+  },
+  "flags": {}
+}
