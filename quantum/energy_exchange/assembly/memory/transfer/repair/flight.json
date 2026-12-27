@@ -1,0 +1,3100 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/flight_study.py": "142646211cd0158d4ad853eeb5ea08cab3a8df6580c11c2a0081076a77f29318",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/__init__.py": "fa7da449e13a4ef6d88a9461f45e287baf5c986bb7e9c13345f6747acfa41c2b",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/protocol.md": "8f4430da040a34b84ff4bfca774c4a7c838661d42355cb8e966b06602c151aa9",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/plan-push.json": "7f2a5e6e6414b55e211fb4dad1dd68be1ca5e5e3bb672bbb6049c14746cbbf26",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/block.py": "b03d7a4efbbea57658068407f14686c94827e8d987f442ad3dd20a976816bf75",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/test_block.py": "ad6edf301938fefe20d7322eee0509f38d787792d156a322cbe2064a268e1215",
+    "quantum/energy_exchange/assembly/memory/transfer/channel.py": "26f8ae6f2b0926c073d1bdac631f5e88718e20332ec80c7a757741a9e024db8b",
+    "quantum/energy_exchange/assembly/memory/transfer/passage.py": "acba62b890c312fd220b148d1196313ac9ecf730c949415fdc9d154f3b1bb773",
+    "quantum/energy_exchange/assembly/memory/transfer/dependence.json": "924d7dc3f3623e3ed553f598a674551c56ba79a3338c2ce76caae8e50354cbc8",
+    "quantum/energy_exchange/assembly/memory/transfer/handoff.json": "966af7868ae4ee645aa09c03c34da69b7c89a53e6ec812f5c44e253d5cae62bb",
+    "rip_queue/studies/repair-block.json": "d5140138b861e2b7cbc2063c5514bc39dd482fcdea388147fef6ce578e242f05",
+    "rip_queue/recipes/repair-block-run.json": "1fb6baefc911e4c83c442e79997095f36689912c4140f4ac7b193f726133fd57",
+    "rip_queue/recipes/repair-block-score.json": "910ccdc605fce3032b0989bc2af3cac15c3358d569d2ec7ad11b1a6224d4d757",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/block_study.py": "77b1b3e6848d846e16516e1a628b9514fefad7620597c800aed973d6792d0cc7",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/block.json": "360fc215561b412d41d284b574c4576be782c9aacf91472ddd5cabc747051387",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/test_flight.py": "084af5b160e8583dd442096d279e61920dbd165d84852d4eca25753c2c1de111",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/flight.py": "d4bcb1369f509279f5042309555889a525527b41b07a38f3c9c8083aa35827bd",
+    "quantum/energy_exchange/assembly/memory/transfer/ring.py": "3bc8aef0ee0606af3ef775f23353cb28de4625d19a4034e6f1a3b740cebb28b7",
+    "quantum/energy_exchange/assembly/memory/transfer/handoff.py": "d0f4b81181954c34dcfe346653ca2adc3d3219fcec9f63644fcad5b41a4462c2",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry.py": "138e30d5b8afff1a6ddbb5d52c21a91e08db812dd492065e83d435896c87e07c",
+    "quantum/energy_exchange/assembly/memory/transfer/dependence.py": "d5aff625bfefacf77a741079d201e3de66b539da9741cca31a51d65c764d8f99",
+    "quantum/energy_exchange/assembly/memory/transfer/test_dependence.py": "0dc5fee6f29ebea3e2ee50de846b1d57a452aaac62d1e1061731f6a0737a4f12",
+    "quantum/energy_exchange/assembly/memory/transfer/handoff_study.py": "18dd7da14987e16f270a604b23b924ad0254eb97748cbafe1fa41f202e17a359",
+    "quantum/energy_exchange/assembly/memory/transfer/ring.json": "229218d282d7e48e08a8000f8d269e2dad85bf2965aef9effdcd96a825f3af1b",
+    "rip_queue/studies/repair-flight.json": "470133fb44ca4fcb85f1e90c717fccbcee5d4fec9e4eacc2729e45675231d2ed",
+    "rip_queue/recipes/repair-flight-run.json": "cea6eabb7fe8826660f8c2c9de0d5711c59613a49cb27fd9f95bdca3ffeec0b3",
+    "rip_queue/recipes/repair-flight-score.json": "742a6894ce85c2e3870648b6b7be1f9422c5c1de223114be35f85ac19dcc2b7f"
+  },
+  "inputs": {
+    "00ceeeed35f24dbda4d4628a7ae30d5b": "b6232c1d062be6b1216576a305aaa1f22fbc33b6a9acbe5a1d94194e20af0aa3",
+    "1145968a14714dfda6892a8ba252ca6d": "eb25d4a7a0cd928a6b2e56ab0250d1ec52e1fd57183b62b83474594d40e25f52",
+    "127c2ece203d4b709f35e1c583a54b01": "afc2984cd0636d3726e4c793c52be96002e4da83ca335e484aec003fe028ac6b",
+    "134cc85e517d45b2a8fd7bc9b852af83": "eef772dbac32940ecfed121bf25ffd1fa5a03ba7c0842bb3b3697debce687419",
+    "182c4c8d114c4a3aacac65e840189367": "027d8f4b354b1d7074eb186a00365c04d15f19aee43f80dd8896195283624e65",
+    "1ef01fc97ecf4725aeaf0d186064486b": "467505b0e3742bdf44cfe73339a2ef25961f66b1be9080b3f2cab26f7171c1a0",
+    "2ea8a99b8d3846b892b9a04b71a3a22d": "95d9b73b2e566e300b5744c9750f8192ef34a26638fdd2a7c7898e3752964035",
+    "33a42f29685d436d98fbc096227fc98f": "b3f32d312ef10775ce514014198b4b731de62198cda2d75321e8cfa44bdf2e87",
+    "34244af7e33545b8aa5e33dedc34a821": "cfe19e98debfccf8f36e1527d1a437dc9a3f1a030efc55d65c5f02668c7d62a8",
+    "4253084cc14646daba6df29fcb9b8578": "4155479ea4286d26c83374e95473ee2bcc9bf43bbff5ff2b9021c0f920e443e5",
+    "43bc22ded1f64b3f96778e05deb04a2e": "14c357e9c32af8bc22f60bab7509025d3b84a4e6f93d972910a98ce1bec15014",
+    "4917d8b936ff4bb4a430492afb7c639b": "a8cae46d3970d7a2a4ed30484e71965192d29e52968990bd9df278aac2037960",
+    "54ef22b70883411ca3d6eead0e1f99f6": "72b54222fe29917807dbebc7c96ae4e325a5f974c4d4dd35b494dbe798a8fdeb",
+    "56da05b3a9f343a082e0064a905dbb8f": "239a61ba03c01d1cc841484a94a740934ed70a4965a084d2d28533fc4e8e08a3",
+    "5dd030ea017b49998da036a020ba7920": "1022fe9bd8a64fbe4be26bdc02fdde8b404f896171d9d49ded98c536d7b402f9",
+    "603bfaca64184f2f81923a21c84bac9b": "fcf4d65cb5d5bff0a8dab3757b1d15c7ceb2ad577e314399a268b53fddb15e90",
+    "6088eca27f6345c7a37df369ebb9f6d9": "697bf07f7e070f064c2dfc3adcd77a23a40580cda569348c2dc5e73ff536f918",
+    "67cb1c7ec40e4c9c85e022374c003cc5": "c0ab138dbf3079c5cc5f1f878e3a3172e85a8d7f09f2b26725dabc7e84f05bcf",
+    "7e089d13c2154f99926d273ccdc29146": "8ce338782fd5379b676dce2f8bd15c84434a620b06ee5a946e47e84f3e4c2354",
+    "872aaf243e074129afee25ea09279357": "b9ab2b0efadda96f208228c5f50f640377f6874237d65e5e2c127820d3862ac5",
+    "8bfac7daab1c46b797a20c6dcbffa931": "94601ea9e15b6ec5d780e51b99ad993da38b7d0ba63bf19c30a5151af017990b",
+    "8e62c467295c4361b4af5233cf42cec2": "42be9c4ef5be48238cc8eb988000a2c297e6ed86c5fcdd67a371d0cd6679a387",
+    "93efa052dc014c748c47e3fee6681085": "b0e143a824dc8f0fb9caf76c39b6e0062eaad6eb3c072c4280755f46e6134692",
+    "96f7d31ceac146c1a77e8deb84a6ca91": "e22db95e64ed42e1a298a218fd4ea3d5208705efb00d57c2338f3e5be7b32def",
+    "a089e4491f4f4b4091e7487fe5441c91": "47a3c4867618d7e06522437bae91d81ae8df6705a38dd9cae9a598c648bd4873",
+    "a71f9dd888ec477db3145335d50b66a7": "69df753fda93bb3ec09cfac5d9f7ec7a5ad6bbeaed9a6434beaee581b4bf1ab1",
+    "a988d5b7da464930bd9377dc106a5fd2": "7955d63958f8e4a758a1d5df412d6ec84fe78fc090e3ffe682450a8dcb496532",
+    "bafd11d55c164208b3d5e9273af83f9e": "448bdb7d53deb761a7754e09ef3f3e9a791c02bc9ffd3166f9a5a14773b45cde",
+    "bf88a816aace4718b3a62ae2c13e1576": "394a3f92d0917621c3ca1a658f4b4b479d6a519891cfd32614de9db57de9efc2",
+    "c122197d11524463832013904f3aa6a5": "f29c712d68baa97cab214c48b70a696477aa16ed89893baa98cbb621bc0e5218",
+    "c8a978441ac14805879a2764d0f53df3": "9922788264c5f2cd4c430880ad63d8f5b6ca9bbbd1311e2f4c2f4f19ea4d369e",
+    "cf17f82bd8a84f3eb69706db616143cf": "23fe2f25405195391ffe92b8b5959a8127547003d29a9020029b685cce5bdd53",
+    "d0e7ce26303a4793ba36e384456aa69c": "251b8a4022f8918aef090f12d5769e9534942177e1e4acbdf14a9f96ffc323c5",
+    "d3eae19053af48da9324d4b2179bd006": "b72a8da4c1bd8d0fc5511fdb8de14e4f15735b69daa1f20271353e483f0e4194",
+    "d80be2a2cb1d45cba331f106e9e502d3": "120621f99cf3a923808f415685f038b34653298ab3e05e1facdad1277f8d7d5b",
+    "dedaefb484ef4795b6af4ac5f069b823": "6686884d1924acc2f9e8a1b7942f01d2168a99d0eaf0f158f95136102fa6b9af",
+    "dfe4381abdb047b2a46715f7a9805e2f": "5604e62461c4df54e669e71482f2cc75dee8222b7ad2942c3a8da887f2123c96",
+    "e5bf076dae57492ab6ff646b5d5d1a37": "f2a0bf5996373ef70b7d4a5c873add654f9ce63827595210fd59fce08f952d4a",
+    "f0a60e6df126435eb6ecfc012e64ddbf": "8435bbdc6e4e3abbb962faef9f9603cfc45e48fa221a2c54b5f0beba65a58875",
+    "fae0154dd487480bb1184ec348873d0c": "932d0aa667a7883c57269594252e7a96b496475039ff98d0e13aa23f246144bd"
+  },
+  "results": {
+    "lap8": {
+      "subsets": {
+        "empty": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "1": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "01": {
+          "axes": "Y",
+          "trace": 0.5
+        },
+        "2": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "02": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "12": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "012": {
+          "axes": "Y",
+          "trace": 0.5
+        },
+        "3": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "03": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "13": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "013": {
+          "axes": "Y",
+          "trace": 0.5
+        },
+        "23": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "023": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "123": {
+          "axes": "Z",
+          "trace": 0.5
+        },
+        "0123": {
+          "axes": "XYZ",
+          "trace": 0.7499999999999999
+        }
+      },
+      "full": "0123",
+      "visible": "",
+      "sensitive": "0123",
+      "changes": [
+        {
+          "blank": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.25,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        }
+      ],
+      "error": 1.1102230246251565E-16,
+      "flags": []
+    },
+    "lap6": {
+      "subsets": {
+        "empty": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "1": {
+          "axes": "Z",
+          "trace": 0.5
+        },
+        "01": {
+          "axes": "Z",
+          "trace": 0.5
+        },
+        "2": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "02": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "12": {
+          "axes": "Z",
+          "trace": 0.5
+        },
+        "012": {
+          "axes": "Z",
+          "trace": 0.5
+        },
+        "3": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "03": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "13": {
+          "axes": "Z",
+          "trace": 0.5
+        },
+        "013": {
+          "axes": "Z",
+          "trace": 0.5
+        },
+        "23": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "023": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "123": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "0123": {
+          "axes": "XYZ",
+          "trace": 0.75
+        }
+      },
+      "full": "123",
+      "visible": "1",
+      "sensitive": "123",
+      "changes": [
+        {
+          "blank": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "X": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.25,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        }
+      ],
+      "error": 0.0,
+      "flags": []
+    },
+    "tests": {
+      "tests": 15,
+      "flags": []
+    },
+    "lap0": {
+      "subsets": {
+        "empty": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "1": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "01": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "2": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "02": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "12": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "012": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "3": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "03": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "13": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "013": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "23": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "023": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "123": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0123": {
+          "axes": "XYZ",
+          "trace": 0.75
+        }
+      },
+      "full": "0",
+      "visible": "0",
+      "sensitive": "0",
+      "changes": [
+        {
+          "blank": {
+            "overlap": 0.25,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "X": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        },
+        {
+          "blank": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "X": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        },
+        {
+          "blank": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "X": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        }
+      ],
+      "error": 0.0,
+      "flags": []
+    },
+    "X12": {
+      "end": {
+        "X": 92,
+        "Z": 68,
+        "Y": 68,
+        "I": 84
+      },
+      "hits": [
+        136,
+        160,
+        160
+      ],
+      "failures": 0,
+      "locations": 2184,
+      "flags": []
+    },
+    "rate5": {
+      "r": 0.03,
+      "q": 0.016418097822239998,
+      "original": {
+        "r": 0.03,
+        "counts": [
+          160,
+          80,
+          80
+        ],
+        "parity": 142,
+        "overlap": 0.25355413293864415,
+        "reading": 0.5000764056043949,
+        "error": 5.551115123125783E-16,
+        "flags": []
+      },
+      "terminal": {
+        "11": {
+          "bell": 0.2500010330504915,
+          "phase": 0.2500000000015833,
+          "parity": 0.5000000000031224,
+          "kept": 0.12500002043235736,
+          "norm": 2.220446049250313E-16
+        },
+        "12": {
+          "bell": 0.2500001943448595,
+          "phase": 0.25000000000005546,
+          "parity": 0.5000000000001101,
+          "kept": 0.12500000220252672,
+          "norm": 7.771561172376096E-16
+        }
+      },
+      "active": [
+        0.28578836149652875,
+        0.5043649066400179
+      ],
+      "offset": [
+        0.25000014992312647,
+        0.4999999999995541
+      ],
+      "common": {
+        "0.0": [
+          0.28578836149652875,
+          0.5043649066400179
+        ],
+        "0.01": [
+          0.28496709583232016,
+          0.5041942268397415
+        ],
+        "0.1": [
+          0.2783849397229375,
+          0.5029276904521305
+        ],
+        "0.5": [
+          0.26128312228908157,
+          0.5005858764181244
+        ],
+        "1.0": [
+          0.25355413293864415,
+          0.5000764056043949
+        ]
+      },
+      "error": 7.771561172376096E-16,
+      "flags": []
+    },
+    "angle5": {
+      "angle": 0.03,
+      "bare": [
+        0.7966400481564251,
+        0.8248599612640042
+      ],
+      "active": [
+        0.999487514596884,
+        0.9995455540667335
+      ],
+      "twirl": [
+        0.9998301254581243,
+        0.9998492398660106
+      ],
+      "discard_phase": [
+        0.999490759776089,
+        0.9995480809585751
+      ],
+      "flags": []
+    },
+    "lap4": {
+      "subsets": {
+        "empty": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "1": {
+          "axes": "Y",
+          "trace": 0.5
+        },
+        "01": {
+          "axes": "Y",
+          "trace": 0.5
+        },
+        "2": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "02": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "12": {
+          "axes": "Y",
+          "trace": 0.5
+        },
+        "012": {
+          "axes": "Y",
+          "trace": 0.5
+        },
+        "3": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "03": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "13": {
+          "axes": "Y",
+          "trace": 0.5
+        },
+        "013": {
+          "axes": "Y",
+          "trace": 0.5
+        },
+        "23": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "023": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "123": {
+          "axes": "Y",
+          "trace": 0.5
+        },
+        "0123": {
+          "axes": "XYZ",
+          "trace": 0.75
+        }
+      },
+      "full": "0123",
+      "visible": "1",
+      "sensitive": "0123",
+      "changes": [
+        {
+          "blank": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.25,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        }
+      ],
+      "error": 0.0,
+      "flags": []
+    },
+    "lap11": {
+      "subsets": {
+        "empty": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "1": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "01": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "2": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "02": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "12": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "012": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "3": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "03": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "13": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "013": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "23": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "023": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "123": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "0123": {
+          "axes": "XYZ",
+          "trace": 0.75
+        }
+      },
+      "full": "1",
+      "visible": "1",
+      "sensitive": "1",
+      "changes": [
+        {
+          "blank": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "X": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.25,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "X": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        },
+        {
+          "blank": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "X": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        }
+      ],
+      "error": 0.0,
+      "flags": []
+    },
+    "lap7": {
+      "subsets": {
+        "empty": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0": {
+          "axes": "Z",
+          "trace": 0.5
+        },
+        "1": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "01": {
+          "axes": "Z",
+          "trace": 0.5
+        },
+        "2": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "02": {
+          "axes": "Z",
+          "trace": 0.5
+        },
+        "12": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "012": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "3": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "03": {
+          "axes": "Z",
+          "trace": 0.5
+        },
+        "13": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "013": {
+          "axes": "Z",
+          "trace": 0.5
+        },
+        "23": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "023": {
+          "axes": "Z",
+          "trace": 0.5
+        },
+        "123": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0123": {
+          "axes": "XYZ",
+          "trace": 0.7499999999999999
+        }
+      },
+      "full": "012",
+      "visible": "0",
+      "sensitive": "012",
+      "changes": [
+        {
+          "blank": {
+            "overlap": 0.25,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        },
+        {
+          "blank": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "X": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        }
+      ],
+      "error": 1.1102230246251565E-16,
+      "flags": []
+    },
+    "lap12": {
+      "subsets": {
+        "empty": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "1": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "01": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "2": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "02": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "12": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "012": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "3": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "03": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "13": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "013": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "23": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "023": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "123": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0123": {
+          "axes": "XYZ",
+          "trace": 0.75
+        }
+      },
+      "full": "0",
+      "visible": "0",
+      "sensitive": "0",
+      "changes": [
+        {
+          "blank": {
+            "overlap": 0.25,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "X": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        },
+        {
+          "blank": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "X": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        },
+        {
+          "blank": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "X": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        }
+      ],
+      "error": 0.0,
+      "flags": []
+    },
+    "rate7": {
+      "r": 0.1,
+      "q": 0.13064320000000004,
+      "original": {
+        "r": 0.1,
+        "counts": [
+          160,
+          80,
+          80
+        ],
+        "parity": 142,
+        "overlap": 0.2500000088342354,
+        "reading": 0.5000000000000087,
+        "error": 5.551115123125783E-17,
+        "flags": []
+      },
+      "terminal": {
+        "11": {
+          "bell": 0.25,
+          "phase": 0.25,
+          "parity": 0.5,
+          "kept": 0.125,
+          "norm": 0.0
+        },
+        "12": {
+          "bell": 0.24999999999999983,
+          "phase": 0.24999999999999986,
+          "parity": 0.4999999999999997,
+          "kept": 0.12499999999999992,
+          "norm": 6.661338147750939E-16
+        }
+      },
+      "active": [
+        0.2500000000150334,
+        0.5
+      ],
+      "offset": [
+        0.24999999999999986,
+        0.5
+      ],
+      "common": {
+        "0.0": [
+          0.2500000000150334,
+          0.5
+        ],
+        "0.01": [
+          0.2500000000160646,
+          0.5
+        ],
+        "0.1": [
+          0.2500000000291148,
+          0.5
+        ],
+        "0.5": [
+          0.25000000038832354,
+          0.5
+        ],
+        "1.0": [
+          0.2500000088342354,
+          0.5000000000000087
+        ]
+      },
+      "error": 6.661338147750939E-16,
+      "flags": []
+    },
+    "angle9": {
+      "angle": 0.5,
+      "bare": [
+        0.2776385776397276,
+        0.487860815766214
+      ],
+      "active": [
+        0.25000000000008504,
+        0.5000000000000174
+      ],
+      "twirl": [
+        0.2500219250610879,
+        0.5000000091928736
+      ],
+      "discard_phase": [
+        0.25000000000010975,
+        0.5
+      ],
+      "flags": []
+    },
+    "angle0": {
+      "angle": 0.0,
+      "bare": [
+        0.9999999999999996,
+        0.9999999999999998
+      ],
+      "active": [
+        0.9999999999998224,
+        0.9999999999998423
+      ],
+      "twirl": [
+        1.0,
+        1.0
+      ],
+      "discard_phase": [
+        0.9999999999998224,
+        0.9999999999998423
+      ],
+      "flags": []
+    },
+    "Z11": {
+      "end": {
+        "Z": 71,
+        "Y": 71,
+        "I": 144
+      },
+      "hits": [
+        142,
+        71,
+        71
+      ],
+      "failures": 0,
+      "locations": 2002,
+      "flags": []
+    },
+    "lap10": {
+      "subsets": {
+        "empty": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "1": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "01": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "2": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "02": {
+          "axes": "Z",
+          "trace": 0.5
+        },
+        "12": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "012": {
+          "axes": "Z",
+          "trace": 0.5
+        },
+        "3": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "03": {
+          "axes": "Y",
+          "trace": 0.5
+        },
+        "13": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "013": {
+          "axes": "Y",
+          "trace": 0.5
+        },
+        "23": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "023": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "123": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0123": {
+          "axes": "XYZ",
+          "trace": 0.75
+        }
+      },
+      "full": "023",
+      "visible": "",
+      "sensitive": "023",
+      "changes": [
+        {
+          "blank": {
+            "overlap": 0.25,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "X": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        }
+      ],
+      "error": 0.0,
+      "flags": []
+    },
+    "angle3": {
+      "angle": 0.003,
+      "bare": [
+        0.9963672586004145,
+        0.9971296129294223
+      ],
+      "active": [
+        0.9999999489674012,
+        0.9999999547089247
+      ],
+      "twirl": [
+        0.9999999829902022,
+        0.9999999849038045
+      ],
+      "discard_phase": [
+        0.9999999489706701,
+        0.99999995471147
+      ],
+      "flags": []
+    },
+    "rate4": {
+      "r": 0.01,
+      "q": 0.0020040749675199997,
+      "original": {
+        "r": 0.01,
+        "counts": [
+          160,
+          80,
+          80
+        ],
+        "parity": 142,
+        "overlap": 0.35918976645074957,
+        "reading": 0.5283839447422887,
+        "error": 1.1102230246251565E-16,
+        "flags": []
+      },
+      "terminal": {
+        "11": {
+          "bell": 0.2574890199748585,
+          "phase": 0.2501018294470939,
+          "parity": 0.5001600716291607,
+          "kept": 0.1278197691169666,
+          "norm": 4.440892098500626E-16
+        },
+        "12": {
+          "bell": 0.25431723939764794,
+          "phase": 0.2500329874110529,
+          "parity": 0.5000537680064,
+          "kept": 0.12636254945582726,
+          "norm": 1.1102230246251565E-16
+        }
+      },
+      "active": [
+        0.7440859366819558,
+        0.7826776257425825
+      ],
+      "offset": [
+        0.2533020678713878,
+        0.4999771318101847
+      ],
+      "common": {
+        "0.0": [
+          0.7440859366819558,
+          0.7826776257425825
+        ],
+        "0.01": [
+          0.7361227119805904,
+          0.7763050403140028
+        ],
+        "0.1": [
+          0.6705352289457515,
+          0.7250057055106267
+        ],
+        "0.5": [
+          0.4764799034452414,
+          0.5899915600291226
+        ],
+        "1.0": [
+          0.3591897664507496,
+          0.5283839447422887
+        ]
+      },
+      "error": 6.661338147750939E-16,
+      "flags": []
+    },
+    "angle8": {
+      "angle": 0.2,
+      "bare": [
+        0.676265198028858,
+        0.7558676349061374
+      ],
+      "active": [
+        0.4490381464406916,
+        0.5702942040120378
+      ],
+      "twirl": [
+        0.7453952889520719,
+        0.7837282149380248
+      ],
+      "discard_phase": [
+        0.4834579685508928,
+        0.5942626830033173
+      ],
+      "flags": []
+    },
+    "angle7": {
+      "angle": 0.1,
+      "bare": [
+        0.8019079508476742,
+        0.8249951802925748
+      ],
+      "active": [
+        0.9371826401527341,
+        0.9451120319854617
+      ],
+      "twirl": [
+        0.9795938315466295,
+        0.9819410899097756
+      ],
+      "discard_phase": [
+        0.9409281726143203,
+        0.9480183086760336
+      ],
+      "flags": []
+    },
+    "order": {
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "margin": "1/56",
+      "flags": []
+    },
+    "lap5": {
+      "subsets": {
+        "empty": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0": {
+          "axes": "Y",
+          "trace": 0.5
+        },
+        "1": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "01": {
+          "axes": "Y",
+          "trace": 0.5
+        },
+        "2": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "02": {
+          "axes": "Y",
+          "trace": 0.5
+        },
+        "12": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "012": {
+          "axes": "Y",
+          "trace": 0.5
+        },
+        "3": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "03": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "13": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "013": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "23": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "023": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "123": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0123": {
+          "axes": "XYZ",
+          "trace": 0.7500000000000002
+        }
+      },
+      "full": "03",
+      "visible": "0",
+      "sensitive": "03",
+      "changes": [
+        {
+          "blank": {
+            "overlap": 0.25,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "X": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        },
+        {
+          "blank": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "X": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        }
+      ],
+      "error": 2.220446049250313E-16,
+      "flags": []
+    },
+    "Z12": {
+      "end": {
+        "Y": 80,
+        "Z": 80,
+        "I": 152
+      },
+      "hits": [
+        160,
+        80,
+        80
+      ],
+      "failures": 0,
+      "locations": 2184,
+      "flags": []
+    },
+    "X11": {
+      "end": {
+        "Z": 62,
+        "X": 81,
+        "Y": 62,
+        "I": 81
+      },
+      "hits": [
+        124,
+        143,
+        143
+      ],
+      "failures": 0,
+      "locations": 2002,
+      "flags": []
+    },
+    "rate6": {
+      "r": 0.05,
+      "q": 0.0414863375,
+      "original": {
+        "r": 0.05,
+        "counts": [
+          160,
+          80,
+          80
+        ],
+        "parity": 142,
+        "overlap": 0.25010924918304106,
+        "reading": 0.5000001590033757,
+        "error": 3.885780586188048E-16,
+        "flags": []
+      },
+      "terminal": {
+        "11": {
+          "bell": 0.25000000009807133,
+          "phase": 0.2499999999999999,
+          "parity": 0.49999999999999983,
+          "kept": 0.12500000000008843,
+          "norm": 4.440892098500626E-16
+        },
+        "12": {
+          "bell": 0.2500000000057028,
+          "phase": 0.25,
+          "parity": 0.5,
+          "kept": 0.125000000000002,
+          "norm": 1.1102230246251565E-16
+        }
+      },
+      "active": [
+        0.2504895133912508,
+        0.5000022764247305
+      ],
+      "offset": [
+        0.2500000000043993,
+        0.4999999999999998
+      ],
+      "common": {
+        "0.0": [
+          0.2504895133912508,
+          0.5000022764247305
+        ],
+        "0.01": [
+          0.2504822915764351,
+          0.5000022171823162
+        ],
+        "0.1": [
+          0.25042185536110073,
+          0.5000017483911395
+        ],
+        "0.5": [
+          0.25023205331035153,
+          0.5000006053934445
+        ],
+        "1.0": [
+          0.250109249183041,
+          0.5000001590033757
+        ]
+      },
+      "error": 4.440892098500626E-16,
+      "flags": []
+    },
+    "rate2": {
+      "r": 0.001,
+      "q": 0.000020902209748167952,
+      "original": {
+        "r": 0.001,
+        "counts": [
+          160,
+          80,
+          80
+        ],
+        "parity": 142,
+        "overlap": 0.8574827365078339,
+        "reading": 0.876276301969512,
+        "error": 3.3306690738754696E-16,
+        "flags": []
+      },
+      "terminal": {
+        "11": {
+          "bell": 0.8031309306044607,
+          "phase": 0.5956932276568732,
+          "parity": 0.8216612831679777,
+          "kept": 0.6205434939834796,
+          "norm": 0.0
+        },
+        "12": {
+          "bell": 0.7709835112726874,
+          "phase": 0.5603954769599261,
+          "parity": 0.7948768755304214,
+          "kept": 0.5860852877001019,
+          "norm": 2.220446049250313E-16
+        }
+      },
+      "active": [
+        0.9966639498469946,
+        0.9970406168342527
+      ],
+      "offset": [
+        0.38019247813995444,
+        0.39546408686819523
+      ],
+      "common": {
+        "0.0": [
+          0.9966639498469946,
+          0.9970406168342527
+        ],
+        "0.01": [
+          0.9951069788823304,
+          0.9956603755952271
+        ],
+        "0.1": [
+          0.9812560809005866,
+          0.9834082254496879
+        ],
+        "0.5": [
+          0.9230747434937112,
+          0.9324929108336757
+        ],
+        "1.0": [
+          0.8574827365078339,
+          0.876276301969512
+        ]
+      },
+      "error": 6.661338147750939E-16,
+      "flags": []
+    },
+    "rate1": {
+      "r": 0.0001,
+      "q": 2.099020209974802E-7,
+      "original": {
+        "r": 0.0001,
+        "counts": [
+          160,
+          80,
+          80
+        ],
+        "parity": 142,
+        "overlap": 0.9841887432338798,
+        "reading": 0.9859983641962401,
+        "error": 4.440892098500626E-16,
+        "flags": []
+      },
+      "terminal": {
+        "11": {
+          "bell": 0.9961030927681022,
+          "phase": 0.9507577951677167,
+          "parity": 0.9961441075827043,
+          "kept": 0.9516804350049742,
+          "norm": 0.0
+        },
+        "12": {
+          "bell": 0.9951039469966204,
+          "phase": 0.9445980822928107,
+          "parity": 0.9951619216601548,
+          "kept": 0.9457491210777275,
+          "norm": 8.881784197001252E-16
+        }
+      },
+      "active": [
+        0.9999664165155073,
+        0.9999701947951491
+      ],
+      "offset": [
+        0.08647230762353036,
+        0.07782333243881033
+      ],
+      "common": {
+        "0.0": [
+          0.9999664165155073,
+          0.9999701947951491
+        ],
+        "0.01": [
+          0.9998067792922609,
+          0.9998285211784521
+        ],
+        "0.1": [
+          0.9983717489625197,
+          0.9985552511088593
+        ],
+        "0.5": [
+          0.9920307987391447,
+          0.9929351280622437
+        ],
+        "1.0": [
+          0.9841887432338798,
+          0.9859983641962401
+        ]
+      },
+      "error": 8.881784197001252E-16,
+      "flags": []
+    },
+    "Y12": {
+      "end": {
+        "Z": 80,
+        "I": 152,
+        "Y": 80
+      },
+      "hits": [
+        160,
+        80,
+        80
+      ],
+      "failures": 0,
+      "locations": 2184,
+      "flags": []
+    },
+    "rate8": {
+      "r": 0.2,
+      "q": 0.32149760000000016,
+      "original": {
+        "r": 0.2,
+        "counts": [
+          160,
+          80,
+          80
+        ],
+        "parity": 142,
+        "overlap": 0.25,
+        "reading": 0.5,
+        "error": 2.220446049250313E-16,
+        "flags": []
+      },
+      "terminal": {
+        "11": {
+          "bell": 0.25,
+          "phase": 0.25,
+          "parity": 0.5,
+          "kept": 0.125,
+          "norm": 0.0
+        },
+        "12": {
+          "bell": 0.25,
+          "phase": 0.25,
+          "parity": 0.5,
+          "kept": 0.125,
+          "norm": 0.0
+        }
+      },
+      "active": [
+        0.25,
+        0.5
+      ],
+      "offset": [
+        0.25,
+        0.5
+      ],
+      "common": {
+        "0.0": [
+          0.25,
+          0.5
+        ],
+        "0.01": [
+          0.25,
+          0.5
+        ],
+        "0.1": [
+          0.25,
+          0.5
+        ],
+        "0.5": [
+          0.25,
+          0.5
+        ],
+        "1.0": [
+          0.25,
+          0.5
+        ]
+      },
+      "error": 2.220446049250313E-16,
+      "flags": []
+    },
+    "lap9": {
+      "subsets": {
+        "empty": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "1": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "01": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "2": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "02": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "12": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "012": {
+          "axes": "Z",
+          "trace": 0.5
+        },
+        "3": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "03": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "13": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "013": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "23": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "023": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "123": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0123": {
+          "axes": "XYZ",
+          "trace": 0.75
+        }
+      },
+      "full": "0123",
+      "visible": "",
+      "sensitive": "0123",
+      "changes": [
+        {
+          "blank": {
+            "overlap": 0.25,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.25,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.25,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        }
+      ],
+      "error": 0.0,
+      "flags": []
+    },
+    "Y11": {
+      "end": {
+        "I": 142,
+        "Z": 72,
+        "Y": 72
+      },
+      "hits": [
+        144,
+        72,
+        72
+      ],
+      "failures": 0,
+      "locations": 2002,
+      "flags": []
+    },
+    "rate0": {
+      "r": 0.0,
+      "q": 0.0,
+      "original": {
+        "r": 0.0,
+        "counts": [
+          160,
+          80,
+          80
+        ],
+        "parity": 142,
+        "overlap": 1.0,
+        "reading": 1.0,
+        "error": 2.220446049250313E-16,
+        "flags": []
+      },
+      "terminal": {
+        "11": {
+          "bell": 1.0,
+          "phase": 1.0,
+          "parity": 1.0,
+          "kept": 1.0,
+          "norm": 0.0
+        },
+        "12": {
+          "bell": 1.0,
+          "phase": 1.0,
+          "parity": 1.0,
+          "kept": 1.0,
+          "norm": 0.0
+        }
+      },
+      "active": [
+        1.0,
+        1.0
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "common": {
+        "0.0": [
+          1.0,
+          1.0
+        ],
+        "0.01": [
+          1.0,
+          1.0
+        ],
+        "0.1": [
+          1.0,
+          1.0
+        ],
+        "0.5": [
+          1.0,
+          1.0
+        ],
+        "1.0": [
+          1.0,
+          1.0
+        ]
+      },
+      "error": 2.220446049250313E-16,
+      "flags": []
+    },
+    "lap2": {
+      "subsets": {
+        "empty": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "1": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "01": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "2": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "02": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "12": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "012": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "3": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "03": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "13": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "013": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "23": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "023": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "123": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0123": {
+          "axes": "XYZ",
+          "trace": 0.75
+        }
+      },
+      "full": "012",
+      "visible": "",
+      "sensitive": "012",
+      "changes": [
+        {
+          "blank": {
+            "overlap": 0.25,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.25,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.25,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "X": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        }
+      ],
+      "error": 0.0,
+      "flags": []
+    },
+    "angle4": {
+      "angle": 0.01,
+      "bare": [
+        0.9619511155829463,
+        0.9696531000461153
+      ],
+      "active": [
+        0.9999936967389195,
+        0.9999944063481442
+      ],
+      "twirl": [
+        0.9999979002832634,
+        0.9999981365019344
+      ],
+      "discard_phase": [
+        0.9999937012192348,
+        0.9999944098369125
+      ],
+      "flags": []
+    },
+    "lap1": {
+      "subsets": {
+        "empty": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "1": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "01": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "2": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "02": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "12": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "012": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "3": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "03": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "13": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "013": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "23": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "023": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "123": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "0123": {
+          "axes": "XYZ",
+          "trace": 0.75
+        }
+      },
+      "full": "123",
+      "visible": "",
+      "sensitive": "123",
+      "changes": [
+        {
+          "blank": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "X": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.25,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.25,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.25,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        }
+      ],
+      "error": 0.0,
+      "flags": []
+    },
+    "rate3": {
+      "r": 0.003,
+      "q": 0.000186370948886367,
+      "original": {
+        "r": 0.003,
+        "counts": [
+          160,
+          80,
+          80
+        ],
+        "parity": 142,
+        "overlap": 0.6543915356038896,
+        "reading": 0.7127338445355957,
+        "error": 3.3306690738754696E-16,
+        "flags": []
+      },
+      "terminal": {
+        "11": {
+          "bell": 0.44613885121117813,
+          "phase": 0.3083417742449454,
+          "parity": 0.5664454670677433,
+          "kept": 0.28339491013813267,
+          "norm": 2.220446049250313E-16
+        },
+        "12": {
+          "bell": 0.41116056960564185,
+          "phase": 0.29131789198897895,
+          "parity": 0.5482502904157345,
+          "kept": 0.25254136484987033,
+          "norm": 6.661338147750939E-16
+        }
+      },
+      "active": [
+        0.9708313258408756,
+        0.9742188300791694
+      ],
+      "offset": [
+        0.34095325873186066,
+        0.48942613406533153
+      ],
+      "common": {
+        "0.0": [
+          0.9708313258408756,
+          0.9742188300791694
+        ],
+        "0.01": [
+          0.9665387141136659,
+          0.9704430785311957
+        ],
+        "0.1": [
+          0.9291628132654595,
+          0.9377769407769612
+        ],
+        "0.5": [
+          0.7873644248554592,
+          0.8177996105287757
+        ],
+        "1.0": [
+          0.6543915356038896,
+          0.7127338445355957
+        ]
+      },
+      "error": 6.661338147750939E-16,
+      "flags": []
+    },
+    "angle1": {
+      "angle": 0.0001,
+      "bare": [
+        0.9999959400263209,
+        0.9999967950174642
+      ],
+      "active": [
+        0.9999999999996535,
+        0.9999999999996926
+      ],
+      "twirl": [
+        0.9999999999999822,
+        0.9999999999999842
+      ],
+      "discard_phase": [
+        0.9999999999996536,
+        0.9999999999996926
+      ],
+      "flags": []
+    },
+    "angle2": {
+      "angle": 0.001,
+      "bare": [
+        0.9995942631088282,
+        0.9996796745835461
+      ],
+      "active": [
+        0.9999999993697795,
+        0.9999999994406799
+      ],
+      "twirl": [
+        0.9999999997899991,
+        0.9999999998136242
+      ],
+      "discard_phase": [
+        0.9999999993697841,
+        0.9999999994406834
+      ],
+      "flags": []
+    },
+    "angle6": {
+      "angle": 0.05,
+      "bare": [
+        0.7866874439842962,
+        0.8023366125384941
+      ],
+      "active": [
+        0.9960240658167664,
+        0.9964806821566584
+      ],
+      "twirl": [
+        0.9986931391885694,
+        0.9988403696391637
+      ],
+      "discard_phase": [
+        0.9960924502926747,
+        0.996533918117811
+      ],
+      "flags": []
+    },
+    "lap3": {
+      "subsets": {
+        "empty": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "1": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "01": {
+          "axes": "Z",
+          "trace": 0.5
+        },
+        "2": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "02": {
+          "axes": "Y",
+          "trace": 0.5
+        },
+        "12": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "012": {
+          "axes": "XYZ",
+          "trace": 0.75
+        },
+        "3": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "03": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "13": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "013": {
+          "axes": "Z",
+          "trace": 0.5
+        },
+        "23": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "023": {
+          "axes": "Y",
+          "trace": 0.5
+        },
+        "123": {
+          "axes": "",
+          "trace": 0.0
+        },
+        "0123": {
+          "axes": "XYZ",
+          "trace": 0.75
+        }
+      },
+      "full": "012",
+      "visible": "",
+      "sensitive": "012",
+      "changes": [
+        {
+          "blank": {
+            "overlap": 0.25,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 0.5,
+            "read": 0.5
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        },
+        {
+          "blank": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "X": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Y": {
+            "overlap": 0.5,
+            "read": 0.5
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        },
+        {
+          "blank": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "X": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Y": {
+            "overlap": 1.0,
+            "read": 1.0
+          },
+          "Z": {
+            "overlap": 1.0,
+            "read": 1.0
+          }
+        }
+      ],
+      "error": 0.0,
+      "flags": []
+    }
+  },
+  "audit": {
+    "tests": 15,
+    "flags": [],
+    "table": [
+      {
+        "r": 0.0,
+        "q": 0.0,
+        "original": [
+          1.0,
+          1.0
+        ],
+        "active": [
+          1.0,
+          1.0
+        ],
+        "final": [
+          1.0,
+          1.0
+        ],
+        "three": 1.0,
+        "kept": 1.0
+      },
+      {
+        "r": 0.0001,
+        "q": 2.099020209974802E-7,
+        "original": [
+          0.9841887432338798,
+          0.9859983641962401
+        ],
+        "active": [
+          0.9999664165155073,
+          0.9999701947951491
+        ],
+        "final": [
+          0.9951039469966204,
+          0.9961441075827043
+        ],
+        "three": 0.9445980822928107,
+        "kept": 0.9457491210777275
+      },
+      {
+        "r": 0.001,
+        "q": 0.000020902209748167952,
+        "original": [
+          0.8574827365078339,
+          0.876276301969512
+        ],
+        "active": [
+          0.9966639498469946,
+          0.9970406168342527
+        ],
+        "final": [
+          0.7709835112726874,
+          0.8216612831679777
+        ],
+        "three": 0.5603954769599261,
+        "kept": 0.5860852877001019
+      },
+      {
+        "r": 0.003,
+        "q": 0.000186370948886367,
+        "original": [
+          0.6543915356038896,
+          0.7127338445355957
+        ],
+        "active": [
+          0.9708313258408756,
+          0.9742188300791694
+        ],
+        "final": [
+          0.41116056960564185,
+          0.5664454670677433
+        ],
+        "three": 0.29131789198897895,
+        "kept": 0.25254136484987033
+      },
+      {
+        "r": 0.01,
+        "q": 0.0020040749675199997,
+        "original": [
+          0.3591897664507496,
+          0.5283839447422887
+        ],
+        "active": [
+          0.7440859366819558,
+          0.7826776257425825
+        ],
+        "final": [
+          0.25431723939764794,
+          0.5001600716291607
+        ],
+        "three": 0.2500329874110529,
+        "kept": 0.12636254945582726
+      },
+      {
+        "r": 0.03,
+        "q": 0.016418097822239998,
+        "original": [
+          0.25355413293864415,
+          0.5000764056043949
+        ],
+        "active": [
+          0.28578836149652875,
+          0.5043649066400179
+        ],
+        "final": [
+          0.2500001943448595,
+          0.5000000000031224
+        ],
+        "three": 0.25000000000005546,
+        "kept": 0.12500000220252672
+      },
+      {
+        "r": 0.05,
+        "q": 0.0414863375,
+        "original": [
+          0.250109249183041,
+          0.5000001590033757
+        ],
+        "active": [
+          0.2504895133912508,
+          0.5000022764247305
+        ],
+        "final": [
+          0.2500000000057028,
+          0.49999999999999983
+        ],
+        "three": 0.25,
+        "kept": 0.125000000000002
+      },
+      {
+        "r": 0.1,
+        "q": 0.13064320000000004,
+        "original": [
+          0.2500000088342354,
+          0.5000000000000087
+        ],
+        "active": [
+          0.2500000000150334,
+          0.5
+        ],
+        "final": [
+          0.24999999999999983,
+          0.5
+        ],
+        "three": 0.24999999999999986,
+        "kept": 0.12499999999999992
+      },
+      {
+        "r": 0.2,
+        "q": 0.32149760000000016,
+        "original": [
+          0.25,
+          0.5
+        ],
+        "active": [
+          0.25,
+          0.5
+        ],
+        "final": [
+          0.25,
+          0.5
+        ],
+        "three": 0.25,
+        "kept": 0.125
+      }
+    ],
+    "locations": {
+      "11": 6006,
+      "12": 6552
+    },
+    "max_error": 8.881784197001252E-16
+  },
+  "flags": {}
+}
