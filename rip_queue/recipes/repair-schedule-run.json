@@ -1,0 +1,41 @@
+{
+  "title": "Compare all schedules of local checks at period boundaries",
+  "description": "Compare all schedules of local checks at period boundaries",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "F0",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare all schedules of local checks at period boundaries",
+      "module": "quantum.energy_exchange.assembly.memory.transfer.repair.schedule_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

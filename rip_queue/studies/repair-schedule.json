@@ -1,0 +1,40 @@
+{
+  "title": "Compare all schedules of local checks at period boundaries",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "repair-schedule-run",
+      "grid": {
+        "part": [
+          "tests",
+          "F0",
+          "F1",
+          "F2",
+          "F3",
+          "F4",
+          "F5",
+          "F6",
+          "F7",
+          "F8",
+          "P0",
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "repair-schedule-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
