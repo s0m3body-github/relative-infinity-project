@@ -17,6 +17,8 @@ These are commitments for constructing and testing models. Whether all objective
 
 Specify the observers that can bring their records together, the physical route, the delay and which internal variables they can read. A common update order in the simulation gives no observer a clock or a view of distant events. A connection outside ordinary space, if proposed, needs endpoints, a creation rule, a propagation bound, a cost and a test for unintended signalling.
 
+When testing the [origin of uncertainty](../foundations/agency/uncertainty/README.md), count initial stores, law choices, incoming signals and the receiver's own memory separately. Give a deterministic rival the same feedback and every allowed intervention. Ask which physical restriction the observed record excludes. A [blind change](../foundations/agency/uncertainty/mark.md) can alter every paired trajectory while preserving the full visible law. A retained local tag can reveal the route when a comparison of marginal frequencies cannot.
+
 In the [three-detector example](../foundations/local_dynamics/entanglement/connectivity/choice/coalition/README.md), neither receiver can infer the sender's setting from its own sign. Their agreement rate depends on that setting. For a no-signalling claim, test the distribution of **every accessible joint record** against changes in settings outside that group, including any accessible apparatus state. State which separations and time windows the claim covers.
 
 ## One evolution, three questions

@@ -1,0 +1,50 @@
+{
+  "title": "How much prior dependence suffices for one specified Bell score?",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-delft-run",
+      "grid": {
+        "part": [
+          "tests",
+          "small_1_1",
+          "small_2_1",
+          "small_2_2",
+          "small_3_1",
+          "small_3_2",
+          "small_3_3",
+          "small_4_1",
+          "small_4_2",
+          "small_4_3",
+          "small_4_4",
+          "1_-700_3400",
+          "1_-700_3700",
+          "1_-700_4000",
+          "1_0_3400",
+          "1_0_3700",
+          "1_0_4000",
+          "1_700_3400",
+          "1_700_3700",
+          "1_700_4000",
+          "2_-700_3400",
+          "2_-700_3700",
+          "2_-700_4000",
+          "2_0_3400",
+          "2_0_3700",
+          "2_0_4000",
+          "2_700_3400",
+          "2_700_3700",
+          "2_700_4000"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-delft-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

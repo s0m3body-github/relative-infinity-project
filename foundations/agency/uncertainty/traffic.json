@@ -1,0 +1,582 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/uncertainty/traffic_study.py": "9bf23310f5b3771b549f707328ea8f14ae85002ede189f0ce20bd7066c8bd182",
+    "foundations/agency/uncertainty/__init__.py": "2f4767c8ab50b29408b8d985da53c99827126140676329acec2f9be2e0e19691",
+    "foundations/agency/uncertainty/patch.py": "7b7b67f63f9c47a64d8d95420708b8591550a385a967453f65d1b626f3080313",
+    "foundations/agency/uncertainty/patch.json": "0d35f75cd95f1ce7f089b910e9a72475848d2b2b983b4eb1668a142bae32d3d6",
+    "foundations/agency/uncertainty/traffic-plan.md": "bb1eb2e1ce6f20c7cd4d26d6f1f39e97b19cd23101ba7cf93d453f4884bb10ee",
+    "foundations/agency/uncertainty/traffic.py": "f6abf5677a8fa7b216a05f75d3eaaaf78dd10e00db232954749a967260033a03",
+    "foundations/agency/uncertainty/test_traffic.py": "b02e11acc3a6c36ee1c391f3626c79e0662314fe514257e2e3e56ca40155c3d2",
+    "foundations/agency/uncertainty/address.py": "056565fc27624f0fe32c1303c42d4d99da798c0b9799d0df2122d83b8c3472ba",
+    "foundations/agency/uncertainty/test_address.py": "7125e332cc1c794f4412a333dcef4ef7d0ec41e20a7e40fbd68a7b3a464f8c90",
+    "foundations/agency/uncertainty/test_patch.py": "3f0b5b71a19f26ebd09dc4830468bc0fce1dcf92bedc1a1656e6be62f2536730",
+    "rip_queue/studies/agency-traffic.json": "37d443cab56317a64a8e4164e8fba72214d5d191ef29ed400049930982d80bf0",
+    "rip_queue/recipes/agency-traffic-run.json": "660dda08566f23386ec439ee75a1d64b21b7cdef4f7e864b338fe0ff233ede06",
+    "rip_queue/recipes/agency-traffic-score.json": "7e6a5e09f68672a44737c12a252ffa01577642865d805e2c2654f2c3230ff017"
+  },
+  "inputs": {
+    "01a7c7e36cf14754b834d0def0f25fe3": "6ab377e36fa46c5c265631e1447f47d5b4b1ae857a625b1253283f56f92e551e",
+    "02aa9d27168c4325bc601ec941b9d044": "aa9cf455265df38f7f70360cd6e29156c10aa920201ee8a59b8439ba492ddfb7",
+    "03d85365dab54f4d868664845d2bd5ae": "e00a10e89bd2bf87e86ad47cef8d8969e8cfe3cf7918d9a1b00086d3924c31cb",
+    "0eece15e3bc543e6ba22b0f81fc7f37f": "63ba52310e25033d9f5d26d6f285da4478fce72d61214b423756a45f600fc1f9",
+    "1df5ce77263a4ee9bc3da2fa1d88903f": "7bf2abebe796cb80ebbd6bf62d0d006b48fb56f110381041ddaeeb8db158f68d",
+    "1ea16761b5b84b2d83356cd120ceec6e": "f9e364262724a4cbf78f889bae2d32bdf524a51561b0a5a9f6dea2b2293eca2c",
+    "1f4a5a3d00764a95b106d963d55fa133": "4c87c269693ea48e815fa8f8aae8f7798c98dc70c6cc52645bb7ca2541a3b6fa",
+    "2e1c768c1cac4f80becc565b84dabc51": "9d829f0cea1688b9076a39fcb2bd35fa78752b7422ff29a76137c618f838e5bc",
+    "341c70e0311044808841be876284e009": "e1a280fce5e5947d5e4e9f0e515a9b81a28a68e778840ee88cae251ed2dbff99",
+    "348b6fd27c4244a2bb4cf6c214f76fe4": "9874dd3330f7b74eb1e4e6be35c445630f118dbd0b1edcb6ff9cab2376b37f57",
+    "3cc4751574aa46408b953d5f7ddab7e7": "5e9c6fb41e44e2ec9e79527e8376ec938c352b0ec8c6079e1d1eec7b8599d0e9",
+    "41e78a4d20ce4e22b4b1e861813a56af": "4f1825a64d04ff4ee0450b7cb3b5b99860a3dd5860b925c28101bc7670d6e4d1",
+    "437e4fd0a8774bf9b6c586ed4228d0e3": "fa25dd3c46dfc305cf68b436c3c9ffd2f60234f6f03153a0192d35d90f9faf95",
+    "493b7d00feb149aba2d9e91375e9aa80": "0f2a859179a5333bb1700c4b6469dc04544091c885cb4ef09b83530d5aa8a185",
+    "4992d1571d9c451fa6c28385cf93b836": "44ac66a5e05fab85295680b072a8123e43ab752600576119628fea96ac80ff7e",
+    "4a6da869cfca43c59c3e889b90feb7b3": "a7a2a3f4a6f10d1b26ca94682fe6a5cb25bcbd570ce8fdcc56202b086280ef21",
+    "510cee8981cc4a1287136b1a2a9f4d84": "33461136fada6d8e1fb1cb29af2d4c20d0715aa31f7e38d116e0d665fa2ff2ae",
+    "5217f3c0d9844ddea29c3e030b18b1de": "579151cd1103652265a3323bc8e2304e535574cfacbb68f3734bcbc729903b65",
+    "5ce0818b09894a1aa6a051a823bc2db8": "d7a9e62154d05ccc0ac0a7644d65a7fe649460755b8d141659ab346a28d30191",
+    "5e13bdc29e9240f0adb9c7e233d7b168": "a4415d8a59f72513294964553f788f4086229851d2581fa28f42c4265536f119",
+    "638ab755cb8b4be39ab8f57c3b807c1c": "7e19ecd5cc6abcf3473a09cf854b452e31bce464a2a76c94d3a1956221341bee",
+    "6ea15329cb4e49b4a915d5950b1ed2bc": "b5d7de86663c06062c62b9faa9baaf0f2a6ec45a177a0a2f21eb2a90e5983d9a",
+    "6fc9ec683969449b824d6225722f1374": "a908f4f2fefbbef34c71f222d373f62cd107836aad58419a1b51db06ef5c8a08",
+    "7723e543f3ae489ab974bce46dcda35b": "763b996b2b5d02e66e867d5e79b8f7bb03a19734f0a81063838e981cd47cf155",
+    "778d6be29bdb481b825c9c2be5fc348b": "f1b65cbdc71393eec84f0a46ad0b5f0ee174a1ccb1418ee7bebaa3304d13c319",
+    "7ed8002f309549a49ae191c589330162": "ac246b460441f243849608728b46ad14a4a10c25511f578c7c00d808c15c86fe",
+    "826e0409293443ba9a66381dab802b41": "f21a50b9622b7d62a12063026f2f42dd5dbd5787edd3986cd40c3bc92d602e38",
+    "86b30838f8fe46c29aaf4f6c94a527ab": "18be1fec8bb1a41a5099bcfd3f8c64c3cb99cd6b3d229bde969176e0d62d7085",
+    "8f484ec5c6ed4ae4a19f9954d60f39c3": "f3f1872c22fbb7e5cadf30ce2c8e3b6aa7664fcf1d41f9b83fb120bc670330ba",
+    "902830df4c3644cba245c285863e928e": "e8e5ee9606ab9dc530a79c9bcd7b063aba43f9a576e12cb551b5d6a3eba0c0d4",
+    "90b2485b43874348aad06faf4c328391": "e70ef0ea2079d29ddba1e59f0a79c85ec3a105564f73d77a58d29e34f6bdab60",
+    "958f432117a349e79bdd87685cf32a71": "4b2a0e19f53050e217c2f5ff4eb9227879bae60289ad685ad0c090de781ea54f",
+    "96c00f81bbe740b995dcb157f7a89a7a": "7743bb20aa855a5c0478356843ff73a326fdb7550bfa9eadb75528ceecbdfe8b",
+    "986ba2f7c2604a37a8cf903149ca2269": "9f8dc123587b8dba8a94ecca1204f6a70b0a53e7a2fc7787bcd9706b879b1588",
+    "98cf20c83ac84d1886a86f0671e8feb9": "9c9f7f4882900e49e615a3e2e82eefa08327c96f04cf8e97b49ef95506b9e372",
+    "a2d4d99929d8495bb14abe54f044e41b": "ebe657a9f29b0081d80e7dc63d06984e2d65e33e62199d9149e44cafe7a2c9ff",
+    "a3ce0cedb50f4504805d1294ec0433f5": "7aca611eb8b66c1f3429fe057a6a469a9e4c00c5d4fea60468e18f5594bf191d",
+    "a4feee1a60094b50a3293f4160bae090": "3b519adaad5372955d81bc7f0913292873a14eaa0ba4208ffd2bf79c38389a08",
+    "a7434d5a05c64ce3b32865b1a6219ea4": "07a0b7871d28674488e0033fd3a3a932dca2710ffa1509dd5ca060397aa2a4bb",
+    "a8e66220859f4b139e65d37ec84b5f3b": "8f552896ceb2defe758f8f84413a44fff12eb858483d05472a7cb5376dc13b72",
+    "af20be39e87943679f53d8fa5fb37d9b": "723570090d3d9e3f5de2518af939b8709cd8a5a09492fd3abe003e0b53be1363",
+    "afceb4db4de04b2090145b95bc04d899": "c882a59e4d8a9e0710ade313ed6f4066d8b65567c9190d5c22c5fbcfde4f1357",
+    "b8b122e249db478995b3178e3bf49dd9": "c0344620553fd982f24f0ffa5cfa3059215d2088722a1bbad79df23ffb559f51",
+    "b930a4fe44f247d087a6090b13a1fefc": "11fbb5c58398b9fad845900e3612d39b77bd54df3b6216db54ff21682aeb93dc",
+    "babf96bdfd914a85be9e02595c186667": "5b424e0e09c17ecbe611cf8276dc1fc0172445edcb607c39a6328919a6d77d68",
+    "c0ae339890fb4b1b9afe58fff2f269e6": "c1628c2c1fa93c086fe1313c07bf456e712e35accfb051821086715cb9786769",
+    "c0ce3c443a074130844226710b6c1898": "77cd5174e56ba193b7bb6949a0ea3edbee6935d77a61a77e8d4ca58cc5993982",
+    "c2b6a08112954d73b3b9aaae2bccc872": "e1c589afc22cc35231df1ef349331aaff99d6651c2ba8218cc0bc88578501624",
+    "c3b7a062004f40f0b487d39cc0577509": "279b1d99a4cd1a5286047cf86644c994f67ea70a740d821ffcf9754b5e995c2f",
+    "c8628be3fb644a5ea3239d019768b957": "92bac818d2a7ce73c56eb49f573541928bdbd066a1a0a854cdc8d3a3658f17bc",
+    "cda93d9d620e41659e219584a649ed34": "0e183d90f87db80bef25ed8316b9db5464a1f1a8c6486ee878d848f0674665b5",
+    "dda7cdef24bf484da135ef6c02411966": "1b3fbf0db24e9112148c2aa6771ba7efea1463b1b88d933a0e69f1375616c523",
+    "debb09d95db545a5a603078ea55f78cc": "96d4a13f44bd26f1609eac775acfbca184dfb4a89119d6609d352fdb6b76ed3f",
+    "deda9025da8743c9a0d97392df2b5d89": "1d60070e6eabd894823e4167f083017d6131deebbe5aaa338e51d949b0fe8307",
+    "e53dd49ec3784e77992601a61fa14933": "2eed96b3898c520540b5721de3b2cd54f489d49c1e9f2beed9456f29b730a96c",
+    "e640e9a2ccf343dabffa8e7f3d7adc42": "591a78708c8c342476234c99e1cee4d720bbf550c583adcaa2e2408d097fc84d",
+    "f2b3a4f7d8fc467683d4fb48c98eaa2d": "aeaa011d1bd150fb842eed6a2a878ea2e493d7ea7f9db9c38ed07e61b07c06c9",
+    "f42e34f74c5c4162bc8dff7bc535e830": "0068fdb1abdd0087121b929f9535b336d68a739ab5b73c6c0d75ef0c9c9b3b11",
+    "f436e677a2674fffb37b2655d099a042": "bf7e176e6d8f7be3be107179b2ff8a7425c5c353058479ea47b0fc73cf09fabd",
+    "f6bcdc688b03469c841864ecf8123282": "cc533d477f41b451c7194df42df206cc325a8381459cce82e844a364e85f97aa",
+    "f7a39ef3e2cc4e7c9a5aa76b2d23b06c": "bd91c60b2b73f3e7df9e3c238f4d35f7b01e5d7664b6be98392910ce32b5f069"
+  },
+  "results": {
+    "witness-17": {
+      "n": 17,
+      "lower": 5,
+      "stationary": 9,
+      "bits": 13,
+      "peak": 5,
+      "payload": 81,
+      "flags": []
+    },
+    "full-8-18": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-1": {
+      "total": 32768,
+      "flags": []
+    },
+    "witness-1024": {
+      "n": 1024,
+      "lower": 257,
+      "stationary": 512,
+      "bits": 276,
+      "peak": 257,
+      "payload": 262656,
+      "flags": []
+    },
+    "tests": {
+      "tests": 7,
+      "flags": []
+    },
+    "full-8-3": {
+      "total": 32768,
+      "flags": []
+    },
+    "witness-16": {
+      "n": 16,
+      "lower": 5,
+      "stationary": 8,
+      "bits": 12,
+      "peak": 5,
+      "payload": 72,
+      "flags": []
+    },
+    "witness-512": {
+      "n": 512,
+      "lower": 129,
+      "stationary": 256,
+      "bits": 146,
+      "peak": 129,
+      "payload": 65792,
+      "flags": []
+    },
+    "witness-127": {
+      "n": 127,
+      "lower": 33,
+      "stationary": 64,
+      "bits": 46,
+      "peak": 33,
+      "payload": 4096,
+      "flags": []
+    },
+    "witness-511": {
+      "n": 511,
+      "lower": 129,
+      "stationary": 256,
+      "bits": 146,
+      "peak": 129,
+      "payload": 65536,
+      "flags": []
+    },
+    "full-3-0": {
+      "total": 16,
+      "flags": []
+    },
+    "full-8-16": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-7-0": {
+      "total": 16384,
+      "flags": []
+    },
+    "full-8-13": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-24": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-15": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-0": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-22": {
+      "total": 32768,
+      "flags": []
+    },
+    "witness-256": {
+      "n": 256,
+      "lower": 65,
+      "stationary": 128,
+      "bits": 80,
+      "peak": 65,
+      "payload": 16512,
+      "flags": []
+    },
+    "full-8-19": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-1-0": {
+      "total": 2,
+      "flags": []
+    },
+    "full-8-25": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-7-3": {
+      "total": 16384,
+      "flags": []
+    },
+    "full-8-11": {
+      "total": 32768,
+      "flags": []
+    },
+    "witness-31": {
+      "n": 31,
+      "lower": 9,
+      "stationary": 16,
+      "bits": 18,
+      "peak": 9,
+      "payload": 256,
+      "flags": []
+    },
+    "full-8-23": {
+      "total": 32768,
+      "flags": []
+    },
+    "witness-63": {
+      "n": 63,
+      "lower": 17,
+      "stationary": 32,
+      "bits": 28,
+      "peak": 17,
+      "payload": 1024,
+      "flags": []
+    },
+    "full-8-7": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-31": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-7-1": {
+      "total": 16384,
+      "flags": []
+    },
+    "break": {
+      "readings": [
+        1,
+        0,
+        0
+      ],
+      "flags": []
+    },
+    "full-5-0": {
+      "total": 512,
+      "flags": []
+    },
+    "witness-32": {
+      "n": 32,
+      "lower": 9,
+      "stationary": 16,
+      "bits": 18,
+      "peak": 9,
+      "payload": 272,
+      "flags": []
+    },
+    "full-8-10": {
+      "total": 32768,
+      "flags": []
+    },
+    "witness-255": {
+      "n": 255,
+      "lower": 65,
+      "stationary": 128,
+      "bits": 80,
+      "peak": 65,
+      "payload": 16384,
+      "flags": []
+    },
+    "full-8-8": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-4-0": {
+      "total": 64,
+      "flags": []
+    },
+    "full-8-6": {
+      "total": 32768,
+      "flags": []
+    },
+    "witness-9": {
+      "n": 9,
+      "lower": 3,
+      "stationary": 5,
+      "bits": 11,
+      "peak": 3,
+      "payload": 25,
+      "flags": []
+    },
+    "full-8-20": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-14": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-12": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-2-0": {
+      "total": 4,
+      "flags": []
+    },
+    "witness-513": {
+      "n": 513,
+      "lower": 129,
+      "stationary": 257,
+      "bits": 147,
+      "peak": 129,
+      "payload": 66049,
+      "flags": []
+    },
+    "witness-15": {
+      "n": 15,
+      "lower": 5,
+      "stationary": 8,
+      "bits": 12,
+      "peak": 5,
+      "payload": 64,
+      "flags": []
+    },
+    "full-8-28": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-7-2": {
+      "total": 16384,
+      "flags": []
+    },
+    "full-8-27": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-5": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-2": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-21": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-30": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-9": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-17": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-4": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-26": {
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-29": {
+      "total": 32768,
+      "flags": []
+    },
+    "witness-64": {
+      "n": 64,
+      "lower": 17,
+      "stationary": 32,
+      "bits": 28,
+      "peak": 17,
+      "payload": 1056,
+      "flags": []
+    },
+    "witness-257": {
+      "n": 257,
+      "lower": 65,
+      "stationary": 129,
+      "bits": 81,
+      "peak": 65,
+      "payload": 16641,
+      "flags": []
+    },
+    "witness-128": {
+      "n": 128,
+      "lower": 33,
+      "stationary": 64,
+      "bits": 46,
+      "peak": 33,
+      "payload": 4160,
+      "flags": []
+    },
+    "full-6-0": {
+      "total": 4096,
+      "flags": []
+    }
+  },
+  "audit": {
+    "flags": [],
+    "tests": 7,
+    "histories": 1118806,
+    "adverse": [
+      1,
+      0,
+      0
+    ],
+    "widths": {
+      "9": {
+        "n": 9,
+        "lower": 3,
+        "stationary": 5,
+        "bits": 11,
+        "peak": 3,
+        "payload": 25,
+        "flags": []
+      },
+      "15": {
+        "n": 15,
+        "lower": 5,
+        "stationary": 8,
+        "bits": 12,
+        "peak": 5,
+        "payload": 64,
+        "flags": []
+      },
+      "16": {
+        "n": 16,
+        "lower": 5,
+        "stationary": 8,
+        "bits": 12,
+        "peak": 5,
+        "payload": 72,
+        "flags": []
+      },
+      "17": {
+        "n": 17,
+        "lower": 5,
+        "stationary": 9,
+        "bits": 13,
+        "peak": 5,
+        "payload": 81,
+        "flags": []
+      },
+      "31": {
+        "n": 31,
+        "lower": 9,
+        "stationary": 16,
+        "bits": 18,
+        "peak": 9,
+        "payload": 256,
+        "flags": []
+      },
+      "32": {
+        "n": 32,
+        "lower": 9,
+        "stationary": 16,
+        "bits": 18,
+        "peak": 9,
+        "payload": 272,
+        "flags": []
+      },
+      "63": {
+        "n": 63,
+        "lower": 17,
+        "stationary": 32,
+        "bits": 28,
+        "peak": 17,
+        "payload": 1024,
+        "flags": []
+      },
+      "64": {
+        "n": 64,
+        "lower": 17,
+        "stationary": 32,
+        "bits": 28,
+        "peak": 17,
+        "payload": 1056,
+        "flags": []
+      },
+      "127": {
+        "n": 127,
+        "lower": 33,
+        "stationary": 64,
+        "bits": 46,
+        "peak": 33,
+        "payload": 4096,
+        "flags": []
+      },
+      "128": {
+        "n": 128,
+        "lower": 33,
+        "stationary": 64,
+        "bits": 46,
+        "peak": 33,
+        "payload": 4160,
+        "flags": []
+      },
+      "255": {
+        "n": 255,
+        "lower": 65,
+        "stationary": 128,
+        "bits": 80,
+        "peak": 65,
+        "payload": 16384,
+        "flags": []
+      },
+      "256": {
+        "n": 256,
+        "lower": 65,
+        "stationary": 128,
+        "bits": 80,
+        "peak": 65,
+        "payload": 16512,
+        "flags": []
+      },
+      "257": {
+        "n": 257,
+        "lower": 65,
+        "stationary": 129,
+        "bits": 81,
+        "peak": 65,
+        "payload": 16641,
+        "flags": []
+      },
+      "511": {
+        "n": 511,
+        "lower": 129,
+        "stationary": 256,
+        "bits": 146,
+        "peak": 129,
+        "payload": 65536,
+        "flags": []
+      },
+      "512": {
+        "n": 512,
+        "lower": 129,
+        "stationary": 256,
+        "bits": 146,
+        "peak": 129,
+        "payload": 65792,
+        "flags": []
+      },
+      "513": {
+        "n": 513,
+        "lower": 129,
+        "stationary": 257,
+        "bits": 147,
+        "peak": 129,
+        "payload": 66049,
+        "flags": []
+      },
+      "1024": {
+        "n": 1024,
+        "lower": 257,
+        "stationary": 512,
+        "bits": 276,
+        "peak": 257,
+        "payload": 262656,
+        "flags": []
+      }
+    }
+  },
+  "flags": {}
+}

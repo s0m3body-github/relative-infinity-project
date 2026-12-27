@@ -1,0 +1,1835 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/uncertainty/patch_study.py": "4a575f92ae01d20bf8f16fcfb0a70ae6830429ae14b2081b0bfd96d7b474b05f",
+    "foundations/agency/uncertainty/__init__.py": "2f4767c8ab50b29408b8d985da53c99827126140676329acec2f9be2e0e19691",
+    "foundations/agency/uncertainty/protocol.md": "6c0752c012a785589b86743d4260db5afdef4ff6293a88823bededfe9818ce7e",
+    "foundations/agency/uncertainty/patch-plan.md": "ffca23a40ade1106e461a1f4317e26b84c7ecaf3e4fb8f3b36b08d1bb2a81286",
+    "foundations/agency/uncertainty/construction-plan.md": "a5949c61b63c8a161eded0fed508cbbea64b75fe7f811134a521168a791bb758",
+    "foundations/agency/uncertainty/patch-plan-push.json": "256388096c7b6fcef6869004e1ab95932fc964d1dd645e4d1a644c8bb9354cad",
+    "foundations/agency/uncertainty/address.py": "056565fc27624f0fe32c1303c42d4d99da798c0b9799d0df2122d83b8c3472ba",
+    "foundations/agency/uncertainty/patch.py": "7b7b67f63f9c47a64d8d95420708b8591550a385a967453f65d1b626f3080313",
+    "foundations/agency/uncertainty/test_address.py": "7125e332cc1c794f4412a333dcef4ef7d0ec41e20a7e40fbd68a7b3a464f8c90",
+    "foundations/agency/uncertainty/test_patch.py": "3f0b5b71a19f26ebd09dc4830468bc0fce1dcf92bedc1a1656e6be62f2536730",
+    "rip_queue/studies/agency-patch.json": "6c54c0ff3f1b1dd5de741249ccc06eb62507eacc069d32cccc8548d589aeb878",
+    "rip_queue/recipes/agency-patch-run.json": "21664babcc56a26b13b0b9b5c6e0fae652ac70e48cbc1dcfb8d5313992a77069",
+    "rip_queue/recipes/agency-patch-score.json": "0ea5e86428a2a0470ed3553859a7a52d038b0d7958d85b9b0277f97af165abea"
+  },
+  "inputs": {
+    "02daf21e31224afda83ad6dcebb8454c": "f7ebe5428d60b59857375f21844f57b47dd31c236af734036bfd690e08711719",
+    "056ff300830f4750ab471276f0e94ee6": "bb14ff64e99092fa290409c8eade234c7e2f972d74f32b9ee5ccc0cd8ff10424",
+    "07e1f67e5f214984b4dd8c723a855304": "1e6ab6874e30fd7458a010e3a2361122fc7b09430c285533d94e636a54d36e64",
+    "0a5f5bd1e3624cca8b3c1eb8f6a507ff": "0409a055ce559886af5068c69551242ec517d0bc1057f935c5fbd5d7e31068a3",
+    "0bf605986b474647a9d74079f92438a6": "71bb40bb9a636a73c1fe2d2e4d7f66d0bdc59657ce8fbd5d3daa9dc137c0b813",
+    "0d27327793a344f583cb334d3d2a2bd0": "5beee97b3b21c46f822b3273d0dae931619e993281bdf14c6b3ff5bd70199a81",
+    "0d3c4762d71d4196a6877e5d70e7c465": "9bd6b0c4a45d84a765e3fb95265eae42f27bbf0049bc6174a7a3853dc340c8a9",
+    "0ff4a0dfbd804ba38148ded4812174a0": "1a32baf562023820219ecc082df54e2aa176e49db1facee29c5b09b168f8fd45",
+    "1011274372924672b94df677b562772e": "31a7446f6d3c79ebdc9574443c6d1b9a7c6027d790c5c3cb1ab19d4e51a7bf21",
+    "122601b3241e407cb4c2ddc08b1df58a": "4f362ffccca3b47bbf408c42adb527a6d7be4580dbd28da371c89f017972ba0f",
+    "12c59afdd3694577ba97fa302d850efc": "540d0f8a3013d68473cbbb69e57a68b4d1fed7a5d760e9752b4515667aab14b6",
+    "140f18aa17b447f383ece9096f55ee75": "6d71273e4900b009c4466d091ecb9bc7f4e22f2f81e955fca1fcce667c176857",
+    "14c9aa5fc36c444f8fe7a35d92e950fe": "897d7da381f70062f920dad097147e56d4e9e88ce7145246061c9784c2caaa3f",
+    "19f9554446814d2e9ec2c2fc717f6261": "588a6ce42c0873ca5da64aa315dd6395e4e571ceca8d588a45abb701e4a7de7c",
+    "1ae5096023064913853d33f9a612f1d6": "f1b0f60dd2b166e67d52e2a977ebaee444c5b43fe00cf3f6b6ee3a774bca9bf7",
+    "1bcc16aebe36475793e235e14a979cea": "ce41ae6cbf6b9c0ba6bc37f32777e7593e26106aeac04d4a979736b00e4a0df6",
+    "1ce0133a958a4ab6beef4390ca28544d": "0d6a855f6ffc73a21f575d06e1773b9cee1c682c50bca213fe27c13c8078413d",
+    "21f396c1f7c1495b8a2eb104b29df96e": "ac0ee9a4ffc9f5688eaa54d2fef57320d15937a67fc5d3190e0beebbb874fac4",
+    "230c263d86a0482891eeb063f202c970": "d1e536f3c4159bf175086710d4c2bfb7fad602fbbf34a8e40adab7428c96d9bf",
+    "27d1bf375a3647e294c4180fc337b393": "08b9ae4c50991b5da4a3018031ddedad1a3e6de1a77aa7a3d2f0f0847cfaae5d",
+    "2c5e2f9119094d59bf9076c4e0e458aa": "cc1a06dec0fa98beb0700bb50abbabe4ca08c23ab39458b166e8d1650c7e099e",
+    "2d31a44439d54f7eb8082ccfdfcf5551": "a6b6fa8d12e65c8bc2d389250324f99a58b653a82b98cf04a689f169cd8d8b89",
+    "301cb537efa7458f8cf5cbb240be14da": "3a3a5b43f0956db1da84afe0912824049bb42a929d7ecf5fe9d17fd0d24cc889",
+    "307b8624a63e4ce481186bb073ddf2d2": "abe28856eca6233348e72b44dc4c42b326b90d80b687674f28cb47036847eafe",
+    "3682b8c194c64d00a4aa741badb12a4f": "d2c0b813b8f7031b30316ec8748ecbe1cd0d262d9e1a6e57f14e43e9f1549ccd",
+    "373d5ae8b4284853a6056c2a7346e015": "2200ea2685387f43a79581eb6a5acb34a03c95f6dac764ddbdbae116d1010950",
+    "3a05c76c83874a649d241007a30907dd": "bd277f608ae861988d4adf70b0de1750e228e8077bb81e1ff6dd6ba750827cbc",
+    "40ea138c570747b89203a572684a6b3a": "75d7a6faee8087a1c293d784bd26bcd8e2a0f776c7dcf0fe881e7861c11b55d2",
+    "412440194d134d1c99005f8f6d66f17e": "18b006b3f99b9cd3a928ba37ac54bdbe1bc6d673825dc26b64e2f97643e697f9",
+    "4597bd555b38466093361a9cbf9d291f": "19b24e74fd6b4b505de21d84c1a2e9bd89c372dd55be3f27929bb90f7d106f64",
+    "4a5c0fde1068483aa6b149aba759a0de": "5a0bac42207cfd5601315cfb0e31ef9647abb009a26e7813e3c3d69a79790bb8",
+    "4c5754809366483693759a6412013956": "81e14469f1c1b24e73a2e7cd03e08775515939887a8db131fe285cedc5dd350c",
+    "4da490a9f29b4e8b843bc739e0306228": "eedf5e7e895085ab3bafaee979a1a8fc485c90fedec04e5f55573cfced5f4efa",
+    "50706d54102148338abf2509cb4b96e9": "b5577296da3dd744a69a065362ce40763aff02e5c41816af88bd63f8ca4201ab",
+    "50834a8c0bb146518ccc5586e94b9da4": "b60afa2f12d357feadd5d384d7591a75b63d52dede967eeaa4bbddd98fc159e7",
+    "51cc07692a8c4d57aee78c613bbb8cf9": "dd2c4b6b15b25daae9217b3a76595cfdc407de268bf0c99a54a968f50d5bc761",
+    "52d6dbdce72e4a868010e22e04c6a26d": "ebf6f67bfa4964fa6fab1488cc7bec5af46c2dd3c0e790915574ea40f40ad066",
+    "53fe3ac20a084e6d81ed998803e972db": "89319115b6749d6523097835849257ec3339f1fec7c507590a2b5ef12bb5df89",
+    "55b1f511943e44549081faeefb307807": "12af2542fd8eb178b9469331223c8c4a3d048a26008e042fc0cf29ace51f0f6d",
+    "571bd1dd48c441979abdfb42215e4f04": "732c02703e603dde9fdc7ca8ffce5d7dee9db5f4fe309cbc48985dac8145d905",
+    "57978b4227d54b92bc0a3794fa636c21": "fb7793bac1311e4e99a99918ddf347d01c224515e4ded632b8d7ae79c4a7f59f",
+    "5fd5407c79e1402faa65853592a06c74": "bdaac5f78a60931f7805d4bce974c52a5237915e3aa0d2d1fd162d16799988da",
+    "61f5083ecb7840bb9e5d77438b311e12": "0187a0ad8de333b401b14bd7e6caf58e746e521abafc247826e4938f6418f4f5",
+    "64dcebc7738f4495858330ba16f5e0e0": "6d1513ec811365a8e8c47fc22e512ad497833a25ea40dbb485907ee4decef4aa",
+    "67d43f7cab234596a1461eff978c8280": "a0920dcfa2868831e5acca127a460605f1d124d4e6685e4f1fd84ea053f489f1",
+    "6beeaa4da26144acbd52a928471b3854": "da5725986c798dc4243d3524dbb0a99a33b7ce8e66bbea71ca14bc71435fe01f",
+    "6cf96626bf3946819aeb2f2484e4f2cb": "e86a3e4d63ecdb65faf4ae24c435e4fd31fed0b5fb1ec2e69fb69624bc522684",
+    "6cfa91b14f3f464d93c4d3302959fdb4": "eec74f00ac8ffb0c0b241659c06c61afb991446511f5b752ac65e3a8fd29b993",
+    "6e8159a1cb0140189e3667e176c138a9": "c8ebf31303b5ac1e7938c37516de2e7de5665fe1ce08b00624fea621df4e79e8",
+    "6f83ad4ad16a416287311a65b59f8476": "466f85c64c984bd4202233e824b6f584005d8d09f2f62db0817780fe3de8a77f",
+    "6fdf3e3e460e46d19f7d23674c10801a": "2a5b69789e5654bd1209e613b0f6756a987ae0da9a6f566a927be2fc3544e538",
+    "738c1e20fa1b4d018103c9f025b82715": "85d5c8265ec48cfbc2b8b4026490cf49c3b3c44abd99b341cac6343bf7542423",
+    "761bfe81debd4ae2b9bf1c710d73b506": "6096793c4fb8d2608b6763476b9b50aecfd47977e716382e33c80402f5a3cbec",
+    "77350e81464f4bd68b88cb68638b20c3": "0bd71b48c2d29d74e7b4997f77ec4d42afbaaec9d0d34247bfb1b1e94811dff1",
+    "7842ba8c269f4f3b9550f7d8bcaa1062": "003c222c0ee105f7badf5db69ae772c43b8dec58ef49d24df4fa065d2b40935f",
+    "79bb150d6bcc4320bb0c4daf17da1b29": "5f3bbaf17d43af5189144fe3519547309f40bf8fe902210c32be9797e27982dc",
+    "81077ac828ba4b7a8640f2aa36edd9a3": "e8c3f4084a63275cdb47a38d8e9c759abe3b5f62743154d8675ae2b21152ebdf",
+    "83ba6406a9994120b052c54243befb4b": "8e79e1763493bdea34015d7672dcdeaabf1361ee78c1971937052cd9f9c742cc",
+    "864a3ee8e68e4dfcb139078087031f5f": "52567cf65947ec039e9b0b0bec76ddd36efd693ced544ddcb88b7e9c469def02",
+    "882b24511bc54e37a5417f6a4c20e0cb": "87c194ad0dea0ba4d97f00a5a1df015f6992784741eb584e3b94787ee5c75839",
+    "88fbc4495e55401fb777d98ef291926c": "5dea5b286aae6cd5e554d0675eb62197ca1ecdfcba615d3433536ad7079be908",
+    "8a6e2be0d9894e0e89b93726ef250b88": "53e79fea403e228a94cb6e5619dbe39c657a9ba1c165679fa4dcb52146b686c3",
+    "8b00e2b941e349d1998ad6fc3f915113": "83b0549e89314d416f9a8747fb2e14b7c241ad5ef2252d01e5631167cca17598",
+    "9124714b225d4e9084e9101d691a72e3": "80aa8d652c2fc5dff8af353d5131809c798201cd10facd3d86434c4e197d8588",
+    "927e9db468e24b4a987a30e71c30b60b": "9b6bc5903926d42e1f958682a3c617cb0403cfce2ed26c0bdf5f2780ecbd35ed",
+    "93969048fe82414b998b9d59a0d11da4": "700b258ad5c0bdcfbd73dec4dc5e31f0cae2728d7cee6d347157680aa32b8b88",
+    "97f08b08b6f548c8a7285d7961b13452": "0d2ed67ae38f59452047179cac7839c1baa79cfa8e16d57477bb5ab69f19d546",
+    "9811e063c333405c8320cfb156a05cb6": "df21b58469fd53e57fbf662bc1156ed90deab01d08a3f04b0d73ffb31243533c",
+    "981e05f3901949fca9a0ceff3b6d703c": "a00d77908179112f693fe7629002f59f5c5f1d411d07fdd94ae013ca4622e8b5",
+    "9bd3e7e8828246138f26a81204b8cb5a": "58164c7bedb39b0bf629c07fa058eddd5ae83a8830ff343b0feb2f1d20b634bb",
+    "9be515e041ca4b04bb11f5eac41b86ef": "38e894fe725fad8f37303b38e408766d4b3d9960c5dfb4299192f6348c6c1da1",
+    "9c7a31830c0b42f682d2392a4dae4009": "7981da77129c37b900782f3ff89c8415a602675abcc0d48131b470b489fa9446",
+    "9edb074941d8447cad7c2217d81864fa": "d9b2607c70f9be54c94453c09521c121d04594a59740e70ddc7c6f563bdc27fa",
+    "a45e2a7298c2446183013553e470e78a": "36b6f3e2f7eead24f83205e7885011993a9171e8df917d59be4a455789188488",
+    "a8b2e93dfc4a4884891a70f4704c7c1d": "a7d7049e32252ac86f3c185b90220a6b5f142efea499de35ce29494f2c3fd2e0",
+    "a9277b06db744cfe946105aa528c2c2e": "5120504ee01ddb6075f16e0d5563c844bc90a65f9d48be91b16fa45baf6643be",
+    "abafc58b192046cda40bcc5f80af7026": "e5cb2a37056ae3d5ba4eb01f33135380f0d7d35fb74f50d3f3549e51634f4056",
+    "b1be7c7b88a44309a3f7b00ab720175b": "e7d1d9c231ff278d1a82a3a14954cf516bfa9f7ed2f83839a276dcc65958639e",
+    "b45567e71024462bb8376b6aa4ba3a50": "aaa28710cd22950c2e3862bbafe7d0e306ea90b74dcf3f0a08f19996064fb5b8",
+    "b7cf884f9a764aaebe0474599d512fc9": "b17dda840b8b2fddca6e701dbdbcf61f72925321ae81fb68eba724c96fb75e70",
+    "b86c6a5b878840ae8ab98d770c0742a4": "2b6202251f2218e26024e633493f4ce9624b1c74e25347f2460f7e9ec82af67c",
+    "b8a6f1dfcced4c899ab6799dbb7dfa22": "c445e1c7ed4cc97bce6bb3eb769cce7b6090d4cf3c55a177ea5d253eea055796",
+    "be647682f26341d591f20a1a836f00da": "9d49ea671aeb468cae329cd2ec2d98a7140d1179a6f256a0ba7b4e2f4cd21a52",
+    "bebe1112ccaf47c685a3b41ae252c09e": "aa650ca32c3a9ef06e5b9104eed6a736542925de63c52debd1c1d8dd6eee7096",
+    "bf8ecd01a829416eba5bfd9cd36a6707": "f944a0c3eaaf9de0cd0d1fde771bb280deaea7ad4eaf467d21a9dfea7fa9d107",
+    "c059177c0bf84d83a75911dd013067d2": "8df0d94ab20b5138d4b4b36215eda93e5ff4deff77d2b6f6d02ad33db1083b1a",
+    "c166bc1d83e84173bedc3dbb4c1863fc": "cc403d2a50df6639dade96fdae763864a1b8984b39aa60ae0ef8316d81918228",
+    "c8cc92acbdde4f90bfa6363d03bc0367": "f27bb89dbcaff6d037553c6758f39c5845bb936a0cc3762c12e2de00ae786be0",
+    "c96db83bb5494d36bc6e9791acdcda1f": "1c234a9ccc05bc83f1934a9646b0c9bba1b48f67351a2d607972d5ef196da32c",
+    "c97e9152297643c9b6ca979897e0c623": "5e970ae5971d0f77c5c5f350596454b26c71ba9e709bba81d3fe616b159208e9",
+    "cb684c7664cd4ec289571e9248d15552": "e782027d6a152e8a96c72de07ed6e0f5abd9e413834e820e79cf45232680c9df",
+    "cbfc55135f19441b855dcc181b587853": "bb24e88d4bb6787b26f123f6622a7e74794f7b4b25eb72ca7f6cf3a0f4633365",
+    "d18d33b8f013435599a0077ebdd41e18": "6179f121f743a61367e6b26175ca67226e8513f011cd963ec520ac0ef5099c6e",
+    "d50a1617767c411b87c21901c31041e0": "8ac762334bd126f1e8cb8a18f410ee0eb4dea313e0dc1e3a53996a53ae48a574",
+    "d536077b1d8b4631acc81ed51c412911": "5977ad145478b91bc7a2110bbf31c20deae6199cb3209bf7ce8a6f216a1a940a",
+    "d6a11a7e5d92492ba8baa00ffd49f5c3": "7d054ff62708550119518ab823834e7374b4deb69b64a8b207579d81bfce5325",
+    "de48f7e10cab45f18d16facd8bcc5df4": "49fcf3d09f55756d20b58f3da43cb0f5e15d5c4ead76512d33d846ad6225dcd2",
+    "e1b2acb7c5ee436ba01d7942cec9941d": "5e5ad012aca5f7b2370c9cf7e70636999aa03f81cc3ae08e720ceefcc71f521b",
+    "e31b299c3af24dcc94a06f73079a9642": "e78a57b9205fde2936986b4bdc8c053e1513e8a1f060d0a29863a84de40bca9c",
+    "e9b2ec42095640bc8b228c7ba8e5df17": "432254390c5b3892fc62ac41f506e94b7263decdd6a0a6dcb1ba9b704a934984",
+    "efcd4de81cc94c8296d72044e87f936b": "a863d6e4e353f3b79fb8e613f88c7853ed5d74224df35804a244ecd6412f2a2f",
+    "f40689f9169e4ab392123b38c31beda0": "4b92c8f8fe37f86421157041b00a35e07ff20945ab3bbcb924de46082a8696cd",
+    "fd4605ffb37f44d5bbb61117fe6808de": "9b785f4a8f6565a8773c45f733b1a471689185b4d297c3144f188a4316eaf69b",
+    "fd9cc83b732f4976a074acf2bedbf5ca": "f674a58ffd28664161605c0f865d8fa25d6f184bd5d9cd387b5db525a3caffc3"
+  },
+  "results": {
+    "fit-128": {
+      "bounds": {
+        "fixed": {
+          "lower": 33,
+          "bits": 64,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 4,
+          "bits": 6,
+          "entries": 4032,
+          "agrees": true
+        },
+        "site": {
+          "lower": 2,
+          "bits": 3,
+          "entries": 4032,
+          "agrees": true
+        }
+      },
+      "flags": []
+    },
+    "fit-17": {
+      "bounds": {
+        "fixed": {
+          "lower": 5,
+          "bits": 9,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 2,
+          "bits": 4,
+          "entries": 64,
+          "agrees": true
+        },
+        "site": {
+          "lower": 1,
+          "bits": 3,
+          "entries": 64,
+          "agrees": true
+        }
+      },
+      "flags": []
+    },
+    "full-8-17": {
+      "n": 8,
+      "yes": 667,
+      "worlds": 1748,
+      "site": 18464,
+      "total": 32768,
+      "flags": []
+    },
+    "laws-16-7": {
+      "n": 16,
+      "usage": [
+        0,
+        0,
+        128,
+        192,
+        8336,
+        22224,
+        53336,
+        200554,
+        763806
+      ],
+      "flags": []
+    },
+    "full-8-16": {
+      "n": 8,
+      "yes": 360,
+      "worlds": 758,
+      "site": 19680,
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-1": {
+      "n": 8,
+      "yes": 655,
+      "worlds": 1924,
+      "site": 19680,
+      "total": 32768,
+      "flags": []
+    },
+    "fit-32": {
+      "bounds": {
+        "fixed": {
+          "lower": 9,
+          "bits": 16,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 3,
+          "bits": 4,
+          "entries": 240,
+          "agrees": true
+        },
+        "site": {
+          "lower": 1,
+          "bits": 3,
+          "entries": 240,
+          "agrees": true
+        }
+      },
+      "flags": []
+    },
+    "laws-16-13": {
+      "n": 16,
+      "usage": [
+        0,
+        0,
+        0,
+        192,
+        7504,
+        22448,
+        57488,
+        234240,
+        726704
+      ],
+      "flags": []
+    },
+    "laws-3-0": {
+      "n": 3,
+      "usage": [
+        0,
+        2048,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "flags": []
+    },
+    "full-8-28": {
+      "n": 8,
+      "yes": 535,
+      "worlds": 1196,
+      "site": 18464,
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-24": {
+      "n": 8,
+      "yes": 1052,
+      "worlds": 2724,
+      "site": 18464,
+      "total": 32768,
+      "flags": []
+    },
+    "laws-10-0": {
+      "n": 10,
+      "usage": [
+        0,
+        256,
+        1024,
+        2368,
+        13728,
+        24560,
+        51168,
+        80772,
+        88268
+      ],
+      "flags": []
+    },
+    "full-8-21": {
+      "n": 8,
+      "yes": 724,
+      "worlds": 2379,
+      "site": 18464,
+      "total": 32768,
+      "flags": []
+    },
+    "laws-16-3": {
+      "n": 16,
+      "usage": [
+        0,
+        0,
+        0,
+        96,
+        272,
+        12552,
+        80588,
+        244996,
+        710072
+      ],
+      "flags": []
+    },
+    "full-7-2": {
+      "n": 7,
+      "yes": 1673,
+      "worlds": 6803,
+      "site": 11968,
+      "total": 16384,
+      "flags": []
+    },
+    "full-8-30": {
+      "n": 8,
+      "yes": 655,
+      "worlds": 1924,
+      "site": 19680,
+      "total": 32768,
+      "flags": []
+    },
+    "laws-15-1": {
+      "n": 15,
+      "usage": [
+        0,
+        0,
+        0,
+        288,
+        5440,
+        23432,
+        84128,
+        256772,
+        678516
+      ],
+      "flags": []
+    },
+    "full-5-0": {
+      "n": 5,
+      "yes": 354,
+      "worlds": 8192,
+      "site": 480,
+      "total": 512,
+      "flags": []
+    },
+    "fit-15": {
+      "bounds": {
+        "fixed": {
+          "lower": 5,
+          "bits": 8,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 2,
+          "bits": 4,
+          "entries": 49,
+          "agrees": true
+        },
+        "site": {
+          "lower": 1,
+          "bits": 2,
+          "entries": 49,
+          "agrees": true
+        }
+      },
+      "flags": []
+    },
+    "full-8-26": {
+      "n": 8,
+      "yes": 407,
+      "worlds": 799,
+      "site": 19680,
+      "total": 32768,
+      "flags": []
+    },
+    "laws-16-0": {
+      "n": 16,
+      "usage": [
+        0,
+        128,
+        256,
+        256,
+        9760,
+        22728,
+        66900,
+        212892,
+        735656
+      ],
+      "flags": []
+    },
+    "full-8-29": {
+      "n": 8,
+      "yes": 521,
+      "worlds": 1321,
+      "site": 19680,
+      "total": 32768,
+      "flags": []
+    },
+    "full-7-3": {
+      "n": 7,
+      "yes": 1947,
+      "worlds": 9581,
+      "site": 11968,
+      "total": 16384,
+      "flags": []
+    },
+    "faults": {
+      "flags": [],
+      "record": [
+        0,
+        2
+      ]
+    },
+    "full-3-0": {
+      "n": 3,
+      "yes": 16,
+      "worlds": 2048,
+      "site": 16,
+      "total": 16,
+      "flags": []
+    },
+    "laws-16-11": {
+      "n": 16,
+      "usage": [
+        0,
+        0,
+        0,
+        192,
+        9232,
+        19912,
+        43208,
+        235802,
+        740230
+      ],
+      "flags": []
+    },
+    "laws-11-0": {
+      "n": 11,
+      "usage": [
+        0,
+        256,
+        1024,
+        2304,
+        18528,
+        37360,
+        82520,
+        156696,
+        225600
+      ],
+      "flags": []
+    },
+    "laws-14-0": {
+      "n": 14,
+      "usage": [
+        0,
+        128,
+        256,
+        544,
+        10992,
+        30432,
+        95540,
+        257486,
+        653198
+      ],
+      "flags": []
+    },
+    "fit-511": {
+      "bounds": {
+        "fixed": {
+          "lower": 129,
+          "bits": 256,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 5,
+          "bits": 7,
+          "entries": 65025,
+          "agrees": true
+        },
+        "site": {
+          "lower": 2,
+          "bits": 4,
+          "entries": 65025,
+          "agrees": true
+        }
+      },
+      "flags": []
+    },
+    "full-1-0": {
+      "n": 1,
+      "yes": 2,
+      "worlds": 512,
+      "site": 2,
+      "total": 2,
+      "flags": []
+    },
+    "full-8-25": {
+      "n": 8,
+      "yes": 541,
+      "worlds": 1402,
+      "site": 19680,
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-14": {
+      "n": 8,
+      "yes": 667,
+      "worlds": 1748,
+      "site": 18464,
+      "total": 32768,
+      "flags": []
+    },
+    "laws-16-4": {
+      "n": 16,
+      "usage": [
+        0,
+        0,
+        0,
+        192,
+        9232,
+        19912,
+        43208,
+        235802,
+        740230
+      ],
+      "flags": []
+    },
+    "laws-14-2": {
+      "n": 14,
+      "usage": [
+        0,
+        0,
+        256,
+        640,
+        13376,
+        37232,
+        79248,
+        265346,
+        652478
+      ],
+      "flags": []
+    },
+    "laws-13-0": {
+      "n": 13,
+      "usage": [
+        0,
+        128,
+        512,
+        1152,
+        17488,
+        43840,
+        107668,
+        280182,
+        597606
+      ],
+      "flags": []
+    },
+    "laws-5-0": {
+      "n": 5,
+      "usage": [
+        0,
+        256,
+        1024,
+        3072,
+        3840,
+        0,
+        0,
+        0,
+        0
+      ],
+      "flags": []
+    },
+    "full-8-7": {
+      "n": 8,
+      "yes": 1052,
+      "worlds": 2724,
+      "site": 18464,
+      "total": 32768,
+      "flags": []
+    },
+    "full-7-0": {
+      "n": 7,
+      "yes": 1947,
+      "worlds": 9581,
+      "site": 11968,
+      "total": 16384,
+      "flags": []
+    },
+    "laws-16-5": {
+      "n": 16,
+      "usage": [
+        0,
+        0,
+        128,
+        160,
+        3856,
+        37032,
+        37216,
+        215288,
+        754896
+      ],
+      "flags": []
+    },
+    "laws-7-0": {
+      "n": 7,
+      "usage": [
+        0,
+        256,
+        1024,
+        2304,
+        5632,
+        7632,
+        9672,
+        5644,
+        604
+      ],
+      "flags": []
+    },
+    "full-8-6": {
+      "n": 8,
+      "yes": 541,
+      "worlds": 1402,
+      "site": 19680,
+      "total": 32768,
+      "flags": []
+    },
+    "laws-16-14": {
+      "n": 16,
+      "usage": [
+        0,
+        0,
+        0,
+        0,
+        4032,
+        14464,
+        41464,
+        196544,
+        792072
+      ],
+      "flags": []
+    },
+    "fit-64": {
+      "bounds": {
+        "fixed": {
+          "lower": 17,
+          "bits": 32,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 3,
+          "bits": 5,
+          "entries": 992,
+          "agrees": true
+        },
+        "site": {
+          "lower": 2,
+          "bits": 3,
+          "entries": 992,
+          "agrees": true
+        }
+      },
+      "flags": []
+    },
+    "full-8-20": {
+      "n": 8,
+      "yes": 662,
+      "worlds": 1954,
+      "site": 19680,
+      "total": 32768,
+      "flags": []
+    },
+    "fit-255": {
+      "bounds": {
+        "fixed": {
+          "lower": 65,
+          "bits": 128,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 4,
+          "bits": 6,
+          "entries": 16129,
+          "agrees": true
+        },
+        "site": {
+          "lower": 2,
+          "bits": 4,
+          "entries": 16129,
+          "agrees": true
+        }
+      },
+      "flags": []
+    },
+    "fit-9": {
+      "bounds": {
+        "fixed": {
+          "lower": 3,
+          "bits": 5,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 2,
+          "bits": 3,
+          "entries": 16,
+          "agrees": true
+        },
+        "site": {
+          "lower": 1,
+          "bits": 2,
+          "entries": 16,
+          "agrees": true
+        }
+      },
+      "flags": []
+    },
+    "full-8-23": {
+      "n": 8,
+      "yes": 316,
+      "worlds": 957,
+      "site": 19680,
+      "total": 32768,
+      "flags": []
+    },
+    "fit-1024": {
+      "bounds": {
+        "fixed": {
+          "lower": 257,
+          "bits": 512,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 6,
+          "bits": 8,
+          "entries": 261632,
+          "agrees": true
+        },
+        "site": {
+          "lower": 3,
+          "bits": 4,
+          "entries": 261632,
+          "agrees": true
+        }
+      },
+      "flags": []
+    },
+    "full-8-27": {
+      "n": 8,
+      "yes": 645,
+      "worlds": 1895,
+      "site": 23072,
+      "total": 32768,
+      "flags": []
+    },
+    "fit-513": {
+      "bounds": {
+        "fixed": {
+          "lower": 129,
+          "bits": 257,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 5,
+          "bits": 7,
+          "entries": 65536,
+          "agrees": true
+        },
+        "site": {
+          "lower": 2,
+          "bits": 4,
+          "entries": 65536,
+          "agrees": true
+        }
+      },
+      "flags": []
+    },
+    "laws-16-10": {
+      "n": 16,
+      "usage": [
+        0,
+        0,
+        128,
+        160,
+        3856,
+        37032,
+        37216,
+        215288,
+        754896
+      ],
+      "flags": []
+    },
+    "full-4-0": {
+      "n": 4,
+      "yes": 60,
+      "worlds": 4096,
+      "site": 64,
+      "total": 64,
+      "flags": []
+    },
+    "full-7-1": {
+      "n": 7,
+      "yes": 1673,
+      "worlds": 6803,
+      "site": 11968,
+      "total": 16384,
+      "flags": []
+    },
+    "full-8-18": {
+      "n": 8,
+      "yes": 857,
+      "worlds": 2525,
+      "site": 23072,
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-11": {
+      "n": 8,
+      "yes": 662,
+      "worlds": 1954,
+      "site": 19680,
+      "total": 32768,
+      "flags": []
+    },
+    "laws-1-0": {
+      "n": 1,
+      "usage": [
+        512,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "flags": []
+    },
+    "laws-4-0": {
+      "n": 4,
+      "usage": [
+        0,
+        512,
+        3584,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "flags": []
+    },
+    "fit-256": {
+      "bounds": {
+        "fixed": {
+          "lower": 65,
+          "bits": 128,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 4,
+          "bits": 6,
+          "entries": 16256,
+          "agrees": true
+        },
+        "site": {
+          "lower": 2,
+          "bits": 4,
+          "entries": 16256,
+          "agrees": true
+        }
+      },
+      "flags": []
+    },
+    "laws-9-0": {
+      "n": 9,
+      "usage": [
+        0,
+        256,
+        1024,
+        2304,
+        10144,
+        16624,
+        30144,
+        40356,
+        30220
+      ],
+      "flags": []
+    },
+    "laws-13-1": {
+      "n": 13,
+      "usage": [
+        0,
+        128,
+        512,
+        1152,
+        17488,
+        43840,
+        107668,
+        280182,
+        597606
+      ],
+      "flags": []
+    },
+    "full-6-0": {
+      "n": 6,
+      "yes": 1652,
+      "worlds": 16384,
+      "site": 3648,
+      "total": 4096,
+      "flags": []
+    },
+    "laws-15-3": {
+      "n": 15,
+      "usage": [
+        0,
+        0,
+        128,
+        256,
+        9456,
+        24184,
+        74968,
+        250892,
+        688692
+      ],
+      "flags": []
+    },
+    "laws-15-2": {
+      "n": 15,
+      "usage": [
+        0,
+        0,
+        128,
+        352,
+        9440,
+        35104,
+        50872,
+        243554,
+        709126
+      ],
+      "flags": []
+    },
+    "full-8-13": {
+      "n": 8,
+      "yes": 857,
+      "worlds": 2525,
+      "site": 23072,
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-2": {
+      "n": 8,
+      "yes": 521,
+      "worlds": 1321,
+      "site": 19680,
+      "total": 32768,
+      "flags": []
+    },
+    "laws-16-9": {
+      "n": 16,
+      "usage": [
+        0,
+        0,
+        0,
+        96,
+        5264,
+        15200,
+        69840,
+        264774,
+        693402
+      ],
+      "flags": []
+    },
+    "laws-16-1": {
+      "n": 16,
+      "usage": [
+        0,
+        0,
+        0,
+        0,
+        4032,
+        14464,
+        41464,
+        196544,
+        792072
+      ],
+      "flags": []
+    },
+    "fit-257": {
+      "bounds": {
+        "fixed": {
+          "lower": 65,
+          "bits": 129,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 4,
+          "bits": 7,
+          "entries": 16384,
+          "agrees": true
+        },
+        "site": {
+          "lower": 2,
+          "bits": 4,
+          "entries": 16384,
+          "agrees": true
+        }
+      },
+      "flags": []
+    },
+    "full-8-15": {
+      "n": 8,
+      "yes": 360,
+      "worlds": 758,
+      "site": 19680,
+      "total": 32768,
+      "flags": []
+    },
+    "laws-6-0": {
+      "n": 6,
+      "usage": [
+        0,
+        256,
+        1024,
+        2496,
+        4416,
+        6144,
+        2048,
+        0,
+        0
+      ],
+      "flags": []
+    },
+    "full-2-0": {
+      "n": 2,
+      "yes": 4,
+      "worlds": 1024,
+      "site": 4,
+      "total": 4,
+      "flags": []
+    },
+    "full-8-8": {
+      "n": 8,
+      "yes": 316,
+      "worlds": 957,
+      "site": 19680,
+      "total": 32768,
+      "flags": []
+    },
+    "laws-8-0": {
+      "n": 8,
+      "usage": [
+        0,
+        256,
+        1024,
+        2368,
+        7648,
+        10944,
+        18112,
+        18192,
+        6992
+      ],
+      "flags": []
+    },
+    "laws-14-3": {
+      "n": 14,
+      "usage": [
+        0,
+        128,
+        256,
+        544,
+        10992,
+        30432,
+        95540,
+        257486,
+        653198
+      ],
+      "flags": []
+    },
+    "fit-31": {
+      "bounds": {
+        "fixed": {
+          "lower": 9,
+          "bits": 16,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 3,
+          "bits": 4,
+          "entries": 225,
+          "agrees": true
+        },
+        "site": {
+          "lower": 1,
+          "bits": 3,
+          "entries": 225,
+          "agrees": true
+        }
+      },
+      "flags": []
+    },
+    "full-8-3": {
+      "n": 8,
+      "yes": 535,
+      "worlds": 1196,
+      "site": 18464,
+      "total": 32768,
+      "flags": []
+    },
+    "fit-512": {
+      "bounds": {
+        "fixed": {
+          "lower": 129,
+          "bits": 256,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 5,
+          "bits": 7,
+          "entries": 65280,
+          "agrees": true
+        },
+        "site": {
+          "lower": 2,
+          "bits": 4,
+          "entries": 65280,
+          "agrees": true
+        }
+      },
+      "flags": []
+    },
+    "full-8-31": {
+      "n": 8,
+      "yes": 1977,
+      "worlds": 7705,
+      "site": 23072,
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-4": {
+      "n": 8,
+      "yes": 645,
+      "worlds": 1895,
+      "site": 23072,
+      "total": 32768,
+      "flags": []
+    },
+    "laws-2-0": {
+      "n": 2,
+      "usage": [
+        1024,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "flags": []
+    },
+    "full-8-22": {
+      "n": 8,
+      "yes": 652,
+      "worlds": 1726,
+      "site": 23072,
+      "total": 32768,
+      "flags": []
+    },
+    "laws-16-2": {
+      "n": 16,
+      "usage": [
+        0,
+        0,
+        0,
+        192,
+        7504,
+        22448,
+        57488,
+        234240,
+        726704
+      ],
+      "flags": []
+    },
+    "laws-16-6": {
+      "n": 16,
+      "usage": [
+        0,
+        0,
+        0,
+        96,
+        5264,
+        15200,
+        69840,
+        264774,
+        693402
+      ],
+      "flags": []
+    },
+    "laws-15-7": {
+      "n": 15,
+      "usage": [
+        0,
+        128,
+        256,
+        256,
+        9808,
+        23520,
+        68648,
+        222824,
+        723136
+      ],
+      "flags": []
+    },
+    "laws-12-0": {
+      "n": 12,
+      "usage": [
+        0,
+        256,
+        1024,
+        2368,
+        25408,
+        56544,
+        135064,
+        297768,
+        530144
+      ],
+      "flags": []
+    },
+    "boundary": {
+      "flags": []
+    },
+    "laws-15-0": {
+      "n": 15,
+      "usage": [
+        0,
+        128,
+        256,
+        256,
+        9808,
+        23520,
+        68648,
+        222824,
+        723136
+      ],
+      "flags": []
+    },
+    "laws-16-12": {
+      "n": 16,
+      "usage": [
+        0,
+        0,
+        0,
+        96,
+        272,
+        12552,
+        80588,
+        244996,
+        710072
+      ],
+      "flags": []
+    },
+    "laws-15-4": {
+      "n": 15,
+      "usage": [
+        0,
+        0,
+        128,
+        256,
+        9456,
+        24184,
+        74968,
+        250892,
+        688692
+      ],
+      "flags": []
+    },
+    "full-8-9": {
+      "n": 8,
+      "yes": 652,
+      "worlds": 1726,
+      "site": 23072,
+      "total": 32768,
+      "flags": []
+    },
+    "laws-16-15": {
+      "n": 16,
+      "usage": [
+        0,
+        128,
+        256,
+        256,
+        9760,
+        22728,
+        66900,
+        212892,
+        735656
+      ],
+      "flags": []
+    },
+    "fit-127": {
+      "bounds": {
+        "fixed": {
+          "lower": 33,
+          "bits": 64,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 4,
+          "bits": 6,
+          "entries": 3969,
+          "agrees": true
+        },
+        "site": {
+          "lower": 2,
+          "bits": 3,
+          "entries": 3969,
+          "agrees": true
+        }
+      },
+      "flags": []
+    },
+    "laws-15-6": {
+      "n": 15,
+      "usage": [
+        0,
+        0,
+        0,
+        288,
+        5440,
+        23432,
+        84128,
+        256772,
+        678516
+      ],
+      "flags": []
+    },
+    "full-8-5": {
+      "n": 8,
+      "yes": 407,
+      "worlds": 799,
+      "site": 19680,
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-0": {
+      "n": 8,
+      "yes": 1977,
+      "worlds": 7705,
+      "site": 23072,
+      "total": 32768,
+      "flags": []
+    },
+    "full-8-10": {
+      "n": 8,
+      "yes": 724,
+      "worlds": 2379,
+      "site": 18464,
+      "total": 32768,
+      "flags": []
+    },
+    "laws-14-1": {
+      "n": 14,
+      "usage": [
+        0,
+        0,
+        256,
+        640,
+        13376,
+        37232,
+        79248,
+        265346,
+        652478
+      ],
+      "flags": []
+    },
+    "tests": {
+      "tests": 5,
+      "flags": []
+    },
+    "full-8-19": {
+      "n": 8,
+      "yes": 706,
+      "worlds": 1755,
+      "site": 19680,
+      "total": 32768,
+      "flags": []
+    },
+    "fit-16": {
+      "bounds": {
+        "fixed": {
+          "lower": 5,
+          "bits": 8,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 2,
+          "bits": 4,
+          "entries": 56,
+          "agrees": true
+        },
+        "site": {
+          "lower": 1,
+          "bits": 2,
+          "entries": 56,
+          "agrees": true
+        }
+      },
+      "flags": []
+    },
+    "laws-15-5": {
+      "n": 15,
+      "usage": [
+        0,
+        0,
+        128,
+        352,
+        9440,
+        35104,
+        50872,
+        243554,
+        709126
+      ],
+      "flags": []
+    },
+    "full-8-12": {
+      "n": 8,
+      "yes": 706,
+      "worlds": 1755,
+      "site": 19680,
+      "total": 32768,
+      "flags": []
+    },
+    "fit-63": {
+      "bounds": {
+        "fixed": {
+          "lower": 17,
+          "bits": 32,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 3,
+          "bits": 5,
+          "entries": 961,
+          "agrees": true
+        },
+        "site": {
+          "lower": 2,
+          "bits": 3,
+          "entries": 961,
+          "agrees": true
+        }
+      },
+      "flags": []
+    },
+    "laws-16-8": {
+      "n": 16,
+      "usage": [
+        0,
+        0,
+        128,
+        192,
+        8336,
+        22224,
+        53336,
+        200554,
+        763806
+      ],
+      "flags": []
+    }
+  },
+  "audit": {
+    "flags": [],
+    "counts": {
+      "1": {
+        "possible": 2,
+        "histogram": [
+          512,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "all": 2,
+        "site": 2
+      },
+      "2": {
+        "possible": 4,
+        "histogram": [
+          1024,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "all": 4,
+        "site": 4
+      },
+      "3": {
+        "possible": 16,
+        "histogram": [
+          0,
+          2048,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "all": 16,
+        "site": 16
+      },
+      "4": {
+        "possible": 60,
+        "histogram": [
+          0,
+          512,
+          3584,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "all": 64,
+        "site": 64
+      },
+      "5": {
+        "possible": 354,
+        "histogram": [
+          0,
+          256,
+          1024,
+          3072,
+          3840,
+          0,
+          0,
+          0,
+          0
+        ],
+        "all": 512,
+        "site": 480
+      },
+      "6": {
+        "possible": 1652,
+        "histogram": [
+          0,
+          256,
+          1024,
+          2496,
+          4416,
+          6144,
+          2048,
+          0,
+          0
+        ],
+        "all": 4096,
+        "site": 3648
+      },
+      "7": {
+        "possible": 7240,
+        "histogram": [
+          0,
+          256,
+          1024,
+          2304,
+          5632,
+          7632,
+          9672,
+          5644,
+          604
+        ],
+        "all": 65536,
+        "site": 47872
+      },
+      "8": {
+        "possible": 22554,
+        "histogram": [
+          0,
+          256,
+          1024,
+          2368,
+          7648,
+          10944,
+          18112,
+          18192,
+          6992
+        ],
+        "all": 1048576,
+        "site": 647168
+      },
+      "9": {
+        "possible": 60736,
+        "histogram": [
+          0,
+          256,
+          1024,
+          2304,
+          10144,
+          16624,
+          30144,
+          40356,
+          30220
+        ],
+        "all": 33554432
+      },
+      "10": {
+        "possible": 145466,
+        "histogram": [
+          0,
+          256,
+          1024,
+          2368,
+          13728,
+          24560,
+          51168,
+          80772,
+          88268
+        ],
+        "all": 1073741824
+      },
+      "11": {
+        "possible": 330496,
+        "histogram": [
+          0,
+          256,
+          1024,
+          2304,
+          18528,
+          37360,
+          82520,
+          156696,
+          225600
+        ],
+        "all": 68719476736
+      },
+      "12": {
+        "possible": 721542,
+        "histogram": [
+          0,
+          256,
+          1024,
+          2368,
+          25408,
+          56544,
+          135064,
+          297768,
+          530144
+        ],
+        "all": 4398046511104
+      },
+      "13": {
+        "possible": 1542464,
+        "histogram": [
+          0,
+          256,
+          1024,
+          2304,
+          34976,
+          87680,
+          215336,
+          560364,
+          1195212
+        ],
+        "all": 562949953421312
+      },
+      "14": {
+        "possible": 3241632,
+        "histogram": [
+          0,
+          256,
+          1024,
+          2368,
+          48736,
+          135328,
+          349576,
+          1045664,
+          2611352
+        ],
+        "all": 72057594037927936
+      },
+      "15": {
+        "possible": 6743208,
+        "histogram": [
+          0,
+          256,
+          1024,
+          2304,
+          68288,
+          212480,
+          557232,
+          1948084,
+          5598940
+        ],
+        "all": 18446744073709551616
+      },
+      "16": {
+        "possible": 13911550,
+        "histogram": [
+          0,
+          256,
+          1024,
+          2368,
+          96512,
+          333120,
+          900080,
+          3610180,
+          11833676
+        ],
+        "all": 4722366482869645213696
+      }
+    },
+    "tests": 5,
+    "histories": 1118806,
+    "large": {
+      "16": {
+        "fixed": {
+          "lower": 5,
+          "bits": 8,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 2,
+          "bits": 4,
+          "entries": 56,
+          "agrees": true
+        },
+        "site": {
+          "lower": 1,
+          "bits": 2,
+          "entries": 56,
+          "agrees": true
+        }
+      },
+      "64": {
+        "fixed": {
+          "lower": 17,
+          "bits": 32,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 3,
+          "bits": 5,
+          "entries": 992,
+          "agrees": true
+        },
+        "site": {
+          "lower": 2,
+          "bits": 3,
+          "entries": 992,
+          "agrees": true
+        }
+      },
+      "256": {
+        "fixed": {
+          "lower": 65,
+          "bits": 128,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 4,
+          "bits": 6,
+          "entries": 16256,
+          "agrees": true
+        },
+        "site": {
+          "lower": 2,
+          "bits": 4,
+          "entries": 16256,
+          "agrees": true
+        }
+      },
+      "1024": {
+        "fixed": {
+          "lower": 257,
+          "bits": 512,
+          "entries": 0,
+          "agrees": true
+        },
+        "shared": {
+          "lower": 6,
+          "bits": 8,
+          "entries": 261632,
+          "agrees": true
+        },
+        "site": {
+          "lower": 3,
+          "bits": 4,
+          "entries": 261632,
+          "agrees": true
+        }
+      }
+    }
+  },
+  "flags": {}
+}

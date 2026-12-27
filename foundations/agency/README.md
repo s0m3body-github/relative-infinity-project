@@ -16,6 +16,8 @@ Use five separate questions. What can this observer predict? Does the complete p
 
 ## What the simulator found
 
+[When was an uncertain outcome determined?](uncertainty/README.md) A finite classical history can be supplied in advance, even with feedback. A single physical rule routes all the bits of a protected display using the optimal leading storage per site. [Writing a tag](uncertainty/mark.md) into one candidate carrier can identify a path to a later action. A second hidden store still imitates fresh uncertainty.
+
 In the [self-recognition experiment](recognition/README.md) an observer keeps a private action long enough to recognize its return, then gives an answer containing zero information about that action. A common cause can imitate the joint history. A physical intervention separates the two. In the [anonymous ring](recognition/ring.md), identical sites establish and maintain working groups without receiving a membership list. A [local size test](recognition/extent.md) exposes the ambiguity left by repeating patterns.
 
 The [uncertainty experiments](regulation/README.md) separate generating a physical alternative from regulating its influence. An observer can keep the same expected score at every stage when it borrows another observer’s gate schedule, yet lose all downstream influence of a particular local alternative. Replaying only the raw alternatives preserves that influence. The [isolated measurement test](regulation/setting.md) gives a different result when the last error chooses a measurement before two separated decisions.
