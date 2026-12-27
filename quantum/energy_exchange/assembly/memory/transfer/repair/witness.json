@@ -1,0 +1,782 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/witness_study.py": "3465e12cbac75d4140cd1ec0974e8f11530617c38e2f031da9885e67715ac64e",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/__init__.py": "fa7da449e13a4ef6d88a9461f45e287baf5c986bb7e9c13345f6747acfa41c2b",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/protocol.md": "8f4430da040a34b84ff4bfca774c4a7c838661d42355cb8e966b06602c151aa9",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/plan-push.json": "7f2a5e6e6414b55e211fb4dad1dd68be1ca5e5e3bb672bbb6049c14746cbbf26",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/block.py": "b03d7a4efbbea57658068407f14686c94827e8d987f442ad3dd20a976816bf75",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/test_block.py": "ad6edf301938fefe20d7322eee0509f38d787792d156a322cbe2064a268e1215",
+    "quantum/energy_exchange/assembly/memory/transfer/channel.py": "26f8ae6f2b0926c073d1bdac631f5e88718e20332ec80c7a757741a9e024db8b",
+    "quantum/energy_exchange/assembly/memory/transfer/passage.py": "acba62b890c312fd220b148d1196313ac9ecf730c949415fdc9d154f3b1bb773",
+    "quantum/energy_exchange/assembly/memory/transfer/dependence.json": "924d7dc3f3623e3ed553f598a674551c56ba79a3338c2ce76caae8e50354cbc8",
+    "quantum/energy_exchange/assembly/memory/transfer/handoff.json": "966af7868ae4ee645aa09c03c34da69b7c89a53e6ec812f5c44e253d5cae62bb",
+    "rip_queue/studies/repair-block.json": "d5140138b861e2b7cbc2063c5514bc39dd482fcdea388147fef6ce578e242f05",
+    "rip_queue/recipes/repair-block-run.json": "1fb6baefc911e4c83c442e79997095f36689912c4140f4ac7b193f726133fd57",
+    "rip_queue/recipes/repair-block-score.json": "910ccdc605fce3032b0989bc2af3cac15c3358d569d2ec7ad11b1a6224d4d757",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/block_study.py": "77b1b3e6848d846e16516e1a628b9514fefad7620597c800aed973d6792d0cc7",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/block.json": "360fc215561b412d41d284b574c4576be782c9aacf91472ddd5cabc747051387",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/test_flight.py": "084af5b160e8583dd442096d279e61920dbd165d84852d4eca25753c2c1de111",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/flight.py": "d4bcb1369f509279f5042309555889a525527b41b07a38f3c9c8083aa35827bd",
+    "quantum/energy_exchange/assembly/memory/transfer/ring.py": "3bc8aef0ee0606af3ef775f23353cb28de4625d19a4034e6f1a3b740cebb28b7",
+    "quantum/energy_exchange/assembly/memory/transfer/handoff.py": "d0f4b81181954c34dcfe346653ca2adc3d3219fcec9f63644fcad5b41a4462c2",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry.py": "138e30d5b8afff1a6ddbb5d52c21a91e08db812dd492065e83d435896c87e07c",
+    "quantum/energy_exchange/assembly/memory/transfer/dependence.py": "d5aff625bfefacf77a741079d201e3de66b539da9741cca31a51d65c764d8f99",
+    "quantum/energy_exchange/assembly/memory/transfer/test_dependence.py": "0dc5fee6f29ebea3e2ee50de846b1d57a452aaac62d1e1061731f6a0737a4f12",
+    "quantum/energy_exchange/assembly/memory/transfer/handoff_study.py": "18dd7da14987e16f270a604b23b924ad0254eb97748cbafe1fa41f202e17a359",
+    "quantum/energy_exchange/assembly/memory/transfer/ring.json": "229218d282d7e48e08a8000f8d269e2dad85bf2965aef9effdcd96a825f3af1b",
+    "rip_queue/studies/repair-flight.json": "470133fb44ca4fcb85f1e90c717fccbcee5d4fec9e4eacc2729e45675231d2ed",
+    "rip_queue/recipes/repair-flight-run.json": "cea6eabb7fe8826660f8c2c9de0d5711c59613a49cb27fd9f95bdca3ffeec0b3",
+    "rip_queue/recipes/repair-flight-score.json": "742a6894ce85c2e3870648b6b7be1f9422c5c1de223114be35f85ac19dcc2b7f",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/flight_study.py": "142646211cd0158d4ad853eeb5ea08cab3a8df6580c11c2a0081076a77f29318",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/flight.json": "6e28efb733a558f18f9fff2f477b40e9f5134fc11938c28f58935bf4dfa1531f",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/schedule-plan.md": "ca8997e0cb78a9bcfc17fb549f623028dce7951cb92d71e95ccc71daf6ed20d3",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/schedule-push.json": "e2071d9d13cc594a6bf2978015bf7a26994a40fe22d3c7c571403b7877b2122b",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/segment.py": "7d025938d69ad36af6e1203398f79e7dbc38633b099bdbb6748b05f6f0ce5161",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/test_segment.py": "324901041b6a55b8719b4c07677472cd83eff2f42c6953d3f2b253db5de26598",
+    "rip_queue/studies/repair-segment.json": "e3c8178fbdd9ad948a76963dbe38ac51dc62f6cf5242de5352fd8acaafc9c96c",
+    "rip_queue/recipes/repair-segment-run.json": "a23944f8528aaceb20bf27bbb6989b7396b4a193dfec2ca67c2f5108433b6fa3",
+    "rip_queue/recipes/repair-segment-score.json": "c7ec50943ddff07b81a901fdf128bcbdd9fc991fd2515e465b6426d3dd843598",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/segment_study.py": "e730a6cc9522c3593caac6c39a063aa3e7b8f589369fe8a1abefd552ec918f35",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/segment.json": "0c529b1d81fff01817b7bb96a26deb58dee855ec33276b84ef54474c27a3e62a",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/schedule.py": "bc0c0180aa6d91a8bb1e53551451ccb6b04c3cbef7a659b7badbefaceef7f9ad",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/test_schedule.py": "41c5d3826a28f4ba8abcd531a511256c9c977cca2447426e13892a3af03d72c4",
+    "rip_queue/studies/repair-schedule.json": "09df61ee87db54de74287451bbe88637c2cdcb79983860ca63a4c076f31be6ad",
+    "rip_queue/recipes/repair-schedule-run.json": "c27296ac9bcc30ed6c8b50d4cd962fd258dd85fbd4bb02949dd49a36f64f8903",
+    "rip_queue/recipes/repair-schedule-score.json": "d31f95c0d0fabde10cd6897e4a511b18b352154cfbc88f2326e147023284b9bd",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/schedule_study.py": "b1de93822500a94a87341c4cb8ed937275b84daff950a5c5a9ca921e16aae9c4",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/schedule.json": "7de8cb6f3d7aa97aac0c1cafb3c1ae67a4af808fcaa643c7ebadd1ccef12dbd4",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/witness.py": "8528b717f705f18ef342d1f54ea664eba6868899ed7abd59b04be3085f38d671",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/test_witness.py": "45c9ada261ad7e26c0049f022ada48f28b153a1491e769a946dda110d848fac5",
+    "rip_queue/studies/repair-witness.json": "0f1ca91f468849923d528f7289924ef963ecb6abc6a90872f91b468edb0e0d73",
+    "rip_queue/recipes/repair-witness-run.json": "fca8b17ce3a88f3f9a2028ab1b5c78a615fb2b72f9adff527b0faa201b1e05c8",
+    "rip_queue/recipes/repair-witness-score.json": "5202d1f5fff4e92da85f983874fb42c17909cd0f6bb305250f2fee3fda538e5d"
+  },
+  "inputs": {
+    "0379adc2919941fe84c2add1bff33119": "eb0dceaa5614f44c83e6dbbc04061333ed8289f3be951cccd4dc3fa684552792",
+    "146229dad5e94f199b1e250d16b5e67e": "eb393f97c5f8d8994ddba87170bf077c0eb5e8fb5814d4220ed93a680af232c6",
+    "21a196da3c0c4e5da9935aa495f34e67": "48ee79ce14874e21a7dd90dd516d975fbfbb339e7db464d6c30ae04dee456d2f",
+    "356153a5a8db416383f080e09bab970c": "61c106e08f9dc70f55ca0dd47e6a74a72503253f3a3a0970e1bec2d3fbdf8c12",
+    "5a385bd66c234682bc75fbce3a3ac106": "7f032d508ad3af4db03b51ccf080c4f9cd79cf5f1255535725f75ef99f7564f1",
+    "95125b5602b945e4a96920147dde1241": "a03b4707170e7c62f6b6e1eb7b8a528900f587c863923f0d6181a8a49da564e3",
+    "a49ba3d9e3af48fabfdbc3772c821079": "b79c2fc2e78ad03950b5248f6a5b57ccf641b27eed9fe537b566ed00db2f19c6",
+    "bf6d641106be4486a9c0b60efe41157c": "650b0de382f235b9a03e05f2172e4e31406da94dbd5a8f65ee06b54334764593",
+    "cb90b140187d4bddac10f4331ad3ef3b": "7254c321bec873bc1d0c29dc449387d27df410507b2ffddb64e77c6da7bd8333",
+    "dfdc4074e242452085ce111197abf71c": "3f061d5134d9ed7c367c390ae3e7864306664784666676b44fbfb00e28d63927",
+    "f0388c93415f4c878a321dca36026039": "15a11a4f3e92f2752f27b61663f92350babdc49eec06b97b10729602490acc96"
+  },
+  "results": {
+    "cut4": {
+      "cut": 4,
+      "help": 248640,
+      "hurt": 52542,
+      "both": 214368,
+      "neither": 1528674,
+      "hurt_case": {
+        "events": [
+          [
+            1,
+            0
+          ],
+          [
+            8,
+            3
+          ]
+        ],
+        "at_cut": [
+          "YZYI",
+          "IIYZ"
+        ],
+        "early_logical": "IIYI",
+        "carried": "IYIY",
+        "later": [
+          "IIII",
+          "IIII"
+        ],
+        "delayed": [
+          "ZYZY",
+          "IIZY"
+        ],
+        "late_logical": "IIZY",
+        "before": "I",
+        "after": "Y",
+        "error": 3.1086244689504383E-15
+      },
+      "help_case": {
+        "events": [
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "at_cut": [
+          "YZYI",
+          "IIIZ"
+        ],
+        "early_logical": "IIII",
+        "carried": "IIII",
+        "later": [
+          "IIII",
+          "IIII"
+        ],
+        "delayed": [
+          "ZYZY",
+          "IYZI"
+        ],
+        "late_logical": "IYZI",
+        "before": "Y",
+        "after": "I",
+        "error": 3.1086244689504383E-15
+      },
+      "leading": -196098,
+      "flags": []
+    },
+    "cut6": {
+      "cut": 6,
+      "help": 270690,
+      "hurt": 122598,
+      "both": 192318,
+      "neither": 1458618,
+      "hurt_case": {
+        "events": [
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "at_cut": [
+          "IZII",
+          "IYZI"
+        ],
+        "early_logical": "IZII",
+        "carried": "ZYZY",
+        "later": [
+          "IIII",
+          "IIII"
+        ],
+        "delayed": [
+          "ZYZY",
+          "IIIZ"
+        ],
+        "late_logical": "IIIZ",
+        "before": "I",
+        "after": "Y",
+        "error": 3.1086244689504383E-15
+      },
+      "help_case": {
+        "events": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "at_cut": [
+          "IZII",
+          "ZIIY"
+        ],
+        "early_logical": "IIII",
+        "carried": "IIII",
+        "later": [
+          "IIII",
+          "IIII"
+        ],
+        "delayed": [
+          "ZYZY",
+          "YZYZ"
+        ],
+        "late_logical": "ZZZZ",
+        "before": "Z",
+        "after": "I",
+        "error": 3.1086244689504383E-15
+      },
+      "leading": -148092,
+      "flags": []
+    },
+    "cut2": {
+      "cut": 2,
+      "help": 175350,
+      "hurt": 14406,
+      "both": 287658,
+      "neither": 1566810,
+      "hurt_case": {
+        "events": [
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "at_cut": [
+          "YIII",
+          "ZYIY"
+        ],
+        "early_logical": "ZIII",
+        "carried": "YZYI",
+        "later": [
+          "IIII",
+          "IIII"
+        ],
+        "delayed": [
+          "ZYZY",
+          "IIIZ"
+        ],
+        "late_logical": "IIIZ",
+        "before": "I",
+        "after": "Z",
+        "error": 3.1086244689504383E-15
+      },
+      "help_case": {
+        "events": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "at_cut": [
+          "YIII",
+          "IYIY"
+        ],
+        "early_logical": "IIII",
+        "carried": "IIII",
+        "later": [
+          "IIII",
+          "IIII"
+        ],
+        "delayed": [
+          "ZYZY",
+          "YZYZ"
+        ],
+        "late_logical": "ZZZZ",
+        "before": "Z",
+        "after": "I",
+        "error": 3.1086244689504383E-15
+      },
+      "leading": -160944,
+      "flags": []
+    },
+    "tests": {
+      "tests": 2,
+      "flags": []
+    },
+    "cut1": {
+      "cut": 1,
+      "help": 101850,
+      "hurt": 3360,
+      "both": 361158,
+      "neither": 1577856,
+      "hurt_case": {
+        "events": [
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "at_cut": [
+          "IYII",
+          "IZYI"
+        ],
+        "early_logical": "IZII",
+        "carried": "YZYI",
+        "later": [
+          "IIII",
+          "IIII"
+        ],
+        "delayed": [
+          "ZYZY",
+          "IIIZ"
+        ],
+        "late_logical": "IIIZ",
+        "before": "I",
+        "after": "Z",
+        "error": 3.1086244689504383E-15
+      },
+      "help_case": {
+        "events": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "at_cut": [
+          "IYII",
+          "IIYI"
+        ],
+        "early_logical": "IIII",
+        "carried": "IIII",
+        "later": [
+          "IIII",
+          "IIII"
+        ],
+        "delayed": [
+          "ZYZY",
+          "YZYZ"
+        ],
+        "late_logical": "ZZZZ",
+        "before": "Z",
+        "after": "I",
+        "error": 3.1086244689504383E-15
+      },
+      "leading": -98490,
+      "flags": []
+    },
+    "cut10": {
+      "cut": 10,
+      "help": 318402,
+      "hurt": 320166,
+      "both": 144606,
+      "neither": 1261050,
+      "hurt_case": {
+        "events": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "at_cut": [
+          "YZII",
+          "YIYZ"
+        ],
+        "early_logical": "YIII",
+        "carried": "IYZY",
+        "later": [
+          "IIII",
+          "IIII"
+        ],
+        "delayed": [
+          "ZYZY",
+          "IIIY"
+        ],
+        "late_logical": "IIIY",
+        "before": "I",
+        "after": "Y",
+        "error": 3.1086244689504383E-15
+      },
+      "help_case": {
+        "events": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "at_cut": [
+          "YZII",
+          "IIZY"
+        ],
+        "early_logical": "IIII",
+        "carried": "IIII",
+        "later": [
+          "IIII",
+          "IIII"
+        ],
+        "delayed": [
+          "ZYZY",
+          "IZYI"
+        ],
+        "late_logical": "IZZI",
+        "before": "Z",
+        "after": "I",
+        "error": 3.1086244689504383E-15
+      },
+      "leading": 1764,
+      "flags": []
+    },
+    "cut3": {
+      "cut": 3,
+      "help": 226254,
+      "hurt": 22848,
+      "both": 236754,
+      "neither": 1558368,
+      "hurt_case": {
+        "events": [
+          [
+            1,
+            0
+          ],
+          [
+            7,
+            2
+          ]
+        ],
+        "at_cut": [
+          "IYZY",
+          "ZYIY"
+        ],
+        "early_logical": "IYIY",
+        "carried": "ZYII",
+        "later": [
+          "IIII",
+          "IIII"
+        ],
+        "delayed": [
+          "ZYZY",
+          "ZIZY"
+        ],
+        "late_logical": "ZIZY",
+        "before": "I",
+        "after": "Y",
+        "error": 3.1086244689504383E-15
+      },
+      "help_case": {
+        "events": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "at_cut": [
+          "IYZY",
+          "YZIZ"
+        ],
+        "early_logical": "IZIZ",
+        "carried": "IIYZ",
+        "later": [
+          "IIII",
+          "IIII"
+        ],
+        "delayed": [
+          "ZYZY",
+          "YZYZ"
+        ],
+        "late_logical": "ZZZZ",
+        "before": "Z",
+        "after": "I",
+        "error": 3.1086244689504383E-15
+      },
+      "leading": -203406,
+      "flags": []
+    },
+    "cut5": {
+      "cut": 5,
+      "help": 271278,
+      "hurt": 43470,
+      "both": 191730,
+      "neither": 1537746,
+      "hurt_case": {
+        "events": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "at_cut": [
+          "ZIZI",
+          "ZYIY"
+        ],
+        "early_logical": "ZIII",
+        "carried": "IYII",
+        "later": [
+          "IIII",
+          "IIII"
+        ],
+        "delayed": [
+          "ZYZY",
+          "IIIY"
+        ],
+        "late_logical": "IIIY",
+        "before": "I",
+        "after": "Y",
+        "error": 3.1086244689504383E-15
+      },
+      "help_case": {
+        "events": [
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "at_cut": [
+          "ZIZI",
+          "IIZY"
+        ],
+        "early_logical": "IIZI",
+        "carried": "ZIZY",
+        "later": [
+          "IIII",
+          "IIII"
+        ],
+        "delayed": [
+          "ZYZY",
+          "IYZI"
+        ],
+        "late_logical": "IYZI",
+        "before": "Y",
+        "after": "I",
+        "error": 3.1086244689504383E-15
+      },
+      "leading": -227808,
+      "flags": []
+    },
+    "cut7": {
+      "cut": 7,
+      "help": 271530,
+      "hurt": 148848,
+      "both": 191478,
+      "neither": 1432368,
+      "hurt_case": {
+        "events": [
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "at_cut": [
+          "ZIII",
+          "YIYZ"
+        ],
+        "early_logical": "ZIII",
+        "carried": "ZYZY",
+        "later": [
+          "IIII",
+          "IIII"
+        ],
+        "delayed": [
+          "ZYZY",
+          "IIIZ"
+        ],
+        "late_logical": "IIIZ",
+        "before": "I",
+        "after": "Y",
+        "error": 3.1086244689504383E-15
+      },
+      "help_case": {
+        "events": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "at_cut": [
+          "ZIII",
+          "IIYI"
+        ],
+        "early_logical": "IIII",
+        "carried": "IIII",
+        "later": [
+          "IIII",
+          "IIII"
+        ],
+        "delayed": [
+          "ZYZY",
+          "YZYZ"
+        ],
+        "late_logical": "ZZZZ",
+        "before": "Z",
+        "after": "I",
+        "error": 3.1086244689504383E-15
+      },
+      "leading": -122682,
+      "flags": []
+    },
+    "cut9": {
+      "cut": 9,
+      "help": 260190,
+      "hurt": 487872,
+      "both": 202818,
+      "neither": 1093344,
+      "hurt_case": {
+        "events": [
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "at_cut": [
+          "ZYZI",
+          "IZIZ"
+        ],
+        "early_logical": "IZII",
+        "carried": "IZYZ",
+        "later": [
+          "IIII",
+          "IIII"
+        ],
+        "delayed": [
+          "ZYZY",
+          "IIIZ"
+        ],
+        "late_logical": "IIIZ",
+        "before": "I",
+        "after": "Z",
+        "error": 3.1086244689504383E-15
+      },
+      "help_case": {
+        "events": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "at_cut": [
+          "ZYZI",
+          "IIIZ"
+        ],
+        "early_logical": "IIII",
+        "carried": "IIII",
+        "later": [
+          "IIII",
+          "IIII"
+        ],
+        "delayed": [
+          "ZYZY",
+          "IZYI"
+        ],
+        "late_logical": "IZZI",
+        "before": "Z",
+        "after": "I",
+        "error": 3.1086244689504383E-15
+      },
+      "leading": 227682,
+      "flags": []
+    },
+    "cut8": {
+      "cut": 8,
+      "help": 291144,
+      "hurt": 321930,
+      "both": 171864,
+      "neither": 1259286,
+      "hurt_case": {
+        "events": [
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "at_cut": [
+          "IZYZ",
+          "IIIY"
+        ],
+        "early_logical": "IIIZ",
+        "carried": "ZYIY",
+        "later": [
+          "IIII",
+          "IIII"
+        ],
+        "delayed": [
+          "ZYZY",
+          "IIIZ"
+        ],
+        "late_logical": "IIIZ",
+        "before": "I",
+        "after": "Y",
+        "error": 3.1086244689504383E-15
+      },
+      "help_case": {
+        "events": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "at_cut": [
+          "IZYZ",
+          "IYIY"
+        ],
+        "early_logical": "IZIZ",
+        "carried": "IIZY",
+        "later": [
+          "IIII",
+          "IIII"
+        ],
+        "delayed": [
+          "ZYZY",
+          "YZYZ"
+        ],
+        "late_logical": "ZZZZ",
+        "before": "Z",
+        "after": "I",
+        "error": 3.1086244689504383E-15
+      },
+      "leading": 30786,
+      "flags": []
+    }
+  },
+  "audit": {
+    "flags": [],
+    "tests": 2,
+    "change": [
+      -98490,
+      -160944,
+      -203406,
+      -196098,
+      -227808,
+      -148092,
+      -122682,
+      30786,
+      227682,
+      1764
+    ],
+    "error": 3.1086244689504383E-15
+  },
+  "flags": {}
+}

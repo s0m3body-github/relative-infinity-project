@@ -32,4 +32,6 @@ Letting bodies meet again on a ring removes the requirement for a prepared recei
 
 The distinction between where a record is visible and where it is vulnerable gives an operational way to locate a distributed memory. It is relative to what will be asked later. Tests of a single binary answer can miss the loss of other alternatives.
 
-We supplied the initial spins, the crossing law, free paths, timing and detector. The mechanism requires no special species of carrier. It still relies on ordered motion, and the system has no way to correct a disrupted route. The model establishes no learning in real atoms, physical origin of randomness or subjective experience. A stronger test would require the same bodies to detect and repair loss using only their own local records.
+We supplied the initial spins, the crossing law, free paths, timing and detector. The mechanism requires no special species of carrier. It still relies on ordered motion, and the system has no way to correct a disrupted route. The model establishes no learning in real atoms, physical origin of randomness or subjective experience.
+
+The [local repair experiment](repair/README.md) keeps the route and collision law, equips each body with seven spins and gives it a finite reversible memory. This can protect the moving state against independent phase errors. An extra check at the wrong time can also destroy a return that would otherwise have succeeded.

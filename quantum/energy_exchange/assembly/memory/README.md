@@ -6,6 +6,8 @@
 
 [Can a record move without a designated carrier?](transfer/README.md) Free trajectories and identical contact gates let a spin spread across several bodies, move to a new one and return. The [loss experiment](transfer/dependence.md) distinguishes local visibility from the bodies needed to recover the record.
 
+[Can the moving memory repair itself?](transfer/repair/README.md) The same local check can save or destroy an earlier record. A finite reversible device can reuse its working bits while preserving the evidence of each repair.
+
 ## Three different ways to look more successful with time
 
 1. **Stability.** The [earlier calculation](../scattering.md) permits a pair to form when another particle takes energy away. Once the pair is isolated, its bound subspace is invariant under the specified law. There is no learning requirement or guarantee against future disturbances.
