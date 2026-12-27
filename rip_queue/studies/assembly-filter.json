@@ -1,0 +1,56 @@
+{
+  "title": "Test a double zero of association with enhanced local hopping",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "assembly-filter-run",
+      "grid": {
+        "part": [
+          "tests",
+          "local",
+          "main-20-plain",
+          "main-20-shift",
+          "main-20-hop",
+          "main-12-plain",
+          "main-12-shift",
+          "main-12-hop",
+          "main-8-plain",
+          "main-8-shift",
+          "main-8-hop",
+          "main-5-plain",
+          "main-5-shift",
+          "main-5-hop",
+          "short-20-plain",
+          "short-20-shift",
+          "short-20-hop",
+          "short-12-plain",
+          "short-12-shift",
+          "short-12-hop",
+          "short-8-plain",
+          "short-8-shift",
+          "short-8-hop",
+          "short-5-plain",
+          "short-5-shift",
+          "short-5-hop",
+          "large-5-plain",
+          "large-5-shift",
+          "large-5-hop",
+          "far-5-plain",
+          "far-5-shift",
+          "far-5-hop",
+          "detune-5-plain",
+          "detune-5-shift",
+          "detune-5-hop"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "assembly-filter-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
