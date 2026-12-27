@@ -1,0 +1,11 @@
+# Can the same three check bits be used again without an eraser?
+
+27 December 2026 UTC. This follows the [first comparison](flight.json). Keep checking after every encounter. Each body carries a three-bit scratch register and a finite register of dimension
+
+$$L(N,k)=\sum_{j=0}^k {N\choose j}7^j.$$
+
+Its basis labels are length-$N$ strings of three-bit values with at most $k$ nonzero entries. Start both registers empty. A local step writes a syndrome into the scratch by XOR and uses it for the ordinary correction. Rotate all record positions one place cyclically. Swap the new first position with the scratch if the resulting string is admissible. Otherwise keep both unchanged. This repeats the same permutation every time. The law receives no time index, error position or overflow signal. Test forward and backward including the obstructed swap. Give the costs of both an abstract compact register and its binary representation. Charge the working cells separately.
+
+During the first $N$ visits, as long as storage succeeds, the first slot after rotation is empty. The scratch should be blank again after each step until overflow. For independent stochastic phase flips calculate the probability of filling beyond capacity and bound the **unconditional** Bell and parity scores. Charge even a failure at the final write. Test a common $N=108$ for all four bodies, using their actual contact counts. Separately allow tailored depths. Use the original noise grid, $k=0$ through full storage, and target total failure probabilities $10^{-3}$ and $10^{-6}$. The 0.1% per-rail case should retain the every-contact result within 0.001 using less than half the 936 original blank bits. Show the cost at 1% and in the severe controls.
+
+Challenge a perfect infinite reuse claim by testing continued encounters beyond the last fresh slot, and compare the uncompressed construction. Give a dimension bound on how many distinct correctable histories can be accommodated by local reversible recovery that must restore the block after every step. Keep assumptions about initial cleanliness, entropy export, ideal storage gates, selected route and allowed future accesses explicit. This test earns no physical prediction for an atom.
