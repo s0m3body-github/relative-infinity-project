@@ -1,0 +1,64 @@
+{
+  "title": "Try to replace a triple spin flip with pair interactions",
+  "description": "Try to replace a triple spin flip with pair interactions",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "on-40-8",
+        "on-40-16",
+        "on-40-32",
+        "on-40-64",
+        "on-40-128",
+        "on-40-256",
+        "on-40-512",
+        "on-55-8",
+        "on-55-16",
+        "on-55-32",
+        "on-55-64",
+        "on-55-128",
+        "on-55-256",
+        "on-55-512",
+        "off-40-8",
+        "off-40-16",
+        "off-40-32",
+        "off-40-64",
+        "off-40-128",
+        "off-40-256",
+        "off-40-512",
+        "off-55-8",
+        "off-55-16",
+        "off-55-32",
+        "off-55-64",
+        "off-55-128",
+        "off-55-256",
+        "off-55-512",
+        "wide-55-32",
+        "wide-55-128",
+        "wide-55-256",
+        "long-55-32",
+        "long-55-128",
+        "long-55-256",
+        "one-8",
+        "one-16",
+        "one-32",
+        "one-64",
+        "one-128",
+        "one-256",
+        "one-512"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Try to replace a triple spin flip with pair interactions",
+      "module": "quantum.energy_exchange.assembly.memory.binary_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
