@@ -4,6 +4,15 @@ from . import flight as f
 
 
 class Return(TestCase):
+    def test_returned_pair(self):
+        import json
+        from .flight_study import evaluate, check_common
+        row = json.loads(json.dumps(evaluate("rate4")))
+        check_common(row)
+        row["common"]["1.0"][0] += .01
+        with self.assertRaises(ValueError):
+            check_common(row)
+
     def test_counts(self):
         for laps, hits in ((12, [160, 80, 80]), (11, [142])):
             self.assertEqual(f.faults(laps, "Z")["hits"][:len(hits)], hits)

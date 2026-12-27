@@ -65,13 +65,20 @@ def evaluate(part):
                 error=err, flags=["score"] if bare["flags"] or err > 1e-10 else [])
 
 
+def check_common(v):
+    # The scheduler serializes both observed scores in a JSON list.
+    if tuple(v["common"]["1.0"]) != f.scores(v["r"]):
+        raise ValueError("common errors must match the unprotected scores")
+
+
 def review(rows):
     assert rows["Z11"]["hits"][0] == 142 and rows["Z12"]["hits"] == [160, 80, 80]
     table = []
     for i, r in enumerate(SCALE):
         v = rows["rate"+str(i)]
         x, y = v["terminal"]["12"], v["terminal"]["11"]
-        assert v["common"]["1.0"] == f.scores(r)
+        assert v["r"] == r
+        check_common(v)
         table.append(dict(r=r, q=v["q"], original=f.scores(r), active=v["active"],
                           final=[x["bell"], y["parity"]], three=x["phase"], kept=x["kept"]))
     return dict(tests=rows["tests"]["tests"], flags=[], table=table,
