@@ -1,0 +1,49 @@
+{
+  "title": "Capture endpoint actions and answer delayed questions by local reversible gates",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-recorder-run",
+      "grid": {
+        "part": [
+          "tests",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "30",
+          "31",
+          "32",
+          "62",
+          "63",
+          "64",
+          "126",
+          "127",
+          "128",
+          "255",
+          "256"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-recorder-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

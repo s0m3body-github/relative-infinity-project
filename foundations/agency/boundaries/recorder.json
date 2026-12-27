@@ -1,0 +1,720 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/boundaries/recorder_study.py": "7591b4811759b42aaf553dbd36409b44649adcc122059169da2147d3b099caa0",
+    "foundations/agency/boundaries/protocol.md": "2069045696927c95e3a7b6576e4b48188a5df63e639cc57f20ce1b02cdec70ec",
+    "foundations/agency/boundaries/recorder.py": "a6f61aa3df29f2a8c6d5534493157331329af1201a34df52259c7437727f7f2d",
+    "foundations/agency/boundaries/test_recorder.py": "705d913ddc1f364fd945da2df5ef176da6d5050593a21320ca883d6d5aeb600e",
+    "rip_queue/studies/agency-recorder.json": "8091c01e0b31800a4ce3777658b4a134803f6b509a1e59a0982b07d9d4a15f4c",
+    "rip_queue/recipes/agency-recorder-run.json": "966a381543edb31f56cb24ff996ff871b765f15c5296b16ab3fa3ea09017c1e1",
+    "rip_queue/recipes/agency-recorder-score.json": "f08a923d67b7e90e2385c1d3541fe5cbbb75155f60792c34a6b6813c5d2aca0f"
+  },
+  "inputs": {
+    "0ad38e81d40e4b97aa8d5b160b69516f": "38003ca9d3ad5524d81ab10cd6e03c15422c8a3679c1fa33198e0eeb7e13a585",
+    "145b937d60d94a2b8d39555e18458e6f": "49acde7dab731daad9693f5a9879c20825b9d29b947a04a3d2c12531dd05a4b8",
+    "1c7b0eb56d2a45f08ee75eed48890230": "1f055a0833eae14d9b8d88bbe18d13cde7c4d7ec2a0b911a2c992f172d108b09",
+    "2301ac0b64f040e1840019057acd9e57": "c623f70f7fe1f607ab8b0280f3cc73d76fcfadb17e393eca3bffdbf00e396500",
+    "3e525dbd267f440f8f7c497a4c6b829d": "6f79eed52dfa4de8d60ed0035cf1b633e1e6a5913199f93cc2973f3129c2d332",
+    "3f2467ee820f4581940cae235b6b1f45": "278fc5df8655981ec48cd8432ffaa29e748e49fcba75848ddc86f76ff4decd1d",
+    "3f75e4ebc882496bbb32beb040e3f58b": "22381077521753677ac968d26f2c7501465c9a39a76a7e520152a8c8c9441936",
+    "45529f1a62f845cbbca200f2644a92f3": "9b7096d6b32567605830be517c0ee18f513c81286137decc4ea9af8e415df241",
+    "47bb95198a694dc2bb8fecf4a738f73e": "a4c1bf435d10b224d6c812b5ae46539d9e53871d4033cedefe64f0020cd313ee",
+    "498a27ccd47e4d9493d3eb82c9c0d457": "4e20e82e8aa3ad88b271cabaf29b1a09755c31ec8cff3540095ec8593cffe9cb",
+    "4d3c929d03c44f0a89383948228fa8dd": "5c9fdca320e3b06f72a5a94d85dead87a63bee96cdf69c22c551cc54c24369e9",
+    "5a67c928c5e149a48155532a93f39373": "84928fddf6356c5419ee66fcf8aa879f83b4e266a68864d6d37e485f8be67d97",
+    "5e5b5d84597c41c3a7a2899fb126199e": "aa3fe34eddd6d8ca0f97590fdf59fdcae595d021af2113a25349fbd36cce441d",
+    "66d6dbb6d5444b6b9adf363b7bd345bd": "0f812ebe7bf9158388f192dcdf5613545a4e5fc5214c1daf4094ab9c8ed33e09",
+    "67942fb7e53743f3afd4d67385ed7e7d": "495d6a64090f3364d0f29861f599098312d7a83023d815b0f913a65c78b426bf",
+    "6a5c72a9289d4d38b8bc93d1c9943993": "1a87b2e73feefa099ef53d893aecbab2ffb1fa0f906dada685f54b0834b1122a",
+    "7332c7afe39740ce9833138fea97588f": "216672135d91ef6921a9e4016bec5544d94df3d6f9fa59cb99e90ca96f71da2a",
+    "773babb016414916aa3fbabdafd1bf46": "eb8c8c885465ff47a28d985ef701c667560e7f77b4a00ed7f01ea359c93d0677",
+    "7eb77bb9be30419d9f7343c0cb4b9348": "0bd91546161ab2f1915c5676aa74ef9d1f8796013d33f251a12ac167e702f83d",
+    "843e3fa6076d4347bc06bf990aa4a84a": "3d81729d98f14ba453a6a140ba348961b29324d357c681cf86858ef24f4c9aa4",
+    "9f398f808aad438c86c02dfab1c18267": "04a872c0763270f231eec28a2806bd4748b21a29b395897a40d8e793c3018916",
+    "ad0178ae884b4b7797a48a9f6bfc01f1": "9375fa4bd88b089391d9c7d51558c42322c4a21faf1d0d48eddde3265593d2d9",
+    "c13fff8e22634871b38f20557a0ffaa9": "2df6eb24462b057106ffde60b86f9ccc81a4314c886931792da7aa364a020256",
+    "c6166fcbb79d4bce8416a19760d5d173": "0ca9bb4820f4fa5b18856df402e32f94f802dcde40a56175e8635fb4a2a1db11",
+    "c76a375270f548a8a878f5e9ff1877f7": "569393494a5d13c47371a6469b39e68ef7185defaa3f2fe8e5632c77a6dcfd26",
+    "dbdbfd2445244d6bbcbe6d5483238e78": "a42643b2872019f11d2680b131362e107a122605ae087733358ed49278a1d8ab",
+    "fb71626e89394239927d0c425bdb5d36": "2cd1a45aca250d0266bf21fe6d9ba32171b56a99f805b94ba9ec9a7be9f96f61",
+    "fe2ea04a27ed41e3af540b60f97562bb": "bdb8bbfffff8b6fc0b8cd257d4bff5a3234489c0bd05a57685bdb98809525812"
+  },
+  "results": {
+    "62": {
+      "n": 62,
+      "words": 62,
+      "exhaustive": false,
+      "quiet": false,
+      "first_hidden_until": 61,
+      "damaged_outputs": [
+        31,
+        1,
+        1
+      ],
+      "capture_swaps": 7503,
+      "capture_xors": 124,
+      "one_answer": {
+        "cnot": 592,
+        "swaps": 7564,
+        "controlled": 62,
+        "travel": 61
+      },
+      "flags": []
+    },
+    "tests": {
+      "tests": 2,
+      "flags": []
+    },
+    "126": {
+      "n": 126,
+      "words": 126,
+      "exhaustive": false,
+      "quiet": false,
+      "first_hidden_until": 125,
+      "damaged_outputs": [
+        63,
+        1,
+        1
+      ],
+      "capture_swaps": 31375,
+      "capture_xors": 252,
+      "one_answer": {
+        "cnot": 1920,
+        "swaps": 31500,
+        "controlled": 126,
+        "travel": 125
+      },
+      "flags": []
+    },
+    "11": {
+      "n": 11,
+      "words": 2048,
+      "exhaustive": true,
+      "quiet": false,
+      "first_hidden_until": 10,
+      "damaged_outputs": [
+        6,
+        3,
+        3,
+        1,
+        4,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "capture_swaps": 210,
+      "capture_xors": 22,
+      "one_answer": {
+        "cnot": 30,
+        "swaps": 220,
+        "controlled": 11,
+        "travel": 10
+      },
+      "flags": []
+    },
+    "1": {
+      "n": 1,
+      "words": 2,
+      "exhaustive": true,
+      "quiet": true,
+      "first_hidden_until": 0,
+      "damaged_outputs": [
+        1
+      ],
+      "capture_swaps": 0,
+      "capture_xors": 2,
+      "one_answer": {
+        "cnot": 0,
+        "swaps": 0,
+        "controlled": 1,
+        "travel": 0
+      },
+      "flags": []
+    },
+    "63": {
+      "n": 63,
+      "words": 63,
+      "exhaustive": false,
+      "quiet": true,
+      "first_hidden_until": 62,
+      "damaged_outputs": [
+        32,
+        1,
+        1
+      ],
+      "capture_swaps": 7750,
+      "capture_xors": 126,
+      "one_answer": {
+        "cnot": 602,
+        "swaps": 7812,
+        "controlled": 63,
+        "travel": 62
+      },
+      "flags": []
+    },
+    "255": {
+      "n": 255,
+      "words": 255,
+      "exhaustive": false,
+      "quiet": true,
+      "first_hidden_until": 254,
+      "damaged_outputs": [
+        128,
+        1,
+        1
+      ],
+      "capture_swaps": 129286,
+      "capture_xors": 510,
+      "one_answer": {
+        "cnot": 6050,
+        "swaps": 129540,
+        "controlled": 255,
+        "travel": 254
+      },
+      "flags": []
+    },
+    "9": {
+      "n": 9,
+      "words": 512,
+      "exhaustive": true,
+      "quiet": false,
+      "first_hidden_until": 8,
+      "damaged_outputs": [
+        5,
+        2,
+        2,
+        1,
+        3,
+        1,
+        2,
+        1,
+        1
+      ],
+      "capture_swaps": 136,
+      "capture_xors": 18,
+      "one_answer": {
+        "cnot": 18,
+        "swaps": 144,
+        "controlled": 9,
+        "travel": 8
+      },
+      "flags": []
+    },
+    "12": {
+      "n": 12,
+      "words": 4096,
+      "exhaustive": true,
+      "quiet": false,
+      "first_hidden_until": 11,
+      "damaged_outputs": [
+        6,
+        3,
+        3,
+        2,
+        4,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "capture_swaps": 253,
+      "capture_xors": 24,
+      "one_answer": {
+        "cnot": 32,
+        "swaps": 264,
+        "controlled": 12,
+        "travel": 11
+      },
+      "flags": []
+    },
+    "5": {
+      "n": 5,
+      "words": 32,
+      "exhaustive": true,
+      "quiet": false,
+      "first_hidden_until": 4,
+      "damaged_outputs": [
+        3,
+        1,
+        2,
+        1,
+        1
+      ],
+      "capture_swaps": 36,
+      "capture_xors": 10,
+      "one_answer": {
+        "cnot": 6,
+        "swaps": 40,
+        "controlled": 5,
+        "travel": 4
+      },
+      "flags": []
+    },
+    "64": {
+      "n": 64,
+      "words": 64,
+      "exhaustive": false,
+      "quiet": false,
+      "first_hidden_until": 63,
+      "damaged_outputs": [
+        32,
+        16,
+        1
+      ],
+      "capture_swaps": 8001,
+      "capture_xors": 128,
+      "one_answer": {
+        "cnot": 602,
+        "swaps": 8064,
+        "controlled": 64,
+        "travel": 63
+      },
+      "flags": []
+    },
+    "15": {
+      "n": 15,
+      "words": 32768,
+      "exhaustive": true,
+      "quiet": true,
+      "first_hidden_until": 14,
+      "damaged_outputs": [
+        8,
+        4,
+        4,
+        2,
+        4,
+        2,
+        2,
+        1,
+        4,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "capture_swaps": 406,
+      "capture_xors": 30,
+      "one_answer": {
+        "cnot": 50,
+        "swaps": 420,
+        "controlled": 15,
+        "travel": 14
+      },
+      "flags": []
+    },
+    "2": {
+      "n": 2,
+      "words": 4,
+      "exhaustive": true,
+      "quiet": false,
+      "first_hidden_until": 1,
+      "damaged_outputs": [
+        1,
+        1
+      ],
+      "capture_swaps": 3,
+      "capture_xors": 4,
+      "one_answer": {
+        "cnot": 0,
+        "swaps": 4,
+        "controlled": 2,
+        "travel": 1
+      },
+      "flags": []
+    },
+    "31": {
+      "n": 31,
+      "words": 31,
+      "exhaustive": false,
+      "quiet": true,
+      "first_hidden_until": 30,
+      "damaged_outputs": [
+        16,
+        1,
+        1
+      ],
+      "capture_swaps": 1830,
+      "capture_xors": 62,
+      "one_answer": {
+        "cnot": 180,
+        "swaps": 1860,
+        "controlled": 31,
+        "travel": 30
+      },
+      "flags": []
+    },
+    "30": {
+      "n": 30,
+      "words": 30,
+      "exhaustive": false,
+      "quiet": false,
+      "first_hidden_until": 29,
+      "damaged_outputs": [
+        15,
+        1,
+        1
+      ],
+      "capture_swaps": 1711,
+      "capture_xors": 60,
+      "one_answer": {
+        "cnot": 172,
+        "swaps": 1740,
+        "controlled": 30,
+        "travel": 29
+      },
+      "flags": []
+    },
+    "8": {
+      "n": 8,
+      "words": 256,
+      "exhaustive": true,
+      "quiet": false,
+      "first_hidden_until": 7,
+      "damaged_outputs": [
+        4,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "capture_swaps": 105,
+      "capture_xors": 16,
+      "one_answer": {
+        "cnot": 12,
+        "swaps": 112,
+        "controlled": 8,
+        "travel": 7
+      },
+      "flags": []
+    },
+    "14": {
+      "n": 14,
+      "words": 16384,
+      "exhaustive": true,
+      "quiet": false,
+      "first_hidden_until": 13,
+      "damaged_outputs": [
+        7,
+        4,
+        4,
+        2,
+        4,
+        2,
+        2,
+        1,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "capture_swaps": 351,
+      "capture_xors": 28,
+      "one_answer": {
+        "cnot": 44,
+        "swaps": 364,
+        "controlled": 14,
+        "travel": 13
+      },
+      "flags": []
+    },
+    "10": {
+      "n": 10,
+      "words": 1024,
+      "exhaustive": true,
+      "quiet": false,
+      "first_hidden_until": 9,
+      "damaged_outputs": [
+        5,
+        3,
+        2,
+        1,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "capture_swaps": 171,
+      "capture_xors": 20,
+      "one_answer": {
+        "cnot": 22,
+        "swaps": 180,
+        "controlled": 10,
+        "travel": 9
+      },
+      "flags": []
+    },
+    "6": {
+      "n": 6,
+      "words": 64,
+      "exhaustive": true,
+      "quiet": false,
+      "first_hidden_until": 5,
+      "damaged_outputs": [
+        3,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "capture_swaps": 55,
+      "capture_xors": 12,
+      "one_answer": {
+        "cnot": 8,
+        "swaps": 60,
+        "controlled": 6,
+        "travel": 5
+      },
+      "flags": []
+    },
+    "4": {
+      "n": 4,
+      "words": 16,
+      "exhaustive": true,
+      "quiet": false,
+      "first_hidden_until": 3,
+      "damaged_outputs": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "capture_swaps": 21,
+      "capture_xors": 8,
+      "one_answer": {
+        "cnot": 2,
+        "swaps": 24,
+        "controlled": 4,
+        "travel": 3
+      },
+      "flags": []
+    },
+    "127": {
+      "n": 127,
+      "words": 127,
+      "exhaustive": false,
+      "quiet": true,
+      "first_hidden_until": 126,
+      "damaged_outputs": [
+        64,
+        1,
+        1
+      ],
+      "capture_swaps": 31878,
+      "capture_xors": 254,
+      "one_answer": {
+        "cnot": 1932,
+        "swaps": 32004,
+        "controlled": 127,
+        "travel": 126
+      },
+      "flags": []
+    },
+    "16": {
+      "n": 16,
+      "words": 65536,
+      "exhaustive": true,
+      "quiet": false,
+      "first_hidden_until": 15,
+      "damaged_outputs": [
+        8,
+        4,
+        4,
+        2,
+        4,
+        2,
+        2,
+        1,
+        4,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "capture_swaps": 465,
+      "capture_xors": 32,
+      "one_answer": {
+        "cnot": 50,
+        "swaps": 480,
+        "controlled": 16,
+        "travel": 15
+      },
+      "flags": []
+    },
+    "3": {
+      "n": 3,
+      "words": 8,
+      "exhaustive": true,
+      "quiet": true,
+      "first_hidden_until": 2,
+      "damaged_outputs": [
+        2,
+        1,
+        1
+      ],
+      "capture_swaps": 10,
+      "capture_xors": 6,
+      "one_answer": {
+        "cnot": 2,
+        "swaps": 12,
+        "controlled": 3,
+        "travel": 2
+      },
+      "flags": []
+    },
+    "128": {
+      "n": 128,
+      "words": 128,
+      "exhaustive": false,
+      "quiet": false,
+      "first_hidden_until": 127,
+      "damaged_outputs": [
+        64,
+        32,
+        1
+      ],
+      "capture_swaps": 32385,
+      "capture_xors": 256,
+      "one_answer": {
+        "cnot": 1932,
+        "swaps": 32512,
+        "controlled": 128,
+        "travel": 127
+      },
+      "flags": []
+    },
+    "13": {
+      "n": 13,
+      "words": 8192,
+      "exhaustive": true,
+      "quiet": false,
+      "first_hidden_until": 12,
+      "damaged_outputs": [
+        7,
+        3,
+        4,
+        2,
+        4,
+        2,
+        2,
+        1,
+        3,
+        1,
+        2,
+        1,
+        1
+      ],
+      "capture_swaps": 300,
+      "capture_xors": 26,
+      "one_answer": {
+        "cnot": 40,
+        "swaps": 312,
+        "controlled": 13,
+        "travel": 12
+      },
+      "flags": []
+    },
+    "256": {
+      "n": 256,
+      "words": 256,
+      "exhaustive": false,
+      "quiet": false,
+      "first_hidden_until": 255,
+      "damaged_outputs": [
+        128,
+        64,
+        1
+      ],
+      "capture_swaps": 130305,
+      "capture_xors": 512,
+      "one_answer": {
+        "cnot": 6050,
+        "swaps": 130560,
+        "controlled": 256,
+        "travel": 255
+      },
+      "flags": []
+    },
+    "7": {
+      "n": 7,
+      "words": 128,
+      "exhaustive": true,
+      "quiet": true,
+      "first_hidden_until": 6,
+      "damaged_outputs": [
+        4,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "capture_swaps": 78,
+      "capture_xors": 14,
+      "one_answer": {
+        "cnot": 12,
+        "swaps": 84,
+        "controlled": 7,
+        "travel": 6
+      },
+      "flags": []
+    },
+    "32": {
+      "n": 32,
+      "words": 32,
+      "exhaustive": false,
+      "quiet": false,
+      "first_hidden_until": 31,
+      "damaged_outputs": [
+        16,
+        8,
+        1
+      ],
+      "capture_swaps": 1953,
+      "capture_xors": 64,
+      "one_answer": {
+        "cnot": 180,
+        "swaps": 1984,
+        "controlled": 32,
+        "travel": 31
+      },
+      "flags": []
+    }
+  },
+  "audit": {
+    "tests": 2,
+    "complete": 131070,
+    "basis": 1174,
+    "silent": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127,
+      255
+    ],
+    "flags": []
+  },
+  "flags": {}
+}

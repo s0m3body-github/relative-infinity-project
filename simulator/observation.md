@@ -89,6 +89,12 @@ Replace one direction of communication at a time by an independently prepared si
 
 Include later reversals in the permitted operations. Even [identical forward states](../foundations/agency/echo.md) on every prepared input permit different returns when a decision changes the state on which each device runs its own inverse. A common reverse gate removes that difference. Report what returns with the observer and what remains in the work registers.
 
+## Where is the boundary of the observer?
+
+State the input interventions, measured outputs and deadline before grouping components. Return all partitions that preserve the readings without dependence on external inputs to each block. Test copied preparations against independently varied ones. Distinguish two one-way effects from a signal that can actually return before the deadline. The [four-cell comparison](../foundations/agency/boundaries/contacts.md) changes its finest partition with the time of the snapshot while its physical links stay fixed.
+
+Separate the cost of [finding a boundary from simultaneous measurements](../foundations/agency/boundaries/queries.md) from [bringing the evidence into one local memory](../foundations/agency/boundaries/path.md). Operational dependence alone cannot identify a subjective individual.
+
 ## Which physical distinctions can we remove?
 
 Martin Hajduch adds a fourth question to Obj, Obs and Infer. **What physical intervention can turn an inaccessible distinction into an accessible record?** Implement that intervention as dynamics within Obj. Include the preparation, alignment, energy, disturbance and possible reuse of the apparatus. Merely granting the decoder more variables cannot establish physical accessibility.

@@ -1,0 +1,3397 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/boundaries/queries_study.py": "a652de6ba5af72c38408b1c135337fd92d6861fa400cd17b2cc75bfbede758fe",
+    "foundations/agency/boundaries/test_queries.py": "8b1f32a24a9edd917a4c5efa34dfed61eae7b4930659f4b374454277fe6a70ef",
+    "foundations/agency/boundaries/queries.py": "6f6710034993a4c38919e2e10dcb5c122505d6e54014677995a1969ea3e16fcc",
+    "foundations/agency/boundaries/query-protocol.md": "0118240bc8e6a2820f8967efcad0861a2be37891c7e492eff883c11846a5dddf",
+    "foundations/agency/boundaries/protocol.md": "2069045696927c95e3a7b6576e4b48188a5df63e639cc57f20ce1b02cdec70ec",
+    "foundations/agency/boundaries/contacts.py": "3a1a0abb87df50bb483ee622a3837f4dde9020c21d2142929ac79c7c1b6d3b8d",
+    "foundations/agency/boundaries/test_contacts.py": "970083530ff127df1e17c5a4525a12a59d52163292aaa404fa2cc8940cbe686f",
+    "foundations/agency/boundaries/issued/contacts.json": "0340621e9ffe9142607f0df4efb9b64868fcd4dfe2816b6b831747b1ec0567dc",
+    "foundations/agency/boundaries/issued/test_contacts.py.txt": "793f1b67b336d9713ac65c03e8c13f1ae9b955c440fc15b629d980dbabad0d4f",
+    "foundations/agency/boundaries/path.py": "85e584f422a137ea052b0b87b8166f59558593b8fe4c9543be89aae90b5bffa6",
+    "foundations/agency/boundaries/test_path.py": "51238e9bf751cb9f859cacfa446e51649ba3a9c2b259b4a61b8ae2ac3d9b6457",
+    "foundations/agency/boundaries/recorder.py": "a6f61aa3df29f2a8c6d5534493157331329af1201a34df52259c7437727f7f2d",
+    "foundations/agency/boundaries/test_recorder.py": "705d913ddc1f364fd945da2df5ef176da6d5050593a21320ca883d6d5aeb600e",
+    "foundations/agency/prediction_study.py": "5a0145f9817bc677937890e4345185de798ac8ea0a56a1e7a0911aac97a185b3",
+    "foundations/agency/prediction.py": "e92cd41e6629d6e180bd0362fa3323fe4bc00ecdf0e68e15d5e902f5adf043a9",
+    "foundations/agency/forecast.json": "b3ed7efea518e61e5aa05fc1779721c50b60cd21ab5cd8cf3c7fb3f5b7ac42b1",
+    "foundations/agency/test_prediction.py": "1935ca72ec638b41f1c4f9b7d889c266be48ff0c7052b744983d7e5db94eb9c1",
+    "foundations/agency/test_rule.py": "3324eacfec67d03d6777b63551bdbf4433b32f6b06169914112877986a6adbd5",
+    "foundations/agency/test_loop.py": "f8376ad35696cdcccde6e11a0cfe65577ea27dcbc93107219832e8330cbe5f08",
+    "foundations/agency/test_time.py": "b0a42810b36ec1eae50a42548bbd09b10e5d99dcc98695239e468ac360f6f7e0",
+    "foundations/agency/test_clock.py": "fc22f310176b8501ca46e6cf65b06152378668f238d3e235698d8e0f2f1451d1",
+    "foundations/agency/test_reports.py": "23b756b4296145a5a1195a5d88c4d74b4b90aa40aadd352d1d5ded7c7d959ae7",
+    "foundations/agency/test_extension.py": "b0e22281a3c7352184488fa88dae76ae409a1f68aef809dd9d89710a870d1e3a",
+    "foundations/agency/loop.py": "7ab3dfab28dff91f08a4627f165a024ae9a41bd66f04b4aaf38b61e672fa3113",
+    "foundations/agency/rule.py": "2c526ed2d67581e75c9168735fb4d9b76d1b4850787dd61fa932be591a9bf584",
+    "foundations/agency/extension.py": "e3cc9507fb7afabed4d8efaaa48e32db9b659364bc9db4506c886598c90a5603",
+    "foundations/agency/cursor.py": "3a1f877021f5da53219593539dc87df89702c85229c8f27e13d6af7067c96fa1",
+    "foundations/agency/duration.py": "2ed90cd1542521335112998971d1cfdb289235966dc2306f9b38eed2171ad3e3",
+    "foundations/agency/reports.py": "cb7c2fd005107be611bd69bc4e7fc631717d7e8efa3167d3b05cdade637fde24",
+    "foundations/agency/reports.json": "0b5c47d5d15a9c49083e8586c1ccebf98cb035442046fa20213b8ba75afd553e",
+    "rip_queue/studies/agency-queries.json": "25607aaad80f5070f7a3fb3d2bc785aa07959fb711ad273da9815cf3024855fa",
+    "rip_queue/recipes/agency-queries-run.json": "2f67e9afa1639ec7b5970066bf4d8239e35b970d0bc1549807f39830341b3457",
+    "rip_queue/recipes/agency-queries-score.json": "71420e65deb42afa94ea9235c83132aa754cf50be40e5421aedeecbb0969d463"
+  },
+  "inputs": {
+    "013238d66030425789f69a382ea9acd0": "f3d7f2733348ea8774119133210dd589536e73f738884e3ed7f07dfe66814ce2",
+    "016a01366a0e4bb7a518cf75eaf1f689": "09eda598bbd9de649af3afb92e10285981a2e972d70e06cb5fb8e534fe91784d",
+    "0d4fe4c0bea24e4ba08f6c0fec159e6c": "0dd5fc41adaa0cd780746d0dad3dd28d5920539f4042db1737b100820989f596",
+    "0d7f856aaf30417ca684bf7647506d03": "8c8e7056622a1ead65edb158f0295758125ae9388a80ef78f70d4ea6dfcc5e03",
+    "0da7e7bf39d946f09d500575270fee21": "1b0acadb8cdc56f50493682a9ea22664e57900ea9426468e053079202116a2b0",
+    "0dcc5dd7ad044b9ba3d12908e2f55a4b": "dbd619283210f8d417111b0b7add274281911840b1a5fc712919b8e0c8a2e754",
+    "130dab5a116549a8836482804dde9e3e": "8ad75ebca3e1c6c4c6fc4e05a22dde32ed82bdc684f95379c44015d9ba45e7aa",
+    "1846acc3a87e4602875e0cc3736214fa": "ce857803d30495f467ac937b4ba5f543f1f8d41f4057492d40003ca6e36e15f1",
+    "1910d34eda2744168696b783d98424f7": "3acf88f8422b32bd0c795f1a2c26fa53aaf11dd22d6390dcfb6811c9249461a3",
+    "248e972458b6472d96d4a8ea0d1e41a2": "7eefd0b173219724f53e42302ef0bfc252dd28dad5bbda2a4780d86bc7e975a4",
+    "2d89e0d5204444d0af80578c17c02c8a": "0976af8179bfa41379a10c7478e1e1108b61fdd5e716d573ce3fa3f177490d49",
+    "30c372966e634284b41be7c966989d27": "c2203533ace87474a51f5fdcc979ef4897d78d1d1a3d4d51722fd9a11980cd7b",
+    "36eb7fc1706c44fdb04dd9859a7acf62": "56cd3fad66fce7212cfac96f4fda58afe8b18597553856a62d94145b5526880d",
+    "388137b09b3046f3a16402ef1fe91df9": "f1e17fae0d45eb8e8e97841288792bff49022da6b0bf2704bb60eca3c25fb353",
+    "39c469855027443fb82a13de79fd13c2": "330ec557224866523bb878bd2adf8bf45b6f5b42ea48a23a96729c7c8cadf23a",
+    "3c2494c5efbd488dbe0fd8f86fc9f92a": "bdb4599c2dbffd955db71696e224fb9915f3901bfb36a2893f3e0cfa92408762",
+    "457541ca9e6b490e946497350241b42a": "5bf1244fc1a9b0ad1ec0c90e82e039086bfb8998fd12ae55a550318a00775c0c",
+    "45d45d3d05664594977195f9799bf07d": "315356f2553ceb41266c227ead10b8d5f86088b0591f434118cc350edd2b1b3a",
+    "45e6806dabaa4985b6345d2e903ae184": "f978f1db6453a547db33bef87055900c8bd06b46f6f021c8ccd1442a9d858b85",
+    "47dcf5acdb28451f9701aa3ad6ed94c5": "e20d4909a1b26ed77726dc15225ebed64c3b97af13aba5f376853cdcf685d81a",
+    "4d112176fae648c9ad516d783e4ba912": "56a1cfea22185cb7050abaeab8ee10e2ba7d9ce63d7e51fdf1d2c2c10d74ff9d",
+    "56ba6161f004455981749556ab78ebc5": "17c7021bec1e2a4adf24e82b3cda5f83c37faf08f576448da971206cf6510f73",
+    "59213b91f4bb4802ad241d3a18fc44dc": "2a763375dafffd93f2cf1ab6657ac42fb04b9ffe180156681ed029204523eaff",
+    "5b86479c74fa4633b44d4ee3a24e4dd4": "fd25617dff9d8ab148cdce36e3cbe84e3894459b52cc00fdbe4204dc000fa79f",
+    "5dad2ed4ea6f44bcb8e2689389467ade": "e7f694e95e405e85bedd455d3d000fe853e7697048404c504c678e64617736d6",
+    "606058ecbae3418e878b3de4f37b7c10": "713d7dbcb260354b244c88cd048f77857dba6fdbe894be4461dbf1ffb8b5ee94",
+    "6bf20ac863f142969599896e14cf1398": "5276d55f63400944af3efcb0fb06f32e8e3fd9b5a0e1564934b333422700a78d",
+    "6cfeafd3954e47aa9e1fbcacedda6624": "56427aa53018f2702bbcd3398afae83fe3c7f7a3eb0912cf6bad59bed4f9ca36",
+    "70e38b79eaa1423d8fd1fbfe7e9983e9": "f8a2fcce8a8c94a34991d66bbba93ee9b47aae9d736c30c72692f64461851853",
+    "7173352e338e495f832dcefeb611876a": "4c810bc6f7cd2bb08b2934d9d19c8575bdfd35d59d3f5101107b53ccba166477",
+    "7ac1698b2c42443f901d815f9468ca71": "c84b2dffe12b8b0fa64697e4fece1ef939f033f38352e74d43757f0275a07bd0",
+    "7e2ea099661a495ea3246fdd237dd082": "ea8b4810fc1ea6062af1256e1093d15bbbebe9bd18fe87f338d7a8a1cd5c12b3",
+    "82d8470dcd9a4817aa94703228dddffa": "33cc7c0e711073dd9afed240755d0b1d21b8d4b946e1db71ace7e565501cd6d1",
+    "8bdc9341a252456da9aa2b54e9561d8d": "cfd3fa0fd097081ba220930dd779e3530527886fd9662fbc14a7b9a052bc6527",
+    "8bf4ee72dd1840618711eabdecdbc1bd": "0363b54792c52a93c828adb245bfda5fdc92f243fc7eeeb896b80a833643c98b",
+    "951e135fcfdc42f7924be5962135dce2": "f45314506b1983753ab45161fa4a541735568a0b8ed3d8284717432f78ddee6f",
+    "9932c0920f6243449e575a7c62c75bcc": "814cd74f96939535274d9a389ef74ec4d2e30893492f05d351d7dee089e8c698",
+    "9b35aa1f17ae4d62b76aa2e8cddd0585": "36af2b3e75b461972a1a0fec2810b3439ea4834d27b1c521df0f6f726ed22750",
+    "9cbfeb92deea43148f2a352b4aa99f71": "c8013b0cd5bcc5c7a2b8a562de7bce638e0b6e8d567faaf20db8e971092c2c16",
+    "a164592f67984a5c84ece84885682afd": "02b594dda583fb002705b846f7ee4afb8329678d0a160df343b1caa7cc7ffcdd",
+    "a3c259150ffc45c491bbab2f25267daf": "23a402307a7146c45b45272e2cb226a885df3f96d06f6c4e16088b9b5d53cabb",
+    "a60845180db645f5a6ebfae235f8312e": "276d91c245cdf1de0acc96e91407bd65cda6532542ac1419479918b0231ff56d",
+    "a8d8f9a8d6ab4ee6a9f6c324db54d486": "bb3f6bbe9ae17f4ef4b307b0085bc91dacbf34b52f4f6d2818a74dc68de48d63",
+    "aabc64cb5aca498c8d53911d952a1acf": "fc67a3374057e5235d070325c7ac69e2f418d7e6940887f4a24f1054634b77b4",
+    "ab9f75def25246a5b3d00f968b3bae41": "2d02448577b1b2b7229eb55db02a09055f9a0fad609caaf4057a28ff1070abc7",
+    "b7b1ebb434f541169910a2bb5a785abf": "0105e28a446970164cde9b547e267294e6f27a69f3b89bd739f2f840aa84c987",
+    "b9e56161dff34ae6b85cfcf283b10436": "1232f1afbc47171bbc455f6b359c17b360d77b98e11f2bed1c046c18d3497cc7",
+    "bb7b8409be8240f6858ae0ec50ee00df": "bad5e64d8236eb963c933f1021d61173ba78b5498a770b025849b1b77c5c066b",
+    "bed5126ffa9c41f99fb3a9b3d38555e0": "88d210445ce4fcb454af105db363b1ca4a0841896fc4b816a5ac267b3c8aa66d",
+    "c0a09241bba74f409f8ad8ef1415c9dc": "ee8b75cb1307f8780767469aed10245e79a0540e37af37026c2e5a100c869e1d",
+    "c1b4c02265c14327a388f10f58dc0a93": "d450af89bdf965001940b1989e82b5d8273f7176b2687bf63b5ffe2b73bf6195",
+    "c1dc06b487294f81a8940dbe75381c71": "762be847b74ade92b23fb8cf9d458a747a7246df6976fe3f8fbdcc6e8528c3c0",
+    "c348e2d5430c4b4f83a1395b7721f545": "a733e080d3d765eca1a096ea1d656dabd8efe32552647f21505f035c648014ac",
+    "c36993f1d8a6426895ad434dd3e8f1d8": "0e30f835764a58a2b3ea4807966bcfabf06faeaeae341dbdb342b8c4904fe26d",
+    "cc25902299094554a6cc9f0d368284b5": "16a0e9c74a268d3ea60bb42a7c17336641bae49ef9a4502a089beaa3184e882f",
+    "cc293bacffe24175be5c2595da16bda8": "cf52a5c8bfb5c369a09294a4c12f9c715c079b7a699bc0c60c4e8803a0349775",
+    "dec89d68b98b45ae8513e3772e55fe4e": "1266d2391e74675a35c72285c052741706f0334fa19341bac15f6669f4d68ae2",
+    "e0ebbb6d0e8f4e3195e01d5773fc4abd": "2d938e83a26eb0d589629b798b6da6ce87aa90b398344473111cfa59bffb85f0",
+    "e3e75b8451cb43c7aacbbddd7a8003e6": "5c742e378b8a43d497eb5c21f048ac4d1415c73a70bbd01be91636a6edac31f0",
+    "eb9e10dd153a4b5ab3596eac186394f6": "a48e657adf8b541db802e377c8bf6962f3b1d1b7abaaf2c70f93f5aab26d7299",
+    "ebb26df1ea4d4f239fc4a770b8c808b9": "2a333cdcbf6838dcbeccecbdd957b9c6dafb2b44f2e99cc822188089ac6771dd",
+    "ecacc758df6140f0992dae8f15276877": "e661dd7b083f196bbb73e182e1e42fb0cbfd55488f8feaf20f05e5cbd40d9d8f",
+    "ee0546885ee44fa38faa247c7e5988cd": "dd97ec8435a58a1966770c773245badb7244b1e9c271aafd6922c43b97f808c7",
+    "f0eaaec142f4468ab25d2202f21489b8": "7f6d8a1f79d04a1179624fd024fcb538c10003313764b1a870d26372fff06605",
+    "f1f5d74940ac4083951eb108dbe872db": "9d89916d573ca3a30f8de80ec2eacd1a554035bc08dc65645b5828d4195dfcb3",
+    "fb63b12e9b994ccca90653b7ea8ab473": "8bfe7f5aae1bf62ad44d936ddf583222f51a49ae8b5c708fa537b0f886900845",
+    "fc256b89df2c45749d9e9c2957ce0aa2": "f4f9d4dc14915febfa017ed88a047a81e3bde9c61d29eadac37a1d1efd83a5e0"
+  },
+  "results": {
+    "2-11": {
+      "data": {
+        "line": {
+          "obstructions": 238,
+          "successful": {
+            "8": 56,
+            "9": 288,
+            "10": 516,
+            "11": 440,
+            "12": 216,
+            "13": 66,
+            "14": 12,
+            "15": 1
+          },
+          "example": [
+            1,
+            2,
+            4,
+            6,
+            8,
+            12,
+            13,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 428,
+          "successful": {
+            "9": 80,
+            "10": 345,
+            "11": 401,
+            "12": 213,
+            "8": 6,
+            "13": 66,
+            "14": 12,
+            "15": 1
+          },
+          "example": [
+            0,
+            3,
+            5,
+            6,
+            9,
+            12,
+            13,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "long-9": {
+      "designs": [
+        [
+          3,
+          1,
+          8,
+          3
+        ],
+        [
+          7,
+          1,
+          8,
+          3
+        ],
+        [
+          17,
+          1,
+          8,
+          3
+        ],
+        [
+          65,
+          1,
+          8,
+          3
+        ],
+        [
+          3,
+          2,
+          8,
+          3
+        ],
+        [
+          7,
+          2,
+          32,
+          3
+        ],
+        [
+          17,
+          2,
+          32,
+          3
+        ],
+        [
+          65,
+          2,
+          32,
+          3
+        ],
+        [
+          3,
+          3,
+          8,
+          3
+        ],
+        [
+          7,
+          3,
+          128,
+          3
+        ],
+        [
+          17,
+          3,
+          128,
+          3
+        ],
+        [
+          65,
+          3,
+          128,
+          3
+        ],
+        [
+          3,
+          4,
+          8,
+          3
+        ],
+        [
+          7,
+          4,
+          128,
+          3
+        ],
+        [
+          17,
+          4,
+          512,
+          3
+        ],
+        [
+          65,
+          4,
+          512,
+          3
+        ]
+      ],
+      "flags": []
+    },
+    "2-2": {
+      "data": {
+        "line": {
+          "obstructions": 238,
+          "successful": {
+            "7": 8,
+            "8": 56,
+            "9": 132,
+            "10": 132,
+            "11": 58,
+            "12": 12,
+            "13": 1
+          },
+          "example": [
+            1,
+            3,
+            4,
+            6,
+            8,
+            10,
+            13
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 428,
+          "successful": {
+            "9": 30,
+            "10": 75,
+            "11": 52,
+            "12": 12,
+            "7": 1,
+            "8": 6,
+            "13": 1
+          },
+          "example": [
+            1,
+            2,
+            4,
+            7,
+            8,
+            11,
+            13
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "1-0": {
+      "data": {
+        "line": {
+          "obstructions": 22,
+          "successful": {
+            "4": 96,
+            "5": 528,
+            "6": 824,
+            "7": 768,
+            "8": 492,
+            "9": 220,
+            "10": 66,
+            "11": 12,
+            "12": 1
+          },
+          "example": [
+            1,
+            2,
+            4,
+            8
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 28,
+          "successful": {
+            "4": 24,
+            "5": 492,
+            "6": 818,
+            "7": 768,
+            "8": 492,
+            "9": 220,
+            "10": 66,
+            "11": 12,
+            "12": 1
+          },
+          "example": [
+            1,
+            2,
+            4,
+            8
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "prior-7": {
+      "contexts": 2097152,
+      "flags": []
+    },
+    "1-12": {
+      "data": {
+        "line": {
+          "obstructions": 22,
+          "successful": {
+            "5": 128,
+            "6": 432,
+            "7": 768,
+            "8": 920,
+            "9": 792,
+            "10": 495,
+            "11": 220,
+            "12": 66,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            0,
+            2,
+            4,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 28,
+          "successful": {
+            "5": 128,
+            "6": 432,
+            "7": 768,
+            "8": 920,
+            "9": 792,
+            "10": 495,
+            "11": 220,
+            "12": 66,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            0,
+            2,
+            4,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "long-6": {
+      "designs": [
+        [
+          3,
+          1,
+          8,
+          3
+        ],
+        [
+          7,
+          1,
+          8,
+          3
+        ],
+        [
+          17,
+          1,
+          8,
+          3
+        ],
+        [
+          65,
+          1,
+          8,
+          3
+        ],
+        [
+          3,
+          2,
+          8,
+          3
+        ],
+        [
+          7,
+          2,
+          32,
+          3
+        ],
+        [
+          17,
+          2,
+          32,
+          3
+        ],
+        [
+          65,
+          2,
+          32,
+          3
+        ],
+        [
+          3,
+          3,
+          8,
+          3
+        ],
+        [
+          7,
+          3,
+          127,
+          3
+        ],
+        [
+          17,
+          3,
+          127,
+          3
+        ],
+        [
+          65,
+          3,
+          127,
+          3
+        ],
+        [
+          3,
+          4,
+          8,
+          3
+        ],
+        [
+          7,
+          4,
+          127,
+          3
+        ],
+        [
+          17,
+          4,
+          466,
+          3
+        ],
+        [
+          65,
+          4,
+          466,
+          3
+        ]
+      ],
+      "flags": []
+    },
+    "2-5": {
+      "data": {
+        "line": {
+          "obstructions": 238,
+          "successful": {
+            "8": 156,
+            "9": 352,
+            "10": 368,
+            "7": 24,
+            "11": 202,
+            "12": 65,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            1,
+            2,
+            5,
+            7,
+            8,
+            12,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 428,
+          "successful": {
+            "9": 36,
+            "10": 140,
+            "11": 146,
+            "12": 60,
+            "8": 2,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            0,
+            3,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "long-4": {
+      "designs": [
+        [
+          3,
+          1,
+          8,
+          3
+        ],
+        [
+          7,
+          1,
+          8,
+          3
+        ],
+        [
+          17,
+          1,
+          8,
+          3
+        ],
+        [
+          65,
+          1,
+          8,
+          3
+        ],
+        [
+          3,
+          2,
+          8,
+          3
+        ],
+        [
+          7,
+          2,
+          31,
+          3
+        ],
+        [
+          17,
+          2,
+          31,
+          3
+        ],
+        [
+          65,
+          2,
+          31,
+          3
+        ],
+        [
+          3,
+          3,
+          8,
+          3
+        ],
+        [
+          7,
+          3,
+          99,
+          3
+        ],
+        [
+          17,
+          3,
+          99,
+          3
+        ],
+        [
+          65,
+          3,
+          99,
+          3
+        ],
+        [
+          3,
+          4,
+          8,
+          3
+        ],
+        [
+          7,
+          4,
+          99,
+          3
+        ],
+        [
+          17,
+          4,
+          256,
+          3
+        ],
+        [
+          65,
+          4,
+          256,
+          3
+        ]
+      ],
+      "flags": []
+    },
+    "1-15": {
+      "data": {
+        "line": {
+          "obstructions": 22,
+          "successful": {
+            "6": 48,
+            "7": 208,
+            "8": 492,
+            "9": 792,
+            "10": 924,
+            "11": 792,
+            "12": 495,
+            "13": 220,
+            "14": 66,
+            "15": 12,
+            "16": 1
+          },
+          "example": [
+            0,
+            4,
+            12,
+            13,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 28,
+          "successful": {
+            "6": 48,
+            "7": 208,
+            "8": 492,
+            "9": 792,
+            "10": 924,
+            "11": 792,
+            "12": 495,
+            "13": 220,
+            "14": 66,
+            "15": 12,
+            "16": 1
+          },
+          "example": [
+            0,
+            4,
+            12,
+            13,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "earlier": {
+      "tests": 25,
+      "flags": []
+    },
+    "1-9": {
+      "data": {
+        "line": {
+          "obstructions": 22,
+          "successful": {
+            "5": 168,
+            "6": 462,
+            "7": 780,
+            "4": 24,
+            "8": 922,
+            "9": 792,
+            "10": 495,
+            "11": 220,
+            "12": 66,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            0,
+            5,
+            12,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 28,
+          "successful": {
+            "5": 148,
+            "6": 447,
+            "7": 774,
+            "4": 12,
+            "8": 921,
+            "9": 792,
+            "10": 495,
+            "11": 220,
+            "12": 66,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            0,
+            5,
+            12,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "3-14": {
+      "data": {
+        "line": {
+          "obstructions": 494,
+          "successful": {
+            "9": 8,
+            "10": 44,
+            "11": 92,
+            "12": 92,
+            "13": 46,
+            "14": 11,
+            "15": 1
+          },
+          "example": [
+            1,
+            3,
+            4,
+            6,
+            8,
+            10,
+            13,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 940,
+          "successful": {
+            "11": 18,
+            "12": 37,
+            "13": 31,
+            "14": 10,
+            "9": 1,
+            "10": 6,
+            "15": 1
+          },
+          "example": [
+            1,
+            2,
+            4,
+            7,
+            8,
+            11,
+            13,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "2-15": {
+      "data": {
+        "line": {
+          "obstructions": 238,
+          "successful": {
+            "9": 112,
+            "10": 456,
+            "11": 640,
+            "12": 476,
+            "13": 220,
+            "14": 66,
+            "15": 12,
+            "16": 1
+          },
+          "example": [
+            1,
+            2,
+            4,
+            6,
+            8,
+            12,
+            13,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 428,
+          "successful": {
+            "10": 210,
+            "11": 544,
+            "12": 464,
+            "9": 12,
+            "13": 220,
+            "14": 66,
+            "15": 12,
+            "16": 1
+          },
+          "example": [
+            1,
+            2,
+            4,
+            7,
+            8,
+            12,
+            13,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "3-13": {
+      "data": {
+        "line": {
+          "obstructions": 494,
+          "successful": {
+            "9": 8,
+            "10": 44,
+            "11": 92,
+            "12": 92,
+            "13": 46,
+            "14": 11,
+            "15": 1
+          },
+          "example": [
+            1,
+            3,
+            5,
+            6,
+            8,
+            10,
+            12,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 940,
+          "successful": {
+            "9": 1,
+            "10": 6,
+            "11": 18,
+            "12": 37,
+            "13": 31,
+            "14": 10,
+            "15": 1
+          },
+          "example": [
+            0,
+            3,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "1-2": {
+      "data": {
+        "line": {
+          "obstructions": 22,
+          "successful": {
+            "4": 64,
+            "5": 372,
+            "6": 744,
+            "7": 916,
+            "8": 792,
+            "9": 495,
+            "10": 220,
+            "11": 66,
+            "12": 12,
+            "13": 1
+          },
+          "example": [
+            0,
+            2,
+            4,
+            13
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 28,
+          "successful": {
+            "4": 16,
+            "5": 327,
+            "6": 726,
+            "7": 913,
+            "8": 792,
+            "9": 495,
+            "10": 220,
+            "11": 66,
+            "12": 12,
+            "13": 1
+          },
+          "example": [
+            1,
+            2,
+            4,
+            13
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "1-6": {
+      "data": {
+        "line": {
+          "obstructions": 22,
+          "successful": {
+            "4": 24,
+            "5": 168,
+            "6": 462,
+            "7": 780,
+            "8": 922,
+            "9": 792,
+            "10": 495,
+            "11": 220,
+            "12": 66,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            0,
+            4,
+            13,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 28,
+          "successful": {
+            "4": 12,
+            "5": 148,
+            "6": 447,
+            "7": 774,
+            "8": 921,
+            "9": 792,
+            "10": 495,
+            "11": 220,
+            "12": 66,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            1,
+            4,
+            13,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "3-2": {
+      "data": {
+        "line": {
+          "obstructions": 494,
+          "successful": {},
+          "example": null,
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 940,
+          "successful": {},
+          "example": null,
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "1-8": {
+      "data": {
+        "line": {
+          "obstructions": 22,
+          "successful": {
+            "4": 64,
+            "5": 372,
+            "6": 744,
+            "7": 916,
+            "8": 792,
+            "9": 495,
+            "10": 220,
+            "11": 66,
+            "12": 12,
+            "13": 1
+          },
+          "example": [
+            0,
+            2,
+            4,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 28,
+          "successful": {
+            "5": 327,
+            "6": 726,
+            "4": 16,
+            "7": 913,
+            "8": 792,
+            "9": 495,
+            "10": 220,
+            "11": 66,
+            "12": 12,
+            "13": 1
+          },
+          "example": [
+            0,
+            3,
+            5,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "1-3": {
+      "data": {
+        "line": {
+          "obstructions": 22,
+          "successful": {
+            "5": 128,
+            "6": 432,
+            "7": 768,
+            "8": 920,
+            "9": 792,
+            "10": 495,
+            "11": 220,
+            "12": 66,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            0,
+            2,
+            4,
+            12,
+            13
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 28,
+          "successful": {
+            "5": 128,
+            "6": 432,
+            "7": 768,
+            "8": 920,
+            "9": 792,
+            "10": 495,
+            "11": 220,
+            "12": 66,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            0,
+            2,
+            4,
+            12,
+            13
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "2-14": {
+      "data": {
+        "line": {
+          "obstructions": 238,
+          "successful": {
+            "8": 56,
+            "9": 288,
+            "10": 516,
+            "11": 440,
+            "12": 216,
+            "13": 66,
+            "14": 12,
+            "15": 1
+          },
+          "example": [
+            1,
+            2,
+            4,
+            6,
+            8,
+            13,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 428,
+          "successful": {
+            "9": 80,
+            "10": 345,
+            "11": 401,
+            "8": 6,
+            "12": 213,
+            "13": 66,
+            "14": 12,
+            "15": 1
+          },
+          "example": [
+            1,
+            2,
+            4,
+            7,
+            8,
+            13,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "3-9": {
+      "data": {
+        "line": {
+          "obstructions": 494,
+          "successful": {
+            "8": 4,
+            "9": 24,
+            "10": 56,
+            "11": 64,
+            "12": 37,
+            "13": 10,
+            "14": 1
+          },
+          "example": [
+            1,
+            3,
+            5,
+            6,
+            8,
+            10,
+            12,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 940,
+          "successful": {
+            "8": 1,
+            "9": 6,
+            "10": 15,
+            "11": 22,
+            "12": 20,
+            "13": 8,
+            "14": 1
+          },
+          "example": [
+            0,
+            3,
+            5,
+            6,
+            9,
+            10,
+            12,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "prior-3": {
+      "contexts": 2097152,
+      "flags": []
+    },
+    "2-7": {
+      "data": {
+        "line": {
+          "obstructions": 238,
+          "successful": {
+            "9": 288,
+            "10": 516,
+            "11": 440,
+            "8": 56,
+            "12": 216,
+            "13": 66,
+            "14": 12,
+            "15": 1
+          },
+          "example": [
+            1,
+            2,
+            4,
+            7,
+            8,
+            12,
+            13,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 428,
+          "successful": {
+            "10": 345,
+            "11": 401,
+            "8": 6,
+            "9": 80,
+            "12": 213,
+            "13": 66,
+            "14": 12,
+            "15": 1
+          },
+          "example": [
+            1,
+            2,
+            4,
+            7,
+            8,
+            12,
+            13,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "3-1": {
+      "data": {
+        "line": {
+          "obstructions": 494,
+          "successful": {},
+          "example": null,
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 940,
+          "successful": {},
+          "example": null,
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "long-8": {
+      "designs": [
+        [
+          3,
+          1,
+          8,
+          3
+        ],
+        [
+          7,
+          1,
+          8,
+          3
+        ],
+        [
+          17,
+          1,
+          8,
+          3
+        ],
+        [
+          65,
+          1,
+          8,
+          3
+        ],
+        [
+          3,
+          2,
+          8,
+          3
+        ],
+        [
+          7,
+          2,
+          32,
+          3
+        ],
+        [
+          17,
+          2,
+          32,
+          3
+        ],
+        [
+          65,
+          2,
+          32,
+          3
+        ],
+        [
+          3,
+          3,
+          8,
+          3
+        ],
+        [
+          7,
+          3,
+          128,
+          3
+        ],
+        [
+          17,
+          3,
+          128,
+          3
+        ],
+        [
+          65,
+          3,
+          128,
+          3
+        ],
+        [
+          3,
+          4,
+          8,
+          3
+        ],
+        [
+          7,
+          4,
+          128,
+          3
+        ],
+        [
+          17,
+          4,
+          511,
+          3
+        ],
+        [
+          65,
+          4,
+          511,
+          3
+        ]
+      ],
+      "flags": []
+    },
+    "prior-6": {
+      "contexts": 2097152,
+      "flags": []
+    },
+    "2-3": {
+      "data": {
+        "line": {
+          "obstructions": 238,
+          "successful": {
+            "8": 16,
+            "9": 96,
+            "10": 188,
+            "11": 152,
+            "12": 60,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            1,
+            3,
+            4,
+            6,
+            8,
+            10,
+            12,
+            13
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 428,
+          "successful": {
+            "9": 36,
+            "10": 140,
+            "11": 146,
+            "12": 60,
+            "8": 2,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            0,
+            3,
+            5,
+            6,
+            9,
+            10,
+            12,
+            13
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "1-5": {
+      "data": {
+        "line": {
+          "obstructions": 22,
+          "successful": {
+            "5": 168,
+            "6": 462,
+            "7": 780,
+            "4": 24,
+            "8": 922,
+            "9": 792,
+            "10": 495,
+            "11": 220,
+            "12": 66,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            0,
+            5,
+            12,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 28,
+          "successful": {
+            "5": 128,
+            "6": 432,
+            "7": 768,
+            "8": 920,
+            "9": 792,
+            "10": 495,
+            "11": 220,
+            "12": 66,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            0,
+            1,
+            4,
+            12,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "3-10": {
+      "data": {
+        "line": {
+          "obstructions": 494,
+          "successful": {
+            "8": 4,
+            "9": 24,
+            "10": 56,
+            "11": 64,
+            "12": 37,
+            "13": 10,
+            "14": 1
+          },
+          "example": [
+            1,
+            3,
+            4,
+            6,
+            8,
+            10,
+            13,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 940,
+          "successful": {},
+          "example": null,
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "long-3": {
+      "designs": [
+        [
+          3,
+          1,
+          8,
+          3
+        ],
+        [
+          7,
+          1,
+          8,
+          3
+        ],
+        [
+          17,
+          1,
+          8,
+          3
+        ],
+        [
+          65,
+          1,
+          8,
+          3
+        ],
+        [
+          3,
+          2,
+          8,
+          3
+        ],
+        [
+          7,
+          2,
+          26,
+          3
+        ],
+        [
+          17,
+          2,
+          26,
+          3
+        ],
+        [
+          65,
+          2,
+          26,
+          3
+        ],
+        [
+          3,
+          3,
+          8,
+          3
+        ],
+        [
+          7,
+          3,
+          64,
+          3
+        ],
+        [
+          17,
+          3,
+          64,
+          3
+        ],
+        [
+          65,
+          3,
+          64,
+          3
+        ],
+        [
+          3,
+          4,
+          8,
+          3
+        ],
+        [
+          7,
+          4,
+          64,
+          3
+        ],
+        [
+          17,
+          4,
+          130,
+          3
+        ],
+        [
+          65,
+          4,
+          130,
+          3
+        ]
+      ],
+      "flags": []
+    },
+    "1-7": {
+      "data": {
+        "line": {
+          "obstructions": 22,
+          "successful": {
+            "5": 48,
+            "6": 208,
+            "7": 492,
+            "8": 792,
+            "9": 924,
+            "10": 792,
+            "11": 495,
+            "12": 220,
+            "13": 66,
+            "14": 12,
+            "15": 1
+          },
+          "example": [
+            0,
+            4,
+            12,
+            13,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 28,
+          "successful": {
+            "5": 48,
+            "6": 208,
+            "7": 492,
+            "8": 792,
+            "9": 924,
+            "10": 792,
+            "11": 495,
+            "12": 220,
+            "13": 66,
+            "14": 12,
+            "15": 1
+          },
+          "example": [
+            0,
+            4,
+            12,
+            13,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "tests": {
+      "tests": 13,
+      "flags": []
+    },
+    "1-10": {
+      "data": {
+        "line": {
+          "obstructions": 22,
+          "successful": {
+            "4": 24,
+            "5": 168,
+            "6": 462,
+            "7": 780,
+            "8": 922,
+            "9": 792,
+            "10": 495,
+            "11": 220,
+            "12": 66,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            0,
+            4,
+            13,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 28,
+          "successful": {
+            "5": 128,
+            "6": 432,
+            "7": 768,
+            "8": 920,
+            "9": 792,
+            "10": 495,
+            "11": 220,
+            "12": 66,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            0,
+            1,
+            4,
+            13,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "2-9": {
+      "data": {
+        "line": {
+          "obstructions": 238,
+          "successful": {
+            "8": 156,
+            "9": 352,
+            "7": 24,
+            "10": 368,
+            "11": 202,
+            "12": 65,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            1,
+            2,
+            5,
+            6,
+            8,
+            12,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 428,
+          "successful": {
+            "7": 6,
+            "8": 37,
+            "9": 150,
+            "10": 275,
+            "11": 186,
+            "12": 64,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            0,
+            3,
+            5,
+            6,
+            9,
+            12,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "3-3": {
+      "data": {
+        "line": {
+          "obstructions": 494,
+          "successful": {},
+          "example": null,
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 940,
+          "successful": {},
+          "example": null,
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "3-7": {
+      "data": {
+        "line": {
+          "obstructions": 494,
+          "successful": {
+            "9": 8,
+            "10": 44,
+            "11": 92,
+            "12": 92,
+            "13": 46,
+            "14": 11,
+            "15": 1
+          },
+          "example": [
+            1,
+            3,
+            4,
+            7,
+            8,
+            10,
+            12,
+            13,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 940,
+          "successful": {
+            "9": 1,
+            "10": 6,
+            "11": 18,
+            "12": 37,
+            "13": 31,
+            "14": 10,
+            "15": 1
+          },
+          "example": [
+            1,
+            2,
+            4,
+            7,
+            8,
+            11,
+            12,
+            13,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "1-11": {
+      "data": {
+        "line": {
+          "obstructions": 22,
+          "successful": {
+            "5": 48,
+            "6": 208,
+            "7": 492,
+            "8": 792,
+            "9": 924,
+            "10": 792,
+            "11": 495,
+            "12": 220,
+            "13": 66,
+            "14": 12,
+            "15": 1
+          },
+          "example": [
+            0,
+            4,
+            12,
+            13,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 28,
+          "successful": {
+            "5": 48,
+            "6": 208,
+            "7": 492,
+            "8": 792,
+            "9": 924,
+            "10": 792,
+            "11": 495,
+            "12": 220,
+            "13": 66,
+            "14": 12,
+            "15": 1
+          },
+          "example": [
+            0,
+            4,
+            12,
+            13,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "3-5": {
+      "data": {
+        "line": {
+          "obstructions": 494,
+          "successful": {
+            "8": 4,
+            "9": 24,
+            "10": 56,
+            "11": 64,
+            "12": 37,
+            "13": 10,
+            "14": 1
+          },
+          "example": [
+            1,
+            3,
+            5,
+            7,
+            8,
+            10,
+            12,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 940,
+          "successful": {},
+          "example": null,
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "2-13": {
+      "data": {
+        "line": {
+          "obstructions": 238,
+          "successful": {
+            "9": 288,
+            "10": 516,
+            "8": 56,
+            "11": 440,
+            "12": 216,
+            "13": 66,
+            "14": 12,
+            "15": 1
+          },
+          "example": [
+            1,
+            2,
+            5,
+            6,
+            8,
+            12,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 428,
+          "successful": {
+            "9": 80,
+            "10": 345,
+            "11": 401,
+            "12": 213,
+            "8": 6,
+            "13": 66,
+            "14": 12,
+            "15": 1
+          },
+          "example": [
+            0,
+            3,
+            5,
+            6,
+            9,
+            12,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "prior-5": {
+      "contexts": 2097152,
+      "flags": []
+    },
+    "1-1": {
+      "data": {
+        "line": {
+          "obstructions": 22,
+          "successful": {
+            "5": 372,
+            "6": 744,
+            "4": 64,
+            "7": 916,
+            "8": 792,
+            "9": 495,
+            "10": 220,
+            "11": 66,
+            "12": 12,
+            "13": 1
+          },
+          "example": [
+            0,
+            2,
+            5,
+            12
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 28,
+          "successful": {
+            "5": 327,
+            "6": 726,
+            "4": 16,
+            "7": 913,
+            "8": 792,
+            "9": 495,
+            "10": 220,
+            "11": 66,
+            "12": 12,
+            "13": 1
+          },
+          "example": [
+            0,
+            3,
+            5,
+            12
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "3-0": {
+      "data": {
+        "line": {
+          "obstructions": 494,
+          "successful": {},
+          "example": null,
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 940,
+          "successful": {},
+          "example": null,
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "3-6": {
+      "data": {
+        "line": {
+          "obstructions": 494,
+          "successful": {
+            "8": 4,
+            "9": 24,
+            "10": 56,
+            "11": 64,
+            "12": 37,
+            "13": 10,
+            "14": 1
+          },
+          "example": [
+            1,
+            3,
+            4,
+            7,
+            8,
+            10,
+            13,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 940,
+          "successful": {
+            "8": 1,
+            "9": 6,
+            "10": 15,
+            "11": 22,
+            "12": 20,
+            "13": 8,
+            "14": 1
+          },
+          "example": [
+            1,
+            2,
+            4,
+            7,
+            8,
+            11,
+            13,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "2-1": {
+      "data": {
+        "line": {
+          "obstructions": 238,
+          "successful": {
+            "7": 8,
+            "8": 56,
+            "9": 132,
+            "10": 132,
+            "11": 58,
+            "12": 12,
+            "13": 1
+          },
+          "example": [
+            1,
+            3,
+            5,
+            6,
+            8,
+            10,
+            12
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 428,
+          "successful": {
+            "7": 1,
+            "8": 6,
+            "9": 30,
+            "10": 75,
+            "11": 52,
+            "12": 12,
+            "13": 1
+          },
+          "example": [
+            0,
+            3,
+            5,
+            6,
+            9,
+            10,
+            12
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "3-15": {
+      "data": {
+        "line": {
+          "obstructions": 494,
+          "successful": {
+            "10": 16,
+            "11": 80,
+            "12": 148,
+            "13": 128,
+            "14": 56,
+            "15": 12,
+            "16": 1
+          },
+          "example": [
+            1,
+            3,
+            4,
+            6,
+            8,
+            10,
+            12,
+            13,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 940,
+          "successful": {
+            "10": 2,
+            "11": 12,
+            "12": 40,
+            "13": 68,
+            "14": 46,
+            "15": 12,
+            "16": 1
+          },
+          "example": [
+            0,
+            3,
+            5,
+            6,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "2-4": {
+      "data": {
+        "line": {
+          "obstructions": 238,
+          "successful": {
+            "8": 56,
+            "9": 132,
+            "10": 132,
+            "7": 8,
+            "11": 58,
+            "12": 12,
+            "13": 1
+          },
+          "example": [
+            1,
+            3,
+            4,
+            7,
+            8,
+            10,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 428,
+          "successful": {
+            "9": 30,
+            "10": 75,
+            "11": 52,
+            "12": 12,
+            "7": 1,
+            "8": 6,
+            "13": 1
+          },
+          "example": [
+            1,
+            2,
+            4,
+            7,
+            8,
+            11,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "2-0": {
+      "data": {
+        "line": {
+          "obstructions": 238,
+          "successful": {},
+          "example": null,
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 428,
+          "successful": {},
+          "example": null,
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "long-7": {
+      "designs": [
+        [
+          3,
+          1,
+          8,
+          3
+        ],
+        [
+          7,
+          1,
+          8,
+          3
+        ],
+        [
+          17,
+          1,
+          8,
+          3
+        ],
+        [
+          65,
+          1,
+          8,
+          3
+        ],
+        [
+          3,
+          2,
+          8,
+          3
+        ],
+        [
+          7,
+          2,
+          32,
+          3
+        ],
+        [
+          17,
+          2,
+          32,
+          3
+        ],
+        [
+          65,
+          2,
+          32,
+          3
+        ],
+        [
+          3,
+          3,
+          8,
+          3
+        ],
+        [
+          7,
+          3,
+          128,
+          3
+        ],
+        [
+          17,
+          3,
+          128,
+          3
+        ],
+        [
+          65,
+          3,
+          128,
+          3
+        ],
+        [
+          3,
+          4,
+          8,
+          3
+        ],
+        [
+          7,
+          4,
+          128,
+          3
+        ],
+        [
+          17,
+          4,
+          502,
+          3
+        ],
+        [
+          65,
+          4,
+          502,
+          3
+        ]
+      ],
+      "flags": []
+    },
+    "3-4": {
+      "data": {
+        "line": {
+          "obstructions": 494,
+          "successful": {},
+          "example": null,
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 940,
+          "successful": {},
+          "example": null,
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "long-5": {
+      "designs": [
+        [
+          3,
+          1,
+          8,
+          3
+        ],
+        [
+          7,
+          1,
+          8,
+          3
+        ],
+        [
+          17,
+          1,
+          8,
+          3
+        ],
+        [
+          65,
+          1,
+          8,
+          3
+        ],
+        [
+          3,
+          2,
+          8,
+          3
+        ],
+        [
+          7,
+          2,
+          32,
+          3
+        ],
+        [
+          17,
+          2,
+          32,
+          3
+        ],
+        [
+          65,
+          2,
+          32,
+          3
+        ],
+        [
+          3,
+          3,
+          8,
+          3
+        ],
+        [
+          7,
+          3,
+          120,
+          3
+        ],
+        [
+          17,
+          3,
+          120,
+          3
+        ],
+        [
+          65,
+          3,
+          120,
+          3
+        ],
+        [
+          3,
+          4,
+          8,
+          3
+        ],
+        [
+          7,
+          4,
+          120,
+          3
+        ],
+        [
+          17,
+          4,
+          382,
+          3
+        ],
+        [
+          65,
+          4,
+          382,
+          3
+        ]
+      ],
+      "flags": []
+    },
+    "prior-4": {
+      "contexts": 2097152,
+      "flags": []
+    },
+    "1-14": {
+      "data": {
+        "line": {
+          "obstructions": 22,
+          "successful": {
+            "5": 48,
+            "6": 208,
+            "7": 492,
+            "8": 792,
+            "9": 924,
+            "10": 792,
+            "11": 495,
+            "12": 220,
+            "13": 66,
+            "14": 12,
+            "15": 1
+          },
+          "example": [
+            0,
+            4,
+            13,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 28,
+          "successful": {
+            "5": 48,
+            "6": 208,
+            "7": 492,
+            "8": 792,
+            "9": 924,
+            "10": 792,
+            "11": 495,
+            "12": 220,
+            "13": 66,
+            "14": 12,
+            "15": 1
+          },
+          "example": [
+            0,
+            4,
+            13,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "long-1": {
+      "designs": [
+        [
+          3,
+          1,
+          4,
+          3
+        ],
+        [
+          7,
+          1,
+          4,
+          3
+        ],
+        [
+          17,
+          1,
+          4,
+          3
+        ],
+        [
+          65,
+          1,
+          4,
+          3
+        ],
+        [
+          3,
+          2,
+          4,
+          3
+        ],
+        [
+          7,
+          2,
+          6,
+          3
+        ],
+        [
+          17,
+          2,
+          6,
+          3
+        ],
+        [
+          65,
+          2,
+          6,
+          3
+        ],
+        [
+          3,
+          3,
+          4,
+          3
+        ],
+        [
+          7,
+          3,
+          8,
+          3
+        ],
+        [
+          17,
+          3,
+          8,
+          3
+        ],
+        [
+          65,
+          3,
+          8,
+          3
+        ],
+        [
+          3,
+          4,
+          4,
+          3
+        ],
+        [
+          7,
+          4,
+          8,
+          3
+        ],
+        [
+          17,
+          4,
+          10,
+          3
+        ],
+        [
+          65,
+          4,
+          10,
+          3
+        ]
+      ],
+      "flags": []
+    },
+    "3-12": {
+      "data": {
+        "line": {
+          "obstructions": 494,
+          "successful": {},
+          "example": null,
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 940,
+          "successful": {},
+          "example": null,
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "3-8": {
+      "data": {
+        "line": {
+          "obstructions": 494,
+          "successful": {},
+          "example": null,
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 940,
+          "successful": {},
+          "example": null,
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "prior-0": {
+      "contexts": 2097152,
+      "flags": []
+    },
+    "3-11": {
+      "data": {
+        "line": {
+          "obstructions": 494,
+          "successful": {
+            "9": 8,
+            "10": 44,
+            "11": 92,
+            "12": 92,
+            "13": 46,
+            "14": 11,
+            "15": 1
+          },
+          "example": [
+            1,
+            3,
+            4,
+            6,
+            8,
+            10,
+            12,
+            13,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 940,
+          "successful": {
+            "9": 1,
+            "10": 6,
+            "11": 18,
+            "12": 37,
+            "13": 31,
+            "14": 10,
+            "15": 1
+          },
+          "example": [
+            0,
+            3,
+            5,
+            6,
+            9,
+            10,
+            12,
+            13,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "1-4": {
+      "data": {
+        "line": {
+          "obstructions": 22,
+          "successful": {
+            "4": 64,
+            "5": 372,
+            "6": 744,
+            "7": 916,
+            "8": 792,
+            "9": 495,
+            "10": 220,
+            "11": 66,
+            "12": 12,
+            "13": 1
+          },
+          "example": [
+            1,
+            2,
+            4,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 28,
+          "successful": {
+            "4": 16,
+            "5": 327,
+            "6": 726,
+            "7": 913,
+            "8": 792,
+            "9": 495,
+            "10": 220,
+            "11": 66,
+            "12": 12,
+            "13": 1
+          },
+          "example": [
+            1,
+            2,
+            4,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "prior-2": {
+      "contexts": 2097152,
+      "flags": []
+    },
+    "1-13": {
+      "data": {
+        "line": {
+          "obstructions": 22,
+          "successful": {
+            "5": 48,
+            "6": 208,
+            "7": 492,
+            "8": 792,
+            "9": 924,
+            "10": 792,
+            "11": 495,
+            "12": 220,
+            "13": 66,
+            "14": 12,
+            "15": 1
+          },
+          "example": [
+            0,
+            4,
+            12,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 28,
+          "successful": {
+            "5": 48,
+            "6": 208,
+            "7": 492,
+            "8": 792,
+            "9": 924,
+            "10": 792,
+            "11": 495,
+            "12": 220,
+            "13": 66,
+            "14": 12,
+            "15": 1
+          },
+          "example": [
+            0,
+            4,
+            12,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "long-2": {
+      "designs": [
+        [
+          3,
+          1,
+          7,
+          3
+        ],
+        [
+          7,
+          1,
+          7,
+          3
+        ],
+        [
+          17,
+          1,
+          7,
+          3
+        ],
+        [
+          65,
+          1,
+          7,
+          3
+        ],
+        [
+          3,
+          2,
+          7,
+          3
+        ],
+        [
+          7,
+          2,
+          16,
+          3
+        ],
+        [
+          17,
+          2,
+          16,
+          3
+        ],
+        [
+          65,
+          2,
+          16,
+          3
+        ],
+        [
+          3,
+          3,
+          7,
+          3
+        ],
+        [
+          7,
+          3,
+          29,
+          3
+        ],
+        [
+          17,
+          3,
+          29,
+          3
+        ],
+        [
+          65,
+          3,
+          29,
+          3
+        ],
+        [
+          3,
+          4,
+          7,
+          3
+        ],
+        [
+          7,
+          4,
+          29,
+          3
+        ],
+        [
+          17,
+          4,
+          46,
+          3
+        ],
+        [
+          65,
+          4,
+          46,
+          3
+        ]
+      ],
+      "flags": []
+    },
+    "prior-1": {
+      "contexts": 2097152,
+      "flags": []
+    },
+    "2-12": {
+      "data": {
+        "line": {
+          "obstructions": 238,
+          "successful": {
+            "8": 16,
+            "9": 96,
+            "10": 188,
+            "11": 152,
+            "12": 60,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            1,
+            3,
+            4,
+            6,
+            8,
+            10,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 428,
+          "successful": {
+            "9": 36,
+            "10": 140,
+            "11": 146,
+            "12": 60,
+            "8": 2,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            0,
+            3,
+            5,
+            6,
+            9,
+            10,
+            14,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "2-10": {
+      "data": {
+        "line": {
+          "obstructions": 238,
+          "successful": {
+            "7": 24,
+            "8": 156,
+            "9": 352,
+            "10": 368,
+            "11": 202,
+            "12": 65,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            1,
+            2,
+            4,
+            6,
+            8,
+            13,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 428,
+          "successful": {
+            "9": 36,
+            "10": 140,
+            "11": 146,
+            "12": 60,
+            "8": 2,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            0,
+            3,
+            5,
+            6,
+            9,
+            10,
+            13,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "2-6": {
+      "data": {
+        "line": {
+          "obstructions": 238,
+          "successful": {
+            "8": 156,
+            "9": 352,
+            "10": 368,
+            "7": 24,
+            "11": 202,
+            "12": 65,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            1,
+            2,
+            4,
+            7,
+            8,
+            13,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 428,
+          "successful": {
+            "9": 150,
+            "10": 275,
+            "7": 6,
+            "8": 37,
+            "11": 186,
+            "12": 64,
+            "13": 12,
+            "14": 1
+          },
+          "example": [
+            1,
+            2,
+            4,
+            7,
+            8,
+            13,
+            14
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    },
+    "2-8": {
+      "data": {
+        "line": {
+          "obstructions": 238,
+          "successful": {
+            "7": 8,
+            "8": 56,
+            "9": 132,
+            "10": 132,
+            "11": 58,
+            "12": 12,
+            "13": 1
+          },
+          "example": [
+            1,
+            3,
+            4,
+            6,
+            8,
+            10,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        },
+        "ring": {
+          "obstructions": 428,
+          "successful": {
+            "7": 1,
+            "8": 6,
+            "9": 30,
+            "10": 75,
+            "11": 52,
+            "12": 12,
+            "13": 1
+          },
+          "example": [
+            0,
+            3,
+            5,
+            6,
+            9,
+            10,
+            15
+          ],
+          "errors": 0,
+          "witness": []
+        }
+      },
+      "flags": []
+    }
+  },
+  "audit": {
+    "minima": {
+      "line-1": [
+        4,
+        448,
+        [
+          1,
+          2,
+          4,
+          8
+        ]
+      ],
+      "line-2": [
+        7,
+        128,
+        [
+          1,
+          3,
+          5,
+          6,
+          8,
+          10,
+          12
+        ]
+      ],
+      "line-3": [
+        8,
+        16,
+        [
+          1,
+          3,
+          5,
+          7,
+          8,
+          10,
+          12,
+          14
+        ]
+      ],
+      "ring-1": [
+        4,
+        112,
+        [
+          1,
+          2,
+          4,
+          8
+        ]
+      ],
+      "ring-2": [
+        7,
+        16,
+        [
+          0,
+          3,
+          5,
+          6,
+          9,
+          10,
+          12
+        ]
+      ],
+      "ring-3": [
+        8,
+        2,
+        [
+          1,
+          2,
+          4,
+          7,
+          8,
+          11,
+          13,
+          14
+        ]
+      ]
+    },
+    "trials": 393216,
+    "controls": 13,
+    "prior": 25,
+    "contexts": 16777216,
+    "designs": 144,
+    "flags": []
+  },
+  "flags": {}
+}

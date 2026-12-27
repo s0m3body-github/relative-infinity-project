@@ -1,0 +1,2437 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/boundaries/contacts_study.py": "81c65589d7d40656444b2be33a08dfe4349bf72c7a15212b57cec0ad44bb8ec3",
+    "foundations/agency/boundaries/protocol.md": "2069045696927c95e3a7b6576e4b48188a5df63e639cc57f20ce1b02cdec70ec",
+    "foundations/agency/boundaries/contacts.py": "3a1a0abb87df50bb483ee622a3837f4dde9020c21d2142929ac79c7c1b6d3b8d",
+    "foundations/agency/boundaries/test_contacts.py": "793f1b67b336d9713ac65c03e8c13f1ae9b955c440fc15b629d980dbabad0d4f",
+    "rip_queue/studies/agency-contacts.json": "509ab1c97af75df8832e91515db8fb518e8091873b88fa8300c53f37204d2ad4",
+    "rip_queue/recipes/agency-contacts-run.json": "64b4f57e3cd2a298e72a071eb4a8528931c44365d92074ecccab076ae6ce7d04",
+    "rip_queue/recipes/agency-contacts-score.json": "fecc8bf01bc3a638605bfc7fd6d81f6c89a0070217aa2ca0df4af4c6e82379d7"
+  },
+  "inputs": {
+    "0b75ea460e054bd3a77302a398ecb4f9": "f2c57ec51da0a4bf552150c1a008b2aa6ffc6681745ba49af0a2e16eec6b02cb",
+    "11920a7c66914b388ad9ad0d77f03f19": "c7e69ffc4789baebdcf55c77366a8e0918bb9473f6d7e6437fcd091f92c6e349",
+    "12f0b1e0e1f9439497e7e59b7272c22d": "d0ed794daeb1d34338b03bb6420cd280c772a0bb4c864d1d14d791a050276f59",
+    "1d31a1edbf234a1d90661719e86419e1": "64cd2c5c4e1913393952d0652aa4e0b5c8c6da94ec2fda07f0e6a10e3357de55",
+    "1edc9b6cb5ee4cb4b9799c0447691282": "db4e47d5c2d6a4c13db64ecd7ee5631421d5946f8dfa44739f26c1de531cae04",
+    "213ba691d37643d18f99151542171c34": "80f3a7baf87aa28e1fc7bf9941c5b70236576cdb63cd20baafb1c5cb9ac011b9",
+    "21a6ba83580d42af88fbce428d06a66d": "90b62a1d3e692d4ddf5e284330fa1904f4cc5997c9ca1fa9a9aebe350ad67925",
+    "21aafdb8d4ec4c96a90d8f2569f85520": "ae7ff674c82588d3fdce8f2d1a3a61f799c74f7eff58eda3049760e1255ed7b6",
+    "34e4e67c35c34751aad0889efd026755": "f3605592054b49d30d9910fd9e6aa38649d9715bc69b540cd196ae1ad6af8e07",
+    "3517717970f149d6a5cd2967ed771c03": "8b10fa66128c5bb9cfdce62642f73a058b0c58079a026f9addcb65dd39a632bd",
+    "3cfd6bbc9dcf4802bd225988c050edbc": "caffeb516ef0477ff3d755f7663b95c30f953718f0e091f248fb96ac4e73f1da",
+    "424fb5a16e66437a8fdc59051678bb40": "dabd31850423a50a3367cbbe2fc6552c91ec3dc9403dffac5674e4b0b010b243",
+    "48fe89b99afb46b7b34ba0764ececad6": "4187622cbec4adf77b4c8961fad9f240cd8d56ecd9a4ccc0d1f996c915bd30dc",
+    "4b7e1654c0844d1ebd856641b6a19912": "56c8596bec83324945c0ffff84fc9ab41e560e299dd5b276fc58803c600fb718",
+    "4e47d6dc8c404e4386155ace52787e67": "62d8de4448fe1048e76b73bb7095c76e835f1ebc40dfb8af5f93d95fa2b00b43",
+    "55750de019914d258d757deb54bbe8a3": "b46e9d267215a975104cc990129de4fc2c372346eca02c6d4434ead1e5128aa8",
+    "66927491cc6d480180c4e1f5cc86b309": "adf7beb14e6c340e684fd0a9a69108ce145855237c8793273af223860c5dad26",
+    "692efefa88f7439b9df6e1374ee042a1": "0804580fb442c1aa7b38ec51d032a7188a63eac7e9a0e21cfba171d3119f6e55",
+    "6a40743d74f1408f9521ac799138abba": "98b04d722b53f4efcd16680f43ad72f036e9860f706b428e7624739cf9378c21",
+    "6c494c1898f34b9383ac9dd3b740531a": "09e590de4a34d8007287425449f09568cf705be14e26ea9f5d00d8df7041b620",
+    "7367e1ca3ba84274b55dcadfcca2e518": "081b9f1a6744ee37cbc7e45a7f0304e7552da68c04e26ce441164ff17870e042",
+    "903cf4ef08f545298cd50711c8f31828": "7f0f8f6bfad6a441d70622eb87b76506dbd77283731a077336085dd90d3d1e1d",
+    "9441d9a58e7d47bd924c82672bb33a91": "84e282334c33a09201c89e2ad9bdd39db7c3e4dc87d68534dc73a6100c4f4962",
+    "964105dddd714848bf935abe8230c83b": "c1581197d776000cc96b010d4ebe2150971e4e19c95e49496bd10715502da4fe",
+    "b2028f9773ae49b99aae38a812712b38": "a09bfe451624b80addac3cba95ce9b9844e9792b1f130daa8081697887ac2b6e",
+    "c43fa6a1992b475ca9e5bdd9fb6155a8": "47135b0eafdeda585957d37b551a6258b5a6e5f61140a77757bd1d989e6afc3e",
+    "c71d4db7f8f24206a55e067d1ae5cd3f": "54332d106355a5c54e5aa33e9cf4e0f4f7cf5b59897b7fad6a17f7426625a199",
+    "cd812d71c0c14887b3e0002e32c26102": "dce95f4aa89ae57599288653b5d561788c420156d2b5e171e2f9485693b60d51",
+    "cdac2157ee764b0686e76ee91045e35c": "5da1397f78bccb7618d2c6cfe9df9166ec9a486ad02a6d5f9a860dda9d5c18cb",
+    "e6e187d685144ba2aba8b41f177455b3": "741d7ee51f6d1c136bd2363c5a0e190286829e294ed279b453a677a19dffed86",
+    "ebd4ca8d7a1e45518e862ca776fdf9b1": "343748da84086f1792e53f715b87ab257163b37e93113687f0f884815cd28e46",
+    "ee9e51c2b31f468582ec220f73a103b3": "a913f37a732c0dce1ea058aeae1afb3a9a6661a4160ca9b9f365f5cb986b8445",
+    "f864bb13a0b049b8889351c3bacd0274": "cfad27aa32e5146914eed87c55185ee99b1567132c14f5aa9e40c0b2935cb628",
+    "fef6e508e78746f48e5c79976aa06080": "de3ba3e900fb0447263b07d1d5f417df7bfcea0dc51d835a37e97c5848325900"
+  },
+  "results": {
+    "3-3": {
+      "calendars": 512,
+      "intervals": 73728,
+      "counts": {
+        "ties-2": 288,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 464,
+        "both-no-journey": 40,
+        "ties-5": 192,
+        "ties-15": 32
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "2-7": {
+      "calendars": 512,
+      "intervals": 65536,
+      "counts": {
+        "ties-1": 351,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 502,
+        "both-no-journey": 2,
+        "ties-2": 108,
+        "ties-5": 23,
+        "ties-15": 30
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "3-6": {
+      "calendars": 512,
+      "intervals": 73728,
+      "counts": {
+        "ties-2": 288,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 488,
+        "both-no-journey": 16,
+        "ties-5": 192,
+        "ties-15": 32
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "tests": {
+      "tests": 5,
+      "flags": [
+        [
+          "foundations.agency.boundaries.test_contacts.Boundary.test_nonlinear_counterexample",
+          "Traceback (most recent call last):\n  File \"/project/foundations/agency/boundaries/test_contacts.py\", line 42, in test_nonlinear_counterexample\n    self.assertEqual(len(c.direct(row)), 2)\n                         ^^^^^^^^^^^^^\nTypeError: unhashable type: 'list'\n"
+        ]
+      ]
+    },
+    "4-5": {
+      "calendars": 512,
+      "intervals": 81920,
+      "counts": {
+        "ties-2": 40,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 368,
+        "both-no-journey": 136,
+        "ties-1": 472
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "2-1": {
+      "calendars": 512,
+      "intervals": 65536,
+      "counts": {
+        "ties-1": 422,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 473,
+        "both-no-journey": 31,
+        "ties-2": 77,
+        "ties-5": 9,
+        "ties-15": 4
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "1-6": {
+      "calendars": 512,
+      "intervals": 57344,
+      "counts": {
+        "ties-2": 378,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 504,
+        "both-no-journey": 0,
+        "ties-5": 124,
+        "ties-15": 10
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "1-0": {
+      "calendars": 512,
+      "intervals": 57344,
+      "counts": {
+        "ties-15": 24,
+        "all-through-time": 511,
+        "both-ways": 441,
+        "journey": 413,
+        "both-no-journey": 28,
+        "ties-5": 176,
+        "ties-2": 312
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "3-0": {
+      "calendars": 512,
+      "intervals": 73728,
+      "counts": {
+        "ties-15": 32,
+        "all-through-time": 511,
+        "both-ways": 441,
+        "journey": 320,
+        "both-no-journey": 121,
+        "ties-5": 192,
+        "ties-2": 288
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "1-3": {
+      "calendars": 512,
+      "intervals": 57344,
+      "counts": {
+        "ties-2": 378,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 504,
+        "both-no-journey": 0,
+        "ties-5": 124,
+        "ties-15": 10
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "3-4": {
+      "calendars": 512,
+      "intervals": 73728,
+      "counts": {
+        "ties-5": 192,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 464,
+        "both-no-journey": 40,
+        "ties-2": 288,
+        "ties-15": 32
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "4-6": {
+      "calendars": 512,
+      "intervals": 81920,
+      "counts": {
+        "ties-1": 417,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 440,
+        "both-no-journey": 64,
+        "ties-2": 80,
+        "ties-5": 14,
+        "ties-15": 1
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "4-3": {
+      "calendars": 512,
+      "intervals": 81920,
+      "counts": {
+        "ties-1": 464,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 368,
+        "both-no-journey": 136,
+        "ties-2": 44,
+        "ties-5": 4
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "1-1": {
+      "calendars": 512,
+      "intervals": 57344,
+      "counts": {
+        "ties-5": 136,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 490,
+        "both-no-journey": 14,
+        "ties-2": 364,
+        "ties-15": 12
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "2-0": {
+      "calendars": 512,
+      "intervals": 65536,
+      "counts": {
+        "ties-2": 40,
+        "all-through-time": 511,
+        "both-ways": 441,
+        "journey": 382,
+        "both-no-journey": 59,
+        "ties-1": 472
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "2-5": {
+      "calendars": 512,
+      "intervals": 65536,
+      "counts": {
+        "ties-2": 107,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 486,
+        "both-no-journey": 18,
+        "ties-1": 380,
+        "ties-5": 15,
+        "ties-15": 10
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "3-2": {
+      "calendars": 512,
+      "intervals": 73728,
+      "counts": {
+        "ties-5": 192,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 416,
+        "both-no-journey": 88,
+        "ties-2": 288,
+        "ties-15": 32
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "3-7": {
+      "calendars": 512,
+      "intervals": 73728,
+      "counts": {
+        "ties-5": 192,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 488,
+        "both-no-journey": 16,
+        "ties-2": 288,
+        "ties-15": 32
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "1-7": {
+      "calendars": 512,
+      "intervals": 57344,
+      "counts": {
+        "ties-5": 146,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 504,
+        "both-no-journey": 0,
+        "ties-2": 351,
+        "ties-15": 15
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "1-2": {
+      "calendars": 512,
+      "intervals": 57344,
+      "counts": {
+        "ties-5": 168,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 476,
+        "both-no-journey": 28,
+        "ties-2": 324,
+        "ties-15": 20
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "3-5": {
+      "calendars": 512,
+      "intervals": 73728,
+      "counts": {
+        "ties-15": 32,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 464,
+        "both-no-journey": 40,
+        "ties-5": 192,
+        "ties-2": 288
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "4-4": {
+      "calendars": 512,
+      "intervals": 81920,
+      "counts": {
+        "ties-1": 464,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 368,
+        "both-no-journey": 136,
+        "ties-2": 44,
+        "ties-5": 4
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "1-5": {
+      "calendars": 512,
+      "intervals": 57344,
+      "counts": {
+        "ties-15": 18,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 490,
+        "both-no-journey": 14,
+        "ties-5": 156,
+        "ties-2": 338
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "2-6": {
+      "calendars": 512,
+      "intervals": 65536,
+      "counts": {
+        "ties-1": 418,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 497,
+        "both-no-journey": 7,
+        "ties-2": 86,
+        "ties-15": 6,
+        "ties-5": 2
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "4-7": {
+      "calendars": 512,
+      "intervals": 81920,
+      "counts": {
+        "ties-1": 420,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 440,
+        "both-no-journey": 64,
+        "ties-2": 82,
+        "ties-5": 10
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "controls": {
+      "samples": {
+        "(0, 0, 1)": [
+          {
+            "rows": [
+              1,
+              2,
+              4,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                2,
+                4,
+                8
+              ],
+              [
+                1,
+                2,
+                12
+              ],
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                10,
+                4
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                3,
+                4,
+                8
+              ],
+              [
+                3,
+                12
+              ],
+              [
+                5,
+                2,
+                8
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                2,
+                4
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              2,
+              1,
+              8,
+              4
+            ],
+            "valid": [
+              [
+                3,
+                12
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              1,
+              2,
+              4,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                2,
+                4,
+                8
+              ],
+              [
+                1,
+                2,
+                12
+              ],
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                10,
+                4
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                3,
+                4,
+                8
+              ],
+              [
+                3,
+                12
+              ],
+              [
+                5,
+                2,
+                8
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                2,
+                4
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              2,
+              1,
+              8,
+              4
+            ],
+            "valid": [
+              [
+                3,
+                12
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              1,
+              2,
+              4,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                2,
+                4,
+                8
+              ],
+              [
+                1,
+                2,
+                12
+              ],
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                10,
+                4
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                3,
+                4,
+                8
+              ],
+              [
+                3,
+                12
+              ],
+              [
+                5,
+                2,
+                8
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                2,
+                4
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              2,
+              1,
+              8,
+              4
+            ],
+            "valid": [
+              [
+                3,
+                12
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              1,
+              2,
+              4,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                2,
+                4,
+                8
+              ],
+              [
+                1,
+                2,
+                12
+              ],
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                10,
+                4
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                3,
+                4,
+                8
+              ],
+              [
+                3,
+                12
+              ],
+              [
+                5,
+                2,
+                8
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                2,
+                4
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                15
+              ]
+            ]
+          }
+        ],
+        "(63, 63, 1)": [
+          {
+            "rows": [
+              1,
+              2,
+              4,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                2,
+                4,
+                8
+              ],
+              [
+                1,
+                2,
+                12
+              ],
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                10,
+                4
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                3,
+                4,
+                8
+              ],
+              [
+                3,
+                12
+              ],
+              [
+                5,
+                2,
+                8
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                2,
+                4
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              2,
+              5,
+              10,
+              4
+            ],
+            "valid": [
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              5,
+              8,
+              1,
+              10
+            ],
+            "valid": [
+              [
+                5,
+                10
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              8,
+              4,
+              2,
+              1
+            ],
+            "valid": [
+              [
+                9,
+                6
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              4,
+              10,
+              5,
+              2
+            ],
+            "valid": [
+              [
+                5,
+                10
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              10,
+              1,
+              8,
+              5
+            ],
+            "valid": [
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              1,
+              2,
+              4,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                2,
+                4,
+                8
+              ],
+              [
+                1,
+                2,
+                12
+              ],
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                10,
+                4
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                3,
+                4,
+                8
+              ],
+              [
+                3,
+                12
+              ],
+              [
+                5,
+                2,
+                8
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                2,
+                4
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                15
+              ]
+            ]
+          }
+        ],
+        "(1, 1, 1)": [
+          {
+            "rows": [
+              1,
+              2,
+              4,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                2,
+                4,
+                8
+              ],
+              [
+                1,
+                2,
+                12
+              ],
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                10,
+                4
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                3,
+                4,
+                8
+              ],
+              [
+                3,
+                12
+              ],
+              [
+                5,
+                2,
+                8
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                2,
+                4
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              2,
+              5,
+              10,
+              4
+            ],
+            "valid": [
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              5,
+              2,
+              4,
+              10
+            ],
+            "valid": [
+              [
+                5,
+                10
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              2,
+              5,
+              10,
+              4
+            ],
+            "valid": [
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              5,
+              2,
+              4,
+              10
+            ],
+            "valid": [
+              [
+                5,
+                10
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              2,
+              5,
+              10,
+              4
+            ],
+            "valid": [
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              5,
+              2,
+              4,
+              10
+            ],
+            "valid": [
+              [
+                5,
+                10
+              ],
+              [
+                15
+              ]
+            ]
+          }
+        ],
+        "(1, 0, 4)": [
+          {
+            "rows": [
+              1,
+              2,
+              4,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                2,
+                4,
+                8
+              ],
+              [
+                1,
+                2,
+                12
+              ],
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                10,
+                4
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                3,
+                4,
+                8
+              ],
+              [
+                3,
+                12
+              ],
+              [
+                5,
+                2,
+                8
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                2,
+                4
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              2,
+              1,
+              8,
+              4
+            ],
+            "valid": [
+              [
+                3,
+                12
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              1,
+              2,
+              4,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                2,
+                4,
+                8
+              ],
+              [
+                1,
+                2,
+                12
+              ],
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                10,
+                4
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                3,
+                4,
+                8
+              ],
+              [
+                3,
+                12
+              ],
+              [
+                5,
+                2,
+                8
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                2,
+                4
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              2,
+              1,
+              8,
+              4
+            ],
+            "valid": [
+              [
+                3,
+                12
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              1,
+              2,
+              6,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              2,
+              1,
+              8,
+              6
+            ],
+            "valid": [
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              1,
+              2,
+              6,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              2,
+              1,
+              8,
+              6
+            ],
+            "valid": [
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              1,
+              2,
+              6,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              2,
+              1,
+              8,
+              6
+            ],
+            "valid": [
+              [
+                15
+              ]
+            ]
+          }
+        ],
+        "(1, 1, 4)": [
+          {
+            "rows": [
+              1,
+              2,
+              4,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                2,
+                4,
+                8
+              ],
+              [
+                1,
+                2,
+                12
+              ],
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                10,
+                4
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                3,
+                4,
+                8
+              ],
+              [
+                3,
+                12
+              ],
+              [
+                5,
+                2,
+                8
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                2,
+                4
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              2,
+              1,
+              8,
+              4
+            ],
+            "valid": [
+              [
+                3,
+                12
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              1,
+              2,
+              4,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                2,
+                4,
+                8
+              ],
+              [
+                1,
+                2,
+                12
+              ],
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                10,
+                4
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                3,
+                4,
+                8
+              ],
+              [
+                3,
+                12
+              ],
+              [
+                5,
+                2,
+                8
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                2,
+                4
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              2,
+              1,
+              8,
+              4
+            ],
+            "valid": [
+              [
+                3,
+                12
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              1,
+              6,
+              6,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              6,
+              1,
+              8,
+              6
+            ],
+            "valid": [
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              1,
+              6,
+              6,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              6,
+              1,
+              8,
+              6
+            ],
+            "valid": [
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              1,
+              6,
+              6,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              6,
+              1,
+              8,
+              6
+            ],
+            "valid": [
+              [
+                15
+              ]
+            ]
+          }
+        ],
+        "(63, 63, 4)": [
+          {
+            "rows": [
+              1,
+              2,
+              4,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                2,
+                4,
+                8
+              ],
+              [
+                1,
+                2,
+                12
+              ],
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                10,
+                4
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                3,
+                4,
+                8
+              ],
+              [
+                3,
+                12
+              ],
+              [
+                5,
+                2,
+                8
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                2,
+                4
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              2,
+              1,
+              8,
+              4
+            ],
+            "valid": [
+              [
+                3,
+                12
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              1,
+              2,
+              4,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                2,
+                4,
+                8
+              ],
+              [
+                1,
+                2,
+                12
+              ],
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                10,
+                4
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                3,
+                4,
+                8
+              ],
+              [
+                3,
+                12
+              ],
+              [
+                5,
+                2,
+                8
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                2,
+                4
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              2,
+              1,
+              8,
+              4
+            ],
+            "valid": [
+              [
+                3,
+                12
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              1,
+              6,
+              6,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              6,
+              9,
+              9,
+              6
+            ],
+            "valid": [
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              9,
+              2,
+              4,
+              9
+            ],
+            "valid": [
+              [
+                9,
+                2,
+                4
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              2,
+              1,
+              8,
+              4
+            ],
+            "valid": [
+              [
+                3,
+                12
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              1,
+              4,
+              2,
+              8
+            ],
+            "valid": [
+              [
+                1,
+                6,
+                8
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                15
+              ]
+            ]
+          },
+          {
+            "rows": [
+              4,
+              8,
+              1,
+              2
+            ],
+            "valid": [
+              [
+                5,
+                10
+              ],
+              [
+                15
+              ]
+            ]
+          }
+        ]
+      },
+      "copies": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 5,
+        "5": 6
+      },
+      "nonlinear": [
+        15,
+        2
+      ],
+      "dummy": [
+        [
+          0,
+          1,
+          2,
+          52428,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          61680,
+          2
+        ],
+        [
+          1,
+          1,
+          2,
+          43690,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          65280,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          52428,
+          2
+        ],
+        [
+          2,
+          2,
+          1,
+          61680,
+          2
+        ],
+        [
+          3,
+          1,
+          2,
+          43690,
+          2
+        ],
+        [
+          3,
+          2,
+          1,
+          65280,
+          2
+        ],
+        [
+          4,
+          1,
+          2,
+          52428,
+          2
+        ],
+        [
+          4,
+          2,
+          1,
+          61680,
+          2
+        ],
+        [
+          5,
+          1,
+          2,
+          43690,
+          2
+        ],
+        [
+          5,
+          2,
+          1,
+          65280,
+          2
+        ]
+      ],
+      "late": [
+        65535,
+        0,
+        65535,
+        0
+      ],
+      "flags": []
+    },
+    "1-4": {
+      "calendars": 512,
+      "intervals": 57344,
+      "counts": {
+        "ties-5": 136,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 490,
+        "both-no-journey": 14,
+        "ties-2": 364,
+        "ties-15": 12
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "2-4": {
+      "calendars": 512,
+      "intervals": 65536,
+      "counts": {
+        "ties-1": 456,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 473,
+        "both-no-journey": 31,
+        "ties-2": 52,
+        "ties-5": 2,
+        "ties-15": 2
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "4-1": {
+      "calendars": 512,
+      "intervals": 81920,
+      "counts": {
+        "ties-1": 464,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 224,
+        "both-no-journey": 280,
+        "ties-2": 44,
+        "ties-5": 4
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "4-2": {
+      "calendars": 512,
+      "intervals": 81920,
+      "counts": {
+        "ties-1": 472,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 368,
+        "both-no-journey": 136,
+        "ties-2": 40
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "2-3": {
+      "calendars": 512,
+      "intervals": 65536,
+      "counts": {
+        "ties-1": 380,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 497,
+        "both-no-journey": 7,
+        "ties-2": 103,
+        "ties-5": 17,
+        "ties-15": 12
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "3-1": {
+      "calendars": 512,
+      "intervals": 73728,
+      "counts": {
+        "ties-5": 192,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 416,
+        "both-no-journey": 88,
+        "ties-2": 288,
+        "ties-15": 32
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "2-2": {
+      "calendars": 512,
+      "intervals": 65536,
+      "counts": {
+        "ties-1": 456,
+        "all-through-time": 512,
+        "both-ways": 504,
+        "journey": 462,
+        "both-no-journey": 42,
+        "ties-2": 56
+      },
+      "flags": [],
+      "problems": 0
+    },
+    "4-0": {
+      "calendars": 512,
+      "intervals": 81920,
+      "counts": {
+        "ties-2": 40,
+        "all-through-time": 511,
+        "both-ways": 441,
+        "journey": 224,
+        "both-no-journey": 217,
+        "ties-1": 472
+      },
+      "flags": [],
+      "problems": 0
+    }
+  },
+  "audit": {
+    "tests": 5,
+    "by_delay": {
+      "1": {
+        "ties-15": 121,
+        "all-through-time": 4095,
+        "both-ways": 3969,
+        "journey": 3871,
+        "both-no-journey": 98,
+        "ties-5": 1166,
+        "ties-2": 2809
+      },
+      "2": {
+        "ties-2": 629,
+        "all-through-time": 4095,
+        "both-ways": 3969,
+        "journey": 3772,
+        "both-no-journey": 197,
+        "ties-1": 3335,
+        "ties-5": 68,
+        "ties-15": 64
+      },
+      "3": {
+        "ties-15": 256,
+        "all-through-time": 4095,
+        "both-ways": 3969,
+        "journey": 3520,
+        "both-no-journey": 449,
+        "ties-5": 1536,
+        "ties-2": 2304
+      },
+      "4": {
+        "ties-2": 414,
+        "all-through-time": 4095,
+        "both-ways": 3969,
+        "journey": 2800,
+        "both-no-journey": 1169,
+        "ties-1": 3645,
+        "ties-5": 36,
+        "ties-15": 1
+      }
+    },
+    "calendars": 16384,
+    "word_times": 2228224,
+    "flags": [
+      "tests"
+    ]
+  },
+  "flags": {
+    "tests": [
+      [
+        "foundations.agency.boundaries.test_contacts.Boundary.test_nonlinear_counterexample",
+        "Traceback (most recent call last):\n  File \"/project/foundations/agency/boundaries/test_contacts.py\", line 42, in test_nonlinear_counterexample\n    self.assertEqual(len(c.direct(row)), 2)\n                         ^^^^^^^^^^^^^\nTypeError: unhashable type: 'list'\n"
+      ]
+    ],
+    "review": [
+      "tests"
+    ]
+  }
+}
