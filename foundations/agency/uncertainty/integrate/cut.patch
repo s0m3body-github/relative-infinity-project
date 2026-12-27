@@ -1,0 +1,14 @@
+diff --git b/foundations/agency/uncertainty/integrate/cut_study.py a/foundations/agency/uncertainty/integrate/cut_study.py
+index 246b82e0..47e1ded7 100644
+--- b/foundations/agency/uncertainty/integrate/cut_study.py
++++ a/foundations/agency/uncertainty/integrate/cut_study.py
+@@ -21 +21 @@ def review(rows):
+-    if not rows["n4"]["strictly_below"] or rows["x4"]["least"]!=-.5:
++    if not rows["n4"]["strictly_below"] or rows["x4"]["least"]!=-.25:
+diff --git b/foundations/agency/uncertainty/integrate/test_cut.py a/foundations/agency/uncertainty/integrate/test_cut.py
+index 68f30a22..4486a250 100644
+--- b/foundations/agency/uncertainty/integrate/test_cut.py
++++ a/foundations/agency/uncertainty/integrate/test_cut.py
+@@ -9 +9 @@ class TestDivision(TestCase):
+-            self.assertEqual(direct["least"],-.5 if n==4 else 0.)
++            self.assertEqual(direct["least"],-.25 if n==4 else 0.)

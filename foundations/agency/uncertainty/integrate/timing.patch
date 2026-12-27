@@ -1,0 +1,28 @@
+diff --git b/foundations/agency/uncertainty/integrate/feedback.py a/foundations/agency/uncertainty/integrate/feedback.py
+index 875b3d31..8b7eb52c 100644
+--- b/foundations/agency/uncertainty/integrate/feedback.py
++++ a/foundations/agency/uncertainty/integrate/feedback.py
+@@ -38,3 +38 @@ def calibrate(errors):
+-def follow(ports,ready,hop=1,long_hop=None):
+-    if long_hop is None:
+-        long_hop = hop
++def follow(ports,ready,hop=1):
+@@ -51 +49 @@ def follow(ports,ready,hop=1,long_hop=None):
+-        ack,route = request(live & x,local,r.STRIKE+j*r.PERIOD,long_hop)
++        ack,route = request(live & x,local,r.STRIKE+j*r.PERIOD,hop)
+diff --git b/foundations/agency/uncertainty/integrate/feedback_study.py a/foundations/agency/uncertainty/integrate/feedback_study.py
+index b9e3c8dc..e5abfea3 100644
+--- b/foundations/agency/uncertainty/integrate/feedback_study.py
++++ a/foundations/agency/uncertainty/integrate/feedback_study.py
+@@ -36,2 +36 @@ def evaluate(part):
+-            assert lab.follow(ports,1,2)[0]==yes and not lab.follow(ports,1,3)[0]
+-            assert lab.follow(ports,1,1,3)[0]==no
++            assert lab.follow(ports,1,2)[0]==no and not lab.follow(ports,1,3)[0]
+diff --git b/foundations/agency/uncertainty/integrate/test_feedback.py a/foundations/agency/uncertainty/integrate/test_feedback.py
+index 038b8e4d..dd7e9316 100644
+--- b/foundations/agency/uncertainty/integrate/test_feedback.py
++++ a/foundations/agency/uncertainty/integrate/test_feedback.py
+@@ -13,2 +13 @@ class TestFeedback(unittest.TestCase):
+-        self.assertEqual(f.follow(ports,1,2)[:2],(1,3))
+-        self.assertEqual(f.follow(ports,1,1,3)[:2],(0,1))
++        self.assertEqual(f.follow(ports,1,2)[:2],(0,1))

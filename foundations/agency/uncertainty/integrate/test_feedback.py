@@ -10,7 +10,8 @@ class TestFeedback(unittest.TestCase):
         ports = f.prepare(word)
         self.assertEqual(f.follow(ports,1)[:2],(1,3))
         self.assertEqual(f.follow(ports,0)[:2],(0,0))
-        self.assertEqual(f.follow(ports,1,2)[:2],(0,1))
+        self.assertEqual(f.follow(ports,1,2)[:2],(1,3))
+        self.assertEqual(f.follow(ports,1,1,3)[:2],(0,1))
         self.assertEqual(f.follow(f.prepare((1,1,1,1)),0)[:2],(1,0))
         self.assertEqual(f.follow(f.prepare((0,2,1,0)),1)[:2],(0,2))
 

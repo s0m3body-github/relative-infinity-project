@@ -6,7 +6,7 @@ class TestDivision(TestCase):
     def test_odd(self):
         for n in range(1,5):
             direct = cut.verify(n)
-            self.assertEqual(direct["least"],-.25 if n==4 else 0.)
+            self.assertEqual(direct["least"],-.5 if n==4 else 0.)
 
     def test_bound(self):
         row = cut.bound(4)

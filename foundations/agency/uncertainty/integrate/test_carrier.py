@@ -9,5 +9,8 @@ class TwoSettings(TestCase):
             row = c.exact(key,F(eta))
             self.assertAlmostEqual(row["W"],w,places=6)
             self.assertGreater(row["linear"],1)
-        self.assertEqual(c.exact(43,F(0))["W"],1.)
-        self.assertLessEqual(c.exact(34,F(1))["W"],1.+1e-12)
+        for key in (43,18,34):
+            blank = c.exact(key,F(0))
+            self.assertEqual(F(blank["rational"][-1]),0)
+            self.assertAlmostEqual(blank["W"],1.,places=12)
+        self.assertEqual(F(c.exact(34,F(1))["rational"][-1]),0)

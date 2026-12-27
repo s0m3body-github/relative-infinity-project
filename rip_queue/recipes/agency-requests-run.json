@@ -1,0 +1,39 @@
+{
+  "title": "Distinguish late long requests from late short readings at both hop speeds",
+  "description": "Distinguish late long requests from late short readings at both hop speeds",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14",
+        "b15"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evolve and read the prepared systems",
+      "module": "foundations.agency.uncertainty.integrate.feedback_retry_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

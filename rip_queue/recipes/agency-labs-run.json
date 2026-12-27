@@ -1,0 +1,46 @@
+{
+  "title": "Test independent laboratory meters and all separations of the eight critical spins",
+  "description": "Test independent laboratory meters and all separations of the eight critical spins",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "s0",
+        "s1",
+        "s2",
+        "s3",
+        "p0",
+        "p1",
+        "p2",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "b10",
+        "b11",
+        "b12",
+        "b13",
+        "b14",
+        "b15"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evolve and read the prepared systems",
+      "module": "foundations.agency.uncertainty.integrate.meter_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

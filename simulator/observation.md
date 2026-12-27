@@ -27,6 +27,8 @@ For [moving records](../foundations/agency/uncertainty/courier/README.md), speci
 
 When replacing a [physical repair memory](../foundations/agency/uncertainty/witness/records.md) with an address log, compare its phases, escaped copies and joint state with every system the receiver may later collect. Even agreement on the entire memory and on each allowed set of bodies separately can miss a decisive correlation. State which inputs the observer can vary, whether records can return and what extra access would expose the proposed [reuse of hidden choices](../foundations/agency/uncertainty/witness/choices.md).
 
+Before removing [an unused measurement](../foundations/agency/uncertainty/integrate/decisions.md), test every allowed horizon. Equal immediate decisions can conceal different evidence. Distinguish the support of a physical record, the [quantum contacts available for readout](../foundations/agency/uncertainty/integrate/cuts.md) and the [paths to a common action](../foundations/agency/uncertainty/integrate/action.md). Specify what can stay coherent across repetitions. For a controller that learns which observations to trust, keep the calibration signals separate from the unknown trials and test a change of apparatus after calibration.
+
 In the [three-detector example](../foundations/local_dynamics/entanglement/connectivity/choice/coalition/README.md), neither receiver can infer the sender's setting from its own sign. Their agreement rate depends on that setting. For a no-signalling claim, test the distribution of **every accessible joint record** against changes in settings outside that group, including any accessible apparatus state. State which separations and time windows the claim covers.
 
 ## One evolution, three questions

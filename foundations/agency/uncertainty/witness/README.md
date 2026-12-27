@@ -4,6 +4,8 @@
 
 **In this circuit an observer can collect every repair record, then inspect any three of four returning bodies, and still miss a hidden correlation. The fourth body exposes it with four local comparisons.**
 
+[What can a receiver do with that correlation?](../integrate/README.md) The follow-up distinguishes operations within each laboratory, messages between laboratories and the ability to keep quantum records across flights.
+
 [Four moving bodies](../../../../quantum/energy_exchange/assembly/memory/transfer/repair/README.md) meet 156 times. Each participant undergoes a disturbance and a coherent repair, giving 312 opportunities to choose a rotation sign. One source draws an independent fair sign each time. Another uses a smaller supply prepared before launch. The bodies move and interact identically in both models. The observer never sees the sign source.
 
 ## A test with eight readings
