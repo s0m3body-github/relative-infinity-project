@@ -1,0 +1,45 @@
+{
+  "title": "Compare every spin subset with loss and unread copies",
+  "description": "Compare every spin subset with loss and unread copies",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "lap0",
+        "lap1",
+        "lap2",
+        "lap3",
+        "lap4",
+        "lap5",
+        "lap6",
+        "lap7",
+        "lap8",
+        "lap9",
+        "lap10",
+        "lap11",
+        "lap12",
+        "noise0",
+        "noise1",
+        "noise2",
+        "noise3",
+        "noise4",
+        "noise5",
+        "noise6",
+        "noise7",
+        "noise8"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare every spin subset with loss and unread copies",
+      "module": "quantum.energy_exchange.assembly.memory.transfer.dependence_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
