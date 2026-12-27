@@ -35,3 +35,5 @@ The distinction between where a record is visible and where it is vulnerable giv
 We supplied the initial spins, the crossing law, free paths, timing and detector. The mechanism requires no special species of carrier. It still relies on ordered motion, and the system has no way to correct a disrupted route. The model establishes no learning in real atoms, physical origin of randomness or subjective experience.
 
 The [local repair experiment](repair/README.md) keeps the route and collision law, equips each body with seven spins and gives it a finite reversible memory. This can protect the moving state against independent phase errors. An extra check at the wrong time can also destroy a return that would otherwise have succeeded.
+
+The [returning environment](repair/bath/README.md) experiment keeps the four unencoded spins. At selected speeds the source of the disturbance comes back and reverses the damage. A joint phase on two passing spins survives the return and can be detected without recording their starting positions.

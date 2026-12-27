@@ -6,6 +6,8 @@ The mechanism needs a prepared code, spare physical states and reliable local in
 
 [Collision and minimum size](block.md) · [When an extra check hurts](schedule.md) · [Where the record goes](store.md) · [Evidence and reproduction](runs.md) · [Assumptions](inventory.json)
 
+[Can a disturbance come back and undo itself?](bath/README.md) With a conserved passing spin the original four-spin system can return without check bits at a particular time. Two such carriers can leave entangled even when the four spins start completely mixed. Independent fresh disturbances remain a separate problem.
+
 ## The comparison
 
 Give each moving body seven spins. When two bodies meet, corresponding spins undergo the [old collision](../gate.md) in parallel. The spins within one body encode one quantum state using the [Steane code](https://errorcorrectionzoo.org/c/steane). Three local checks yield a number from 0 to 7, called the syndrome. If exactly one spin has suffered a phase flip, the number identifies it. A fixed gate reverses that flip. It never needs to know the stored state.
