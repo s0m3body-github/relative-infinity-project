@@ -31,6 +31,8 @@ Before removing [an unused measurement](../foundations/agency/uncertainty/integr
 
 Even [identical laws for every sign history](../foundations/agency/uncertainty/circulation/records.md) can miss a difference detectable on retained physical outputs. When earlier consequences can change later decisions, compare [actual feedback](../foundations/agency/uncertainty/circulation/play.md) with an independent record of the same prior law. Specify which action produces evidence, how it returns and when the next choice must commit. Count the learning trials against the same physical budget.
 
+Test whether [the receiver can supply the resource being inferred](../foundations/agency/uncertainty/tandem/apparatus.md). Remove joint gates across the proposed separation, retain the allowed local resources and repeat. When reducing a [quantum memory](../foundations/agency/uncertainty/tandem/memory.md), count the classical labels used to choose its settings. Distinguish an optimum at one boundary from a single machine that works across every boundary.
+
 In the [three-detector example](../foundations/local_dynamics/entanglement/connectivity/choice/coalition/README.md), neither receiver can infer the sender's setting from its own sign. Their agreement rate depends on that setting. For a no-signalling claim, test the distribution of **every accessible joint record** against changes in settings outside that group, including any accessible apparatus state. State which separations and time windows the claim covers.
 
 ## One evolution, three questions

@@ -4,6 +4,8 @@
 
 **Martin Hajduch's question.** A reading can surprise an observer because the answer did not exist earlier, or because something inaccessible inside the world already fixed it. Which experiments distinguish those explanations?
 
+**[Can an observer calibrate itself while acting?](tandem/README.md)** uses the second record on the same flights. With completely shared damage a two-bit classical relay between quantum preparations suffices. A receiver can still produce a high game score through its own joint operations. Changing those operations tests the relay. The [memory comparison](tandem/memory.md) charges classical storage when shrinking the coherent part.
+
 **[When an observer learns to trust a quantum record](circulation/README.md)** tests a pair of returning spins. Every ordinary sign history has the same random law under two preparations. Access to the physical outputs across flights separates them. An observer can also learn from earlier target motion whether using the released pair is worth the risk.
 
 **[When extra information changes a decision](integrate/README.md)** follows two hidden sign sources through four flights. The same receiver can leave an expensive measurement unused on most runs, learn when its instrument has become unreliable, and deliver its decision by moving a target. A shared disturbance can leave every individual flight uninformative while exposing the source across flights.
