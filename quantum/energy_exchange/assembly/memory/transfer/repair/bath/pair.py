@@ -7,6 +7,14 @@ from ... import channel as q, passage as p
 from . import motion as m
 
 
+@lru_cache(None)
+def next_local(step, i):
+    # A Z contact commutes through all ordinary gates disjoint from body i.
+    # Give it the unique slot before the next gate on that same body.
+    edges = m.EDGES*12
+    return next((j for j in range(step, len(edges)) if i in edges[j]), len(edges))
+
+
 def state(a, b, joint):
     amp = np.array([1., 1j**b, 1j**a, (-1)**joint*1j**(a+b)])/2
     return np.outer(amp, amp.conj())
@@ -24,7 +32,7 @@ def track(v, x):
     word = "IIII"
     for _, i, j in m.encounters(v, x):
         if j == 4:
-            events ^= 1 << (4*step+i)
+            events ^= 1 << (4*next_local(step, i)+i)
             phase += {"I": 0, "X": 1, "Y": -1, "Z": 0}[word[i]]
             word = word[:i]+dict(I="Z", X="Y", Y="X", Z="I")[word[i]]+word[i+1:]
         else:

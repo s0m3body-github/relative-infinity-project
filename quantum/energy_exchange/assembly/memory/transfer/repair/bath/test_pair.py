@@ -6,6 +6,13 @@ from . import pair as p
 
 
 class Pair(TestCase):
+    def test_move_within_interval(self):
+        # A disjoint gate can move past a carrier event within the same cell.
+        for v in (F(1, 4), F(1)):
+            for x, dx, *data in p.windows(v):
+                self.assertEqual(p.track(v, x+dx/4), tuple(data))
+        p.integrate(F(1), F(1))
+
     def test_control(self):
         for v in (F(0), F(1), F(-1)):
             self.assertEqual(p.integrate(F(0), v)["entangled"], "0")
