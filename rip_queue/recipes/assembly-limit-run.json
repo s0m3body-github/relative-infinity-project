@@ -1,0 +1,46 @@
+{
+  "title": "Resolve the fourth to second order ratio with longer incoming flights",
+  "description": "Resolve the fourth to second order ratio with longer incoming flights",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "near-60-plain",
+        "near-60-shift",
+        "near-60-hop",
+        "near-50-plain",
+        "near-50-shift",
+        "near-50-hop",
+        "near-40-plain",
+        "near-40-shift",
+        "near-40-hop",
+        "near-35-plain",
+        "near-35-shift",
+        "near-35-hop",
+        "far-60-plain",
+        "far-60-shift",
+        "far-60-hop",
+        "far-50-plain",
+        "far-50-shift",
+        "far-50-hop",
+        "far-40-plain",
+        "far-40-shift",
+        "far-40-hop",
+        "far-35-plain",
+        "far-35-shift",
+        "far-35-hop"
+      ],
+      "default": "near-60-plain"
+    }
+  },
+  "steps": [
+    {
+      "name": "Resolve the fourth to second order ratio with longer incoming flights",
+      "module": "quantum.energy_exchange.assembly.limit_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

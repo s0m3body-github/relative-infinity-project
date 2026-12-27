@@ -1,0 +1,45 @@
+{
+  "title": "Resolve the fourth to second order ratio with longer incoming flights",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "assembly-limit-run",
+      "grid": {
+        "part": [
+          "near-60-plain",
+          "near-60-shift",
+          "near-60-hop",
+          "near-50-plain",
+          "near-50-shift",
+          "near-50-hop",
+          "near-40-plain",
+          "near-40-shift",
+          "near-40-hop",
+          "near-35-plain",
+          "near-35-shift",
+          "near-35-hop",
+          "far-60-plain",
+          "far-60-shift",
+          "far-60-hop",
+          "far-50-plain",
+          "far-50-shift",
+          "far-50-hop",
+          "far-40-plain",
+          "far-40-shift",
+          "far-40-hop",
+          "far-35-plain",
+          "far-35-shift",
+          "far-35-hop"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "assembly-limit-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
