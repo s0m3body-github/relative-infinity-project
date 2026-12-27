@@ -1,0 +1,55 @@
+{
+  "title": "Separate selection by momentum from learning in surviving pairs",
+  "description": "Separate selection by momentum from learning in surviving pairs",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "a1-25",
+        "a1-50",
+        "a1-100",
+        "a1-200",
+        "a2-25",
+        "a2-50",
+        "a2-100",
+        "a2-200",
+        "a4-25",
+        "a4-50",
+        "a4-100",
+        "a4-200",
+        "a8-25",
+        "a8-50",
+        "a8-100",
+        "a8-200",
+        "r1-25",
+        "r1-50",
+        "r1-100",
+        "r1-200",
+        "r2-25",
+        "r2-50",
+        "r2-100",
+        "r2-200",
+        "r4-25",
+        "r4-50",
+        "r4-100",
+        "r4-200",
+        "r8-25",
+        "r8-50",
+        "r8-100",
+        "r8-200"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Separate selection by momentum from learning in surviving pairs",
+      "module": "quantum.energy_exchange.assembly.survival_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
