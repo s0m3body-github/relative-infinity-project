@@ -1,0 +1,66 @@
+{
+  "title": "Train one carrier on a correlation missing from all input pairs",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "memory-sequence-run",
+      "grid": {
+        "part": [
+          "tests",
+          "controls",
+          "stopped",
+          "sensitivity",
+          "joint-0000",
+          "joint-0001",
+          "joint-0010",
+          "joint-0011",
+          "joint-0100",
+          "joint-0101",
+          "joint-0110",
+          "joint-0111",
+          "joint-1000",
+          "joint-1001",
+          "joint-1010",
+          "joint-1011",
+          "joint-1100",
+          "joint-1101",
+          "joint-1110",
+          "joint-1111",
+          "scan-100-0",
+          "scan-100-1",
+          "scan-100-10",
+          "scan-100-100",
+          "scan-100-1000",
+          "scan-99-0",
+          "scan-99-1",
+          "scan-99-10",
+          "scan-99-100",
+          "scan-99-1000",
+          "scan-90-0",
+          "scan-90-1",
+          "scan-90-10",
+          "scan-90-100",
+          "scan-90-1000",
+          "scan-50-0",
+          "scan-50-1",
+          "scan-50-10",
+          "scan-50-100",
+          "scan-50-1000",
+          "scan-0-0",
+          "scan-0-1",
+          "scan-0-10",
+          "scan-0-100",
+          "scan-0-1000"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "memory-sequence-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
