@@ -1,0 +1,10 @@
+# Can only binary interactions write a three-particle record?
+
+The [direct writer](protocol.md) has been submitted. No binary-writer results or direct-writer reductions have been inspected. This is a new family, with one extra level and no simultaneous three-particle transition. In hopping units, keep the same carrier M and visitors. Denote the two carrier–visitor coincidence projectors by $C_1,C_2$. Their product $Q$ is the triple site. Let M have energies $(0,\Delta,0)$ in levels $0,e,1$. For each visitor put the following Hermitian terms at contact, with $g=\sqrt{h\Delta/2}$.
+
+* Couple $00$ to $e1$ and $e0$ to $11$, both with amplitude $g$. Here the first symbol is M.
+* In the compensated law add $h/2$ on $00$ and $11$ per carrier–visitor pair. Also test the law omitting this shift. Neither changes the original hopping or the common pair energy −2.
+
+With both visitors initially zero and M at zero, complement symmetry reduces the propagation to two doublets. In each, eliminating the upper band predicts an induced $-h(C_1+C_2)/2$ on the low block plus $\mp h Q$. Only the compensated law should recover the direct writer without shifting binary scattering. Predict convergence as $\Delta$ increases. Retain all intermediate-level probability including virtual occupation at readout. A read of M=1 is a stored mark, M=e is a separate outcome. A stored M=1 meeting two new zeros is exactly uncoupled from these internal transitions.
+
+Test $h=2$, angles 0.40 and 0.55, $T=24,N=256$, gaps 8, 16, 32, 64, 128, 256, 512 for both laws. Add $N=384$ at $T=24,36$ for the compensated illustration 0.55 at gaps 32, 128, 256. Use an independent four-channel matrix on small rings and independent isolated two-particle motion. Check reversal, energy, exchange, norms, both parities, dark leakage, time dependence, a general incident phase and the spin and motional error relative to the direct law on identical inputs. Count cost of the large transition matrix elements and of compensating the pair dynamics. A two-body approximation that fails at finite gap remains a physical distinction.
