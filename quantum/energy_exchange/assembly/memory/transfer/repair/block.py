@@ -132,7 +132,7 @@ def coherent(theta):
     a[:, 0] = code*np.exp(-.5j*theta*np.array([7-2*i.bit_count() for i in IND]))[:, None]
     out = extract(a)
     kraus = np.einsum("ab,anc->nbc", code.conj(), out)
-    effect = np.einsum("nab,nac->nbc", kraus.conj(), kraus)
+    effect = np.einsum("nab,nac->bc", kraus.conj(), kraus)
     coherence = np.vdot(kraus[:, 1, 1], kraus[:, 0, 0])
     weights = np.linalg.norm(kraus, axis=(1, 2))**2/2
     return dict(ell=[coherence.real, coherence.imag],

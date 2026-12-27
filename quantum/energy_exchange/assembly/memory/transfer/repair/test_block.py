@@ -4,6 +4,14 @@ from . import block as b
 
 
 class Block(TestCase):
+    def test_coherent(self):
+        import json
+        for angle in (0., .03):
+            c = b.coherent(angle)
+            self.assertLess(c["error"], 1e-10)
+            self.assertAlmostEqual(c["retained"], 1.)
+            json.dumps(c, allow_nan=False)
+
     def test_size(self):
         for n in (1, 3, 5):
             self.assertEqual(b.enumerate_spaces(n)["valid"], 0)
