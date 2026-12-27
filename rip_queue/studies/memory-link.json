@@ -1,0 +1,67 @@
+{
+  "title": "Test an exactly hidden pairwise spin swap with a third visitor",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "memory-link-run",
+      "grid": {
+        "part": [
+          "tests",
+          "probes",
+          "walk-1",
+          "walk-2",
+          "walk-3",
+          "walk-4",
+          "short-40-both",
+          "short-40-cross",
+          "short-40-triple",
+          "short-40-full",
+          "short-55-both",
+          "short-55-cross",
+          "short-55-triple",
+          "short-55-full",
+          "main-40-both",
+          "main-40-cross",
+          "main-40-triple",
+          "main-40-full",
+          "main-55-both",
+          "main-55-cross",
+          "main-55-triple",
+          "main-55-full",
+          "large-40-both",
+          "large-40-cross",
+          "large-40-triple",
+          "large-40-full",
+          "large-55-both",
+          "large-55-cross",
+          "large-55-triple",
+          "large-55-full",
+          "long-40-both",
+          "long-40-cross",
+          "long-40-triple",
+          "long-40-full",
+          "long-55-both",
+          "long-55-cross",
+          "long-55-triple",
+          "long-55-full",
+          "far-40-both",
+          "far-40-cross",
+          "far-40-triple",
+          "far-40-full",
+          "far-55-both",
+          "far-55-cross",
+          "far-55-triple",
+          "far-55-full"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "memory-link-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
