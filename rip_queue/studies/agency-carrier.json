@@ -1,0 +1,82 @@
+{
+  "title": "Send a late challenge down an unidentified carrier and predict before the distant readout",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-carrier-run",
+      "grid": {
+        "part": [
+          "tests",
+          "contact-line-0",
+          "contact-line-1",
+          "contact-line-2",
+          "contact-old-0",
+          "contact-old-1",
+          "contact-old-2",
+          "contact-early-0",
+          "contact-early-1",
+          "contact-early-2",
+          "contact-leak-0",
+          "contact-leak-1",
+          "contact-leak-2",
+          "contact-fork-0",
+          "contact-fork-1",
+          "contact-fork-2",
+          "contact-late-0",
+          "contact-late-1",
+          "contact-late-2",
+          "contact-hidden-0",
+          "contact-hidden-1",
+          "contact-hidden-2",
+          "contact-offset-0",
+          "contact-offset-1",
+          "contact-offset-2",
+          "train-line-0",
+          "train-line-1",
+          "train-line-2",
+          "train-old-0",
+          "train-old-1",
+          "train-old-2",
+          "train-early-0",
+          "train-early-1",
+          "train-early-2",
+          "train-leak-0",
+          "train-leak-1",
+          "train-leak-2",
+          "train-fork-0",
+          "train-fork-1",
+          "train-fork-2",
+          "train-late-0",
+          "train-late-1",
+          "train-late-2",
+          "train-hidden-0",
+          "train-hidden-1",
+          "train-hidden-2",
+          "train-offset-0",
+          "train-offset-1",
+          "train-offset-2",
+          "hold-4-0",
+          "hold-4-1",
+          "hold-4-2",
+          "hold-4-3",
+          "hold-16-0",
+          "hold-16-1",
+          "hold-16-2",
+          "hold-16-3",
+          "hold-64-0",
+          "hold-64-1",
+          "hold-64-2",
+          "hold-64-3"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-carrier-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Test repeated quantum return claims against a persistently damaged instrument",
+  "description": "Test repeated quantum return claims against a persistently damaged instrument",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "law-60-0",
+        "law-60-1",
+        "law-60-2",
+        "law-60-4",
+        "law-60-5",
+        "law-60-7",
+        "law-64-0",
+        "law-64-1",
+        "law-64-2",
+        "law-64-4",
+        "law-64-5",
+        "law-64-7",
+        "law-66-0",
+        "law-66-1",
+        "law-66-2",
+        "law-66-4",
+        "law-66-5",
+        "law-66-7",
+        "law-68-0",
+        "law-68-1",
+        "law-68-2",
+        "law-68-4",
+        "law-68-5",
+        "law-68-7",
+        "law-70-0",
+        "law-70-1",
+        "law-70-2",
+        "law-70-4",
+        "law-70-5",
+        "law-70-7",
+        "law-75-0",
+        "law-75-1",
+        "law-75-2",
+        "law-75-4",
+        "law-75-5",
+        "law-75-7",
+        "law-90-0",
+        "law-90-1",
+        "law-90-2",
+        "law-90-4",
+        "law-90-5",
+        "law-90-7",
+        "paired-60",
+        "paired-64",
+        "paired-66",
+        "paired-68",
+        "paired-70",
+        "paired-75",
+        "paired-90"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evolve and read the prepared systems",
+      "module": "foundations.agency.uncertainty.routes.stability_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

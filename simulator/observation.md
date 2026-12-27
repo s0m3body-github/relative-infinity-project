@@ -19,6 +19,8 @@ Specify the observers that can bring their records together, the physical route,
 
 When testing the [origin of uncertainty](../foundations/agency/uncertainty/README.md), count initial stores, law choices, incoming signals and the receiver's own memory separately. Give a deterministic rival the same feedback and every allowed intervention. Ask which physical restriction the observed record excludes. A [blind change](../foundations/agency/uncertainty/mark.md) can alter every paired trajectory while preserving the full visible law. A retained local tag can reveal the route when a comparison of marginal frequencies cannot.
 
+For a [route the observer must discover](../foundations/agency/uncertainty/routes/README.md), state which events precede each choice and who can receive the setting. Charge the observer's private preparations even if they are written in advance. Test copies made before and after the intervention. For repeated uses, compare renewal with persistent faults at equal single-use response. An average reliability measured across preparations need not hold conditional on the record already acquired.
+
 In the [three-detector example](../foundations/local_dynamics/entanglement/connectivity/choice/coalition/README.md), neither receiver can infer the sender's setting from its own sign. Their agreement rate depends on that setting. For a no-signalling claim, test the distribution of **every accessible joint record** against changes in settings outside that group, including any accessible apparatus state. State which separations and time windows the claim covers.
 
 ## One evolution, three questions
