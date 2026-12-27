@@ -1,0 +1,674 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "quantum/energy_exchange/assembly/memory/timing_study.py": "492d90d1d80c81e683733dad3f6daa699b6c2b4ccd819026b2e131441b9451f9",
+    "quantum/energy_exchange/assembly/memory/__init__.py": "9de5d6fe953be6d58165a1df43cf97b9c65ddaddd2f8f886c021e124b8083850",
+    "quantum/energy_exchange/assembly/memory/order.py": "120768f35a53e354280047a43572e443205dbac2e9656bc1f77491f7aa993c5c",
+    "quantum/energy_exchange/assembly/memory/order-plan.md": "93e02906632f7cebb134a25f1a7ad98b084fa445022ac6606d9168c02f51bc4f",
+    "quantum/energy_exchange/assembly/memory/order.json": "019f9710d0f656a30e0cc387b3c21a7ec731100a3724297d1a8fadcb614c3a72",
+    "quantum/energy_exchange/assembly/memory/timing-plan.md": "89dce387e209ad2fed3a020aa570eec7f55227c82882b5dd2b40a2fd32650a7e",
+    "quantum/energy_exchange/assembly/memory/timing-push.json": "8e988cbf3a7e7e3eb001fdf1ec40fa89a672bd3159d28edbcc3cf3858d5f3d07",
+    "quantum/energy_exchange/assembly/memory/test_timing.py": "293d23455c44deb27f522a3763584d249317ae996c4a7e0853e12a1641f794e1",
+    "quantum/energy_exchange/assembly/memory/timing.py": "5bd52ae9527264b1ded35cb12262b592561614051559b5cbec03cfbd09118b48",
+    "rip_queue/studies/memory-timing.json": "f780959f8d64cec2549218ded2e49657517eb4d6e4a1dc8db8bfac0e7a54b858",
+    "rip_queue/recipes/memory-timing-run.json": "e3a2c5e2c327aad0fe534dbc242d5f117d8cc4666792b476439910b51e036189",
+    "rip_queue/recipes/memory-timing-score.json": "f61bf023fe02bc5a7371b56cdfd67efa54ef55a1537a73cdf2f22e939e0806b4"
+  },
+  "inputs": {
+    "0146f23a39634285b08c3480a8d5fa8d": "b421ceae3a49c864b976925463f201d7395387a39e703d1d1368305f683baefe",
+    "033f1636d0584031a2d535fe9938690d": "3369e40d1b01a2478def65290cc55679883286e383a3ac3a0242e15aa5505f82",
+    "157436a764cc456f9b22df57ae836a64": "3228823450492fb64c236d77e022914ce14fd345665cd2eb60661f64d447ab0f",
+    "1b9e969b43844116acb73d947945adba": "925b0a0a1dcb08a2badb97f8b42dd530808625709832fb5f6fc06429a92b2169",
+    "1fdadf41c19846bd9bda5808a75899e8": "7de704f2d57dc53c48be2a02bafa681c50da407a736b813aeaf85083450ec52f",
+    "2b4af76574f04aa1be400d60c0d8d5dc": "95bd2b973078af02f84e7cbb72adc2429529064389a45ac3e3911c0d4970c110",
+    "2ce750c810a143a88adc0030f3946d59": "b07e89291c813b9ba60d693a203aee9dfc068fbff366f167311620300c869db3",
+    "30035baed8fc46acab015267eda1a274": "5d239cfe3cd53d7ebc071ce258a2750c8aa1371af2cf2034b0dfa9a70acca1f7",
+    "3462367a05b84ee4a6e9be4b9eeecbba": "0e8aadb7219c71ae61d25cb79efe5a032a10f41603457456ba7fc7b468c7ccd2",
+    "3c30e3397ba9448caa98359dd7af8345": "058f57ec403e5c6306f77954af956de0c7554ebd348860ef8d55035d22680a86",
+    "3d8de6ff43974777b9557af143a6ca37": "f759e60c710303e230efefb746528ecc92666ecd405ded359de5279d74fe3619",
+    "3e89c1f4654c4000b820dc74b467ebaa": "50eddd86d7544c3cbfa890a30838f4457a5a0bf27d090b5665472aa32835ceef",
+    "415a7c623ffa45df9b12b15fad617d10": "429e831dcc3ec43fc029569f546d561f2dbaeea3d00ccead103eab33e139746c",
+    "442a03bd79c8432f831a09ac1545e00d": "75a82ea4c97dfaa8ed1cda10c8a18d1796480ded3a537c7d827bdde17c63411a",
+    "4b08edb8ee9544e4a7f6d3c7bb2cc04a": "61a60b1d4eab6de82dc20847cb24f9b947207ce291521e1c084b9b944a649103",
+    "6004025b1981477783eca9adee7cb0ec": "535bd52c36bc9a0c0c40aadaacd5c52e357f23d0f46d379c7350a09ad79fc1f9",
+    "660afbed99f9453ea70cc5982247c175": "c2305c959d3851c98ea63eb6c67a25d77e7c27c1bccfd543bf5656334c7086c7",
+    "7673fb4566fb474ea9256b4c6d4a2718": "c3c5355bc8b453ec84bf1a0bd249c3d5f7c85b32202fe9075283b7fd12a327ba",
+    "7e6b06574e4446caa2fa82660bc95b41": "4df2fb4fecaa0442466f704bc6e44181941e31428195a8c73c75292f2c68a0e1",
+    "82d29adf0205478e9208ed32acfacfb3": "161cabda57450ae9f94afdf2739a83abeae7cad59f964a1348e7f733899301c0",
+    "835834f14b5b44fd93c84cd958f59e71": "0a0bd7d226fc015a2d45d4513ab426620d6a76311111df4a0fbf322174b2029f",
+    "8389ade9e4a049f6bc4803738e7f2127": "c6072115f0b32cc38d011178b44db070c8d2ca4e00ec145b889961196ff74b9f",
+    "865a25ff1dbc4cd1b15ede94f3f7bc6c": "0bdffdba54bc15fc69edeac87d75a39cbf763367c255578de2269dba38e06dae",
+    "8b849e0939094a968478c4a16582ab1e": "ca3cad71549c2027eca632d3883e89f5af15b35dfe1f05e7a1895c090c43de3a",
+    "8d3e06b56d0e4674a417fbae588ee2a1": "4d7d9ef589cafffb78ebfde2f1dc4cc60d0b471d39e5846fb01102a388f045e6",
+    "94be23f395fa4b9db01d0c12ab05aa64": "d2b318b1f2a99abe9664162a75549a2ea186365ce03eecdb5bab796a36870abe",
+    "9c419ba3ec0d4b06b8c620518c6968c7": "190b6cf1758e1e588f80465f09ba27bd0b230c5e597364840393ebbe93654457",
+    "9e8c2e8166bb4cf5b09f14ee8765f196": "169fe7a8ba84ea7b72aaab1e8c0bd768e45c4fc7e62027e4fb18977d83997ca1",
+    "9ef1fbfc19b74aa0964db7867b6de585": "7772f990d3dc2602bcf29705f3459949557b78d657836ad4eba367bfe3bd6fd4",
+    "a02f924ec6ff4fe393f94f8428dbbe55": "a85162255953cd9beccd17beca7b6d7643e282557c4f7aafe1c8c0397344ae98",
+    "b8ae24269a014608aab7e73d3c819995": "f54cc4e9263c474d9ed0fcb784ffcc99894f84fff69f35980b561f878945cffa",
+    "c3215653bc1945628a6d1cfb25edf4a5": "6c3a6d19bc24bf4f519eaa8567cf5917ff6f4a94c4843ca4830ae441900cebca",
+    "c51433f36eff48faa8950b5a2fc4cfd5": "bcffdbece5fbe6e7411836467d403a858c7a09160245e939479546df65eac99c",
+    "c641f4d1890f4756813f29ae5112c44a": "c766c5c772a4fefd329ee60e246e2f1fba5e6af1c19513762b3326bda0dd938e",
+    "f36a23c982934aa7b61a1663c99e3586": "3ada5949d5c1464f1181cc16e7b677ee1f018af66aca8a5eb06e61f017dbe8cf",
+    "f99b563ace104b3d83a531d460d6ed83": "6ec0ce26f5da4359ab75a85a68ceb6b63f016b6513114c5ca0408267cd8cb276",
+    "fb2417f435394ca7afa23e8859ce3093": "909256fe1783358bf549ca5ff8a3b9795b555bb85fb7a0e71282f6aed515d0e2"
+  },
+  "results": {
+    "a5": {
+      "flights": 128,
+      "stored": 0.25,
+      "read": 0.25,
+      "flags": []
+    },
+    "a-8": {
+      "flights": 128,
+      "stored": 0.0,
+      "read": 0.25,
+      "flags": []
+    },
+    "b6": {
+      "flights": 128,
+      "stored": 0.25,
+      "read": 0.25,
+      "flags": []
+    },
+    "b-2": {
+      "flights": 128,
+      "stored": 1.0,
+      "read": 1.0,
+      "flags": []
+    },
+    "a2": {
+      "flights": 128,
+      "stored": 1.0,
+      "read": 1.0,
+      "flags": []
+    },
+    "a8": {
+      "flights": 128,
+      "stored": 0.25,
+      "read": 0.25,
+      "flags": []
+    },
+    "counts": {
+      "series": {
+        "both": {
+          "histories": 3764768,
+          "stored_hits": 3764768,
+          "reader_hits": 3764768,
+          "stored": 1.0,
+          "read": 1.0
+        },
+        "a": {
+          "histories": 3764768,
+          "stored_hits": 3764768,
+          "reader_hits": 2689120,
+          "stored": 1.0,
+          "read": 0.7142857142857143
+        },
+        "b": {
+          "histories": 3764768,
+          "stored_hits": 3764768,
+          "reader_hits": 2958032,
+          "stored": 1.0,
+          "read": 0.7857142857142857
+        },
+        "one": {
+          "histories": 3764768,
+          "stored_hits": 2612288,
+          "reader_hits": 2090928,
+          "stored": 0.6938775510204082,
+          "read": 0.5553935860058309
+        },
+        "broken": {
+          "histories": 7529536,
+          "stored_hits": 3764768,
+          "reader_hits": 3764768,
+          "stored": 0.5,
+          "read": 0.5
+        },
+        "iid": {
+          "histories": 6130599404178125260832,
+          "stored_hits": 5502297618829248754832,
+          "reader_hits": 4741052955124484242832,
+          "stored": 0.8975138083691007,
+          "read": 0.7733424813066994
+        },
+        "suppress": {
+          "histories": 32,
+          "stored_hits": 16,
+          "reader_hits": 16,
+          "stored": 0.5,
+          "read": 0.5
+        },
+        "omit-3": {
+          "histories": 3764768,
+          "stored_hits": 3419024,
+          "reader_hits": 2979984,
+          "stored": 0.9081632653061225,
+          "read": 0.7915451895043731
+        },
+        "omit-1": {
+          "histories": 3764768,
+          "stored_hits": 3419024,
+          "reader_hits": 2979984,
+          "stored": 0.9081632653061225,
+          "read": 0.7915451895043731
+        },
+        "omit1": {
+          "histories": 3764768,
+          "stored_hits": 3419024,
+          "reader_hits": 2979984,
+          "stored": 0.9081632653061225,
+          "read": 0.7915451895043731
+        },
+        "omit3": {
+          "histories": 3764768,
+          "stored_hits": 3611104,
+          "reader_hits": 3364144,
+          "stored": 0.9591836734693877,
+          "read": 0.8935860058309038
+        }
+      },
+      "flags": []
+    },
+    "a7": {
+      "flights": 128,
+      "stored": 0.25,
+      "read": 0.25,
+      "flags": []
+    },
+    "b-8": {
+      "flights": 128,
+      "stored": 0.0,
+      "read": 0.25,
+      "flags": []
+    },
+    "b-6": {
+      "flights": 128,
+      "stored": 0.0,
+      "read": 0.25,
+      "flags": []
+    },
+    "a-2": {
+      "flights": 128,
+      "stored": 1.0,
+      "read": 1.0,
+      "flags": []
+    },
+    "b-3": {
+      "flights": 128,
+      "stored": 1.0,
+      "read": 1.0,
+      "flags": []
+    },
+    "a6": {
+      "flights": 128,
+      "stored": 0.25,
+      "read": 0.25,
+      "flags": []
+    },
+    "a-5": {
+      "flights": 128,
+      "stored": 0.0,
+      "read": 0.25,
+      "flags": []
+    },
+    "b-1": {
+      "flights": 128,
+      "stored": 1.0,
+      "read": 1.0,
+      "flags": []
+    },
+    "b1": {
+      "flights": 128,
+      "stored": 1.0,
+      "read": 1.0,
+      "flags": []
+    },
+    "b8": {
+      "flights": 128,
+      "stored": 0.25,
+      "read": 0.25,
+      "flags": []
+    },
+    "b3": {
+      "flights": 128,
+      "stored": 1.0,
+      "read": 1.0,
+      "flags": []
+    },
+    "a3": {
+      "flights": 128,
+      "stored": 1.0,
+      "read": 1.0,
+      "flags": []
+    },
+    "b-5": {
+      "flights": 128,
+      "stored": 0.0,
+      "read": 0.25,
+      "flags": []
+    },
+    "b7": {
+      "flights": 128,
+      "stored": 0.25,
+      "read": 0.25,
+      "flags": []
+    },
+    "a-7": {
+      "flights": 128,
+      "stored": 0.0,
+      "read": 0.25,
+      "flags": []
+    },
+    "tests": {
+      "tests": 4,
+      "flags": []
+    },
+    "back": {
+      "series": {
+        "both": {
+          "histories": 3764768,
+          "stored_hits": 3764768,
+          "reader_hits": 3764768,
+          "stored": 1.0,
+          "read": 1.0
+        },
+        "a": {
+          "histories": 3764768,
+          "stored_hits": 3764768,
+          "reader_hits": 2958032,
+          "stored": 1.0,
+          "read": 0.7857142857142857
+        },
+        "b": {
+          "histories": 3764768,
+          "stored_hits": 3764768,
+          "reader_hits": 2689120,
+          "stored": 1.0,
+          "read": 0.7142857142857143
+        },
+        "one": {
+          "histories": 3764768,
+          "stored_hits": 2612288,
+          "reader_hits": 2090928,
+          "stored": 0.6938775510204082,
+          "read": 0.5553935860058309
+        },
+        "broken": {
+          "histories": 7529536,
+          "stored_hits": 3764768,
+          "reader_hits": 3764768,
+          "stored": 0.5,
+          "read": 0.5
+        },
+        "iid": {
+          "histories": 6130599404178125260832,
+          "stored_hits": 5502297618829248754832,
+          "reader_hits": 4741052955124484242832,
+          "stored": 0.8975138083691007,
+          "read": 0.7733424813066994
+        },
+        "suppress": {
+          "histories": 32,
+          "stored_hits": 16,
+          "reader_hits": 16,
+          "stored": 0.5,
+          "read": 0.5
+        },
+        "omit-3": {
+          "histories": 3764768,
+          "stored_hits": 3611104,
+          "reader_hits": 3364144,
+          "stored": 0.9591836734693877,
+          "read": 0.8935860058309038
+        },
+        "omit-1": {
+          "histories": 3764768,
+          "stored_hits": 3419024,
+          "reader_hits": 2979984,
+          "stored": 0.9081632653061225,
+          "read": 0.7915451895043731
+        },
+        "omit1": {
+          "histories": 3764768,
+          "stored_hits": 3419024,
+          "reader_hits": 2979984,
+          "stored": 0.9081632653061225,
+          "read": 0.7915451895043731
+        },
+        "omit3": {
+          "histories": 3764768,
+          "stored_hits": 3419024,
+          "reader_hits": 2979984,
+          "stored": 0.9081632653061225,
+          "read": 0.7915451895043731
+        }
+      },
+      "flags": []
+    },
+    "a-1": {
+      "flights": 128,
+      "stored": 1.0,
+      "read": 1.0,
+      "flags": []
+    },
+    "a0": {
+      "flights": 128,
+      "stored": 1.0,
+      "read": 1.0,
+      "flags": []
+    },
+    "b-4": {
+      "flights": 128,
+      "stored": 0.0,
+      "read": 0.25,
+      "flags": []
+    },
+    "b5": {
+      "flights": 128,
+      "stored": 0.25,
+      "read": 0.25,
+      "flags": []
+    },
+    "b0": {
+      "flights": 128,
+      "stored": 1.0,
+      "read": 1.0,
+      "flags": []
+    },
+    "b-7": {
+      "flights": 128,
+      "stored": 0.0,
+      "read": 0.25,
+      "flags": []
+    },
+    "a1": {
+      "flights": 128,
+      "stored": 1.0,
+      "read": 1.0,
+      "flags": []
+    },
+    "a-4": {
+      "flights": 128,
+      "stored": 1.0,
+      "read": 1.0,
+      "flags": []
+    },
+    "b4": {
+      "flights": 128,
+      "stored": 1.0,
+      "read": 1.0,
+      "flags": []
+    },
+    "a4": {
+      "flights": 128,
+      "stored": 0.25,
+      "read": 0.25,
+      "flags": []
+    },
+    "a-3": {
+      "flights": 128,
+      "stored": 1.0,
+      "read": 1.0,
+      "flags": []
+    },
+    "a-6": {
+      "flights": 128,
+      "stored": 0.0,
+      "read": 0.25,
+      "flags": []
+    },
+    "b2": {
+      "flights": 128,
+      "stored": 1.0,
+      "read": 1.0,
+      "flags": []
+    }
+  },
+  "audit": {
+    "flags": [],
+    "tests": 4,
+    "tracks": {
+      "a": {
+        "fixed": {
+          "-8": [
+            0.0,
+            0.25
+          ],
+          "-7": [
+            0.0,
+            0.25
+          ],
+          "-6": [
+            0.0,
+            0.25
+          ],
+          "-5": [
+            0.0,
+            0.25
+          ],
+          "-4": [
+            1.0,
+            1.0
+          ],
+          "-3": [
+            1.0,
+            1.0
+          ],
+          "-2": [
+            1.0,
+            1.0
+          ],
+          "-1": [
+            1.0,
+            1.0
+          ],
+          "0": [
+            1.0,
+            1.0
+          ],
+          "1": [
+            1.0,
+            1.0
+          ],
+          "2": [
+            1.0,
+            1.0
+          ],
+          "3": [
+            1.0,
+            1.0
+          ],
+          "4": [
+            0.25,
+            0.25
+          ],
+          "5": [
+            0.25,
+            0.25
+          ],
+          "6": [
+            0.25,
+            0.25
+          ],
+          "7": [
+            0.25,
+            0.25
+          ],
+          "8": [
+            0.25,
+            0.25
+          ]
+        },
+        "scores": {
+          "both": [
+            1.0,
+            1.0
+          ],
+          "a": [
+            1.0,
+            0.7142857142857143
+          ],
+          "b": [
+            1.0,
+            0.7857142857142857
+          ],
+          "one": [
+            0.6938775510204082,
+            0.5553935860058309
+          ],
+          "broken": [
+            0.5,
+            0.5
+          ],
+          "iid": [
+            0.8975138083691007,
+            0.7733424813066994
+          ],
+          "suppress": [
+            0.5,
+            0.5
+          ],
+          "omit-3": [
+            0.9081632653061225,
+            0.7915451895043731
+          ],
+          "omit-1": [
+            0.9081632653061225,
+            0.7915451895043731
+          ],
+          "omit1": [
+            0.9081632653061225,
+            0.7915451895043731
+          ],
+          "omit3": [
+            0.9591836734693877,
+            0.8935860058309038
+          ]
+        }
+      },
+      "b": {
+        "fixed": {
+          "-8": [
+            0.0,
+            0.25
+          ],
+          "-7": [
+            0.0,
+            0.25
+          ],
+          "-6": [
+            0.0,
+            0.25
+          ],
+          "-5": [
+            0.0,
+            0.25
+          ],
+          "-4": [
+            0.0,
+            0.25
+          ],
+          "-3": [
+            1.0,
+            1.0
+          ],
+          "-2": [
+            1.0,
+            1.0
+          ],
+          "-1": [
+            1.0,
+            1.0
+          ],
+          "0": [
+            1.0,
+            1.0
+          ],
+          "1": [
+            1.0,
+            1.0
+          ],
+          "2": [
+            1.0,
+            1.0
+          ],
+          "3": [
+            1.0,
+            1.0
+          ],
+          "4": [
+            1.0,
+            1.0
+          ],
+          "5": [
+            0.25,
+            0.25
+          ],
+          "6": [
+            0.25,
+            0.25
+          ],
+          "7": [
+            0.25,
+            0.25
+          ],
+          "8": [
+            0.25,
+            0.25
+          ]
+        },
+        "scores": {
+          "both": [
+            1.0,
+            1.0
+          ],
+          "a": [
+            1.0,
+            0.7857142857142857
+          ],
+          "b": [
+            1.0,
+            0.7142857142857143
+          ],
+          "one": [
+            0.6938775510204082,
+            0.5553935860058309
+          ],
+          "broken": [
+            0.5,
+            0.5
+          ],
+          "iid": [
+            0.8975138083691007,
+            0.7733424813066994
+          ],
+          "suppress": [
+            0.5,
+            0.5
+          ],
+          "omit-3": [
+            0.9591836734693877,
+            0.8935860058309038
+          ],
+          "omit-1": [
+            0.9081632653061225,
+            0.7915451895043731
+          ],
+          "omit1": [
+            0.9081632653061225,
+            0.7915451895043731
+          ],
+          "omit3": [
+            0.9081632653061225,
+            0.7915451895043731
+          ]
+        }
+      }
+    },
+    "flights": 4352
+  },
+  "flags": {}
+}
