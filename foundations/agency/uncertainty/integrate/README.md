@@ -4,6 +4,8 @@
 
 **An extra measurement can change no optimal decision on the first three flights and still change what a target does on the fourth.** The observer has to keep the right physical contact available long enough.
 
+The [next experiment](../circulation/README.md) replaces the disturbance by two circulating spins and asks what even a complete sign history can miss. It also [extends the independent 1% result](../circulation/records.md#a-separate-extension-of-the-earlier-independent-noise-bound) through 32 flights.
+
 The [previous circuit](../witness/README.md) repairs four travelling spins 312 times in one flight. One source renews every sign. Another uses a specified wiring of 310 independent bits. Draw the source type once with equal odds. Prepare new spins and new bits for every flight. Give the observer the returned spins and their repair records. Keep the source itself inaccessible.
 
 Consider two readings. The short one touches eight qubits. The long one uses other axes on those eight and 82 earlier records. Replace each effective output qubit independently by a completely mixed one with probability 1%. These are exact success probabilities for the model, rounded for display.

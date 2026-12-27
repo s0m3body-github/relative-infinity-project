@@ -29,6 +29,8 @@ When replacing a [physical repair memory](../foundations/agency/uncertainty/witn
 
 Before removing [an unused measurement](../foundations/agency/uncertainty/integrate/decisions.md), test every allowed horizon. Equal immediate decisions can conceal different evidence. Distinguish the support of a physical record, the [quantum contacts available for readout](../foundations/agency/uncertainty/integrate/cuts.md) and the [paths to a common action](../foundations/agency/uncertainty/integrate/action.md). Specify what can stay coherent across repetitions. For a controller that learns which observations to trust, keep the calibration signals separate from the unknown trials and test a change of apparatus after calibration.
 
+Even [identical laws for every sign history](../foundations/agency/uncertainty/circulation/records.md) can miss a difference detectable on retained physical outputs. When earlier consequences can change later decisions, compare [actual feedback](../foundations/agency/uncertainty/circulation/play.md) with an independent record of the same prior law. Specify which action produces evidence, how it returns and when the next choice must commit. Count the learning trials against the same physical budget.
+
 In the [three-detector example](../foundations/local_dynamics/entanglement/connectivity/choice/coalition/README.md), neither receiver can infer the sender's setting from its own sign. Their agreement rate depends on that setting. For a no-signalling claim, test the distribution of **every accessible joint record** against changes in settings outside that group, including any accessible apparatus state. State which separations and time windows the claim covers.
 
 ## One evolution, three questions

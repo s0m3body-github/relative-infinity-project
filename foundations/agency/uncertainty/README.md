@@ -4,6 +4,8 @@
 
 **Martin Hajduch's question.** A reading can surprise an observer because the answer did not exist earlier, or because something inaccessible inside the world already fixed it. Which experiments distinguish those explanations?
 
+**[When an observer learns to trust a quantum record](circulation/README.md)** tests a pair of returning spins. Every ordinary sign history has the same random law under two preparations. Access to the physical outputs across flights separates them. An observer can also learn from earlier target motion whether using the released pair is worth the risk.
+
 **[When extra information changes a decision](integrate/README.md)** follows two hidden sign sources through four flights. The same receiver can leave an expensive measurement unused on most runs, learn when its instrument has become unreliable, and deliver its decision by moving a target. A shared disturbance can leave every individual flight uninformative while exposing the source across flights.
 
 The most useful question for an embedded observer is **where could the information that determines the outcome have come from, and can I interact with that path?** Three experiments limit the capacity of a hidden explanation. Another changes what the observer can touch. A final comparison asks what changes if a device has prior information about the questions it will face.
