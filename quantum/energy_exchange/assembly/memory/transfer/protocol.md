@@ -1,0 +1,19 @@
+# Can the record choose a carrier by collision order?
+
+27 December 2026 UTC. [Previous control](../order.md) · [Moving carrier](../exchange.md). The last calculation gives the carrier a preferred internal state and remakes each wave. Try removing both supplies for a related task. This is a new finite model, with the old inputs preserved as controls.
+
+## Three indistinguishable roles before motion is specified
+
+Give each trajectory the same internal spin. Positions evolve ballistically in one dimension. At every crossing use the same local update, commuting with exchange of the two systems. Assume distinct velocities, no simultaneous triple and no effect of spin on speed. Use the same gate no matter which trajectory comes in first. Labels below identify paths for inspection. No label, target, time, future collision, route or measurement result is input to any gate.
+
+Supply a fair bit H by taking three independent fair X eigenvalue signs conditioned on product $(-1)^H$. Each pair must have a maximally mixed state. A subsequent receiver pair, if present, is independent of the source. Read a fixed local outgoing spin in X by copying its X bit into a detector and tracing everything else. Require identical distributions on every proper source subset before the motion. Compare a predetermined output, the route predicted from initial geometry and a route withheld from the observer. No selecting trials by the observed signs.
+
+For a crossing use $G=(R\otimes R)CZ$ with $R=\exp(-i\pi X/4)$. Test all six orders of the three distinct pair contacts. Predict exact concentration of H in the trajectory absent from the first contact. The other two together should have no remaining dependence on H. Predict the same X readings from a reversible classical particle with two bits $(x,z)$, independent fair z at launch and the update $x'_i=x_i\oplus z_j$, $z'_i=z_i\oplus x'_i$ simultaneously for both. Compare all reversible binary and ternary pair maps commuting with exchange. For ternary start with symbols 0 and 1, allow spare 2, test every final partition. Also test full use of the three states. Test all exchange-symmetric qubit Clifford actions on unsigned Pauli labels and verify the chosen example independently in amplitudes.
+
+## Transfer without a bus
+
+Two further particles carry fresh equal X signs and have no source information. Supply the entire motion once. Test initial (position, speed) $A=(-8,4),B=(-7,3),C=(0,0),D=(-36,2),E=(-12,1)$, including a common boost so all paths move. Predict that after AB, AC, BC the record is on C. After CE, CD, ED it should be on D. Keep the two original unused spins and all outgoing fields. Compare departures from this ordering, lost or reversed donor spin, blank or independent replacement, broken fresh correlation, unread copies, full reversal and a later intervention with the same incoming tracks. Study how often the transfer works without scheduling the order by exhausting integer spacings and permuted speeds. Count simultaneous triples separately.
+
+Also try a harder task. Can the second triangle transmit an arbitrary unknown spin, preserving entanglement with an isolated reference? Predict that receiving spins with $XX=+1,YZ=ZY=-1$ work, that a separable equal-sign mixture transfers only the X bit and that a maximally mixed pair does neither. Test this against all six orders, ask what changes if only the geometry changes, and compare the X record with return experiments. Separate source preparation and reference costs. No equivalence of physical implementations beyond specified observations is presumed.
+
+Perturb both gate angles, dephase during travel and test a different independent calibration of the spin basis. Preserve any incorrect forecasts. These are mathematical constructions with prescribed interactions. No observation of actual quantum particles or claim of subjective experience is proposed.
