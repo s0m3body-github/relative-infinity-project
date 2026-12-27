@@ -18,7 +18,13 @@ class Survival(unittest.TestCase):
         self.assertAlmostEqual(row["through"], .5)
         self.assertAlmostEqual(row["next"], .625)
         self.assertAlmostEqual(row["switch"], .375)
-        self.assertAlmostEqual(row["increase"], .125)
+        self.assertAlmostEqual(s.history(z, z[::-1], 0)["increase"], .125)
+        self.assertAlmostEqual(row["increase"], .075)
+
+    def test_tail_normalization(self):
+        z, b = s.factors(8192, 256, -2, .5)
+        m = 10000
+        self.assertLess(abs(s.history(z, b, m)["through"]/s.tail(m, .5)-1), .002)
 
     def test_sign_and_fresh(self):
         for tau in (.25, 2.):

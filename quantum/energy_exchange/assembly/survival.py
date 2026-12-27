@@ -84,6 +84,11 @@ def unselected(u, tau, n=2048, m=512):
     return out
 
 
+def tail(m, tau):
+    # One maximum per 2 pi. The two endpoints together make one full Gaussian.
+    return 1/(2*tau*np.sqrt(2*np.pi*m))
+
+
 def series(u, tau):
     z, b = factors(16384, 256, u, tau)
     a, d = factors(4096, 512, u, tau)
@@ -97,7 +102,9 @@ def series(u, tau):
         ref = history(a, d, m)
         y["grid"] = max(abs(ref[k]-y[k]) for k in ("next", "switch", "through"))
         y["coarse_through"] = history(*small, m)["through"]
-        y["tail_ratio"] = y["through"]*np.sqrt(2*np.pi*m)*tau if m else None
+        y["tail_ratio"] = y["through"]/tail(m, tau) if m else None
+        y["scaled_failure"] = 2*m*(1-y["next"]) if m else None
+        y["switch_limit_error"] = y["switch"]-j0(4*tau)**2
         check["match"] = max(check.get("match", 0.),
                              *(abs(y["next"]-y[k]) for k in ("fresh", "coherent", "dephased", "reverse_selected")),
                              abs(y["switch"]-y["switched_coherent"]),
