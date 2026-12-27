@@ -1,0 +1,40 @@
+{
+  "parameters": {
+    "part": "tests"
+  },
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/regulation/choice_study.py": "ccb0c4a424bb746e5ccb38269ee5b13682c8d68ebc79542697a37ad6e47ec762",
+    "foundations/agency/forecast.md": "5cd7966fbe75e69c08d7fa4930abc3419eea2d217070c4235790b3eae5f51bd7",
+    "foundations/agency/prediction.py": "e92cd41e6629d6e180bd0362fa3323fe4bc00ecdf0e68e15d5e902f5adf043a9",
+    "foundations/agency/test_prediction.py": "1935ca72ec638b41f1c4f9b7d889c266be48ff0c7052b744983d7e5db94eb9c1",
+    "rip_queue/studies/agency-forecast.json": "76f3df7212c53904b9495739fcfeab777931556a47014639e54c30c6fccd9986",
+    "rip_queue/recipes/agency-forecast-run.json": "6ec4732bebcdd0af2539f0427ec64fa48c99a58cd497075320e7e1874959227e",
+    "rip_queue/recipes/agency-forecast-score.json": "8a3403c7a379ec56ff3cfc20067fefb76c3f9039bed1a08b4bf606a610876446",
+    "foundations/agency/regulation/__init__.py": "55b43eaa334c8bf22af5246d1f28990104564d3b163080d8ecc8091e46555f3d",
+    "foundations/agency/regulation/protocol.md": "308cb03360a771a93afc06edef06678e728179f4f1551e411598a9f1aac14bb5",
+    "foundations/agency/regulation/forecast-push.json": "3b7608a24f354669afcc54609cfec6fe99a3912a98a1278bf6dd770238b1a8a7",
+    "foundations/agency/regulation/control.md": "2f523db26e2d2b6a9c88dece4b50e9989496dae4055894941b04a79bda223cf4",
+    "foundations/agency/regulation/control-push.json": "2015c6ea4ab0926c90985e2e9913384039bb13a36f2728612dd3bd00fc3d0f08",
+    "foundations/agency/regulation/choice.py": "f9ba8f5f9e77a8e7c5258f8bb9a3b1e9cf70889d4566bb93bb2c1d37dd48c2be",
+    "foundations/agency/regulation/test_choice.py": "db656c08c3c5a7b3b3a667c3a266916fd44c671c4c2916ad9b56d7fffaf757d3",
+    "foundations/agency/prediction_study.py": "5a0145f9817bc677937890e4345185de798ac8ea0a56a1e7a0911aac97a185b3",
+    "foundations/agency/forecast.json": "b3ed7efea518e61e5aa05fc1779721c50b60cd21ab5cd8cf3c7fb3f5b7ac42b1",
+    "rip_queue/studies/agency-regulator.json": "f86a9801a8ece6ae977e2769ae6d44fb2e482651eecfd7ce31282eb18469d4ec",
+    "rip_queue/recipes/agency-regulator-run.json": "0b2f2349a3278bc279aca5dbddcb1e42e5a9b9fc8070dc9eb62f9ac6dec22423",
+    "rip_queue/recipes/agency-regulator-score.json": "729eeec14a784af6857ce6638ada6b8efe6c3d43406e33ecb561740752b21c6b"
+  },
+  "row": {
+    "tests": 6,
+    "flags": [
+      [
+        "foundations.agency.regulation.test_choice.Regulated.test_phase_and_population",
+        "Traceback (most recent call last):\n  File \"/project/foundations/agency/regulation/test_choice.py\", line 24, in test_phase_and_population\n    r = c.phase_case(3, 0, 1)\n        ^^^^^^^^^^^^^^^^^^^^^\n  File \"/project/foundations/agency/regulation/choice.py\", line 134, in phase_case\n    live, erased = [law(truth, r[\"ports\"]) for r in (a, b)]\n                    ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/project/foundations/agency/regulation/choice.py\", line 127, in law\n    return np.array([paths[i][-1] for i in range(SIZE)])\n                     ~~~~~^^^\nKeyError: 0\n"
+      ],
+      [
+        "foundations.agency.regulation.test_choice.Regulated.test_replay",
+        "Traceback (most recent call last):\n  File \"/project/foundations/agency/regulation/test_choice.py\", line 29, in test_replay\n    r = c.case(1, 1)\n        ^^^^^^^^^^^^\n  File \"/project/foundations/agency/regulation/choice.py\", line 182, in case\n    measured = law(truth, [[single[0], 0.], [single[1], 0.]])\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/project/foundations/agency/regulation/choice.py\", line 127, in law\n    return np.array([paths[i][-1] for i in range(SIZE)])\n                     ~~~~~^^^\nKeyError: 0\n"
+      ]
+    ]
+  }
+}
