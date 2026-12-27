@@ -1,0 +1,2842 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "quantum/energy_exchange/assembly/memory/transfer/passage_study.py": "f5611bc6f810c96b8ee91aadb7429b0fbe0cad6990c57f0af114e6a9c72f42de",
+    "quantum/energy_exchange/assembly/memory/transfer/__init__.py": "282897ab316239d1ebf1efc1906bd0c9055f96fdcb4a7dc921f254c7b7e9aff5",
+    "quantum/energy_exchange/assembly/memory/transfer/protocol.md": "7a54c02d8021069c85898ecdc82e4a8b6ceb4bf68e4bb20600cdd2bd04cc4c10",
+    "quantum/energy_exchange/assembly/memory/transfer/plan-push.json": "e47574c422451f45b3d2c1b968f9cf9ec1ac9a9272776dbf6856995177bb77f4",
+    "quantum/energy_exchange/assembly/memory/transfer/passage.py": "acba62b890c312fd220b148d1196313ac9ecf730c949415fdc9d154f3b1bb773",
+    "quantum/energy_exchange/assembly/memory/transfer/test_passage.py": "fbeac3aac683c981ee47cec72abd9128f59471b98a9549564b82e8fdeb28d7c2",
+    "quantum/energy_exchange/assembly/memory/order.py": "120768f35a53e354280047a43572e443205dbac2e9656bc1f77491f7aa993c5c",
+    "quantum/energy_exchange/assembly/memory/order.json": "019f9710d0f656a30e0cc387b3c21a7ec731100a3724297d1a8fadcb614c3a72",
+    "quantum/energy_exchange/assembly/memory/timing.py": "5bd52ae9527264b1ded35cb12262b592561614051559b5cbec03cfbd09118b48",
+    "quantum/energy_exchange/assembly/memory/timing.json": "6eddcf84e56a0401d048ab5c8f37d61eee2945b75e43e77397479f09dfb7e3b5",
+    "quantum/energy_exchange/assembly/memory/motion.json": "1140ab37958af27d0f24453a0a32480ca4d4307215a9c3ae7a451f2e7d4de13c",
+    "rip_queue/studies/memory-passage.json": "72f7a758182766c6830fdcc08d5bce4fda03cf70ccd4120a2991454ca55103ad",
+    "rip_queue/recipes/memory-passage-run.json": "cd469e8af5dbc8fe35a4dc12cd2ae42ac8f4e5e808bc1ceae58dcf99985e1293",
+    "rip_queue/recipes/memory-passage-score.json": "57aa6f60c536c20c5d9f7404371db9ae089401c098c04d0f9b0b5d31ce61e86d"
+  },
+  "inputs": {
+    "02bb3e69aae7452fb1a8e25dd76750f4": "854a85208157cc144bb52673a623bd48b7d1ba8194b1f0971489a0837f1235e9",
+    "05b7863c46c9433eadf228e5a3ed9611": "e1dd2257b205744006c9329aadce7e09f1b9f5a02bdea70017a1d5895b3584b3",
+    "0abd5552393544818a1364554828f71b": "f880466914db55616417137adb0611abe12968d72b34e5ecbf23ecc51bd2547e",
+    "1219464c1fd64a2f9d832151508ecd71": "cf6f3c835416a4024aff4cb2d47c86ca9c10ad9a0f38b7796b45d0d0f242e6ac",
+    "1ac9ee36529c4bf3a0684e2bb87d6215": "ea2da91b33b38f1259cea2e073d4b5f1e6ee0ed503f4d8dd04829edf6e36a1e4",
+    "1bd615b992424a09b122b1f022b3b7b8": "b6702cdbef60ef3d30a0898dab8478e4658fd3161997b0ff4491bf592fe0a217",
+    "1f59dcf1538b4be0af7fa40c6824e009": "91ebe2f865d829e19de44e03b3d619783cb8893dd3a274a4462c32e9abde03fe",
+    "22b39c5026ae47dda5049720ec465a3b": "1b20d03e9fc38e0228bb1065235b866d605683547a882b7f8c8218c5ae5eaae3",
+    "283f4bc1ebf04f29aea2a7d027525272": "2f05dd3a702577e2fbf52b93855228c9b2af71104f1c083958565a638b99982c",
+    "2942c5b2c378488b8e17b2546a8ece41": "4a0948d845d8d6073a2283d99b443f459ab1611c2b4b275866cfebb45cd236e5",
+    "2c7ccc5f12a14876bd71ada653d75f09": "3847639c53a3ff338e8e3bbe17e42e583b96363cc5a985b5ec2cf21c0c12122a",
+    "380df5539d5640a2bc63fb8499705fa2": "d72345f5ae5357d866a6788392bb448840628f988a0849ff7eb308103a0ae24b",
+    "3b48d26452f9456cb9017d51ec5d8a34": "916d3a81d26f96d2f2fc11c8a138b152bc7ab848c21bf7a25f6c776353dc963a",
+    "3c59a4b6a8fd477497a892b7017a3b64": "845240ee9a3ced5bc70c32620fd38a67c693b96e0f1e887ecc695ef92bccfd4c",
+    "44140423183648c393ab05ddaa7128f2": "0ca048ff5df975be81735bd91a39422b455bb6bb6322b5f8c89b7b58c367f396",
+    "46969f3926c84f749148dead9a849cd2": "f07fa351fcf91599109a97a6a7eb7ef0699812ba9f28bc842cf4ca1cf852e75c",
+    "507c5a7b1fa343a484d817e9bc212450": "a4058ad7d5cc131f6e65373b17bee9ca12869ab4c864f5b60baed7884242e343",
+    "558ac855bbf945ab839b5b0bbcfb4ca3": "5012b1d5f4a503c8e00cc141bb8c644d82c087aad68c97e158edd12d782e8fd5",
+    "55b298a46884405c99f162fa0076a7a3": "de4bc05aec979315bd172276bdf0bd33e2319e982a8da7449f9b6340ad644c20",
+    "5cbaa14970f54b649e06cdf47b55277a": "7a0c5983adb38bb02e856439d43f0e0d0c47f928014f42d4ea05292e2bb663d2",
+    "5e3375d9379c4de7836aaf7be1919fdd": "6818bd01a9f2259aea6eeec3b9daaf04ffebfe6623a7419a516e0d383a28bfb1",
+    "5e9e31214abe4d2ebb054e8f69784a5b": "ac02db6426ce261e252c7ece4cfee99ec0cda7c2645d8165203fe8e18d761cb7",
+    "6669e6620482451492dc24c24a01653e": "4e7431b59e6c5ee143ee034fc7d6624fc5f19fd302e2e61b1cc44d9769367332",
+    "686341c553dc4de7bf002a93b31ed9d1": "5ed3ed75fba3ac9417c42d1d46886b7a196650ebacd96b6521dcce6b0258a948",
+    "79f1c5ed37ef4b22a6e280567fb16611": "e6c3bc923ed5fda733996381d3a552db14e16a6f5f2eda619be1fffdaf0348f2",
+    "7eab5dac05344c7eb03875140160d819": "90e20e2b2805be0ffde7a5003cd3d5ebd4ab6325d7bdad4a993348c483264e5b",
+    "7f4d1a6051c84f67aadfdac1a9d6ee0a": "49a51f266f2eb708e14f04eb46d15ba7898e9625c4e875e8ddbdb04114fcfab4",
+    "86fa7552c56543ada3f06607fe3fb6ec": "f89111fcf2ee280187016aa1e2854cad6af1adbc282ffddffa83cbfcf984fd96",
+    "8e05477099f64bf182a3436ec141869f": "40c7d59c2ab36f4f2ee06c605eb3c4f56d3588488352ad0a99101d13db3512b7",
+    "8f2b4423d3194741821d0050bd2e19dc": "bab22ec26a3c66ea5d969343e0df71b37df0cfb61a8ee366514d1e42ce4d63e7",
+    "900b1d0fa3f94be4b69c5cfad79373b8": "543da728f831e7a76ebc73d60149e826fcce97915e38a5a0bd0aafd8e6b91558",
+    "90442293f80f4b69b5a1393d1763d947": "750abf625f1addba271dded143a48b7bca7df3334db9f452ac2a95fd7463418f",
+    "922f747b7076414583dd1e819dcb4d18": "91966bf8631f6e7a65891096cb4315178bd464259e7f2b04dd1f0a3354acb574",
+    "99b310f4caf74e71bf32a115f8aba37c": "c6fb3a3fca92be9c9dff51633926bf6774ee61b9c9928c3cfc4b17a15eab4b1f",
+    "a62f630baf454c13921879622e59fca5": "7ae5d2569e706bc9ed619b20ff9e456148a642672d3eb8bce44bdbe5ddbe105a",
+    "a9f71107acad418195a777d7855b6aba": "a841ca6932e63c842dd2ef2b685a052bcf49339d00b305f8e710dbfdc160d91c",
+    "b085edf002844e8db096cda7e86e00d1": "044c10d2de1d112e4ff86f5ec4567afb08a0311e982e71b9b5bff3816f7162ec",
+    "b47dbd093b354bea9b51ca51b4140b30": "1027ffad9bde9e11c3ffea5555676ce962e0117afaa14240ecbd191bedfcadec",
+    "c835426424014546afc93e1ca4e40745": "edc067fdd2eaaa813ef19939f09cb8733d8896e21765669bd5a794380c8932dd",
+    "c9ef6b5ce867484fa872f14fcb852e16": "5f7766bf0ff0cc3b583ffc837d7d0c87bb582144aea646cfbd36a982b03df8a4",
+    "ea2718fcc6824f5c88a3ede9ae90840a": "fc3d8ca09b832d2e6b11e9d36c68ded47f647ddd41c69ba5e62ae43e6129dc92",
+    "ea54adec72214eb7b58b532171190d06": "478b329bc4f1624545e3049ac7c841ae8259912c9d22eedf9d163370c9e16653",
+    "ef2dae8c5c3541eda674266fabaf669a": "c05d44abcc03c5b468d7035b22aa11f0fbaa7a965e485cdd1420f273038c3c61",
+    "feaba88c2a944dd9ab6aeed3c0ddeb5b": "1fb40e130c11e9e896f2b048282cdfe9b314b5d7bbcdd928428b1f26375de3a6"
+  },
+  "results": {
+    "sky38": {
+      "valid": 6828,
+      "triples": 375,
+      "attempts": 7203,
+      "localized_first": 6548,
+      "fresh": 1,
+      "staged": 1,
+      "all_old_silent": 1,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 1,
+      "e_bias": 0,
+      "d_classic": 1,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {
+        "localized_first": {
+          "x": [
+            -2,
+            -1,
+            0,
+            -4,
+            -3
+          ],
+          "v": [
+            4,
+            3,
+            0,
+            1,
+            2
+          ],
+          "edges": [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "donor": "A",
+          "fresh": "",
+          "old_joint": true,
+          "unrelated": "",
+          "raw_d": 0,
+          "raw_e": 0,
+          "products": [
+            [
+              1,
+              "XIIII"
+            ],
+            [
+              1,
+              "XIXZX"
+            ]
+          ]
+        },
+        "fresh": {
+          "x": [
+            -5,
+            -4,
+            0,
+            -13,
+            -6
+          ],
+          "v": [
+            4,
+            3,
+            0,
+            2,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "donor": "C",
+          "fresh": "D",
+          "old_joint": false,
+          "unrelated": "",
+          "raw_d": 1,
+          "raw_e": 0,
+          "products": [
+            [
+              1,
+              "IIXXX"
+            ],
+            [
+              1,
+              "IIIXI"
+            ]
+          ]
+        },
+        "staged": {
+          "x": [
+            -5,
+            -4,
+            0,
+            -13,
+            -6
+          ],
+          "v": [
+            4,
+            3,
+            0,
+            2,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "donor": "C",
+          "fresh": "D",
+          "old_joint": false,
+          "unrelated": "",
+          "raw_d": 1,
+          "raw_e": 0,
+          "products": [
+            [
+              1,
+              "IIXXX"
+            ],
+            [
+              1,
+              "IIIXI"
+            ]
+          ]
+        },
+        "all_old_silent": {
+          "x": [
+            -5,
+            -4,
+            0,
+            -13,
+            -6
+          ],
+          "v": [
+            4,
+            3,
+            0,
+            2,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "donor": "C",
+          "fresh": "D",
+          "old_joint": false,
+          "unrelated": "",
+          "raw_d": 1,
+          "raw_e": 0,
+          "products": [
+            [
+              1,
+              "IIXXX"
+            ],
+            [
+              1,
+              "IIIXI"
+            ]
+          ]
+        }
+      },
+      "flags": []
+    },
+    "sky4": {
+      "valid": 6691,
+      "triples": 512,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 1027,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 1027,
+      "e_bias": 0,
+      "d_classic": 1027,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {
+        "fresh": {
+          "x": [
+            -2,
+            -1,
+            0,
+            -5,
+            -3
+          ],
+          "v": [
+            0,
+            3,
+            1,
+            4,
+            2
+          ],
+          "edges": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "donor": "",
+          "fresh": "D",
+          "old_joint": false,
+          "unrelated": "",
+          "raw_d": 1,
+          "raw_e": 0,
+          "products": [
+            [
+              -1,
+              "XIYXX"
+            ],
+            [
+              1,
+              "IIIXI"
+            ]
+          ]
+        }
+      },
+      "flags": []
+    },
+    "sky18": {
+      "valid": 4597,
+      "triples": 2606,
+      "attempts": 7203,
+      "localized_first": 168,
+      "fresh": 22,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 22,
+      "e_bias": 0,
+      "d_classic": 22,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {
+        "localized_first": {
+          "x": [
+            -3,
+            -1,
+            0,
+            -9,
+            -8
+          ],
+          "v": [
+            2,
+            1,
+            0,
+            3,
+            4
+          ],
+          "edges": [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "donor": "A",
+          "fresh": "",
+          "old_joint": false,
+          "unrelated": "",
+          "raw_d": 0,
+          "raw_e": 0,
+          "products": [
+            [
+              1,
+              "XIIYY"
+            ],
+            [
+              1,
+              "YZXIZ"
+            ]
+          ]
+        },
+        "fresh": {
+          "x": [
+            -6,
+            -2,
+            0,
+            -9,
+            -7
+          ],
+          "v": [
+            2,
+            1,
+            0,
+            4,
+            3
+          ],
+          "edges": [
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "donor": "",
+          "fresh": "D",
+          "old_joint": false,
+          "unrelated": "",
+          "raw_d": 1,
+          "raw_e": 0,
+          "products": [
+            [
+              -1,
+              "IZXXX"
+            ],
+            [
+              1,
+              "IIIXI"
+            ]
+          ]
+        }
+      },
+      "flags": []
+    },
+    "original": {
+      "flags": []
+    },
+    "sky9": {
+      "valid": 5334,
+      "triples": 1869,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky36": {
+      "valid": 6201,
+      "triples": 1002,
+      "attempts": 7203,
+      "localized_first": 5884,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {
+        "localized_first": {
+          "x": [
+            -3,
+            -2,
+            0,
+            -5,
+            -4
+          ],
+          "v": [
+            4,
+            2,
+            0,
+            1,
+            3
+          ],
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "donor": "C",
+          "fresh": "",
+          "old_joint": false,
+          "unrelated": "",
+          "raw_d": 0,
+          "raw_e": 0,
+          "products": [
+            [
+              -1,
+              "IYXYZ"
+            ],
+            [
+              -1,
+              "IIIXY"
+            ]
+          ]
+        }
+      },
+      "flags": []
+    },
+    "sky12": {
+      "valid": 6466,
+      "triples": 737,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 381,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 381,
+      "e_bias": 0,
+      "d_classic": 381,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {
+        "fresh": {
+          "x": [
+            -3,
+            -2,
+            0,
+            -7,
+            -4
+          ],
+          "v": [
+            1,
+            3,
+            0,
+            4,
+            2
+          ],
+          "edges": [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "donor": "",
+          "fresh": "D",
+          "old_joint": false,
+          "unrelated": "",
+          "raw_d": 1,
+          "raw_e": 0,
+          "products": [
+            [
+              1,
+              "ZIXXX"
+            ],
+            [
+              1,
+              "IIIXI"
+            ]
+          ]
+        }
+      },
+      "flags": []
+    },
+    "sky32": {
+      "valid": 6993,
+      "triples": 210,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky21": {
+      "valid": 7127,
+      "triples": 76,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky8": {
+      "valid": 6202,
+      "triples": 1001,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky11": {
+      "valid": 7203,
+      "triples": 0,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky28": {
+      "valid": 5282,
+      "triples": 1921,
+      "attempts": 7203,
+      "localized_first": 1724,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {
+        "localized_first": {
+          "x": [
+            -2,
+            -1,
+            0,
+            -5,
+            -4
+          ],
+          "v": [
+            3,
+            2,
+            0,
+            1,
+            4
+          ],
+          "edges": [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "donor": "A",
+          "fresh": "",
+          "old_joint": false,
+          "unrelated": "",
+          "raw_d": 0,
+          "raw_e": 0,
+          "products": [
+            [
+              -1,
+              "XIIIY"
+            ],
+            [
+              -1,
+              "ZYXZZ"
+            ]
+          ]
+        }
+      },
+      "flags": []
+    },
+    "sky31": {
+      "valid": 7203,
+      "triples": 0,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky39": {
+      "valid": 6370,
+      "triples": 833,
+      "attempts": 7203,
+      "localized_first": 6370,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {
+        "localized_first": {
+          "x": [
+            -2,
+            -1,
+            0,
+            -4,
+            -3
+          ],
+          "v": [
+            4,
+            3,
+            1,
+            2,
+            0
+          ],
+          "edges": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "donor": "A",
+          "fresh": "",
+          "old_joint": true,
+          "unrelated": "",
+          "raw_d": 0,
+          "raw_e": 0,
+          "products": [
+            [
+              1,
+              "XIIII"
+            ],
+            [
+              -1,
+              "XIIYZ"
+            ]
+          ]
+        }
+      },
+      "flags": []
+    },
+    "sky6": {
+      "valid": 7021,
+      "triples": 182,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky26": {
+      "valid": 5942,
+      "triples": 1261,
+      "attempts": 7203,
+      "localized_first": 1350,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {
+        "localized_first": {
+          "x": [
+            -4,
+            -1,
+            0,
+            -7,
+            -6
+          ],
+          "v": [
+            3,
+            1,
+            0,
+            2,
+            4
+          ],
+          "edges": [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "donor": "A",
+          "fresh": "",
+          "old_joint": false,
+          "unrelated": "",
+          "raw_d": 0,
+          "raw_e": 0,
+          "products": [
+            [
+              -1,
+              "XIIIY"
+            ],
+            [
+              -1,
+              "ZZXIZ"
+            ]
+          ]
+        }
+      },
+      "flags": []
+    },
+    "sky19": {
+      "valid": 6538,
+      "triples": 665,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky15": {
+      "valid": 7203,
+      "triples": 0,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky13": {
+      "valid": 7168,
+      "triples": 35,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky16": {
+      "valid": 5337,
+      "triples": 1866,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky30": {
+      "valid": 7168,
+      "triples": 35,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "control": {
+      "orders": [
+        {
+          "order": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "accuracy": [
+            0.5,
+            0.5,
+            1.0
+          ],
+          "read": 2
+        },
+        {
+          "order": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "accuracy": [
+            0.5,
+            0.5,
+            1.0
+          ],
+          "read": 2
+        },
+        {
+          "order": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "accuracy": [
+            0.5,
+            1.0,
+            0.5
+          ],
+          "read": 1
+        },
+        {
+          "order": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "accuracy": [
+            0.5,
+            1.0,
+            0.5
+          ],
+          "read": 1
+        },
+        {
+          "order": [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "accuracy": [
+            1.0,
+            0.5,
+            0.5
+          ],
+          "read": 0
+        },
+        {
+          "order": [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "accuracy": [
+            1.0,
+            0.5,
+            0.5
+          ],
+          "read": 0
+        }
+      ],
+      "contrasts": {
+        "normal": {
+          "rate": 1.0,
+          "count": 1024,
+          "donor_private": false,
+          "old_private": true
+        },
+        "flip": {
+          "rate": 0.0,
+          "count": 1024,
+          "donor_private": false,
+          "old_private": true
+        },
+        "blank": {
+          "rate": 0.5,
+          "count": 1024,
+          "donor_private": false,
+          "old_private": true
+        },
+        "unrelated": {
+          "rate": 0.5,
+          "count": 1024,
+          "donor_private": false,
+          "old_private": true
+        },
+        "split": {
+          "rate": 0.5,
+          "count": 1024,
+          "donor_private": true,
+          "old_private": true
+        },
+        "silent": {
+          "rate": 0.5,
+          "count": 1024,
+          "donor_private": false,
+          "old_private": true
+        }
+      },
+      "output": {
+        "donor": "C",
+        "fresh": "D",
+        "old_joint": false,
+        "unrelated": "",
+        "raw_d": 1,
+        "raw_e": 0,
+        "products": [
+          [
+            1,
+            "IIXXX"
+          ],
+          [
+            1,
+            "IIIXI"
+          ]
+        ]
+      },
+      "flags": []
+    },
+    "sky27": {
+      "valid": 6951,
+      "triples": 252,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky3": {
+      "valid": 6958,
+      "triples": 245,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky2": {
+      "valid": 6401,
+      "triples": 802,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 987,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 987,
+      "e_bias": 0,
+      "d_classic": 987,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {
+        "fresh": {
+          "x": [
+            -2,
+            -1,
+            0,
+            -4,
+            -3
+          ],
+          "v": [
+            0,
+            2,
+            1,
+            4,
+            3
+          ],
+          "edges": [
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "donor": "",
+          "fresh": "D",
+          "old_joint": false,
+          "unrelated": "",
+          "raw_d": 1,
+          "raw_e": 0,
+          "products": [
+            [
+              1,
+              "XYYXX"
+            ],
+            [
+              1,
+              "IIIXI"
+            ]
+          ]
+        }
+      },
+      "flags": []
+    },
+    "sky29": {
+      "valid": 6564,
+      "triples": 639,
+      "attempts": 7203,
+      "localized_first": 1029,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {
+        "localized_first": {
+          "x": [
+            -3,
+            -1,
+            0,
+            -6,
+            -5
+          ],
+          "v": [
+            3,
+            2,
+            1,
+            4,
+            0
+          ],
+          "edges": [
+            [
+              3,
+              4
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "donor": "A",
+          "fresh": "",
+          "old_joint": false,
+          "unrelated": "",
+          "raw_d": 0,
+          "raw_e": 0,
+          "products": [
+            [
+              -1,
+              "XIIYI"
+            ],
+            [
+              1,
+              "XYIIZ"
+            ]
+          ]
+        }
+      },
+      "flags": []
+    },
+    "algebra": {
+      "binary": {
+        "laws": 4,
+        "spare": {
+          "best": 0.5,
+          "hits": 0,
+          "hist": {
+            "0.5": 4
+          },
+          "witness": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "read": [
+            0,
+            0
+          ]
+        },
+        "full": {
+          "best": 0.5,
+          "hits": 0,
+          "hist": {
+            "0.5": 4
+          },
+          "witness": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "read": [
+            0,
+            0
+          ]
+        }
+      },
+      "ternary": {
+        "laws": 288,
+        "spare": {
+          "best": 0.875,
+          "hits": 0,
+          "hist": {
+            "0.5": 80,
+            "0.75": 72,
+            "0.625": 100,
+            "0.875": 36
+          },
+          "witness": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "read": [
+            0,
+            1,
+            1
+          ]
+        },
+        "full": {
+          "best": 0.921875,
+          "hits": 0,
+          "hist": {
+            "0.5": 60,
+            "0.59375": 72,
+            "0.640625": 26,
+            "0.546875": 78,
+            "0.6875": 22,
+            "0.875": 4,
+            "0.828125": 8,
+            "0.78125": 16,
+            "0.921875": 2
+          },
+          "witness": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "read": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      "clifford": {
+        "actions": 48,
+        "success": 4,
+        "outputs": {
+          "111": 20,
+          "333": 2,
+          "112": 1,
+          "332": 1,
+          "222": 2,
+          "223": 1,
+          "113": 1,
+          "003": 1,
+          "331": 2,
+          "102": 1,
+          "002": 1,
+          "221": 2,
+          "103": 1,
+          "001": 4,
+          "213": 1,
+          "031": 1,
+          "303": 1,
+          "201": 1,
+          "312": 1,
+          "021": 1,
+          "301": 1,
+          "202": 1
+        }
+      },
+      "flags": []
+    },
+    "sky25": {
+      "valid": 6812,
+      "triples": 391,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky7": {
+      "valid": 6713,
+      "triples": 490,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky22": {
+      "valid": 6805,
+      "triples": 398,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky24": {
+      "valid": 6458,
+      "triples": 745,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky20": {
+      "valid": 6776,
+      "triples": 427,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky33": {
+      "valid": 7035,
+      "triples": 168,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "tests": {
+      "tests": 6,
+      "flags": []
+    },
+    "sky1": {
+      "valid": 6545,
+      "triples": 658,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky34": {
+      "valid": 6303,
+      "triples": 900,
+      "attempts": 7203,
+      "localized_first": 2443,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {
+        "localized_first": {
+          "x": [
+            -3,
+            -1,
+            0,
+            -5,
+            -4
+          ],
+          "v": [
+            4,
+            1,
+            0,
+            2,
+            3
+          ],
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "donor": "C",
+          "fresh": "",
+          "old_joint": false,
+          "unrelated": "",
+          "raw_d": 0,
+          "raw_e": 0,
+          "products": [
+            [
+              -1,
+              "IXXXZ"
+            ],
+            [
+              1,
+              "IYIXY"
+            ]
+          ]
+        }
+      },
+      "flags": []
+    },
+    "sky37": {
+      "valid": 7021,
+      "triples": 182,
+      "attempts": 7203,
+      "localized_first": 2184,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {
+        "localized_first": {
+          "x": [
+            -2,
+            -1,
+            0,
+            -4,
+            -3
+          ],
+          "v": [
+            4,
+            2,
+            1,
+            3,
+            0
+          ],
+          "edges": [
+            [
+              3,
+              4
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "donor": "C",
+          "fresh": "",
+          "old_joint": false,
+          "unrelated": "",
+          "raw_d": 0,
+          "raw_e": 0,
+          "products": [
+            [
+              1,
+              "IYXZI"
+            ],
+            [
+              1,
+              "IIXIZ"
+            ]
+          ]
+        }
+      },
+      "flags": []
+    },
+    "sky17": {
+      "valid": 6860,
+      "triples": 343,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky14": {
+      "valid": 6312,
+      "triples": 891,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky23": {
+      "valid": 6972,
+      "triples": 231,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky5": {
+      "valid": 6730,
+      "triples": 473,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 241,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 241,
+      "e_bias": 0,
+      "d_classic": 241,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {
+        "fresh": {
+          "x": [
+            -2,
+            -1,
+            0,
+            -7,
+            -3
+          ],
+          "v": [
+            0,
+            3,
+            2,
+            4,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "donor": "",
+          "fresh": "D",
+          "old_joint": false,
+          "unrelated": "",
+          "raw_d": 1,
+          "raw_e": 0,
+          "products": [
+            [
+              1,
+              "XIIXX"
+            ],
+            [
+              1,
+              "IIIXI"
+            ]
+          ]
+        }
+      },
+      "flags": []
+    },
+    "sky10": {
+      "valid": 6492,
+      "triples": 711,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 522,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 522,
+      "e_bias": 0,
+      "d_classic": 522,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {
+        "fresh": {
+          "x": [
+            -3,
+            -2,
+            0,
+            -5,
+            -4
+          ],
+          "v": [
+            1,
+            2,
+            0,
+            4,
+            3
+          ],
+          "edges": [
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "donor": "",
+          "fresh": "D",
+          "old_joint": false,
+          "unrelated": "",
+          "raw_d": 1,
+          "raw_e": 0,
+          "products": [
+            [
+              -1,
+              "ZYXXX"
+            ],
+            [
+              1,
+              "IIIXI"
+            ]
+          ]
+        }
+      },
+      "flags": []
+    },
+    "sky0": {
+      "valid": 6895,
+      "triples": 308,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    },
+    "sky35": {
+      "valid": 7203,
+      "triples": 0,
+      "attempts": 7203,
+      "localized_first": 0,
+      "fresh": 0,
+      "staged": 0,
+      "all_old_silent": 0,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 0,
+      "e_bias": 0,
+      "d_classic": 0,
+      "e_classic": 0,
+      "inverted": 0,
+      "witnesses": {},
+      "flags": []
+    }
+  },
+  "audit": {
+    "flags": [],
+    "tests": 6,
+    "tracks": {
+      "valid": 263680,
+      "triples": 24440,
+      "attempts": 288120,
+      "localized_first": 27700,
+      "fresh": 3181,
+      "staged": 1,
+      "all_old_silent": 1,
+      "independent": 0,
+      "two_copies": 0,
+      "d_bias": 3181,
+      "e_bias": 0,
+      "d_classic": 3181,
+      "e_classic": 0,
+      "inverted": 0
+    },
+    "witnesses": {
+      "fresh": {
+        "x": [
+          -2,
+          -1,
+          0,
+          -4,
+          -3
+        ],
+        "v": [
+          0,
+          2,
+          1,
+          4,
+          3
+        ],
+        "edges": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "donor": "",
+        "fresh": "D",
+        "old_joint": false,
+        "unrelated": "",
+        "raw_d": 1,
+        "raw_e": 0,
+        "products": [
+          [
+            1,
+            "XYYXX"
+          ],
+          [
+            1,
+            "IIIXI"
+          ]
+        ]
+      },
+      "localized_first": {
+        "x": [
+          -3,
+          -1,
+          0,
+          -9,
+          -8
+        ],
+        "v": [
+          2,
+          1,
+          0,
+          3,
+          4
+        ],
+        "edges": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "donor": "A",
+        "fresh": "",
+        "old_joint": false,
+        "unrelated": "",
+        "raw_d": 0,
+        "raw_e": 0,
+        "products": [
+          [
+            1,
+            "XIIYY"
+          ],
+          [
+            1,
+            "YZXIZ"
+          ]
+        ]
+      },
+      "staged": {
+        "x": [
+          -5,
+          -4,
+          0,
+          -13,
+          -6
+        ],
+        "v": [
+          4,
+          3,
+          0,
+          2,
+          1
+        ],
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "donor": "C",
+        "fresh": "D",
+        "old_joint": false,
+        "unrelated": "",
+        "raw_d": 1,
+        "raw_e": 0,
+        "products": [
+          [
+            1,
+            "IIXXX"
+          ],
+          [
+            1,
+            "IIIXI"
+          ]
+        ]
+      },
+      "all_old_silent": {
+        "x": [
+          -5,
+          -4,
+          0,
+          -13,
+          -6
+        ],
+        "v": [
+          4,
+          3,
+          0,
+          2,
+          1
+        ],
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "donor": "C",
+        "fresh": "D",
+        "old_joint": false,
+        "unrelated": "",
+        "raw_d": 1,
+        "raw_e": 0,
+        "products": [
+          [
+            1,
+            "IIXXX"
+          ],
+          [
+            1,
+            "IIIXI"
+          ]
+        ]
+      }
+    },
+    "controls": {
+      "normal": {
+        "rate": 1.0,
+        "count": 1024,
+        "donor_private": false,
+        "old_private": true
+      },
+      "flip": {
+        "rate": 0.0,
+        "count": 1024,
+        "donor_private": false,
+        "old_private": true
+      },
+      "blank": {
+        "rate": 0.5,
+        "count": 1024,
+        "donor_private": false,
+        "old_private": true
+      },
+      "unrelated": {
+        "rate": 0.5,
+        "count": 1024,
+        "donor_private": false,
+        "old_private": true
+      },
+      "split": {
+        "rate": 0.5,
+        "count": 1024,
+        "donor_private": true,
+        "old_private": true
+      },
+      "silent": {
+        "rate": 0.5,
+        "count": 1024,
+        "donor_private": false,
+        "old_private": true
+      }
+    },
+    "gates": {
+      "binary": {
+        "laws": 4,
+        "spare": {
+          "best": 0.5,
+          "hits": 0,
+          "hist": {
+            "0.5": 4
+          },
+          "witness": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "read": [
+            0,
+            0
+          ]
+        },
+        "full": {
+          "best": 0.5,
+          "hits": 0,
+          "hist": {
+            "0.5": 4
+          },
+          "witness": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "read": [
+            0,
+            0
+          ]
+        }
+      },
+      "ternary": {
+        "laws": 288,
+        "spare": {
+          "best": 0.875,
+          "hits": 0,
+          "hist": {
+            "0.5": 80,
+            "0.75": 72,
+            "0.625": 100,
+            "0.875": 36
+          },
+          "witness": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "read": [
+            0,
+            1,
+            1
+          ]
+        },
+        "full": {
+          "best": 0.921875,
+          "hits": 0,
+          "hist": {
+            "0.5": 60,
+            "0.59375": 72,
+            "0.640625": 26,
+            "0.546875": 78,
+            "0.6875": 22,
+            "0.875": 4,
+            "0.828125": 8,
+            "0.78125": 16,
+            "0.921875": 2
+          },
+          "witness": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "read": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      "clifford": {
+        "actions": 48,
+        "success": 4,
+        "outputs": {
+          "111": 20,
+          "333": 2,
+          "112": 1,
+          "332": 1,
+          "222": 2,
+          "223": 1,
+          "113": 1,
+          "003": 1,
+          "331": 2,
+          "102": 1,
+          "002": 1,
+          "221": 2,
+          "103": 1,
+          "001": 4,
+          "213": 1,
+          "031": 1,
+          "303": 1,
+          "201": 1,
+          "312": 1,
+          "021": 1,
+          "301": 1,
+          "202": 1
+        }
+      },
+      "flags": []
+    }
+  },
+  "flags": {}
+}
