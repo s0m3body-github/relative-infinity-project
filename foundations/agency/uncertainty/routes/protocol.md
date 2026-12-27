@@ -1,0 +1,15 @@
+# Can an observer locate an unknown route to a later event?
+
+27 December 2026 UTC. Follow [the known contact](../mark.md). No biological, metaphysical or new fundamental claim. Seek mathematical bounds and an executable decision mechanism. Compare autonomous and prearranged policies on identical hardware.
+
+## A sign without a label
+
+One candidate out of $m$ local ports may supply the next remote display through a fixed unknown route and a fixed unknown polarity. A trial permits contact with **one** port. Record the bit there and compare it with the later display only after bringing the records together. The sign is their XOR. The receiver chooses the next port from completed local comparisons. Its interface exposes no label, hidden generator, measurement schedule for future events or evaluator. Port numbers are physical addresses.
+
+* Under the path promise, one port has a constant sign with at most $e$ anomalous comparisons on that port over the trial. All other signs are unrestricted. Keep both polarities. Under the null each observed sign is conditionally fair given the entire permitted past and the port chosen before this sign. Fair unconditioned frequencies alone are insufficient.
+* The first task excludes **all** promised paths, never excluding one if the promise holds. A path is still possible at the deadline if at least one signed route is compatible. This is a conservative classification. A surviving possibility is not a discovery.
+* Predict the following exact optimal null survival probability at deadline $T$. For one independent fair stream, let $L_e$ be the time to see at least $e+1$ of each sign. Predict $P(\sum_{i=1}^m L_{e,i}>T)$ for independent copies, even against adaptive or randomized policies. For $e=0$ predict $P(\mathrm{Binomial}(T-m,1/2)<m)$ for $T\ge m$. A receiver operating in physical address order should need just the current address and two saturating counters. Compare schedules fixed before measurement, including the best allocation when $e=0$. Test repeated, highly correlated and prewritten independent coins.
+* Compute first deadlines at 1% for $m=1,2,3,4,8,16,32,64$ and $e=0,1,2,4,8$. Verify small cases by direct trajectories and by a separate finite decision search over every possible next port. Challenge the hypothesis that sharing probes evenly is as good as feedback. Check the original [intervention](../mark_study.py) at its issued inputs. Keep each historical failure in the [earlier ledger](../runs.md).
+* Next separate this task from naming a port, predicting a held-out reading and physically determining the origin of the information. Test a genuine store, a late fair influence, an independent hidden bypass, a common cause and a direct signal from the probe. Debit timing, routing, blanks, clock and restoration. Distinguish passive inspection of a carrier through a classical contact from deliberately writing a tag into the carrier. Neither is free access to the world state.
+
+Only a bounded detector class and a stated conditional alternative are at stake. In particular a prewritten source can be conditionally fair to an embedded observer.
