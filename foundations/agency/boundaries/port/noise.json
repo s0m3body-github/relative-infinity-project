@@ -1,0 +1,1888 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/boundaries/port/noise_study.py": "bfdfab8feddc15449fc7a872b40d8a18bb641edc40bbaab15e8951afde2606e7",
+    "foundations/agency/boundaries/port/protocol.md": "0f12795a7215494790e187c3e21b74371aaa55249371726b5d0218f173eb8d20",
+    "foundations/agency/boundaries/port/test_noise.py": "c622199656fe22e80af9eca92467f6dc1fcf1873990c6e458b6f6c21c5baf075",
+    "foundations/agency/boundaries/port/noise.py": "41e98f534e2284bb3ff992f479a62ea94eacfc97bb635e0be9955ba4cb400692",
+    "foundations/agency/boundaries/port/wire.py": "45c41fb86ac7288c4746d0270de058062f76486e4b265d94bff0af32dda3a617",
+    "foundations/agency/boundaries/port/wire.json": "fe341c6c73bb37a327d134e95b7d305ee2fcf375ec582044109f6437c10d4bbe",
+    "rip_queue/studies/agency-return.json": "bec5cc0480130048fef0ed4c91c67cfebe4331b6ffb6031960847f3aad9cb68e",
+    "rip_queue/recipes/agency-return-run.json": "49e6597049be58c46fde4bf8fcf784409dec015dcf13e03452af47bbde1d9f60",
+    "rip_queue/recipes/agency-return-score.json": "59cd1c9a5a4157e3b028a9611d7a1fd87b33dd5d7caeb059f5d5e44c8440d146"
+  },
+  "inputs": {
+    "00825c6b769a4042a73b8286ba6d6fd1": "cf6a280ff46f8f4ae3d883f2dac5c0997123f7962cd1f4e60890c26c8455dd9a",
+    "038ae02f90534246ab39f15a86514770": "d08415694a84f9d32b068e4f04086945f38757b8aeda3497a4a8f81057cdc251",
+    "09faf4d6b42b4dd788b9596985264329": "2da0bc088bb4416ef8e1e8fc8263ab8205c9192bd56f225f3471950b91d03fbf",
+    "0f76a809ab794cf79c29470bd7e8a828": "df5275a2a94cf173e7f6f6d5294326a125065e514d73464427989d9b761b1353",
+    "10bb5bdb292348188156137bc3584692": "094a178bc07d7348f7836e9c4cf833a0743298e5215160941573f649d392a95f",
+    "12c8911880d04feab0cdcf6197ce2e4c": "b193018cec2e22f2025da9af157dd663760c72707363671fccf9d69015606663",
+    "2349e7b6443b4565b77b259777c41bd1": "a3fc4a850d91353614a07f4f500a5c07e0821c5e5158247fdbc4d29a34d1e2d0",
+    "2e2572903c2240c099167d2d988318d8": "955d1487edd86b8643ec939d5a135b866d8499732278a37e3ab0f34af5a0dbab",
+    "3b550ec53b804debb3ef84a76534297a": "e89c660a6e7d4adb60dd59a5d84b67a3a3e8e804a801170d06da2ee50db554c0",
+    "3f7d7bb5e1cd4ddbb8e03d9bcc6b4088": "bc5944c01761bc3761fdbb41e08d57797e9efc6bcc4c066fb7da64a5a5a89764",
+    "408f8c99ed304d34b62d6aa318aae758": "8c69167dce62724945ac153135ce7a404f811ed3a5013df9b6134541b61122c4",
+    "425f28765ce24156a67165d431959cfe": "1377f9e9e2a78376f8f4eb0dd5d4aedcc6f05797444166357414927a48fde9b7",
+    "43fba79b45774fb5a51bdae370041884": "fe8168ba19f845b912d27efb85c6ecabb25ec8fd3bd9adc51c0fa7168acc2e36",
+    "4d7c06dadd0f4d3184e5ec9abdadb72c": "a14ab96b3e1819037e5eaa20b733ada6652d5c2da287c509de8b660f5540d5f1",
+    "5905c8ca437e4df4a3e34ac36104b210": "e5037c4b41ee1752c578b4a6f1be48c59581a64275900a299c977a865ad33993",
+    "5be238f23f744f829f5b2da0efcee56e": "6a154cb31d8bec6811eaf7ba7d33414083a2b8bf0cdb366d8b41371e096395c3",
+    "62fb1b53329e4661b4dd2eda17f93c3d": "efd23b700fa795322a35dcb5ca603daf9210295fc1c385c7b77fec7c37894bcb",
+    "75d2a1e3e5874ef1a861f28d86beeb5c": "f57cd27a9455caede27dd50f5aa293f2a3abe9fd4e097c38332a0181e0a653e2",
+    "7bf66968033649f58fd36389080c6c40": "59baa38289bad0101200a1f5d670f5cff7c31de92382a424eee0590876bc1730",
+    "80284306ea4b4fad8a878b3ae5cf5477": "6e8d97d15cb5bf1647056b86778ec6da274c82e637359a2432dfae7ce3e0b515",
+    "81ce136f59a0485289de79c3bb5e8e8e": "aa4d8446d287505405d9b3e20fd96623a804479a6dfe6ee32e97378f52eb0aa0",
+    "8e2469b4f4c94b1c8b5cd3e52a5c416f": "a139de7afdaadba34f3de98b09bc5a8e60b1755207f70cb40b592f4bafe3a62c",
+    "93de42bc3f054fe7ab2b945d50be85f6": "4d5b4e188106f1683f56634034e1303bc27f90332bc3b6848a4d13ebc274ebc3",
+    "959fe05c8f1b4690986015bdd771d50b": "f72d0dec61ce545c911def48bf451480c0e8f9b25e223236350a7045f282b46c",
+    "a12bb1306b3d4a04bb3570f6f89519d7": "2b315eec02c2e190b3301bfa9145db6a0266da494e75dadbea46ab39dc216255",
+    "a18b5b15b4b14d04b79a4a8c149b0d7a": "4bec273a17cfbae7db32c2e2391278caeadcb5e300bd49d9940e40b9fd0880fd",
+    "a8c802136cfa4f5f885566fd5a41ff99": "958a2a180a716bf800493f64b79ca5ea864bb2fac1d5340c0f14d89034e8a8dc",
+    "b11418621c9a4fbfbf25059a86071866": "49f6cd75933af99da3db6190c10ce473d3fef4c28fcdda2e7a8f87729d6c9266",
+    "b895e8bbfb6b419095c3404486853b8b": "b6f30c3691f51d62fb5cb82b4b5b3532fe28c148ad8e5c3a49fbbecfacff1186",
+    "b8d685faf11943dca3a1ec0f521ba36d": "b152bb0c2c82b2ec12f09b10b755db0757b0acfbaf13e8adc8fe4f56dafc54fa",
+    "c4c6a1d1c1d14cf8930b453d26af702e": "8447f304c63d2d0de90ef083f56035c367bf01969b897a19cae03804c31b33a3",
+    "ce509b9377304a66aa2e23ed71d3821c": "63256bcf95b4129fdc867dcdf656fad2f9da90234336db6a27d544f61afff464",
+    "d1c7a93639fb4af18153dd9635f74495": "95f9625637a9ca030147914f0306baf9afc9172053e642967f28eab8e0fe08fc",
+    "d832281c814c4b1c829ade2180fae463": "3be578f13c3da7f4d05fa1bf23334d3e43287c11c4e4af8d729d70f04c5e3516",
+    "f0bef0709d064a708ae29082b0ad5165": "86de76a0f41c18f1e24d4fbf19c79949f8101154fd283103e2581366f02277e3",
+    "f2ce10b3fc834c918cf5c3cafb803087": "fdcd16e7f546b5421f3a64b609c8fba085acf884423ea3f18f3a0d3d3866641c"
+  },
+  "results": {
+    "6": {
+      "profile": {
+        "n": 6,
+        "ranks": [
+          8,
+          10
+        ],
+        "pooled": [
+          4,
+          4
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 6,
+          "deadline": 6,
+          "wrong": 0,
+          "samples": 108,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 6,
+          "deadline": 8,
+          "wrong": 0,
+          "samples": 132,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 6,
+          "deadline": 12,
+          "wrong": 0,
+          "samples": 180,
+          "double_hit": 54,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "64": {
+      "profile": {
+        "n": 64,
+        "ranks": [
+          124,
+          126
+        ],
+        "pooled": [
+          62,
+          62
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 64,
+          "deadline": 64,
+          "wrong": 0,
+          "samples": 804,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 64,
+          "deadline": 66,
+          "wrong": 0,
+          "samples": 828,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 64,
+          "deadline": 128,
+          "wrong": 0,
+          "samples": 1572,
+          "double_hit": 402,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "44": {
+      "profile": {
+        "n": 44,
+        "ranks": [
+          84,
+          86
+        ],
+        "pooled": [
+          42,
+          42
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 44,
+          "deadline": 44,
+          "wrong": 0,
+          "samples": 564,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 44,
+          "deadline": 46,
+          "wrong": 0,
+          "samples": 588,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 44,
+          "deadline": 88,
+          "wrong": 0,
+          "samples": 1092,
+          "double_hit": 282,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "12": {
+      "profile": {
+        "n": 12,
+        "ranks": [
+          20,
+          22
+        ],
+        "pooled": [
+          10,
+          10
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 12,
+          "deadline": 12,
+          "wrong": 0,
+          "samples": 180,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 12,
+          "deadline": 14,
+          "wrong": 0,
+          "samples": 204,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 12,
+          "deadline": 24,
+          "wrong": 0,
+          "samples": 324,
+          "double_hit": 90,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "42": {
+      "profile": {
+        "n": 42,
+        "ranks": [
+          80,
+          82
+        ],
+        "pooled": [
+          40,
+          40
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 42,
+          "deadline": 42,
+          "wrong": 0,
+          "samples": 540,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 42,
+          "deadline": 44,
+          "wrong": 0,
+          "samples": 564,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 42,
+          "deadline": 84,
+          "wrong": 0,
+          "samples": 1044,
+          "double_hit": 270,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "128": {
+      "profile": {
+        "n": 128,
+        "ranks": [
+          252,
+          254
+        ],
+        "pooled": [
+          126,
+          126
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 128,
+          "deadline": 128,
+          "wrong": 0,
+          "samples": 1572,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 128,
+          "deadline": 130,
+          "wrong": 0,
+          "samples": 1596,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 128,
+          "deadline": 256,
+          "wrong": 0,
+          "samples": 3108,
+          "double_hit": 786,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "26": {
+      "profile": {
+        "n": 26,
+        "ranks": [
+          48,
+          50
+        ],
+        "pooled": [
+          24,
+          24
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 26,
+          "deadline": 26,
+          "wrong": 0,
+          "samples": 348,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 26,
+          "deadline": 28,
+          "wrong": 0,
+          "samples": 372,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 26,
+          "deadline": 52,
+          "wrong": 0,
+          "samples": 660,
+          "double_hit": 174,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "38": {
+      "profile": {
+        "n": 38,
+        "ranks": [
+          72,
+          74
+        ],
+        "pooled": [
+          36,
+          36
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 38,
+          "deadline": 38,
+          "wrong": 0,
+          "samples": 492,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 38,
+          "deadline": 40,
+          "wrong": 0,
+          "samples": 516,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 38,
+          "deadline": 76,
+          "wrong": 0,
+          "samples": 948,
+          "double_hit": 246,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "20": {
+      "profile": {
+        "n": 20,
+        "ranks": [
+          36,
+          38
+        ],
+        "pooled": [
+          18,
+          18
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 20,
+          "deadline": 20,
+          "wrong": 0,
+          "samples": 276,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 20,
+          "deadline": 22,
+          "wrong": 0,
+          "samples": 300,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 20,
+          "deadline": 40,
+          "wrong": 0,
+          "samples": 516,
+          "double_hit": 138,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "96": {
+      "profile": {
+        "n": 96,
+        "ranks": [
+          188,
+          190
+        ],
+        "pooled": [
+          94,
+          94
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 96,
+          "deadline": 96,
+          "wrong": 0,
+          "samples": 1188,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 96,
+          "deadline": 98,
+          "wrong": 0,
+          "samples": 1212,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 96,
+          "deadline": 192,
+          "wrong": 0,
+          "samples": 2340,
+          "double_hit": 594,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "58": {
+      "profile": {
+        "n": 58,
+        "ranks": [
+          112,
+          114
+        ],
+        "pooled": [
+          56,
+          56
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 58,
+          "deadline": 58,
+          "wrong": 0,
+          "samples": 732,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 58,
+          "deadline": 60,
+          "wrong": 0,
+          "samples": 756,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 58,
+          "deadline": 116,
+          "wrong": 0,
+          "samples": 1428,
+          "double_hit": 366,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "56": {
+      "profile": {
+        "n": 56,
+        "ranks": [
+          108,
+          110
+        ],
+        "pooled": [
+          54,
+          54
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 56,
+          "deadline": 56,
+          "wrong": 0,
+          "samples": 708,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 56,
+          "deadline": 58,
+          "wrong": 0,
+          "samples": 732,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 56,
+          "deadline": 112,
+          "wrong": 0,
+          "samples": 1380,
+          "double_hit": 354,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "60": {
+      "profile": {
+        "n": 60,
+        "ranks": [
+          116,
+          118
+        ],
+        "pooled": [
+          58,
+          58
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 60,
+          "deadline": 60,
+          "wrong": 0,
+          "samples": 756,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 60,
+          "deadline": 62,
+          "wrong": 0,
+          "samples": 780,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 60,
+          "deadline": 120,
+          "wrong": 0,
+          "samples": 1476,
+          "double_hit": 378,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "10": {
+      "profile": {
+        "n": 10,
+        "ranks": [
+          16,
+          18
+        ],
+        "pooled": [
+          8,
+          8
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 10,
+          "deadline": 10,
+          "wrong": 0,
+          "samples": 156,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 10,
+          "deadline": 12,
+          "wrong": 0,
+          "samples": 180,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 10,
+          "deadline": 20,
+          "wrong": 0,
+          "samples": 276,
+          "double_hit": 78,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "8": {
+      "profile": {
+        "n": 8,
+        "ranks": [
+          12,
+          14
+        ],
+        "pooled": [
+          6,
+          6
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 8,
+          "deadline": 8,
+          "wrong": 0,
+          "samples": 132,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 8,
+          "deadline": 10,
+          "wrong": 0,
+          "samples": 156,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 8,
+          "deadline": 16,
+          "wrong": 0,
+          "samples": 228,
+          "double_hit": 66,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "30": {
+      "profile": {
+        "n": 30,
+        "ranks": [
+          56,
+          58
+        ],
+        "pooled": [
+          28,
+          28
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 30,
+          "deadline": 30,
+          "wrong": 0,
+          "samples": 396,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 30,
+          "deadline": 32,
+          "wrong": 0,
+          "samples": 420,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 30,
+          "deadline": 60,
+          "wrong": 0,
+          "samples": 756,
+          "double_hit": 198,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "32": {
+      "profile": {
+        "n": 32,
+        "ranks": [
+          60,
+          62
+        ],
+        "pooled": [
+          30,
+          30
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 32,
+          "deadline": 32,
+          "wrong": 0,
+          "samples": 420,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 32,
+          "deadline": 34,
+          "wrong": 0,
+          "samples": 444,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 32,
+          "deadline": 64,
+          "wrong": 0,
+          "samples": 804,
+          "double_hit": 210,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "24": {
+      "profile": {
+        "n": 24,
+        "ranks": [
+          44,
+          46
+        ],
+        "pooled": [
+          22,
+          22
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 24,
+          "deadline": 24,
+          "wrong": 0,
+          "samples": 324,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 24,
+          "deadline": 26,
+          "wrong": 0,
+          "samples": 348,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 24,
+          "deadline": 48,
+          "wrong": 0,
+          "samples": 612,
+          "double_hit": 162,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "22": {
+      "profile": {
+        "n": 22,
+        "ranks": [
+          40,
+          42
+        ],
+        "pooled": [
+          20,
+          20
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 22,
+          "deadline": 22,
+          "wrong": 0,
+          "samples": 300,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 22,
+          "deadline": 24,
+          "wrong": 0,
+          "samples": 324,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 22,
+          "deadline": 44,
+          "wrong": 0,
+          "samples": 564,
+          "double_hit": 150,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "18": {
+      "profile": {
+        "n": 18,
+        "ranks": [
+          32,
+          34
+        ],
+        "pooled": [
+          16,
+          16
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 18,
+          "deadline": 18,
+          "wrong": 0,
+          "samples": 252,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 18,
+          "deadline": 20,
+          "wrong": 0,
+          "samples": 276,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 18,
+          "deadline": 36,
+          "wrong": 0,
+          "samples": 468,
+          "double_hit": 126,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "16": {
+      "profile": {
+        "n": 16,
+        "ranks": [
+          28,
+          30
+        ],
+        "pooled": [
+          14,
+          14
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 16,
+          "deadline": 16,
+          "wrong": 0,
+          "samples": 228,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 16,
+          "deadline": 18,
+          "wrong": 0,
+          "samples": 252,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 16,
+          "deadline": 32,
+          "wrong": 0,
+          "samples": 420,
+          "double_hit": 114,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "4": {
+      "profile": {
+        "n": 4,
+        "ranks": [
+          4,
+          6
+        ],
+        "pooled": [
+          2,
+          2
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 4,
+          "deadline": 4,
+          "wrong": 0,
+          "samples": 84,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 4,
+          "deadline": 6,
+          "wrong": 0,
+          "samples": 108,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 4,
+          "deadline": 8,
+          "wrong": 0,
+          "samples": 132,
+          "double_hit": 42,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "62": {
+      "profile": {
+        "n": 62,
+        "ranks": [
+          120,
+          122
+        ],
+        "pooled": [
+          60,
+          60
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 62,
+          "deadline": 62,
+          "wrong": 0,
+          "samples": 780,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 62,
+          "deadline": 64,
+          "wrong": 0,
+          "samples": 804,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 62,
+          "deadline": 124,
+          "wrong": 0,
+          "samples": 1524,
+          "double_hit": 390,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "tests": {
+      "tests": 2,
+      "flags": []
+    },
+    "46": {
+      "profile": {
+        "n": 46,
+        "ranks": [
+          88,
+          90
+        ],
+        "pooled": [
+          44,
+          44
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 46,
+          "deadline": 46,
+          "wrong": 0,
+          "samples": 588,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 46,
+          "deadline": 48,
+          "wrong": 0,
+          "samples": 612,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 46,
+          "deadline": 92,
+          "wrong": 0,
+          "samples": 1140,
+          "double_hit": 294,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "256": {
+      "profile": {
+        "n": 256,
+        "ranks": [
+          508,
+          510
+        ],
+        "pooled": [
+          254,
+          254
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 256,
+          "deadline": 256,
+          "wrong": 0,
+          "samples": 3108,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 256,
+          "deadline": 258,
+          "wrong": 0,
+          "samples": 3132,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 256,
+          "deadline": 512,
+          "wrong": 0,
+          "samples": 6180,
+          "double_hit": 1554,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "14": {
+      "profile": {
+        "n": 14,
+        "ranks": [
+          24,
+          26
+        ],
+        "pooled": [
+          12,
+          12
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 14,
+          "deadline": 14,
+          "wrong": 0,
+          "samples": 204,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 14,
+          "deadline": 16,
+          "wrong": 0,
+          "samples": 228,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 14,
+          "deadline": 28,
+          "wrong": 0,
+          "samples": 372,
+          "double_hit": 102,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "54": {
+      "profile": {
+        "n": 54,
+        "ranks": [
+          104,
+          106
+        ],
+        "pooled": [
+          52,
+          52
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 54,
+          "deadline": 54,
+          "wrong": 0,
+          "samples": 684,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 54,
+          "deadline": 56,
+          "wrong": 0,
+          "samples": 708,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 54,
+          "deadline": 108,
+          "wrong": 0,
+          "samples": 1332,
+          "double_hit": 342,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "40": {
+      "profile": {
+        "n": 40,
+        "ranks": [
+          76,
+          78
+        ],
+        "pooled": [
+          38,
+          38
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 40,
+          "deadline": 40,
+          "wrong": 0,
+          "samples": 516,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 40,
+          "deadline": 42,
+          "wrong": 0,
+          "samples": 540,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 40,
+          "deadline": 80,
+          "wrong": 0,
+          "samples": 996,
+          "double_hit": 258,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "28": {
+      "profile": {
+        "n": 28,
+        "ranks": [
+          52,
+          54
+        ],
+        "pooled": [
+          26,
+          26
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 28,
+          "deadline": 28,
+          "wrong": 0,
+          "samples": 372,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 28,
+          "deadline": 30,
+          "wrong": 0,
+          "samples": 396,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 28,
+          "deadline": 56,
+          "wrong": 0,
+          "samples": 708,
+          "double_hit": 186,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "34": {
+      "profile": {
+        "n": 34,
+        "ranks": [
+          64,
+          66
+        ],
+        "pooled": [
+          32,
+          32
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 34,
+          "deadline": 34,
+          "wrong": 0,
+          "samples": 444,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 34,
+          "deadline": 36,
+          "wrong": 0,
+          "samples": 468,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 34,
+          "deadline": 68,
+          "wrong": 0,
+          "samples": 852,
+          "double_hit": 222,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "48": {
+      "profile": {
+        "n": 48,
+        "ranks": [
+          92,
+          94
+        ],
+        "pooled": [
+          46,
+          46
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 48,
+          "deadline": 48,
+          "wrong": 0,
+          "samples": 612,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 48,
+          "deadline": 50,
+          "wrong": 0,
+          "samples": 636,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 48,
+          "deadline": 96,
+          "wrong": 0,
+          "samples": 1188,
+          "double_hit": 306,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "36": {
+      "profile": {
+        "n": 36,
+        "ranks": [
+          68,
+          70
+        ],
+        "pooled": [
+          34,
+          34
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 36,
+          "deadline": 36,
+          "wrong": 0,
+          "samples": 468,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 36,
+          "deadline": 38,
+          "wrong": 0,
+          "samples": 492,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 36,
+          "deadline": 72,
+          "wrong": 0,
+          "samples": 900,
+          "double_hit": 234,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "512": {
+      "profile": {
+        "n": 512,
+        "ranks": [
+          1020,
+          1022
+        ],
+        "pooled": [
+          510,
+          510
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 512,
+          "deadline": 512,
+          "wrong": 0,
+          "samples": 6180,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 512,
+          "deadline": 514,
+          "wrong": 0,
+          "samples": 6204,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 512,
+          "deadline": 1024,
+          "wrong": 0,
+          "samples": 12324,
+          "double_hit": 3090,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "50": {
+      "profile": {
+        "n": 50,
+        "ranks": [
+          96,
+          98
+        ],
+        "pooled": [
+          48,
+          48
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 50,
+          "deadline": 50,
+          "wrong": 0,
+          "samples": 636,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 50,
+          "deadline": 52,
+          "wrong": 0,
+          "samples": 660,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 50,
+          "deadline": 100,
+          "wrong": 0,
+          "samples": 1236,
+          "double_hit": 318,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "52": {
+      "profile": {
+        "n": 52,
+        "ranks": [
+          100,
+          102
+        ],
+        "pooled": [
+          50,
+          50
+        ],
+        "defects": [
+          0,
+          2
+        ],
+        "success": [
+          7,
+          8
+        ],
+        "flags": []
+      },
+      "trials": [
+        {
+          "n": 52,
+          "deadline": 52,
+          "wrong": 0,
+          "samples": 660,
+          "double_hit": 18,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 52,
+          "deadline": 54,
+          "wrong": 0,
+          "samples": 684,
+          "double_hit": 30,
+          "two_read_and_errors": 24,
+          "flags": []
+        },
+        {
+          "n": 52,
+          "deadline": 104,
+          "wrong": 0,
+          "samples": 1284,
+          "double_hit": 330,
+          "two_read_and_errors": 24,
+          "flags": []
+        }
+      ],
+      "flags": []
+    }
+  },
+  "audit": {
+    "tests": 2,
+    "lengths": 35,
+    "trials": 105,
+    "samples": 102828,
+    "double_hits": 14586,
+    "wrong": 0,
+    "flags": []
+  },
+  "flags": {}
+}

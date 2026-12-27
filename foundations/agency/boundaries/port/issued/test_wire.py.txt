@@ -1,0 +1,39 @@
+from unittest import TestCase
+from . import wire as w
+
+
+class Wire(TestCase):
+    def test_first_signal(self):
+        for n in (4,6,10):
+            for memory in (0,1):
+                a = w.trace(w.World("arms",n,memory),[(1,0)]+[(0,0)]*(2*n))
+                b = w.trace(w.World("through",n,memory),[(1,0)]+[(0,0)]*(2*n))
+                self.assertEqual(a[:n],b[:n])
+                self.assertEqual(w.plus(a[n],b[n]),(1,1))
+                self.assertEqual(list(map(w.pool,a)),list(map(w.pool,b)))
+
+    def test_matched_port(self):
+        for kind,index in (("arms",0),("through",1)):
+            for n in (4,6):
+                world = w.World(kind,n,1)
+                pilot = [(1,0),(0,1),(1,1)]+[(0,0)]*16
+                baseline = w.circuit(world,pilot)
+                self.assertTrue(all(v==(0,0) for v in baseline[:n]))
+                self.assertEqual([x[index] for x in baseline[n:]],[x[0] for x in pilot[:-n]])
+
+    def test_sink(self):
+        sink = w.World("sink",8,1)
+        self.assertEqual(w.trace(sink,[(1,0)]*11),[(0,0)]*11)
+        self.assertTrue(sink.changed)
+        with self.assertRaises(ValueError):
+            w.World("arms",5,0)
+
+    def test_inverse(self):
+        for kind in ("arms","through"):
+            world = w.World(kind,8,1)
+            saved = world.layers()
+            for u in [(1,1),(0,1),(1,0)]:
+                world.step(u)
+            for u in [(1,0),(0,1),(1,1)]:
+                world.step(u,backwards=True)
+            self.assertEqual(world.layers(),saved)

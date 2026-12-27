@@ -1,0 +1,3266 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/boundaries/port/watch_study.py": "6b8cb626d9f615cc88564051e26994152052a41f4ff62b8188117387ec03c48d",
+    "rip_queue/studies/agency-watch.json": "3d749969c9ff207a2694ac7c54fa419378e1eee8670d98c56e50ffdc50898f4d",
+    "rip_queue/recipes/agency-watch-run.json": "ccb15df02bc5d98d1ea307893ce8066dbbe026b4ae3c971039ca056a767dd57a",
+    "rip_queue/recipes/agency-watch-score.json": "d66610bcf3c822907a5b760e5c395fcc9f466b309d18810be202b147044dedee",
+    "foundations/agency/boundaries/port/watch-protocol.md": "4632ce733a72eef99100e40eaebc44dabcc8a65bca573e2b632a9353de034340",
+    "foundations/agency/boundaries/port/watch.py": "81a01a8523401b178034d2a3607c0ea53e98b501d272c305f07a1591e6397923",
+    "foundations/agency/boundaries/port/test_watch.py": "44b6a6055341b6469ba5ea1bb5ee8e73c9b30003094268d0bd628388c77355b7",
+    "foundations/agency/boundaries/port/protocol.md": "0f12795a7215494790e187c3e21b74371aaa55249371726b5d0218f173eb8d20",
+    "foundations/agency/boundaries/port/wire.py": "45c41fb86ac7288c4746d0270de058062f76486e4b265d94bff0af32dda3a617",
+    "foundations/agency/boundaries/port/test_wire.py": "07aa02a1e5cbff1297fe80f963ad59f0aad910da867b2978c044e4241f3078d5",
+    "foundations/agency/boundaries/port/wire_study.py": "42221cc3ab16a9200c3c11486c60c288a12551da2036843f485add57619e7ba6",
+    "foundations/agency/boundaries/port/learn.py": "b4779053396c446dd8b3df337bdc3c5b9dc9f7d49c1f81fa162fb130dd41a9ec",
+    "foundations/agency/boundaries/port/learn_study.py": "540b6b2feb934650f236e470f34aac776c9c8b10caf1749cec4ab1827faba0a5",
+    "foundations/agency/boundaries/port/test_learn.py": "274fdf5d41486a73c0c2db583e4e9efcdefedd1ccd70a30ef48d29438e74484d",
+    "foundations/agency/boundaries/port/test_noise.py": "c622199656fe22e80af9eca92467f6dc1fcf1873990c6e458b6f6c21c5baf075",
+    "foundations/agency/boundaries/port/noise.py": "41e98f534e2284bb3ff992f479a62ea94eacfc97bb635e0be9955ba4cb400692",
+    "foundations/agency/boundaries/port/noise.json": "923f43544988610378fbc42de2646e3fa43f639bf31b8464aad51eb681358abe",
+    "foundations/agency/boundaries/path.json": "a3ebc512cff2812dfcbb99e6cba31b68710afb7923cb9e2c1e17b9d0571e63b2",
+    "foundations/agency/boundaries/path_study.py": "01eb8d6647f45640a8143b90d321598729d52abef10513f0562d183c50df9e2e",
+    "foundations/agency/boundaries/protocol.md": "2069045696927c95e3a7b6576e4b48188a5df63e639cc57f20ce1b02cdec70ec",
+    "foundations/agency/boundaries/path.py": "85e584f422a137ea052b0b87b8166f59558593b8fe4c9543be89aae90b5bffa6",
+    "foundations/agency/boundaries/test_path.py": "51238e9bf751cb9f859cacfa446e51649ba3a9c2b259b4a61b8ae2ac3d9b6457",
+    "rip_queue/studies/agency-path.json": "4b1de886d5da30428e8a661c09abf9c2194ad81dd9de47acc7eaa9016b7de9be",
+    "rip_queue/recipes/agency-path-run.json": "a874baae558ab1db90ac25163bdba5030f1a97f16da412b864ae3a37cb83a487",
+    "rip_queue/recipes/agency-path-score.json": "292e6ad5bd826aefc9ebe604b18b0317e460b39f2aa89195478e47aa75fd0c01",
+    "foundations/agency/boundaries/recorder.json": "2946b7d7ddb79a2dff7e18085d051d85a7ff9b30d3851661fc57f07f11be8458",
+    "foundations/agency/boundaries/recorder_study.py": "7591b4811759b42aaf553dbd36409b44649adcc122059169da2147d3b099caa0",
+    "foundations/agency/boundaries/recorder.py": "a6f61aa3df29f2a8c6d5534493157331329af1201a34df52259c7437727f7f2d",
+    "foundations/agency/boundaries/test_recorder.py": "705d913ddc1f364fd945da2df5ef176da6d5050593a21320ca883d6d5aeb600e",
+    "rip_queue/studies/agency-recorder.json": "8091c01e0b31800a4ce3777658b4a134803f6b509a1e59a0982b07d9d4a15f4c",
+    "rip_queue/recipes/agency-recorder-run.json": "966a381543edb31f56cb24ff996ff871b765f15c5296b16ab3fa3ea09017c1e1",
+    "rip_queue/recipes/agency-recorder-score.json": "f08a923d67b7e90e2385c1d3541fe5cbbb75155f60792c34a6b6813c5d2aca0f",
+    "foundations/agency/boundaries/issued/contacts.json": "0340621e9ffe9142607f0df4efb9b64868fcd4dfe2816b6b831747b1ec0567dc",
+    "foundations/agency/boundaries/contacts_study.py": "81c65589d7d40656444b2be33a08dfe4349bf72c7a15212b57cec0ad44bb8ec3",
+    "foundations/agency/boundaries/contacts.py": "3a1a0abb87df50bb483ee622a3837f4dde9020c21d2142929ac79c7c1b6d3b8d",
+    "foundations/agency/boundaries/test_contacts.py": "970083530ff127df1e17c5a4525a12a59d52163292aaa404fa2cc8940cbe686f",
+    "rip_queue/studies/agency-contacts.json": "509ab1c97af75df8832e91515db8fb518e8091873b88fa8300c53f37204d2ad4",
+    "rip_queue/recipes/agency-contacts-run.json": "64b4f57e3cd2a298e72a071eb4a8528931c44365d92074ecccab076ae6ce7d04",
+    "rip_queue/recipes/agency-contacts-score.json": "fecc8bf01bc3a638605bfc7fd6d81f6c89a0070217aa2ca0df4af4c6e82379d7"
+  },
+  "inputs": {
+    "003789fdbfa24fc8b4cfe47e70fcce13": "875bfae210e182e43fc8866906254d64631588fb717d01543748d6af59f881a9",
+    "009943c163c245f49923d15e0cc5cda6": "24bf53eb3310b10c8a6608c82f09b8bf92736a8c75c2fac424488dd117779ea6",
+    "010c43d029d94050b9e4ed0bf09874d9": "3ad5b4da51780acd0af9371a8aab421afa4393fbc889c64b04d81a8bbffb9926",
+    "03fb2427ab354ba699828018a1b0bbe1": "0ca5c7d932493fe62f9dd7220ec5edb40651ef5979693cfa1f453da8169f0877",
+    "0a04b1546c304d74a41c3ed5d620f90e": "3fc403cb4866d5a1bb52c3735e4f7b5b46306faaf5195738cea5e85f980d57ba",
+    "0ca0dfd6b2254e2b96574651e378d007": "ccd94ede46fec640cd6c94eded7ddb810305854fe61d8ead8e31804d53015a19",
+    "13b1ec9811e7499c912caaba313c07b8": "f25f5781a5365f27d8484600ae5e298e6f66839d5271d7bb6fe639120bea4771",
+    "161dd28ac31d489bb2d8698fea1415ba": "8c3754a9a3d5bf81ce77d5661feefb2ccfea93bf6b9a9a153f432253346c9d49",
+    "17301c44a66a4a1f99d4e9583b8e090c": "c2070e656a1195d22d2866c7bf16daa37651760e9b33b57c59e32f3d761a1d80",
+    "2082727226b84a109a4158788b3307a2": "8baf1f72ae82d5005f5b409fd87fb40f29efba6e3a954c5a5dd54bb1037e4b05",
+    "20d8224ea6eb4a489a4f909f065c684d": "4a498bcda6f1ed70edfb67cd04d76f56b2ec3c7d71a66bc418d5432c7429b48c",
+    "219fdea6de5549d9877eb18ff00d0416": "6f48111b6a0e5a9edda3a6a1b3f87e17f963c02168e7dd11e48534fedc1a2883",
+    "22372312cac44036bb7b2e87a50d8f46": "e2b0a5a4862d47217b3e7b5c95d8a34a128d808f10ef5e40fcefbe7b4f9b1e4f",
+    "22bca96c655d4d2fb0abad6a790afa1b": "b2ce875290ad6ebc915f174920b5e868c12b608bdcc894f6ead518d9f13c7cae",
+    "306743e720c64e9c8f8ab93d64f7954c": "0cffcc66f65d4cf506ebfffa4a1b232e980955ffcade431bde088f3e14b1bfff",
+    "34fe80d51dae4c16b638890b9498868e": "51f09cec90d34c5a85718354da0dda729af39c19df00d3d35350191e9ed52293",
+    "3609085d0b084ba8b93f61b723bc65ec": "5982dea7a5b53c34672a75eec679a62916ea15d195243c9769893b4b4ea22f90",
+    "38e8767f7c624b58875c6211c22c6c3c": "4d926697d0cbec69b438a5b09748e77ef27566c3e1f8a2955f65e5588d75d35d",
+    "398b7a1f771c4f70b15297be5eaba486": "187c0400bd39cc7e76656b183b177022cf8efadf9769d7b77ebb357375d1aa9f",
+    "448bb703875c4a209c16a5b6a868da6b": "ecbadf860d416d2a55f6132f4258dcf0f5691ade885fe608f37cd6bee1793c1c",
+    "4aee48e85e21441eaad0853fe7f2ed04": "08fda598d57a15a52dad9e0a823bff2b6a95291128dfe94edf7d1c9be61c9177",
+    "4cd030195f2543f0846ff37e574816b3": "14066f2c02c6eacc26fb7a36640f84f8fd454572fa3e5ff52a3217949a703857",
+    "5016349cf3674570b831e11ce5adf1ad": "6b686e9451e704f1c9e40a2782b7784425db010c6b58cee781474cbb7b5390e1",
+    "5764633f29a7481a899e78e6b32d351e": "d2afa6da7c2054a34873b743ff6c36bdba8b9ee80a6dc6e61c6a5050bb397dc2",
+    "58c10d1a196f43bd853af41fad491a0f": "85d7fcd66263c39e6e28f8a53f53f4945f5e1950c7d3ff8f1d244187e3e1b106",
+    "5e625f742e724bb2967783b2488ce183": "65f911b6b1aa88892d0198da0ad01308d395f0c279def59daf1c06fbcc0392b7",
+    "6270aaafc7ee45209303730b8015dab9": "7f144a71112a463103d6256dbe9250ece24a9f505913ba5eaf276f42f0cd1a6c",
+    "627db54188b54ad7b0a72637ebb8cd84": "56d1f0266524bfeb7d2b8c7a3211e6229359eb55da9da0342ea524cbf3375098",
+    "633e6bce80d44736920d5f99c5ce683f": "16a9213182a74e1107a10510924a94dba8737e81f47897bbe19227131eeea5e1",
+    "67f9669bb0a54012802a444162bdf732": "316fc34c97fc5a542af35125684466d6310e78f287caa865b6b8523bb4f3a66a",
+    "6efba3de821f4d7985d4710625a11aaa": "2651b7d3d4fd140110ddea3372b5a8294c9631713793e6a7ab1816107c800be9",
+    "74e03a30c2ed4ffd8ff3b96e3bc40a4e": "c7c5f3aefb27aceebbfa60846c964a23ec4e637f4e760959ede41fe1d25ac32f",
+    "7575cf60461d48578ab5357f6e88896a": "0d5d0e4994364c6546a78b7989f75a6305b8aba59fc2c73d29f8f528f27d68e1",
+    "76eb372e7e5c460abd74897e9548d9c4": "dd9a8a5d8f3862a5df6c2cc5f644024de632114a9bf1771da6419964abfdc75f",
+    "7820de44af0a4741a43a408ed3abd670": "ee631c28988cb74041a443abe14096b11da7245c83c93e96237b0c29941f40d7",
+    "7886e786bcea4734acdb261ebf3ee4a5": "d2ac6327d6c0aafb8fdeba61a24a4d141ea2da4d9b666ec066cebebfc06e3080",
+    "7c7691bf00854d13848363b0e807630a": "d0f794db263af56b6f433fc68a9eda31f88c1ae8ff0e5301ae669384e874eb4c",
+    "7c82f58c7935489ea6e0c75faa7f942d": "496f72355322ac4c2ac56faa72efef8a3e657d9b1f42d0edc7a6107dcb875091",
+    "7caa604e550744e797a8c878653fcbd1": "d6be3e5c10505f0a58d7b827a57e097b5bd1bf35bd9369dc151d4f0f835616d3",
+    "7e524d66ec2540eb852060d9a7d482bc": "325cdc1a6b6f8a7c4398e699c2146e6274b227ec37a477ebebca51d707292a50",
+    "81c06f2f69004efaaf3168b905d871a3": "419f5b1253f7ef6f1779ebcf682ebea1b0aeade69bd12e1016d53f58d3c1f163",
+    "92e622e7aee745ca90e1494f223316fa": "2d1fe43be4af95339d719e608807c99247622daf00242d412c6b1ad0fe9a046c",
+    "966dd9f74ba049f4af8a6bf50ca4b7df": "194f1d11cbf69ec4f9cda8111277d498f31ba71b68e69813b64f0471280a596d",
+    "999461e6d7a34cdf9346083b7c13c672": "69c33827d578fa0f085f7fc4b1c18b29e067d5796669a019ccf533c745678104",
+    "9a6578a6f7bc420785eb73f60c9f4427": "7f7abca9329a7bddb49977720f0f242f3e0443ed9ddc4149dc47bfdc510184bf",
+    "9b7034fe29f0423191a6c5ee042aa0cd": "1033ffe70c055153a9915114f61d87d43729f57e6dc829d6e1880b6d23495ac7",
+    "a21792eac3574649ab92272eaa11fdb3": "5b14fbf20a61e7985cfb475e8cb6156ad4311c6b22da8b8f605552f09e12ca62",
+    "a31f627d38df4c89ae3e9ca53245c210": "4532f1309af4c609576c207ffd0de6e67c505509e94beaa61b3bd09874745ce8",
+    "a623290215aa41939c5a551997a124b8": "c80bda42fbd0f9a0548a27d8d3745958e4341469a404db36db93cb62facd6a6a",
+    "a720eb31b4824062b90ad0d6af967f36": "dc6dc5b74f2f1f4c073170b413c996e3cc4e06dbc43ff1a9a3b30436bf2d8d54",
+    "a8d4c3fb6a0648a7905acdf7ae10625c": "8e973d254583ff7cafb2881bc1bf963598179ff34f5bb1db747e9ea47aa4593e",
+    "ada4ca1ef7db47c8884ffe0754611433": "1136473440158f5fb1f3f0af6bc3c10a76622686c4eea7fd7088d9019753f9d0",
+    "b2137e83dd004367963e513a6fb8d87d": "4184e6760d8b87d1474f72ab29bf5328470abaeed8726c11702ffc0915055352",
+    "b5d5e2ca8b2c41c08d0dea59d84ab4ef": "8b337faa8a561e7d39a7fa24dba831de638bd09a0a48ce18cf9aafbad7540f1d",
+    "b5f828d5e56f4d748aa7741c3db3f082": "086cfef44fd08f93621f64201cfd6511e88297446c73b12f9e13c3049fdef95f",
+    "b6afb9d760024cd6b773f4a2f0c640a4": "98f04925b5d8e1938c4fad6814dee38c01e09f65f5951f6cbf572643e5ededf6",
+    "b7a02cb30ea746779c8a285b326c4f72": "1f37ba5e39955f8885b00fa431a0f2534a49e9d530761eaf500674307af79ab8",
+    "bef520fdb2e540a39f3d455d2358de62": "f7fb38280c3c2968397cf54a7a321ed8baee45ff4910c88d80a25b8ab0814536",
+    "c695ee6c80734abea697d632ceef52ac": "72a29b6b597431baac5769a3cab782997f06867e1e9ef12c6d832e222688a45a",
+    "c854a7a8edbc44feb195a9517f7153dc": "c968693293bb3e247bfa9d7659dffda44ced0ea178d70c1dc598cfc9f05f4782",
+    "cab6c02c49fc43b788ba37f3c3cce9f3": "bd363473ab8a4803246d9cced7b2cc685338bf3f3e58cec828a3eb0a38c70fdf",
+    "d26c353bfdf047b1b579a3a50b7a8603": "07fed33d7e698254deb430cf7f4908f1c26ee1b386e2d8a0e52361eca37beca1",
+    "d8fc5f5d9b8e4b97a2a5101ec2209ccd": "842f9ea6ed3cbad617ace158d41f62b35547d3e90008c61d21be5ca8d7fa3d08",
+    "e0d8e70b6a8a4e2eb51f484282cc7036": "1ecf4d26f83c8f9fe537f34952bdf5b17b0e5a74e95a8f5a727360fae72b5e87",
+    "e317850000df40909a5a73628d9e554a": "7d8f3b780b82661434ce3183a6f112ae67c22841ce1704004bfb903f38b9624a",
+    "e87c2207b61f4dc3b5167efb13499d88": "28e9ca37ff9b71a6f375a663432d2f7cb8970fcf8f6f0b0e14992c464758566a",
+    "e8e3c06ca2874411aa74065080ce92fe": "6cf45d0b7072fa3ee80cc4bd5931ca1603f4e0a7e22c10b5b2082e9df4b2d08c",
+    "f3f50abd1de14887bdd9060edf8d7522": "b8e48ccd69a58f7077740ac5f6a21d7331bfab1fd40417fc5f636b9fb33d210e",
+    "f70715d051de4a91a1ecacd7055ec0c3": "f4b21f3423a55ade71f79ffec93fa5149abbd6139bbbe9d55d72da48863b1603",
+    "f82d3fe468374c72a41ebbb488804e9f": "783256cc170fcbaf77111ecdb0f567954acfb96c10adc8dbb8b7098d98eb2387",
+    "f9ea3be3a7f841539dd95af84793c2fb": "2bf0f2160efbd93b2a4683e47509d286dea8c877f435fc514af98d23af950564"
+  },
+  "results": {
+    "arms-128-4": {
+      "trials": [
+        {
+          "n": 128,
+          "kind": "arms",
+          "r": 4,
+          "first": 0,
+          "extra": 7,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 16384,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 128,
+          "kind": "arms",
+          "r": 4,
+          "first": 4,
+          "extra": 7,
+          "earlier": 31,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 256,
+          "flags": []
+        },
+        {
+          "n": 128,
+          "kind": "arms",
+          "r": 4,
+          "first": 124,
+          "extra": 7,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "through-126-64": {
+      "trials": [
+        {
+          "n": 126,
+          "kind": "through",
+          "r": 64,
+          "first": 0,
+          "extra": 9,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 262144,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 126,
+          "kind": "through",
+          "r": 64,
+          "first": 4,
+          "extra": 9,
+          "earlier": 30,
+          "cross": 1,
+          "tapes": 262144,
+          "errors": 257,
+          "flags": []
+        },
+        {
+          "n": 126,
+          "kind": "through",
+          "r": 64,
+          "first": 122,
+          "extra": 9,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 262144,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "through-32-4": {
+      "trials": [
+        {
+          "n": 32,
+          "kind": "through",
+          "r": 4,
+          "first": 0,
+          "extra": 6,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 4096,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 32,
+          "kind": "through",
+          "r": 4,
+          "first": 4,
+          "extra": 6,
+          "earlier": 7,
+          "cross": 1,
+          "tapes": 4096,
+          "errors": 64,
+          "flags": []
+        },
+        {
+          "n": 32,
+          "kind": "through",
+          "r": 4,
+          "first": 28,
+          "extra": 6,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 4096,
+          "errors": 4,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "prior-10": {
+      "replays": {
+        "path.json": 2,
+        "recorder.json": 2,
+        "issued/contacts.json": 2
+      },
+      "flags": []
+    },
+    "through-12-16": {
+      "trials": [
+        {
+          "n": 12,
+          "kind": "through",
+          "r": 16,
+          "first": 0,
+          "extra": 5,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 1024,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 12,
+          "kind": "through",
+          "r": 16,
+          "first": 4,
+          "extra": 5,
+          "earlier": 2,
+          "cross": 1,
+          "tapes": 1024,
+          "errors": 5,
+          "flags": []
+        },
+        {
+          "n": 12,
+          "kind": "through",
+          "r": 16,
+          "first": 8,
+          "extra": 5,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 1024,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "arms-16-4": {
+      "trials": [
+        {
+          "n": 16,
+          "kind": "arms",
+          "r": 4,
+          "first": 0,
+          "extra": 5,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 1024,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 16,
+          "kind": "arms",
+          "r": 4,
+          "first": 4,
+          "extra": 5,
+          "earlier": 3,
+          "cross": 1,
+          "tapes": 1024,
+          "errors": 16,
+          "flags": []
+        },
+        {
+          "n": 16,
+          "kind": "arms",
+          "r": 4,
+          "first": 12,
+          "extra": 5,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 1024,
+          "errors": 4,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "through-16-64": {
+      "trials": [
+        {
+          "n": 16,
+          "kind": "through",
+          "r": 64,
+          "first": 0,
+          "extra": 7,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 16384,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 16,
+          "kind": "through",
+          "r": 64,
+          "first": 4,
+          "extra": 7,
+          "earlier": 3,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 20,
+          "flags": []
+        },
+        {
+          "n": 16,
+          "kind": "through",
+          "r": 64,
+          "first": 12,
+          "extra": 7,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 4,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "prior-9": {
+      "replays": {
+        "path.json": 3,
+        "recorder.json": 2,
+        "issued/contacts.json": 2
+      },
+      "flags": []
+    },
+    "prior-4": {
+      "replays": {
+        "path.json": 3,
+        "recorder.json": 2,
+        "issued/contacts.json": 3
+      },
+      "flags": []
+    },
+    "through-12-64": {
+      "trials": [
+        {
+          "n": 12,
+          "kind": "through",
+          "r": 64,
+          "first": 0,
+          "extra": 6,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 4096,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 12,
+          "kind": "through",
+          "r": 64,
+          "first": 4,
+          "extra": 6,
+          "earlier": 2,
+          "cross": 1,
+          "tapes": 4096,
+          "errors": 5,
+          "flags": []
+        },
+        {
+          "n": 12,
+          "kind": "through",
+          "r": 64,
+          "first": 8,
+          "extra": 6,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 4096,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "arms-62-16": {
+      "trials": [
+        {
+          "n": 62,
+          "kind": "arms",
+          "r": 16,
+          "first": 0,
+          "extra": 7,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 16384,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 62,
+          "kind": "arms",
+          "r": 16,
+          "first": 4,
+          "extra": 7,
+          "earlier": 14,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 65,
+          "flags": []
+        },
+        {
+          "n": 62,
+          "kind": "arms",
+          "r": 16,
+          "first": 58,
+          "extra": 7,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "risk-4": {
+      "count": 1023,
+      "first_over_quarter": {},
+      "peak_ppb": {
+        "arms": [
+          5405879,
+          2048
+        ],
+        "through": [
+          5405879,
+          2048
+        ]
+      },
+      "samples_ppb": [
+        {
+          "n": 4,
+          "extra": 3,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 6,
+          "extra": 3,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 8,
+          "extra": 4,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 12,
+          "extra": 4,
+          "arms": 2441406,
+          "through": 2441406
+        },
+        {
+          "n": 16,
+          "extra": 5,
+          "arms": 2746582,
+          "through": 2746582
+        },
+        {
+          "n": 30,
+          "extra": 5,
+          "arms": 3964444,
+          "through": 3964444
+        },
+        {
+          "n": 32,
+          "extra": 6,
+          "arms": 4040453,
+          "through": 4040453
+        },
+        {
+          "n": 62,
+          "extra": 6,
+          "arms": 4477359,
+          "through": 4477359
+        },
+        {
+          "n": 64,
+          "extra": 7,
+          "arms": 4496349,
+          "through": 4496349
+        },
+        {
+          "n": 126,
+          "extra": 7,
+          "arms": 4700456,
+          "through": 4700456
+        },
+        {
+          "n": 128,
+          "extra": 7,
+          "arms": 4705202,
+          "through": 4705202
+        },
+        {
+          "n": 256,
+          "extra": 8,
+          "arms": 5008902,
+          "through": 5008902
+        },
+        {
+          "n": 512,
+          "extra": 9,
+          "arms": 5173760,
+          "through": 5173760
+        },
+        {
+          "n": 1024,
+          "extra": 9,
+          "arms": 5254104,
+          "through": 5254104
+        },
+        {
+          "n": 2048,
+          "extra": 10,
+          "arms": 5405879,
+          "through": 5405879
+        }
+      ],
+      "flags": []
+    },
+    "arms-128-16": {
+      "trials": [
+        {
+          "n": 128,
+          "kind": "arms",
+          "r": 16,
+          "first": 0,
+          "extra": 8,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 65536,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 128,
+          "kind": "arms",
+          "r": 16,
+          "first": 4,
+          "extra": 8,
+          "earlier": 31,
+          "cross": 2,
+          "tapes": 65536,
+          "errors": 256,
+          "flags": []
+        },
+        {
+          "n": 128,
+          "kind": "arms",
+          "r": 16,
+          "first": 124,
+          "extra": 8,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 65536,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "arms-128-64": {
+      "trials": [
+        {
+          "n": 128,
+          "kind": "arms",
+          "r": 64,
+          "first": 0,
+          "extra": 9,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 262144,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 128,
+          "kind": "arms",
+          "r": 64,
+          "first": 4,
+          "extra": 9,
+          "earlier": 31,
+          "cross": 2,
+          "tapes": 262144,
+          "errors": 256,
+          "flags": []
+        },
+        {
+          "n": 128,
+          "kind": "arms",
+          "r": 64,
+          "first": 124,
+          "extra": 9,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 262144,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "through-62-64": {
+      "trials": [
+        {
+          "n": 62,
+          "kind": "through",
+          "r": 64,
+          "first": 0,
+          "extra": 8,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 65536,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 62,
+          "kind": "through",
+          "r": 64,
+          "first": 4,
+          "extra": 8,
+          "earlier": 14,
+          "cross": 1,
+          "tapes": 65536,
+          "errors": 65,
+          "flags": []
+        },
+        {
+          "n": 62,
+          "kind": "through",
+          "r": 64,
+          "first": 58,
+          "extra": 8,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 65536,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "through-64-4": {
+      "trials": [
+        {
+          "n": 64,
+          "kind": "through",
+          "r": 4,
+          "first": 0,
+          "extra": 7,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 16384,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 64,
+          "kind": "through",
+          "r": 4,
+          "first": 4,
+          "extra": 7,
+          "earlier": 15,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 256,
+          "flags": []
+        },
+        {
+          "n": 64,
+          "kind": "through",
+          "r": 4,
+          "first": 60,
+          "extra": 7,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 4,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "through-62-4": {
+      "trials": [
+        {
+          "n": 62,
+          "kind": "through",
+          "r": 4,
+          "first": 0,
+          "extra": 6,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 4096,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 62,
+          "kind": "through",
+          "r": 4,
+          "first": 4,
+          "extra": 6,
+          "earlier": 14,
+          "cross": 1,
+          "tapes": 4096,
+          "errors": 64,
+          "flags": []
+        },
+        {
+          "n": 62,
+          "kind": "through",
+          "r": 4,
+          "first": 58,
+          "extra": 6,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 4096,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "fixed-2": {
+      "count": 1023,
+      "first_over_quarter": {
+        "arms": 126,
+        "through": 126
+      },
+      "peak_ppb": {
+        "arms": [
+          993541281,
+          2048
+        ],
+        "through": [
+          993541281,
+          2048
+        ]
+      },
+      "samples_ppb": [
+        {
+          "n": 4,
+          "extra": 2,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 6,
+          "extra": 2,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 8,
+          "extra": 2,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 12,
+          "extra": 2,
+          "arms": 9765625,
+          "through": 9765625
+        },
+        {
+          "n": 16,
+          "extra": 2,
+          "arms": 19507408,
+          "through": 19507408
+        },
+        {
+          "n": 30,
+          "extra": 2,
+          "arms": 52856702,
+          "through": 52856702
+        },
+        {
+          "n": 32,
+          "extra": 2,
+          "arms": 57527377,
+          "through": 57527377
+        },
+        {
+          "n": 62,
+          "extra": 2,
+          "arms": 124886181,
+          "through": 124886181
+        },
+        {
+          "n": 64,
+          "extra": 2,
+          "arms": 129201655,
+          "through": 129201655
+        },
+        {
+          "n": 126,
+          "extra": 2,
+          "arms": 252928371,
+          "through": 252928371
+        },
+        {
+          "n": 128,
+          "extra": 2,
+          "arms": 256612426,
+          "through": 256612426
+        },
+        {
+          "n": 256,
+          "extra": 2,
+          "arms": 458235303,
+          "through": 458235303
+        },
+        {
+          "n": 512,
+          "extra": 2,
+          "arms": 712259157,
+          "through": 712259157
+        },
+        {
+          "n": 1024,
+          "extra": 2,
+          "arms": 918832320,
+          "through": 918832320
+        },
+        {
+          "n": 2048,
+          "extra": 2,
+          "arms": 993541281,
+          "through": 993541281
+        }
+      ],
+      "flags": []
+    },
+    "arms-30-64": {
+      "trials": [
+        {
+          "n": 30,
+          "kind": "arms",
+          "r": 64,
+          "first": 0,
+          "extra": 7,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 16384,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 30,
+          "kind": "arms",
+          "r": 64,
+          "first": 4,
+          "extra": 7,
+          "earlier": 6,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 17,
+          "flags": []
+        },
+        {
+          "n": 30,
+          "kind": "arms",
+          "r": 64,
+          "first": 26,
+          "extra": 7,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "arms-12-4": {
+      "trials": [
+        {
+          "n": 12,
+          "kind": "arms",
+          "r": 4,
+          "first": 0,
+          "extra": 4,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 256,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 12,
+          "kind": "arms",
+          "r": 4,
+          "first": 4,
+          "extra": 4,
+          "earlier": 2,
+          "cross": 1,
+          "tapes": 256,
+          "errors": 4,
+          "flags": []
+        },
+        {
+          "n": 12,
+          "kind": "arms",
+          "r": 4,
+          "first": 8,
+          "extra": 4,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 256,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "through-64-64": {
+      "trials": [
+        {
+          "n": 64,
+          "kind": "through",
+          "r": 64,
+          "first": 0,
+          "extra": 9,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 262144,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 64,
+          "kind": "through",
+          "r": 64,
+          "first": 4,
+          "extra": 9,
+          "earlier": 15,
+          "cross": 2,
+          "tapes": 262144,
+          "errors": 260,
+          "flags": []
+        },
+        {
+          "n": 64,
+          "kind": "through",
+          "r": 64,
+          "first": 60,
+          "extra": 9,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 262144,
+          "errors": 4,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "roster": {
+      "n": 358,
+      "wrong": 16,
+      "responses": [
+        [
+          "arms",
+          6,
+          10
+        ],
+        [
+          "arms",
+          14,
+          19
+        ],
+        [
+          "arms",
+          22,
+          28
+        ],
+        [
+          "arms",
+          32,
+          39
+        ],
+        [
+          "arms",
+          42,
+          49
+        ],
+        [
+          "arms",
+          52,
+          59
+        ],
+        [
+          "arms",
+          62,
+          69
+        ],
+        [
+          "arms",
+          72,
+          80
+        ],
+        [
+          "arms",
+          84,
+          92
+        ],
+        [
+          "arms",
+          96,
+          104
+        ],
+        [
+          "arms",
+          108,
+          116
+        ],
+        [
+          "arms",
+          120,
+          128
+        ],
+        [
+          "arms",
+          132,
+          140
+        ],
+        [
+          "arms",
+          144,
+          152
+        ],
+        [
+          "arms",
+          156,
+          164
+        ],
+        [
+          "arms",
+          168,
+          176
+        ]
+      ],
+      "flags": []
+    },
+    "through-30-64": {
+      "trials": [
+        {
+          "n": 30,
+          "kind": "through",
+          "r": 64,
+          "first": 0,
+          "extra": 7,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 16384,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 30,
+          "kind": "through",
+          "r": 64,
+          "first": 4,
+          "extra": 7,
+          "earlier": 6,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 17,
+          "flags": []
+        },
+        {
+          "n": 30,
+          "kind": "through",
+          "r": 64,
+          "first": 26,
+          "extra": 7,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "prior-8": {
+      "replays": {
+        "path.json": 3,
+        "recorder.json": 2,
+        "issued/contacts.json": 3
+      },
+      "flags": []
+    },
+    "through-126-16": {
+      "trials": [
+        {
+          "n": 126,
+          "kind": "through",
+          "r": 16,
+          "first": 0,
+          "extra": 8,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 65536,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 126,
+          "kind": "through",
+          "r": 16,
+          "first": 4,
+          "extra": 8,
+          "earlier": 30,
+          "cross": 1,
+          "tapes": 65536,
+          "errors": 257,
+          "flags": []
+        },
+        {
+          "n": 126,
+          "kind": "through",
+          "r": 16,
+          "first": 122,
+          "extra": 8,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 65536,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "arms-64-16": {
+      "trials": [
+        {
+          "n": 64,
+          "kind": "arms",
+          "r": 16,
+          "first": 0,
+          "extra": 8,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 65536,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 64,
+          "kind": "arms",
+          "r": 16,
+          "first": 4,
+          "extra": 8,
+          "earlier": 15,
+          "cross": 1,
+          "tapes": 65536,
+          "errors": 256,
+          "flags": []
+        },
+        {
+          "n": 64,
+          "kind": "arms",
+          "r": 16,
+          "first": 60,
+          "extra": 8,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 65536,
+          "errors": 4,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "through-32-64": {
+      "trials": [
+        {
+          "n": 32,
+          "kind": "through",
+          "r": 64,
+          "first": 0,
+          "extra": 8,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 65536,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 32,
+          "kind": "through",
+          "r": 64,
+          "first": 4,
+          "extra": 8,
+          "earlier": 7,
+          "cross": 1,
+          "tapes": 65536,
+          "errors": 68,
+          "flags": []
+        },
+        {
+          "n": 32,
+          "kind": "through",
+          "r": 64,
+          "first": 28,
+          "extra": 8,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 65536,
+          "errors": 4,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "fixed-4": {
+      "count": 1023,
+      "first_over_quarter": {
+        "arms": 1894,
+        "through": 1894
+      },
+      "peak_ppb": {
+        "arms": [
+          267510482,
+          2048
+        ],
+        "through": [
+          267510482,
+          2048
+        ]
+      },
+      "samples_ppb": [
+        {
+          "n": 4,
+          "extra": 4,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 6,
+          "extra": 4,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 8,
+          "extra": 4,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 12,
+          "extra": 4,
+          "arms": 305175,
+          "through": 305175
+        },
+        {
+          "n": 16,
+          "extra": 4,
+          "arms": 915527,
+          "through": 915527
+        },
+        {
+          "n": 30,
+          "extra": 4,
+          "arms": 3049802,
+          "through": 3049802
+        },
+        {
+          "n": 32,
+          "extra": 4,
+          "arms": 3354326,
+          "through": 3354326
+        },
+        {
+          "n": 62,
+          "extra": 4,
+          "arms": 7911040,
+          "through": 7911040
+        },
+        {
+          "n": 64,
+          "extra": 4,
+          "arms": 8214079,
+          "through": 8214079
+        },
+        {
+          "n": 126,
+          "extra": 4,
+          "arms": 17562520,
+          "through": 17562520
+        },
+        {
+          "n": 128,
+          "extra": 4,
+          "arms": 17862611,
+          "through": 17862611
+        },
+        {
+          "n": 256,
+          "extra": 4,
+          "arms": 36878992,
+          "through": 36878992
+        },
+        {
+          "n": 512,
+          "extra": 4,
+          "arms": 73814285,
+          "through": 73814285
+        },
+        {
+          "n": 1024,
+          "extra": 4,
+          "arms": 143489831,
+          "through": 143489831
+        },
+        {
+          "n": 2048,
+          "extra": 4,
+          "arms": 267510482,
+          "through": 267510482
+        }
+      ],
+      "flags": []
+    },
+    "risk-1024": {
+      "count": 1023,
+      "first_over_quarter": {},
+      "peak_ppb": {
+        "arms": [
+          21151,
+          2048
+        ],
+        "through": [
+          21151,
+          2048
+        ]
+      },
+      "samples_ppb": [
+        {
+          "n": 4,
+          "extra": 7,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 6,
+          "extra": 7,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 8,
+          "extra": 8,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 12,
+          "extra": 8,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 16,
+          "extra": 9,
+          "arms": 9536,
+          "through": 9536
+        },
+        {
+          "n": 30,
+          "extra": 9,
+          "arms": 14901,
+          "through": 14901
+        },
+        {
+          "n": 32,
+          "extra": 10,
+          "arms": 15199,
+          "through": 15199
+        },
+        {
+          "n": 62,
+          "extra": 10,
+          "arms": 17359,
+          "through": 17359
+        },
+        {
+          "n": 64,
+          "extra": 11,
+          "arms": 17434,
+          "through": 17434
+        },
+        {
+          "n": 126,
+          "extra": 11,
+          "arms": 18346,
+          "through": 18346
+        },
+        {
+          "n": 128,
+          "extra": 11,
+          "arms": 18365,
+          "through": 18365
+        },
+        {
+          "n": 256,
+          "extra": 12,
+          "arms": 19557,
+          "through": 19557
+        },
+        {
+          "n": 512,
+          "extra": 13,
+          "arms": 20232,
+          "through": 20232
+        },
+        {
+          "n": 1024,
+          "extra": 13,
+          "arms": 20555,
+          "through": 20555
+        },
+        {
+          "n": 2048,
+          "extra": 14,
+          "arms": 21151,
+          "through": 21151
+        }
+      ],
+      "flags": []
+    },
+    "arms-62-4": {
+      "trials": [
+        {
+          "n": 62,
+          "kind": "arms",
+          "r": 4,
+          "first": 0,
+          "extra": 6,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 4096,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 62,
+          "kind": "arms",
+          "r": 4,
+          "first": 4,
+          "extra": 6,
+          "earlier": 14,
+          "cross": 1,
+          "tapes": 4096,
+          "errors": 64,
+          "flags": []
+        },
+        {
+          "n": 62,
+          "kind": "arms",
+          "r": 4,
+          "first": 58,
+          "extra": 6,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 4096,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "arms-126-4": {
+      "trials": [
+        {
+          "n": 126,
+          "kind": "arms",
+          "r": 4,
+          "first": 0,
+          "extra": 7,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 16384,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 126,
+          "kind": "arms",
+          "r": 4,
+          "first": 4,
+          "extra": 7,
+          "earlier": 30,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 256,
+          "flags": []
+        },
+        {
+          "n": 126,
+          "kind": "arms",
+          "r": 4,
+          "first": 122,
+          "extra": 7,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "through-16-16": {
+      "trials": [
+        {
+          "n": 16,
+          "kind": "through",
+          "r": 16,
+          "first": 0,
+          "extra": 6,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 4096,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 16,
+          "kind": "through",
+          "r": 16,
+          "first": 4,
+          "extra": 6,
+          "earlier": 3,
+          "cross": 1,
+          "tapes": 4096,
+          "errors": 20,
+          "flags": []
+        },
+        {
+          "n": 16,
+          "kind": "through",
+          "r": 16,
+          "first": 12,
+          "extra": 6,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 4096,
+          "errors": 4,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "arms-32-64": {
+      "trials": [
+        {
+          "n": 32,
+          "kind": "arms",
+          "r": 64,
+          "first": 0,
+          "extra": 8,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 65536,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 32,
+          "kind": "arms",
+          "r": 64,
+          "first": 4,
+          "extra": 8,
+          "earlier": 7,
+          "cross": 1,
+          "tapes": 65536,
+          "errors": 64,
+          "flags": []
+        },
+        {
+          "n": 32,
+          "kind": "arms",
+          "r": 64,
+          "first": 28,
+          "extra": 8,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 65536,
+          "errors": 4,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "prior-0": {
+      "replays": {
+        "path.json": 3,
+        "recorder.json": 3,
+        "issued/contacts.json": 3
+      },
+      "flags": []
+    },
+    "through-128-64": {
+      "trials": [
+        {
+          "n": 128,
+          "kind": "through",
+          "r": 64,
+          "first": 0,
+          "extra": 9,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 262144,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 128,
+          "kind": "through",
+          "r": 64,
+          "first": 4,
+          "extra": 9,
+          "earlier": 31,
+          "cross": 2,
+          "tapes": 262144,
+          "errors": 257,
+          "flags": []
+        },
+        {
+          "n": 128,
+          "kind": "through",
+          "r": 64,
+          "first": 124,
+          "extra": 9,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 262144,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "arms-62-64": {
+      "trials": [
+        {
+          "n": 62,
+          "kind": "arms",
+          "r": 64,
+          "first": 0,
+          "extra": 8,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 65536,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 62,
+          "kind": "arms",
+          "r": 64,
+          "first": 4,
+          "extra": 8,
+          "earlier": 14,
+          "cross": 1,
+          "tapes": 65536,
+          "errors": 65,
+          "flags": []
+        },
+        {
+          "n": 62,
+          "kind": "arms",
+          "r": 64,
+          "first": 58,
+          "extra": 8,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 65536,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "through-128-16": {
+      "trials": [
+        {
+          "n": 128,
+          "kind": "through",
+          "r": 16,
+          "first": 0,
+          "extra": 8,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 65536,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 128,
+          "kind": "through",
+          "r": 16,
+          "first": 4,
+          "extra": 8,
+          "earlier": 31,
+          "cross": 2,
+          "tapes": 65536,
+          "errors": 257,
+          "flags": []
+        },
+        {
+          "n": 128,
+          "kind": "through",
+          "r": 16,
+          "first": 124,
+          "extra": 8,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 65536,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "through-12-4": {
+      "trials": [
+        {
+          "n": 12,
+          "kind": "through",
+          "r": 4,
+          "first": 0,
+          "extra": 4,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 256,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 12,
+          "kind": "through",
+          "r": 4,
+          "first": 4,
+          "extra": 4,
+          "earlier": 2,
+          "cross": 1,
+          "tapes": 256,
+          "errors": 4,
+          "flags": []
+        },
+        {
+          "n": 12,
+          "kind": "through",
+          "r": 4,
+          "first": 8,
+          "extra": 4,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 256,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "risk-256": {
+      "count": 1023,
+      "first_over_quarter": {},
+      "peak_ppb": {
+        "arms": [
+          84604,
+          2048
+        ],
+        "through": [
+          84604,
+          2048
+        ]
+      },
+      "samples_ppb": [
+        {
+          "n": 4,
+          "extra": 6,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 6,
+          "extra": 6,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 8,
+          "extra": 7,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 12,
+          "extra": 7,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 16,
+          "extra": 8,
+          "arms": 38146,
+          "through": 38146
+        },
+        {
+          "n": 30,
+          "extra": 8,
+          "arms": 59604,
+          "through": 59604
+        },
+        {
+          "n": 32,
+          "extra": 9,
+          "arms": 60796,
+          "through": 60796
+        },
+        {
+          "n": 62,
+          "extra": 9,
+          "arms": 69736,
+          "through": 69736
+        },
+        {
+          "n": 64,
+          "extra": 10,
+          "arms": 70034,
+          "through": 70034
+        },
+        {
+          "n": 126,
+          "extra": 10,
+          "arms": 73387,
+          "through": 73387
+        },
+        {
+          "n": 128,
+          "extra": 10,
+          "arms": 73461,
+          "through": 73461
+        },
+        {
+          "n": 256,
+          "extra": 11,
+          "arms": 78229,
+          "through": 78229
+        },
+        {
+          "n": 512,
+          "extra": 12,
+          "arms": 80948,
+          "through": 80948
+        },
+        {
+          "n": 1024,
+          "extra": 12,
+          "arms": 82220,
+          "through": 82220
+        },
+        {
+          "n": 2048,
+          "extra": 13,
+          "arms": 84604,
+          "through": 84604
+        }
+      ],
+      "flags": []
+    },
+    "arms-30-16": {
+      "trials": [
+        {
+          "n": 30,
+          "kind": "arms",
+          "r": 16,
+          "first": 0,
+          "extra": 6,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 4096,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 30,
+          "kind": "arms",
+          "r": 16,
+          "first": 4,
+          "extra": 6,
+          "earlier": 6,
+          "cross": 1,
+          "tapes": 4096,
+          "errors": 17,
+          "flags": []
+        },
+        {
+          "n": 30,
+          "kind": "arms",
+          "r": 16,
+          "first": 26,
+          "extra": 6,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 4096,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "arms-30-4": {
+      "trials": [
+        {
+          "n": 30,
+          "kind": "arms",
+          "r": 4,
+          "first": 0,
+          "extra": 5,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 1024,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 30,
+          "kind": "arms",
+          "r": 4,
+          "first": 4,
+          "extra": 5,
+          "earlier": 6,
+          "cross": 0,
+          "tapes": 1024,
+          "errors": 16,
+          "flags": []
+        },
+        {
+          "n": 30,
+          "kind": "arms",
+          "r": 4,
+          "first": 26,
+          "extra": 5,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 1024,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "arms-64-64": {
+      "trials": [
+        {
+          "n": 64,
+          "kind": "arms",
+          "r": 64,
+          "first": 0,
+          "extra": 9,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 262144,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 64,
+          "kind": "arms",
+          "r": 64,
+          "first": 4,
+          "extra": 9,
+          "earlier": 15,
+          "cross": 2,
+          "tapes": 262144,
+          "errors": 256,
+          "flags": []
+        },
+        {
+          "n": 64,
+          "kind": "arms",
+          "r": 64,
+          "first": 60,
+          "extra": 9,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 262144,
+          "errors": 4,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "arms-16-16": {
+      "trials": [
+        {
+          "n": 16,
+          "kind": "arms",
+          "r": 16,
+          "first": 0,
+          "extra": 6,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 4096,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 16,
+          "kind": "arms",
+          "r": 16,
+          "first": 4,
+          "extra": 6,
+          "earlier": 3,
+          "cross": 1,
+          "tapes": 4096,
+          "errors": 16,
+          "flags": []
+        },
+        {
+          "n": 16,
+          "kind": "arms",
+          "r": 16,
+          "first": 12,
+          "extra": 6,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 4096,
+          "errors": 4,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "prior-2": {
+      "replays": {
+        "path.json": 3,
+        "recorder.json": 3,
+        "issued/contacts.json": 3
+      },
+      "flags": []
+    },
+    "through-128-4": {
+      "trials": [
+        {
+          "n": 128,
+          "kind": "through",
+          "r": 4,
+          "first": 0,
+          "extra": 7,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 16384,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 128,
+          "kind": "through",
+          "r": 4,
+          "first": 4,
+          "extra": 7,
+          "earlier": 31,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 256,
+          "flags": []
+        },
+        {
+          "n": 128,
+          "kind": "through",
+          "r": 4,
+          "first": 124,
+          "extra": 7,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "through-64-16": {
+      "trials": [
+        {
+          "n": 64,
+          "kind": "through",
+          "r": 16,
+          "first": 0,
+          "extra": 8,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 65536,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 64,
+          "kind": "through",
+          "r": 16,
+          "first": 4,
+          "extra": 8,
+          "earlier": 15,
+          "cross": 1,
+          "tapes": 65536,
+          "errors": 260,
+          "flags": []
+        },
+        {
+          "n": 64,
+          "kind": "through",
+          "r": 16,
+          "first": 60,
+          "extra": 8,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 65536,
+          "errors": 4,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "arms-126-64": {
+      "trials": [
+        {
+          "n": 126,
+          "kind": "arms",
+          "r": 64,
+          "first": 0,
+          "extra": 9,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 262144,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 126,
+          "kind": "arms",
+          "r": 64,
+          "first": 4,
+          "extra": 9,
+          "earlier": 30,
+          "cross": 1,
+          "tapes": 262144,
+          "errors": 257,
+          "flags": []
+        },
+        {
+          "n": 126,
+          "kind": "arms",
+          "r": 64,
+          "first": 122,
+          "extra": 9,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 262144,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "arms-16-64": {
+      "trials": [
+        {
+          "n": 16,
+          "kind": "arms",
+          "r": 64,
+          "first": 0,
+          "extra": 7,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 16384,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 16,
+          "kind": "arms",
+          "r": 64,
+          "first": 4,
+          "extra": 7,
+          "earlier": 3,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 16,
+          "flags": []
+        },
+        {
+          "n": 16,
+          "kind": "arms",
+          "r": 64,
+          "first": 12,
+          "extra": 7,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 4,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "arms-126-16": {
+      "trials": [
+        {
+          "n": 126,
+          "kind": "arms",
+          "r": 16,
+          "first": 0,
+          "extra": 8,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 65536,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 126,
+          "kind": "arms",
+          "r": 16,
+          "first": 4,
+          "extra": 8,
+          "earlier": 30,
+          "cross": 1,
+          "tapes": 65536,
+          "errors": 257,
+          "flags": []
+        },
+        {
+          "n": 126,
+          "kind": "arms",
+          "r": 16,
+          "first": 122,
+          "extra": 8,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 65536,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "prior-5": {
+      "replays": {
+        "path.json": 3,
+        "recorder.json": 2,
+        "issued/contacts.json": 3
+      },
+      "flags": []
+    },
+    "fixed-1": {
+      "count": 1023,
+      "first_over_quarter": {
+        "arms": 36,
+        "through": 36
+      },
+      "peak_ppb": {
+        "arms": [
+          999999998,
+          1998
+        ],
+        "through": [
+          999999998,
+          1998
+        ]
+      },
+      "samples_ppb": [
+        {
+          "n": 4,
+          "extra": 1,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 6,
+          "extra": 1,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 8,
+          "extra": 1,
+          "arms": 19531250,
+          "through": 19531250
+        },
+        {
+          "n": 12,
+          "extra": 1,
+          "arms": 58212280,
+          "through": 58212280
+        },
+        {
+          "n": 16,
+          "extra": 1,
+          "arms": 95374882,
+          "through": 95374882
+        },
+        {
+          "n": 30,
+          "extra": 1,
+          "arms": 214270058,
+          "through": 214270058
+        },
+        {
+          "n": 32,
+          "extra": 1,
+          "arms": 229928391,
+          "through": 229928391
+        },
+        {
+          "n": 62,
+          "extra": 1,
+          "arms": 430625198,
+          "through": 430625198
+        },
+        {
+          "n": 64,
+          "extra": 1,
+          "arms": 441971922,
+          "through": 441971922
+        },
+        {
+          "n": 126,
+          "extra": 1,
+          "arms": 701015880,
+          "through": 701015880
+        },
+        {
+          "n": 128,
+          "extra": 1,
+          "arms": 706974152,
+          "through": 706974152
+        },
+        {
+          "n": 256,
+          "extra": 1,
+          "arms": 919201055,
+          "through": 919201055
+        },
+        {
+          "n": 512,
+          "extra": 1,
+          "arms": 993856650,
+          "through": 993856650
+        },
+        {
+          "n": 1024,
+          "extra": 1,
+          "arms": 999964485,
+          "through": 999964485
+        },
+        {
+          "n": 2048,
+          "extra": 1,
+          "arms": 999999998,
+          "through": 999999998
+        }
+      ],
+      "flags": []
+    },
+    "prior-7": {
+      "replays": {
+        "path.json": 3,
+        "recorder.json": 2,
+        "issued/contacts.json": 3
+      },
+      "flags": []
+    },
+    "arms-32-4": {
+      "trials": [
+        {
+          "n": 32,
+          "kind": "arms",
+          "r": 4,
+          "first": 0,
+          "extra": 6,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 4096,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 32,
+          "kind": "arms",
+          "r": 4,
+          "first": 4,
+          "extra": 6,
+          "earlier": 7,
+          "cross": 1,
+          "tapes": 4096,
+          "errors": 64,
+          "flags": []
+        },
+        {
+          "n": 32,
+          "kind": "arms",
+          "r": 4,
+          "first": 28,
+          "extra": 6,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 4096,
+          "errors": 4,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "risk-64": {
+      "count": 1023,
+      "first_over_quarter": {},
+      "peak_ppb": {
+        "arms": [
+          338408,
+          2048
+        ],
+        "through": [
+          338408,
+          2048
+        ]
+      },
+      "samples_ppb": [
+        {
+          "n": 4,
+          "extra": 5,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 6,
+          "extra": 5,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 8,
+          "extra": 6,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 12,
+          "extra": 6,
+          "arms": 76293,
+          "through": 76293
+        },
+        {
+          "n": 16,
+          "extra": 7,
+          "arms": 152587,
+          "through": 152587
+        },
+        {
+          "n": 30,
+          "extra": 7,
+          "arms": 243180,
+          "through": 243180
+        },
+        {
+          "n": 32,
+          "extra": 8,
+          "arms": 247947,
+          "through": 247947
+        },
+        {
+          "n": 62,
+          "extra": 8,
+          "arms": 278934,
+          "through": 278934
+        },
+        {
+          "n": 64,
+          "extra": 9,
+          "arms": 280126,
+          "through": 280126
+        },
+        {
+          "n": 126,
+          "extra": 9,
+          "arms": 293831,
+          "through": 293831
+        },
+        {
+          "n": 128,
+          "extra": 9,
+          "arms": 294129,
+          "through": 294129
+        },
+        {
+          "n": 256,
+          "extra": 10,
+          "arms": 313196,
+          "through": 313196
+        },
+        {
+          "n": 512,
+          "extra": 11,
+          "arms": 323773,
+          "through": 323773
+        },
+        {
+          "n": 1024,
+          "extra": 11,
+          "arms": 328875,
+          "through": 328875
+        },
+        {
+          "n": 2048,
+          "extra": 12,
+          "arms": 338408,
+          "through": 338408
+        }
+      ],
+      "flags": []
+    },
+    "prior-11": {
+      "replays": {
+        "path.json": 2,
+        "recorder.json": 2,
+        "issued/contacts.json": 2
+      },
+      "flags": []
+    },
+    "through-16-4": {
+      "trials": [
+        {
+          "n": 16,
+          "kind": "through",
+          "r": 4,
+          "first": 0,
+          "extra": 5,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 1024,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 16,
+          "kind": "through",
+          "r": 4,
+          "first": 4,
+          "extra": 5,
+          "earlier": 3,
+          "cross": 1,
+          "tapes": 1024,
+          "errors": 16,
+          "flags": []
+        },
+        {
+          "n": 16,
+          "kind": "through",
+          "r": 4,
+          "first": 12,
+          "extra": 5,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 1024,
+          "errors": 4,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "arms-12-64": {
+      "trials": [
+        {
+          "n": 12,
+          "kind": "arms",
+          "r": 64,
+          "first": 0,
+          "extra": 6,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 4096,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 12,
+          "kind": "arms",
+          "r": 64,
+          "first": 4,
+          "extra": 6,
+          "earlier": 2,
+          "cross": 1,
+          "tapes": 4096,
+          "errors": 4,
+          "flags": []
+        },
+        {
+          "n": 12,
+          "kind": "arms",
+          "r": 64,
+          "first": 8,
+          "extra": 6,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 4096,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "arms-64-4": {
+      "trials": [
+        {
+          "n": 64,
+          "kind": "arms",
+          "r": 4,
+          "first": 0,
+          "extra": 7,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 16384,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 64,
+          "kind": "arms",
+          "r": 4,
+          "first": 4,
+          "extra": 7,
+          "earlier": 15,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 256,
+          "flags": []
+        },
+        {
+          "n": 64,
+          "kind": "arms",
+          "r": 4,
+          "first": 60,
+          "extra": 7,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 4,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "fixed-0": {
+      "count": 1023,
+      "first_over_quarter": {
+        "arms": 14,
+        "through": 14
+      },
+      "peak_ppb": {
+        "arms": [
+          999999999,
+          472
+        ],
+        "through": [
+          999999999,
+          472
+        ]
+      },
+      "samples_ppb": [
+        {
+          "n": 4,
+          "extra": 0,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 6,
+          "extra": 0,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 8,
+          "extra": 0,
+          "arms": 78125000,
+          "through": 78125000
+        },
+        {
+          "n": 12,
+          "extra": 0,
+          "arms": 228271484,
+          "through": 228271484
+        },
+        {
+          "n": 16,
+          "extra": 0,
+          "arms": 354480743,
+          "through": 354480743
+        },
+        {
+          "n": 30,
+          "extra": 0,
+          "arms": 654494623,
+          "through": 654494623
+        },
+        {
+          "n": 32,
+          "extra": 0,
+          "arms": 684008349,
+          "through": 684008349
+        },
+        {
+          "n": 62,
+          "extra": 0,
+          "arms": 917208154,
+          "through": 917208154
+        },
+        {
+          "n": 64,
+          "extra": 0,
+          "arms": 924280391,
+          "through": 924280391
+        },
+        {
+          "n": 126,
+          "extra": 0,
+          "arms": 995246066,
+          "through": 995246066
+        },
+        {
+          "n": 128,
+          "extra": 0,
+          "arms": 995652156,
+          "through": 995652156
+        },
+        {
+          "n": 256,
+          "extra": 0,
+          "arms": 999985664,
+          "through": 999985664
+        },
+        {
+          "n": 512,
+          "extra": 0,
+          "arms": 999999999,
+          "through": 999999999
+        },
+        {
+          "n": 1024,
+          "extra": 0,
+          "arms": 999999999,
+          "through": 999999999
+        },
+        {
+          "n": 2048,
+          "extra": 0,
+          "arms": 999999999,
+          "through": 999999999
+        }
+      ],
+      "flags": []
+    },
+    "prior-3": {
+      "replays": {
+        "path.json": 3,
+        "recorder.json": 2,
+        "issued/contacts.json": 3
+      },
+      "flags": []
+    },
+    "through-62-16": {
+      "trials": [
+        {
+          "n": 62,
+          "kind": "through",
+          "r": 16,
+          "first": 0,
+          "extra": 7,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 16384,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 62,
+          "kind": "through",
+          "r": 16,
+          "first": 4,
+          "extra": 7,
+          "earlier": 14,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 65,
+          "flags": []
+        },
+        {
+          "n": 62,
+          "kind": "through",
+          "r": 16,
+          "first": 58,
+          "extra": 7,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "prior-6": {
+      "replays": {
+        "path.json": 3,
+        "recorder.json": 2,
+        "issued/contacts.json": 3
+      },
+      "flags": []
+    },
+    "through-30-4": {
+      "trials": [
+        {
+          "n": 30,
+          "kind": "through",
+          "r": 4,
+          "first": 0,
+          "extra": 5,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 1024,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 30,
+          "kind": "through",
+          "r": 4,
+          "first": 4,
+          "extra": 5,
+          "earlier": 6,
+          "cross": 0,
+          "tapes": 1024,
+          "errors": 16,
+          "flags": []
+        },
+        {
+          "n": 30,
+          "kind": "through",
+          "r": 4,
+          "first": 26,
+          "extra": 5,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 1024,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "risk-16": {
+      "count": 1023,
+      "first_over_quarter": {},
+      "peak_ppb": {
+        "arms": [
+          1353224,
+          2048
+        ],
+        "through": [
+          1353224,
+          2048
+        ]
+      },
+      "samples_ppb": [
+        {
+          "n": 4,
+          "extra": 4,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 6,
+          "extra": 4,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 8,
+          "extra": 5,
+          "arms": 0,
+          "through": 0
+        },
+        {
+          "n": 12,
+          "extra": 5,
+          "arms": 305175,
+          "through": 305175
+        },
+        {
+          "n": 16,
+          "extra": 6,
+          "arms": 686645,
+          "through": 686645
+        },
+        {
+          "n": 30,
+          "extra": 6,
+          "arms": 972634,
+          "through": 972634
+        },
+        {
+          "n": 32,
+          "extra": 7,
+          "arms": 991690,
+          "through": 991690
+        },
+        {
+          "n": 62,
+          "extra": 7,
+          "arms": 1120308,
+          "through": 1120308
+        },
+        {
+          "n": 64,
+          "extra": 8,
+          "arms": 1125071,
+          "through": 1125071
+        },
+        {
+          "n": 126,
+          "extra": 8,
+          "arms": 1175082,
+          "through": 1175082
+        },
+        {
+          "n": 128,
+          "extra": 8,
+          "arms": 1176273,
+          "through": 1176273
+        },
+        {
+          "n": 256,
+          "extra": 9,
+          "arms": 1252475,
+          "through": 1252475
+        },
+        {
+          "n": 512,
+          "extra": 10,
+          "arms": 1295038,
+          "through": 1295038
+        },
+        {
+          "n": 1024,
+          "extra": 10,
+          "arms": 1315128,
+          "through": 1315128
+        },
+        {
+          "n": 2048,
+          "extra": 11,
+          "arms": 1353224,
+          "through": 1353224
+        }
+      ],
+      "flags": []
+    },
+    "arms-12-16": {
+      "trials": [
+        {
+          "n": 12,
+          "kind": "arms",
+          "r": 16,
+          "first": 0,
+          "extra": 5,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 1024,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 12,
+          "kind": "arms",
+          "r": 16,
+          "first": 4,
+          "extra": 5,
+          "earlier": 2,
+          "cross": 1,
+          "tapes": 1024,
+          "errors": 4,
+          "flags": []
+        },
+        {
+          "n": 12,
+          "kind": "arms",
+          "r": 16,
+          "first": 8,
+          "extra": 5,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 1024,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "prior-1": {
+      "replays": {
+        "path.json": 3,
+        "recorder.json": 3,
+        "issued/contacts.json": 3
+      },
+      "flags": []
+    },
+    "tests": {
+      "tests": 25,
+      "flags": []
+    },
+    "through-30-16": {
+      "trials": [
+        {
+          "n": 30,
+          "kind": "through",
+          "r": 16,
+          "first": 0,
+          "extra": 6,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 4096,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 30,
+          "kind": "through",
+          "r": 16,
+          "first": 4,
+          "extra": 6,
+          "earlier": 6,
+          "cross": 1,
+          "tapes": 4096,
+          "errors": 17,
+          "flags": []
+        },
+        {
+          "n": 30,
+          "kind": "through",
+          "r": 16,
+          "first": 26,
+          "extra": 6,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 4096,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "through-126-4": {
+      "trials": [
+        {
+          "n": 126,
+          "kind": "through",
+          "r": 4,
+          "first": 0,
+          "extra": 7,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 16384,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 126,
+          "kind": "through",
+          "r": 4,
+          "first": 4,
+          "extra": 7,
+          "earlier": 30,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 256,
+          "flags": []
+        },
+        {
+          "n": 126,
+          "kind": "through",
+          "r": 4,
+          "first": 122,
+          "extra": 7,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 1,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "through-32-16": {
+      "trials": [
+        {
+          "n": 32,
+          "kind": "through",
+          "r": 16,
+          "first": 0,
+          "extra": 7,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 16384,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 32,
+          "kind": "through",
+          "r": 16,
+          "first": 4,
+          "extra": 7,
+          "earlier": 7,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 68,
+          "flags": []
+        },
+        {
+          "n": 32,
+          "kind": "through",
+          "r": 16,
+          "first": 28,
+          "extra": 7,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 4,
+          "flags": []
+        }
+      ],
+      "flags": []
+    },
+    "arms-32-16": {
+      "trials": [
+        {
+          "n": 32,
+          "kind": "arms",
+          "r": 16,
+          "first": 0,
+          "extra": 7,
+          "earlier": 0,
+          "cross": 0,
+          "tapes": 16384,
+          "errors": 0,
+          "flags": []
+        },
+        {
+          "n": 32,
+          "kind": "arms",
+          "r": 16,
+          "first": 4,
+          "extra": 7,
+          "earlier": 7,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 64,
+          "flags": []
+        },
+        {
+          "n": 32,
+          "kind": "arms",
+          "r": 16,
+          "first": 28,
+          "extra": 7,
+          "earlier": 1,
+          "cross": 1,
+          "tapes": 16384,
+          "errors": 4,
+          "flags": []
+        }
+      ],
+      "flags": []
+    }
+  },
+  "audit": {
+    "tests": 25,
+    "prior": {
+      "path.json": 34,
+      "recorder.json": 27,
+      "issued/contacts.json": 33
+    },
+    "roster": 16,
+    "private": 144,
+    "fair": 18414,
+    "tapes": 7515648,
+    "errors": 5734,
+    "earlier": 696,
+    "cross": 100,
+    "flags": []
+  },
+  "flags": {}
+}

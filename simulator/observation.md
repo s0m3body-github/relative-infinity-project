@@ -95,6 +95,8 @@ State the input interventions, measured outputs and deadline before grouping com
 
 Separate the cost of [finding a boundary from simultaneous measurements](../foundations/agency/boundaries/queries.md) from [bringing the evidence into one local memory](../foundations/agency/boundaries/path.md). Operational dependence alone cannot identify a subjective individual.
 
+Distinguish a revisable record that eventually stabilizes, a request issued by a verifier that already knows a safe deadline, and a first irrevocable decision timed by the observer. The [local echo test](../foundations/agency/boundaries/port/README.md) separates all three. For private probes, declare which prior preparations can depend on the actual probe choice. Charge independent inputs separately from deterministic working memory. Check a fixed hidden tape under the same distribution before attributing an advantage to native randomness.
+
 ## Which physical distinctions can we remove?
 
 Martin Hajduch adds a fourth question to Obj, Obs and Infer. **What physical intervention can turn an inaccessible distinction into an accessible record?** Implement that intervention as dynamics within Obj. Include the preparation, alignment, energy, disturbance and possible reuse of the apparatus. Merely granting the decoder more variables cannot establish physical accessibility.

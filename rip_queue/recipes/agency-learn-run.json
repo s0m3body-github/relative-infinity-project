@@ -1,0 +1,53 @@
+{
+  "title": "Steer a later payload under concealed initial activity and spoof finite observations",
+  "description": "Steer a later payload under concealed initial activity and spoof finite observations",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "catalogue",
+        "adversary",
+        "arms-4",
+        "arms-6",
+        "arms-8",
+        "arms-10",
+        "arms-12",
+        "arms-16",
+        "arms-30",
+        "arms-32",
+        "arms-62",
+        "arms-64",
+        "arms-126",
+        "arms-128",
+        "arms-256",
+        "arms-512",
+        "through-4",
+        "through-6",
+        "through-8",
+        "through-10",
+        "through-12",
+        "through-16",
+        "through-30",
+        "through-32",
+        "through-62",
+        "through-64",
+        "through-126",
+        "through-128",
+        "through-256",
+        "through-512"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evolve and read the prepared systems",
+      "module": "foundations.agency.boundaries.port.learn_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
