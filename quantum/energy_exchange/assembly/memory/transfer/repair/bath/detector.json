@@ -1,0 +1,5332 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/detector_study.py": "4eb9689044cd9afdaecef60792445fe29b43f70f3537896b2f363d2de20c59bc",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/__init__.py": "fa7da449e13a4ef6d88a9461f45e287baf5c986bb7e9c13345f6747acfa41c2b",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/protocol.md": "8f4430da040a34b84ff4bfca774c4a7c838661d42355cb8e966b06602c151aa9",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/plan-push.json": "7f2a5e6e6414b55e211fb4dad1dd68be1ca5e5e3bb672bbb6049c14746cbbf26",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/block.py": "b03d7a4efbbea57658068407f14686c94827e8d987f442ad3dd20a976816bf75",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/test_block.py": "ad6edf301938fefe20d7322eee0509f38d787792d156a322cbe2064a268e1215",
+    "quantum/energy_exchange/assembly/memory/transfer/channel.py": "26f8ae6f2b0926c073d1bdac631f5e88718e20332ec80c7a757741a9e024db8b",
+    "quantum/energy_exchange/assembly/memory/transfer/passage.py": "acba62b890c312fd220b148d1196313ac9ecf730c949415fdc9d154f3b1bb773",
+    "quantum/energy_exchange/assembly/memory/transfer/dependence.json": "924d7dc3f3623e3ed553f598a674551c56ba79a3338c2ce76caae8e50354cbc8",
+    "quantum/energy_exchange/assembly/memory/transfer/handoff.json": "966af7868ae4ee645aa09c03c34da69b7c89a53e6ec812f5c44e253d5cae62bb",
+    "rip_queue/studies/repair-block.json": "d5140138b861e2b7cbc2063c5514bc39dd482fcdea388147fef6ce578e242f05",
+    "rip_queue/recipes/repair-block-run.json": "1fb6baefc911e4c83c442e79997095f36689912c4140f4ac7b193f726133fd57",
+    "rip_queue/recipes/repair-block-score.json": "910ccdc605fce3032b0989bc2af3cac15c3358d569d2ec7ad11b1a6224d4d757",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/block_study.py": "77b1b3e6848d846e16516e1a628b9514fefad7620597c800aed973d6792d0cc7",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/block.json": "360fc215561b412d41d284b574c4576be782c9aacf91472ddd5cabc747051387",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/test_flight.py": "084af5b160e8583dd442096d279e61920dbd165d84852d4eca25753c2c1de111",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/flight.py": "d4bcb1369f509279f5042309555889a525527b41b07a38f3c9c8083aa35827bd",
+    "quantum/energy_exchange/assembly/memory/transfer/ring.py": "3bc8aef0ee0606af3ef775f23353cb28de4625d19a4034e6f1a3b740cebb28b7",
+    "quantum/energy_exchange/assembly/memory/transfer/handoff.py": "d0f4b81181954c34dcfe346653ca2adc3d3219fcec9f63644fcad5b41a4462c2",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry.py": "138e30d5b8afff1a6ddbb5d52c21a91e08db812dd492065e83d435896c87e07c",
+    "quantum/energy_exchange/assembly/memory/transfer/dependence.py": "d5aff625bfefacf77a741079d201e3de66b539da9741cca31a51d65c764d8f99",
+    "quantum/energy_exchange/assembly/memory/transfer/test_dependence.py": "0dc5fee6f29ebea3e2ee50de846b1d57a452aaac62d1e1061731f6a0737a4f12",
+    "quantum/energy_exchange/assembly/memory/transfer/handoff_study.py": "18dd7da14987e16f270a604b23b924ad0254eb97748cbafe1fa41f202e17a359",
+    "quantum/energy_exchange/assembly/memory/transfer/ring.json": "229218d282d7e48e08a8000f8d269e2dad85bf2965aef9effdcd96a825f3af1b",
+    "rip_queue/studies/repair-flight.json": "470133fb44ca4fcb85f1e90c717fccbcee5d4fec9e4eacc2729e45675231d2ed",
+    "rip_queue/recipes/repair-flight-run.json": "cea6eabb7fe8826660f8c2c9de0d5711c59613a49cb27fd9f95bdca3ffeec0b3",
+    "rip_queue/recipes/repair-flight-score.json": "742a6894ce85c2e3870648b6b7be1f9422c5c1de223114be35f85ac19dcc2b7f",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/__init__.py": "574d10575913aac48701c73abfe64231923024ffebc3653506284f0bf2c71e08",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/protocol.md": "e0de041427b679e9f233b2a106b8faf888fc204f59b8ac6fd79ec971b7a5c451",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/plan-push.json": "7e6dbc57afb546fd1dfa7a8e1a954bba007dfd165128e9052361aeb731d90397",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/test_cycle.py": "5122b44c6ae20aee7b78e616c4622f7a014d9bc8234c452063b9e966451e0025",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/cycle.py": "c0b60e61219946f848479bd5f3cac1a1dec67d4cf12e1a057dc07772a9ad2270",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/flight_study.py": "142646211cd0158d4ad853eeb5ea08cab3a8df6580c11c2a0081076a77f29318",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/flight.json": "6e28efb733a558f18f9fff2f477b40e9f5134fc11938c28f58935bf4dfa1531f",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/store.json": "d650be049a76af500cc1a9636bcdf97addfc200bb83bb5d2e7820a3c55273c2b",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/witness.json": "33004363feb383956193e24e8a75244cb0d740a3d414d5197b5ce017d66ac922",
+    "rip_queue/studies/bath-cycle.json": "d8d2a2e0fbd31ae4dccb3cb4f0ae910f38579298733e803cbd7e8f16346a82cc",
+    "rip_queue/recipes/bath-cycle-run.json": "785eb7628ab2869a0ace2a7b6b21244ec2be4528ff1c5f7bbbd5662089babb6d",
+    "rip_queue/recipes/bath-cycle-score.json": "1b39078c68aeb5588cd89ad5368d06085fda3a4ee31256deedd217dcf678e05d",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/cycle_study.py": "b689c265920c5c03f336b16cdc23931555189c2800adf4e69e32f05d019e8a12",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/cycle.json": "370e0b3755a8466bf114df6b22d2cfb502955d069bb2953773338cef9c588224",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/order-plan.md": "7831d6736b5ab8fa43fba71ee9e905a1f7e9af956846fa934dac06b4e957f8ee",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/order-push.json": "21f89e006af24fa855b76f55d58f270368e229de2d648653845b7d158c43980e",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/test_order.py": "50ae475cbf632a2d5cfef6d3a2fb95c27d56e6ca9f8c74d9eaf562b93c3d5a4a",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/order.py": "bb6f2d0c6876a9c37d506aa7540dee80188c156058683011278b101d900852c3",
+    "rip_queue/studies/bath-order.json": "8049f4503ded3c56b9f2ae7142f89cb25dfb538b11a1087948ab06032a1fabf1",
+    "rip_queue/recipes/bath-order-run.json": "4f701d8113056de13cad77e3004431619d9a4b36dd3b7efb938c87bddc46ae41",
+    "rip_queue/recipes/bath-order-score.json": "f4be32437b5d3c9acd5792ad29d7a148ab2abd2ad158701f0ff805e3445da796",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/order_study.py": "2b966b92dfc39c56580c5ce1a2f094fcad05dc062ee9128598eac5351aef45c7",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/order.json": "b4a36921cf7057b03c69ca81fb3ff97b227987cb1864bfe6e8ee8c4f6dbf0a5a",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/motion.py": "4d64f9be3529c536de60846b6bc126d451a696555559948025128b64b8d74019",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/speed.py": "80a23ae65d90149dbaeec8aea34fd2bdf03d713b5a207df11398bdf73c7812e2",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/test_motion.py": "3296a158627a087e9b8d20b6ec99e286244d494fbe95fffd78cc88827be80399",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/test_speed.py": "6cfb94e9ed6499ac65201a116c10e1cae074a7384399e2c45572d510a05098ba",
+    "rip_queue/studies/bath-motion.json": "63761d7ad17f2c64dfb012ff370f99c291cb7e36e44a36bf140ab64b064e87f9",
+    "rip_queue/recipes/bath-motion-run.json": "5ca79abc0c441d37300525befceefef864b0a0de04a0f0b3c2abf831a589a646",
+    "rip_queue/recipes/bath-motion-score.json": "887eae84980fb09e9740edd5b2ecc55df151e05a1d8b12869c03f1dbf10abc5c",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/motion_study.py": "37d26be221ee36792139934b3fa6e4abef8c30130eef258586e35f54f7848fa9",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/motion.json": "42e762af3d034c59cc5f9fb61d6622368c5ca78b0f2424908e2255ed9b6742bf",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/pair-plan.md": "05faa3459e6898ed0cddbf8296cc9a9213d18e14a78cc309c8521470beada886",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/pair-push.json": "6b2ea1b83b1a24ec0e4f325d937af9ef5fbb746a632cfb7ae845a57a017bfeda",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/test_pair.py": "a8e7482cb539422343ef83d6d3e13a20d2117f0a5f35ecac1daf1bf312781517",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/pair.py": "5fcc2cf5929162a398ef201b731453613f8e6d48db94dd021f84d44f7d8a0db9",
+    "rip_queue/studies/bath-pair.json": "1dfd6802a9ec42997f2da3fe1d620ae55d767e2c46f4a419b6f99938020f044c",
+    "rip_queue/recipes/bath-pair-run.json": "ad0ca90c1d2d34b716b0b8b617c9df12901ee18bf1b039e27456c3d65058788c",
+    "rip_queue/recipes/bath-pair-score.json": "bb8ceb4773f3f0e0e4f0602b623d33ef65d9b0c348655d589da8e76f303aa2e9",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/pair_study.py": "5a6ba8f887858c42b4670c68d413ca9b8d77c5d888e662bad04a8cb3f811874d",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/pair.json": "bcff8eab301bbc766bd8221562582ebea57a1c75db63b6f33fa4caf71d1e2c8b",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/detector-plan.md": "ded7e14ff29376f8898ac1970cc66a08c8572d544b76b5aa47618a626abf4039",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/detector-push.json": "58d7d94504addc5da48a5e494899c8010fada6664a2c6a12e0d66eae47c8a7c2",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/test_detector.py": "7855420417912dc6ce47a3ea1ba1e86b1a3a261aa3b45fad2c7da49862726d16",
+    "quantum/energy_exchange/assembly/memory/transfer/repair/bath/detector.py": "4a21a39fd45ce17204aaf304df325062d3509672e6893dbed39b817d61ae2a47",
+    "rip_queue/studies/bath-detector.json": "0dce8a7c55bbe409d7d048104c9b0687369736f23908b938b2aee06b4066f84a",
+    "rip_queue/recipes/bath-detector-run.json": "61df011268d3513a4b674258e924a11872786da1c4994778f8dfbbf5ad159713",
+    "rip_queue/recipes/bath-detector-score.json": "a2e8b2f52bb2be4b64d70a2203073cc479fba484686627417cbff19e96866280"
+  },
+  "inputs": {
+    "047e7ca174da4ce5ba4174cebf7fb26a": "1dddc1d3d5e18494423273a945d971f89c2f2d720168792181743d355978f920",
+    "0523cb66d9ab44d9abba07df581488ab": "ed5d65bbba13f2322ad35fc6aca6372a5eaa1496f373d52110ae6f73208476c4",
+    "0e74bed183c1478ca59e8daa76902c00": "8661568ea4c79fbf25574d436a4bc2a16eec0787bfcb3c7a4861182694081a4f",
+    "1a4418af16104e1eb75b4cf05cb774b2": "740e281d26901d0dd251140c5711f18e4cfa9659970ef586e1cca7e9022f51d0",
+    "1cdfdcfc2d2e4eaab1dd7fb39fe42401": "377f87b93b5aaf534286e250b35f3f7e10c527791a5d2c32fe7fe1f184acae29",
+    "261d72c65b5446999755b582db1792a4": "e9cf0728640f3cfc0586da3feb8bc46dfd024531ac26de01ee208a748ab62584",
+    "305dd75c6a864f5f9816f8f0fee23c02": "4b340099047a696f04c65f162db7afee14d5befbd5258cb15650645b1fab244f",
+    "327cd563e3954219987cd9c0651ec598": "347261231d90d7e957a8dd54ec8f6924c35416798b454209a3f08ec9bbe822a0",
+    "32a5722f71764f1badbef22842563cf6": "e034767d3754afa1a1c8b71cb52b01983be5732609a1b5bbaabc786478bd5034",
+    "3c7d8d65f742491c858eaf016437a30d": "c1c1f94e4bceed1eced3dac4dd774853ea3b8c05015c732a822b20d783b66701",
+    "4127ece8a2d84fbf9994015c9b84e6f7": "8c2771bda4bde215f0bb99bb9cfef0f180fe9f236e5da7edfac49f9af7985eeb",
+    "53b36a45f394461da8061c09d2366994": "b1256f64906d97cbc6ede29dddd3970440d544d746cea19d376379d6982adbc6",
+    "550b704a651248f9a36cb9b9a8beef92": "92d1b11f37c923d00fda7dc159c560ac437b2d2ca17ba6c5f1e5b77a8d36436b",
+    "59ec290781fd4c7cad31e786dde7be29": "2248c9b9f00a84c50a88fe83ad201eed08681c5371176d55cb3e12f53f5d4046",
+    "5a2a76ddc6824675a05b0a6c0549621e": "5c2c0e62a129836d6cfdc4c15a7461a5adcf618d320e386aeb905ab61e9045c2",
+    "5b24e38cc18f4c28a7b5345d4d0fb2d4": "ce9d211b5b96cc04029065a1e09d5e58dc4758fcb98521c396a35039348e7712",
+    "5b2bd9f87d00428992fb2c9023aba680": "265cc2aa7cd61da9b4b2bc9c3b7ce0116b81b730a7743b61fdd6298a7410e0be",
+    "5ee851065cf44538b525e98f8d6b49ee": "adaab80f82371648d97ef4e4ab396763c02732eb1b5f42b53d6cf545eddea0f4",
+    "5fe110760b2a474a9302cc2a02cc705a": "33540e2052be9dfe6a32d8fa45e5ebcded8c238dcc84486da1f819d4db5ff483",
+    "614d107c3fe9491db5a7c4dd27fad27b": "6e3a5af27ff0329a69f0351cec816946bd4e80f6155899bf27f360f24c0ef746",
+    "6192a5eb27c74b8c9ebfce0835cad3f3": "78d5d1f3f055caf62b1fdd49385557247de6036c854e74952533ce0181f20403",
+    "662011e846414b31b17ef1a6c766bd45": "b1d6efb33b303b4ab7128d8a92b17e1769724ca66d1d58bd71466024735096b3",
+    "66eb1e0e1f26447587b99691ff1b2734": "ba3e73b25c79364eba36cbf6180b76a0ae96751d9f6789f83e79a370a63567d3",
+    "67ba771329f74fb49d81fc957acd9970": "9358afeba273ab12997a21f2f92191e8583f3fd26af3cee411bd582d4f4ac4eb",
+    "67f52d91e00749028d7d24bacc7dd2d8": "327edd948ba8303ee77f4b8c1ab1f26c780eebde949ff18afc7e2ff4210b3238",
+    "76ee2976aeff43058116665c8dcb0179": "8b495a0900fad6263432afab13c676b18d6540f9d3651e1484fe4ae46b1bf6d8",
+    "7e2dcdb08a574d3889e47fe294e360ce": "1b8077072b04c74ae1c72d07d80c8e5d3bdcd2e76115065cf9a20ae94036e917",
+    "80e79b6f094242bc9cc6a04fba57c582": "f70103e21efaa2e3640e06884c492dd00280dc4778f3ec4e0990faba68c6e3fa",
+    "849747ca931d4c47b50fee20dec03378": "e9b1634e499894f2c9488fc106ddf7d8f6275d4f79a19b83e2aac5139ce731bb",
+    "9000d2f25fd443cc9e3357267b9004d6": "9e85b7c7ed91fb5849c5fb5fb417b9941ec441058fca2981155a29cef2878d95",
+    "91204b5966154b00822ae95b07e64701": "3b9238c80ea6c2c8cafe167164863169338c9f1761d6e822d0ffe539b584096e",
+    "9189587137fd4ba1ae130c75325bfdde": "af28981a67fbe776b37fe05b1fcf3355a6d8a9c2410ce9031d4d3bde90603507",
+    "927793204d504fc198c02c820cbdf09b": "ac44cfd2b928082766d69a8afc785cd364564ea7e03cd2f31f6bd0ac5056b14e",
+    "92bb9fc245884e3faab985932d43b4de": "f8391fc1cd6a9bfe9a821b6e7088dd800aeb6a941d4a9d16586c796cec0d6691",
+    "96884c23db874a5fb6b480af683c5b84": "94faf88d5bc83e26cc077efd36a7928dccd05ca7b1409676dbdba2e2acb99e93",
+    "994792a7597549f4b9095638a842c9b4": "c36569d1d5cf57ec259531202c7aef0b00562d800472fdc85dbad72adf8aaf29",
+    "9964c0bcb30c438c89557030a34f3424": "5af80e3b879cda91226e99262fdb82a4715e1f30102c696dc9bb27acf8e15454",
+    "a0786e0f58b6408a9b50d9f65d69a91d": "986270bffdee6b6670815232680400bd3a99713297b89319caa403376fc3cb53",
+    "a0a55f2f34f44ee1949d00b8456a6309": "2f5a4aa2f062939caf9a4f5cb80a572f5b321374cf1167eebf9039abb8764ea1",
+    "a6bd7245557244ed94376dd4d97c29a5": "cc8279dcbb9db23728a083c4f76a1ce26ce6398b958263a5d5ed6a426ade080c",
+    "a97d4c2c5218474a8ca917865df956d0": "e4b56b082e347a8714ccd26daa1f3f228cf48bf18362bff14fb159cbba3e6fce",
+    "ae32e7ff56f34d719b4fb5bc5487edc0": "3ccc9bea0f7c2776ca932809817e7787d8f1f9bfb99539871e055281a3795456",
+    "b23738d04cf2461ba694bc4fb5005b35": "10fa27584561aa4733752b80b95adbd5d3d4d820e044aedd79e4608034000006",
+    "b4de5ef58215481f87284cabf08eb1e6": "69cc3acccf75b13f4d283bd4dc02b11a900c218cbc3046602c84c6b07d538b71",
+    "b5e74192da264a41b4920e8b23f534c2": "191a25f8ed2861e8200ce0fc15688f23d0792524a19b20f8de600bc9a2f55ddd",
+    "b8ea4546c32b49c785c3f5f3dbf4c8b1": "85b1cab7c33c9f05ac5367c84feb4486ec388d91f71b60fd434e24470bde3141",
+    "bbd9e53035ff4a0888b4c11876781f47": "09adfb42e52ac5ed93f479c38eb57d0e71c591127556252c34b1d0cef91d2a23",
+    "bc25a57c899b460db7d4c96e142ed7cd": "a08905e17aba555c6f68adc1bbedd04f11ee0eb2a8c728eda924f54b5ba33453",
+    "c2254e1f6f444e2d8eca31c3b8945aa3": "68b88658fdfd5f3b62f512df639ec3a2067297420926aed6c4b1dac4aa3557e9",
+    "c463a94b7db74b458e62ad55da7f74a1": "022d5770a38796b509a91547651d9f1f15e58ffe6bb46e9313da463b57bf6dd4",
+    "c6be7be1cd4545308284598eecfb0b69": "31e52fc934a3128817b85ae3806b94da3a6005e821bca91ddac6f09979be3f22",
+    "cb6f1b6344ce4039ba9086893e932f5a": "0a46a33c296bfb062b2748d1695c77351f5bf0655a942d25e08364994bee199c",
+    "cf9859701d7445009d33c22d1a554fdc": "b2432fde3d8bed1f3be569f7d67096e2e64fd523b3ff99fe6b36bd7e080ed9e8",
+    "cfc4ff3e069c4ce68739483bddd62eff": "2c7181ef8008eccf7b8e75bec390fbad7f1bc62edfd934a340102f1787ef54a0",
+    "da62a58afabf4d61b310d188fe642e1f": "0a03d0789a564a018f2f0397493cdbb6dd642ae24a940427d6ad000653aedac1",
+    "dd8acfc9285c400d9e5930a1584eb172": "74258c1fc46b33904ec3e4b288d28c379516a74ea2b35ff133fe80f34959c0a3",
+    "e154acc320d845d890bec486d386b0bf": "9cbcbeefdfad7438660e7eb0aaa764dbd2113204646e92ddb8805af0167521a5",
+    "e2ae1c27f7194383a79c171d43df4191": "7421b2726cec335e57d49586bade56ec8363f45276b93bfa5c5509e977adecfb",
+    "edbbae37f07e4a8ebc93a759a569ae00": "573908d055a3309187eb22372830b7c12cca2748dfb1826667e33de6dc6731db",
+    "edf08484ff3e4a039cb05936e4490294": "ac2a1f51c8b62bf5afc5ef349baee235a7ba159a6bb1388e344190cd5d9bc642",
+    "ee8c489224714f849952cae2cebd5172": "a12b7fa4e333ff3d2b1bbdcaa3e2afa53f1587652f321c6c5f3c8ec0943c2351",
+    "efb8366a3fea4609a33013f869edd26c": "a709296631e5165708baadf65e8574564de93de01d321f7db08aab9d4024e7e7",
+    "f189e4312c3046db971ead18abc31db6": "5d10af37d5dff741f81a22cb56aaef282e48669894ef7dd2f8d6efb79139106a",
+    "f74a7ebe3e594797b473e7301b99aeca": "b3cf556176d24b1eef41f171d50d7f6be89efee875a5c1531fc7ce79c533eee1",
+    "f7a1c05720ce4d8087e2a59984bcee6f": "d00fe83f011b739c080d60a0833f95e4d33275578a66cd6774efa45063caa1e9",
+    "f96e568843b6438786289a85bb72da5c": "3ae548f43aa2a649792b60948fb1b4065b5cbf79ddf5671ca7cdc757641f95dd",
+    "fe20bddc24de45dfba50ad77f9b5eba3": "aaf4e625a36e3095eb4177b6ec9e0c375c0c582dbc71937b011da875647406f2"
+  },
+  "results": {
+    "case11": {
+      "key": 43,
+      "phase": 0.0,
+      "turn": -0.05,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          0.2681041575463231,
+          0.42879589674153223,
+          0.28864491817649973
+        ],
+        "total": 0.985544972464355,
+        "probs": [
+          [
+            0.33900390194118774,
+            0.20495182316802615,
+            0.16099609805882037,
+            0.2950481768319819
+          ],
+          [
+            0.4172999376615115,
+            0.08270006233849655,
+            0.2029019892907454,
+            0.29709801070926267
+          ],
+          [
+            0.32216122954412857,
+            0.1778387704558793,
+            0.17783877045587893,
+            0.3221612295441294
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.2681041575463231,
+          0.42879589674153223,
+          0.28864491817649973
+        ],
+        "total": 0.985544972464355,
+        "probs": [
+          [
+            0.33900390194118774,
+            0.20495182316802615,
+            0.16099609805882037,
+            0.2950481768319819
+          ],
+          [
+            0.4172999376615115,
+            0.08270006233849655,
+            0.2029019892907454,
+            0.29709801070926267
+          ],
+          [
+            0.32216122954412857,
+            0.1778387704558793,
+            0.17783877045587893,
+            0.3221612295441294
+          ]
+        ]
+      },
+      "return_all": 0.7448004598550892,
+      "return_zero": 0.8185118690570696,
+      "negativity": 0.011049538613498291,
+      "error": 1.9095836023552692E-14,
+      "flags": []
+    },
+    "case3": {
+      "key": 43,
+      "phase": -0.01,
+      "turn": 0.0,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          0.3346708663913,
+          0.562074447181572,
+          0.33270592917551367
+        ],
+        "total": 1.2294512427483857,
+        "probs": [
+          [
+            0.36590536696663933,
+            0.19856993377098928,
+            0.13409463303335986,
+            0.3014300662290098
+          ],
+          [
+            0.47791336213721425,
+            0.022086637862785002,
+            0.19687613854642816,
+            0.30312386145357084
+          ],
+          [
+            0.27736787169654603,
+            0.1890673705517038,
+            0.14457966486053847,
+            0.3889850928912099
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.37730499483206825,
+          0.6155729046303162,
+          0.37710505825444585
+        ],
+        "total": 1.3699829577168303,
+        "probs": [
+          [
+            0.3806706339884152,
+            0.19201813657238104,
+            0.11932936601158396,
+            0.307981863427618
+          ],
+          [
+            0.49960576006400054,
+            0.000394239935998672,
+            0.1918193077488423,
+            0.30818069225115674
+          ],
+          [
+            0.34427875774473893,
+            0.15572282376255364,
+            0.15572464711022255,
+            0.3442737713824831
+          ]
+        ]
+      },
+      "return_all": 0.9961980707456285,
+      "return_zero": 0.9983340614333722,
+      "negativity": 0.11776156200555367,
+      "error": 5.2180506825200354E-15,
+      "flags": []
+    },
+    "case62": {
+      "key": 34,
+      "phase": 0.0,
+      "turn": 0.05,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          -0.05260048932474476,
+          -0.08920838893744881,
+          0.05717891580847462
+        ],
+        "total": -0.08462996245371895,
+        "probs": [
+          [
+            0.42242142512837705,
+            0.44872166979074946,
+            0.077578574871621,
+            0.05127833020924866
+          ],
+          [
+            0.415807935369101,
+            0.08419206463089707,
+            0.4604121298378254,
+            0.03958787016217269
+          ],
+          [
+            0.26429472895211525,
+            0.23570527104787986,
+            0.23570527104788092,
+            0.26429472895212014
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          -0.05260048932474476,
+          -0.08920838893744881,
+          0.05717891580847462
+        ],
+        "total": -0.08462996245371895,
+        "probs": [
+          [
+            0.42242142512837705,
+            0.44872166979074946,
+            0.077578574871621,
+            0.05127833020924866
+          ],
+          [
+            0.415807935369101,
+            0.08419206463089707,
+            0.4604121298378254,
+            0.03958787016217269
+          ],
+          [
+            0.26429472895211525,
+            0.23570527104787986,
+            0.23570527104788092,
+            0.26429472895212014
+          ]
+        ]
+      },
+      "return_all": 0.7559415519514031,
+      "return_zero": 0.8252004970785622,
+      "negativity": -0.0,
+      "error": 6.217248937900877E-15,
+      "flags": []
+    },
+    "case51": {
+      "key": 34,
+      "phase": 0.02,
+      "turn": 0.0,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          0.0021085073065766347,
+          0.005171966969784447,
+          0.7113999520124455
+        ],
+        "total": 0.7186804262888067,
+        "probs": [
+          [
+            0.3117093262379651,
+            0.3106550725846765,
+            0.18829067376203368,
+            0.18934492741532172
+          ],
+          [
+            0.4158323172357491,
+            0.0841676827642498,
+            0.4132463337508565,
+            0.08675366624914166
+          ],
+          [
+            0.8501476554788269,
+            0.1273045069417482,
+            0.016995517052027564,
+            0.005552320527394461
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.00810849616324949,
+          0.007634604229901962,
+          0.002336185387727341
+        ],
+        "total": 0.018079285780878793,
+        "probs": [
+          [
+            0.4984686036732675,
+            0.4944143555916425,
+            0.0015313963267312575,
+            0.005585644408355711
+          ],
+          [
+            0.4984278529479461,
+            0.0015721470520528025,
+            0.4946105508329947,
+            0.00538944916700336
+          ],
+          [
+            0.25056601196396106,
+            0.24938965323077802,
+            0.24944225407535678,
+            0.2506020807299011
+          ]
+        ]
+      },
+      "return_all": 0.9856329156012581,
+      "return_zero": 0.9932953195576014,
+      "negativity": -0.0,
+      "error": 6.994405055138486E-15,
+      "flags": []
+    },
+    "case47": {
+      "key": 34,
+      "phase": -0.001,
+      "turn": 0.0,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          0.000020610663977738142,
+          0.000019430709711665273,
+          0.0027750664792346447
+        ],
+        "total": 0.002815107852924048,
+        "probs": [
+          [
+            0.49945185267733305,
+            0.4994415473453445,
+            0.0005481473226663924,
+            0.0005584526546556223
+          ],
+          [
+            0.4997755896175263,
+            0.00022441038247322798,
+            0.4997658742626707,
+            0.00023412573732933817
+          ],
+          [
+            0.22370979686113018,
+            0.2433153512992045,
+            0.25529711546117795,
+            0.2776777363784869
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.00002065484675534135,
+          0.000019447336118236236,
+          0.000006011749008077993
+        ],
+        "total": 0.00004611393188165558,
+        "probs": [
+          [
+            0.4999961462690777,
+            0.49998581884570037,
+            0.00000385373092172403,
+            0.00001418115429974165
+          ],
+          [
+            0.4999960536117666,
+            0.000003946388232922704,
+            0.49998632994370773,
+            0.000013670056292311439
+          ],
+          [
+            0.25000150550990774,
+            0.2499985004424445,
+            0.24999849368305121,
+            0.25000150036459606
+          ]
+        ]
+      },
+      "return_all": 0.9999632733880407,
+      "return_zero": 0.999983017091503,
+      "negativity": -0.0,
+      "error": 2.6645352591003757E-15,
+      "flags": []
+    },
+    "case0": {
+      "key": 43,
+      "phase": 0.0,
+      "turn": 0.0,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          0.3787202380952376,
+          0.6173823696145118,
+          0.3787202380952377
+        ],
+        "total": 1.374822845804987,
+        "probs": [
+          [
+            0.3809523809523804,
+            0.1915922619047617,
+            0.11904761904761886,
+            0.30840773809523775
+          ],
+          [
+            0.49999999999999933,
+            -5.551115123125783E-17,
+            0.1913088151927435,
+            0.3086911848072559
+          ],
+          [
+            0.34468005952380837,
+            0.15531994047619052,
+            0.15531994047618997,
+            0.3446800595238098
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.3787202380952376,
+          0.6173823696145118,
+          0.3787202380952377
+        ],
+        "total": 1.374822845804987,
+        "probs": [
+          [
+            0.3809523809523804,
+            0.1915922619047617,
+            0.11904761904761886,
+            0.30840773809523775
+          ],
+          [
+            0.49999999999999933,
+            -5.551115123125783E-17,
+            0.1913088151927435,
+            0.3086911848072559
+          ],
+          [
+            0.34468005952380837,
+            0.15531994047619052,
+            0.15531994047618997,
+            0.3446800595238098
+          ]
+        ]
+      },
+      "return_all": 0.9999999999999988,
+      "return_zero": 0.9999999999999988,
+      "negativity": 0.11886322905707086,
+      "error": 3.3306690738754696E-15,
+      "flags": []
+    },
+    "case53": {
+      "key": 34,
+      "phase": 0.0,
+      "turn": -0.05,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          -0.051875445255972985,
+          -0.08649318237650097,
+          0.05678396034251143
+        ],
+        "total": -0.08158466728996253,
+        "probs": [
+          [
+            0.4228622365262718,
+            0.4487999591542582,
+            0.07713776347373627,
+            0.051200040845749695
+          ],
+          [
+            0.4172999376615116,
+            0.08270006233849655,
+            0.46054652884976194,
+            0.039453471150245945
+          ],
+          [
+            0.2641959900856294,
+            0.2358040099143756,
+            0.23580400991437667,
+            0.2641959900856343
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          -0.051875445255972985,
+          -0.08649318237650097,
+          0.05678396034251143
+        ],
+        "total": -0.08158466728996253,
+        "probs": [
+          [
+            0.4228622365262718,
+            0.4487999591542582,
+            0.07713776347373627,
+            0.051200040845749695
+          ],
+          [
+            0.4172999376615116,
+            0.08270006233849655,
+            0.46054652884976194,
+            0.039453471150245945
+          ],
+          [
+            0.2641959900856294,
+            0.2358040099143756,
+            0.23580400991437667,
+            0.2641959900856343
+          ]
+        ]
+      },
+      "return_all": 0.7578830374748089,
+      "return_zero": 0.8272542497522584,
+      "negativity": -0.0,
+      "error": 1.7985612998927536E-14,
+      "flags": []
+    },
+    "case22": {
+      "key": 18,
+      "phase": -0.05,
+      "turn": 0.0,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          -0.4229027991153138,
+          0.17897202764144002,
+          -0.15532488064236913
+        ],
+        "total": -0.3992556521162429,
+        "probs": [
+          [
+            0.07933690010982701,
+            0.2907882996674851,
+            0.4206630998901736,
+            0.20921170033251787
+          ],
+          [
+            0.3191410969434926,
+            0.18085890305650787,
+            0.22965508312277386,
+            0.27034491687722917
+          ],
+          [
+            0.260955314201397,
+            0.36225243842279314,
+            0.2154100018983932,
+            0.16138224547742022
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.5816261434770037,
+          -0.19925700979510094,
+          -0.19399371731816614
+        ],
+        "total": 0.18837541636373661,
+        "probs": [
+          [
+            0.4849157537628598,
+            0.19410268202435912,
+            0.015084246237140761,
+            0.3058973179756438
+          ],
+          [
+            0.17307713957320764,
+            0.32692286042679286,
+            0.2727056444707594,
+            0.22729435552924368
+          ],
+          [
+            0.20124372028897952,
+            0.2986392844771696,
+            0.2983575741819152,
+            0.20175942105193914
+          ]
+        ]
+      },
+      "return_all": 0.8740777708795426,
+      "return_zero": 0.9396913521905053,
+      "negativity": 0.029233729285811662,
+      "error": 1.1102230276242689E-14,
+      "flags": []
+    },
+    "case14": {
+      "key": 43,
+      "phase": 0.0,
+      "turn": -0.005,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          0.3773750251843061,
+          0.6150321212083416,
+          0.3776630035878531
+        ],
+        "total": 1.3700701499805008,
+        "probs": [
+          [
+            0.38042719715385814,
+            0.19173968456170515,
+            0.11957280284615887,
+            0.30826031543831195
+          ],
+          [
+            0.4989577444895087,
+            0.0010422555105084746,
+            0.1914416838853378,
+            0.3085583161146791
+          ],
+          [
+            0.3444157508969711,
+            0.1555842491030455,
+            0.15558424910304497,
+            0.3444157508969725
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.3773750251843061,
+          0.6150321212083416,
+          0.3776630035878531
+        ],
+        "total": 1.3700701499805008,
+        "probs": [
+          [
+            0.38042719715385814,
+            0.19173968456170515,
+            0.11957280284615887,
+            0.30826031543831195
+          ],
+          [
+            0.4989577444895087,
+            0.0010422555105084746,
+            0.1914416838853378,
+            0.3085583161146791
+          ],
+          [
+            0.3444157508969711,
+            0.1555842491030455,
+            0.15558424910304497,
+            0.3444157508969725
+          ]
+        ]
+      },
+      "return_all": 0.9968571537140453,
+      "return_zero": 0.997796004023634,
+      "negativity": 0.11753062389487218,
+      "error": 3.6415315207705135E-14,
+      "flags": []
+    },
+    "case21": {
+      "key": 18,
+      "phase": 0.0,
+      "turn": 0.0,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          0.6440529336734683,
+          -0.22374574829931945,
+          -0.22374574829931948
+        ],
+        "total": 0.19656143707482934,
+        "probs": [
+          [
+            0.4999999999999991,
+            0.17797353316326506,
+            1.3877787807814457E-17,
+            0.3220264668367342
+          ],
+          [
+            0.16964285714285682,
+            0.33035714285714235,
+            0.28151573129251656,
+            0.21848426870748264
+          ],
+          [
+            0.1940635629251691,
+            0.3059364370748284,
+            0.30593643707483054,
+            0.19406356292517038
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.6440529336734683,
+          -0.22374574829931945,
+          -0.22374574829931948
+        ],
+        "total": 0.19656143707482934,
+        "probs": [
+          [
+            0.4999999999999991,
+            0.17797353316326506,
+            1.3877787807814457E-17,
+            0.3220264668367342
+          ],
+          [
+            0.16964285714285682,
+            0.33035714285714235,
+            0.28151573129251656,
+            0.21848426870748264
+          ],
+          [
+            0.1940635629251691,
+            0.3059364370748284,
+            0.30593643707483054,
+            0.19406356292517038
+          ]
+        ]
+      },
+      "return_all": 0.9999999999999982,
+      "return_zero": 0.9999999999999983,
+      "negativity": 0.05478299110613852,
+      "error": 3.908093506757421E-15,
+      "flags": []
+    },
+    "case12": {
+      "key": 43,
+      "phase": 0.0,
+      "turn": -0.02,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          0.35778284937688565,
+          0.5810815057013052,
+          0.36222733330674334
+        ],
+        "total": 1.3010916883849342,
+        "probs": [
+          [
+            0.37282317931995756,
+            0.1939317546315148,
+            0.1271768206800362,
+            0.30606824536847904
+          ],
+          [
+            0.4839238726024392,
+            0.016076127397554638,
+            0.19338311975178657,
+            0.3066168802482072
+          ],
+          [
+            0.3405568333266821,
+            0.15944316667331132,
+            0.15944316667331082,
+            0.3405568333266834
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.35778284937688565,
+          0.5810815057013052,
+          0.36222733330674334
+        ],
+        "total": 1.3010916883849342,
+        "probs": [
+          [
+            0.37282317931995756,
+            0.1939317546315148,
+            0.1271768206800362,
+            0.30606824536847904
+          ],
+          [
+            0.4839238726024392,
+            0.016076127397554638,
+            0.19338311975178657,
+            0.3066168802482072
+          ],
+          [
+            0.3405568333266821,
+            0.15944316667331132,
+            0.15944316667331082,
+            0.3405568333266834
+          ]
+        ]
+      },
+      "return_all": 0.9513382225198203,
+      "return_zero": 0.9658246799491331,
+      "negativity": 0.09823523600592879,
+      "error": 1.509903313490213E-14,
+      "flags": []
+    },
+    "case27": {
+      "key": 18,
+      "phase": 0.001,
+      "turn": 0.0,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          0.6420675313272035,
+          -0.22315476369777626,
+          -0.22302191135549443
+        ],
+        "total": 0.19589085627393282,
+        "probs": [
+          [
+            0.49923363414358735,
+            0.17819986847998576,
+            0.0007663658564120712,
+            0.3218001315200141
+          ],
+          [
+            0.16985246862144016,
+            0.33014753137855934,
+            0.2814298504703284,
+            0.21857014952967135
+          ],
+          [
+            0.19942162491121262,
+            0.3144463242481682,
+            0.2970646314295787,
+            0.18906741941103983
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.6440256637382555,
+          -0.22373443245570543,
+          -0.2237325046910274
+        ],
+        "total": 0.1965587265915227,
+        "probs": [
+          [
+            0.4999937294505318,
+            0.17798089758140417,
+            0.000006270549467668474,
+            0.32201910241859566
+          ],
+          [
+            0.1696442767668887,
+            0.3303557232331108,
+            0.28151149299474154,
+            0.2184885070052582
+          ],
+          [
+            0.19406687560304126,
+            0.30593312473667134,
+            0.30593312760884206,
+            0.19406687205144474
+          ]
+        ]
+      },
+      "return_all": 0.9999403790574282,
+      "return_zero": 0.9999730824656041,
+      "negativity": 0.05477173393824794,
+      "error": 2.7755823764469626E-15,
+      "flags": []
+    },
+    "case58": {
+      "key": 34,
+      "phase": 0.0,
+      "turn": 0.001,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          -0.00002986309507346796,
+          -0.00004920990151510707,
+          0.00003244369804011882
+        ],
+        "total": -0.00004662929854845621,
+        "probs": [
+          [
+            0.4999619271198652,
+            0.49997685866740194,
+            0.00003807288013137067,
+            0.000023141332594608932
+          ],
+          [
+            0.49995818631149613,
+            0.000041813688500480506,
+            0.49998279126225365,
+            0.00001720873774288534
+          ],
+          [
+            0.25000811092450503,
+            0.24999188907548753,
+            0.24999188907548903,
+            0.25000811092451164
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          -0.00002986309507346796,
+          -0.00004920990151510707,
+          0.00003244369804011882
+        ],
+        "total": -0.00004662929854845621,
+        "probs": [
+          [
+            0.4999619271198652,
+            0.49997685866740194,
+            0.00003807288013137067,
+            0.000023141332594608932
+          ],
+          [
+            0.49995818631149613,
+            0.000041813688500480506,
+            0.49998279126225365,
+            0.00001720873774288534
+          ],
+          [
+            0.25000811092450503,
+            0.24999188907548753,
+            0.24999188907548903,
+            0.25000811092451164
+          ]
+        ]
+      },
+      "return_all": 0.9998798803544974,
+      "return_zero": 0.99991534826123,
+      "negativity": -0.0,
+      "error": 9.2148511043888E-15,
+      "flags": []
+    },
+    "case24": {
+      "key": 18,
+      "phase": -0.01,
+      "turn": 0.0,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          0.45593952710320546,
+          -0.16737142836356192,
+          -0.16418136326716637
+        ],
+        "total": 0.12438673547247717,
+        "probs": [
+          [
+            0.42728448004093855,
+            0.19931471648933557,
+            0.07271551995906043,
+            0.3006852835106629
+          ],
+          [
+            0.18969163530333885,
+            0.3103083646966601,
+            0.27337734948511955,
+            0.2266226505148789
+          ],
+          [
+            0.1625279091439631,
+            0.21223185400661693,
+            0.369858827626965,
+            0.25538140922245245
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.6413357227357811,
+          -0.22262093332973257,
+          -0.2224271322846498
+        ],
+        "total": 0.19628765712139873,
+        "probs": [
+          [
+            0.4993739125573601,
+            0.1787060511894693,
+            0.0006260874426388674,
+            0.3212939488105292
+          ],
+          [
+            0.16978463335709074,
+            0.3302153666429083,
+            0.2810951000219567,
+            0.2189048999780417
+          ],
+          [
+            0.19439142614316823,
+            0.3056082033837653,
+            0.3056053627585583,
+            0.1943950077145056
+          ]
+        ]
+      },
+      "return_all": 0.9940805035107961,
+      "return_zero": 0.9973206243718493,
+      "negativity": 0.05366184113487089,
+      "error": 6.5503158452884236E-15,
+      "flags": []
+    },
+    "case23": {
+      "key": 18,
+      "phase": -0.02,
+      "turn": 0.0,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          0.006897934629617075,
+          -0.02864986740248729,
+          -0.09714378314230226
+        ],
+        "total": -0.11889571591517248,
+        "probs": [
+          [
+            0.2526854644184217,
+            0.2492364971036129,
+            0.24731453558157723,
+            0.2507635028963855
+          ],
+          [
+            0.23956935953791583,
+            0.2604306404620832,
+            0.25389429323915913,
+            0.2461057067608392
+          ],
+          [
+            0.16128290264734008,
+            0.16036344205106584,
+            0.38820844952008393,
+            0.29014520578150743
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.6333012485523883,
+          -0.2193269262488498,
+          -0.2185400278964338
+        ],
+        "total": 0.19543429440710475,
+        "probs": [
+          [
+            0.4975073174446718,
+            0.18085669316847736,
+            0.0024926825553271,
+            0.31914330683152103
+          ],
+          [
+            0.17020771397973575,
+            0.3297922860202632,
+            0.2798711771041603,
+            0.220128822895838
+          ],
+          [
+            0.19535031915061513,
+            0.304646003419538,
+            0.3046240105286775,
+            0.1953796669011666
+          ]
+        ]
+      },
+      "return_all": 0.9768249349383887,
+      "return_zero": 0.9894296299398948,
+      "negativity": 0.05035275187230319,
+      "error": 6.439293542825908E-15,
+      "flags": []
+    },
+    "case33": {
+      "key": 18,
+      "phase": 0.0,
+      "turn": -0.02,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          0.6110541992077274,
+          -0.2119414783987426,
+          -0.2158050787869422
+        ],
+        "total": 0.1833076420220426,
+        "probs": [
+          [
+            0.4858658877990355,
+            0.1803387881951718,
+            0.014134112200958324,
+            0.3196612118048221
+          ],
+          [
+            0.17477393562929955,
+            0.3252260643706943,
+            0.2807446748286709,
+            0.219255325171323
+          ],
+          [
+            0.19604873030326078,
+            0.3039512696967315,
+            0.3039512696967335,
+            0.19604873030326198
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.6110541992077274,
+          -0.2119414783987426,
+          -0.2158050787869422
+        ],
+        "total": 0.1833076420220426,
+        "probs": [
+          [
+            0.4858658877990355,
+            0.1803387881951718,
+            0.014134112200958324,
+            0.3196612118048221
+          ],
+          [
+            0.17477393562929955,
+            0.3252260643706943,
+            0.2807446748286709,
+            0.219255325171323
+          ],
+          [
+            0.19604873030326078,
+            0.3039512696967315,
+            0.3039512696967335,
+            0.19604873030326198
+          ]
+        ]
+      },
+      "return_all": 0.9555040192255075,
+      "return_zero": 0.9686710347831184,
+      "negativity": 0.03899994985936276,
+      "error": 1.509903313490213E-14,
+      "flags": []
+    },
+    "case29": {
+      "key": 18,
+      "phase": 0.01,
+      "turn": 0.0,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          0.45593952710321395,
+          -0.1673714283635645,
+          -0.1641813632671686
+        ],
+        "total": 0.12438673547248086,
+        "probs": [
+          [
+            0.4272844800409418,
+            0.19931471648933446,
+            0.07271551995905703,
+            0.30068528351066365
+          ],
+          [
+            0.18969163530333788,
+            0.310308364696661,
+            0.2733773494851197,
+            0.22662265051487834
+          ],
+          [
+            0.2553814092224509,
+            0.36985882762696387,
+            0.21223185400661893,
+            0.1625279091439633
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.641335722735781,
+          -0.22262093332973243,
+          -0.22242713228464983
+        ],
+        "total": 0.19628765712139873,
+        "probs": [
+          [
+            0.49937391255735997,
+            0.17870605118946914,
+            0.0006260874426388535,
+            0.321293948810529
+          ],
+          [
+            0.1697846333570907,
+            0.3302153666429082,
+            0.2810951000219565,
+            0.21890489997804152
+          ],
+          [
+            0.19439500771450421,
+            0.30560536275855604,
+            0.3056082033837674,
+            0.19439142614316937
+          ]
+        ]
+      },
+      "return_all": 0.994080503510796,
+      "return_zero": 0.997320624371849,
+      "negativity": 0.05366184113487094,
+      "error": 7.993606196080026E-15,
+      "flags": []
+    },
+    "case19": {
+      "key": 43,
+      "phase": 0.0,
+      "turn": 0.02,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          0.35801118903843426,
+          0.5808425649336554,
+          0.3621704721031147
+        ],
+        "total": 1.3010242260752043,
+        "probs": [
+          [
+            0.3728649940042911,
+            0.19385939948507397,
+            0.12713500599570277,
+            0.3061406005149199
+          ],
+          [
+            0.4838398205078496,
+            0.016160179492144267,
+            0.19341853804102194,
+            0.30658146195897196
+          ],
+          [
+            0.34054261802577496,
+            0.1594573819742185,
+            0.159457381974218,
+            0.34054261802577623
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.35801118903843426,
+          0.5808425649336554,
+          0.3621704721031147
+        ],
+        "total": 1.3010242260752043,
+        "probs": [
+          [
+            0.3728649940042911,
+            0.19385939948507397,
+            0.12713500599570277,
+            0.3061406005149199
+          ],
+          [
+            0.4838398205078496,
+            0.016160179492144267,
+            0.19341853804102194,
+            0.30658146195897196
+          ],
+          [
+            0.34054261802577496,
+            0.1594573819742185,
+            0.159457381974218,
+            0.34054261802577623
+          ]
+        ]
+      },
+      "return_all": 0.9513652499334699,
+      "return_zero": 0.9657403709258909,
+      "negativity": 0.09820269966746756,
+      "error": 1.4654943925052066E-14,
+      "flags": []
+    },
+    "case32": {
+      "key": 18,
+      "phase": 0.0,
+      "turn": -0.05,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          0.46843222614980895,
+          -0.16182872816963523,
+          -0.1796674594462877
+        ],
+        "total": 0.12693603853388602,
+        "probs": [
+          [
+            0.42572678761219584,
+            0.19151067453729134,
+            0.0742732123878122,
+            0.3084893254627167
+          ],
+          [
+            0.19607125641486622,
+            0.30392874358514177,
+            0.2769856204996839,
+            0.2230143795003242
+          ],
+          [
+            0.20508313513843163,
+            0.29491686486157526,
+            0.2949168648615766,
+            0.20508313513843252
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.46843222614980895,
+          -0.16182872816963523,
+          -0.1796674594462877
+        ],
+        "total": 0.12693603853388602,
+        "probs": [
+          [
+            0.42572678761219584,
+            0.19151067453729134,
+            0.0742732123878122,
+            0.3084893254627167
+          ],
+          [
+            0.19607125641486622,
+            0.30392874358514177,
+            0.2769856204996839,
+            0.2230143795003242
+          ],
+          [
+            0.20508313513843163,
+            0.29491686486157526,
+            0.2949168648615766,
+            0.20508313513843252
+          ]
+        ]
+      },
+      "return_all": 0.7651341924956814,
+      "return_zero": 0.8324424472848231,
+      "negativity": -0.0,
+      "error": 1.865174681370263E-14,
+      "flags": []
+    },
+    "case1": {
+      "key": 43,
+      "phase": -0.05,
+      "turn": 0.0,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          -0.2541911864066445,
+          -0.28993634425793485,
+          0.20793748143364868
+        ],
+        "total": -0.33619004923093065,
+        "probs": [
+          [
+            0.15868843996418455,
+            0.28578403316750756,
+            0.34131156003581575,
+            0.21421596683249422
+          ],
+          [
+            0.12891571802322543,
+            0.3710842819767746,
+            0.27388389015219383,
+            0.22611610984780817
+          ],
+          [
+            0.19292363741331547,
+            0.2559352281982835,
+            0.14009603108489319,
+            0.4110451033035099
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.34545576803869815,
+          0.575095268416859,
+          0.34065363121353487
+        ],
+        "total": 1.261204667669092,
+        "probs": [
+          [
+            0.37410874333128596,
+            0.2013808593119376,
+            0.12589125666871434,
+            0.29861914068806417
+          ],
+          [
+            0.49037892979256537,
+            0.009621070207434732,
+            0.2028312955841368,
+            0.2971687044158652
+          ],
+          [
+            0.33546312402118605,
+            0.16474122717586542,
+            0.16493195721736814,
+            0.3348636915855824
+          ]
+        ]
+      },
+      "return_all": 0.9128358563198316,
+      "return_zero": 0.9605415442955532,
+      "negativity": 0.09299814594734075,
+      "error": 7.993613761531187E-15,
+      "flags": []
+    },
+    "case8": {
+      "key": 43,
+      "phase": 0.01,
+      "turn": 0.0,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          0.3346708663913021,
+          0.5620744471815746,
+          0.33270592917551567
+        ],
+        "total": 1.2294512427483923,
+        "probs": [
+          [
+            0.36590536696664,
+            0.1985699337709889,
+            0.13409463303335914,
+            0.30143006622901014
+          ],
+          [
+            0.47791336213721536,
+            0.02208663786278388,
+            0.19687613854642788,
+            0.30312386145357106
+          ],
+          [
+            0.3889850928912091,
+            0.1445796648605385,
+            0.18906737055170275,
+            0.27736787169654786
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.37730499483206836,
+          0.6155729046303164,
+          0.37710505825444585
+        ],
+        "total": 1.3699829577168305,
+        "probs": [
+          [
+            0.3806706339884152,
+            0.19201813657238095,
+            0.11932936601158395,
+            0.307981863427618
+          ],
+          [
+            0.4996057600640006,
+            0.0003942399359986304,
+            0.1918193077488422,
+            0.3081806922511567
+          ],
+          [
+            0.3442737713824816,
+            0.1557246471102231,
+            0.155722823762553,
+            0.34427875774474037
+          ]
+        ]
+      },
+      "return_all": 0.9961980707456286,
+      "return_zero": 0.9983340614333721,
+      "negativity": 0.11776156200555385,
+      "error": 5.218092699687499E-15,
+      "flags": []
+    },
+    "case20": {
+      "key": 43,
+      "phase": 0.0,
+      "turn": 0.05,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          0.26988195468725157,
+          0.4248340354881168,
+          0.28755986411951706
+        ],
+        "total": 0.9822758542948855,
+        "probs": [
+          [
+            0.3390211737606851,
+            0.20408019641705927,
+            0.16097882623931292,
+            0.2959198035829387
+          ],
+          [
+            0.4158079353691012,
+            0.08419206463089697,
+            0.20339091762504263,
+            0.2966090823749552
+          ],
+          [
+            0.32188996602987785,
+            0.17811003397011993,
+            0.17811003397011954,
+            0.3218899660298787
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.26988195468725157,
+          0.4248340354881168,
+          0.28755986411951706
+        ],
+        "total": 0.9822758542948855,
+        "probs": [
+          [
+            0.3390211737606851,
+            0.20408019641705927,
+            0.16097882623931292,
+            0.2959198035829387
+          ],
+          [
+            0.4158079353691012,
+            0.08419206463089697,
+            0.20339091762504263,
+            0.2966090823749552
+          ],
+          [
+            0.32188996602987785,
+            0.17811003397011993,
+            0.17811003397011954,
+            0.3218899660298787
+          ]
+        ]
+      },
+      "return_all": 0.7436595232654308,
+      "return_zero": 0.817470645471697,
+      "negativity": 0.01001779438688642,
+      "error": 6.439293542825908E-15,
+      "flags": []
+    },
+    "case54": {
+      "key": 34,
+      "phase": 0.0,
+      "turn": -0.02,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          -0.011332713655217541,
+          -0.018583572350369656,
+          0.012299640382337496
+        ],
+        "total": -0.017616645623249702,
+        "probs": [
+          [
+            0.4852586768995036,
+            0.4909250337271124,
+            0.014741323100490061,
+            0.009074966272881332
+          ],
+          [
+            0.4839238726024391,
+            0.01607612739755454,
+            0.49321565877762397,
+            0.006784341222369775
+          ],
+          [
+            0.25307491009557803,
+            0.24692508990441175,
+            0.24692508990441314,
+            0.25307491009558436
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          -0.011332713655217541,
+          -0.018583572350369656,
+          0.012299640382337496
+        ],
+        "total": -0.017616645623249702,
+        "probs": [
+          [
+            0.4852586768995036,
+            0.4909250337271124,
+            0.014741323100490061,
+            0.009074966272881332
+          ],
+          [
+            0.4839238726024391,
+            0.01607612739755454,
+            0.49321565877762397,
+            0.006784341222369775
+          ],
+          [
+            0.25307491009557803,
+            0.24692508990441175,
+            0.24692508990441314,
+            0.25307491009558436
+          ]
+        ]
+      },
+      "return_all": 0.9536469763573621,
+      "return_zero": 0.967314359017814,
+      "negativity": -0.0,
+      "error": 1.4432899320127035E-14,
+      "flags": []
+    },
+    "case55": {
+      "key": 34,
+      "phase": 0.0,
+      "turn": -0.01,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          -0.0029512934020661796,
+          -0.004846563626974401,
+          0.0032038420700171155
+        ],
+        "total": -0.004594014959023465,
+        "probs": [
+          [
+            0.4962216265070133,
+            0.49769727320804635,
+            0.0037783734929813934,
+            0.002302726791948248
+          ],
+          [
+            0.49586245054464195,
+            0.0041375494553526765,
+            0.4982857323581292,
+            0.0017142676418654967
+          ],
+          [
+            0.25080096051749834,
+            0.24919903948249233,
+            0.24919903948249378,
+            0.2508009605175049
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          -0.0029512934020661796,
+          -0.004846563626974401,
+          0.0032038420700171155
+        ],
+        "total": -0.004594014959023465,
+        "probs": [
+          [
+            0.4962216265070133,
+            0.49769727320804635,
+            0.0037783734929813934,
+            0.002302726791948248
+          ],
+          [
+            0.49586245054464195,
+            0.0041375494553526765,
+            0.4982857323581292,
+            0.0017142676418654967
+          ],
+          [
+            0.25080096051749834,
+            0.24919903948249233,
+            0.24919903948249378,
+            0.2508009605175049
+          ]
+        ]
+      },
+      "return_all": 0.9880946142787954,
+      "return_zero": 0.9916145098763751,
+      "negativity": -0.0,
+      "error": 1.2656542480726785E-14,
+      "flags": []
+    },
+    "case60": {
+      "key": 34,
+      "phase": 0.0,
+      "turn": 0.01,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          -0.002940727800646692,
+          -0.004864212641211105,
+          0.003197106148753903
+        ],
+        "total": -0.0046078342931038935,
+        "probs": [
+          [
+            0.4962267218755909,
+            0.4976970857759142,
+            0.0037732781244251556,
+            0.0023029142241018097
+          ],
+          [
+            0.4958522181370366,
+            0.0041477818629793994,
+            0.49828432445764215,
+            0.0017156755423738262
+          ],
+          [
+            0.2507992765371932,
+            0.2492007234628188,
+            0.24920072346282024,
+            0.25079927653719974
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          -0.002940727800646692,
+          -0.004864212641211105,
+          0.003197106148753903
+        ],
+        "total": -0.0046078342931038935,
+        "probs": [
+          [
+            0.4962267218755909,
+            0.4976970857759142,
+            0.0037732781244251556,
+            0.0023029142241018097
+          ],
+          [
+            0.4958522181370366,
+            0.0041477818629793994,
+            0.49828432445764215,
+            0.0017156755423738262
+          ],
+          [
+            0.2507992765371932,
+            0.2492007234628188,
+            0.24920072346282024,
+            0.25079927653719974
+          ]
+        ]
+      },
+      "return_all": 0.9880949508255258,
+      "return_zero": 0.9915959985528525,
+      "negativity": -0.0,
+      "error": 3.397282455352979E-14,
+      "flags": []
+    },
+    "case48": {
+      "key": 34,
+      "phase": 0.001,
+      "turn": 0.0,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          0.000020610663977904675,
+          0.000019430709711637517,
+          0.0027750664792332846
+        ],
+        "total": 0.002815107852922827,
+        "probs": [
+          [
+            0.49945185267733333,
+            0.49944154734534474,
+            0.0005481473226661149,
+            0.000558452654655428
+          ],
+          [
+            0.4997755896175264,
+            0.00022441038247311695,
+            0.4997658742626709,
+            0.0002341257373292549
+          ],
+          [
+            0.27767773637848,
+            0.25529711546117684,
+            0.24331535129920634,
+            0.22370979686113648
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.00002065484675539686,
+          0.00001944733611826399,
+          0.000006011749008077993
+        ],
+        "total": 0.000046113931881738845,
+        "probs": [
+          [
+            0.4999961462690777,
+            0.49998581884570037,
+            0.00000385373092172403,
+            0.00001418115429979716
+          ],
+          [
+            0.4999960536117666,
+            0.000003946388232922704,
+            0.49998632994370773,
+            0.000013670056292339194
+          ],
+          [
+            0.2500015003645895,
+            0.2499984936830498,
+            0.24999850044244598,
+            0.25000150550991435
+          ]
+        ]
+      },
+      "return_all": 0.9999632733880407,
+      "return_zero": 0.9999830170915027,
+      "negativity": -0.0,
+      "error": 2.6645352591003757E-15,
+      "flags": []
+    },
+    "case4": {
+      "key": 43,
+      "phase": -0.005,
+      "turn": 0.0,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          0.3675212122426137,
+          0.6033757598682618,
+          0.36658658947655776
+        ],
+        "total": 1.3374835615874332,
+        "probs": [
+          [
+            0.3771306166220021,
+            0.1933700105006953,
+            0.12286938337799733,
+            0.30662998949930426
+          ],
+          [
+            0.49441133077315347,
+            0.00558866922684588,
+            0.19272345083902273,
+            0.3072765491609769
+          ],
+          [
+            0.31307744418126504,
+            0.1696700780607108,
+            0.14703662720100974,
+            0.3702158505570132
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.3783657305280591,
+          0.6169290213173054,
+          0.3783156838490381
+        ],
+        "total": 1.3736104356944026,
+        "probs": [
+          [
+            0.3808818804573232,
+            0.19169901519329371,
+            0.11911811954267623,
+            0.30830098480670587
+          ],
+          [
+            0.49990136449021627,
+            0.00009863550978307656,
+            0.1914368538315637,
+            0.30856314616843594
+          ],
+          [
+            0.34457923296583315,
+            0.15542096445933334,
+            0.1554211936161471,
+            0.34457860895868536
+          ]
+        ]
+      },
+      "return_all": 0.9990468515285827,
+      "return_zero": 0.9995827919073927,
+      "negativity": 0.11858725530072908,
+      "error": 2.7755605756547064E-15,
+      "flags": []
+    },
+    "case56": {
+      "key": 34,
+      "phase": 0.0,
+      "turn": -0.005,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          -0.000744931499173318,
+          -0.0012249949666951754,
+          0.0008089327181230455
+        ],
+        "total": -0.001160993747745448,
+        "probs": [
+          [
+            0.49904970032133655,
+            0.49942216607092305,
+            0.000950299678680766,
+            0.0005778339290939682
+          ],
+          [
+            0.49895774448950886,
+            0.0010422555105084053,
+            0.4995702419728563,
+            0.00042975802716069267
+          ],
+          [
+            0.25020223317953605,
+            0.24979776682047708,
+            0.24979776682047852,
+            0.2502022331795426
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          -0.000744931499173318,
+          -0.0012249949666951754,
+          0.0008089327181230455
+        ],
+        "total": -0.001160993747745448,
+        "probs": [
+          [
+            0.49904970032133655,
+            0.49942216607092305,
+            0.000950299678680766,
+            0.0005778339290939682
+          ],
+          [
+            0.49895774448950886,
+            0.0010422555105084053,
+            0.4995702419728563,
+            0.00042975802716069267
+          ],
+          [
+            0.25020223317953605,
+            0.24979776682047708,
+            0.24979776682047852,
+            0.2502022331795426
+          ]
+        ]
+      },
+      "return_all": 0.9970034343828721,
+      "return_zero": 0.9978893368572281,
+      "negativity": -0.0,
+      "error": 3.6637359812630166E-14,
+      "flags": []
+    },
+    "case25": {
+      "key": 18,
+      "phase": -0.005,
+      "turn": 0.0,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          0.5950607433811683,
+          -0.20913880913018704,
+          -0.20647532407585303
+        ],
+        "total": 0.17944661017512825,
+        "probs": [
+          [
+            0.4810824077107211,
+            0.18355203602013692,
+            0.018917592289278348,
+            0.3164479639798625
+          ],
+          [
+            0.17482707696694183,
+            0.3251729230330575,
+            0.27939648153203545,
+            0.22060351846796408
+          ],
+          [
+            0.17315922394752817,
+            0.25916693182548034,
+            0.3440707302124456,
+            0.22360311401454475
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.6433717795201387,
+          -0.22346326401303324,
+          -0.22341500710507392
+        ],
+        "total": 0.19649350840203153,
+        "probs": [
+          [
+            0.4998432949566301,
+            0.1781574051965608,
+            0.00015670504336930124,
+            0.32184259480343863
+          ],
+          [
+            0.16967833645116367,
+            0.33032166354883563,
+            0.2814099684576804,
+            0.21859003154231912
+          ],
+          [
+            0.19414602579093312,
+            0.3058539308048682,
+            0.3058535727476681,
+            0.1941464706565293
+          ]
+        ]
+      },
+      "return_all": 0.9985120709970148,
+      "return_zero": 0.9993278145868253,
+      "negativity": 0.05450183963383994,
+      "error": 3.4416913763379853E-15,
+      "flags": []
+    },
+    "tests": {
+      "tests": 3,
+      "flags": []
+    },
+    "case57": {
+      "key": 34,
+      "phase": 0.0,
+      "turn": -0.001,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          -0.000029874489902048662,
+          -0.00004919247057771914,
+          0.000032450933528271886
+        ],
+        "total": -0.000046616026951495915,
+        "probs": [
+          [
+            0.49996192158564495,
+            0.499976858830596,
+            0.000038078414351494505,
+            0.00002314116940049793
+          ],
+          [
+            0.4999581964493662,
+            0.000041803550630270525,
+            0.49998279268465506,
+            0.00001720731534143871
+          ],
+          [
+            0.250008112733377,
+            0.24999188726661542,
+            0.24999188726661686,
+            0.2500081127333836
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          -0.000029874489902048662,
+          -0.00004919247057771914,
+          0.000032450933528271886
+        ],
+        "total": -0.000046616026951495915,
+        "probs": [
+          [
+            0.49996192158564495,
+            0.499976858830596,
+            0.000038078414351494505,
+            0.00002314116940049793
+          ],
+          [
+            0.4999581964493662,
+            0.000041803550630270525,
+            0.49998279268465506,
+            0.00001720731534143871
+          ],
+          [
+            0.250008112733377,
+            0.24999188726661542,
+            0.24999188726661686,
+            0.2500081127333836
+          ]
+        ]
+      },
+      "return_all": 0.999879879049809,
+      "return_zero": 0.9999153669384394,
+      "negativity": -0.0,
+      "error": 9.547918011776346E-15,
+      "flags": []
+    },
+    "prep18": {
+      "grid": {
+        "0.0": 0.0,
+        "0.5": 0.15421715561224508,
+        "0.8": 0.19304846938775513,
+        "0.9": 0.19704241071428563,
+        "0.95": 0.1973612882653061,
+        "0.99": 0.19681090561224496,
+        "1.0": 0.19656143707482998
+      },
+      "one": {
+        "means": [
+          0.0,
+          -0.2237457482993197,
+          0.0
+        ],
+        "total": -0.2237457482993197,
+        "probs": [
+          [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ],
+          [
+            0.16964285714285715,
+            0.33035714285714285,
+            0.281515731292517,
+            0.218484268707483
+          ],
+          [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        ]
+      },
+      "count": null,
+      "flags": []
+    },
+    "case43": {
+      "key": 34,
+      "phase": -0.05,
+      "turn": 0.0,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          -0.045826573639357826,
+          -0.020386194485454395,
+          -0.11802401956136942
+        ],
+        "total": -0.18423678768618162,
+        "probs": [
+          [
+            0.012160711168218624,
+            0.03507399798789837,
+            0.48783928883178174,
+            0.4649260020121037
+          ],
+          [
+            0.12891571802322538,
+            0.3710842819767746,
+            0.13910881526595384,
+            0.3608911847340487
+          ],
+          [
+            0.058337946027810395,
+            0.5135091473271745,
+            0.045502862453511525,
+            0.38265004419150617
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.04612460161745102,
+          0.0433552481009383,
+          0.012637859643711197
+        ],
+        "total": 0.10211770936210052,
+        "probs": [
+          [
+            0.49074621782371086,
+            0.4676839170149862,
+            0.009253782176289554,
+            0.03231608298501591
+          ],
+          [
+            0.49037892979256537,
+            0.009621070207434662,
+            0.46870130574209745,
+            0.031298694257905046
+          ],
+          [
+            0.25327459131865193,
+            0.24719963255468774,
+            0.2464814376234579,
+            0.2530443385032049
+          ]
+        ]
+      },
+      "return_all": 0.9194435133854121,
+      "return_zero": 0.9607471983169311,
+      "negativity": -0.0,
+      "error": 8.437717277516693E-15,
+      "flags": []
+    },
+    "case30": {
+      "key": 18,
+      "phase": 0.02,
+      "turn": 0.0,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          0.006897934629629093,
+          -0.028649867402491036,
+          -0.09714378314230254
+        ],
+        "total": -0.11889571591516448,
+        "probs": [
+          [
+            0.2526854644184262,
+            0.24923649710361126,
+            0.2473145355815724,
+            0.25076350289638655
+          ],
+          [
+            0.23956935953791436,
+            0.2604306404620844,
+            0.25389429323915935,
+            0.24610570676083837
+          ],
+          [
+            0.29014520578150715,
+            0.3882084495200837,
+            0.16036344205106579,
+            0.1612829026473398
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.6333012485523881,
+          -0.2193269262488498,
+          -0.2185400278964337
+        ],
+        "total": 0.1954342944071046,
+        "probs": [
+          [
+            0.4975073174446716,
+            0.18085669316847705,
+            0.002492682555327086,
+            0.3191433068315207
+          ],
+          [
+            0.1702077139797356,
+            0.3297922860202631,
+            0.27987117710416,
+            0.22012882289583768
+          ],
+          [
+            0.19537966690116512,
+            0.30462401052867516,
+            0.30464600341953985,
+            0.19535031915061618
+          ]
+        ]
+      },
+      "return_all": 0.9768249349383883,
+      "return_zero": 0.9894296299398943,
+      "negativity": 0.0503527518723032,
+      "error": 8.659739592076221E-15,
+      "flags": []
+    },
+    "case13": {
+      "key": 43,
+      "phase": 0.0,
+      "turn": -0.01,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          0.3733657700841475,
+          0.6080504449968746,
+          0.3745133319434575
+        ],
+        "total": 1.3559295470244797,
+        "probs": [
+          [
+            0.3788648372810902,
+            0.19218195223901646,
+            0.12113516271890445,
+            0.3078180477609782
+          ],
+          [
+            0.49586245054464206,
+            0.00413754945535269,
+            0.19183722804620473,
+            0.30816277195378994
+          ],
+          [
+            0.34362833298586104,
+            0.15637166701413324,
+            0.1563716670141327,
+            0.3436283329858624
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.3733657700841475,
+          0.6080504449968746,
+          0.3745133319434575
+        ],
+        "total": 1.3559295470244797,
+        "probs": [
+          [
+            0.3788648372810902,
+            0.19218195223901646,
+            0.12113516271890445,
+            0.3078180477609782
+          ],
+          [
+            0.49586245054464206,
+            0.00413754945535269,
+            0.19183722804620473,
+            0.30816277195378994
+          ],
+          [
+            0.34362833298586104,
+            0.15637166701413324,
+            0.1563716670141327,
+            0.3436283329858624
+          ]
+        ]
+      },
+      "return_all": 0.9875105560129017,
+      "return_zero": 0.9912406487393687,
+      "negativity": 0.11356829768913623,
+      "error": 1.3211653993039363E-14,
+      "flags": []
+    },
+    "case36": {
+      "key": 18,
+      "phase": 0.0,
+      "turn": -0.001,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          0.6439678348443906,
+          -0.22371529494579673,
+          -0.22372535295024115
+        ],
+        "total": 0.1965271869483527,
+        "probs": [
+          [
+            0.4999634638223946,
+            0.17797954640019942,
+            0.0000365361776017703,
+            0.32202045359979714
+          ],
+          [
+            0.16965613781230326,
+            0.33034386218769324,
+            0.2815137852852016,
+            0.21848621471479485
+          ],
+          [
+            0.19406866176243734,
+            0.30593133823755747,
+            0.30593133823755964,
+            0.19406866176243862
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.6439678348443906,
+          -0.22371529494579673,
+          -0.22372535295024115
+        ],
+        "total": 0.1965271869483527,
+        "probs": [
+          [
+            0.4999634638223946,
+            0.17797954640019942,
+            0.0000365361776017703,
+            0.32202045359979714
+          ],
+          [
+            0.16965613781230326,
+            0.33034386218769324,
+            0.2815137852852016,
+            0.21848621471479485
+          ],
+          [
+            0.19406866176243734,
+            0.30593133823755747,
+            0.30593133823755964,
+            0.19406866176243862
+          ]
+        ]
+      },
+      "return_all": 0.9998848551564892,
+      "return_zero": 0.9999190280019601,
+      "negativity": 0.05474220715700992,
+      "error": 9.769962616701378E-15,
+      "flags": []
+    },
+    "case61": {
+      "key": 34,
+      "phase": 0.0,
+      "turn": 0.02,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          -0.01126764036725647,
+          -0.018729847891913412,
+          0.012257477170430936
+        ],
+        "total": -0.017740011088738947,
+        "probs": [
+          [
+            0.48528915320139976,
+            0.4909229733850281,
+            0.01471084679859383,
+            0.00907702661496565
+          ],
+          [
+            0.48383982050784935,
+            0.016160179492144294,
+            0.4932047444538061,
+            0.006795255546187609
+          ],
+          [
+            0.25306436929260145,
+            0.24693563070738841,
+            0.24693563070738983,
+            0.2530643692926077
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          -0.01126764036725647,
+          -0.018729847891913412,
+          0.012257477170430936
+        ],
+        "total": -0.017740011088738947,
+        "probs": [
+          [
+            0.48528915320139976,
+            0.4909229733850281,
+            0.01471084679859383,
+            0.00907702661496565
+          ],
+          [
+            0.48383982050784935,
+            0.016160179492144294,
+            0.4932047444538061,
+            0.006795255546187609
+          ],
+          [
+            0.25306436929260145,
+            0.24693563070738841,
+            0.24693563070738983,
+            0.2530643692926077
+          ]
+        ]
+      },
+      "return_all": 0.9536276597745551,
+      "return_zero": 0.9671699163489315,
+      "negativity": -0.0,
+      "error": 1.4876988529977098E-14,
+      "flags": []
+    },
+    "case7": {
+      "key": 43,
+      "phase": 0.005,
+      "turn": 0.0,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          0.36752121224261464,
+          0.6033757598682625,
+          0.36658658947655887
+        ],
+        "total": 1.337483561587436,
+        "probs": [
+          [
+            0.3771306166220024,
+            0.19337001050069513,
+            0.12286938337799698,
+            0.3066299894993043
+          ],
+          [
+            0.4944113307731538,
+            0.005588669226845533,
+            0.1927234508390226,
+            0.3072765491609769
+          ],
+          [
+            0.37021585055701217,
+            0.14703662720101005,
+            0.16967007806070997,
+            0.3130774441812667
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.3783657305280589,
+          0.6169290213173049,
+          0.37831568384903796
+        ],
+        "total": 1.3736104356944017,
+        "probs": [
+          [
+            0.3808818804573231,
+            0.1916990151932937,
+            0.11911811954267625,
+            0.30830098480670576
+          ],
+          [
+            0.49990136449021605,
+            0.00009863550978328472,
+            0.19143685383156367,
+            0.30856314616843583
+          ],
+          [
+            0.3445786089586839,
+            0.1554211936161476,
+            0.15542096445933284,
+            0.3445792329658345
+          ]
+        ]
+      },
+      "return_all": 0.9990468515285827,
+      "return_zero": 0.9995827919073927,
+      "negativity": 0.11858725530072882,
+      "error": 3.441716266574681E-15,
+      "flags": []
+    },
+    "case41": {
+      "key": 18,
+      "phase": 0.0,
+      "turn": 0.05,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          0.46639345014291556,
+          -0.1621765444186305,
+          -0.17829514099098187
+        ],
+        "total": 0.1259217647333032,
+        "probs": [
+          [
+            0.4246943001146142,
+            0.1914975750431564,
+            0.075305699885384,
+            0.30850242495684177
+          ],
+          [
+            0.19596352325130667,
+            0.30403647674869155,
+            0.27705179546062186,
+            0.22294820453937625
+          ],
+          [
+            0.2054262147522532,
+            0.2945737852477439,
+            0.29457378524774525,
+            0.2054262147522541
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.46639345014291556,
+          -0.1621765444186305,
+          -0.17829514099098187
+        ],
+        "total": 0.1259217647333032,
+        "probs": [
+          [
+            0.4246943001146142,
+            0.1914975750431564,
+            0.075305699885384,
+            0.30850242495684177
+          ],
+          [
+            0.19596352325130667,
+            0.30403647674869155,
+            0.27705179546062186,
+            0.22294820453937625
+          ],
+          [
+            0.2054262147522532,
+            0.2945737852477439,
+            0.29457378524774525,
+            0.2054262147522541
+          ]
+        ]
+      },
+      "return_all": 0.7626714252528034,
+      "return_zero": 0.8305129376915317,
+      "negativity": -0.0,
+      "error": 7.216449660063518E-15,
+      "flags": []
+    },
+    "case42": {
+      "key": 34,
+      "phase": 0.0,
+      "turn": 0.0,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          -3.885780586188048E-16,
+          -8.326672684688674E-17,
+          1.942890293094024E-16
+        ],
+        "total": -2.7755575615628914E-16,
+        "probs": [
+          [
+            0.49999999999999917,
+            0.4999999999999995,
+            0.0,
+            -2.7755575615628914E-17
+          ],
+          [
+            0.4999999999999993,
+            -2.7755575615628914E-17,
+            0.4999999999999994,
+            0.0
+          ],
+          [
+            0.2499999999999964,
+            0.24999999999999886,
+            0.25000000000000033,
+            0.250000000000003
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          -3.885780586188048E-16,
+          -8.326672684688674E-17,
+          1.942890293094024E-16
+        ],
+        "total": -2.7755575615628914E-16,
+        "probs": [
+          [
+            0.49999999999999917,
+            0.4999999999999995,
+            0.0,
+            -2.7755575615628914E-17
+          ],
+          [
+            0.4999999999999993,
+            -2.7755575615628914E-17,
+            0.4999999999999994,
+            0.0
+          ],
+          [
+            0.2499999999999964,
+            0.24999999999999886,
+            0.25000000000000033,
+            0.250000000000003
+          ]
+        ]
+      },
+      "return_all": 0.9999999999999987,
+      "return_zero": 0.9999999999999987,
+      "negativity": 1.292509667609116E-16,
+      "error": 6.92022062623681E-15,
+      "flags": []
+    },
+    "case49": {
+      "key": 34,
+      "phase": 0.005,
+      "turn": 0.0,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          0.0004884390671141547,
+          0.00047529015442526745,
+          0.06762752483899004
+        ],
+        "total": 0.06859125406052946,
+        "probs": [
+          [
+            0.486419718418406,
+            0.48617549888484907,
+            0.013580281581593232,
+            0.013824501115150475
+          ],
+          [
+            0.4944113307731538,
+            0.005588669226845505,
+            0.4941736856959412,
+            0.005826314304058194
+          ],
+          [
+            0.39991345158002417,
+            0.26196137950919257,
+            0.20422485807131177,
+            0.1339003108394702
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.0005157849587646979,
+          0.0004856336051806964,
+          0.0001500305827967785
+        ],
+        "total": 0.0011514491467421728,
+        "probs": [
+          [
+            0.4999036949421593,
+            0.4996458024627772,
+            0.00009630505783987664,
+            0.00035419753722241987
+          ],
+          [
+            0.49990136449021605,
+            0.00009863550978325697,
+            0.4996585476876258,
+            0.0003414523123737023
+          ],
+          [
+            0.2500371885400478,
+            0.24996207060197873,
+            0.24996291410662225,
+            0.25003782675134995
+          ]
+        ]
+      },
+      "return_all": 0.999083078656428,
+      "return_zero": 0.9995757647703335,
+      "negativity": -0.0,
+      "error": 3.552804001317121E-15,
+      "flags": []
+    },
+    "case10": {
+      "key": 43,
+      "phase": 0.05,
+      "turn": 0.0,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          -0.2541911864066416,
+          -0.2899363442579298,
+          0.20793748143364657
+        ],
+        "total": -0.3361900492309249,
+        "probs": [
+          [
+            0.15868843996418536,
+            0.28578403316750667,
+            0.3413115600358145,
+            0.21421596683249414
+          ],
+          [
+            0.12891571802322743,
+            0.37108428197677235,
+            0.27388389015219294,
+            0.22611610984780803
+          ],
+          [
+            0.4110451033035098,
+            0.14009603108489319,
+            0.25593522819828385,
+            0.1929236374133138
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.3454557680386979,
+          0.5750952684168591,
+          0.34065363121353476
+        ],
+        "total": 1.2612046676690918,
+        "probs": [
+          [
+            0.37410874333128563,
+            0.20138085931193717,
+            0.1258912566687142,
+            0.2986191406880636
+          ],
+          [
+            0.49037892979256514,
+            0.009621070207434579,
+            0.2028312955841362,
+            0.2971687044158647
+          ],
+          [
+            0.3348636915855805,
+            0.16493195721736834,
+            0.16474122717586454,
+            0.33546312402118716
+          ]
+        ]
+      },
+      "return_all": 0.9128358563198311,
+      "return_zero": 0.9605415442955526,
+      "negativity": 0.09299814594734097,
+      "error": 5.107026180136157E-15,
+      "flags": []
+    },
+    "case2": {
+      "key": 43,
+      "phase": -0.02,
+      "turn": 0.0,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          0.2140279610736725,
+          0.4073139678973955,
+          0.23058121749699315
+        ],
+        "total": 0.8519231464680611,
+        "probs": [
+          [
+            0.32447641109014635,
+            0.21746243055331,
+            0.17552358890985287,
+            0.282537569446689
+          ],
+          [
+            0.4158323172357474,
+            0.08416768276425185,
+            0.21217533328704952,
+            0.2878246667129495
+          ],
+          [
+            0.2063200424807694,
+            0.2337984728200474,
+            0.15091091843145513,
+            0.40897056626772627
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.37310350216134824,
+          0.6102067500941566,
+          0.37230774644396347
+        ],
+        "total": 1.3556179986994683,
+        "probs": [
+          [
+            0.3798294611594196,
+            0.19327771007874542,
+            0.12017053884057956,
+            0.3067222899212536
+          ],
+          [
+            0.4984278529479464,
+            0.001572147052052858,
+            0.19332447790086799,
+            0.306675522099131
+          ],
+          [
+            0.34309679020160005,
+            0.15691592698635698,
+            0.15693019979166042,
+            0.34305708302038085
+          ]
+        ]
+      },
+      "return_all": 0.984960837337433,
+      "return_zero": 0.9933821498501111,
+      "negativity": 0.11449187335517928,
+      "error": 5.4401367510141894E-15,
+      "flags": []
+    },
+    "case26": {
+      "key": 18,
+      "phase": -0.001,
+      "turn": 0.0,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          0.6420675313272028,
+          -0.22315476369777598,
+          -0.22302191135549412
+        ],
+        "total": 0.19589085627393274,
+        "probs": [
+          [
+            0.499233634143587,
+            0.17819986847998592,
+            0.000766365856412432,
+            0.32180013152001413
+          ],
+          [
+            0.16985246862144027,
+            0.3301475313785593,
+            0.2814298504703284,
+            0.21857014952967146
+          ],
+          [
+            0.1890674194110387,
+            0.2970646314295765,
+            0.3144463242481703,
+            0.199421624911214
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.6440256637382556,
+          -0.22373443245570546,
+          -0.22373250469102746
+        ],
+        "total": 0.19655872659152274,
+        "probs": [
+          [
+            0.4999937294505318,
+            0.17798089758140423,
+            0.000006270549467640718,
+            0.32201910241859577
+          ],
+          [
+            0.1696442767668887,
+            0.33035572323311085,
+            0.2815114929947416,
+            0.2184885070052583
+          ],
+          [
+            0.19406687205144346,
+            0.30593312760883995,
+            0.3059331247366735,
+            0.19406687560304253
+          ]
+        ]
+      },
+      "return_all": 0.9999403790574283,
+      "return_zero": 0.9999730824656042,
+      "negativity": 0.054771733938248135,
+      "error": 2.7755575615628914E-15,
+      "flags": []
+    },
+    "case44": {
+      "key": 34,
+      "phase": -0.02,
+      "turn": 0.0,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          0.0021085073065764404,
+          0.0051719669697841975,
+          0.7113999520124553
+        ],
+        "total": 0.718680426288816,
+        "probs": [
+          [
+            0.3117093262379613,
+            0.31065507258467306,
+            0.1882906737620376,
+            0.18934492741532577
+          ],
+          [
+            0.4158323172357473,
+            0.08416768276425181,
+            0.41324633375085496,
+            0.08675366624914364
+          ],
+          [
+            0.005552320527394176,
+            0.01699551705202599,
+            0.12730450694174522,
+            0.8501476554788323
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.008108496163249324,
+          0.00763460422990174,
+          0.002336185387727535
+        ],
+        "total": 0.0180792857808786,
+        "probs": [
+          [
+            0.4984686036732676,
+            0.49441435559164293,
+            0.0015313963267312297,
+            0.00558564440835585
+          ],
+          [
+            0.4984278529479462,
+            0.0015721470520528719,
+            0.49461055083299504,
+            0.0053894491670034295
+          ],
+          [
+            0.25060208072989476,
+            0.2494422540753555,
+            0.24938965323077955,
+            0.2505660119639678
+          ]
+        ]
+      },
+      "return_all": 0.9856329156012585,
+      "return_zero": 0.9932953195576021,
+      "negativity": -0.0,
+      "error": 5.662139726353842E-15,
+      "flags": []
+    },
+    "case37": {
+      "key": 18,
+      "phase": 0.0,
+      "turn": 0.001,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          0.6439678312229048,
+          -0.223715305713001,
+          -0.22372534079729942
+        ],
+        "total": 0.19652718471260439,
+        "probs": [
+          [
+            0.4999634617999149,
+            0.17797954618846254,
+            0.00003653820008150954,
+            0.322020453811534
+          ],
+          [
+            0.16965613310879735,
+            0.3303438668911991,
+            0.28151378596529786,
+            0.21848621403469862
+          ],
+          [
+            0.19406866480067275,
+            0.30593133519932203,
+            0.30593133519932414,
+            0.194068664800674
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.6439678312229048,
+          -0.223715305713001,
+          -0.22372534079729942
+        ],
+        "total": 0.19652718471260439,
+        "probs": [
+          [
+            0.4999634617999149,
+            0.17797954618846254,
+            0.00003653820008150954,
+            0.322020453811534
+          ],
+          [
+            0.16965613310879735,
+            0.3303438668911991,
+            0.28151378596529786,
+            0.21848621403469862
+          ],
+          [
+            0.19406866480067275,
+            0.30593133519932203,
+            0.30593133519932414,
+            0.194068664800674
+          ]
+        ]
+      },
+      "return_all": 0.999884848288623,
+      "return_zero": 0.9999190068581773,
+      "negativity": 0.054742205268891765,
+      "error": 1.0103029524088925E-14,
+      "flags": []
+    },
+    "prep43": {
+      "grid": {
+        "0.0": 0.0,
+        "0.5": 0.5927313633786848,
+        "0.8": 1.039263038548753,
+        "0.9": 1.2032557397959183,
+        "0.95": 1.2880924922052155,
+        "0.99": 1.3573252869897958,
+        "1.0": 1.3748228458049887
+      },
+      "one": {
+        "means": [
+          0.0,
+          0.6173823696145124,
+          0.0
+        ],
+        "total": 0.6173823696145124,
+        "probs": [
+          [
+            0.24999999999999997,
+            0.24999999999999997,
+            0.24999999999999997,
+            0.24999999999999997
+          ],
+          [
+            0.49999999999999994,
+            0.0,
+            0.19130881519274373,
+            0.3086911848072562
+          ],
+          [
+            0.24999999999999997,
+            0.24999999999999997,
+            0.24999999999999997,
+            0.24999999999999997
+          ]
+        ]
+      },
+      "count": 2361,
+      "flags": []
+    },
+    "case40": {
+      "key": 18,
+      "phase": 0.0,
+      "turn": 0.02,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          0.6110056343066291,
+          -0.21201570948130574,
+          -0.21570937967119452
+        ],
+        "total": 0.18328054515412887,
+        "probs": [
+          [
+            0.48584006132837343,
+            0.18033724417505892,
+            0.014159938671620478,
+            0.3196627558249351
+          ],
+          [
+            0.17474204393782286,
+            0.325257956062171,
+            0.2807498986784758,
+            0.21925010132151818
+          ],
+          [
+            0.19607265508219773,
+            0.3039273449177946,
+            0.3039273449177966,
+            0.19607265508219895
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.6110056343066291,
+          -0.21201570948130574,
+          -0.21570937967119452
+        ],
+        "total": 0.18328054515412887,
+        "probs": [
+          [
+            0.48584006132837343,
+            0.18033724417505892,
+            0.014159938671620478,
+            0.3196627558249351
+          ],
+          [
+            0.17474204393782286,
+            0.325257956062171,
+            0.2807498986784758,
+            0.21925010132151818
+          ],
+          [
+            0.19607265508219773,
+            0.3039273449177946,
+            0.3039273449177966,
+            0.19607265508219895
+          ]
+        ]
+      },
+      "return_all": 0.9554255207902738,
+      "return_zero": 0.9685120567805141,
+      "negativity": 0.038974730362570445,
+      "error": 1.5210055437364645E-14,
+      "flags": []
+    },
+    "case34": {
+      "key": 18,
+      "phase": 0.0,
+      "turn": -0.01,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          0.6356090001810176,
+          -0.22072175076979805,
+          -0.22172245108171915
+        ],
+        "total": 0.19316479832950043,
+        "probs": [
+          [
+            0.4963768985669528,
+            0.1785723984764439,
+            0.003623101433041981,
+            0.32142760152355077
+          ],
+          [
+            0.170960565965536,
+            0.32903943403445873,
+            0.281321441350435,
+            0.2186785586495597
+          ],
+          [
+            0.19456938722956696,
+            0.30543061277042616,
+            0.30543061277042816,
+            0.1945693872295682
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.6356090001810176,
+          -0.22072175076979805,
+          -0.22172245108171915
+        ],
+        "total": 0.19316479832950043,
+        "probs": [
+          [
+            0.4963768985669528,
+            0.1785723984764439,
+            0.003623101433041981,
+            0.32142760152355077
+          ],
+          [
+            0.170960565965536,
+            0.32903943403445873,
+            0.281321441350435,
+            0.2186785586495597
+          ],
+          [
+            0.19456938722956696,
+            0.30543061277042616,
+            0.30543061277042816,
+            0.1945693872295682
+          ]
+        ]
+      },
+      "return_all": 0.9885855724476416,
+      "return_zero": 0.9919743935526195,
+      "negativity": 0.0507382632317883,
+      "error": 1.3433698597964394E-14,
+      "flags": []
+    },
+    "case39": {
+      "key": 18,
+      "phase": 0.0,
+      "turn": 0.01,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          0.6356047543129204,
+          -0.2207321404460326,
+          -0.22171034547284732
+        ],
+        "total": 0.1931622683940405,
+        "probs": [
+          [
+            0.4963745685995824,
+            0.1785721914431222,
+            0.0036254314004335597,
+            0.3214278085568938
+          ],
+          [
+            0.17095604437718326,
+            0.32904395562283273,
+            0.2813221146001995,
+            0.2186778853998164
+          ],
+          [
+            0.19457241363179553,
+            0.30542758636821876,
+            0.30542758636822087,
+            0.19457241363179678
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.6356047543129204,
+          -0.2207321404460326,
+          -0.22171034547284732
+        ],
+        "total": 0.1931622683940405,
+        "probs": [
+          [
+            0.4963745685995824,
+            0.1785721914431222,
+            0.0036254314004335597,
+            0.3214278085568938
+          ],
+          [
+            0.17095604437718326,
+            0.32904395562283273,
+            0.2813221146001995,
+            0.2186778853998164
+          ],
+          [
+            0.19457241363179553,
+            0.30542758636821876,
+            0.30542758636822087,
+            0.19457241363179678
+          ]
+        ]
+      },
+      "return_all": 0.9885779342952368,
+      "return_zero": 0.9919535806297369,
+      "negativity": 0.050736051670871016,
+      "error": 3.4861002973229915E-14,
+      "flags": []
+    },
+    "case31": {
+      "key": 18,
+      "phase": 0.05,
+      "turn": 0.0,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          -0.4229027991153211,
+          0.1789720276414415,
+          -0.15532488064237063
+        ],
+        "total": -0.39925565211625025,
+        "probs": [
+          [
+            0.07933690010982371,
+            0.29078829966748493,
+            0.42066309989017625,
+            0.2092117003325164
+          ],
+          [
+            0.3191410969434929,
+            0.1808589030565071,
+            0.22965508312277283,
+            0.2703449168772285
+          ],
+          [
+            0.16138224547742014,
+            0.21541000189839474,
+            0.36225243842279126,
+            0.2609553142013952
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.5816261434770035,
+          -0.19925700979510075,
+          -0.19399371731816595
+        ],
+        "total": 0.18837541636373678,
+        "probs": [
+          [
+            0.48491575376285945,
+            0.19410268202435838,
+            0.015084246237140567,
+            0.30589731797564296
+          ],
+          [
+            0.17307713957320747,
+            0.3269228604267925,
+            0.2727056444707585,
+            0.22729435552924282
+          ],
+          [
+            0.2017594210519374,
+            0.29835757418191244,
+            0.2986392844771712,
+            0.2012437202889803
+          ]
+        ]
+      },
+      "return_all": 0.8740777708795417,
+      "return_zero": 0.9396913521905038,
+      "negativity": 0.029233729285812148,
+      "error": 5.773204869866687E-15,
+      "flags": []
+    },
+    "case18": {
+      "key": 43,
+      "phase": 0.0,
+      "turn": 0.01,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          0.37339684728918476,
+          0.6080209671401748,
+          0.37450655582345727
+        ],
+        "total": 1.3559243702528168,
+        "probs": [
+          [
+            0.37887099313084266,
+            0.19217256948625022,
+            0.12112900686917322,
+            0.30782743051376554
+          ],
+          [
+            0.4958522181370366,
+            0.0041477818629791635,
+            0.1918417345669492,
+            0.3081582654330666
+          ],
+          [
+            0.34362663895587153,
+            0.15637336104414387,
+            0.15637336104414334,
+            0.343626638955873
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.37339684728918476,
+          0.6080209671401748,
+          0.37450655582345727
+        ],
+        "total": 1.3559243702528168,
+        "probs": [
+          [
+            0.37887099313084266,
+            0.19217256948625022,
+            0.12112900686917322,
+            0.30782743051376554
+          ],
+          [
+            0.4958522181370366,
+            0.0041477818629791635,
+            0.1918417345669492,
+            0.3081582654330666
+          ],
+          [
+            0.34362663895587153,
+            0.15637336104414387,
+            0.15637336104414334,
+            0.343626638955873
+          ]
+        ]
+      },
+      "return_all": 0.9875165451477407,
+      "return_zero": 0.9912295179803832,
+      "negativity": 0.11356501995777712,
+      "error": 3.419486915845482E-14,
+      "flags": []
+    },
+    "prep34": {
+      "grid": {
+        "0.0": 0.0,
+        "0.5": 0.0,
+        "0.8": 0.0,
+        "0.9": 0.0,
+        "0.95": 0.0,
+        "0.99": 0.0,
+        "1.0": 0.0
+      },
+      "one": {
+        "means": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "total": 0.0,
+        "probs": [
+          [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ],
+          [
+            0.5,
+            0.0,
+            0.5,
+            0.0
+          ],
+          [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        ]
+      },
+      "count": null,
+      "flags": []
+    },
+    "case28": {
+      "key": 18,
+      "phase": 0.005,
+      "turn": 0.0,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          0.5950607433811728,
+          -0.20913880913018842,
+          -0.20647532407585464
+        ],
+        "total": 0.1794466101751297,
+        "probs": [
+          [
+            0.48108240771072275,
+            0.18355203602013634,
+            0.018917592289276572,
+            0.31644796397986297
+          ],
+          [
+            0.1748270769669413,
+            0.325172923033058,
+            0.2793964815320355,
+            0.22060351846796378
+          ],
+          [
+            0.22360311401454308,
+            0.34407073021244394,
+            0.25916693182548267,
+            0.1731592239475289
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.6433717795201384,
+          -0.22346326401303324,
+          -0.22341500710507398
+        ],
+        "total": 0.19649350840203114,
+        "probs": [
+          [
+            0.49984329495662994,
+            0.17815740519656073,
+            0.000156705043369329,
+            0.3218425948034385
+          ],
+          [
+            0.16967833645116365,
+            0.33032166354883563,
+            0.2814099684576803,
+            0.21859003154231904
+          ],
+          [
+            0.194146470656528,
+            0.30585357274766595,
+            0.30585393080487033,
+            0.19414602579093432
+          ]
+        ]
+      },
+      "return_all": 0.9985120709970146,
+      "return_zero": 0.9993278145868251,
+      "negativity": 0.05450183963383994,
+      "error": 4.107892143910358E-15,
+      "flags": []
+    },
+    "case16": {
+      "key": 43,
+      "phase": 0.0,
+      "turn": 0.001,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          0.37866641550987135,
+          0.6172880731164209,
+          0.37867786337440634
+        ],
+        "total": 1.3746323520006984,
+        "probs": [
+          [
+            0.3809313456098329,
+            0.1915981378548972,
+            0.11906865439016383,
+            0.3084018621450995
+          ],
+          [
+            0.49995818631149613,
+            0.000041813688500549895,
+            0.19131414975328576,
+            0.308685850246711
+          ],
+          [
+            0.34466946584359925,
+            0.15533053415639705,
+            0.15533053415639653,
+            0.34466946584360064
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.37866641550987135,
+          0.6172880731164209,
+          0.37867786337440634
+        ],
+        "total": 1.3746323520006984,
+        "probs": [
+          [
+            0.3809313456098329,
+            0.1915981378548972,
+            0.11906865439016383,
+            0.3084018621450995
+          ],
+          [
+            0.49995818631149613,
+            0.000041813688500549895,
+            0.19131414975328576,
+            0.308685850246711
+          ],
+          [
+            0.34466946584359925,
+            0.15533053415639705,
+            0.15533053415639653,
+            0.34466946584360064
+          ]
+        ]
+      },
+      "return_all": 0.9998740379849171,
+      "return_zero": 0.9999116327298084,
+      "negativity": 0.11880980425225818,
+      "error": 9.547918011776346E-15,
+      "flags": []
+    },
+    "case46": {
+      "key": 34,
+      "phase": -0.005,
+      "turn": 0.0,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          0.0004884390671140992,
+          0.0004752901544252258,
+          0.06762752483899645
+        ],
+        "total": 0.06859125406053578,
+        "probs": [
+          [
+            0.4864197184184047,
+            0.48617549888484785,
+            0.013580281581594578,
+            0.01382450111515185
+          ],
+          [
+            0.49441133077315336,
+            0.005588669226846005,
+            0.4941736856959409,
+            0.005826314304058763
+          ],
+          [
+            0.13390031083946552,
+            0.20422485807130888,
+            0.2619613795091924,
+            0.3999134515800322
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.0005157849587646979,
+          0.00048563360518073806,
+          0.00015003058279680626
+        ],
+        "total": 0.0011514491467422422,
+        "probs": [
+          [
+            0.49990369494215936,
+            0.49964580246277723,
+            0.0000963050578399044,
+            0.00035419753722248926
+          ],
+          [
+            0.49990136449021616,
+            0.00009863550978320146,
+            0.49965854768762596,
+            0.00034145231237374396
+          ],
+          [
+            0.25003782675134345,
+            0.24996291410662086,
+            0.24996207060198025,
+            0.25003718854005447
+          ]
+        ]
+      },
+      "return_all": 0.9990830786564281,
+      "return_zero": 0.9995757647703338,
+      "negativity": -0.0,
+      "error": 2.9976335185698515E-15,
+      "flags": []
+    },
+    "case50": {
+      "key": 34,
+      "phase": 0.01,
+      "turn": 0.0,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          0.0016314932527456971,
+          0.00177257152676219,
+          0.24953065471679808
+        ],
+        "total": 0.25293471949630597,
+        "probs": [
+          [
+            0.4471977545100021,
+            0.4463820078836292,
+            0.05280224548999671,
+            0.05361799211636947
+          ],
+          [
+            0.4779133621372152,
+            0.022086637862783864,
+            0.4770270763738338,
+            0.022972923626164654
+          ],
+          [
+            0.5666909846774009,
+            0.23876080006294534,
+            0.1364738725786544,
+            0.05807434268099694
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.0020558434759744837,
+          0.0019356859644353158,
+          0.0005968516882035035
+        ],
+        "total": 0.004588381128613303,
+        "probs": [
+          [
+            0.49961525659660166,
+            0.49858733485861434,
+            0.0003847434033971697,
+            0.0014126651413843144
+          ],
+          [
+            0.4996057600640005,
+            0.00039423993599858875,
+            0.4986379170817825,
+            0.0013620829182159344
+          ],
+          [
+            0.2501467214324965,
+            0.2498474306901461,
+            0.24985414346575097,
+            0.25015170441160406
+          ]
+        ]
+      },
+      "return_all": 0.9963477715613169,
+      "return_zero": 0.998307261473312,
+      "negativity": -0.0,
+      "error": 5.884187590509206E-15,
+      "flags": []
+    },
+    "case15": {
+      "key": 43,
+      "phase": 0.0,
+      "turn": -0.001,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          0.378666383565619,
+          0.6172881024581287,
+          0.378677870034293
+        ],
+        "total": 1.3746323560580407,
+        "probs": [
+          [
+            0.38093133913466876,
+            0.19159814735185918,
+            0.11906866086532814,
+            0.3084018526481376
+          ],
+          [
+            0.49995819644936645,
+            0.00004180355063042318,
+            0.19131414522030205,
+            0.30868585477969473
+          ],
+          [
+            0.34466946750857097,
+            0.15533053249142545,
+            0.15533053249142492,
+            0.34466946750857236
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.378666383565619,
+          0.6172881024581287,
+          0.378677870034293
+        ],
+        "total": 1.3746323560580407,
+        "probs": [
+          [
+            0.38093133913466876,
+            0.19159814735185918,
+            0.11906866086532814,
+            0.3084018526481376
+          ],
+          [
+            0.49995819644936645,
+            0.00004180355063042318,
+            0.19131414522030205,
+            0.30868585477969473
+          ],
+          [
+            0.34466946750857097,
+            0.15533053249142545,
+            0.15533053249142492,
+            0.34466946750857236
+          ]
+        ]
+      },
+      "return_all": 0.9998740310773931,
+      "return_zero": 0.9999116440747653,
+      "negativity": 0.11880980725758526,
+      "error": 9.325873406851315E-15,
+      "flags": []
+    },
+    "case45": {
+      "key": 34,
+      "phase": -0.01,
+      "turn": 0.0,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          0.0016314932527458081,
+          0.0017725715267620096,
+          0.24953065471680905
+        ],
+        "total": 0.25293471949631685,
+        "probs": [
+          [
+            0.44719775450999977,
+            0.4463820078836268,
+            0.05280224548999918,
+            0.05361799211637201
+          ],
+          [
+            0.47791336213721414,
+            0.02208663786278492,
+            0.47702707637383296,
+            0.02297292362616575
+          ],
+          [
+            0.058074342680994206,
+            0.1364738725786509,
+            0.23876080006294345,
+            0.5666909846774092
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.0020558434759745947,
+          0.0019356859644351354,
+          0.0005968516882036701
+        ],
+        "total": 0.0045883811286134,
+        "probs": [
+          [
+            0.4996152565966018,
+            0.4985873348586144,
+            0.0003847434033971836,
+            0.0014126651413843838
+          ],
+          [
+            0.4996057600640004,
+            0.0003942399359986165,
+            0.4986379170817827,
+            0.0013620829182160038
+          ],
+          [
+            0.2501517044115976,
+            0.2498541434657495,
+            0.2498474306901475,
+            0.25014672143250305
+          ]
+        ]
+      },
+      "return_all": 0.9963477715613169,
+      "return_zero": 0.9983072614733122,
+      "negativity": -0.0,
+      "error": 5.2180766428716316E-15,
+      "flags": []
+    },
+    "case9": {
+      "key": 43,
+      "phase": 0.02,
+      "turn": 0.0,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          0.21402796107367594,
+          0.40731396789740015,
+          0.23058121749699545
+        ],
+        "total": 0.8519231464680715,
+        "probs": [
+          [
+            0.32447641109014747,
+            0.21746243055330916,
+            0.17552358890985154,
+            0.2825375694466892
+          ],
+          [
+            0.4158323172357492,
+            0.08416768276424985,
+            0.21217533328704874,
+            0.28782466671294954
+          ],
+          [
+            0.40897056626772565,
+            0.15091091843145482,
+            0.23379847282004612,
+            0.20632004248077074
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.3731035021613483,
+          0.6102067500941564,
+          0.37230774644396336
+        ],
+        "total": 1.355617998699468,
+        "probs": [
+          [
+            0.37982946115941957,
+            0.1932777100787451,
+            0.12017053884057946,
+            0.3067222899212533
+          ],
+          [
+            0.4984278529479462,
+            0.001572147052052858,
+            0.19332447790086765,
+            0.3066755220991306
+          ],
+          [
+            0.34305708302037907,
+            0.15693019979166084,
+            0.15691592698635615,
+            0.3430967902016013
+          ]
+        ]
+      },
+      "return_all": 0.9849608373374323,
+      "return_zero": 0.9933821498501104,
+      "negativity": 0.11449187335517934,
+      "error": 6.661343026927454E-15,
+      "flags": []
+    },
+    "case5": {
+      "key": 43,
+      "phase": -0.001,
+      "turn": 0.0,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          0.37826986358335346,
+          0.6168197880431853,
+          0.3782265779127197
+        ],
+        "total": 1.3733162295392585,
+        "probs": [
+          [
+            0.38079873530699737,
+            0.19166380351532086,
+            0.11920126469300216,
+            0.30833619648467914
+          ],
+          [
+            0.4997755896175262,
+            0.00022441038247325573,
+            0.19136569559593383,
+            0.30863430440406614
+          ],
+          [
+            0.33879988031559016,
+            0.1577192456783187,
+            0.15316746536532122,
+            0.35031340864076943
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.37870604885526016,
+          0.6173642230798446,
+          0.3787040461870428
+        ],
+        "total": 1.3747743181221477,
+        "probs": [
+          [
+            0.38094956011588077,
+            0.19159653568825089,
+            0.11905043988411873,
+            0.30840346431174903
+          ],
+          [
+            0.4999960536117666,
+            0.00000394638823295046,
+            0.19131394207184443,
+            0.3086860579281555
+          ],
+          [
+            0.3446760140436983,
+            0.15532398753502283,
+            0.15532398937145553,
+            0.3446760090498229
+          ]
+        ]
+      },
+      "return_all": 0.9999618398232646,
+      "return_zero": 0.9999833023949868,
+      "negativity": 0.11885218295945638,
+      "error": 2.664541958966678E-15,
+      "flags": []
+    },
+    "case52": {
+      "key": 34,
+      "phase": 0.05,
+      "turn": 0.0,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          -0.045826573639357826,
+          -0.020386194485454395,
+          -0.11802401956135758
+        ],
+        "total": -0.1842367876861698,
+        "probs": [
+          [
+            0.012160711168217958,
+            0.03507399798789747,
+            0.48783928883178185,
+            0.46492600201210355
+          ],
+          [
+            0.12891571802322735,
+            0.37108428197677235,
+            0.13910881526595525,
+            0.36089118473404586
+          ],
+          [
+            0.3826500441915134,
+            0.045502862453510734,
+            0.5135091473271685,
+            0.05833794602780823
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.04612460161745091,
+          0.04335524810093888,
+          0.012637859643711224
+        ],
+        "total": 0.10211770936210102,
+        "probs": [
+          [
+            0.4907462178237103,
+            0.46768391701498546,
+            0.009253782176289499,
+            0.03231608298501555
+          ],
+          [
+            0.49037892979256514,
+            0.009621070207434551,
+            0.4687013057420964,
+            0.031298694257904686
+          ],
+          [
+            0.25304433850319846,
+            0.24648143762345617,
+            0.2471996325546886,
+            0.25327459131865754
+          ]
+        ]
+      },
+      "return_all": 0.9194435133854113,
+      "return_zero": 0.96074719831693,
+      "negativity": -0.0,
+      "error": 5.107032286805063E-15,
+      "flags": []
+    },
+    "case17": {
+      "key": 43,
+      "phase": 0.0,
+      "turn": 0.005,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          0.37737899176396084,
+          0.6150284493258289,
+          0.37766216753997917
+        ],
+        "total": 1.3700696086297688,
+        "probs": [
+          [
+            0.38042799679904094,
+            0.1917385009170605,
+            0.11957200320094125,
+            0.30826149908292166
+          ],
+          [
+            0.49895647436748936,
+            0.0010435256324927977,
+            0.19144224970457493,
+            0.3085577502954072
+          ],
+          [
+            0.34441554188498513,
+            0.15558445811499655,
+            0.155584458114996,
+            0.3444155418849866
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.37737899176396084,
+          0.6150284493258289,
+          0.37766216753997917
+        ],
+        "total": 1.3700696086297688,
+        "probs": [
+          [
+            0.38042799679904094,
+            0.1917385009170605,
+            0.11957200320094125,
+            0.30826149908292166
+          ],
+          [
+            0.49895647436748936,
+            0.0010435256324927977,
+            0.19144224970457493,
+            0.3085577502954072
+          ],
+          [
+            0.34441554188498513,
+            0.15558445811499655,
+            0.155584458114996,
+            0.3444155418849866
+          ]
+        ]
+      },
+      "return_all": 0.9968579889891079,
+      "return_zero": 0.9977945925054104,
+      "negativity": 0.11753023990502326,
+      "error": 3.808064974464287E-14,
+      "flags": []
+    },
+    "case38": {
+      "key": 18,
+      "phase": 0.0,
+      "turn": 0.005,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          0.6419290749888059,
+          -0.2229867983653731,
+          -0.22323560975305257
+        ],
+        "total": 0.19570666687038024,
+        "probs": [
+          [
+            0.49908823080537007,
+            0.17812369331096706,
+            0.0009117691946124301,
+            0.32187630668901535
+          ],
+          [
+            0.16997377006936742,
+            0.33002622993061503,
+            0.28146716925205395,
+            0.21853283074792845
+          ],
+          [
+            0.19419109756172745,
+            0.3058089024382533,
+            0.3058089024382554,
+            0.19419109756172873
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.6419290749888059,
+          -0.2229867983653731,
+          -0.22323560975305257
+        ],
+        "total": 0.19570666687038024,
+        "probs": [
+          [
+            0.49908823080537007,
+            0.17812369331096706,
+            0.0009117691946124301,
+            0.32187630668901535
+          ],
+          [
+            0.16997377006936742,
+            0.33002622993061503,
+            0.28146716925205395,
+            0.21853283074792845
+          ],
+          [
+            0.19419109756172745,
+            0.3058089024382533,
+            0.3058089024382554,
+            0.19419109756172873
+          ]
+        ]
+      },
+      "return_all": 0.9971267370172522,
+      "return_zero": 0.9979779097786575,
+      "negativity": 0.053765232716138096,
+      "error": 3.83026943495679E-14,
+      "flags": []
+    },
+    "case35": {
+      "key": 18,
+      "phase": 0.0,
+      "turn": -0.005,
+      "contacts": [
+        156,
+        144
+      ],
+      "rectangles": 1316,
+      "raw": {
+        "means": [
+          0.6419295467239445,
+          -0.22298546396840238,
+          -0.223237127436134
+        ],
+        "total": 0.19570695531940815,
+        "probs": [
+          [
+            0.499088492997113,
+            0.17812371963514062,
+            0.0009115070029044603,
+            0.3218762803648766
+          ],
+          [
+            0.16997435246422304,
+            0.3300256475357944,
+            0.2814670844484241,
+            0.21853291555159307
+          ],
+          [
+            0.19419071814097452,
+            0.3058092818590411,
+            0.3058092818590432,
+            0.1941907181409758
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.6419295467239445,
+          -0.22298546396840238,
+          -0.223237127436134
+        ],
+        "total": 0.19570695531940815,
+        "probs": [
+          [
+            0.499088492997113,
+            0.17812371963514062,
+            0.0009115070029044603,
+            0.3218762803648766
+          ],
+          [
+            0.16997435246422304,
+            0.3300256475357944,
+            0.2814670844484241,
+            0.21853291555159307
+          ],
+          [
+            0.19419071814097452,
+            0.3058092818590411,
+            0.3058092818590432,
+            0.1941907181409758
+          ]
+        ]
+      },
+      "return_all": 0.9971276191543836,
+      "return_zero": 0.9979805426056766,
+      "negativity": 0.05376547860728154,
+      "error": 3.68594044175552E-14,
+      "flags": []
+    },
+    "case59": {
+      "key": 34,
+      "phase": 0.0,
+      "turn": 0.005,
+      "contacts": [
+        132,
+        84
+      ],
+      "rectangles": 153,
+      "raw": {
+        "means": [
+          -0.0007435324290802625,
+          -0.0012271804903617317,
+          0.0008080435127978403
+        ],
+        "total": -0.001162669406644154,
+        "probs": [
+          [
+            0.4990503787161882,
+            0.49942214493072823,
+            0.0009496212837942358,
+            0.0005778550692540352
+          ],
+          [
+            0.4989564743674895,
+            0.0010435256324927977,
+            0.4995700646126704,
+            0.0004299353873119388
+          ],
+          [
+            0.25020201087818733,
+            0.24979798912179096,
+            0.24979798912179246,
+            0.25020201087819394
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          -0.0007435324290802625,
+          -0.0012271804903617317,
+          0.0008080435127978403
+        ],
+        "total": -0.001162669406644154,
+        "probs": [
+          [
+            0.4990503787161882,
+            0.49942214493072823,
+            0.0009496212837942358,
+            0.0005778550692540352
+          ],
+          [
+            0.4989564743674895,
+            0.0010435256324927977,
+            0.4995700646126704,
+            0.0004299353873119388
+          ],
+          [
+            0.25020201087818733,
+            0.24979798912179096,
+            0.24979798912179246,
+            0.25020201087819394
+          ]
+        ]
+      },
+      "return_all": 0.9970035677758862,
+      "return_zero": 0.9978870073236117,
+      "negativity": -0.0,
+      "error": 3.785860513971784E-14,
+      "flags": []
+    },
+    "case6": {
+      "key": 43,
+      "phase": 0.001,
+      "turn": 0.0,
+      "contacts": [
+        96,
+        84
+      ],
+      "rectangles": 504,
+      "raw": {
+        "means": [
+          0.3782698635833536,
+          0.6168197880431855,
+          0.37822657791271985
+        ],
+        "total": 1.373316229539259,
+        "probs": [
+          [
+            0.3807987353069974,
+            0.1916638035153208,
+            0.11920126469300213,
+            0.30833619648467914
+          ],
+          [
+            0.49977558961752633,
+            0.0002244103824731447,
+            0.19136569559593383,
+            0.30863430440406614
+          ],
+          [
+            0.3503134086407681,
+            0.15316746536532175,
+            0.15771924567831805,
+            0.33879988031559155
+          ]
+        ]
+      },
+      "calibrated": {
+        "means": [
+          0.37870604885526016,
+          0.6173642230798446,
+          0.3787040461870428
+        ],
+        "total": 1.3747743181221477,
+        "probs": [
+          [
+            0.38094956011588077,
+            0.19159653568825086,
+            0.11905043988411876,
+            0.30840346431174903
+          ],
+          [
+            0.4999960536117666,
+            0.00000394638823295046,
+            0.19131394207184446,
+            0.3086860579281555
+          ],
+          [
+            0.34467600904982143,
+            0.15532398937145608,
+            0.15532398753502227,
+            0.3446760140436997
+          ]
+        ]
+      },
+      "return_all": 0.9999618398232646,
+      "return_zero": 0.9999833023949867,
+      "negativity": 0.11885218295945647,
+      "error": 2.6645391934049132E-15,
+      "flags": []
+    }
+  },
+  "audit": {
+    "flags": [],
+    "tests": 3,
+    "error": 3.83026943495679E-14,
+    "table": {
+      "43": [
+        [
+          0.0,
+          0.0,
+          1.374822845804987,
+          1.374822845804987,
+          0.9999999999999988,
+          0.9999999999999988,
+          0.11886322905707086
+        ],
+        [
+          -0.05,
+          0.0,
+          -0.33619004923093065,
+          1.261204667669092,
+          0.9128358563198316,
+          0.9605415442955532,
+          0.09299814594734075
+        ],
+        [
+          -0.02,
+          0.0,
+          0.8519231464680611,
+          1.3556179986994683,
+          0.984960837337433,
+          0.9933821498501111,
+          0.11449187335517928
+        ],
+        [
+          -0.01,
+          0.0,
+          1.2294512427483857,
+          1.3699829577168303,
+          0.9961980707456285,
+          0.9983340614333722,
+          0.11776156200555367
+        ],
+        [
+          -0.005,
+          0.0,
+          1.3374835615874332,
+          1.3736104356944026,
+          0.9990468515285827,
+          0.9995827919073927,
+          0.11858725530072908
+        ],
+        [
+          -0.001,
+          0.0,
+          1.3733162295392585,
+          1.3747743181221477,
+          0.9999618398232646,
+          0.9999833023949868,
+          0.11885218295945638
+        ],
+        [
+          0.001,
+          0.0,
+          1.373316229539259,
+          1.3747743181221477,
+          0.9999618398232646,
+          0.9999833023949867,
+          0.11885218295945647
+        ],
+        [
+          0.005,
+          0.0,
+          1.337483561587436,
+          1.3736104356944017,
+          0.9990468515285827,
+          0.9995827919073927,
+          0.11858725530072882
+        ],
+        [
+          0.01,
+          0.0,
+          1.2294512427483923,
+          1.3699829577168305,
+          0.9961980707456286,
+          0.9983340614333721,
+          0.11776156200555385
+        ],
+        [
+          0.02,
+          0.0,
+          0.8519231464680715,
+          1.355617998699468,
+          0.9849608373374323,
+          0.9933821498501104,
+          0.11449187335517934
+        ],
+        [
+          0.05,
+          0.0,
+          -0.3361900492309249,
+          1.2612046676690918,
+          0.9128358563198311,
+          0.9605415442955526,
+          0.09299814594734097
+        ],
+        [
+          0.0,
+          -0.05,
+          0.985544972464355,
+          0.985544972464355,
+          0.7448004598550892,
+          0.8185118690570696,
+          0.011049538613498291
+        ],
+        [
+          0.0,
+          -0.02,
+          1.3010916883849342,
+          1.3010916883849342,
+          0.9513382225198203,
+          0.9658246799491331,
+          0.09823523600592879
+        ],
+        [
+          0.0,
+          -0.01,
+          1.3559295470244797,
+          1.3559295470244797,
+          0.9875105560129017,
+          0.9912406487393687,
+          0.11356829768913623
+        ],
+        [
+          0.0,
+          -0.005,
+          1.3700701499805008,
+          1.3700701499805008,
+          0.9968571537140453,
+          0.997796004023634,
+          0.11753062389487218
+        ],
+        [
+          0.0,
+          -0.001,
+          1.3746323560580407,
+          1.3746323560580407,
+          0.9998740310773931,
+          0.9999116440747653,
+          0.11880980725758526
+        ],
+        [
+          0.0,
+          0.001,
+          1.3746323520006984,
+          1.3746323520006984,
+          0.9998740379849171,
+          0.9999116327298084,
+          0.11880980425225818
+        ],
+        [
+          0.0,
+          0.005,
+          1.3700696086297688,
+          1.3700696086297688,
+          0.9968579889891079,
+          0.9977945925054104,
+          0.11753023990502326
+        ],
+        [
+          0.0,
+          0.01,
+          1.3559243702528168,
+          1.3559243702528168,
+          0.9875165451477407,
+          0.9912295179803832,
+          0.11356501995777712
+        ],
+        [
+          0.0,
+          0.02,
+          1.3010242260752043,
+          1.3010242260752043,
+          0.9513652499334699,
+          0.9657403709258909,
+          0.09820269966746756
+        ],
+        [
+          0.0,
+          0.05,
+          0.9822758542948855,
+          0.9822758542948855,
+          0.7436595232654308,
+          0.817470645471697,
+          0.01001779438688642
+        ]
+      ],
+      "18": [
+        [
+          0.0,
+          0.0,
+          0.19656143707482934,
+          0.19656143707482934,
+          0.9999999999999982,
+          0.9999999999999983,
+          0.05478299110613852
+        ],
+        [
+          -0.05,
+          0.0,
+          -0.3992556521162429,
+          0.18837541636373661,
+          0.8740777708795426,
+          0.9396913521905053,
+          0.029233729285811662
+        ],
+        [
+          -0.02,
+          0.0,
+          -0.11889571591517248,
+          0.19543429440710475,
+          0.9768249349383887,
+          0.9894296299398948,
+          0.05035275187230319
+        ],
+        [
+          -0.01,
+          0.0,
+          0.12438673547247717,
+          0.19628765712139873,
+          0.9940805035107961,
+          0.9973206243718493,
+          0.05366184113487089
+        ],
+        [
+          -0.005,
+          0.0,
+          0.17944661017512825,
+          0.19649350840203153,
+          0.9985120709970148,
+          0.9993278145868253,
+          0.05450183963383994
+        ],
+        [
+          -0.001,
+          0.0,
+          0.19589085627393274,
+          0.19655872659152274,
+          0.9999403790574283,
+          0.9999730824656042,
+          0.054771733938248135
+        ],
+        [
+          0.001,
+          0.0,
+          0.19589085627393282,
+          0.1965587265915227,
+          0.9999403790574282,
+          0.9999730824656041,
+          0.05477173393824794
+        ],
+        [
+          0.005,
+          0.0,
+          0.1794466101751297,
+          0.19649350840203114,
+          0.9985120709970146,
+          0.9993278145868251,
+          0.05450183963383994
+        ],
+        [
+          0.01,
+          0.0,
+          0.12438673547248086,
+          0.19628765712139873,
+          0.994080503510796,
+          0.997320624371849,
+          0.05366184113487094
+        ],
+        [
+          0.02,
+          0.0,
+          -0.11889571591516448,
+          0.1954342944071046,
+          0.9768249349383883,
+          0.9894296299398943,
+          0.0503527518723032
+        ],
+        [
+          0.05,
+          0.0,
+          -0.39925565211625025,
+          0.18837541636373678,
+          0.8740777708795417,
+          0.9396913521905038,
+          0.029233729285812148
+        ],
+        [
+          0.0,
+          -0.05,
+          0.12693603853388602,
+          0.12693603853388602,
+          0.7651341924956814,
+          0.8324424472848231,
+          -0.0
+        ],
+        [
+          0.0,
+          -0.02,
+          0.1833076420220426,
+          0.1833076420220426,
+          0.9555040192255075,
+          0.9686710347831184,
+          0.03899994985936276
+        ],
+        [
+          0.0,
+          -0.01,
+          0.19316479832950043,
+          0.19316479832950043,
+          0.9885855724476416,
+          0.9919743935526195,
+          0.0507382632317883
+        ],
+        [
+          0.0,
+          -0.005,
+          0.19570695531940815,
+          0.19570695531940815,
+          0.9971276191543836,
+          0.9979805426056766,
+          0.05376547860728154
+        ],
+        [
+          0.0,
+          -0.001,
+          0.1965271869483527,
+          0.1965271869483527,
+          0.9998848551564892,
+          0.9999190280019601,
+          0.05474220715700992
+        ],
+        [
+          0.0,
+          0.001,
+          0.19652718471260439,
+          0.19652718471260439,
+          0.999884848288623,
+          0.9999190068581773,
+          0.054742205268891765
+        ],
+        [
+          0.0,
+          0.005,
+          0.19570666687038024,
+          0.19570666687038024,
+          0.9971267370172522,
+          0.9979779097786575,
+          0.053765232716138096
+        ],
+        [
+          0.0,
+          0.01,
+          0.1931622683940405,
+          0.1931622683940405,
+          0.9885779342952368,
+          0.9919535806297369,
+          0.050736051670871016
+        ],
+        [
+          0.0,
+          0.02,
+          0.18328054515412887,
+          0.18328054515412887,
+          0.9554255207902738,
+          0.9685120567805141,
+          0.038974730362570445
+        ],
+        [
+          0.0,
+          0.05,
+          0.1259217647333032,
+          0.1259217647333032,
+          0.7626714252528034,
+          0.8305129376915317,
+          -0.0
+        ]
+      ],
+      "34": [
+        [
+          0.0,
+          0.0,
+          -2.7755575615628914E-16,
+          -2.7755575615628914E-16,
+          0.9999999999999987,
+          0.9999999999999987,
+          1.292509667609116E-16
+        ],
+        [
+          -0.05,
+          0.0,
+          -0.18423678768618162,
+          0.10211770936210052,
+          0.9194435133854121,
+          0.9607471983169311,
+          -0.0
+        ],
+        [
+          -0.02,
+          0.0,
+          0.718680426288816,
+          0.0180792857808786,
+          0.9856329156012585,
+          0.9932953195576021,
+          -0.0
+        ],
+        [
+          -0.01,
+          0.0,
+          0.25293471949631685,
+          0.0045883811286134,
+          0.9963477715613169,
+          0.9983072614733122,
+          -0.0
+        ],
+        [
+          -0.005,
+          0.0,
+          0.06859125406053578,
+          0.0011514491467422422,
+          0.9990830786564281,
+          0.9995757647703338,
+          -0.0
+        ],
+        [
+          -0.001,
+          0.0,
+          0.002815107852924048,
+          0.00004611393188165558,
+          0.9999632733880407,
+          0.999983017091503,
+          -0.0
+        ],
+        [
+          0.001,
+          0.0,
+          0.002815107852922827,
+          0.000046113931881738845,
+          0.9999632733880407,
+          0.9999830170915027,
+          -0.0
+        ],
+        [
+          0.005,
+          0.0,
+          0.06859125406052946,
+          0.0011514491467421728,
+          0.999083078656428,
+          0.9995757647703335,
+          -0.0
+        ],
+        [
+          0.01,
+          0.0,
+          0.25293471949630597,
+          0.004588381128613303,
+          0.9963477715613169,
+          0.998307261473312,
+          -0.0
+        ],
+        [
+          0.02,
+          0.0,
+          0.7186804262888067,
+          0.018079285780878793,
+          0.9856329156012581,
+          0.9932953195576014,
+          -0.0
+        ],
+        [
+          0.05,
+          0.0,
+          -0.1842367876861698,
+          0.10211770936210102,
+          0.9194435133854113,
+          0.96074719831693,
+          -0.0
+        ],
+        [
+          0.0,
+          -0.05,
+          -0.08158466728996253,
+          -0.08158466728996253,
+          0.7578830374748089,
+          0.8272542497522584,
+          -0.0
+        ],
+        [
+          0.0,
+          -0.02,
+          -0.017616645623249702,
+          -0.017616645623249702,
+          0.9536469763573621,
+          0.967314359017814,
+          -0.0
+        ],
+        [
+          0.0,
+          -0.01,
+          -0.004594014959023465,
+          -0.004594014959023465,
+          0.9880946142787954,
+          0.9916145098763751,
+          -0.0
+        ],
+        [
+          0.0,
+          -0.005,
+          -0.001160993747745448,
+          -0.001160993747745448,
+          0.9970034343828721,
+          0.9978893368572281,
+          -0.0
+        ],
+        [
+          0.0,
+          -0.001,
+          -0.000046616026951495915,
+          -0.000046616026951495915,
+          0.999879879049809,
+          0.9999153669384394,
+          -0.0
+        ],
+        [
+          0.0,
+          0.001,
+          -0.00004662929854845621,
+          -0.00004662929854845621,
+          0.9998798803544974,
+          0.99991534826123,
+          -0.0
+        ],
+        [
+          0.0,
+          0.005,
+          -0.001162669406644154,
+          -0.001162669406644154,
+          0.9970035677758862,
+          0.9978870073236117,
+          -0.0
+        ],
+        [
+          0.0,
+          0.01,
+          -0.0046078342931038935,
+          -0.0046078342931038935,
+          0.9880949508255258,
+          0.9915959985528525,
+          -0.0
+        ],
+        [
+          0.0,
+          0.02,
+          -0.017740011088738947,
+          -0.017740011088738947,
+          0.9536276597745551,
+          0.9671699163489315,
+          -0.0
+        ],
+        [
+          0.0,
+          0.05,
+          -0.08462996245371895,
+          -0.08462996245371895,
+          0.7559415519514031,
+          0.8252004970785622,
+          -0.0
+        ]
+      ]
+    }
+  },
+  "flags": {}
+}
