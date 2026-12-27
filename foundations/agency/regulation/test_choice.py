@@ -6,6 +6,12 @@ from . import choice as c
 
 
 class Regulated(unittest.TestCase):
+    def test_closed_initial_gate(self):
+        histogram = c.law(0, [[.25, .25], [.25, .25]])
+        self.assertEqual(len(histogram), 4096)
+        self.assertEqual(histogram[0], 1.)
+        self.assertEqual(np.count_nonzero(histogram[1:]), 0)
+
     def test_alternation(self):
         for start in range(2):
             target = c.target(1, start)

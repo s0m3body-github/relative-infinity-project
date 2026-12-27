@@ -124,7 +124,12 @@ def law(truth, p):
                     total = nxt[w][-1] if w in nxt else 0.
                     nxt[w] = (new, m ^ new, err, total+mass*p[x][y])
         paths = nxt
-    return np.array([paths[i][-1] for i in range(SIZE)])
+    # Closed gates exclude many prefixes. Their complement still belongs
+    # to the comparison alphabet with probability zero.
+    result = np.zeros(SIZE)
+    for word, state in paths.items():
+        result[word] = state[-1]
+    return result
 
 
 def phase_case(block, start, index):
