@@ -4,6 +4,8 @@
 
 [Preparation and results](collisions.md) · [Proof](scattering.md) · [Apparent learning](selection.md) · [Measured walks](walks.md) · [Checks and reproduction](runs.md) · [Assumptions](inventory.json)
 
+[Can a collision teach the next one?](memory/README.md) A follow-up keeps every outcome and asks whether an internal state changes later collisions. A reversible stream tests whether the resulting adaptation needs fresh random choices.
+
 ## Start with the atom question
 
 Martin Hajduch asks whether a composite has to learn how to remain itself. Three questions are separable. How does it form? What keeps it together? How can repeated tests change the chance of success?
