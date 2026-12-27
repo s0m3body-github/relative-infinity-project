@@ -1,0 +1,60 @@
+{
+  "title": "Compare four observed quantum walks with measured and fitted hopping",
+  "description": "Compare four observed quantum walks with measured and fitted hopping",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "1-read",
+        "1-main",
+        "1-fit",
+        "1-free",
+        "1-scan0",
+        "1-scan1",
+        "1-scan2",
+        "1-scan3",
+        "1-scan4",
+        "2-read",
+        "2-main",
+        "2-fit",
+        "2-free",
+        "2-scan0",
+        "2-scan1",
+        "2-scan2",
+        "2-scan3",
+        "2-scan4",
+        "3-read",
+        "3-main",
+        "3-fit",
+        "3-free",
+        "3-scan0",
+        "3-scan1",
+        "3-scan2",
+        "3-scan3",
+        "3-scan4",
+        "4-read",
+        "4-main",
+        "4-fit",
+        "4-free",
+        "4-scan0",
+        "4-scan1",
+        "4-scan2",
+        "4-scan3",
+        "4-scan4",
+        "4-gradient"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Compare four observed quantum walks with measured and fitted hopping",
+      "module": "quantum.energy_exchange.assembly.walk_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
