@@ -22,6 +22,8 @@ Suppose a genuine reply can start anywhere from tick 4 to 1,024 at even times. A
 
 The deadline matters. Allow the device to wait all the way to tick 1,024 even on short paths, and no private bits are needed. The 11 bits count uncertainty in the local preparation. Extra working memory, timing and comparison circuitry are required.
 
+The [partial information theorem](../../regulation/information.md) permits a report about one private bit before the world is fixed. Mean worst failure becomes $72g/1024$ for optimal guessing probability $g$ if the remaining ten bits stay conditionally uniform. A copy of the parity of two bits can double failure even with every individual bit still unpredictable. A [locally controlled transmitter](../../regulation/handoff.md) tests when two separated parts of a record can be used in time.
+
 * [Derive the local feedback, the blind detector and the fault bound](dynamics.md)
 * [Find the cost of committing without an upper deadline](waiting.md)
 * [Prove the minimum private preparation at a fixed deadline](private.md)

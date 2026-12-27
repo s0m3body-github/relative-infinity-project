@@ -16,6 +16,8 @@ Use five separate questions. What can this observer predict? Does the complete p
 
 ## What the simulator found
 
+The [uncertainty experiments](regulation/README.md) separate generating a physical alternative from regulating its influence. An observer can keep the same expected score at every stage when it borrows another observer’s gate schedule, yet lose all downstream influence of a particular local alternative. Replaying only the raw alternatives preserves that influence. The [isolated measurement test](regulation/setting.md) gives a different result when the last error chooses a measurement before two separated decisions.
+
 | Intervention | Distinction the experiment can establish |
 |---|---|
 | [Learn a concealed rule and test two separated stations](learning.md) | All six proposed learning and restoration predictions hold. The ordinary 75% action has a two-coin implementation. The best isolated classical score on the second task is 75%, versus 85.36% for the ideal balanced pair. |

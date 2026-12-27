@@ -97,6 +97,8 @@ Separate the cost of [finding a boundary from simultaneous measurements](../foun
 
 Distinguish a revisable record that eventually stabilizes, a request issued by a verifier that already knows a safe deadline, and a first irrevocable decision timed by the observer. The [local echo test](../foundations/agency/boundaries/port/README.md) separates all three. For private probes, declare which prior preparations can depend on the actual probe choice. Charge independent inputs separately from deterministic working memory. Check a fixed hidden tape under the same distribution before attributing an advantage to native randomness.
 
+When an observer controls how a new input affects its own action, distinguish replay of that input from replay of what passed the gate. Preserve the local feedback and then cut it at equal mean reward. [One-bit interventions](../foundations/agency/regulation/controller.md) can distinguish the histories. [Timed returns](../foundations/agency/regulation/boundary.md) can also give different boundaries from the endpoint partition. Account for all copies available before the next preparation, including [information present only jointly](../foundations/agency/regulation/handoff.md).
+
 ## Which physical distinctions can we remove?
 
 Martin Hajduch adds a fourth question to Obj, Obs and Infer. **What physical intervention can turn an inaccessible distinction into an accessible record?** Implement that intervention as dynamics within Obj. Include the preparation, alignment, energy, disturbance and possible reuse of the apparatus. Merely granting the decoder more variables cannot establish physical accessibility.
