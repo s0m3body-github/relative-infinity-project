@@ -1,0 +1,3377 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/recognition/return_study.py": "6a5c19d5401a78ea0f59f167e37baf7a25e603d959e76d721ca5dda5be161ce6",
+    "foundations/agency/boundaries/port/protocol.md": "0f12795a7215494790e187c3e21b74371aaa55249371726b5d0218f173eb8d20",
+    "foundations/agency/boundaries/port/test_wire.py": "07aa02a1e5cbff1297fe80f963ad59f0aad910da867b2978c044e4241f3078d5",
+    "foundations/agency/boundaries/port/wire.py": "45c41fb86ac7288c4746d0270de058062f76486e4b265d94bff0af32dda3a617",
+    "rip_queue/studies/agency-wire.json": "68e9e20fe1329900add505a2b027427776dd8b03cd6b47708e8de2736a295371",
+    "rip_queue/recipes/agency-wire-run.json": "c4b9f6307cdc9ab8bb675486ce30e5185adfe37fc3f65d2b63839e807576b8e9",
+    "rip_queue/recipes/agency-wire-score.json": "290211cd78cec045b4db743c785e1f46ac32b26877613fcdd457008cf3987815",
+    "foundations/agency/recognition/__init__.py": "dc3ca3d400cc3ce1fddfa4140160405290631e7892a7b7be47b6e9e36352557f",
+    "foundations/agency/recognition/protocol.md": "f8662a49c275b5c4fafd38d73b086984261fd39ab619f6fd6dd2391a2d1af8fc",
+    "foundations/agency/recognition/plan-push.json": "38232ade1a71b5b1be9c4c009f0427776a9d93967e91502900c52aca870dfdcd",
+    "foundations/agency/recognition/returning.py": "d9f9dba37136295d0180cd3ef9c9a04e10266c87517e4f0d8eb216503f06564e",
+    "foundations/agency/recognition/test_return.py": "1a807ec66e9117e4bbe4739596c2fedcb9b1b388c60047c5cd1032ff1d3e2883",
+    "foundations/agency/boundaries/port/wire_study.py": "42221cc3ab16a9200c3c11486c60c288a12551da2036843f485add57619e7ba6",
+    "foundations/agency/boundaries/port/dynamics.md": "38878e1a6eb78d307427c3e4a2d47da69172474ac4b7c321b653db04b33d7f6c",
+    "rip_queue/studies/agency-recognition.json": "f1fd4268ef458a6574b66f5bf2725c8f5adf10310ef5f54bf74981b7cb5ecdf2",
+    "rip_queue/recipes/agency-recognition-run.json": "e02aa3662001daee128d6bdb0eb134f551ed8e331c98d414ea24901ba03f431d",
+    "rip_queue/recipes/agency-recognition-score.json": "9f5deac7e034642a89caa7650aae49aa6d00c09b2f4ee098182d7bd78d211576"
+  },
+  "inputs": {
+    "005d4d54f5c74be5ae27deb3f4592551": "f7e5d5c3a7138047dd5abcd5e4ca8aba9641c0cffcdba6e41b8aeeb7b2c32daf",
+    "02f0c9af71bf402494b9ab0796000af0": "298ad535e40a14ef00f136305de954d31cc3b8889f4855b7d1432808ea200f48",
+    "04aebab961d44e478189508302f734a3": "b2fc6f241acf02eec6455a14a19ea1c167d762c20df91d898d3d1b59d157f08d",
+    "061a427ab75244628ed83e258d2db563": "07151a4928dd858b79d2e1fda1e515cddc5f66ec042478f6777bf84cf9aafba8",
+    "0660d7d700da46bb8cd0bbd934f605e6": "0d123731fa0c29855e5adc4cfd0b302a51ef5d7e68b0929dc0fac02e0dce5a3f",
+    "069c2c1c8eff441a949f9c8bd611c10f": "c44d3d0cd31419319b4ea8313616d354ea212554e922c1a7cc03f3fa82ed11c0",
+    "06d2c808eb154d3ea44d7330d7b61b76": "919ab744c9174e0f1f869907bcbc5a15357105f8d4eea6f2977935c95b92f32e",
+    "09f2926cc7bf4fc38236c2ef02effce6": "68b31e2927ad466b48b7aa60128390be68fc37ca9c1cbae46cbe7e647216d19f",
+    "0b5964f1da0b4c7ba00c667819a7344f": "ffcdc9e0356e5a1e21541ad8d531b54217b367aa5c97cadfa2180f477459f104",
+    "0ea66b6c3e1847f4933463ed23543eae": "0ec772de5a0f4456c19058858d1189b7a8e48815268cf9afa486c2f1beb7f38c",
+    "16dd16ca0e5c403a829089c472382a25": "92d2d8c637cc6e469986465961d9d42b7de44fc0e567e4868386ca1c41cea61c",
+    "196d6ad513f142dab01d6c1c57b4f485": "b73dfd5d257ecad58f0cd55122ef55ae9a32b4eb27a20ea443d38ca73bfd4de6",
+    "19bb018658b84a4caa0880276a2b3cb2": "df0db34a4f2d2190fe8cacaf2ae7e3241ed28d958afefa02d7b777597f12f4ba",
+    "1a3f45dc26f7499c9d4c5e893503fe22": "3f8c8b029c86056a476003c2f0d5b09590d3399e7164236184baf89517765423",
+    "1a7fa621deeb457a94ca76d71c2e4026": "8139ca4a9210ee9b35b431768ceadfd7a9273e24959930f3be84b3c1ec43ceb8",
+    "1a9d52b4eec04980892c011b0b4d4b03": "15adc80e0e6bb46d3d711cb090593872f02f41055196cc5f68dd3c565300a4bf",
+    "1cd24158a1534f8d9dd6ddb63336f5d3": "62ca11d6c0101d857dd157c809042b132eb7714ba2b093e8b056831bb58e25fa",
+    "1dbe77bedcb1425fb6ae9c445a61f245": "7b476c8485d48cc00d4696d527dda67649ffa4452577ac8a33e0de7cc8449eaa",
+    "1ff202d1eccf438a8f1be04818a6369a": "ddc82e3922e17da91c85f96a07965505bb0e652177954e73c9b8b6e7c8e30aaf",
+    "21b7c80c09dc444e9b3e6cb948b1ee0c": "34d06636edcb030c25c414c3a2e6d1866b1c1659e5996298fdd92e41a6c42717",
+    "24e36b421b534cce981772fa3ff40434": "4c182ffd29cf5b509e7b8fba28f8561699caed1dcf79e5f98ed7c63f471d2c99",
+    "27f1a4fe9e80496da456a195bbdc7dbd": "c5a6554d048fc211eab27c665bda70fddd3c6f903eeb02e0e7bb7c4c2d5265be",
+    "2e4527330310402fbcbe67ebd22daa46": "763d2a243f24a2999e4a0a16c9a5ae8e678651197f04e023be1cc299ed17d7a5",
+    "2e5d3c7019c1498c83dfda23816bd027": "29d52b075f886a6997efbb346aea62ed1df97dda8a1cdcb30e5256196cd0d771",
+    "33c90a83f5784aa18f8605b1110c567b": "dcb8f2ba5e77f8b46f52a83fa7084afdd7c6a358cc745d523fae2aee29efc9fe",
+    "3437d0a5c2354b44a2d9a8e3d96c2e22": "d03c5ce0b801ad63c1a2fa48cf188534aa5e6cc3548e5ae3f0bf60f16ffa5001",
+    "41682c7da6ca4eccab5c3c3328cead84": "a6db6ad7037f3c1d7313b566baab391b7afd0a055163ffdd1dadf9e5e2cb9880",
+    "43f72c203216433793241d290e15013d": "8192742b3ff3eb2a9cb007e44aa437fcc051ad27a0555efc67e51e7da78c5c43",
+    "46954ded51ee494285b406e4396b60b2": "a389c27256d8714a1466cf9ba01f8425812f70d686a6146572f560cae7cc24a1",
+    "47240c6347d34fe48caca9e587d75c86": "ffd2c6713b89494fcb94a1b822d107ab6db1d9e0807514c34abc9453b6165866",
+    "48b38b448d8b4893a938552c51a6b8ed": "2b01957a9600e6d90668fe30661336ba0f5f483f08aa5cbca26a862e27701229",
+    "48eb4c1b2339474ea520feadf66eb972": "1d9bb7bc6c309ea70c8862fd0f5d4f9e948b6be8a146cabf4425c146c4b2128d",
+    "4954f82d0ffe4c2b985f2e05e1912fb1": "dabc88953976a30298b3d5f0b26bdeb01e8441535ff70fa3a8fed5414a287781",
+    "4a27dc8851ba4357a4526e6ea523d6e7": "d7be25aabb921dcd979fc0668b98417e8a40755bba3f9eba7c4e227f07373295",
+    "4b8559e63bce48d4a0da375abc966f51": "1bb5554ba6c2cd114a09c8666dad03debe650a75fa62506e237cd0b0a8cc5505",
+    "4cb8d45e0a324f3fb7210a70f283a80b": "15ce9684f6264123b6a5ae24388ddf7254827d30afb3971de3d111646aad998d",
+    "565f1dffbac34c9293779ed884c255c9": "430286d96e35d40d5677dc7bac5a31d78c59e418733e15cce9b0cb9b2c86b4b8",
+    "56b90d1845dc455fb70a87fe52c53a94": "4b237853040b9cfb9617b741999b48434bfe4ee8d01a2dd51156973dae7705cb",
+    "57341e58e9394dce95767be31b2d5a50": "035b3579963d3e8605fa1d2cf4f9322ba4be154c9b02ea20762203ba68fa22c4",
+    "5a8506cbdeb04daeb06b9a72cf443875": "b52726b0a745fe97a75f2d5cba299eca1192a5c90667196bad5da2e60770ed1f",
+    "642d574350aa4055b599f4fcb3982e78": "3886b24c0b07570c508eb6811a025bdb0be6197933b0f2a1e6c937f8f2ee6817",
+    "656ef4ec3d4d4f81b6abdb6deae06163": "2cc24b16b293e176623cb738c6694dc29a1cfe97fda3323f4af4d4114edc6dee",
+    "65ffc84d44b947a480ea245af50ce2df": "1e2de9687bd98cc33ccab8d1660a21cd30cebb2593389caa28c90848e9aacbe7",
+    "662e3b25a27646108f6c01d5addd3abe": "2e6df1e9692757b3d79b7ea908c7a2d72e61356d0aa110d989754a957c23047c",
+    "6742941784df473e80d9ea1d9e67a684": "df5a2125d9924c31e8c151a52b30526b28bfcaa63d6f0082305b910e0201407d",
+    "68bf562c8a724c20b99d4a79f1e18cf6": "28d5dae6a9f0ef358c3e86d632eeb7f77e2c8a898e010bfcd48e9f4404629ff5",
+    "6af5049d0ef1410b937ee79919be9e9e": "db801e249afa0996534c35c1eebe7c3a97494fe7eaa67837b262b8d91b0ce834",
+    "6b2f9dc665f14670898dfadda1d8fbdb": "efc2b3b41fc96a99780e8d16e353d439846545e82c140866aebea42823c2173d",
+    "6dd28ce44dec40d2932f1261fa3e5262": "f7e6bb4ea9b1795931fe97e46ce52828e504c76acfa509df15859f1b7700524a",
+    "6fe1f9ff858e4c4faff80fc74ae49205": "4c4f5be8a1217e3b62554a131d4e30e11f5377fc5ed9feb6509aeaf07d4eb541",
+    "738c3bd8655c4f51a81441b28e086d15": "958e12b3701d3542e765a0ccdfe39763ea17aacd9c8652796eda3a9efdfeba30",
+    "7473d6017772456381560dac149ad57a": "8272362ab0ce51c85f651912c7d4c9dc36c7f64bbf36375c4938ed351e95e6c2",
+    "7518e94350a24d6b8db8dbee494da2e3": "80b35bf2b29a7126e1e12ebc6fe6f070a7e0c418fafe2f5c25404ba65f263237",
+    "77c9134a3b314219a8b733c96e273c8b": "f87999afd8e64a023dd087a18202b37d82e1522e86ae7dcc8fb8033ccd3dcaac",
+    "7bd54603f6bc45868d075127ab25e66a": "31d4eadf0fd37d069addabb88c87d9b0038d3de605b29a5b9307862ede99cac6",
+    "7dc2da4bf38c416989eae7dadfdaed77": "85bcdcd1d8b0623a00ce46469a66ea5f4a294aae08d825af4ecc436f3c08e503",
+    "7e1633a8de9a4ad48cda05e5b743db38": "f8e5280d063e9b4d505ad61074884f46c0ab707baeca4a34a57558cb3429e5b0",
+    "82144baa26a34517b5dd070e67a428ea": "1ebfbbb4ad4444bc042d43e50c7a1ae7097755033c5994a0ee5335e86b437622",
+    "8c7fb16c25d84c1eb87ef532a49816f4": "ad88b744d5f910cc661d80f1857646d91db4696578f1cc4851758af736772cc6",
+    "8cc6d88ba1ea40c7927524f441a35b67": "e6e2e784df9fdf7c13182ddcd49533e46ea7ce28d974d17d021b8bf9d3f6ae36",
+    "8dbae24a84d74b00b3d6b2cd6c8997b1": "e2f7f56dd5c0cd8854e8c10927e6cff18086442593f2e524e9969e3cab674ed5",
+    "8e37bba024ef4998889fa1e504bd4082": "fd43c5ef6f5db4c9f1ef03a841ebe4921e41c56526b6581195aa347d77adce35",
+    "914190c4cd2c44caa7f0a89d1faf83f2": "7120c45350da02d6797246e6aa53a6156ef622010f2992701dbd2ef81b99924d",
+    "95b13644c1ba445fa7a2e067a67cbbca": "af470ceb77ed566d985770fcd560b2fcd29ed92580bc806686a4b729f1c4870e",
+    "99bd8a26b50543348e519d3911af033e": "cad09d81460be572dcb630656d8e259f7bb25c30b915bda6ec004d9136d27ee9",
+    "9db9ad44b63b48e8a90c1ef142bc71f4": "eb4e658459448e769e9538c7eed25514b5afa8dbead754e7706109ee1d67db80",
+    "a5d41bb3df5d414b908f7d3651946bb0": "7b38e08f2857b8d1875173f94c242c9f4e218a07f463a1030f974f05ee4ad033",
+    "a7414f1d26094ebaa944f6b406890e35": "8c6ea51f64b1b06307a99d7ac30dd0a0b0a130efa0f44d9643cdbfd39b13b639",
+    "a82a18d4fdad400485de216f22ac1d69": "4e7fa926a1850b6125a2f693097fc51a4b9caca4fc738054e675bb7d8e870a8c",
+    "a893391dbac248babdf4264ce6b75c52": "b8461caab0a22c8232a6d89090a88efcd096a11b4b26d1741ecd8110ffcc8f3e",
+    "a8e07b71e7154ae0ae79eace221cf785": "c358545c8edaf496c51d09360bfbf8accd367cf19721385281a55683d1e405d1",
+    "b3606a7436c84fddaabb3b510cf82b6f": "0b43f5957eb7e56c6f4e626b9c1340d49f4eb051117a2a9e99149acb8e565c3b",
+    "b4c15008203c422aa83e05e969899033": "820a47b6f9347060f8a5605639cafd8532dc89e0aa78269dad5d23175c4e459e",
+    "b57ef78d26714d93893113201c366d54": "6121b0da5c621fa18c9e698504582c8060f6ab85c8bc341170818cc3fb0123e8",
+    "bb61728c0fe44f9a92aa1167e0d16a03": "04a59ee5c8674883c12bf16cc004b08fd6989332235d9701177f7cc102501878",
+    "c0e7cc0231dc411bb48cf2b81a0b7f8d": "5a0bca02fd76d41c37f07a568a0229a22620a1563a524487fceaa00340f9fde0",
+    "c321685c387d4a199908f31812e54e60": "7cd66f82abfa4b1fe6ae7d784890fd9dda6ed98031d7f7bcc2337a3410b2784d",
+    "c68570df0ae044649e34bd5e7883c8c8": "d66879c22e628250bb6efa314c23398d35f5142122c98f941335f80f5f6b9f2e",
+    "c723124c61324b05ac4b1221fa4e800c": "44c3da226e8aad7572004ef615a34079b6e77c76d014ddec3781cae1e99b8f35",
+    "c7d865c431614c5b90203614d68fae19": "276a66b4164474c59ecb98dd0993e74090d2938cd037e9e8915aca11f90c5d35",
+    "cd423e5662d94b96b658df2633eb9277": "e12b30d5d2e7bce87714c9b1dfb0d0404e276b2e46c6f9dfcc163c3052dc23af",
+    "d107375c8b42446990ce5cdeff7c79ac": "a2ccd542e460004676ab05c7997923551f8c31b3735826c2da86ef85766b956f",
+    "d66f8d3cccc144619749406a764d5c3c": "ad1fa2e392734787a59e19840a4f48546ec0177f1a36544a788921e725b61c2f",
+    "d71e3aa15e4f4f8dbc1a948e8c83a07b": "5d56f289da2245eb27cf26debf4a34b988d59e7ee36dfed6d7f0a25b1e2a9972",
+    "d788790a08324ca5be37459979ce22a2": "612863bb52b256bf8ed937dd766b6914238c2abc265d617b8406d1397b00e4f9",
+    "d78ae88ff33a4833b905e1f94a54fe87": "6d6beb39c17a456252e5e032579a53b1de8af86949f27d04592b078b186976e6",
+    "d9a2f4126c314b5381a49b924c97464c": "247650a25ee10d64b104542ac17ad2c101d530db9a0641cf51b43cde0740e953",
+    "df0a52f91d5f4247bc4ce7947749b833": "f8c3299088af615ac4bfda59bf1e1c248dbad5353d7152399f272092385d41f4",
+    "e24ced5a373941b6a4d31141e14daa9d": "5956be246029df2ac1463bfbc3813e11d0aac80ea65945dfcb7b950dda8fcd91",
+    "e273474b85a04091a6e486dbc8918147": "85109f9c4e0aa1588971f99697f0d444433ed891c81eed48a8dde30496fd285d",
+    "e4ec377ec9d44c1d88dfc06d6acaeb63": "5f9f78c098902bb67818dde1903c8ee66c83457fffa90ed8a5ce8b3b4cc76c1e",
+    "e78d8d246321471b9b7b86aa851fdc8e": "4bd9c59715e157655fe92e382fe55dfa24076f18b21328397448a01863b00e50",
+    "eba53dee38994e1f9e5162ffd9c81099": "4af2b6e23174589c78b6403000bc106a13fbe9a05cf345daba8622bacf742ca4",
+    "f21936bf73e54e16b0a7c8dc98abf367": "cd8dc01a7bc9bd6894583539e62770e9a0ba71bea5fe53a5a0150a8cdc5e929f",
+    "f457cc771f0d415b9d64e8ed6b6106ec": "6b9f043c609a71c9037ef0670ed4b7937ea6aa844a4105522e256dacf5af86f2",
+    "f949c9468c404493a640cbdcae600bc4": "e3c08df3e3ec52b185f221b785c01d01e58aab29b2f9e5c27bc83347168915f1",
+    "fb98e13baa4b49679472e3490a07c777": "4ac6a2b74264585a12eaccc36877421f39f6bbfdeecb4580d4e292ebdec86ba4",
+    "fbf0d7239bf547bbb0636a7d0cb69e1d": "e31dc28eeb5d669f61147513f52755571cbbd52642936f8d85cbd12a7a5e22dd",
+    "fc64cc3c8d5d48ffaa4751d366eab853": "c464f246e131e4cc0f1d8deb69a891e7d658fe7e8bf5046c5f5653d6af846d32",
+    "fc8dafcbc4404c898f7000eaa72b449a": "ef56c1472dcd8aee2444d8e8a17f9379228108bea5b5a128fac550be7e65881d"
+  },
+  "results": {
+    "2-opposite": {
+      "bits": 2,
+      "mode": "opposite",
+      "samples": 64,
+      "mass": 256,
+      "flags": [],
+      "success": "1",
+      "collision": "0",
+      "sensory_best": "1/2",
+      "joint_best": "1",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 1.0,
+        "answer": 1.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          128,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "8-known": {
+      "bits": 8,
+      "mode": "known",
+      "samples": 262144,
+      "mass": 1048576,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          262144,
+          262144
+        ],
+        [
+          262144,
+          262144
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "1-mix2": {
+      "bits": 1,
+      "mode": "mix2",
+      "samples": 16,
+      "mass": 64,
+      "flags": [],
+      "success": "5/8",
+      "collision": "3/4",
+      "sensory_best": "1/2",
+      "joint_best": "5/8",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.25,
+        "answer": 0.04556599707503506,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          20,
+          12
+        ],
+        [
+          12,
+          20
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "3-mix2": {
+      "bits": 3,
+      "mode": "mix2",
+      "samples": 256,
+      "mass": 1024,
+      "flags": [],
+      "success": "23/32",
+      "collision": "9/16",
+      "sensory_best": "1/2",
+      "joint_best": "23/32",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.4375,
+        "answer": 0.14285156257162845,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          368,
+          144
+        ],
+        [
+          144,
+          368
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "6-known": {
+      "bits": 6,
+      "mode": "known",
+      "samples": 16384,
+      "mass": 65536,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          16384,
+          16384
+        ],
+        [
+          16384,
+          16384
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "8-mix2": {
+      "bits": 8,
+      "mode": "mix2",
+      "samples": 262144,
+      "mass": 1048576,
+      "flags": [],
+      "success": "767/1024",
+      "collision": "257/512",
+      "sensory_best": "1/2",
+      "joint_best": "767/1024",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.498046875,
+        "answer": 0.18717772638435204,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          392704,
+          131584
+        ],
+        [
+          131584,
+          392704
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "1-mix4": {
+      "bits": 1,
+      "mode": "mix4",
+      "samples": 16,
+      "mass": 64,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          16,
+          16
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "4-mix3": {
+      "bits": 4,
+      "mode": "mix3",
+      "samples": 1024,
+      "mass": 4096,
+      "flags": [],
+      "success": "79/128",
+      "collision": "49/64",
+      "sensory_best": "1/2",
+      "joint_best": "79/128",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.234375,
+        "answer": 0.03999579271590881,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          1264,
+          784
+        ],
+        [
+          784,
+          1264
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "8-blank": {
+      "bits": 8,
+      "mode": "blank",
+      "samples": 262144,
+      "mass": 1048576,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1/256",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.00383755323735957
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          262144,
+          262144
+        ],
+        [
+          262144,
+          262144
+        ]
+      ],
+      "changed": "1/256"
+    },
+    "5-mix1": {
+      "bits": 5,
+      "mode": "mix1",
+      "samples": 4096,
+      "mass": 16384,
+      "flags": [],
+      "success": "221/256",
+      "collision": "35/128",
+      "sensory_best": "1/2",
+      "joint_best": "221/256",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.7265625,
+        "answer": 0.42441941882257894,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          7072,
+          1120
+        ],
+        [
+          1120,
+          7072
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "5-constant": {
+      "bits": 5,
+      "mode": "constant",
+      "samples": 4096,
+      "mass": 16384,
+      "flags": [],
+      "success": "63/64",
+      "collision": "1/32",
+      "sensory_best": "63/64",
+      "joint_best": "63/64",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.96875,
+        "joint": 0.96875,
+        "answer": 0.8838849246952303,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.08486507530476972
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          8064,
+          128
+        ],
+        [
+          128,
+          8064
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "2-common": {
+      "bits": 2,
+      "mode": "common",
+      "samples": 64,
+      "mass": 256,
+      "flags": [],
+      "success": "7/8",
+      "collision": "1/4",
+      "sensory_best": "1/2",
+      "joint_best": "7/8",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.75,
+        "answer": 0.4564355568004036,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 0,
+      "answers": [
+        [
+          112,
+          16
+        ],
+        [
+          16,
+          112
+        ]
+      ],
+      "changed": "0"
+    },
+    "0-mix3": {
+      "bits": 0,
+      "mode": "mix3",
+      "samples": 4,
+      "mass": 16,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 0,
+      "answers": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "changed": "0"
+    },
+    "8-mix4": {
+      "bits": 8,
+      "mode": "mix4",
+      "samples": 262144,
+      "mass": 1048576,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          262144,
+          262144
+        ],
+        [
+          262144,
+          262144
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "6-mix4": {
+      "bits": 6,
+      "mode": "mix4",
+      "samples": 16384,
+      "mass": 65536,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          16384,
+          16384
+        ],
+        [
+          16384,
+          16384
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "3-common": {
+      "bits": 3,
+      "mode": "common",
+      "samples": 256,
+      "mass": 1024,
+      "flags": [],
+      "success": "15/16",
+      "collision": "1/8",
+      "sensory_best": "1/2",
+      "joint_best": "15/16",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.875,
+        "answer": 0.6627099333829861,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 0,
+      "answers": [
+        [
+          480,
+          32
+        ],
+        [
+          32,
+          480
+        ]
+      ],
+      "changed": "0"
+    },
+    "6-blank": {
+      "bits": 6,
+      "mode": "blank",
+      "samples": 16384,
+      "mass": 65536,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1/64",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.01476845287387163
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          16384,
+          16384
+        ],
+        [
+          16384,
+          16384
+        ]
+      ],
+      "changed": "1/64"
+    },
+    "0-blank": {
+      "bits": 0,
+      "mode": "blank",
+      "samples": 4,
+      "mass": 16,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 0,
+      "answers": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "changed": "0"
+    },
+    "7-fixed": {
+      "bits": 7,
+      "mode": "fixed",
+      "samples": 65536,
+      "mass": 262144,
+      "flags": [],
+      "success": "255/256",
+      "collision": "1/128",
+      "sensory_best": "255/256",
+      "joint_best": "255/256",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.9921875,
+        "joint": 0.9921875,
+        "answer": 0.963125493746128,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          130560,
+          512
+        ],
+        [
+          512,
+          130560
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "1-blank": {
+      "bits": 1,
+      "mode": "blank",
+      "samples": 16,
+      "mass": 64,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1/2",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.18872187554086717
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          16,
+          16
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "0-mix2": {
+      "bits": 0,
+      "mode": "mix2",
+      "samples": 4,
+      "mass": 16,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 0,
+      "answers": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "changed": "0"
+    },
+    "8-common": {
+      "bits": 8,
+      "mode": "common",
+      "samples": 262144,
+      "mass": 1048576,
+      "flags": [],
+      "success": "511/512",
+      "collision": "1/256",
+      "sensory_best": "1/2",
+      "joint_best": "511/512",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.99609375,
+        "answer": 0.979606864763915,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 0,
+      "answers": [
+        [
+          523264,
+          1024
+        ],
+        [
+          1024,
+          523264
+        ]
+      ],
+      "changed": "0"
+    },
+    "7-constant": {
+      "bits": 7,
+      "mode": "constant",
+      "samples": 65536,
+      "mass": 262144,
+      "flags": [],
+      "success": "255/256",
+      "collision": "1/128",
+      "sensory_best": "255/256",
+      "joint_best": "255/256",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.9921875,
+        "joint": 0.9921875,
+        "answer": 0.963125493746128,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.02906200625387198
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          130560,
+          512
+        ],
+        [
+          512,
+          130560
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "4-opposite": {
+      "bits": 4,
+      "mode": "opposite",
+      "samples": 1024,
+      "mass": 4096,
+      "flags": [],
+      "success": "1",
+      "collision": "0",
+      "sensory_best": "1/2",
+      "joint_best": "1",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 1.0,
+        "answer": 1.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          2048,
+          0
+        ],
+        [
+          0,
+          2048
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "4-constant": {
+      "bits": 4,
+      "mode": "constant",
+      "samples": 1024,
+      "mass": 4096,
+      "flags": [],
+      "success": "31/32",
+      "collision": "1/16",
+      "sensory_best": "31/32",
+      "joint_best": "31/32",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.9375,
+        "joint": 0.9375,
+        "answer": 0.7993776756872853,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.13812232431271465
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          1984,
+          64
+        ],
+        [
+          64,
+          1984
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "2-blank": {
+      "bits": 2,
+      "mode": "blank",
+      "samples": 64,
+      "mass": 256,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1/4",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.1482833870063771
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          64,
+          64
+        ],
+        [
+          64,
+          64
+        ]
+      ],
+      "changed": "1/4"
+    },
+    "6-constant": {
+      "bits": 6,
+      "mode": "constant",
+      "samples": 16384,
+      "mass": 65536,
+      "flags": [],
+      "success": "127/128",
+      "collision": "1/64",
+      "sensory_best": "127/128",
+      "joint_best": "127/128",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.984375,
+        "joint": 0.984375,
+        "answer": 0.9340855876567583,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.05028941234324169
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          32512,
+          256
+        ],
+        [
+          256,
+          32512
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "4-common": {
+      "bits": 4,
+      "mode": "common",
+      "samples": 1024,
+      "mass": 4096,
+      "flags": [],
+      "success": "31/32",
+      "collision": "1/16",
+      "sensory_best": "1/2",
+      "joint_best": "31/32",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.9375,
+        "answer": 0.7993776756872853,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 0,
+      "answers": [
+        [
+          1984,
+          64
+        ],
+        [
+          64,
+          1984
+        ]
+      ],
+      "changed": "0"
+    },
+    "3-known": {
+      "bits": 3,
+      "mode": "known",
+      "samples": 256,
+      "mass": 1024,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "1-common": {
+      "bits": 1,
+      "mode": "common",
+      "samples": 16,
+      "mass": 64,
+      "flags": [],
+      "success": "3/4",
+      "collision": "1/2",
+      "sensory_best": "1/2",
+      "joint_best": "3/4",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.5,
+        "answer": 0.18872187554086706,
+        "word_answer": 0.0,
+        "word_given_orientation": 1.1102230246251565E-16
+      },
+      "intervention": 0,
+      "answers": [
+        [
+          24,
+          8
+        ],
+        [
+          8,
+          24
+        ]
+      ],
+      "changed": "0"
+    },
+    "0-constant": {
+      "bits": 0,
+      "mode": "constant",
+      "samples": 4,
+      "mass": 16,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 0,
+      "answers": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "changed": "0"
+    },
+    "3-opposite": {
+      "bits": 3,
+      "mode": "opposite",
+      "samples": 256,
+      "mass": 1024,
+      "flags": [],
+      "success": "1",
+      "collision": "0",
+      "sensory_best": "1/2",
+      "joint_best": "1",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 1.0,
+        "answer": 1.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          512,
+          0
+        ],
+        [
+          0,
+          512
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "5-mix4": {
+      "bits": 5,
+      "mode": "mix4",
+      "samples": 4096,
+      "mass": 16384,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "6-fixed": {
+      "bits": 6,
+      "mode": "fixed",
+      "samples": 16384,
+      "mass": 65536,
+      "flags": [],
+      "success": "127/128",
+      "collision": "1/64",
+      "sensory_best": "127/128",
+      "joint_best": "127/128",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.984375,
+        "joint": 0.984375,
+        "answer": 0.9340855876567583,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          32512,
+          256
+        ],
+        [
+          256,
+          32512
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "3-blank": {
+      "bits": 3,
+      "mode": "blank",
+      "samples": 256,
+      "mass": 1024,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1/8",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.09272675942043795
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ]
+      ],
+      "changed": "1/8"
+    },
+    "2-known": {
+      "bits": 2,
+      "mode": "known",
+      "samples": 64,
+      "mass": 256,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          64,
+          64
+        ],
+        [
+          64,
+          64
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "7-known": {
+      "bits": 7,
+      "mode": "known",
+      "samples": 65536,
+      "mass": 262144,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          65536,
+          65536
+        ],
+        [
+          65536,
+          65536
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "6-mix0": {
+      "bits": 6,
+      "mode": "mix0",
+      "samples": 16384,
+      "mass": 65536,
+      "flags": [],
+      "success": "127/128",
+      "collision": "1/64",
+      "sensory_best": "1/2",
+      "joint_best": "127/128",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.984375,
+        "answer": 0.9340855876567583,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          32512,
+          256
+        ],
+        [
+          256,
+          32512
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "7-mix1": {
+      "bits": 7,
+      "mode": "mix1",
+      "samples": 65536,
+      "mass": 262144,
+      "flags": [],
+      "success": "893/1024",
+      "collision": "131/512",
+      "sensory_best": "1/2",
+      "joint_best": "893/1024",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.744140625,
+        "answer": 0.448267116459627,
+        "word_answer": 0.0,
+        "word_given_orientation": 1.1102230246251565E-16
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          114304,
+          16768
+        ],
+        [
+          16768,
+          114304
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "5-common": {
+      "bits": 5,
+      "mode": "common",
+      "samples": 4096,
+      "mass": 16384,
+      "flags": [],
+      "success": "63/64",
+      "collision": "1/32",
+      "sensory_best": "1/2",
+      "joint_best": "63/64",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.96875,
+        "answer": 0.8838849246952303,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 0,
+      "answers": [
+        [
+          8064,
+          128
+        ],
+        [
+          128,
+          8064
+        ]
+      ],
+      "changed": "0"
+    },
+    "3-mix0": {
+      "bits": 3,
+      "mode": "mix0",
+      "samples": 256,
+      "mass": 1024,
+      "flags": [],
+      "success": "15/16",
+      "collision": "1/8",
+      "sensory_best": "1/2",
+      "joint_best": "15/16",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.875,
+        "answer": 0.6627099333829861,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          480,
+          32
+        ],
+        [
+          32,
+          480
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "1-mix3": {
+      "bits": 1,
+      "mode": "mix3",
+      "samples": 16,
+      "mass": 64,
+      "flags": [],
+      "success": "9/16",
+      "collision": "7/8",
+      "sensory_best": "1/2",
+      "joint_best": "9/16",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.125,
+        "answer": 0.01130059171150255,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          18,
+          14
+        ],
+        [
+          14,
+          18
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "4-mix1": {
+      "bits": 4,
+      "mode": "mix1",
+      "samples": 1024,
+      "mass": 4096,
+      "flags": [],
+      "success": "109/128",
+      "collision": "19/64",
+      "sensory_best": "1/2",
+      "joint_best": "109/128",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.703125,
+        "answer": 0.3940837043446336,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          1744,
+          304
+        ],
+        [
+          304,
+          1744
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "0-mix0": {
+      "bits": 0,
+      "mode": "mix0",
+      "samples": 4,
+      "mass": 16,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 0,
+      "answers": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "changed": "0"
+    },
+    "3-fixed": {
+      "bits": 3,
+      "mode": "fixed",
+      "samples": 256,
+      "mass": 1024,
+      "flags": [],
+      "success": "15/16",
+      "collision": "1/8",
+      "sensory_best": "15/16",
+      "joint_best": "15/16",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.875,
+        "joint": 0.875,
+        "answer": 0.6627099333829861,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          480,
+          32
+        ],
+        [
+          32,
+          480
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "1-fixed": {
+      "bits": 1,
+      "mode": "fixed",
+      "samples": 16,
+      "mass": 64,
+      "flags": [],
+      "success": "3/4",
+      "collision": "1/2",
+      "sensory_best": "3/4",
+      "joint_best": "3/4",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.5,
+        "joint": 0.5,
+        "answer": 0.18872187554086706,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          24,
+          8
+        ],
+        [
+          8,
+          24
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "0-known": {
+      "bits": 0,
+      "mode": "known",
+      "samples": 4,
+      "mass": 16,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 0,
+      "answers": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "changed": "0"
+    },
+    "2-mix2": {
+      "bits": 2,
+      "mode": "mix2",
+      "samples": 64,
+      "mass": 256,
+      "flags": [],
+      "success": "11/16",
+      "collision": "5/8",
+      "sensory_best": "1/2",
+      "joint_best": "11/16",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.375,
+        "answer": 0.10396176746544272,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          88,
+          40
+        ],
+        [
+          40,
+          88
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "5-blank": {
+      "bits": 5,
+      "mode": "blank",
+      "samples": 4096,
+      "mass": 16384,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1/32",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.028303942170888385
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ]
+      ],
+      "changed": "1/32"
+    },
+    "1-opposite": {
+      "bits": 1,
+      "mode": "opposite",
+      "samples": 16,
+      "mass": 64,
+      "flags": [],
+      "success": "1",
+      "collision": "0",
+      "sensory_best": "1/2",
+      "joint_best": "1",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 1.0,
+        "answer": 1.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          32,
+          0
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "7-blank": {
+      "bits": 7,
+      "mode": "blank",
+      "samples": 65536,
+      "mass": 262144,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1/128",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.007568101957594275
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          65536,
+          65536
+        ],
+        [
+          65536,
+          65536
+        ]
+      ],
+      "changed": "1/128"
+    },
+    "2-mix4": {
+      "bits": 2,
+      "mode": "mix4",
+      "samples": 64,
+      "mass": 256,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          64,
+          64
+        ],
+        [
+          64,
+          64
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "0-fixed": {
+      "bits": 0,
+      "mode": "fixed",
+      "samples": 4,
+      "mass": 16,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 0,
+      "answers": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "changed": "0"
+    },
+    "5-mix0": {
+      "bits": 5,
+      "mode": "mix0",
+      "samples": 4096,
+      "mass": 16384,
+      "flags": [],
+      "success": "63/64",
+      "collision": "1/32",
+      "sensory_best": "1/2",
+      "joint_best": "63/64",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.96875,
+        "answer": 0.8838849246952303,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          8064,
+          128
+        ],
+        [
+          128,
+          8064
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "0-mix1": {
+      "bits": 0,
+      "mode": "mix1",
+      "samples": 4,
+      "mass": 16,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 0,
+      "answers": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "changed": "0"
+    },
+    "3-mix1": {
+      "bits": 3,
+      "mode": "mix1",
+      "samples": 256,
+      "mass": 1024,
+      "flags": [],
+      "success": "53/64",
+      "collision": "11/32",
+      "sensory_best": "1/2",
+      "joint_best": "53/64",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.65625,
+        "answer": 0.3380239358884348,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          424,
+          88
+        ],
+        [
+          88,
+          424
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "tests": {
+      "tests": 8,
+      "flags": []
+    },
+    "5-mix2": {
+      "bits": 5,
+      "mode": "mix2",
+      "samples": 4096,
+      "mass": 16384,
+      "flags": [],
+      "success": "95/128",
+      "collision": "33/64",
+      "sensory_best": "1/2",
+      "joint_best": "95/128",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.484375,
+        "answer": 0.1765725682052266,
+        "word_answer": 0.0,
+        "word_given_orientation": 2.220446049250313E-16
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          6080,
+          2112
+        ],
+        [
+          2112,
+          6080
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "5-opposite": {
+      "bits": 5,
+      "mode": "opposite",
+      "samples": 4096,
+      "mass": 16384,
+      "flags": [],
+      "success": "1",
+      "collision": "0",
+      "sensory_best": "1/2",
+      "joint_best": "1",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 1.0,
+        "answer": 1.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          8192,
+          0
+        ],
+        [
+          0,
+          8192
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "8-mix1": {
+      "bits": 8,
+      "mode": "mix1",
+      "samples": 262144,
+      "mass": 1048576,
+      "flags": [],
+      "success": "1789/2048",
+      "collision": "259/1024",
+      "sensory_best": "1/2",
+      "joint_best": "1789/2048",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.7470703125,
+        "answer": 0.45233732510336,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          457984,
+          66304
+        ],
+        [
+          66304,
+          457984
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "0-common": {
+      "bits": 0,
+      "mode": "common",
+      "samples": 4,
+      "mass": 16,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 0,
+      "answers": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "changed": "0"
+    },
+    "8-mix3": {
+      "bits": 8,
+      "mode": "mix3",
+      "samples": 262144,
+      "mass": 1048576,
+      "flags": [],
+      "success": "1279/2048",
+      "collision": "769/1024",
+      "sensory_best": "1/2",
+      "joint_best": "1279/2048",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.2490234375,
+        "answer": 0.04520688425891528,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          327424,
+          196864
+        ],
+        [
+          196864,
+          327424
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "6-common": {
+      "bits": 6,
+      "mode": "common",
+      "samples": 16384,
+      "mass": 65536,
+      "flags": [],
+      "success": "127/128",
+      "collision": "1/64",
+      "sensory_best": "1/2",
+      "joint_best": "127/128",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.984375,
+        "answer": 0.9340855876567583,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 0,
+      "answers": [
+        [
+          32512,
+          256
+        ],
+        [
+          256,
+          32512
+        ]
+      ],
+      "changed": "0"
+    },
+    "7-mix4": {
+      "bits": 7,
+      "mode": "mix4",
+      "samples": 65536,
+      "mass": 262144,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          65536,
+          65536
+        ],
+        [
+          65536,
+          65536
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "6-mix3": {
+      "bits": 6,
+      "mode": "mix3",
+      "samples": 16384,
+      "mass": 65536,
+      "flags": [],
+      "success": "319/512",
+      "collision": "193/256",
+      "sensory_best": "1/2",
+      "joint_best": "319/512",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.24609375,
+        "answer": 0.044138343718228334,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          20416,
+          12352
+        ],
+        [
+          12352,
+          20416
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "4-mix4": {
+      "bits": 4,
+      "mode": "mix4",
+      "samples": 1024,
+      "mass": 4096,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "7-opposite": {
+      "bits": 7,
+      "mode": "opposite",
+      "samples": 65536,
+      "mass": 262144,
+      "flags": [],
+      "success": "1",
+      "collision": "0",
+      "sensory_best": "1/2",
+      "joint_best": "1",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 1.0,
+        "answer": 1.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          131072,
+          0
+        ],
+        [
+          0,
+          131072
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "4-mix0": {
+      "bits": 4,
+      "mode": "mix0",
+      "samples": 1024,
+      "mass": 4096,
+      "flags": [],
+      "success": "31/32",
+      "collision": "1/16",
+      "sensory_best": "1/2",
+      "joint_best": "31/32",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.9375,
+        "answer": 0.7993776756872853,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          1984,
+          64
+        ],
+        [
+          64,
+          1984
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "0-opposite": {
+      "bits": 0,
+      "mode": "opposite",
+      "samples": 4,
+      "mass": 16,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 0,
+      "answers": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "changed": "0"
+    },
+    "1-known": {
+      "bits": 1,
+      "mode": "known",
+      "samples": 16,
+      "mass": 64,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          16,
+          16
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "8-fixed": {
+      "bits": 8,
+      "mode": "fixed",
+      "samples": 262144,
+      "mass": 1048576,
+      "flags": [],
+      "success": "511/512",
+      "collision": "1/256",
+      "sensory_best": "511/512",
+      "joint_best": "511/512",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.99609375,
+        "joint": 0.99609375,
+        "answer": 0.979606864763915,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          523264,
+          1024
+        ],
+        [
+          1024,
+          523264
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "8-mix0": {
+      "bits": 8,
+      "mode": "mix0",
+      "samples": 262144,
+      "mass": 1048576,
+      "flags": [],
+      "success": "511/512",
+      "collision": "1/256",
+      "sensory_best": "1/2",
+      "joint_best": "511/512",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.99609375,
+        "answer": 0.979606864763915,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          523264,
+          1024
+        ],
+        [
+          1024,
+          523264
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "2-constant": {
+      "bits": 2,
+      "mode": "constant",
+      "samples": 64,
+      "mass": 256,
+      "flags": [],
+      "success": "7/8",
+      "collision": "1/4",
+      "sensory_best": "7/8",
+      "joint_best": "7/8",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.75,
+        "joint": 0.75,
+        "answer": 0.4564355568004036,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.2935644431995964
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          112,
+          16
+        ],
+        [
+          16,
+          112
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "5-mix3": {
+      "bits": 5,
+      "mode": "mix3",
+      "samples": 4096,
+      "mass": 16384,
+      "flags": [],
+      "success": "159/256",
+      "collision": "97/128",
+      "sensory_best": "1/2",
+      "joint_best": "159/256",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.2421875,
+        "answer": 0.042734123368608934,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          5088,
+          3104
+        ],
+        [
+          3104,
+          5088
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "7-mix3": {
+      "bits": 7,
+      "mode": "mix3",
+      "samples": 65536,
+      "mass": 262144,
+      "flags": [],
+      "success": "639/1024",
+      "collision": "385/512",
+      "sensory_best": "1/2",
+      "joint_best": "639/1024",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.248046875,
+        "answer": 0.04484923826591891,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          81792,
+          49280
+        ],
+        [
+          49280,
+          81792
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "7-common": {
+      "bits": 7,
+      "mode": "common",
+      "samples": 65536,
+      "mass": 262144,
+      "flags": [],
+      "success": "255/256",
+      "collision": "1/128",
+      "sensory_best": "1/2",
+      "joint_best": "255/256",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.9921875,
+        "answer": 0.963125493746128,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 0,
+      "answers": [
+        [
+          130560,
+          512
+        ],
+        [
+          512,
+          130560
+        ]
+      ],
+      "changed": "0"
+    },
+    "0-mix4": {
+      "bits": 0,
+      "mode": "mix4",
+      "samples": 4,
+      "mass": 16,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 0,
+      "answers": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "changed": "0"
+    },
+    "7-mix2": {
+      "bits": 7,
+      "mode": "mix2",
+      "samples": 65536,
+      "mass": 262144,
+      "flags": [],
+      "success": "383/512",
+      "collision": "129/256",
+      "sensory_best": "1/2",
+      "joint_best": "383/512",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.49609375,
+        "answer": 0.18564089614620782,
+        "word_answer": 0.0,
+        "word_given_orientation": -1.1102230246251565E-16
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          98048,
+          33024
+        ],
+        [
+          33024,
+          98048
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "8-constant": {
+      "bits": 8,
+      "mode": "constant",
+      "samples": 262144,
+      "mass": 1048576,
+      "flags": [],
+      "success": "511/512",
+      "collision": "1/256",
+      "sensory_best": "511/512",
+      "joint_best": "511/512",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.99609375,
+        "joint": 0.99609375,
+        "answer": 0.979606864763915,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.016486885236084953
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          523264,
+          1024
+        ],
+        [
+          1024,
+          523264
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "2-mix3": {
+      "bits": 2,
+      "mode": "mix3",
+      "samples": 64,
+      "mass": 256,
+      "flags": [],
+      "success": "19/32",
+      "collision": "13/16",
+      "sensory_best": "1/2",
+      "joint_best": "19/32",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.1875,
+        "answer": 0.025510596601947655,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          76,
+          52
+        ],
+        [
+          52,
+          76
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "3-mix4": {
+      "bits": 3,
+      "mode": "mix4",
+      "samples": 256,
+      "mass": 1024,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "8-opposite": {
+      "bits": 8,
+      "mode": "opposite",
+      "samples": 262144,
+      "mass": 1048576,
+      "flags": [],
+      "success": "1",
+      "collision": "0",
+      "sensory_best": "1/2",
+      "joint_best": "1",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 1.0,
+        "answer": 1.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          524288,
+          0
+        ],
+        [
+          0,
+          524288
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "1-mix1": {
+      "bits": 1,
+      "mode": "mix1",
+      "samples": 16,
+      "mass": 64,
+      "flags": [],
+      "success": "11/16",
+      "collision": "5/8",
+      "sensory_best": "1/2",
+      "joint_best": "11/16",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.375,
+        "answer": 0.10396176746544272,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          22,
+          10
+        ],
+        [
+          10,
+          22
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "2-fixed": {
+      "bits": 2,
+      "mode": "fixed",
+      "samples": 64,
+      "mass": 256,
+      "flags": [],
+      "success": "7/8",
+      "collision": "1/4",
+      "sensory_best": "7/8",
+      "joint_best": "7/8",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.75,
+        "joint": 0.75,
+        "answer": 0.4564355568004036,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          112,
+          16
+        ],
+        [
+          16,
+          112
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "4-blank": {
+      "bits": 4,
+      "mode": "blank",
+      "samples": 1024,
+      "mass": 4096,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1/16",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.052604480767082795
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "changed": "1/16"
+    },
+    "7-mix0": {
+      "bits": 7,
+      "mode": "mix0",
+      "samples": 65536,
+      "mass": 262144,
+      "flags": [],
+      "success": "255/256",
+      "collision": "1/128",
+      "sensory_best": "1/2",
+      "joint_best": "255/256",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.9921875,
+        "answer": 0.963125493746128,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          130560,
+          512
+        ],
+        [
+          512,
+          130560
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "3-mix3": {
+      "bits": 3,
+      "mode": "mix3",
+      "samples": 256,
+      "mass": 1024,
+      "flags": [],
+      "success": "39/64",
+      "collision": "25/32",
+      "sensory_best": "1/2",
+      "joint_best": "39/64",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.21875,
+        "answer": 0.03479830124993444,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          312,
+          200
+        ],
+        [
+          200,
+          312
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "3-constant": {
+      "bits": 3,
+      "mode": "constant",
+      "samples": 256,
+      "mass": 1024,
+      "flags": [],
+      "success": "15/16",
+      "collision": "1/8",
+      "sensory_best": "15/16",
+      "joint_best": "15/16",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.875,
+        "joint": 0.875,
+        "answer": 0.6627099333829861,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.21229006661701388
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          480,
+          32
+        ],
+        [
+          32,
+          480
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "4-known": {
+      "bits": 4,
+      "mode": "known",
+      "samples": 1024,
+      "mass": 4096,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "5-fixed": {
+      "bits": 5,
+      "mode": "fixed",
+      "samples": 4096,
+      "mass": 16384,
+      "flags": [],
+      "success": "63/64",
+      "collision": "1/32",
+      "sensory_best": "63/64",
+      "joint_best": "63/64",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.96875,
+        "joint": 0.96875,
+        "answer": 0.8838849246952303,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          8064,
+          128
+        ],
+        [
+          128,
+          8064
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "6-opposite": {
+      "bits": 6,
+      "mode": "opposite",
+      "samples": 16384,
+      "mass": 65536,
+      "flags": [],
+      "success": "1",
+      "collision": "0",
+      "sensory_best": "1/2",
+      "joint_best": "1",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 1.0,
+        "answer": 1.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          32768,
+          0
+        ],
+        [
+          0,
+          32768
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "4-mix2": {
+      "bits": 4,
+      "mode": "mix2",
+      "samples": 1024,
+      "mass": 4096,
+      "flags": [],
+      "success": "47/64",
+      "collision": "17/32",
+      "sensory_best": "1/2",
+      "joint_best": "47/64",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.46875,
+        "answer": 0.1648835051578863,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          1504,
+          544
+        ],
+        [
+          544,
+          1504
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "6-mix2": {
+      "bits": 6,
+      "mode": "mix2",
+      "samples": 16384,
+      "mass": 65536,
+      "flags": [],
+      "success": "191/256",
+      "collision": "65/128",
+      "sensory_best": "1/2",
+      "joint_best": "191/256",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.4921875,
+        "answer": 0.1825891171940529,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          24448,
+          8320
+        ],
+        [
+          8320,
+          24448
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "2-mix0": {
+      "bits": 2,
+      "mode": "mix0",
+      "samples": 64,
+      "mass": 256,
+      "flags": [],
+      "success": "7/8",
+      "collision": "1/4",
+      "sensory_best": "1/2",
+      "joint_best": "7/8",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.75,
+        "answer": 0.4564355568004036,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          112,
+          16
+        ],
+        [
+          16,
+          112
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "5-known": {
+      "bits": 5,
+      "mode": "known",
+      "samples": 4096,
+      "mass": 16384,
+      "flags": [],
+      "success": "1/2",
+      "collision": "1",
+      "sensory_best": "1/2",
+      "joint_best": "1/2",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.0,
+        "answer": 0.0,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "2-mix1": {
+      "bits": 2,
+      "mode": "mix1",
+      "samples": 64,
+      "mass": 256,
+      "flags": [],
+      "success": "25/32",
+      "collision": "7/16",
+      "sensory_best": "1/2",
+      "joint_best": "25/32",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.5625,
+        "answer": 0.24212153746160459,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          100,
+          28
+        ],
+        [
+          28,
+          100
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "1-mix0": {
+      "bits": 1,
+      "mode": "mix0",
+      "samples": 16,
+      "mass": 64,
+      "flags": [],
+      "success": "3/4",
+      "collision": "1/2",
+      "sensory_best": "1/2",
+      "joint_best": "3/4",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.5,
+        "answer": 0.18872187554086706,
+        "word_answer": 0.0,
+        "word_given_orientation": 1.1102230246251565E-16
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          24,
+          8
+        ],
+        [
+          8,
+          24
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "1-constant": {
+      "bits": 1,
+      "mode": "constant",
+      "samples": 16,
+      "mass": 64,
+      "flags": [],
+      "success": "3/4",
+      "collision": "1/2",
+      "sensory_best": "3/4",
+      "joint_best": "3/4",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.5,
+        "joint": 0.5,
+        "answer": 0.18872187554086706,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.31127812445913294
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          24,
+          8
+        ],
+        [
+          8,
+          24
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "4-fixed": {
+      "bits": 4,
+      "mode": "fixed",
+      "samples": 1024,
+      "mass": 4096,
+      "flags": [],
+      "success": "31/32",
+      "collision": "1/16",
+      "sensory_best": "31/32",
+      "joint_best": "31/32",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.9375,
+        "joint": 0.9375,
+        "answer": 0.7993776756872853,
+        "word_answer": 0.0,
+        "word_given_orientation": 0.0
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          1984,
+          64
+        ],
+        [
+          64,
+          1984
+        ]
+      ],
+      "changed": "1/2"
+    },
+    "6-mix1": {
+      "bits": 6,
+      "mode": "mix1",
+      "samples": 16384,
+      "mass": 65536,
+      "flags": [],
+      "success": "445/512",
+      "collision": "67/256",
+      "sensory_best": "1/2",
+      "joint_best": "445/512",
+      "info": {
+        "internal": 0.0,
+        "sensory": 0.0,
+        "joint": 0.73828125,
+        "answer": 0.4402096772765508,
+        "word_answer": 0.0,
+        "word_given_orientation": 1.1102230246251565E-16
+      },
+      "intervention": 1,
+      "answers": [
+        [
+          28480,
+          4288
+        ],
+        [
+          4288,
+          28480
+        ]
+      ],
+      "changed": "1/2"
+    }
+  },
+  "audit": {
+    "flags": [],
+    "tests": 8,
+    "curves": [
+      {
+        "bits": 0,
+        "success": [
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2"
+        ],
+        "sensory": "1/2",
+        "info": {
+          "internal": 0.0,
+          "sensory": 0.0,
+          "joint": 0.0,
+          "answer": 0.0,
+          "word_answer": 0.0,
+          "word_given_orientation": 0.0
+        }
+      },
+      {
+        "bits": 1,
+        "success": [
+          "3/4",
+          "11/16",
+          "5/8",
+          "9/16",
+          "1/2"
+        ],
+        "sensory": "1/2",
+        "info": {
+          "internal": 0.0,
+          "sensory": 0.0,
+          "joint": 0.5,
+          "answer": 0.18872187554086706,
+          "word_answer": 0.0,
+          "word_given_orientation": 1.1102230246251565E-16
+        }
+      },
+      {
+        "bits": 2,
+        "success": [
+          "7/8",
+          "25/32",
+          "11/16",
+          "19/32",
+          "1/2"
+        ],
+        "sensory": "1/2",
+        "info": {
+          "internal": 0.0,
+          "sensory": 0.0,
+          "joint": 0.75,
+          "answer": 0.4564355568004036,
+          "word_answer": 0.0,
+          "word_given_orientation": 0.0
+        }
+      },
+      {
+        "bits": 3,
+        "success": [
+          "15/16",
+          "53/64",
+          "23/32",
+          "39/64",
+          "1/2"
+        ],
+        "sensory": "1/2",
+        "info": {
+          "internal": 0.0,
+          "sensory": 0.0,
+          "joint": 0.875,
+          "answer": 0.6627099333829861,
+          "word_answer": 0.0,
+          "word_given_orientation": 0.0
+        }
+      },
+      {
+        "bits": 4,
+        "success": [
+          "31/32",
+          "109/128",
+          "47/64",
+          "79/128",
+          "1/2"
+        ],
+        "sensory": "1/2",
+        "info": {
+          "internal": 0.0,
+          "sensory": 0.0,
+          "joint": 0.9375,
+          "answer": 0.7993776756872853,
+          "word_answer": 0.0,
+          "word_given_orientation": 0.0
+        }
+      },
+      {
+        "bits": 5,
+        "success": [
+          "63/64",
+          "221/256",
+          "95/128",
+          "159/256",
+          "1/2"
+        ],
+        "sensory": "1/2",
+        "info": {
+          "internal": 0.0,
+          "sensory": 0.0,
+          "joint": 0.96875,
+          "answer": 0.8838849246952303,
+          "word_answer": 0.0,
+          "word_given_orientation": 0.0
+        }
+      },
+      {
+        "bits": 6,
+        "success": [
+          "127/128",
+          "445/512",
+          "191/256",
+          "319/512",
+          "1/2"
+        ],
+        "sensory": "1/2",
+        "info": {
+          "internal": 0.0,
+          "sensory": 0.0,
+          "joint": 0.984375,
+          "answer": 0.9340855876567583,
+          "word_answer": 0.0,
+          "word_given_orientation": 0.0
+        }
+      },
+      {
+        "bits": 7,
+        "success": [
+          "255/256",
+          "893/1024",
+          "383/512",
+          "639/1024",
+          "1/2"
+        ],
+        "sensory": "1/2",
+        "info": {
+          "internal": 0.0,
+          "sensory": 0.0,
+          "joint": 0.9921875,
+          "answer": 0.963125493746128,
+          "word_answer": 0.0,
+          "word_given_orientation": 0.0
+        }
+      },
+      {
+        "bits": 8,
+        "success": [
+          "511/512",
+          "1789/2048",
+          "767/1024",
+          "1279/2048",
+          "1/2"
+        ],
+        "sensory": "1/2",
+        "info": {
+          "internal": 0.0,
+          "sensory": 0.0,
+          "joint": 0.99609375,
+          "answer": 0.979606864763915,
+          "word_answer": 0.0,
+          "word_given_orientation": 0.0
+        }
+      }
+    ]
+  },
+  "flags": {}
+}

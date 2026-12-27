@@ -1,0 +1,70 @@
+{
+  "title": "Compare a fixed budget with locally stopped measurements after terminal swaps",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-tracking-run",
+      "grid": {
+        "part": [
+          "tests",
+          "1-blind",
+          "1-whole",
+          "1-bits",
+          "1-copy",
+          "1-zero",
+          "1-lag",
+          "2-blind",
+          "2-whole",
+          "2-bits",
+          "2-copy",
+          "2-zero",
+          "2-lag",
+          "3-blind",
+          "3-whole",
+          "3-bits",
+          "3-copy",
+          "3-zero",
+          "3-lag",
+          "4-blind",
+          "4-whole",
+          "4-bits",
+          "4-copy",
+          "4-zero",
+          "4-lag",
+          "5-blind",
+          "5-whole",
+          "5-bits",
+          "5-copy",
+          "5-zero",
+          "5-lag",
+          "6-blind",
+          "6-whole",
+          "6-bits",
+          "6-copy",
+          "6-zero",
+          "6-lag",
+          "7-blind",
+          "7-whole",
+          "7-bits",
+          "7-copy",
+          "7-zero",
+          "7-lag",
+          "8-blind",
+          "8-whole",
+          "8-bits",
+          "8-copy",
+          "8-zero",
+          "8-lag"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-tracking-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
