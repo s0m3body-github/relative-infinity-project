@@ -1,0 +1,54 @@
+{
+  "title": "Read a hidden correlation with reversible collisions",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "memory-order-run",
+      "grid": {
+        "part": [
+          "tests",
+          "size0",
+          "size1",
+          "size2",
+          "size3",
+          "size4",
+          "normal",
+          "blank",
+          "flip",
+          "mute",
+          "one",
+          "reverse",
+          "arrival",
+          "repeat",
+          "switch",
+          "independent",
+          "delay-8",
+          "delay-7",
+          "delay-6",
+          "delay-5",
+          "delay-4",
+          "delay-3",
+          "delay-2",
+          "delay-1",
+          "delay0",
+          "delay1",
+          "delay2",
+          "delay3",
+          "delay4",
+          "delay5",
+          "delay6",
+          "delay7",
+          "delay8"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "memory-order-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
