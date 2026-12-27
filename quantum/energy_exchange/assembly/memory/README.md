@@ -4,6 +4,8 @@
 
 [Why ask this about atoms?](../README.md) · [A reversible construction](order.md) · [Quantum preparation and controls](response.md) · [A moving carrier](exchange.md) · [Evidence and reproduction](runs.md) · [Assumptions](inventory.json)
 
+[Can a record move without a designated carrier?](transfer/README.md) Free trajectories and identical contact gates let a spin spread across several bodies, move to a new one and return. The [loss experiment](transfer/dependence.md) distinguishes local visibility from the bodies needed to recover the record.
+
 ## Three different ways to look more successful with time
 
 1. **Stability.** The [earlier calculation](../scattering.md) permits a pair to form when another particle takes energy away. Once the pair is isolated, its bound subspace is invariant under the specified law. There is no learning requirement or guarantee against future disturbances.

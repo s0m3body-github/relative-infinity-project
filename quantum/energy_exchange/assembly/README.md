@@ -6,6 +6,8 @@
 
 [Can a collision teach the next one?](memory/README.md) A follow-up keeps every outcome and asks whether an internal state changes later collisions. A reversible stream tests whether the resulting adaptation needs fresh random choices.
 
+[Where does the record go when the bodies move?](memory/transfer/README.md) With repeated encounters the particles needed to recover a spin can change over time. One can damage recovery by disturbing a body whose own reading reveals nothing.
+
 ## Start with the atom question
 
 Martin Hajduch asks whether a composite has to learn how to remain itself. Three questions are separable. How does it form? What keeps it together? How can repeated tests change the chance of success?
