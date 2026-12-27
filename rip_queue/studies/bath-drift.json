@@ -1,0 +1,47 @@
+{
+  "title": "Certify detector and return bounds for every speed pair inside eleven squares",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "bath-drift-run",
+      "grid": {
+        "part": [
+          "tests",
+          "fixed43",
+          "fixed18",
+          "fixed34",
+          "box8",
+          "box9",
+          "box10",
+          "box11",
+          "box12",
+          "box13",
+          "box14",
+          "box15",
+          "box16",
+          "box17",
+          "box18",
+          "check8",
+          "check9",
+          "check10",
+          "check11",
+          "check12",
+          "check13",
+          "check14",
+          "check15",
+          "check16",
+          "check17",
+          "check18"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "bath-drift-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
