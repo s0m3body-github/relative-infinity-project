@@ -1,0 +1,46 @@
+{
+  "title": "Diagnose the printed theory panels with withheld cells",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "assembly-print-run",
+      "grid": {
+        "part": [
+          "tests",
+          "1-printed",
+          "1-ratio",
+          "1-duration",
+          "1-rounded",
+          "1-inverse",
+          "1-alternative",
+          "2-printed",
+          "2-ratio",
+          "2-duration",
+          "2-rounded",
+          "2-inverse",
+          "2-alternative",
+          "3-printed",
+          "3-ratio",
+          "3-duration",
+          "3-rounded",
+          "3-inverse",
+          "3-alternative",
+          "4-printed",
+          "4-ratio",
+          "4-duration",
+          "4-rounded",
+          "4-inverse",
+          "4-alternative"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "assembly-print-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
