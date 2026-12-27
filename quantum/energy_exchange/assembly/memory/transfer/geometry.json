@@ -1,0 +1,5549 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry_study.py": "85ee5a38efc3e7b70998dea29b985cfbb77532f75b62fa1561ba06665cda10e7",
+    "quantum/energy_exchange/assembly/memory/transfer/__init__.py": "282897ab316239d1ebf1efc1906bd0c9055f96fdcb4a7dc921f254c7b7e9aff5",
+    "quantum/energy_exchange/assembly/memory/transfer/protocol.md": "7a54c02d8021069c85898ecdc82e4a8b6ceb4bf68e4bb20600cdd2bd04cc4c10",
+    "quantum/energy_exchange/assembly/memory/transfer/plan-push.json": "e47574c422451f45b3d2c1b968f9cf9ec1ac9a9272776dbf6856995177bb77f4",
+    "quantum/energy_exchange/assembly/memory/transfer/passage.py": "acba62b890c312fd220b148d1196313ac9ecf730c949415fdc9d154f3b1bb773",
+    "quantum/energy_exchange/assembly/memory/transfer/test_passage.py": "fbeac3aac683c981ee47cec72abd9128f59471b98a9549564b82e8fdeb28d7c2",
+    "quantum/energy_exchange/assembly/memory/order.py": "120768f35a53e354280047a43572e443205dbac2e9656bc1f77491f7aa993c5c",
+    "quantum/energy_exchange/assembly/memory/order.json": "019f9710d0f656a30e0cc387b3c21a7ec731100a3724297d1a8fadcb614c3a72",
+    "quantum/energy_exchange/assembly/memory/timing.py": "5bd52ae9527264b1ded35cb12262b592561614051559b5cbec03cfbd09118b48",
+    "quantum/energy_exchange/assembly/memory/timing.json": "6eddcf84e56a0401d048ab5c8f37d61eee2945b75e43e77397479f09dfb7e3b5",
+    "quantum/energy_exchange/assembly/memory/motion.json": "1140ab37958af27d0f24453a0a32480ca4d4307215a9c3ae7a451f2e7d4de13c",
+    "rip_queue/studies/memory-passage.json": "72f7a758182766c6830fdcc08d5bce4fda03cf70ccd4120a2991454ca55103ad",
+    "rip_queue/recipes/memory-passage-run.json": "cd469e8af5dbc8fe35a4dc12cd2ae42ac8f4e5e808bc1ceae58dcf99985e1293",
+    "rip_queue/recipes/memory-passage-score.json": "57aa6f60c536c20c5d9f7404371db9ae089401c098c04d0f9b0b5d31ce61e86d",
+    "quantum/energy_exchange/assembly/memory/transfer/passage_study.py": "f5611bc6f810c96b8ee91aadb7429b0fbe0cad6990c57f0af114e6a9c72f42de",
+    "quantum/energy_exchange/assembly/memory/transfer/passage.json": "1d405403321bf8dd9194a41088b5188dae8483e50b85860552bad8e943b3765a",
+    "quantum/energy_exchange/assembly/memory/transfer/channel.py": "26f8ae6f2b0926c073d1bdac631f5e88718e20332ec80c7a757741a9e024db8b",
+    "quantum/energy_exchange/assembly/memory/transfer/test_channel.py": "9863b6b7df257d56f6927ba622cb1003fd96b0e74be51ba558ec510a7acc1b80",
+    "rip_queue/studies/memory-channel.json": "a08e770e055bcfebc7a8329c8d01321481c0f735640094fd4fb881d6dc96e50a",
+    "rip_queue/recipes/memory-channel-run.json": "92b47a6fa5036418e484e93be242507e1da3396287b8999b7a68a8ace4589946",
+    "rip_queue/recipes/memory-channel-score.json": "f774a05be4d5b57b5d882a612ac60654b3e56191a2983f6a27180d72d9834d98",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry-first.json": "d3d15e3066cc3ebe3eeff84234a1eb1d4d801e645d638376f6ef24da54cc7d9c",
+    "quantum/energy_exchange/assembly/memory/transfer/channel_study.py": "6cea64c9be0b683c3e78fb7b1dfb97924e441aaf0520cc7fd4bac07825ca1e13",
+    "quantum/energy_exchange/assembly/memory/transfer/channel.json": "162d43b9296929b17c5f09974986a4b5eb3c24b1264af69ea3a5ac098669dd98",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry-plan.md": "db62f2f3187de2e4bec13152754cddd9f5d0237e2e77b7c0bf045437204067b6",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry-push.json": "20b49e20fb4e28f016026a95874aef37c31f4d5909edccb96c1351843ec2dcd4",
+    "quantum/energy_exchange/assembly/memory/transfer/test_geometry.py": "601b8da8f931cd67700aea679746817e011116ed51d7a2ae190dcdd8ef0ba5f3",
+    "quantum/energy_exchange/assembly/memory/transfer/geometry.py": "138e30d5b8afff1a6ddbb5d52c21a91e08db812dd492065e83d435896c87e07c",
+    "rip_queue/studies/memory-geometry.json": "352af59d82a55865c994d1e7e9fb2c2107fd58aec2a90d6cf8bf8e1c9ae7eb5b",
+    "rip_queue/recipes/memory-geometry-run.json": "ed889b0d33206a4985dc630daeb61f92f193bd089dae31e4e730f9aefc45b6ad",
+    "rip_queue/recipes/memory-geometry-score.json": "5570a6fbac910215459f3b4fbe22f7cacd2c0e9b98a0e36a9941b9db84e62775"
+  },
+  "inputs": {
+    "0042f913ca8e4ee3b23f1aec5b2a771f": "9e88a139fc258884013b18dcd0fd936ec8271930ac7d256f828c44f463441e1d",
+    "0386163feae54d8fa14052f27b789cd4": "b08006bf1a33dc5ff08d86bf468fb130fd9caef5d3239152f892b377cc64f373",
+    "03e2080eebe042c898616ed6a08b9d18": "6a654821a85a238c0a75a65a9c1093bb7ad7debe505a4f2e604dfa58e889494b",
+    "0d204220c92444968e36b30df18cf03e": "6c49f47e4904c95a2608d9d0a95f37895bd5965ac471c3dc59c14452d05770ae",
+    "18b6e59955aa4549a91a2a2b5a3e9e4f": "7dddd6081e2a9b7e736680d6449fdec0ff1957ed27aa0b07eb9d2e453c56d19b",
+    "1b6a56940e6c45688a8d3f262067a9c8": "37a4c6c39baf20183a00766f8eccaa558f97d12159f2f34cd1271906167260f0",
+    "2276c81026b746c2be3d1e799212964e": "04d00cdd2f2640a4f426b4615c8ffe325a42b2b270f404ccd279a44ae10c0d53",
+    "32440b2e52bc406da6d9a3133544fa68": "f41e1808b27019d3b6b0edb0c415556d2a9c736836dfa89679a4e889bb23ac04",
+    "35c3356c555a4c55ba0530d5787aef56": "5ad462f38774f15aee1d94e6fa8ac4ad690733bcfa0398ed9c39bf32f9f4069d",
+    "42f74454436e449a828f9b8a0a761e46": "c12ef4aa719b226c2b008a085157e31f999277731ac3304f8dbd65c059249d2b",
+    "45360070e54d4006b85874c25c7d75ef": "a2208e513f4f64e6a610bdc8ea9b574aec8fef92a3b04c471616ddd31e50d9b5",
+    "5d61c6ace0294cb395c4f59098592c6d": "927960cfa2abd4551d717e1c50b655399676228daeb495e8343b62fbcc3f42dd",
+    "633ba94e549d428abc8c89ef83e3759c": "0314e89842e17dee8ae0c37fa334dbc9a848bf76e691da1b26898d1a56f9e237",
+    "6360b799c3bb42f088ade11a941383d8": "450b5a2783891e58945f9835f8de201dfab1206c4bb500dd494c4273c62b2e84",
+    "64debad7ae164a6bbb0268e518ddf54a": "d867475e0e4f5e2f8993c2ce6a070d15fac52bfd480321d241ce05b7cf253458",
+    "67850df6d02945f293ae1fe61e57f4f9": "5e334703aa53f9aa151d9d32885da45b3f5d0ac9191946e3e83129c9839303e6",
+    "6849f90befb84d069f0f77dbf1cd761c": "5da30a9a3760e64c93e42b01e68b026dd80b54005391687de6b648bab08c41ca",
+    "77a1cab1bd1a4ea4ba8a83aecb86e91e": "052f2c81cfb292c92cd382e022b03ba3e5f87d12b5cdf8dbf4b5a7d14866a695",
+    "7cbe7d3832484a3bbf35688a38af5832": "4c8faa268cbbd730c30bcca4674e7281d28406d7b30c5994756110d2062a134d",
+    "851e17a522b44ab4ac2a0fed1911cbdf": "7823bd2689d9574814829447a52629319073b384ab0d40f5cd2f722ac8078264",
+    "8d67cbf05003413cb4b3696d0e337602": "c6184ebedad1892f10212676e0667ae32351b7042254c1ba436a159690166e58",
+    "8dfb632984b84dfaac224d5fdc9b77b2": "1051ae8a246cfd73c052a476855d1ce57cf3614f782339fedb6522bf5e391cc8",
+    "9117df06535941e69a9a6500dffd1b47": "ba371b732aa33dc3c0a79defe064ef4bbc9884f54e8f7f56000a3c3dc88b5a6d",
+    "956d2b41c6c3440c843d85a8f51fed3e": "74a8e2fd0ad3100688a7acbe12edf92b57384221d072fed535e93fb01bdae470",
+    "96f1eb90fed44fa49118e2829952a2b3": "ebef966e802ad5c0d151dbc93b5950f210988452a1d537070f07810c180af277",
+    "9a33e85d5ac340e580c3abeb646a74cf": "f4aa84c01c92b91871187a3403f4f5719e476e04f6bdc4659b8d5679ce0b3b09",
+    "b05177361a4b4db8bbf30331bf28a2af": "b2611b889b491a9759740a31ad958b99581a50b674202a10e8293a75f051b1a0",
+    "b8d28c4ff640446ea3269d1a81309637": "9904ad3a02809985e7d5b13f7d26925ccd3719a7febd4c0ba554e7c20fb6412b",
+    "b9c5a32fe51d45aaba0ccb2efb588657": "ffbdbc67f7e485b32388f8baf6f3100ffb41b7ab0c83e676178080ccb07802cb",
+    "bfa18e97092d4b2fa39f8ea2fa20d5d5": "57c5400470f00cc7a85cec10f8f110e417626ce2733b49f3cb28067b58325ec6",
+    "c17ca6628d05448fbfcbe57c5f763e3e": "e6afb054e0dc4fcd7bff1874b7764f5fa1ad073aff61abedc78a2a9c48454800",
+    "c4913cfb87d1433ab7244cc0277a7213": "312c3cd478e33c735adca2ac3c3299767a0ef438ab977caa64015e21f1d7dc9c",
+    "c9c990ccf3394624bc3ed18a2420f4e8": "af5eb5f3c1dd4314888dcb0f6c5cf89f3150e889fde06331b073a1f667ae6e02",
+    "e3adfb83d7464d0eb187b237f7d55a82": "c94e9f87225d43e3ec72e4cfe7c2ed97ea90129ff0d751df8c5b08fd56264052",
+    "e495f38b833e4a798be7ad91cdf1e8ea": "692d45aabe3cf3d0dac4e921d66577554c5269db15bdf49b597de8875c135625",
+    "e85ce69555b442f1a225251ac16c5df7": "b819d17195722605a4df21d05cf52bf91ebb891fd6c69dbcc9b2c1e6b7e594b1",
+    "e910b41c06e84463be7bed53e706d17c": "a6cecb4a9ccb96f0adc764dd1cf9cc078635267d9aaa556fae1b9c447849c171",
+    "ec599862010744e7af31481759bc9608": "ed1c86c5382375ccc161c4012980fec110711514d9ba6d786ce5b89e8fb2af6a",
+    "efd3c4748a82416fa18a1dc3e11d4c76": "9afa69bf0491a0156f74a61661d9f0f0a00006fc7b787f00762141eb367a518c",
+    "fb95a7e64d4f4be09a5ab34c9fff9a9d": "7b153bc7e6e2cf22e8b654569e3cf4a831bad9f9a18e22db16182b8621cbbe9f",
+    "fd3cf4143bb44bc7bcb540b037497a86": "161a410936ceed7a43769d7b4dcbefeefd462f18da268ce6c8b8cf5777762308"
+  },
+  "results": {
+    "speeds33": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            2,
+            3,
+            4,
+            0
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            0,
+            1,
+            4,
+            2
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            2,
+            3,
+            1,
+            0
+          ],
+          "regions": 70,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "29/640",
+            "gates/12.11/fresh": "1417/19200",
+            "gates/12.11/unrelated": "17/19200",
+            "gates/13.3/donor": "29/640",
+            "gates/13.3/fresh": "761/10080",
+            "gates/13.3/unrelated": "13/5040",
+            "gates/8.6/donor": "29/640",
+            "gates/8.6/fresh": "1417/19200",
+            "gates/8.6/unrelated": "17/19200",
+            "gates/9.11/donor": "29/640",
+            "gates/9.11/fresh": "761/10080",
+            "gates/9.11/unrelated": "13/5040",
+            "positions/01/donor": "29/64",
+            "positions/04/fresh": "35/192",
+            "positions/04/right": "35/192",
+            "positions/12/fresh": "13/504",
+            "positions/12/left": "13/504",
+            "positions/12/unrelated": "13/504",
+            "positions/14/fresh": "35/192",
+            "positions/14/right": "35/192",
+            "positions/24/fresh": "35/192",
+            "positions/24/right": "35/192",
+            "positions/34/fresh": "35/192",
+            "positions/34/right": "35/192"
+          },
+          "staged": [],
+          "independent": [
+            {
+              "places": [
+                1,
+                2
+              ],
+              "x": [
+                0,
+                13,
+                15,
+                21,
+                23
+              ],
+              "v": [
+                4,
+                2,
+                3,
+                1,
+                0
+              ],
+              "edges": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  0,
+                  4
+                ]
+              ],
+              "weight": "13/504",
+              "fresh": "D",
+              "trace": [
+                "XXXII",
+                "XZZII",
+                "XZYII",
+                "XYYII",
+                "XYZYI",
+                "XYIYI",
+                "ZYIXI",
+                "IZIXI",
+                "IIIXI",
+                "IIIXI"
+              ],
+              "sign": 1
+            }
+          ]
+        }
+      ],
+      "flags": []
+    },
+    "speeds30": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            2,
+            0,
+            3,
+            4
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            4,
+            3,
+            0,
+            1
+          ],
+          "regions": 13,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "19/360",
+            "gates/13.3/donor": "19/360",
+            "gates/8.6/donor": "19/360",
+            "gates/9.11/donor": "19/360",
+            "positions/04/donor": "19/36"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            2,
+            1,
+            0,
+            3
+          ],
+          "regions": 14,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/80",
+            "gates/13.3/donor": "3/80",
+            "gates/8.6/donor": "3/80",
+            "gates/9.11/donor": "3/80",
+            "positions/04/donor": "1/8",
+            "positions/34/donor": "1/4"
+          },
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds4": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            1,
+            4,
+            2,
+            3
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            1,
+            4,
+            2,
+            0,
+            3
+          ],
+          "regions": 4,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/04/donor": "1"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            2,
+            0,
+            1,
+            4
+          ],
+          "regions": 4,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/40",
+            "gates/13.3/donor": "3/40",
+            "gates/8.6/donor": "3/40",
+            "gates/9.11/donor": "3/40",
+            "positions/34/donor": "3/4"
+          },
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds34": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            2,
+            4,
+            0,
+            3
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            0,
+            2,
+            1,
+            4
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            3,
+            0,
+            1,
+            2
+          ],
+          "regions": 8,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/18",
+            "gates/13.3/donor": "1/18",
+            "gates/8.6/donor": "1/18",
+            "gates/9.11/donor": "1/18",
+            "positions/34/donor": "5/9"
+          },
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds16": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            3,
+            4,
+            1,
+            2
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            1,
+            3,
+            0,
+            4
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            0,
+            1,
+            2,
+            3
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds15": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            3,
+            2,
+            4,
+            1
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            1,
+            0,
+            4,
+            3
+          ],
+          "regions": 8,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/34/donor": "1"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            4,
+            2,
+            1,
+            0
+          ],
+          "regions": 66,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "29/800",
+            "gates/13.3/donor": "29/800",
+            "gates/13.3/fresh": "67/12096",
+            "gates/13.3/unrelated": "67/12096",
+            "gates/8.6/donor": "29/800",
+            "gates/9.11/donor": "29/800",
+            "gates/9.11/fresh": "67/12096",
+            "gates/9.11/unrelated": "67/12096",
+            "positions/01/donor": "1/8",
+            "positions/04/donor": "19/80",
+            "positions/12/fresh": "335/6048",
+            "positions/12/right": "335/6048",
+            "positions/12/unrelated": "335/6048"
+          },
+          "staged": [],
+          "independent": [
+            {
+              "places": [
+                1,
+                2
+              ],
+              "x": [
+                0,
+                7,
+                18,
+                40,
+                49
+              ],
+              "v": [
+                3,
+                4,
+                2,
+                1,
+                0
+              ],
+              "edges": [
+                [
+                  3,
+                  4
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  4
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  4
+                ]
+              ],
+              "weight": "241/10080",
+              "fresh": "E",
+              "trace": [
+                "XXXII",
+                "XXXII",
+                "XZZII",
+                "XZYII",
+                "XYYII",
+                "XYZIY",
+                "XYIIY",
+                "ZYIIX",
+                "IZIIX",
+                "IIIIX"
+              ],
+              "sign": 1
+            },
+            {
+              "places": [
+                1,
+                2
+              ],
+              "x": [
+                0,
+                1,
+                7,
+                15,
+                16
+              ],
+              "v": [
+                3,
+                4,
+                2,
+                1,
+                0
+              ],
+              "edges": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  4
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  4
+                ]
+              ],
+              "weight": "1/168",
+              "fresh": "E",
+              "trace": [
+                "XXXII",
+                "XZZII",
+                "XZZII",
+                "XZYII",
+                "XZZIY",
+                "XYZIY",
+                "XYIIY",
+                "ZYIIX",
+                "IZIIX",
+                "IIIIX"
+              ],
+              "sign": 1
+            },
+            {
+              "places": [
+                1,
+                2
+              ],
+              "x": [
+                0,
+                3,
+                12,
+                27,
+                30
+              ],
+              "v": [
+                3,
+                4,
+                2,
+                1,
+                0
+              ],
+              "edges": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  4
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  4
+                ]
+              ],
+              "weight": "193/7560",
+              "fresh": "E",
+              "trace": [
+                "XXXII",
+                "XZZII",
+                "XZZII",
+                "XZYII",
+                "XYYII",
+                "XYZIY",
+                "XYIIY",
+                "ZYIIX",
+                "IZIIX",
+                "IIIIX"
+              ],
+              "sign": 1
+            }
+          ]
+        }
+      ],
+      "flags": []
+    },
+    "speeds6": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            2,
+            1,
+            3,
+            4
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            1,
+            4,
+            3,
+            0,
+            2
+          ],
+          "regions": 8,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/40",
+            "gates/13.3/donor": "3/40",
+            "gates/8.6/donor": "3/40",
+            "gates/9.11/donor": "3/40",
+            "positions/04/donor": "3/4"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            2,
+            1,
+            0,
+            4
+          ],
+          "regions": 12,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "2/45",
+            "gates/13.3/donor": "2/45",
+            "gates/8.6/donor": "2/45",
+            "gates/9.11/donor": "2/45",
+            "positions/04/donor": "2/9",
+            "positions/34/donor": "2/9"
+          },
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds7": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            2,
+            1,
+            4,
+            3
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            1,
+            4,
+            3,
+            2,
+            0
+          ],
+          "regions": 14,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/80",
+            "gates/13.3/donor": "3/80",
+            "gates/8.6/donor": "3/80",
+            "gates/9.11/donor": "3/80",
+            "positions/01/donor": "1/4",
+            "positions/04/donor": "1/8"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            2,
+            1,
+            4,
+            0
+          ],
+          "regions": 24,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "2/45",
+            "gates/13.3/donor": "2/45",
+            "gates/8.6/donor": "2/45",
+            "gates/9.11/donor": "2/45",
+            "positions/34/donor": "4/9"
+          },
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds11": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            2,
+            4,
+            3,
+            1
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/01/donor": "1"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            0,
+            3,
+            4,
+            1
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            4,
+            0,
+            2,
+            1
+          ],
+          "regions": 15,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds2": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            1,
+            3,
+            2,
+            4
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            1,
+            4,
+            0,
+            2,
+            3
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            1,
+            4,
+            0,
+            2
+          ],
+          "regions": 11,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds17": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            3,
+            4,
+            2,
+            1
+          ],
+          "regions": 4,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/40",
+            "gates/13.3/donor": "3/40",
+            "gates/8.6/donor": "3/40",
+            "gates/9.11/donor": "3/40",
+            "positions/01/donor": "3/4"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            1,
+            3,
+            4,
+            0
+          ],
+          "regions": 4,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            0,
+            1,
+            3,
+            2
+          ],
+          "regions": 4,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds37": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            3,
+            0,
+            4,
+            2
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            0,
+            4,
+            2,
+            1
+          ],
+          "regions": 12,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "7/80",
+            "gates/13.3/donor": "7/80",
+            "gates/8.6/donor": "7/80",
+            "gates/9.11/donor": "7/80",
+            "positions/01/donor": "7/8"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            3,
+            1,
+            2,
+            0
+          ],
+          "regions": 70,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "29/640",
+            "gates/12.11/fresh": "1417/19200",
+            "gates/12.11/unrelated": "17/19200",
+            "gates/13.3/donor": "29/640",
+            "gates/13.3/fresh": "761/10080",
+            "gates/13.3/unrelated": "13/5040",
+            "gates/8.6/donor": "29/640",
+            "gates/8.6/fresh": "1417/19200",
+            "gates/8.6/unrelated": "17/19200",
+            "gates/9.11/donor": "29/640",
+            "gates/9.11/fresh": "761/10080",
+            "gates/9.11/unrelated": "13/5040",
+            "positions/01/fresh": "35/192",
+            "positions/01/left": "35/192",
+            "positions/02/fresh": "35/192",
+            "positions/02/left": "35/192",
+            "positions/03/fresh": "35/192",
+            "positions/03/left": "35/192",
+            "positions/04/fresh": "35/192",
+            "positions/04/left": "35/192",
+            "positions/23/fresh": "13/504",
+            "positions/23/right": "13/504",
+            "positions/23/unrelated": "13/504",
+            "positions/34/donor": "29/64"
+          },
+          "staged": [],
+          "independent": [
+            {
+              "places": [
+                2,
+                3
+              ],
+              "x": [
+                0,
+                2,
+                8,
+                10,
+                23
+              ],
+              "v": [
+                4,
+                3,
+                1,
+                2,
+                0
+              ],
+              "edges": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  3
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  0,
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              "weight": "13/504",
+              "fresh": "E",
+              "trace": [
+                "XXXII",
+                "ZZXII",
+                "YZXII",
+                "YYXII",
+                "ZYXIY",
+                "IYXIY",
+                "IYZIX",
+                "IZIIX",
+                "IIIIX",
+                "IIIIX"
+              ],
+              "sign": 1
+            }
+          ]
+        }
+      ],
+      "flags": []
+    },
+    "speeds23": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            4,
+            3,
+            2,
+            1
+          ],
+          "regions": 12,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "2/45",
+            "gates/13.3/donor": "2/45",
+            "gates/8.6/donor": "2/45",
+            "gates/9.11/donor": "2/45",
+            "positions/01/donor": "2/9",
+            "positions/04/donor": "2/9"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            3,
+            1,
+            4,
+            0
+          ],
+          "regions": 8,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            1,
+            0,
+            3,
+            2
+          ],
+          "regions": 13,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/complete": "1/320",
+            "gates/12.11/donor": "7/80",
+            "gates/12.11/fresh": "1/10",
+            "gates/12.11/staged": "1/320",
+            "gates/13.3/complete": "1/320",
+            "gates/13.3/donor": "7/80",
+            "gates/13.3/fresh": "1/10",
+            "gates/13.3/staged": "1/320",
+            "gates/8.6/complete": "1/320",
+            "gates/8.6/donor": "7/80",
+            "gates/8.6/fresh": "1/10",
+            "gates/8.6/staged": "1/320",
+            "gates/9.11/complete": "1/320",
+            "gates/9.11/donor": "7/80",
+            "gates/9.11/fresh": "1/10",
+            "gates/9.11/staged": "1/320",
+            "positions/01/fresh": "7/32",
+            "positions/01/left": "7/32",
+            "positions/02/fresh": "7/32",
+            "positions/02/left": "7/32",
+            "positions/03/fresh": "7/32",
+            "positions/03/left": "7/32",
+            "positions/04/fresh": "1/4",
+            "positions/04/left": "7/32",
+            "positions/04/right": "1/32",
+            "positions/14/fresh": "1/32",
+            "positions/14/right": "1/32",
+            "positions/24/fresh": "1/32",
+            "positions/24/right": "1/32",
+            "positions/34/complete": "1/32",
+            "positions/34/donor": "7/8",
+            "positions/34/fresh": "1/32",
+            "positions/34/right": "1/32",
+            "positions/34/staged": "1/32"
+          },
+          "staged": [
+            {
+              "places": [
+                3,
+                4
+              ],
+              "x": [
+                0,
+                4,
+                5,
+                6,
+                13
+              ],
+              "v": [
+                4,
+                1,
+                0,
+                3,
+                2
+              ],
+              "edges": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  3
+                ],
+                [
+                  0,
+                  4
+                ],
+                [
+                  3,
+                  4
+                ]
+              ],
+              "weight": "1/32",
+              "fresh": "E",
+              "donor": "A",
+              "old_joint": false
+            }
+          ],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds21": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            4,
+            2,
+            3,
+            1
+          ],
+          "regions": 4,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            3,
+            0,
+            4,
+            1
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            0,
+            3,
+            2,
+            1
+          ],
+          "regions": 24,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "2/45",
+            "gates/13.3/donor": "2/45",
+            "gates/8.6/donor": "2/45",
+            "gates/9.11/donor": "2/45",
+            "positions/01/donor": "4/9"
+          },
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds18": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            4,
+            1,
+            2,
+            3
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            1,
+            4,
+            0,
+            3
+          ],
+          "regions": 11,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            0,
+            2,
+            1,
+            3
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds39": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            3,
+            2,
+            4,
+            0
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            1,
+            0,
+            4,
+            2
+          ],
+          "regions": 8,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/34/donor": "1"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "regions": 272,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "19/400",
+            "gates/12.11/fresh": "187/4320",
+            "gates/12.11/unrelated": "5/864",
+            "gates/13.3/donor": "19/400",
+            "gates/13.3/fresh": "643/15120",
+            "gates/13.3/unrelated": "19/3780",
+            "gates/8.6/donor": "19/400",
+            "gates/8.6/fresh": "187/4320",
+            "gates/8.6/unrelated": "5/864",
+            "gates/9.11/donor": "19/400",
+            "gates/9.11/fresh": "643/15120",
+            "gates/9.11/unrelated": "19/3780",
+            "positions/01/donor": "3/16",
+            "positions/01/fresh": "3/64",
+            "positions/01/left": "3/64",
+            "positions/02/fresh": "3/64",
+            "positions/02/left": "3/64",
+            "positions/03/fresh": "3/64",
+            "positions/03/left": "3/64",
+            "positions/04/donor": "1/10",
+            "positions/04/fresh": "3/32",
+            "positions/04/left": "3/64",
+            "positions/04/right": "3/64",
+            "positions/12/fresh": "19/756",
+            "positions/12/right": "19/756",
+            "positions/12/unrelated": "19/756",
+            "positions/14/fresh": "3/64",
+            "positions/14/right": "3/64",
+            "positions/23/fresh": "19/756",
+            "positions/23/left": "19/756",
+            "positions/23/unrelated": "19/756",
+            "positions/24/fresh": "3/64",
+            "positions/24/right": "3/64",
+            "positions/34/donor": "3/16",
+            "positions/34/fresh": "3/64",
+            "positions/34/right": "3/64"
+          },
+          "staged": [],
+          "independent": [
+            {
+              "places": [
+                2,
+                3
+              ],
+              "x": [
+                0,
+                1,
+                6,
+                8,
+                15
+              ],
+              "v": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "edges": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  0,
+                  4
+                ],
+                [
+                  0,
+                  3
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ]
+              ],
+              "weight": "1/144",
+              "fresh": "D",
+              "trace": [
+                "XXXII",
+                "ZZXII",
+                "ZZXII",
+                "YZXII",
+                "ZZXYI",
+                "ZYXYI",
+                "IYXYI",
+                "IYZXI",
+                "IZIXI",
+                "IIIXI",
+                "IIIXI"
+              ],
+              "sign": 1
+            },
+            {
+              "places": [
+                2,
+                3
+              ],
+              "x": [
+                0,
+                1,
+                7,
+                10,
+                17
+              ],
+              "v": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "edges": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  0,
+                  4
+                ],
+                [
+                  0,
+                  3
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ]
+              ],
+              "weight": "1/240",
+              "fresh": "D",
+              "trace": [
+                "XXXII",
+                "ZZXII",
+                "ZZXII",
+                "YZXII",
+                "ZZXYI",
+                "IZXYI",
+                "IYXYI",
+                "IYZXI",
+                "IZIXI",
+                "IIIXI",
+                "IIIXI"
+              ],
+              "sign": 1
+            },
+            {
+              "places": [
+                2,
+                3
+              ],
+              "x": [
+                0,
+                1,
+                12,
+                17,
+                26
+              ],
+              "v": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "edges": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  0,
+                  4
+                ],
+                [
+                  0,
+                  3
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3
+                ]
+              ],
+              "weight": "11/2160",
+              "fresh": "D",
+              "trace": [
+                "XXXII",
+                "ZZXII",
+                "ZZXII",
+                "YZXII",
+                "ZZXYI",
+                "IZXYI",
+                "IZZXI",
+                "IYZXI",
+                "IZIXI",
+                "IZIXI",
+                "IIIXI"
+              ],
+              "sign": 1
+            },
+            {
+              "places": [
+                1,
+                2
+              ],
+              "x": [
+                0,
+                11,
+                12,
+                19,
+                22
+              ],
+              "v": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "edges": [
+                [
+                  3,
+                  4
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  4
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  0,
+                  3
+                ]
+              ],
+              "weight": "1/112",
+              "fresh": "E",
+              "trace": [
+                "XXXII",
+                "XXXII",
+                "XZZII",
+                "XZYII",
+                "XYYII",
+                "XYZIY",
+                "XYIIY",
+                "ZYIIX",
+                "IZIIX",
+                "IIIIX",
+                "IIIIX"
+              ],
+              "sign": 1
+            },
+            {
+              "places": [
+                2,
+                3
+              ],
+              "x": [
+                0,
+                3,
+                10,
+                11,
+                22
+              ],
+              "v": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "edges": [
+                [
+                  3,
+                  4
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  4
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  0,
+                  3
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ]
+              ],
+              "weight": "1/112",
+              "fresh": "D",
+              "trace": [
+                "XXXII",
+                "XXXII",
+                "ZZXII",
+                "YZXII",
+                "YYXII",
+                "ZYXYI",
+                "IYXYI",
+                "IYZXI",
+                "IZIXI",
+                "IIIXI",
+                "IIIXI"
+              ],
+              "sign": 1
+            },
+            {
+              "places": [
+                1,
+                2
+              ],
+              "x": [
+                0,
+                9,
+                14,
+                25,
+                26
+              ],
+              "v": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "edges": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  4
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  3
+                ],
+                [
+                  1,
+                  4
+                ]
+              ],
+              "weight": "11/2160",
+              "fresh": "E",
+              "trace": [
+                "XXXII",
+                "XZZII",
+                "XZZII",
+                "XZYII",
+                "XZZIY",
+                "XZIIY",
+                "ZZIIX",
+                "ZYIIX",
+                "IZIIX",
+                "IZIIX",
+                "IIIIX"
+              ],
+              "sign": 1
+            },
+            {
+              "places": [
+                1,
+                2
+              ],
+              "x": [
+                0,
+                7,
+                10,
+                16,
+                17
+              ],
+              "v": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "edges": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  0,
+                  4
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  0,
+                  3
+                ]
+              ],
+              "weight": "1/240",
+              "fresh": "E",
+              "trace": [
+                "XXXII",
+                "XZZII",
+                "XZZII",
+                "XZYII",
+                "XZZIY",
+                "XZIIY",
+                "XYIIY",
+                "ZYIIX",
+                "IZIIX",
+                "IIIIX",
+                "IIIIX"
+              ],
+              "sign": 1
+            },
+            {
+              "places": [
+                1,
+                2
+              ],
+              "x": [
+                0,
+                7,
+                9,
+                14,
+                15
+              ],
+              "v": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "edges": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  4
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  0,
+                  3
+                ]
+              ],
+              "weight": "1/144",
+              "fresh": "E",
+              "trace": [
+                "XXXII",
+                "XZZII",
+                "XZZII",
+                "XZYII",
+                "XZZIY",
+                "XYZIY",
+                "XYIIY",
+                "ZYIIX",
+                "IZIIX",
+                "IIIIX",
+                "IIIIX"
+              ],
+              "sign": 1
+            }
+          ]
+        }
+      ],
+      "flags": []
+    },
+    "speeds14": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            3,
+            2,
+            1,
+            4
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/04/donor": "1"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            1,
+            0,
+            3,
+            4
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/34/donor": "1"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            4,
+            2,
+            0,
+            1
+          ],
+          "regions": 30,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/15",
+            "gates/13.3/donor": "1/15",
+            "gates/8.6/donor": "1/15",
+            "gates/9.11/donor": "1/15",
+            "positions/04/donor": "2/3"
+          },
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds10": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            2,
+            4,
+            1,
+            3
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            0,
+            3,
+            1,
+            4
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            4,
+            0,
+            1,
+            2
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds25": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            0,
+            2,
+            4,
+            3
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            3,
+            4,
+            1,
+            0
+          ],
+          "regions": 8,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/18",
+            "gates/13.3/donor": "1/18",
+            "gates/8.6/donor": "1/18",
+            "gates/9.11/donor": "1/18",
+            "positions/01/donor": "5/9"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            1,
+            2,
+            3,
+            0
+          ],
+          "regions": 10,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds32": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            2,
+            3,
+            0,
+            4
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            0,
+            1,
+            2,
+            4
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            2,
+            3,
+            0,
+            1
+          ],
+          "regions": 28,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds26": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            0,
+            3,
+            2,
+            4
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            4,
+            0,
+            1,
+            3
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            1,
+            3,
+            0,
+            2
+          ],
+          "regions": 21,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds5": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            1,
+            4,
+            3,
+            2
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/01/donor": "1"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            1,
+            4,
+            2,
+            3,
+            0
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            2,
+            0,
+            4,
+            1
+          ],
+          "regions": 12,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "7/80",
+            "gates/13.3/donor": "7/80",
+            "gates/8.6/donor": "7/80",
+            "gates/9.11/donor": "7/80",
+            "positions/34/donor": "7/8"
+          },
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds31": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            2,
+            0,
+            4,
+            3
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            4,
+            3,
+            1,
+            0
+          ],
+          "regions": 22,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/20",
+            "gates/13.3/donor": "1/20",
+            "gates/8.6/donor": "1/20",
+            "gates/9.11/donor": "1/20",
+            "positions/01/donor": "1/4",
+            "positions/04/donor": "1/4"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            2,
+            1,
+            3,
+            0
+          ],
+          "regions": 34,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/64",
+            "gates/12.11/fresh": "41/480",
+            "gates/13.3/donor": "3/64",
+            "gates/13.3/fresh": "41/480",
+            "gates/8.6/donor": "3/64",
+            "gates/8.6/fresh": "41/480",
+            "gates/9.11/donor": "3/64",
+            "gates/9.11/fresh": "41/480",
+            "positions/01/fresh": "41/192",
+            "positions/01/left": "41/192",
+            "positions/02/fresh": "41/192",
+            "positions/02/left": "41/192",
+            "positions/03/fresh": "41/192",
+            "positions/03/left": "41/192",
+            "positions/04/fresh": "41/192",
+            "positions/04/left": "41/192",
+            "positions/34/donor": "15/32"
+          },
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds29": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            0,
+            4,
+            3,
+            2
+          ],
+          "regions": 8,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/01/donor": "1"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            4,
+            1,
+            3,
+            0
+          ],
+          "regions": 21,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            2,
+            0,
+            3,
+            1
+          ],
+          "regions": 16,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "5/54",
+            "gates/12.11/fresh": "8/45",
+            "gates/13.3/donor": "5/54",
+            "gates/13.3/fresh": "8/45",
+            "gates/8.6/donor": "5/54",
+            "gates/8.6/fresh": "8/45",
+            "gates/9.11/donor": "5/54",
+            "gates/9.11/fresh": "8/45",
+            "positions/01/fresh": "4/9",
+            "positions/01/left": "4/9",
+            "positions/02/fresh": "4/9",
+            "positions/02/left": "4/9",
+            "positions/03/fresh": "4/9",
+            "positions/03/left": "4/9",
+            "positions/04/fresh": "4/9",
+            "positions/04/left": "4/9",
+            "positions/34/donor": "25/27"
+          },
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds9": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            2,
+            3,
+            4,
+            1
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            0,
+            1,
+            4,
+            3
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            2,
+            4,
+            1,
+            0
+          ],
+          "regions": 37,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/15",
+            "gates/12.11/fresh": "29/270",
+            "gates/13.3/donor": "1/15",
+            "gates/13.3/fresh": "841/7560",
+            "gates/13.3/unrelated": "29/7560",
+            "gates/8.6/donor": "1/15",
+            "gates/8.6/fresh": "29/270",
+            "gates/9.11/donor": "1/15",
+            "gates/9.11/fresh": "841/7560",
+            "gates/9.11/unrelated": "29/7560",
+            "positions/01/donor": "2/3",
+            "positions/04/fresh": "29/108",
+            "positions/04/right": "29/108",
+            "positions/12/fresh": "29/756",
+            "positions/12/left": "29/756",
+            "positions/12/unrelated": "29/756",
+            "positions/14/fresh": "29/108",
+            "positions/14/right": "29/108",
+            "positions/24/fresh": "29/108",
+            "positions/24/right": "29/108",
+            "positions/34/fresh": "29/108",
+            "positions/34/right": "29/108"
+          },
+          "staged": [],
+          "independent": [
+            {
+              "places": [
+                1,
+                2
+              ],
+              "x": [
+                0,
+                9,
+                12,
+                21,
+                23
+              ],
+              "v": [
+                3,
+                2,
+                4,
+                1,
+                0
+              ],
+              "edges": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  3
+                ]
+              ],
+              "weight": "29/756",
+              "fresh": "D",
+              "trace": [
+                "XXXII",
+                "XZZII",
+                "XZYII",
+                "XYYII",
+                "XYZYI",
+                "XYIYI",
+                "ZYIXI",
+                "IZIXI",
+                "IIIXI"
+              ],
+              "sign": 1
+            }
+          ]
+        }
+      ],
+      "flags": []
+    },
+    "speeds3": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            1,
+            3,
+            4,
+            2
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            1,
+            4,
+            0,
+            3,
+            2
+          ],
+          "regions": 11,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            1,
+            4,
+            2,
+            0
+          ],
+          "regions": 16,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "5/54",
+            "gates/12.11/fresh": "8/45",
+            "gates/13.3/donor": "5/54",
+            "gates/13.3/fresh": "8/45",
+            "gates/8.6/donor": "5/54",
+            "gates/8.6/fresh": "8/45",
+            "gates/9.11/donor": "5/54",
+            "gates/9.11/fresh": "8/45",
+            "positions/01/donor": "25/27",
+            "positions/04/fresh": "4/9",
+            "positions/04/right": "4/9",
+            "positions/14/fresh": "4/9",
+            "positions/14/right": "4/9",
+            "positions/24/fresh": "4/9",
+            "positions/24/right": "4/9",
+            "positions/34/fresh": "4/9",
+            "positions/34/right": "4/9"
+          },
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds1": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            1,
+            2,
+            4,
+            3
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            1,
+            3,
+            4,
+            2,
+            0
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "7/90",
+            "gates/13.3/donor": "7/90",
+            "gates/8.6/donor": "7/90",
+            "gates/9.11/donor": "7/90",
+            "positions/01/donor": "7/9"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            1,
+            2,
+            4,
+            0
+          ],
+          "regions": 7,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds13": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            3,
+            1,
+            4,
+            2
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            0,
+            4,
+            3,
+            1
+          ],
+          "regions": 8,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/01/donor": "1"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            4,
+            1,
+            2,
+            0
+          ],
+          "regions": 28,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds0": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            1,
+            3,
+            4,
+            0,
+            2
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            1,
+            2,
+            0,
+            4
+          ],
+          "regions": 4,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds36": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            3,
+            0,
+            2,
+            4
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            0,
+            4,
+            1,
+            2
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            3,
+            1,
+            0,
+            2
+          ],
+          "regions": 22,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/20",
+            "gates/13.3/donor": "1/20",
+            "gates/8.6/donor": "1/20",
+            "gates/9.11/donor": "1/20",
+            "positions/04/donor": "1/4",
+            "positions/34/donor": "1/4"
+          },
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds27": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            0,
+            3,
+            4,
+            2
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            4,
+            0,
+            3,
+            1
+          ],
+          "regions": 11,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            1,
+            3,
+            2,
+            0
+          ],
+          "regions": 34,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/64",
+            "gates/12.11/fresh": "41/480",
+            "gates/13.3/donor": "3/64",
+            "gates/13.3/fresh": "41/480",
+            "gates/8.6/donor": "3/64",
+            "gates/8.6/fresh": "41/480",
+            "gates/9.11/donor": "3/64",
+            "gates/9.11/fresh": "41/480",
+            "positions/01/donor": "15/32",
+            "positions/04/fresh": "41/192",
+            "positions/04/right": "41/192",
+            "positions/14/fresh": "41/192",
+            "positions/14/right": "41/192",
+            "positions/24/fresh": "41/192",
+            "positions/24/right": "41/192",
+            "positions/34/fresh": "41/192",
+            "positions/34/right": "41/192"
+          },
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds19": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            4,
+            1,
+            3,
+            2
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            1,
+            4,
+            3,
+            0
+          ],
+          "regions": 13,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/complete": "1/320",
+            "gates/12.11/donor": "7/80",
+            "gates/12.11/fresh": "1/10",
+            "gates/12.11/staged": "1/320",
+            "gates/13.3/complete": "1/320",
+            "gates/13.3/donor": "7/80",
+            "gates/13.3/fresh": "1/10",
+            "gates/13.3/staged": "1/320",
+            "gates/8.6/complete": "1/320",
+            "gates/8.6/donor": "7/80",
+            "gates/8.6/fresh": "1/10",
+            "gates/8.6/staged": "1/320",
+            "gates/9.11/complete": "1/320",
+            "gates/9.11/donor": "7/80",
+            "gates/9.11/fresh": "1/10",
+            "gates/9.11/staged": "1/320",
+            "positions/01/complete": "1/32",
+            "positions/01/donor": "7/8",
+            "positions/01/fresh": "1/32",
+            "positions/01/left": "1/32",
+            "positions/01/staged": "1/32",
+            "positions/02/fresh": "1/32",
+            "positions/02/left": "1/32",
+            "positions/03/fresh": "1/32",
+            "positions/03/left": "1/32",
+            "positions/04/fresh": "1/4",
+            "positions/04/left": "1/32",
+            "positions/04/right": "7/32",
+            "positions/14/fresh": "7/32",
+            "positions/14/right": "7/32",
+            "positions/24/fresh": "7/32",
+            "positions/24/right": "7/32",
+            "positions/34/fresh": "7/32",
+            "positions/34/right": "7/32"
+          },
+          "staged": [
+            {
+              "places": [
+                0,
+                1
+              ],
+              "x": [
+                0,
+                7,
+                8,
+                9,
+                13
+              ],
+              "v": [
+                2,
+                1,
+                4,
+                3,
+                0
+              ],
+              "edges": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  4
+                ]
+              ],
+              "weight": "1/32",
+              "fresh": "D",
+              "donor": "C",
+              "old_joint": false
+            }
+          ],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            0,
+            2,
+            3,
+            1
+          ],
+          "regions": 7,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "tests": {
+      "tests": 5,
+      "flags": []
+    },
+    "speeds28": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            0,
+            4,
+            2,
+            3
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            4,
+            1,
+            0,
+            3
+          ],
+          "regions": 8,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/40",
+            "gates/13.3/donor": "3/40",
+            "gates/8.6/donor": "3/40",
+            "gates/9.11/donor": "3/40",
+            "positions/04/donor": "3/4"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            2,
+            0,
+            1,
+            3
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "7/90",
+            "gates/13.3/donor": "7/90",
+            "gates/8.6/donor": "7/90",
+            "gates/9.11/donor": "7/90",
+            "positions/34/donor": "7/9"
+          },
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds38": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            3,
+            2,
+            0,
+            4
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/04/donor": "1"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            1,
+            0,
+            2,
+            4
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/34/donor": "1"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            3,
+            2,
+            0,
+            1
+          ],
+          "regions": 66,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "29/800",
+            "gates/13.3/donor": "29/800",
+            "gates/13.3/fresh": "67/12096",
+            "gates/13.3/unrelated": "67/12096",
+            "gates/8.6/donor": "29/800",
+            "gates/9.11/donor": "29/800",
+            "gates/9.11/fresh": "67/12096",
+            "gates/9.11/unrelated": "67/12096",
+            "positions/04/donor": "19/80",
+            "positions/23/fresh": "335/6048",
+            "positions/23/left": "335/6048",
+            "positions/23/unrelated": "335/6048",
+            "positions/34/donor": "1/8"
+          },
+          "staged": [],
+          "independent": [
+            {
+              "places": [
+                2,
+                3
+              ],
+              "x": [
+                0,
+                3,
+                18,
+                27,
+                30
+              ],
+              "v": [
+                4,
+                3,
+                2,
+                0,
+                1
+              ],
+              "edges": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  0,
+                  4
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  0,
+                  3
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ]
+              ],
+              "weight": "193/7560",
+              "fresh": "D",
+              "trace": [
+                "XXXII",
+                "ZZXII",
+                "ZZXII",
+                "YZXII",
+                "YYXII",
+                "ZYXYI",
+                "IYXYI",
+                "IYZXI",
+                "IZIXI",
+                "IIIXI"
+              ],
+              "sign": 1
+            },
+            {
+              "places": [
+                2,
+                3
+              ],
+              "x": [
+                0,
+                1,
+                9,
+                15,
+                16
+              ],
+              "v": [
+                4,
+                3,
+                2,
+                0,
+                1
+              ],
+              "edges": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  0,
+                  4
+                ],
+                [
+                  0,
+                  3
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ]
+              ],
+              "weight": "1/168",
+              "fresh": "D",
+              "trace": [
+                "XXXII",
+                "ZZXII",
+                "ZZXII",
+                "YZXII",
+                "ZZXYI",
+                "ZYXYI",
+                "IYXYI",
+                "IYZXI",
+                "IZIXI",
+                "IIIXI"
+              ],
+              "sign": 1
+            },
+            {
+              "places": [
+                2,
+                3
+              ],
+              "x": [
+                0,
+                9,
+                31,
+                42,
+                49
+              ],
+              "v": [
+                4,
+                3,
+                2,
+                0,
+                1
+              ],
+              "edges": [
+                [
+                  3,
+                  4
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  4
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  0,
+                  3
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ]
+              ],
+              "weight": "241/10080",
+              "fresh": "D",
+              "trace": [
+                "XXXII",
+                "XXXII",
+                "ZZXII",
+                "YZXII",
+                "YYXII",
+                "ZYXYI",
+                "IYXYI",
+                "IYZXI",
+                "IZIXI",
+                "IIIXI"
+              ],
+              "sign": 1
+            }
+          ]
+        }
+      ],
+      "flags": []
+    },
+    "speeds8": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            2,
+            3,
+            1,
+            4
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            0,
+            1,
+            3,
+            4
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            2,
+            4,
+            0,
+            1
+          ],
+          "regions": 15,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds35": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            2,
+            4,
+            3,
+            0
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/40",
+            "gates/13.3/donor": "3/40",
+            "gates/8.6/donor": "3/40",
+            "gates/9.11/donor": "3/40",
+            "positions/01/donor": "3/4"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            0,
+            2,
+            4,
+            1
+          ],
+          "regions": 6,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            3,
+            0,
+            2,
+            1
+          ],
+          "regions": 37,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/15",
+            "gates/12.11/fresh": "29/270",
+            "gates/13.3/donor": "1/15",
+            "gates/13.3/fresh": "841/7560",
+            "gates/13.3/unrelated": "29/7560",
+            "gates/8.6/donor": "1/15",
+            "gates/8.6/fresh": "29/270",
+            "gates/9.11/donor": "1/15",
+            "gates/9.11/fresh": "841/7560",
+            "gates/9.11/unrelated": "29/7560",
+            "positions/01/fresh": "29/108",
+            "positions/01/left": "29/108",
+            "positions/02/fresh": "29/108",
+            "positions/02/left": "29/108",
+            "positions/03/fresh": "29/108",
+            "positions/03/left": "29/108",
+            "positions/04/fresh": "29/108",
+            "positions/04/left": "29/108",
+            "positions/23/fresh": "29/756",
+            "positions/23/right": "29/756",
+            "positions/23/unrelated": "29/756",
+            "positions/34/donor": "2/3"
+          },
+          "staged": [],
+          "independent": [
+            {
+              "places": [
+                2,
+                3
+              ],
+              "x": [
+                0,
+                2,
+                11,
+                14,
+                23
+              ],
+              "v": [
+                4,
+                3,
+                0,
+                2,
+                1
+              ],
+              "edges": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  3
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  0,
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  4
+                ]
+              ],
+              "weight": "29/756",
+              "fresh": "E",
+              "trace": [
+                "XXXII",
+                "ZZXII",
+                "YZXII",
+                "YYXII",
+                "ZYXIY",
+                "IYXIY",
+                "IYZIX",
+                "IZIIX",
+                "IIIIX"
+              ],
+              "sign": 1
+            }
+          ]
+        }
+      ],
+      "flags": []
+    },
+    "speeds22": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            4,
+            3,
+            1,
+            2
+          ],
+          "regions": 4,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/40",
+            "gates/13.3/donor": "3/40",
+            "gates/8.6/donor": "3/40",
+            "gates/9.11/donor": "3/40",
+            "positions/04/donor": "3/4"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            3,
+            1,
+            0,
+            4
+          ],
+          "regions": 4,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/40",
+            "gates/13.3/donor": "3/40",
+            "gates/8.6/donor": "3/40",
+            "gates/9.11/donor": "3/40",
+            "positions/04/donor": "3/4"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            1,
+            0,
+            2,
+            3
+          ],
+          "regions": 3,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "3/40",
+            "gates/13.3/donor": "3/40",
+            "gates/8.6/donor": "3/40",
+            "gates/9.11/donor": "3/40",
+            "positions/34/donor": "3/4"
+          },
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds12": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            3,
+            1,
+            2,
+            4
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            0,
+            4,
+            1,
+            3
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            3,
+            4,
+            1,
+            0,
+            2
+          ],
+          "regions": 13,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "19/360",
+            "gates/13.3/donor": "19/360",
+            "gates/8.6/donor": "19/360",
+            "gates/9.11/donor": "19/360",
+            "positions/04/donor": "19/36"
+          },
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds20": {
+      "cases": [
+        {
+          "speeds": [
+            0,
+            4,
+            2,
+            1,
+            3
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {
+            "gates/12.11/donor": "1/10",
+            "gates/13.3/donor": "1/10",
+            "gates/8.6/donor": "1/10",
+            "gates/9.11/donor": "1/10",
+            "positions/04/donor": "1"
+          },
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            3,
+            0,
+            1,
+            4
+          ],
+          "regions": 2,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            0,
+            3,
+            1,
+            2
+          ],
+          "regions": 8,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    },
+    "speeds24": {
+      "cases": [
+        {
+          "speeds": [
+            1,
+            0,
+            2,
+            3,
+            4
+          ],
+          "regions": 1,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            2,
+            3,
+            4,
+            0,
+            1
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        },
+        {
+          "speeds": [
+            4,
+            1,
+            2,
+            0,
+            3
+          ],
+          "regions": 5,
+          "volume": "1",
+          "scores": {},
+          "staged": [],
+          "independent": []
+        }
+      ],
+      "flags": []
+    }
+  },
+  "audit": {
+    "flags": [],
+    "tests": 5,
+    "cells": 1443,
+    "independent": [
+      {
+        "places": [
+          1,
+          2
+        ],
+        "x": [
+          0,
+          9,
+          12,
+          21,
+          23
+        ],
+        "v": [
+          3,
+          2,
+          4,
+          1,
+          0
+        ],
+        "edges": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "weight": "29/756",
+        "fresh": "D",
+        "trace": [
+          "XXXII",
+          "XZZII",
+          "XZYII",
+          "XYYII",
+          "XYZYI",
+          "XYIYI",
+          "ZYIXI",
+          "IZIXI",
+          "IIIXI"
+        ],
+        "sign": 1
+      },
+      {
+        "places": [
+          1,
+          2
+        ],
+        "x": [
+          0,
+          7,
+          18,
+          40,
+          49
+        ],
+        "v": [
+          3,
+          4,
+          2,
+          1,
+          0
+        ],
+        "edges": [
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "weight": "241/10080",
+        "fresh": "E",
+        "trace": [
+          "XXXII",
+          "XXXII",
+          "XZZII",
+          "XZYII",
+          "XYYII",
+          "XYZIY",
+          "XYIIY",
+          "ZYIIX",
+          "IZIIX",
+          "IIIIX"
+        ],
+        "sign": 1
+      },
+      {
+        "places": [
+          1,
+          2
+        ],
+        "x": [
+          0,
+          1,
+          7,
+          15,
+          16
+        ],
+        "v": [
+          3,
+          4,
+          2,
+          1,
+          0
+        ],
+        "edges": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "weight": "1/168",
+        "fresh": "E",
+        "trace": [
+          "XXXII",
+          "XZZII",
+          "XZZII",
+          "XZYII",
+          "XZZIY",
+          "XYZIY",
+          "XYIIY",
+          "ZYIIX",
+          "IZIIX",
+          "IIIIX"
+        ],
+        "sign": 1
+      },
+      {
+        "places": [
+          1,
+          2
+        ],
+        "x": [
+          0,
+          3,
+          12,
+          27,
+          30
+        ],
+        "v": [
+          3,
+          4,
+          2,
+          1,
+          0
+        ],
+        "edges": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "weight": "193/7560",
+        "fresh": "E",
+        "trace": [
+          "XXXII",
+          "XZZII",
+          "XZZII",
+          "XZYII",
+          "XYYII",
+          "XYZIY",
+          "XYIIY",
+          "ZYIIX",
+          "IZIIX",
+          "IIIIX"
+        ],
+        "sign": 1
+      },
+      {
+        "places": [
+          1,
+          2
+        ],
+        "x": [
+          0,
+          13,
+          15,
+          21,
+          23
+        ],
+        "v": [
+          4,
+          2,
+          3,
+          1,
+          0
+        ],
+        "edges": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "weight": "13/504",
+        "fresh": "D",
+        "trace": [
+          "XXXII",
+          "XZZII",
+          "XZYII",
+          "XYYII",
+          "XYZYI",
+          "XYIYI",
+          "ZYIXI",
+          "IZIXI",
+          "IIIXI",
+          "IIIXI"
+        ],
+        "sign": 1
+      },
+      {
+        "places": [
+          2,
+          3
+        ],
+        "x": [
+          0,
+          2,
+          11,
+          14,
+          23
+        ],
+        "v": [
+          4,
+          3,
+          0,
+          2,
+          1
+        ],
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "weight": "29/756",
+        "fresh": "E",
+        "trace": [
+          "XXXII",
+          "ZZXII",
+          "YZXII",
+          "YYXII",
+          "ZYXIY",
+          "IYXIY",
+          "IYZIX",
+          "IZIIX",
+          "IIIIX"
+        ],
+        "sign": 1
+      },
+      {
+        "places": [
+          2,
+          3
+        ],
+        "x": [
+          0,
+          2,
+          8,
+          10,
+          23
+        ],
+        "v": [
+          4,
+          3,
+          1,
+          2,
+          0
+        ],
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "weight": "13/504",
+        "fresh": "E",
+        "trace": [
+          "XXXII",
+          "ZZXII",
+          "YZXII",
+          "YYXII",
+          "ZYXIY",
+          "IYXIY",
+          "IYZIX",
+          "IZIIX",
+          "IIIIX",
+          "IIIIX"
+        ],
+        "sign": 1
+      },
+      {
+        "places": [
+          2,
+          3
+        ],
+        "x": [
+          0,
+          3,
+          18,
+          27,
+          30
+        ],
+        "v": [
+          4,
+          3,
+          2,
+          0,
+          1
+        ],
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "weight": "193/7560",
+        "fresh": "D",
+        "trace": [
+          "XXXII",
+          "ZZXII",
+          "ZZXII",
+          "YZXII",
+          "YYXII",
+          "ZYXYI",
+          "IYXYI",
+          "IYZXI",
+          "IZIXI",
+          "IIIXI"
+        ],
+        "sign": 1
+      },
+      {
+        "places": [
+          2,
+          3
+        ],
+        "x": [
+          0,
+          1,
+          9,
+          15,
+          16
+        ],
+        "v": [
+          4,
+          3,
+          2,
+          0,
+          1
+        ],
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "weight": "1/168",
+        "fresh": "D",
+        "trace": [
+          "XXXII",
+          "ZZXII",
+          "ZZXII",
+          "YZXII",
+          "ZZXYI",
+          "ZYXYI",
+          "IYXYI",
+          "IYZXI",
+          "IZIXI",
+          "IIIXI"
+        ],
+        "sign": 1
+      },
+      {
+        "places": [
+          2,
+          3
+        ],
+        "x": [
+          0,
+          9,
+          31,
+          42,
+          49
+        ],
+        "v": [
+          4,
+          3,
+          2,
+          0,
+          1
+        ],
+        "edges": [
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "weight": "241/10080",
+        "fresh": "D",
+        "trace": [
+          "XXXII",
+          "XXXII",
+          "ZZXII",
+          "YZXII",
+          "YYXII",
+          "ZYXYI",
+          "IYXYI",
+          "IYZXI",
+          "IZIXI",
+          "IIIXI"
+        ],
+        "sign": 1
+      },
+      {
+        "places": [
+          2,
+          3
+        ],
+        "x": [
+          0,
+          1,
+          6,
+          8,
+          15
+        ],
+        "v": [
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "weight": "1/144",
+        "fresh": "D",
+        "trace": [
+          "XXXII",
+          "ZZXII",
+          "ZZXII",
+          "YZXII",
+          "ZZXYI",
+          "ZYXYI",
+          "IYXYI",
+          "IYZXI",
+          "IZIXI",
+          "IIIXI",
+          "IIIXI"
+        ],
+        "sign": 1
+      },
+      {
+        "places": [
+          2,
+          3
+        ],
+        "x": [
+          0,
+          1,
+          7,
+          10,
+          17
+        ],
+        "v": [
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "weight": "1/240",
+        "fresh": "D",
+        "trace": [
+          "XXXII",
+          "ZZXII",
+          "ZZXII",
+          "YZXII",
+          "ZZXYI",
+          "IZXYI",
+          "IYXYI",
+          "IYZXI",
+          "IZIXI",
+          "IIIXI",
+          "IIIXI"
+        ],
+        "sign": 1
+      },
+      {
+        "places": [
+          2,
+          3
+        ],
+        "x": [
+          0,
+          1,
+          12,
+          17,
+          26
+        ],
+        "v": [
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "weight": "11/2160",
+        "fresh": "D",
+        "trace": [
+          "XXXII",
+          "ZZXII",
+          "ZZXII",
+          "YZXII",
+          "ZZXYI",
+          "IZXYI",
+          "IZZXI",
+          "IYZXI",
+          "IZIXI",
+          "IZIXI",
+          "IIIXI"
+        ],
+        "sign": 1
+      },
+      {
+        "places": [
+          1,
+          2
+        ],
+        "x": [
+          0,
+          11,
+          12,
+          19,
+          22
+        ],
+        "v": [
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "edges": [
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "weight": "1/112",
+        "fresh": "E",
+        "trace": [
+          "XXXII",
+          "XXXII",
+          "XZZII",
+          "XZYII",
+          "XYYII",
+          "XYZIY",
+          "XYIIY",
+          "ZYIIX",
+          "IZIIX",
+          "IIIIX",
+          "IIIIX"
+        ],
+        "sign": 1
+      },
+      {
+        "places": [
+          2,
+          3
+        ],
+        "x": [
+          0,
+          3,
+          10,
+          11,
+          22
+        ],
+        "v": [
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "edges": [
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "weight": "1/112",
+        "fresh": "D",
+        "trace": [
+          "XXXII",
+          "XXXII",
+          "ZZXII",
+          "YZXII",
+          "YYXII",
+          "ZYXYI",
+          "IYXYI",
+          "IYZXI",
+          "IZIXI",
+          "IIIXI",
+          "IIIXI"
+        ],
+        "sign": 1
+      },
+      {
+        "places": [
+          1,
+          2
+        ],
+        "x": [
+          0,
+          9,
+          14,
+          25,
+          26
+        ],
+        "v": [
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "edges": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "weight": "11/2160",
+        "fresh": "E",
+        "trace": [
+          "XXXII",
+          "XZZII",
+          "XZZII",
+          "XZYII",
+          "XZZIY",
+          "XZIIY",
+          "ZZIIX",
+          "ZYIIX",
+          "IZIIX",
+          "IZIIX",
+          "IIIIX"
+        ],
+        "sign": 1
+      },
+      {
+        "places": [
+          1,
+          2
+        ],
+        "x": [
+          0,
+          7,
+          10,
+          16,
+          17
+        ],
+        "v": [
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "edges": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "weight": "1/240",
+        "fresh": "E",
+        "trace": [
+          "XXXII",
+          "XZZII",
+          "XZZII",
+          "XZYII",
+          "XZZIY",
+          "XZIIY",
+          "XYIIY",
+          "ZYIIX",
+          "IZIIX",
+          "IIIIX",
+          "IIIIX"
+        ],
+        "sign": 1
+      },
+      {
+        "places": [
+          1,
+          2
+        ],
+        "x": [
+          0,
+          7,
+          9,
+          14,
+          15
+        ],
+        "v": [
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "edges": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "weight": "1/144",
+        "fresh": "E",
+        "trace": [
+          "XXXII",
+          "XZZII",
+          "XZZII",
+          "XZYII",
+          "XZZIY",
+          "XYZIY",
+          "XYIIY",
+          "ZYIIX",
+          "IZIIX",
+          "IIIIX",
+          "IIIIX"
+        ],
+        "sign": 1
+      }
+    ],
+    "channels": 18,
+    "error": 3.991112800214741E-15,
+    "positions": {
+      "01": {
+        "fresh": "2429/207360",
+        "donor": "21733/207360",
+        "staged": "1/3840",
+        "complete": "1/3840",
+        "unrelated": "0",
+        "left": "2429/207360",
+        "right": "0",
+        "both": "0"
+      },
+      "02": {
+        "fresh": "2429/207360",
+        "donor": "0",
+        "staged": "0",
+        "complete": "0",
+        "unrelated": "0",
+        "left": "2429/207360",
+        "right": "0",
+        "both": "0"
+      },
+      "03": {
+        "fresh": "2429/207360",
+        "donor": "0",
+        "staged": "0",
+        "complete": "0",
+        "unrelated": "0",
+        "left": "2429/207360",
+        "right": "0",
+        "both": "0"
+      },
+      "04": {
+        "fresh": "2429/103680",
+        "donor": "1259/14400",
+        "staged": "0",
+        "complete": "0",
+        "unrelated": "0",
+        "left": "2429/207360",
+        "right": "2429/207360",
+        "both": "0"
+      },
+      "12": {
+        "fresh": "25/20736",
+        "donor": "0",
+        "staged": "0",
+        "complete": "0",
+        "unrelated": "25/20736",
+        "left": "97/181440",
+        "right": "487/725760",
+        "both": "0"
+      },
+      "13": {
+        "fresh": "0",
+        "donor": "0",
+        "staged": "0",
+        "complete": "0",
+        "unrelated": "0",
+        "left": "0",
+        "right": "0",
+        "both": "0"
+      },
+      "14": {
+        "fresh": "2429/207360",
+        "donor": "0",
+        "staged": "0",
+        "complete": "0",
+        "unrelated": "0",
+        "left": "0",
+        "right": "2429/207360",
+        "both": "0"
+      },
+      "23": {
+        "fresh": "25/20736",
+        "donor": "0",
+        "staged": "0",
+        "complete": "0",
+        "unrelated": "25/20736",
+        "left": "487/725760",
+        "right": "97/181440",
+        "both": "0"
+      },
+      "24": {
+        "fresh": "2429/207360",
+        "donor": "0",
+        "staged": "0",
+        "complete": "0",
+        "unrelated": "0",
+        "left": "0",
+        "right": "2429/207360",
+        "both": "0"
+      },
+      "34": {
+        "fresh": "2429/207360",
+        "donor": "21733/207360",
+        "staged": "1/3840",
+        "complete": "1/3840",
+        "unrelated": "0",
+        "left": "0",
+        "right": "2429/207360",
+        "both": "0"
+      }
+    },
+    "average": {
+      "fresh": "1661/172800",
+      "donor": "153989/5184000",
+      "staged": "1/19200",
+      "complete": "1/19200",
+      "unrelated": "5/20736",
+      "left": "1661/345600",
+      "right": "1661/345600",
+      "both": "0"
+    },
+    "gates": {
+      "8.6": {
+        "fresh": "97813/10368000",
+        "donor": "153989/5184000",
+        "staged": "1/19200",
+        "complete": "1/19200",
+        "unrelated": "653/10368000"
+      },
+      "9.11": {
+        "fresh": "1661/172800",
+        "donor": "153989/5184000",
+        "staged": "1/19200",
+        "complete": "1/19200",
+        "unrelated": "5/20736"
+      },
+      "12.11": {
+        "fresh": "97813/10368000",
+        "donor": "153989/5184000",
+        "staged": "1/19200",
+        "complete": "1/19200",
+        "unrelated": "653/10368000"
+      },
+      "13.3": {
+        "fresh": "1661/172800",
+        "donor": "153989/5184000",
+        "staged": "1/19200",
+        "complete": "1/19200",
+        "unrelated": "5/20736"
+      }
+    },
+    "fixed_left": "347261/691200",
+    "fixed_label": "347261/691200",
+    "stages": [
+      {
+        "places": [
+          0,
+          1
+        ],
+        "x": [
+          0,
+          7,
+          8,
+          9,
+          13
+        ],
+        "v": [
+          2,
+          1,
+          4,
+          3,
+          0
+        ],
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "weight": "1/32",
+        "fresh": "D",
+        "donor": "C",
+        "old_joint": false
+      },
+      {
+        "places": [
+          3,
+          4
+        ],
+        "x": [
+          0,
+          4,
+          5,
+          6,
+          13
+        ],
+        "v": [
+          4,
+          1,
+          0,
+          3,
+          2
+        ],
+        "edges": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "weight": "1/32",
+        "fresh": "E",
+        "donor": "A",
+        "old_joint": false
+      }
+    ]
+  },
+  "flags": {}
+}
