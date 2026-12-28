@@ -63,6 +63,10 @@ class ClockEvidenceTest(unittest.TestCase):
             ("present-internal",("64_1689_-74","readings","common1","left",0),float("nan")),
             ("present-veto",("128_1709_72","readings","centre","early",0),float("nan")),
             ("present-guide",("64_0","readings","gradient1_100","momentum",0,1),500.),
+            ("present-coast",("64_1686_-70","readings","fold100",0,0),1000.),
+            ("present-coast",("128_1686_-70","readings","return99",0,2),1.),
+            ("present-synthesis",("shape","channels","minus","weights",1),0.),
+            ("present-synthesis",("128_1709_72","readings","signed",0,0,0),1200.),
             ("present-return",("64_843_55","sections","work",0),float("nan"))]
         for name,path,value in examples:
             data=deepcopy(self.lab.studies[name+".v1"].record)

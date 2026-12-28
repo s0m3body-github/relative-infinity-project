@@ -14,6 +14,8 @@ The [launch-speed experiments](../../foundations/present/launch/memory/switch/tr
 
 For the [two-record gate and three sliders](../../foundations/present/launch/memory/switch/transit/veto/README.md) use `python3 -S -m simulator.lab verify present-veto.v1 present-guide.v1 present-origin.v1`. The last check independently sweeps the centred momentum triples with decimal integers. It keeps the half-unit sign reversal and the failed margin at pitch 1/96. [Study records](../../foundations/present/launch/memory/switch/transit/veto/runs.md)
 
+The [travel and delayed-copy experiments](../../foundations/present/launch/memory/switch/transit/coast/README.md) add two mathematical checks. Run `python3 -S -m simulator.lab verify present-coast.v1 present-synthesis.v1` to rescore the arms with their phases aligned, check all signed Fourier moments and recover the two words from 64 individual contributions. [Study records](../../foundations/present/launch/memory/switch/transit/coast/runs.md)
+
 From the repository root with Python 3.12, an external reviewer can inspect the contracts and replay selected calculations using only the standard library. The project cluster runs these commands through [architecture-review](../../rip_queue/studies/architecture-review.json).
 
 ```sh

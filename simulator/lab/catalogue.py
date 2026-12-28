@@ -13,6 +13,7 @@ SPECS = Path(__file__).with_name("specs")
 RESOURCES = {"components", "preparation", "precision", "energy", "duration", "robustness", "reuse"}
 MATRIX = "simulator/lab/specs/matrix.v1.json"
 PINS = {
+    "assumptions.v15.json": "0ca7fad6b0184a6bfe684c1fa77e6c7dc8130bd3fc75e2a24fe2c56295932d36",
     "assumptions.v14.json": "8da63440caaf989d9da03d15df162366473f8c781b34ca3266c656afdca2e52c",
     "assumptions.v13.json": "c26b26a4d1595bb23f1c18b03ee078a8926f94c08c2b845ce16f1c774e06ea8a",
     "assumptions.v12.json": "a8369e8c87e425c80b7d19c69368371ffd0f7de3e07acc851e02653cdcaff81d",

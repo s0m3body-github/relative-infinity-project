@@ -1,5 +1,5 @@
 """Independent arithmetic checks of issued clock records. No flight solver or training code."""
-from math import isclose, isfinite
+from math import cos, fsum, isclose, isfinite, pi, sin
 
 
 def require(condition):
@@ -551,8 +551,130 @@ def origin(data,guide_record):
     return dict(safe=rows["joint"]["safe"],guard_failures=failures)
 
 
+def paired_word(a,b):
+    return int(a>0 and b>0)-int(a<0 and b<0)
+
+
+def coast(data):
+    """Distinguish agreement of signs, ordered slots and matched effective phases."""
+    rows=data["results"]
+    audit=data["audit"]
+    require(not data["flags"] and max(audit["limits"])<.01 and not audit["conflicts"])
+    require(max(rows["shape"]["worst"])<1.e-7)
+    for ports in rows["shape"]["layout"].values():
+        for port in ports:
+            p=port["path"]
+            r=p["relative"]
+            u=p["speed"]
+            t=p["back"]/(1+p["bias"])+p["lead"]/u
+            require(abs(t-port["wait"])<1.e-12 and abs(port["offset"]-r*t/(8*pi))<1.e-12)
+            require(abs(port["kinetic"]-(1.e5 if port["contact"]=="single" else 5.e4)*(u*u+r*r))<1.e-8)
+            require(abs(port["support_impulse"]-(2.e5*u if p["back"] else 0))<1.e-8)
+    modes=("single","copies","shaped","straight","return","tail","fold","bare")
+    shared={s:set(range(128)) for s in modes}
+    phases={}
+    for pitch in ("64","96","128"):
+        keys=[f"{pitch}_{l}_{a}" for l in range(1686,2167,32) for a in (-70,-50,50,70)]
+        ref=audit["results"][pitch]
+        observed={}
+        for name,expected in ref["scores"].items():
+            values=[v for k in keys for v in rows[k]["readings"][name]]
+            observed[name]=values
+            require(len(values)==128 and all(isfinite(x) for v in values for x in v))
+            if name.startswith("single"):
+                signals=[x for x,t in values]
+            else:
+                flip=name.startswith("shaped") or name in ("cancel","reverse","together")
+                signals=[paired_word(round(a),round(-b if flip else b)) for a,b,_,_ in values]
+            require(losses(signals)==expected)
+        for rate in ("99","100","101"):
+            for name in modes:
+                seen=observed[name+rate]
+                if name=="single":
+                    decisions=[answer(a) for a,_ in seen]
+                else:
+                    decisions=[answer(paired_word(round(a),round(-b if name=="shaped" else b)))
+                               for a,b,_,_ in seen]
+                shared[name].intersection_update(i for i,d in enumerate(decisions) if d==i%2)
+            for long,short in zip(observed["return"+rate],observed["fold"+rate],strict=True):
+                for i in (0,1):
+                    require(round(long[i])==round(short[i]) and abs(long[i]-short[i])<1.e-7)
+                    require(abs(long[i+2]-short[i+2]-4*pi)<1.e-7)
+        # Compare +h to +h, whereas the issued port comparison preserves wire order.
+        diff=[]
+        for (a,b,_,_),(c,d,_,_) in zip(observed["return100"],observed["shaped100"],strict=True):
+            diff.append((round(b)!=round(c) or round(a)!=round(-d),max(abs(b-c),abs(a+d))))
+        phases[pitch]=[sum(e for e,_ in diff),max(x for _,x in diff)]
+        require(ref["scores"]["reverse"][1]-ref["scores"]["cancel"][1]>=20)
+    require(audit["common"]=={k:sorted(v) for k,v in shared.items()})
+    require(len(shared["return"])==113 and len(shared["straight"])==26 and len(shared["single"])==125)
+    require(audit["controls"]["mesh"]["single100"]==[1]+[-1]*6)
+    require(audit["controls"]["mesh"]["return100"]==[0]*7)
+    require(audit["controls"]["mistake"]["return100"]==[0,-1,0,-1])
+    require(audit["results"]["64"]["scores"]["common-1"][2]==30)
+    require(audit["results"]["64"]["scores"]["common1"][2]==37)
+    return dict(joint={k:len(v) for k,v in shared.items()},phase_aligned=phases,
+                common_with_shaped=len(shared["return"]&shared["shaped"]))
+
+
+def synthesis(data):
+    """Check all Fourier moments and reconstruct physical words from individual impulses."""
+    rows=data["results"]
+    audit=data["audit"]
+    shape=rows["shape"]
+    require(shape["bound"]<32 and min(shape["spectrum"])>1.e-12)
+    for channel,b in (("plus",1/64),("minus",-1/64)):
+        profile=shape["channels"][channel]
+        w=profile["weights"]
+        t=profile["waits"]
+        require(len(t)==len(set(t))==len(w)==32 and 0<min(t)<max(t)<8*pi)
+        require(abs(fsum(map(abs,w))-(17**.5)/4)<1.e-12)
+        for k in range(17):
+            require(abs(fsum(a*cos(k*u/4) for a,u in zip(w,t))-1)<1.e-11)
+            require(abs(fsum(a*sin(k*u/4) for a,u in zip(w,t))-k*b)<1.e-11)
+    require(max(audit["limits"])<.01 and audit["conflicts"]==0)
+    flags=[]
+    out={}
+    for pitch in ("64","128"):
+        keys=[f"{pitch}_{l}_{a}" for l in range(1677,2158,32) for a in (-72,-48,48,72)]
+        ref=audit["scores"][pitch]
+        primary,control,digital,disagreement,changed=[],[],[],[],[]
+        peak=0.
+        for key in keys:
+            v=rows[key]["readings"]
+            for target,signals,exits,word in zip(rows[key]["target"],v["signed"],v["exit"],
+                                                v["primary"],strict=True):
+                raw=list(map(fsum,signals))
+                separate=[sum(map(round,y)) for y in signals]
+                require(len(signals)==len(exits)==2 and all(len(y)==32 for y in signals+exits))
+                require(raw==word["raw"] and separate==word["separate"] and max(map(max,exits))==word["ready"])
+                require(min(map(min,exits))>0 and word["marks"]==list(map(round,raw)))
+                peak=max(peak,*(abs(x-y) for x,y in zip(raw,target,strict=True)))
+                if word["marks"]!=separate:
+                    disagreement.append(len(primary))
+                primary.append(paired_word(*word["marks"]))
+                control.append(paired_word(*map(round,target)))
+                digital.append(paired_word(*separate))
+                if primary[-1]!=control[-1]:
+                    changed.append(len(primary)-1)
+        p=ref["primary"]
+        require(len(primary)==128 and losses(control)==ref["target"]==[112,16,0,16])
+        require(losses(primary)==p["score"] and losses(digital)==p["digital"])
+        require(peak==p["peak"] and disagreement==p["separate"] and changed==p["changed"])
+        if len(changed)>4 or p["score"][2]>1:
+            flags.append(["decisions",pitch])
+        if peak>=ref["ordinary"]["peak"]:
+            flags.append(["peak",pitch])
+        if not disagreement:
+            flags.append(["rounding",pitch])
+        out[pitch]=dict(score=losses(primary),per_part=losses(digital),changed=changed,peak=peak)
+    require(flags==audit["flags"])
+    return dict(readings=out,misses=flags)
+
+
 CHECKS={"present-memory":memory,"present-hold":hold,"present-twins":twins,
         "present-work":work,"present-work-check":work_check,"present-crossing":crossing,
         "present-length":length,"present-return":springs,"present-spectrum":spectrum,
         "present-balance":balance,"present-transit":transit,"present-deflection":deflection,
-        "present-internal":internal,"present-veto":veto,"present-guide":guide}
+        "present-internal":internal,"present-veto":veto,"present-guide":guide,
+        "present-coast":coast,"present-synthesis":synthesis}

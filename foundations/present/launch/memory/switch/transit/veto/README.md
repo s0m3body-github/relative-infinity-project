@@ -41,6 +41,8 @@ The [independent replay](portable.json) also tried all nine choices of earlier, 
 
 For a free signal $q(t)$ and timing scale $h$, the two wider contacts sense $q+h\dot q$ and $q-h\dot q$ after orientation, to first order in the coupling. Feeding them at $-h,+h$ cancels both first derivatives. Feeding them at $+h,-h$ doubles their separation in effective time. This explains the direction of the change. The finite receiver still has reaction, rounding and higher derivatives. A delay on duplicate arms nearly reproduced the centred wider score in this cohort. Matching counts would still leave open whether the same histories were protected. A test on new inputs should compare the actual records and include the physical cost of the delay.
 
+The [physical delay study](../coast/README.md) follows the carriers through the approach on new histories. It also recovers the individual derivative marks on the two earlier samples using a single repeated contact and signed delays.
+
 ## Rejecting a gradient mechanically
 
 A second design keeps just **one spring bank**. Three sliders interact through the difference between the average of the ends and the middle. At fixed forward speed a common lateral push or a linear gradient has exactly zero effect on that motion, even as the springs react. At the three tested velocities and three meshes the same 126 histories were correct and two were blank for both gradient directions. Putting the same extra kinetic energy into the motion the guide senses cut the coarse nominal count to **85 or 88**. Concentrating it in the middle slider left 90 or 92 correct. The [mechanical derivation](guide.md) also gives the minimum number of parts for higher spatial orders.
