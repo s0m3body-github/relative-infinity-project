@@ -1,0 +1,9 @@
+# Can rearranging the register buy more time?
+
+28 December 2026 UTC. [Original protocol](protocol.md). This extension follows the 39-setting static scan. At independent wiring the reversible arrival needed a fourth local class to reach the ideal. On the other 38 sampled settings, borrowing helped with a reliable latch. None retained that advantage at flip probability 1/4.
+
+**No switching.** Each fixed encoder, contact permutation and final action rule scores an affine function of the net flip probability p. Find every segment of the optimal upper envelope over $[0,1/2]$. Verify switches by the independent forward execution of the compiled controller. Locate the first delay that erases the improvement when the latch flips with probability 1/16 at each slot. Include all earlier wiring knots, independent wiring and known reversal.
+
+**Free reversible switching.** Insert arbitrary permutations of the six states between consecutive noise contacts, with no clean ancilla, external control history, error signal or second copy. Precompile schedules before the flight. A relabelling leaves a choice of 15 possible pairings for each subsequent contact. Compare the best schedules of two through four contacts with static storage. My conjecture after seeing the static controls is that the fixed code is optimal on these short waits. Preserve a defeating schedule if one exists. Charge timing control separately.
+
+An upper bound for any number of slots should follow from expressing each symmetric flip as an identity branch and a uniform randomization inside a pair. The first randomization leaves at most three informative classes before A. Test the bound $V\le V_3+(1-2p)(V_{\rm ideal\ arrival}-V_3)$, where the ideal arrival has the same six states without damage. The bound grants the scorer the noise branch, hidden in the actual experiment. A detection flag or returned error record would change the channel. Keep the paid second probe out of these controls.
