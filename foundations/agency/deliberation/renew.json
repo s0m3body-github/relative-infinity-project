@@ -1,0 +1,1868 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/deliberation/renew_study.py": "4c339ba516b03b5bfc01aa8b5b78466b116b7d373319c153486100ed51e34312",
+    "foundations/agency/deliberation/__init__.py": "33c9535b7e6e35bb9855b836388dfd655ef4875dbd1fbc3124dc05afd4a70961",
+    "foundations/agency/deliberation/protocol.md": "63db3b8b757174ce1838bdbb4ce3fe06b355da17b94ae62e0f6a102c6376cc9b",
+    "foundations/agency/deliberation/batch.py": "0b3e389b1982c20c3a6fc672f2e59697723d56c19c71351e9ff34aa4e81d36f7",
+    "foundations/agency/deliberation/renewal-plan.md": "4fcbe6e1096c2f3ada0d3cd528e2cfc54345e5a8f0cca614b273cbb20737d3ef",
+    "foundations/agency/deliberation/learner.py": "d3139309a50069f7693a54cc585c644cef7a1fea610f9642a8884c008a3fec60",
+    "foundations/agency/deliberation/veto.py": "fbb955c1605204a5902ad8eee076cc246ebf037ba15cef482e00394c09f4bd97",
+    "foundations/agency/deliberation/faces.py": "fb2a6c0fa8f3040f5e1cbf4eaf2ac6302087bba3252bec63b07a4cd49f369b5c",
+    "foundations/agency/deliberation/facets.json": "e0e4055daf1fd21ca483019031a8be3aa14f84c74865d5240ec0c4db003b7052",
+    "foundations/agency/deliberation/renew.py": "57526c00c7aa6ebd6ed28f4f60a3bc0e90f9daf295e0c511a0022bfc69539355",
+    "foundations/agency/deliberation/test_renew.py": "3046f05de0e35438557091a08f6517a08fca55ae260ea2082dc09c1012337e92",
+    "rip_queue/studies/agency-renew.json": "e5cba71570d01b1f6dfad832b57a1bc227cd0c995e9ad1ed5e4e992820cf6912",
+    "rip_queue/recipes/agency-renew-run.json": "5b6e659664dfdfdb017b737e452994cc16480f4a1c0572259fa83b91840db71f",
+    "rip_queue/recipes/agency-renew-score.json": "44b139c1ba4a8f3ddb83975f8bfecd239607c8bb2dff18df02999ac5d50deb43"
+  },
+  "inputs": {
+    "06d44b938c0c45d2975aee86910c5c31": "0c21dfa62488eab457dd53016e3b8468e606a972a1967df481450c96305d06e4",
+    "0b621661d21c44b5ae5469c44e732112": "0b0d9690266cf6d7bb00946152349e1e875592f053793dd6a65a128e864dc02e",
+    "158a0834ce9245819f983ba48a0135eb": "334fd4cee46d95fe4aae47d5aa77a0d71a19611ee6de613d846cf19bfa24a58e",
+    "1aef383fbe23474ba1ae5978d1066acd": "6451d63945590ba961eafd4d6d7a55acb1e34f214557aa16806bdff0d981638c",
+    "1e0a0612d1f7493198cf0ca04b118d69": "3398851634a01f20ebd09c615574b3d8d68b7e892ecf265893f2781b657b2354",
+    "227960bc837c438b98f589cceefbbb3e": "9df97bb94d3754a8aff5f62fbfe97b2af3764382acc3309a8ebda5f749697ddf",
+    "23102d2bdc8b4a87b634586c34bc9cfb": "bf3c88a38cf41e33ef49f5f9457ee682cfabb208438012dcf2ea89a623ea7214",
+    "25deaf11109f47eab9d393c1bc0d1860": "f904cdae41e917864519ff7aa532792ec2e36d0a513b41fa3d9fd75ab22be4f1",
+    "26e22d822bc74459ac199eecf508b8c1": "a9de570cc7903eb37c6654abccb9359bbe8a1d38fccef24ff908e6f9058d654a",
+    "3825906da36c47dc98e5dda2f9cb8347": "2d5d4ee5d26d41c1dbca0beb62fc58705f868ed414efd348deeb2beeb7df2ab9",
+    "3dd09c003a9a46aa93a924fc042572b3": "ba3a20194300714dafe99e2898d078f6b9fad3fe953df03f55f36b0664a63b96",
+    "3dd7686bf5df4a1399cd47f39c708af4": "d3e366b115c5db5c94912469492ff4aa717c734551e342a5c589aa2592b752a7",
+    "3ebd96b21a2f4df4ab973a947ff10e61": "ceead5d83a541b2a74a3c8f1f9f6bf899f3922502147300fba17a97c2cba35df",
+    "4030712214e449979b743a396a12d4ad": "2212f81b7ac1e4b573322c3ef1c047a007e3c2ed02953b2923b5cc482ef54e9c",
+    "438ef35c0ce6410795851a3b8a30a8c0": "a5e5376d7b7ff027cb4732c9ffc6e403be93217096ad9cd586dc33a92edfb4a4",
+    "4490c6ebfc4e4a68bcb3261e04861672": "a4df3e3d8947347b847abde881c4452eb10a2e70d91ed85e6e166a15272750ff",
+    "453499477f4b4de89a4fe34f6f52e2fa": "08aa044a2722257098161af854f28acfcb01340f5a6b4a3b2ac3fb2c673d2d16",
+    "48e19fa7e96444e69c1fbdbc69b743c2": "4f70388d9c20f749dbb385fce366fdc13683342924841b28d9d19fb1f588f9d3",
+    "48e524aacaeb453fa41df6679691cd76": "2451e41a63bc5c7760bea94e5176de5b10f73ba5d310c64ed71dadcc72508c5b",
+    "49388b087019486098806d009b58ecf6": "4ab0a0c159247208cefac6d42f88f214ae209394ecb64c82364a0a2b50e4c693",
+    "4b32c4822b5644ceb6f434a0d0372d94": "166bcce9ab29a9663f249abb0ec1835887014206ca53e3e1b84ab5e6d86c1196",
+    "4c83e0937e444f70b1e6f1d23f451aef": "7fefcffb684e3b4d6029a682b8cf021383f1935d114c3e52996038c73b2c3756",
+    "4d6bea3c6c944a5ea75ba87f316b6818": "ce182729f6453bf8acb0b01f025857ff2f5240a3c1b6b1245367a559009dbb92",
+    "4da815885ada4855aeed327e33f73b68": "e564d84843765ece63d126d21ca512f825c3f161e5730bc7809d985b27317653",
+    "540f1a6d99964f538cfbd1da70fc7c3c": "37784108e3e6863fb04426fe33ccb8963856aebf12bef9f1318812c225e3a5f4",
+    "580fa709783a4263a705517743e8bbaf": "03303c3329ae76ca9203f92754a30816dcbf1a891f5e55407f027494ddd49a64",
+    "5c82fd8e97f64128be92e6f2702a308e": "4ff0356b9e400fc65271bc84957a7f5939997d02f2e5e26574e93fa4a43d4556",
+    "6366368c936545c88d06b885b40a3c3e": "dff582f4a528db6cbae0785c076b3b5f42e41c4b9647d67d34727c63e0dfce09",
+    "6e7f7f360b6a40caa59e14e8b4a88683": "1eaaab2fefdcb7ff0cac67cfc72da92d17388891651a9e99345a52a066b0cea8",
+    "739cd60f0872418b8d710d42e934a164": "94dd49a5959b840eababd1083047f842aa72d66c20cccc149ec06db9425e0782",
+    "7b59eb55265c4e5590f017ccd16cf8bd": "ebf403be57e9aa9644fc9c742144ac255c183e4ecdcf7bc30a22bf3548617a31",
+    "7ea35624b0794509ab4419a960df8412": "9b7449d007d621d691cd1511250bcdd02fa056262a50e3d5d70f77a824fe7cbe",
+    "820fea593ecd4604aff06cb48aab53e4": "9889a15eaad8f21de1878232d22dd89e715480745f88a4008a4b5a56df60d08d",
+    "82be76d3d8b84a0cb1ad2598b2a9b5c5": "3eb3922ef65590ce45ef74e7de644883c2db93c50798b24ca2d53cf548aa27ea",
+    "88ec8a79633a41d496a06beb567383a6": "ccf0f4e65a992dca7cf32ba64454cf953891555dd2c94c5293e7063cb50c28b9",
+    "8ab0652742e94219bd771c6d60968b12": "a86d38a9170c8ac8aab85156518ebd33042f3e1afd1899958a3bd7fd2a89e527",
+    "91fb9648625d49d3934e9d3a5616b241": "2cfb0a5749ba054c301af8931d6224d6972b07ee039c7e7bce3927606bd008cf",
+    "931d7f3f0d1c4beca2a743b6ae3ed4a5": "53f8b9df13e7682eae91bdaab9f862e0c70a33a6ccba823461ff2542961d4cbb",
+    "950801b669384bcc9c09bb2eff94522c": "0bd2984a9db54c5a26807b35d0cb326af6bfb51ae8f8b443ace189fa4b3b5cf8",
+    "9ed7c61b8d814c25b46b8b25cbfb2cc3": "eb5cca53f47c9fddd3e7fcf7f41fdf6307280ff87de7bf80af00560d93971387",
+    "9f4d813af88f4d8bbc18f451c300b93a": "b010274666ca03c227b9c1fb42eda9027603c0a5b5ef46ff811d5f06df65c9fc",
+    "9fbc90de51284333853f928ddea15e23": "e04ec674fbf1f8aba986f92e52407e8bfde526c4f1263e51cb9fa6239e007c9f",
+    "a2aa0ad6c07b49e0a8791b51b690ff3c": "0a8cf1c12592f47cf49d2bbab837fe779721c7bf053c4e59d0db8f0e451d8e1d",
+    "a5142830a95042e38a3ec338fffad21a": "6abfe8e52a744381ebbe259c11a12fc4435fd8ffb5c8e8a049c89c3ab4b333ca",
+    "ab0b407b013d488f8c55df79a661be53": "5c8c134bfdc7b3f127f9e34c31630b4d8bfceffbbe6309e6ddf468012cd9c847",
+    "bc1e1b1814fa4633b81cc79be76d8d23": "f36013606342c3948d5d5857023a25a4bc3ad36e4b17ee81ed6a33e15f205206",
+    "bc89906263e14f1e93a99c53e2f93a99": "a9c831fda9453132b2d92bf57e93f1651c9d9546e51d37aa255871e475231dcc",
+    "be3f680af4894204a43cfa1a33d8fb9e": "2de5a4d8b98980761514675057e6b3982fadd4f8c9149bcd45f0a6c8286e20c7",
+    "becc508940df4a128eaa7454b3bc8a58": "d6591012163398a57c605f6e4efa2d936350726e7d63273225fedaa4ea458429",
+    "bf264c783c324aea8f4bdf316805f8b4": "9a3531a4bbfe2888b75d94b24a31f6f00a26a7adf44e56d6d1dabb294f3d926e",
+    "c374090ed0b447d0b94208223951eaca": "71dc817e7572d34abd0b6e4e76e6394fd8f5a699cc33f048ae48a5ee343fd399",
+    "c404c17c819f4ee09c14b67b0e6e114c": "4117739c32d9e9c6daa943996d62b67e2199ccfb79ebb510bdfe708d90173a8d",
+    "c7c42430dcf041ab92328b54ea7735ae": "280c83912c0b6638990332777b5b42e6fe4c97559f52e1f16d14b1a3458323bf",
+    "d02f18240d584008ac0d8bc2a5817e6c": "c3499fca43a332b51713a30cdefcc7eb2babee313f964f91ba99c90d9c654120",
+    "d1fe24d47c08447f8ad3d283384757fa": "0bde07a8019add18aafdf27d2df8b8ca2ae676580b584dbccb86999dfc5aef84",
+    "d6340de57b354bc9882e39e47550e260": "0961b55558646a62d06a9557a943f32304ed1c96d92e778e20bd1ebdc2828792",
+    "e38a828998314e24baecf82bddbe7414": "322ebe666b9bdc540e30db546a8c85eb3ad4c7aa6b345c5d15bb14d7f690ace3",
+    "e75e38994c794a3b9aa209d582ff5d2a": "a190a0eef55ac2ec0e29386cd207a66464f11f48805e99ee8e4ee3b7fcef71eb",
+    "ef4c96e677e843368c05a2bc880165f6": "9ceeadfa196ad97126823509ed4fe28fe7248735be475e32b0b3de03e56b21af",
+    "efc8adf31b094ecc9be0aa9ff0662bb4": "646a02cc6bb999bd8a14c102e3a7912984d19b0018982e0556322a9618000c7e",
+    "efff1aac99374a51bf5015179aed1c99": "98d0efe0160142f77feaf9a81bcf57704891ce6967d1dfd82957a76f09915789",
+    "f1a6d4f5cbf449178a89f1dab4a1518a": "bdd454260184fcd96888101d0e3fa13462bcc7a621d8ad2bb49b700ebf2756f7",
+    "f2c8ce8c859748cc8335347304768095": "19dac99ee8a5467eba69f400186d143282a9cc400d3d54b59a0c46fd60dcf24c",
+    "f78f9f0b79ec4dd58b1f503237cf2868": "3ec21c97264724f27b463f730d17e8de8e61b5b6424d3a77a02c8878da4bd7d4",
+    "f83f4323177a40428eb733832f3c276a": "8b51285005916fecaf655548917535e3ba9d92ea63664f183e28d3fb81bd58df",
+    "fa72f72714174730aad63337351dd2c4": "25bdece31c52cea50fe902055c01304539f113cdff4a4333e11ded55f1b19473",
+    "fb88d83d307846188fd7cbd599fcaf60": "84917168a8d596e595eab5642c19de5369b7b1d3d3ae7e775759a256a81b2a26",
+    "fe0379d5bb684978a9a663d7b96b5be4": "fa0b7eb57285d237c67f6f349c041bd418728263141cbb9c00e45c6f4666e604",
+    "fff20c7137de49cd81c6b7a2b6836063": "a48ae772f5c23243ca67a51244fa93952cb764b9743c6d4fcce831ab74c7b2df"
+  },
+  "results": {
+    "p29": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 0,
+      "equality": 138244,
+      "renewed": 1156,
+      "peak": 512,
+      "max_mean_numerator": 0
+    },
+    "m13": {
+      "flags": [],
+      "targets": 8
+    },
+    "h7": {
+      "flags": [],
+      "depth": 7,
+      "results": {
+        "same-live-0": [
+          1.0,
+          0.0
+        ],
+        "same-live-1": [
+          -1.0,
+          0.0
+        ],
+        "same-live-3": [
+          1.0,
+          0.0
+        ],
+        "same-bypass-1": [
+          1.0,
+          0.0
+        ],
+        "even-live-0": [
+          1.0,
+          0.5
+        ],
+        "even-live-1": [
+          -1.0,
+          0.5
+        ],
+        "even-live-3": [
+          1.0,
+          0.5
+        ],
+        "even-bypass-1": [
+          1.0,
+          0.5
+        ],
+        "private-live-0": [
+          0.0,
+          0.5
+        ],
+        "private-live-1": [
+          0.0,
+          0.5
+        ],
+        "private-live-3": [
+          0.0,
+          0.5
+        ],
+        "private-bypass-1": [
+          0.0,
+          0.5
+        ],
+        "odd-live-0": [
+          -1.0,
+          0.5
+        ],
+        "odd-live-1": [
+          1.0,
+          0.5
+        ],
+        "odd-live-3": [
+          -1.0,
+          0.5
+        ],
+        "odd-bypass-1": [
+          -1.0,
+          0.5
+        ]
+      }
+    },
+    "m9": {
+      "flags": [],
+      "targets": 8
+    },
+    "h6": {
+      "flags": [],
+      "depth": 6,
+      "results": {
+        "same-live-0": [
+          1.0,
+          0.0
+        ],
+        "same-live-1": [
+          -1.0,
+          0.0
+        ],
+        "same-live-3": [
+          1.0,
+          0.0
+        ],
+        "same-bypass-1": [
+          1.0,
+          0.0
+        ],
+        "even-live-0": [
+          1.0,
+          0.5
+        ],
+        "even-live-1": [
+          -1.0,
+          0.5
+        ],
+        "even-live-3": [
+          1.0,
+          0.5
+        ],
+        "even-bypass-1": [
+          1.0,
+          0.5
+        ],
+        "private-live-0": [
+          0.0,
+          0.5
+        ],
+        "private-live-1": [
+          0.0,
+          0.5
+        ],
+        "private-live-3": [
+          0.0,
+          0.5
+        ],
+        "private-bypass-1": [
+          0.0,
+          0.5
+        ],
+        "odd-live-0": [
+          1.0,
+          0.5
+        ],
+        "odd-live-1": [
+          -1.0,
+          0.5
+        ],
+        "odd-live-3": [
+          1.0,
+          0.5
+        ],
+        "odd-bypass-1": [
+          1.0,
+          0.5
+        ]
+      }
+    },
+    "m1": {
+      "flags": [],
+      "targets": 8
+    },
+    "tests": {
+      "tests": 4,
+      "flags": []
+    },
+    "m8": {
+      "flags": [],
+      "targets": 8
+    },
+    "p25": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 0,
+      "equality": 282288,
+      "renewed": 0,
+      "peak": 512,
+      "max_mean_numerator": 0
+    },
+    "p9": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 68,
+      "equality": 140556,
+      "renewed": 3468,
+      "peak": 768,
+      "max_mean_numerator": 12
+    },
+    "h256": {
+      "flags": [],
+      "depth": 256,
+      "results": {
+        "same-live-0": [
+          1.0,
+          0.0
+        ],
+        "same-live-1": [
+          -1.0,
+          0.0
+        ],
+        "same-live-3": [
+          1.0,
+          0.0
+        ],
+        "same-bypass-1": [
+          1.0,
+          0.0
+        ],
+        "even-live-0": [
+          1.0,
+          0.5
+        ],
+        "even-live-1": [
+          -1.0,
+          0.5
+        ],
+        "even-live-3": [
+          1.0,
+          0.5
+        ],
+        "even-bypass-1": [
+          1.0,
+          0.5
+        ],
+        "private-live-0": [
+          0.0,
+          0.5
+        ],
+        "private-live-1": [
+          0.0,
+          0.5
+        ],
+        "private-live-3": [
+          0.0,
+          0.5
+        ],
+        "private-bypass-1": [
+          0.0,
+          0.5
+        ],
+        "odd-live-0": [
+          1.0,
+          0.5
+        ],
+        "odd-live-1": [
+          -1.0,
+          0.5
+        ],
+        "odd-live-3": [
+          1.0,
+          0.5
+        ],
+        "odd-bypass-1": [
+          1.0,
+          0.5
+        ]
+      }
+    },
+    "m3": {
+      "flags": [],
+      "targets": 8
+    },
+    "p28": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 68,
+      "equality": 140556,
+      "renewed": 3468,
+      "peak": 768,
+      "max_mean_numerator": 12
+    },
+    "h9": {
+      "flags": [],
+      "depth": 9,
+      "results": {
+        "same-live-0": [
+          1.0,
+          0.0
+        ],
+        "same-live-1": [
+          -1.0,
+          0.0
+        ],
+        "same-live-3": [
+          1.0,
+          0.0
+        ],
+        "same-bypass-1": [
+          1.0,
+          0.0
+        ],
+        "even-live-0": [
+          1.0,
+          0.5
+        ],
+        "even-live-1": [
+          -1.0,
+          0.5
+        ],
+        "even-live-3": [
+          1.0,
+          0.5
+        ],
+        "even-bypass-1": [
+          1.0,
+          0.5
+        ],
+        "private-live-0": [
+          0.0,
+          0.5
+        ],
+        "private-live-1": [
+          0.0,
+          0.5
+        ],
+        "private-live-3": [
+          0.0,
+          0.5
+        ],
+        "private-bypass-1": [
+          0.0,
+          0.5
+        ],
+        "odd-live-0": [
+          -1.0,
+          0.5
+        ],
+        "odd-live-1": [
+          1.0,
+          0.5
+        ],
+        "odd-live-3": [
+          -1.0,
+          0.5
+        ],
+        "odd-bypass-1": [
+          -1.0,
+          0.5
+        ]
+      }
+    },
+    "p13": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 0,
+      "equality": 282288,
+      "renewed": 0,
+      "peak": 512,
+      "max_mean_numerator": 0
+    },
+    "p7": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 0,
+      "equality": 282288,
+      "renewed": 0,
+      "peak": 512,
+      "max_mean_numerator": 0
+    },
+    "p31": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 68,
+      "equality": 137088,
+      "renewed": 0,
+      "peak": 768,
+      "max_mean_numerator": 12
+    },
+    "h1": {
+      "flags": [],
+      "depth": 1,
+      "results": {
+        "same-live-0": [
+          1.0,
+          0.0
+        ],
+        "same-live-1": [
+          -1.0,
+          0.0
+        ],
+        "same-live-3": [
+          1.0,
+          0.0
+        ],
+        "same-bypass-1": [
+          1.0,
+          0.0
+        ],
+        "even-live-0": [
+          1.0,
+          0.5
+        ],
+        "even-live-1": [
+          -1.0,
+          0.5
+        ],
+        "even-live-3": [
+          1.0,
+          0.5
+        ],
+        "even-bypass-1": [
+          1.0,
+          0.5
+        ],
+        "private-live-0": [
+          0.0,
+          0.5
+        ],
+        "private-live-1": [
+          0.0,
+          0.5
+        ],
+        "private-live-3": [
+          0.0,
+          0.5
+        ],
+        "private-bypass-1": [
+          0.0,
+          0.5
+        ],
+        "odd-live-0": [
+          -1.0,
+          0.5
+        ],
+        "odd-live-1": [
+          1.0,
+          0.5
+        ],
+        "odd-live-3": [
+          -1.0,
+          0.5
+        ],
+        "odd-bypass-1": [
+          -1.0,
+          0.5
+        ]
+      }
+    },
+    "h3": {
+      "flags": [],
+      "depth": 3,
+      "results": {
+        "same-live-0": [
+          1.0,
+          0.0
+        ],
+        "same-live-1": [
+          -1.0,
+          0.0
+        ],
+        "same-live-3": [
+          1.0,
+          0.0
+        ],
+        "same-bypass-1": [
+          1.0,
+          0.0
+        ],
+        "even-live-0": [
+          1.0,
+          0.5
+        ],
+        "even-live-1": [
+          -1.0,
+          0.5
+        ],
+        "even-live-3": [
+          1.0,
+          0.5
+        ],
+        "even-bypass-1": [
+          1.0,
+          0.5
+        ],
+        "private-live-0": [
+          0.0,
+          0.5
+        ],
+        "private-live-1": [
+          0.0,
+          0.5
+        ],
+        "private-live-3": [
+          0.0,
+          0.5
+        ],
+        "private-bypass-1": [
+          0.0,
+          0.5
+        ],
+        "odd-live-0": [
+          -1.0,
+          0.5
+        ],
+        "odd-live-1": [
+          1.0,
+          0.5
+        ],
+        "odd-live-3": [
+          -1.0,
+          0.5
+        ],
+        "odd-bypass-1": [
+          -1.0,
+          0.5
+        ]
+      }
+    },
+    "p11": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 0,
+      "equality": 282288,
+      "renewed": 0,
+      "peak": 512,
+      "max_mean_numerator": 0
+    },
+    "m6": {
+      "flags": [],
+      "targets": 8
+    },
+    "p3": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 68,
+      "equality": 140556,
+      "renewed": 3468,
+      "peak": 768,
+      "max_mean_numerator": 12
+    },
+    "m14": {
+      "flags": [],
+      "targets": 8
+    },
+    "p15": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 0,
+      "equality": 138244,
+      "renewed": 1156,
+      "peak": 512,
+      "max_mean_numerator": 0
+    },
+    "p21": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 0,
+      "equality": 282288,
+      "renewed": 0,
+      "peak": 512,
+      "max_mean_numerator": 0
+    },
+    "h4": {
+      "flags": [],
+      "depth": 4,
+      "results": {
+        "same-live-0": [
+          1.0,
+          0.0
+        ],
+        "same-live-1": [
+          -1.0,
+          0.0
+        ],
+        "same-live-3": [
+          1.0,
+          0.0
+        ],
+        "same-bypass-1": [
+          1.0,
+          0.0
+        ],
+        "even-live-0": [
+          1.0,
+          0.5
+        ],
+        "even-live-1": [
+          -1.0,
+          0.5
+        ],
+        "even-live-3": [
+          1.0,
+          0.5
+        ],
+        "even-bypass-1": [
+          1.0,
+          0.5
+        ],
+        "private-live-0": [
+          0.0,
+          0.5
+        ],
+        "private-live-1": [
+          0.0,
+          0.5
+        ],
+        "private-live-3": [
+          0.0,
+          0.5
+        ],
+        "private-bypass-1": [
+          0.0,
+          0.5
+        ],
+        "odd-live-0": [
+          1.0,
+          0.5
+        ],
+        "odd-live-1": [
+          -1.0,
+          0.5
+        ],
+        "odd-live-3": [
+          1.0,
+          0.5
+        ],
+        "odd-bypass-1": [
+          1.0,
+          0.5
+        ]
+      }
+    },
+    "p26": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 68,
+      "equality": 140556,
+      "renewed": 3468,
+      "peak": 768,
+      "max_mean_numerator": 12
+    },
+    "m2": {
+      "flags": [],
+      "targets": 8
+    },
+    "m7": {
+      "flags": [],
+      "targets": 8
+    },
+    "h16": {
+      "flags": [],
+      "depth": 16,
+      "results": {
+        "same-live-0": [
+          1.0,
+          0.0
+        ],
+        "same-live-1": [
+          -1.0,
+          0.0
+        ],
+        "same-live-3": [
+          1.0,
+          0.0
+        ],
+        "same-bypass-1": [
+          1.0,
+          0.0
+        ],
+        "even-live-0": [
+          1.0,
+          0.5
+        ],
+        "even-live-1": [
+          -1.0,
+          0.5
+        ],
+        "even-live-3": [
+          1.0,
+          0.5
+        ],
+        "even-bypass-1": [
+          1.0,
+          0.5
+        ],
+        "private-live-0": [
+          0.0,
+          0.5
+        ],
+        "private-live-1": [
+          0.0,
+          0.5
+        ],
+        "private-live-3": [
+          0.0,
+          0.5
+        ],
+        "private-bypass-1": [
+          0.0,
+          0.5
+        ],
+        "odd-live-0": [
+          1.0,
+          0.5
+        ],
+        "odd-live-1": [
+          -1.0,
+          0.5
+        ],
+        "odd-live-3": [
+          1.0,
+          0.5
+        ],
+        "odd-bypass-1": [
+          1.0,
+          0.5
+        ]
+      }
+    },
+    "p23": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 0,
+      "equality": 138244,
+      "renewed": 1156,
+      "peak": 512,
+      "max_mean_numerator": 0
+    },
+    "p17": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 68,
+      "equality": 140556,
+      "renewed": 3468,
+      "peak": 768,
+      "max_mean_numerator": 12
+    },
+    "p24": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 0,
+      "equality": 282288,
+      "renewed": 0,
+      "peak": 512,
+      "max_mean_numerator": 0
+    },
+    "h11": {
+      "flags": [],
+      "depth": 11,
+      "results": {
+        "same-live-0": [
+          1.0,
+          0.0
+        ],
+        "same-live-1": [
+          -1.0,
+          0.0
+        ],
+        "same-live-3": [
+          1.0,
+          0.0
+        ],
+        "same-bypass-1": [
+          1.0,
+          0.0
+        ],
+        "even-live-0": [
+          1.0,
+          0.5
+        ],
+        "even-live-1": [
+          -1.0,
+          0.5
+        ],
+        "even-live-3": [
+          1.0,
+          0.5
+        ],
+        "even-bypass-1": [
+          1.0,
+          0.5
+        ],
+        "private-live-0": [
+          0.0,
+          0.5
+        ],
+        "private-live-1": [
+          0.0,
+          0.5
+        ],
+        "private-live-3": [
+          0.0,
+          0.5
+        ],
+        "private-bypass-1": [
+          0.0,
+          0.5
+        ],
+        "odd-live-0": [
+          -1.0,
+          0.5
+        ],
+        "odd-live-1": [
+          1.0,
+          0.5
+        ],
+        "odd-live-3": [
+          -1.0,
+          0.5
+        ],
+        "odd-bypass-1": [
+          -1.0,
+          0.5
+        ]
+      }
+    },
+    "m15": {
+      "flags": [],
+      "targets": 8
+    },
+    "p19": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 0,
+      "equality": 282288,
+      "renewed": 0,
+      "peak": 512,
+      "max_mean_numerator": 0
+    },
+    "p10": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 0,
+      "equality": 282288,
+      "renewed": 0,
+      "peak": 512,
+      "max_mean_numerator": 0
+    },
+    "proof": {
+      "flags": [],
+      "polynomials": 20,
+      "coordinates": [
+        [
+          "1",
+          "5/6",
+          "5/8",
+          "25/64"
+        ],
+        [
+          "1",
+          "7/6",
+          "31/24",
+          "85/64"
+        ],
+        [
+          "1",
+          "3/2",
+          "17/8",
+          "185/64"
+        ],
+        [
+          "2",
+          "11/6",
+          "19/12",
+          "5/4"
+        ],
+        [
+          "3",
+          "3",
+          "35/12",
+          "175/64"
+        ],
+        [
+          "2",
+          "13/6",
+          "5/2",
+          "3"
+        ],
+        [
+          "3",
+          "10/3",
+          "23/6",
+          "287/64"
+        ],
+        [
+          "3",
+          "5/2",
+          "43/24",
+          "55/64"
+        ],
+        [
+          "3",
+          "19/6",
+          "29/8",
+          "279/64"
+        ],
+        [
+          "3",
+          "7/2",
+          "33/8",
+          "315/64"
+        ],
+        [
+          "9/32",
+          "3/8",
+          "0",
+          "0"
+        ],
+        [
+          "3/4",
+          "5/4",
+          "1",
+          "0"
+        ],
+        [
+          "49/32",
+          "25/8",
+          "5",
+          "8"
+        ],
+        [
+          "51/64",
+          "19/16",
+          "1/2",
+          "0"
+        ],
+        [
+          "93/64",
+          "13/8",
+          "1",
+          "0"
+        ],
+        [
+          "107/64",
+          "53/16",
+          "5",
+          "8"
+        ],
+        [
+          "149/64",
+          "15/4",
+          "11/2",
+          "8"
+        ],
+        [
+          "33/32",
+          "11/4",
+          "1",
+          "0"
+        ],
+        [
+          "89/32",
+          "7",
+          "10",
+          "16"
+        ],
+        [
+          "49/16",
+          "59/8",
+          "10",
+          "16"
+        ]
+      ]
+    },
+    "p0": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 68,
+      "equality": 137088,
+      "renewed": 0,
+      "peak": 768,
+      "max_mean_numerator": 12
+    },
+    "h10": {
+      "flags": [],
+      "depth": 10,
+      "results": {
+        "same-live-0": [
+          1.0,
+          0.0
+        ],
+        "same-live-1": [
+          -1.0,
+          0.0
+        ],
+        "same-live-3": [
+          1.0,
+          0.0
+        ],
+        "same-bypass-1": [
+          1.0,
+          0.0
+        ],
+        "even-live-0": [
+          1.0,
+          0.5
+        ],
+        "even-live-1": [
+          -1.0,
+          0.5
+        ],
+        "even-live-3": [
+          1.0,
+          0.5
+        ],
+        "even-bypass-1": [
+          1.0,
+          0.5
+        ],
+        "private-live-0": [
+          0.0,
+          0.5
+        ],
+        "private-live-1": [
+          0.0,
+          0.5
+        ],
+        "private-live-3": [
+          0.0,
+          0.5
+        ],
+        "private-bypass-1": [
+          0.0,
+          0.5
+        ],
+        "odd-live-0": [
+          1.0,
+          0.5
+        ],
+        "odd-live-1": [
+          -1.0,
+          0.5
+        ],
+        "odd-live-3": [
+          1.0,
+          0.5
+        ],
+        "odd-bypass-1": [
+          1.0,
+          0.5
+        ]
+      }
+    },
+    "h12": {
+      "flags": [],
+      "depth": 12,
+      "results": {
+        "same-live-0": [
+          1.0,
+          0.0
+        ],
+        "same-live-1": [
+          -1.0,
+          0.0
+        ],
+        "same-live-3": [
+          1.0,
+          0.0
+        ],
+        "same-bypass-1": [
+          1.0,
+          0.0
+        ],
+        "even-live-0": [
+          1.0,
+          0.5
+        ],
+        "even-live-1": [
+          -1.0,
+          0.5
+        ],
+        "even-live-3": [
+          1.0,
+          0.5
+        ],
+        "even-bypass-1": [
+          1.0,
+          0.5
+        ],
+        "private-live-0": [
+          0.0,
+          0.5
+        ],
+        "private-live-1": [
+          0.0,
+          0.5
+        ],
+        "private-live-3": [
+          0.0,
+          0.5
+        ],
+        "private-bypass-1": [
+          0.0,
+          0.5
+        ],
+        "odd-live-0": [
+          1.0,
+          0.5
+        ],
+        "odd-live-1": [
+          -1.0,
+          0.5
+        ],
+        "odd-live-3": [
+          1.0,
+          0.5
+        ],
+        "odd-bypass-1": [
+          1.0,
+          0.5
+        ]
+      }
+    },
+    "h2": {
+      "flags": [],
+      "depth": 2,
+      "results": {
+        "same-live-0": [
+          1.0,
+          0.0
+        ],
+        "same-live-1": [
+          -1.0,
+          0.0
+        ],
+        "same-live-3": [
+          1.0,
+          0.0
+        ],
+        "same-bypass-1": [
+          1.0,
+          0.0
+        ],
+        "even-live-0": [
+          1.0,
+          0.5
+        ],
+        "even-live-1": [
+          -1.0,
+          0.5
+        ],
+        "even-live-3": [
+          1.0,
+          0.5
+        ],
+        "even-bypass-1": [
+          1.0,
+          0.5
+        ],
+        "private-live-0": [
+          0.0,
+          0.5
+        ],
+        "private-live-1": [
+          0.0,
+          0.5
+        ],
+        "private-live-3": [
+          0.0,
+          0.5
+        ],
+        "private-bypass-1": [
+          0.0,
+          0.5
+        ],
+        "odd-live-0": [
+          1.0,
+          0.5
+        ],
+        "odd-live-1": [
+          -1.0,
+          0.5
+        ],
+        "odd-live-3": [
+          1.0,
+          0.5
+        ],
+        "odd-bypass-1": [
+          1.0,
+          0.5
+        ]
+      }
+    },
+    "p16": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 0,
+      "equality": 138244,
+      "renewed": 1156,
+      "peak": 512,
+      "max_mean_numerator": 0
+    },
+    "h64": {
+      "flags": [],
+      "depth": 64,
+      "results": {
+        "same-live-0": [
+          1.0,
+          0.0
+        ],
+        "same-live-1": [
+          -1.0,
+          0.0
+        ],
+        "same-live-3": [
+          1.0,
+          0.0
+        ],
+        "same-bypass-1": [
+          1.0,
+          0.0
+        ],
+        "even-live-0": [
+          1.0,
+          0.5
+        ],
+        "even-live-1": [
+          -1.0,
+          0.5
+        ],
+        "even-live-3": [
+          1.0,
+          0.5
+        ],
+        "even-bypass-1": [
+          1.0,
+          0.5
+        ],
+        "private-live-0": [
+          0.0,
+          0.5
+        ],
+        "private-live-1": [
+          0.0,
+          0.5
+        ],
+        "private-live-3": [
+          0.0,
+          0.5
+        ],
+        "private-bypass-1": [
+          0.0,
+          0.5
+        ],
+        "odd-live-0": [
+          1.0,
+          0.5
+        ],
+        "odd-live-1": [
+          -1.0,
+          0.5
+        ],
+        "odd-live-3": [
+          1.0,
+          0.5
+        ],
+        "odd-bypass-1": [
+          1.0,
+          0.5
+        ]
+      }
+    },
+    "p30": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 528,
+      "equality": 138244,
+      "renewed": 1152,
+      "peak": 1024,
+      "max_mean_numerator": 12
+    },
+    "p14": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 68,
+      "equality": 140556,
+      "renewed": 3468,
+      "peak": 768,
+      "max_mean_numerator": 12
+    },
+    "m10": {
+      "flags": [],
+      "targets": 8
+    },
+    "p8": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 0,
+      "equality": 138244,
+      "renewed": 1156,
+      "peak": 512,
+      "max_mean_numerator": 0
+    },
+    "h5": {
+      "flags": [],
+      "depth": 5,
+      "results": {
+        "same-live-0": [
+          1.0,
+          0.0
+        ],
+        "same-live-1": [
+          -1.0,
+          0.0
+        ],
+        "same-live-3": [
+          1.0,
+          0.0
+        ],
+        "same-bypass-1": [
+          1.0,
+          0.0
+        ],
+        "even-live-0": [
+          1.0,
+          0.5
+        ],
+        "even-live-1": [
+          -1.0,
+          0.5
+        ],
+        "even-live-3": [
+          1.0,
+          0.5
+        ],
+        "even-bypass-1": [
+          1.0,
+          0.5
+        ],
+        "private-live-0": [
+          0.0,
+          0.5
+        ],
+        "private-live-1": [
+          0.0,
+          0.5
+        ],
+        "private-live-3": [
+          0.0,
+          0.5
+        ],
+        "private-bypass-1": [
+          0.0,
+          0.5
+        ],
+        "odd-live-0": [
+          -1.0,
+          0.5
+        ],
+        "odd-live-1": [
+          1.0,
+          0.5
+        ],
+        "odd-live-3": [
+          -1.0,
+          0.5
+        ],
+        "odd-bypass-1": [
+          -1.0,
+          0.5
+        ]
+      }
+    },
+    "h128": {
+      "flags": [],
+      "depth": 128,
+      "results": {
+        "same-live-0": [
+          1.0,
+          0.0
+        ],
+        "same-live-1": [
+          -1.0,
+          0.0
+        ],
+        "same-live-3": [
+          1.0,
+          0.0
+        ],
+        "same-bypass-1": [
+          1.0,
+          0.0
+        ],
+        "even-live-0": [
+          1.0,
+          0.5
+        ],
+        "even-live-1": [
+          -1.0,
+          0.5
+        ],
+        "even-live-3": [
+          1.0,
+          0.5
+        ],
+        "even-bypass-1": [
+          1.0,
+          0.5
+        ],
+        "private-live-0": [
+          0.0,
+          0.5
+        ],
+        "private-live-1": [
+          0.0,
+          0.5
+        ],
+        "private-live-3": [
+          0.0,
+          0.5
+        ],
+        "private-bypass-1": [
+          0.0,
+          0.5
+        ],
+        "odd-live-0": [
+          1.0,
+          0.5
+        ],
+        "odd-live-1": [
+          -1.0,
+          0.5
+        ],
+        "odd-live-3": [
+          1.0,
+          0.5
+        ],
+        "odd-bypass-1": [
+          1.0,
+          0.5
+        ]
+      }
+    },
+    "m12": {
+      "flags": [],
+      "targets": 8
+    },
+    "p2": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 0,
+      "equality": 138244,
+      "renewed": 1156,
+      "peak": 512,
+      "max_mean_numerator": 0
+    },
+    "h32": {
+      "flags": [],
+      "depth": 32,
+      "results": {
+        "same-live-0": [
+          1.0,
+          0.0
+        ],
+        "same-live-1": [
+          -1.0,
+          0.0
+        ],
+        "same-live-3": [
+          1.0,
+          0.0
+        ],
+        "same-bypass-1": [
+          1.0,
+          0.0
+        ],
+        "even-live-0": [
+          1.0,
+          0.5
+        ],
+        "even-live-1": [
+          -1.0,
+          0.5
+        ],
+        "even-live-3": [
+          1.0,
+          0.5
+        ],
+        "even-bypass-1": [
+          1.0,
+          0.5
+        ],
+        "private-live-0": [
+          0.0,
+          0.5
+        ],
+        "private-live-1": [
+          0.0,
+          0.5
+        ],
+        "private-live-3": [
+          0.0,
+          0.5
+        ],
+        "private-bypass-1": [
+          0.0,
+          0.5
+        ],
+        "odd-live-0": [
+          1.0,
+          0.5
+        ],
+        "odd-live-1": [
+          -1.0,
+          0.5
+        ],
+        "odd-live-3": [
+          1.0,
+          0.5
+        ],
+        "odd-bypass-1": [
+          1.0,
+          0.5
+        ]
+      }
+    },
+    "p27": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 0,
+      "equality": 138244,
+      "renewed": 1156,
+      "peak": 512,
+      "max_mean_numerator": 0
+    },
+    "p18": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 0,
+      "equality": 282288,
+      "renewed": 0,
+      "peak": 512,
+      "max_mean_numerator": 0
+    },
+    "m11": {
+      "flags": [],
+      "targets": 8
+    },
+    "p12": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 0,
+      "equality": 282288,
+      "renewed": 0,
+      "peak": 512,
+      "max_mean_numerator": 0
+    },
+    "p6": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 0,
+      "equality": 282288,
+      "renewed": 0,
+      "peak": 512,
+      "max_mean_numerator": 0
+    },
+    "m0": {
+      "flags": [],
+      "targets": 8
+    },
+    "p5": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 68,
+      "equality": 140556,
+      "renewed": 3468,
+      "peak": 768,
+      "max_mean_numerator": 12
+    },
+    "m5": {
+      "flags": [],
+      "targets": 8
+    },
+    "strategies": {
+      "flags": [],
+      "local": 0.5,
+      "leaked": 1.0,
+      "perfect": 8,
+      "overrides": 56,
+      "saturated": 8
+    },
+    "m4": {
+      "flags": [],
+      "targets": 8
+    },
+    "p22": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 68,
+      "equality": 140556,
+      "renewed": 3468,
+      "peak": 768,
+      "max_mean_numerator": 12
+    },
+    "m16": {
+      "flags": [],
+      "targets": 1
+    },
+    "p1": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 528,
+      "equality": 138244,
+      "renewed": 1152,
+      "peak": 1024,
+      "max_mean_numerator": 12
+    },
+    "p20": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 0,
+      "equality": 282288,
+      "renewed": 0,
+      "peak": 512,
+      "max_mean_numerator": 0
+    },
+    "h8": {
+      "flags": [],
+      "depth": 8,
+      "results": {
+        "same-live-0": [
+          1.0,
+          0.0
+        ],
+        "same-live-1": [
+          -1.0,
+          0.0
+        ],
+        "same-live-3": [
+          1.0,
+          0.0
+        ],
+        "same-bypass-1": [
+          1.0,
+          0.0
+        ],
+        "even-live-0": [
+          1.0,
+          0.5
+        ],
+        "even-live-1": [
+          -1.0,
+          0.5
+        ],
+        "even-live-3": [
+          1.0,
+          0.5
+        ],
+        "even-bypass-1": [
+          1.0,
+          0.5
+        ],
+        "private-live-0": [
+          0.0,
+          0.5
+        ],
+        "private-live-1": [
+          0.0,
+          0.5
+        ],
+        "private-live-3": [
+          0.0,
+          0.5
+        ],
+        "private-bypass-1": [
+          0.0,
+          0.5
+        ],
+        "odd-live-0": [
+          1.0,
+          0.5
+        ],
+        "odd-live-1": [
+          -1.0,
+          0.5
+        ],
+        "odd-live-3": [
+          1.0,
+          0.5
+        ],
+        "odd-bypass-1": [
+          1.0,
+          0.5
+        ]
+      }
+    },
+    "p4": {
+      "flags": [],
+      "programs": 524288,
+      "outside": 0,
+      "equality": 138244,
+      "renewed": 1156,
+      "peak": 512,
+      "max_mean_numerator": 0
+    }
+  },
+  "audit": {
+    "flags": [],
+    "tests": 4,
+    "counts": {
+      "programs": 16777216,
+      "outside": 1736,
+      "equality": 6168520,
+      "renewed": 39296
+    },
+    "highest_numerator": 12,
+    "mixtures": 129,
+    "proof": 20,
+    "extreme": {
+      "flags": [],
+      "local": 0.5,
+      "leaked": 1.0,
+      "perfect": 8,
+      "overrides": 56,
+      "saturated": 8
+    },
+    "longest": {
+      "flags": [],
+      "depth": 256,
+      "results": {
+        "same-live-0": [
+          1.0,
+          0.0
+        ],
+        "same-live-1": [
+          -1.0,
+          0.0
+        ],
+        "same-live-3": [
+          1.0,
+          0.0
+        ],
+        "same-bypass-1": [
+          1.0,
+          0.0
+        ],
+        "even-live-0": [
+          1.0,
+          0.5
+        ],
+        "even-live-1": [
+          -1.0,
+          0.5
+        ],
+        "even-live-3": [
+          1.0,
+          0.5
+        ],
+        "even-bypass-1": [
+          1.0,
+          0.5
+        ],
+        "private-live-0": [
+          0.0,
+          0.5
+        ],
+        "private-live-1": [
+          0.0,
+          0.5
+        ],
+        "private-live-3": [
+          0.0,
+          0.5
+        ],
+        "private-bypass-1": [
+          0.0,
+          0.5
+        ],
+        "odd-live-0": [
+          1.0,
+          0.5
+        ],
+        "odd-live-1": [
+          -1.0,
+          0.5
+        ],
+        "odd-live-3": [
+          1.0,
+          0.5
+        ],
+        "odd-bypass-1": [
+          1.0,
+          0.5
+        ]
+      }
+    }
+  },
+  "flags": {}
+}
