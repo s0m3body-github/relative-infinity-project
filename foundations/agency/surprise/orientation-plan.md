@@ -1,0 +1,7 @@
+# Challenge the polarity assumption in personal delivery
+
+28 December 2026 UTC. [The first execution check failed](issued/carry.json) at (5,8). I compared K=0 with the population optimum and required both polarities to agree. The frozen command $C=R$ in fact ties pulse type to $R\oplus T\oplus K$. Given an energy return with $K=0$, a miss is certain. Keep this failure. Reconstruct both types independently and pool the conditional miss scores by their actual denominators.
+
+**New prediction after that failure.** An extra private bit is unnecessary to balance the frozen controller. Always command zero at the first return, relabel the internal polarity by $K'=K\oplus R$ and undo that relabelling on the latch and directed actions. Since $R$ is fair and independent of $R\oplus T$, each true polarity now sees the earlier population mixture. Expect both to attain $307/512$ at (5,8) and the pooled first-miss reversal to hold separately in both. The actuator's separate copy still has to work.
+
+Across every initial reserve pair and the four task rates, also construct the best continuation after a fixed paid flip and directed first command. Check that the same relabelling balances the success and survival of those continuations. Compare with full optimization, which may prefer a different first action. Keep the same latch restriction throughout. Match the first reduction's planner fields on every start. No claim for biased or reused reports.
