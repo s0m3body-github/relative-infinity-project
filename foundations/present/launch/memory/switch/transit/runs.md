@@ -48,6 +48,8 @@ PY
 
 ## Simulator checks
 
+The [completed review](regression.json) at `c8e7c91d` passed all 1,073 simulator tests with no skips, errors or unexpected successes. All 59 contracts ran. Both historical preparations and their priority checks retained existing measurement discrepancies, so the final review records a scientific gap. The stage-survival preparation matched all 261 baseline case digests. The ideal preparation matched 258, with the [known arithmetic variants](../../../../../../simulator/lab/arithmetic.md) at the Stanford narrow Bragg phase, three-cloud gravity phase and tungsten source. No assumption replacement received credit.
+
 The four physical studies completed all 383 scheduled entries. The repeated flags for the second-derivative setting refer to the same rejected design. They should not be counted as independent failures of the primary detector. Both individually scored speed forecasts and the subsequent internal and refinement forecasts passed.
 
 The portable review at working revision `c8e7c91d` independently reconstructed all 126 joint passes, both unresolved histories and zero changes in rounded classification. It also checked the earlier failed forecasts. The 140 study tests passed. The two measured reports matched the [preceding clock checkpoint](../regression.json) including their complete report hashes. Each covers 261 cases and 9,284 observations. Both retain 132 joint passes, 83 joint gaps, 33 reference-only passes and 13 candidate-only passes. The three known floating-point differences in the ideal preparation relative to the older register remain visible. These new clock calculations are mathematical tests.
