@@ -1,0 +1,26 @@
+{
+  "title": "Recompute the original decisions with rational weights on unchanged fields",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "present-rescore-run",
+      "grid": {
+        "part": [
+          "tests",
+          "score",
+          "linear",
+          "cubic",
+          "known"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "present-rescore-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}

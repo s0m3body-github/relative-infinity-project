@@ -1,0 +1,27 @@
+{
+  "title": "Recompute the original decisions with rational weights on unchanged fields",
+  "description": "Recompute the original decisions with rational weights on unchanged fields",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "score",
+        "linear",
+        "cubic",
+        "known"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Recompute the original decisions with rational weights on unchanged fields",
+      "module": "foundations.present.launch.link.rescore_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

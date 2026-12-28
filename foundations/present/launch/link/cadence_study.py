@@ -1,4 +1,5 @@
 """Calibrate on integer spacings. Infer age without providing a distance."""
+from fractions import Fraction
 from itertools import product
 import json
 from math import isfinite
@@ -50,10 +51,10 @@ def interpolate(calibration,q,degree):
     knots=range(j,j+degree+1)
     weights=[]
     for a in knots:
-        v=1.
+        v=Fraction(1)
         for b in knots:
             if b!=a:
-                v*=(q/64-a)/(a-b)
+                v*=Fraction(q-64*b,64*(a-b))
         weights.append(v)
     return [round(sum(w*x for w,x in zip(weights,line))) for line in
             zip(*(calibration[a] for a in knots),strict=True)]
