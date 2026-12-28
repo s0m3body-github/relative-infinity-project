@@ -1,0 +1,3 @@
+# Does the sign band survive on the same input?
+
+**28 December 2026 · Adaptive follow-up after the 241.5 and 242 cases at pitches 1/16 and 1/32 in the [first scan](split-plan.md).** At 241.5 the total matter momentum is still negative on the coarser of those grids. At 242 the finer grid has already lost the negative sign of the central momentum during the first window. Retain the original half-unit criterion. Test 241.625, 241.750 and 241.875 at 1/16, 1/32 and 1/64, plus the 241.5 control at 1/64. Only the durations are new. Keep both windows, all radii, strict sign tests, energy account and margin against the total momentum residual. Predict that 241.625 will give opposite signs on all three grids. No claim of an interval between the samples.
