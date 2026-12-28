@@ -30,6 +30,8 @@ The second experiment reused both grids from [the previous two-contact data](../
 
 ## Numerical checks and reproduction
 
+The [portable checks](portable.json) at working revision `8ba903eb` independently reconstructed the two new contracts. At nominal speed, matching by effective phase gave maximum continuous discrepancies of 0.593112, 0.590351 and 0.589252 in order of increasing resolution. The second experiment uses a wait of $h$ for the positive shift and $T-h$ for the negative shift in its ordinary control. The first uses $T+h$ and $T-h$. The extra free period at nominal speed preserves spring phase, while changing the time the first mark must be held. The portable verifier reconstructed the signed sums for all 256 archived history and pitch combinations and checked the two sets of Fourier moments.
+
 Independent integration of the harmonic return differed from the analytic time by less than 2e-11. The mechanical trials used a position integrator at 1/1024 and 1/2048 and an individual-parts integrator in time. The comparison included the free transverse motion before entry. The maximum discrepancies were below 0.000061 for travel and 0.000022 for delayed copies. Energy defects stayed below 0.000025 and 0.000012, respectively. Neither study encountered conflicting integer marks across fine solvers. These are numerical checks on the given data. They supply no continuum error bound or physical calibration uncertainty.
 
 For independent verification in a scheduled job or an external checkout, use the repository root.

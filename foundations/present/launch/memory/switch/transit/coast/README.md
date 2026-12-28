@@ -25,6 +25,8 @@ The first seven rows had no errors at nominal speed. All their remaining nominal
 
 At nominal speed the shaped and delayed pairs differed on just two coarse decisions and agreed on both finer meshes. The labels of the two ports matter. The earlier arrival sees the negative phase shift while the first shaped contact targets the positive derivative. A comparison in physical wire order can show very different individual words even when the agreement gate gives the same answer.
 
+The [independent replay](portable.json) matched positive shift to positive shift. The delayed and shaped pairs were right on **exactly the same 113 histories** across all nine settings. Yet at nominal speed their two marks differed on 31, 27 and 28 of 128 histories, respectively, in order of increasing resolution. Even on the finest mesh, where all final decisions agreed, a later read of the stored marks could distinguish the instruments.
+
 On the previous error at 53.40625 and +0.072 the delayed pair abstained at both pitches. At 53.1875 and +0.075 it abstained on all seven pitches, losing the one correct result along with the six errors. Giving the shaped pair the compensating phases restored the six mistakes. On the new histories simply reversing the two arrival phases of the shaped contacts increased blanks from 2 to 37 at pitch 1/64 and from 3 to 37 at both finer pitches.
 
 ## A shorter wait leaves a trace
