@@ -47,6 +47,8 @@ For [monitoring one's own computation](../foundations/agency/deliberation/README
 
 When an observer [pays to learn which line it controls](../foundations/agency/reasons/README.md), record changes on matched preparations separately from changes in the marginal rate. Erasing a report can leave a useful record in the random draw that selected the probe. Substitute each learned record separately before replacing both. Two errors may cancel. Distinguish a missing actuator, an actuator with no effect and one whose effect the controller has yet to learn.
 
+On [one irreversible lifetime](../foundations/agency/lifetime/README.md), reaching the next decision is itself evidence. A resource level can carry a record and a refill can erase it. Pool histories at the actual accessible record before optimizing the next action. Include early losses in every population denominator and compare survival by initial type. A change in the composition of survivors can mimic individual learning.
+
 In the [three-detector example](../foundations/local_dynamics/entanglement/connectivity/choice/coalition/README.md), neither receiver can infer the sender's setting from its own sign. Their agreement rate depends on that setting. For a no-signalling claim, test the distribution of **every accessible joint record** against changes in settings outside that group, including any accessible apparatus state. State which separations and time windows the claim covers.
 
 ## One evolution, three questions

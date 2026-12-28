@@ -1,0 +1,37 @@
+{
+  "title": "Control for changing composition of survivors and pay for the first retained record",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-survivors-run",
+      "grid": {
+        "part": [
+          "tests",
+          "hit00",
+          "hit01",
+          "hit10",
+          "hit11",
+          "all00",
+          "all01",
+          "all10",
+          "all11",
+          "none00",
+          "none01",
+          "favoured",
+          "forgot",
+          "saved",
+          "report",
+          "constant"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-survivors-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

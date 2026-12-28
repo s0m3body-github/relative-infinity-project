@@ -18,6 +18,8 @@ Use five separate questions. What can this observer predict? Does the complete p
 
 ## What the simulator found
 
+[Can survival look like learning?](lifetime/README.md) A learner pays for information from its own finite reserve and can risk losing its first round to improve its chance of reaching the eighth. Two strategies give nearly identical average survival. One leaves the two wiring types equally represented, while the other selects strongly for one type. Count every birth and compare both types separately before crediting individual learning.
+
 [When is it worth learning what you control?](reasons/README.md) A finite controller learns how to spend a diagnostic unit from the energy reserve needed to keep its memory working. A shortage can make the same test too expensive, useful or unnecessary. To test Hajduch's proposed capacity to influence available controls, substitute a learned record with the actuator connected, then disconnect it. With zero available options the capacity remains untested. Returning a mark is a supplied criterion.
 
 [Can a learner detect control over its own computation?](deliberation/README.md) Changing the order of evidence changes tentative answers while every completed prediction and learning update stays fixed. A duplicate can reproduce all ordinary judgements while ignoring the record on display. A learner with one internal probe can [discover which line matters](deliberation/control.md) and use it. A shared tape can also refresh each action while preserving an earlier quantum correlation. These checks distinguish causal control, source information and task performance.

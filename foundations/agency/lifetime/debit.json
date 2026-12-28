@@ -1,0 +1,428 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/lifetime/boundary_study.py": "1a7d897218513919cb58b0ea6e2630de0477994430bcacb54d7c119d4af9712c",
+    "foundations/agency/lifetime/__init__.py": "1249c5dd311e0b63e13f3d9299bd49c454c97b1a3e746c0008fe58ea075267f0",
+    "foundations/agency/lifetime/protocol.md": "a28e695c775ac324055aeb8ea5d6971a68c1b45623957dd69a7bf449997ff108",
+    "foundations/agency/lifetime/batch.py": "2902ec7be771f72f4f8b65a5398e25f36e7b2b3f9f635165a075eb17e580e5c2",
+    "foundations/agency/lifetime/boundary-plan.md": "f08591d159786028b4a9dc1f112fe64c7c07e92e224aa85a767f8d5758bb3d3f",
+    "foundations/agency/lifetime/cell.py": "7acf7d7705eb48a85eb896e6eb95bedd0c4669fe8434438c6793199d085d064c",
+    "foundations/agency/lifetime/mark.py": "4e63e07bca609b32c315121734fe2ea6b3ea31d854c3a005aa7993fbd8baf64f",
+    "foundations/agency/lifetime/boundary.py": "08e1ee2336c9f5d2eb40bc402fcab737dc0830e4ac47406651d7f7ac3ca16c44",
+    "foundations/agency/lifetime/test_boundary.py": "658bad77608b7beff3621fcd4aae16cce2d9faf5d95bd60b454c34c86da1746e",
+    "rip_queue/studies/agency-debit.json": "ed000123eb3372a37c3630c2059e78678e34c5e056400589fec14d613e15a6a9",
+    "rip_queue/recipes/agency-debit-run.json": "37caae722dc387fcd3de6bf5f4936b1bc731d1bb98586387cfb9348b3cde6f26",
+    "rip_queue/recipes/agency-debit-score.json": "88ee6e6c380c1cb4cd0d26e301b8c157f429ae20b967fca7c77f1b33393f7ed2"
+  },
+  "inputs": {
+    "09efa54e1c374cbda32035b5c0677824": "47893433950c004803b8f1946f110a1049ab2ff2f4dba5b83c5db908fb2a02d8",
+    "0a9a3da2ed3d4129a42a389ce3548b17": "dfbdfcea4d303c06b970e1aac5e1ed24040469a9fd4aaab46371c42bc1495f6d",
+    "148769b5996e4e58b3519e83571c7777": "ac89637732cf1edaba486436985f2cc27f1ab4d9e4682d47e8c1acf00b535237",
+    "2ad1a929c68f453c944b4b85373b7d1d": "389f694c6991d8d36d248271c64812ddc87514510d91f31e6d6a1507f4853123",
+    "320be4395b7545aa86e0461f3cac6dc1": "36cb21022e346b992f9ad364396303711587b2c944a918ff108882d25051cd42",
+    "3f830a4856b94cfc96dcfaff37865bb5": "4ec6d4730021dba6ce99c9ff2bdf19547543e09319aa2f670da9075038d8204a",
+    "4a25b10ef9ae4967a1c55450177c81ea": "7bc4288ff3854d005413fe378b52580c3558fae413c2f36bd292ab64be3396b9",
+    "5a5671a0d7df474aa8f5ec1558db8c13": "8680e2422e76fc3aa6517efb78866c533a268555e3a1886452de8b788b1d6911",
+    "5a873f78e3c64327b5e2f133243d3a94": "d8cd4c906ad81fdfaf77c5f183fa662e6cf8fee01ddf8380b243841a710ecd2e",
+    "75f11e6a3aab420cb7984a13817a2c69": "495e321e9fd9d511ee288ebd463c6fb767ea781010dfc5e3b11b7e21a43abdc6",
+    "7860aeab57714eb688235b1efd795801": "5106919b4024f3363c5efd71667ababf623f07263377b040c4061885f484754c",
+    "7bdddbac926f49c7a18564be51c61089": "2ba298459860947f247c9e771fd2846cbdad61ee3e0643c5e8391a37cdd0d3a8",
+    "8c8be064e81f440c9d7dbf00d4b2da25": "d81093566ce5f7c6d116d0ff7fe3f785b2c88d4c823460365a267aea8a16ab56",
+    "978bf4b8a3054e10846ed9ff73de12f1": "e48540e14b8c2f70ec0bc48f67284c73be7b4f80e80820d0b8468ea80ce0b2f5",
+    "9c37d65f2d474cc8bd8cdbcf00626858": "7caa511fd2f5a2d56a7e7cd0ec8d36f8e07c0dac4d7381beb4817aac6b6e57c0",
+    "a64c17963a6546b2b974e9973d21e057": "878450b4fc237f3f52d8603f001d0c6bb01da856f8d585e11d2d522418af338b",
+    "a76214b6603043838bf03bb37fa7eb78": "1701a7b4052655915b41598486aa8ee029a2a44a02f6e294e83e9a54ee98e015",
+    "a8ff8cd0ae7d40d1aa9446ac126c5884": "ba883732978ec7df63084fc2f578a6e9b44640ce6d54d002525a88ff43115abf",
+    "ad9748d4d126456f99fbfcdc90a3a093": "7c34bdce28ce8005a63ebceaa18e6c45728967589d01ef3c31240c5c57d745d6",
+    "b4d689bdb3354bd9b322b26f4b943878": "61ef3268c0d1d54edc0a280191cc1581d98c60cde5a148e640ea9296520d18e4",
+    "c1cac95262904192b27441bacf106694": "58431f6ca7d078c8c747803fa98c61677630a18ff504fceacc50dd3757f951f9",
+    "c60196323f3642219cb0dad51834efa6": "27b233322db6b0d1ae610072048b18107808fb761a9d2f24f4784f2edc6c6763",
+    "d1e6c6fa583c4278b24de1a9f37a0856": "4dd099993c49502225b958cff93f84ff86f54b841fcabd583a3410bd4a6e117d",
+    "e42b6e47422d4d0fa6c43786e0452ed1": "8d5b0f23968720c614086ab0ec6a19ae6f7dabd16b704be2a665487f6e565e2e",
+    "ef87a10588a04843b531ad9b7ed2c333": "c5e139ddc87139cbf962a1b79ff5a801af598c1d3575d536fee603796801dfcf",
+    "f475acc422a9482983c9c85b525cb312": "66d7aa781f8ef5d4c4dddcfb8971ddf806faf137e8fc5fbcd713ba106602f0e5"
+  },
+  "results": {
+    "c15": {
+      "flags": [],
+      "scenarios": [
+        [
+          "1/98",
+          "1/13"
+        ]
+      ],
+      "best": "23/32",
+      "expense": "0",
+      "cheap": "23/32",
+      "cost": "21/128"
+    },
+    "c4": {
+      "flags": [],
+      "scenarios": [
+        [
+          "0",
+          "7/72"
+        ]
+      ],
+      "best": "23/32",
+      "expense": "0",
+      "cheap": "141179/196608",
+      "cost": "21/128"
+    },
+    "c23": {
+      "flags": [],
+      "scenarios": [
+        [
+          "1/2",
+          "1"
+        ]
+      ],
+      "best": "23/32",
+      "expense": "0",
+      "cheap": "1409/2048",
+      "cost": "21/128"
+    },
+    "c16": {
+      "flags": [],
+      "scenarios": [
+        [
+          "1/98",
+          "7/72"
+        ]
+      ],
+      "best": "23/32",
+      "expense": "0",
+      "cheap": "141179/196608",
+      "cost": "21/128"
+    },
+    "c3": {
+      "flags": [],
+      "scenarios": [
+        [
+          "0",
+          "1/13"
+        ]
+      ],
+      "best": "76601/106496",
+      "expense": "27/128",
+      "cheap": "23/32",
+      "cost": "21/128"
+    },
+    "c5": {
+      "flags": [],
+      "scenarios": [
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "best": "23/32",
+      "expense": "0",
+      "cheap": "1409/2048",
+      "cost": "21/128"
+    },
+    "c1": {
+      "flags": [],
+      "scenarios": [
+        [
+          "0",
+          "1/144"
+        ]
+      ],
+      "best": "11815/16384",
+      "expense": "27/128",
+      "cheap": "283541/393216",
+      "cost": "21/128"
+    },
+    "c24": {
+      "flags": [],
+      "scenarios": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1/98",
+          "7/72"
+        ]
+      ],
+      "best": "23/32",
+      "expense": "0",
+      "cheap": "5909/8192",
+      "cost": "21/128"
+    },
+    "c20": {
+      "flags": [],
+      "scenarios": [
+        [
+          "1/2",
+          "7/144"
+        ]
+      ],
+      "best": "23/32",
+      "expense": "0",
+      "cheap": "282995/393216",
+      "cost": "21/128"
+    },
+    "c11": {
+      "flags": [],
+      "scenarios": [
+        [
+          "1/196",
+          "1"
+        ]
+      ],
+      "best": "23/32",
+      "expense": "0",
+      "cheap": "1409/2048",
+      "cost": "21/128"
+    },
+    "c19": {
+      "flags": [],
+      "scenarios": [
+        [
+          "1/2",
+          "1/144"
+        ]
+      ],
+      "best": "23/32",
+      "expense": "0",
+      "cheap": "283541/393216",
+      "cost": "21/128"
+    },
+    "c9": {
+      "flags": [],
+      "scenarios": [
+        [
+          "1/196",
+          "1/13"
+        ]
+      ],
+      "best": "23/32",
+      "expense": "0",
+      "cheap": "23/32",
+      "cost": "21/128"
+    },
+    "c10": {
+      "flags": [],
+      "scenarios": [
+        [
+          "1/196",
+          "7/72"
+        ]
+      ],
+      "best": "23/32",
+      "expense": "0",
+      "cheap": "141179/196608",
+      "cost": "21/128"
+    },
+    "c0": {
+      "flags": [],
+      "scenarios": [
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "best": "5909/8192",
+      "expense": "21/128",
+      "cheap": "5909/8192",
+      "cost": "21/128"
+    },
+    "c6": {
+      "flags": [],
+      "scenarios": [
+        [
+          "1/196",
+          "0"
+        ]
+      ],
+      "best": "11797/16384",
+      "expense": "21/128",
+      "cheap": "5909/8192",
+      "cost": "21/128"
+    },
+    "c17": {
+      "flags": [],
+      "scenarios": [
+        [
+          "1/98",
+          "1"
+        ]
+      ],
+      "best": "23/32",
+      "expense": "0",
+      "cheap": "1409/2048",
+      "cost": "21/128"
+    },
+    "c21": {
+      "flags": [],
+      "scenarios": [
+        [
+          "1/2",
+          "1/13"
+        ]
+      ],
+      "best": "23/32",
+      "expense": "0",
+      "cheap": "23/32",
+      "cost": "21/128"
+    },
+    "c12": {
+      "flags": [],
+      "scenarios": [
+        [
+          "1/98",
+          "0"
+        ]
+      ],
+      "best": "23/32",
+      "expense": "0",
+      "cheap": "5909/8192",
+      "cost": "21/128"
+    },
+    "c18": {
+      "flags": [],
+      "scenarios": [
+        [
+          "1/2",
+          "0"
+        ]
+      ],
+      "best": "23/32",
+      "expense": "0",
+      "cheap": "5909/8192",
+      "cost": "21/128"
+    },
+    "c2": {
+      "flags": [],
+      "scenarios": [
+        [
+          "0",
+          "7/144"
+        ]
+      ],
+      "best": "11797/16384",
+      "expense": "27/128",
+      "cheap": "282995/393216",
+      "cost": "21/128"
+    },
+    "c22": {
+      "flags": [],
+      "scenarios": [
+        [
+          "1/2",
+          "7/72"
+        ]
+      ],
+      "best": "23/32",
+      "expense": "0",
+      "cheap": "141179/196608",
+      "cost": "21/128"
+    },
+    "c14": {
+      "flags": [],
+      "scenarios": [
+        [
+          "1/98",
+          "7/144"
+        ]
+      ],
+      "best": "23/32",
+      "expense": "0",
+      "cheap": "282995/393216",
+      "cost": "21/128"
+    },
+    "c13": {
+      "flags": [],
+      "scenarios": [
+        [
+          "1/98",
+          "1/144"
+        ]
+      ],
+      "best": "23/32",
+      "expense": "0",
+      "cheap": "283541/393216",
+      "cost": "21/128"
+    },
+    "tests": {
+      "tests": 2,
+      "flags": []
+    },
+    "c8": {
+      "flags": [],
+      "scenarios": [
+        [
+          "1/196",
+          "7/144"
+        ]
+      ],
+      "best": "23/32",
+      "expense": "0",
+      "cheap": "282995/393216",
+      "cost": "21/128"
+    },
+    "c7": {
+      "flags": [],
+      "scenarios": [
+        [
+          "1/196",
+          "1/144"
+        ]
+      ],
+      "best": "5897/8192",
+      "expense": "27/128",
+      "cheap": "283541/393216",
+      "cost": "21/128"
+    }
+  },
+  "audit": {
+    "flags": [],
+    "tests": 2,
+    "endpoint": {
+      "flags": [],
+      "scenarios": [
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "best": "5909/8192",
+      "expense": "21/128",
+      "cheap": "5909/8192",
+      "cost": "21/128"
+    },
+    "interior": {
+      "flags": [],
+      "scenarios": [
+        [
+          "0",
+          "1/144"
+        ]
+      ],
+      "best": "11815/16384",
+      "expense": "27/128",
+      "cheap": "283541/393216",
+      "cost": "21/128"
+    },
+    "coefficient": {
+      "flags": [],
+      "scenarios": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1/98",
+          "7/72"
+        ]
+      ],
+      "best": "23/32",
+      "expense": "0",
+      "cheap": "5909/8192",
+      "cost": "21/128"
+    }
+  },
+  "flags": {}
+}
