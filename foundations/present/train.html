@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One flash, two histories · Relative Infinity</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#132f35;font:16px/1.48 system-ui,sans-serif}
+main{max-width:1090px;margin:auto;padding:3.5vw}header{border-top:5px solid #16383e}
+header small{display:block;color:#076959;letter-spacing:.14em;font-weight:750;margin:20px 0}
+h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.07;letter-spacing:-.03em}
+h1{font-size:clamp(38px,6vw,72px);margin:0}h2{font-size:28px;margin:0 0 16px}
+p{max-width:75ch}header p{font-size:18px;margin:16px 0 30px}
+article{display:grid;grid-template-columns:1.15fr 1fr;gap:16px}section{background:white;border:1px solid #d5dad3;border-radius:12px;padding:20px;min-width:0}
+section:last-child{grid-column:1/-1}small{color:#486068}input{position:absolute;opacity:0;width:1px}
+label{cursor:pointer;display:inline-block;padding:8px 11px;background:#edf2ef;border-radius:7px;margin:0 3px 6px 0;font-weight:600}
+input:checked+label{background:#056455;color:white}input:focus-visible+label{outline:3px solid #ed922a;outline-offset:2px}
+figure{margin:10px 0 0}figure,output,aside{display:none}
+#p:checked~.p,#t:checked~.t,#b:checked~.b,#direct:checked~.direct,#A:checked~.A,#B:checked~.B,#rigid:checked~.rigid,#reset:checked~.reset,
+#s0:checked~.s0,#s1:checked~.s1,#s2:checked~.s2,#s3:checked~.s3,#s4:checked~.s4{display:block}
+svg{display:block;width:100%;margin-bottom:10px;background:#102f36;border-radius:8px}
+text{font:18px system-ui;fill:#fff}path{stroke:#778f96;stroke-width:1.5;fill:none;stroke-dasharray:6 6}
+polyline{stroke:#ffca76;stroke-width:4;stroke-linejoin:round;fill:none}circle{fill:#fff}
+output{padding:10px 0}strong{font-variant-numeric:tabular-nums}output strong{display:block;color:#076451;font-size:clamp(26px,3vw,38px)}
+output div{border-top:1px solid #dae1de;margin:9px 0;padding-top:12px;font-variant-numeric:tabular-nums}
+aside{padding:12px;background:#eff6f1;margin:10px 0;border-left:3px solid #087c67}footer{margin-top:20px;color:#49626b;font-size:14px}
+@media(max-width:780px){article{display:block}section{margin-bottom:14px;padding:15px}}
+</style>
+<main>
+<header><small>RELATIVE INFINITY™ &nbsp; / &nbsp; THE OBJECTIVE PRESENT</small>
+<h1>One flash, two histories</h1>
+<p>Two clock pairs share the same walls of a 299.792458 m train. One pair reports the rear impact first. The other reports the front impact first. Which change reverses the numbers?</p></header>
+<article>
+<section>
+<h2>1 &nbsp; Change the frame</h2>
+<p>Time runs up the page. The gold lines follow the light. The dashed lines follow the walls and centre.</p>
+<input id="p" type="radio" name="chart" checked><label for="p">Platform</label>
+<input id="t" type="radio" name="chart"><label for="t">Train</label>
+<input id="b" type="radio" name="chart"><label for="b">Other platform</label>
+<figure class="p"><svg viewBox="0 0 540 350" aria-label="Rear impact first in platform time" role="img">
+<path d="M190 302l150 -250 M270 302l150 -250 M350 302l150 -250"/>
+<polyline points="270,302 220,252 420,52 470,102 270,302"/>
+<circle cx="220" cy="252" r="6"/><circle cx="470" cy="102" r="6"/>
+<text x="66" y="249">Rear 0.25</text><text x="400" y="137">Front 1.00</text><text x="351" y="32">Return 1.25</text><text x="237" y="332">Flash 0</text></svg>
+<figcaption>The train moves at +0.6 c. The rear wall meets the light first.</figcaption></figure>
+<figure class="t"><svg viewBox="0 0 540 350" aria-label="The impacts coincide in train time" role="img">
+<path d="M170 302V52 M270 302V52 M370 302V52"/>
+<polyline points="270,302 170,202 270,102 370,202 270,302"/>
+<circle cx="170" cy="202" r="6"/><circle cx="370" cy="202" r="6"/>
+<text x="59" y="207">Rear 0.50</text><text x="386" y="207">Front 0.50</text><text x="216" y="81">Return 1.00</text><text x="237" y="332">Flash 0</text></svg>
+<figcaption>The train is at rest. The two impacts are simultaneous in this chart.</figcaption></figure>
+<figure class="b"><svg viewBox="0 0 540 350" aria-label="Front impact first in the second platform time" role="img">
+<path d="M190 302l-150 -250 M270 302l-150 -250 M350 302l-150 -250"/>
+<polyline points="270,302 70,102 120,52 320,252 270,302"/>
+<circle cx="70" cy="102" r="6"/><circle cx="320" cy="252" r="6"/>
+<text x="25" y="137">Rear 1.00</text><text x="343" y="249">Front 0.25</text><text x="64" y="32">Return 1.25</text><text x="237" y="332">Flash 0</text></svg>
+<figcaption>The train moves at −0.6 c. The front wall meets the light first.</figcaption></figure>
+</section>
+<section>
+<h2>2 &nbsp; Choose the clocks</h2>
+<p>Keep the light paths fixed. Each wall samples every local display at the same impact.</p>
+<input id="A" name="pair" type="radio" checked><label for="A">Pair A</label>
+<input id="B" name="pair" type="radio"><label for="B">Pair B</label>
+<input id="direct" name="pair" type="radio"><label for="direct">Initialized</label>
+<input id="rigid" name="pair" type="radio"><label for="rigid">Rigid</label>
+<input id="reset" name="pair" type="radio"><label for="reset">Reset</label>
+<output class="A">Front minus rear<strong>+0.600000 µs</strong><div>Rear 6.200000 · Front 6.800000</div>Identical accelerations on the first platform. The front display is ahead at impact.</output>
+<output class="B">Front minus rear<strong>−0.600000 µs</strong><div>Rear 6.800000 · Front 6.200000</div>Identical decelerations on the other platform. The rear display is ahead at impact.</output>
+<output class="direct">Front minus rear<strong>+0.600000 µs</strong><div>Rear 0.200000 · Front 0.800000</div>Zero displays on the first platform’s slice through emission. No acceleration is needed.</output>
+<output class="rigid">Front minus rear<strong>+0.693147 µs</strong><div>Rear 6.153426 · Front 6.846574</div>Acceleration keeps the proper length fixed. The clocks accumulate different counts during the boost.</output>
+<output class="reset">Front minus rear<strong>0.000000 µs</strong><div>Rear 6.500000 · Front 6.500000</div>A pulse from the centre resets both displays after the boost.</output>
+<small>All times in microseconds. The plotted times locate events. The stored numbers belong to physical clocks.</small>
+</section>
+<section>
+<h2>3 &nbsp; Inspect an objective instant</h2>
+<p>This independent view always uses the first platform as the proposed present and the directly initialized clocks. Choose an inspection time in microseconds.</p>
+<input id="s0" name="slice" type="radio"><label for="s0">0</label>
+<input id="s1" name="slice" type="radio" checked><label for="s1">0.25</label>
+<input id="s2" name="slice" type="radio"><label for="s2">1.00</label>
+<input id="s3" name="slice" type="radio"><label for="s3">1.25</label>
+<input id="s4" name="slice" type="radio"><label for="s4">1.5625</label>
+<aside class="s0"><strong>Every display reads 0.00.</strong> The centre emits two pulses. No detector has sampled a clock.</aside>
+<aside class="s1"><strong>Every display reads 0.20.</strong> The rear detector latches 0.20. No signal has returned to the centre.</aside>
+<aside class="s2"><strong>Every display reads 0.80.</strong> The front detector latches 0.80. The rear record still says 0.20. The centre has heard neither echo.</aside>
+<aside class="s3"><strong>Every display reads 1.00.</strong> Both optical echoes reach the centre. Both data packets are still travelling.</aside>
+<aside class="s4"><strong>Every display reads 1.25.</strong> The centre receives 0.20 from the rear and 0.80 from the front. It can now compare them.</aside>
+<small>Each wall takes 0.125 µs to store the sample and waits another 0.125 µs before transmitting. Immediate reflections travel separately.</small>
+</section></article>
+<footer>Relative Infinity™ · Ideal flat-space model · 28 December 2026 · Values from the train study. This comparison assumes the clock law. A physically privileged frame remains a conjecture.</footer>
+</main></html>
