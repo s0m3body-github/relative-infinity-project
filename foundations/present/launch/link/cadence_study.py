@@ -74,6 +74,14 @@ def score(bank,observation,age,indices):
     return [guess,candidates[1-age][0]-candidates[age][0],*candidates]
 
 
+def cohort(s,x,c):
+    if s=="2":
+        return "other_step"
+    if c!="full":
+        return "half_start" if c=="half" else c
+    return "whole" if x%4==0 else "half" if x%2==0 else "reserved"
+
+
 def review(rows):
     flags=[]
     def record(k,m):
@@ -88,9 +96,7 @@ def review(rows):
             continue
         _,s,x,c=k.split("_")
         x=int(x)
-        group=("whole" if x%4==0 else "half" if x%2==0 else "reserved") if c=="full" else c
-        if s=="2":
-            group="other_step"
+        group=cohort(s,x,c)
         decisions[k]={}
         for d,mode in ((3,"cubic"),(1,"linear"),(3,"known")):
             table=banks[d]

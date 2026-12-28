@@ -1,0 +1,31 @@
+{
+  "title": "Challenge the 64 successful age decisions with one-unit detector errors",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "present-margin-run",
+      "grid": {
+        "part": [
+          "tests",
+          "cohorts",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "present-margin-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
