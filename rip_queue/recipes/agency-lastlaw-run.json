@@ -1,0 +1,47 @@
+{
+  "title": "Learn when to stop testing under a shared deadline",
+  "description": "Learn when to stop testing under a shared deadline",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "f17",
+        "j17",
+        "l17",
+        "f18",
+        "j18",
+        "l18",
+        "f19",
+        "j19",
+        "l19",
+        "f20",
+        "j20",
+        "l20",
+        "f21",
+        "j21",
+        "l21",
+        "f22",
+        "j22",
+        "l22",
+        "f23",
+        "j23",
+        "l23",
+        "f24",
+        "j24",
+        "l24"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate local observations and controls",
+      "module": "foundations.agency.calibration.stop_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

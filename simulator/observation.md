@@ -59,6 +59,8 @@ When [consulting an environmental record](../foundations/agency/retrieval/README
 
 When [testing the value of remembering a command's consequences](../foundations/agency/reliance/README.md), keep selective survival as evidence in the control. Replace the input to memory only after actuation. Test both a frozen controller and one redesigned for the reduced record. A movement that changes no decision in isolation can matter jointly with another movement. Specify the permitted dates and which other copies can survive.
 
+When [calibrating an uncertain control](../foundations/agency/calibration/README.md), distinguish learning its current setting from learning how that setting changes. Reset the setting while keeping its production law. Charge every calibration slot and test load. Compare the best decisions at the same deadline. For two mechanisms with equal adjacent records, move a waiting interval between the samples without increasing the time budget.
+
 In the [three-detector example](../foundations/local_dynamics/entanglement/connectivity/choice/coalition/README.md), neither receiver can infer the sender's setting from its own sign. Their agreement rate depends on that setting. For a no-signalling claim, test the distribution of **every accessible joint record** against changes in settings outside that group, including any accessible apparatus state. State which separations and time windows the claim covers.
 
 ## One evolution, three questions

@@ -56,4 +56,4 @@ The [all-horizon proof](math.md#why-three-persistent-states-suffice-at-a-static-
 
 The initial belief, dynamics, goal, clock, prepared stations and policy design are supplied. The receiver uses its own consequences during one life. An external solver designs the tables. The controller does not learn the physical law from scratch. Predetermined private tickets matched the tested histories. The experiment cannot identify the fundamental source of uncertainty or establish subjective experience.
 
-The next challenge is to make the cost of obtaining the drift calibration part of the lifetime. Give the same receiver several plausible environments, charge for observations and keep the forecast frozen until the receiver commits. A robust policy may simply wait. That outcome would constrain the value of this mechanism.
+The [calibration study](../calibration/README.md) gives the same receiver two possible environments and charges for observations within one lifetime. It tests evidence about the law alone by replacing the actual sign before deployment.

@@ -18,6 +18,8 @@ Use five separate questions. What can this observer predict? Does the complete p
 
 ## What the simulator found
 
+[Can a receiver learn when to trust its controls?](calibration/README.md) Test loads can reveal how a control changes even when the sign is replaced before deployment. At one deadline, the best bit to identify the producer loses the entire survival gain. Moving one idle slot distinguishes a memory fault from a changing environment.
+
 [Can one memory change whether a risk is worth taking?](reliance/README.md) In one calibrated 18-round task, a receiver can improve survival by remembering a movement at round 15. Access to all 17 other movements together cannot replace it. Other preparations need several observations together. The gains are small and sensitive to calibration.
 
 [Can a receiver know when to trust its own control?](retrieval/README.md) Three devices guess the same actuator setting equally well. A signal reporting whether a gate opened doubles the survival gain on a completed trip, even though it reveals no polarity by itself. A separate two-pass experiment cancels an unknown reversal without measuring it.
