@@ -1,0 +1,38 @@
+{
+  "id": "present-spectrum.v1",
+  "study": "present-spectrum",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Synthesize a trace-free signed response and record finite-coupling departures.",
+  "protocol": "foundations/present/launch/memory/switch/spectrum-plan.md",
+  "receipt": "foundations/present/launch/memory/switch/spectrum-push.json",
+  "archive": "foundations/present/launch/memory/switch/spectrum.json",
+  "sha256": "b939621e30df68ab3f2d308f9c7a88022e1f5e9899880e8d4889a126a8c40853",
+  "publication": "foundations/present/launch/memory/switch/README.md",
+  "requires": [
+    "present-return.v1"
+  ],
+  "assumptions": [
+    "work-harmonics.v12",
+    "trace-free-fit.v12"
+  ],
+  "inputs": [
+    "foundations/present/launch/memory/audit.json",
+    "foundations/present/launch/memory/memory.json",
+    "foundations/present/launch/memory/switch/return.json",
+    "foundations/present/launch/memory/twins.json",
+    "foundations/present/launch/memory/work.json"
+  ],
+  "resources": {
+    "components": "One mass and a static stiffness with up to 17 spatial harmonics",
+    "preparation": "Two aligned central phases after zero or seven units of isolated evolution. Retain the emitted material.",
+    "precision": "Energy meter resolution 1e-10. Use the same 136 calibration releases.",
+    "energy": "Keep the first switch credit separate. The nominal kinetic allocation is 1e-5. Recharging is open.",
+    "duration": "One common free period of eight pi",
+    "robustness": "Speed, reversal, reserve, action-only target and small gain",
+    "reuse": "Fresh release per trial. Preserve the final physical inputs for subsequent interventions."
+  },
+  "expected_review_flags": [
+    "spectrum forecast"
+  ]
+}

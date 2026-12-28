@@ -1,0 +1,31 @@
+{
+  "id": "present-twins.v1",
+  "study": "present-twins",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Compare an arbitrary matched phase per reference pair with deliberately detuned references.",
+  "protocol": "foundations/present/launch/memory/pair-plan.md",
+  "receipt": "foundations/present/launch/memory/pair-push.json",
+  "archive": "foundations/present/launch/memory/twins.json",
+  "sha256": "9144127e6aa0dc310201232fe72d4fa6d14c9f645a687d7c88ab9774ebe5188e",
+  "publication": "foundations/present/launch/memory/README.md",
+  "requires": [
+    "present-hold.v1"
+  ],
+  "assumptions": [
+    "matched-springs.v12"
+  ],
+  "inputs": [
+    "foundations/present/launch/memory/hold.json",
+    "foundations/present/launch/memory/memory.json"
+  ],
+  "resources": {
+    "components": "Eight signals with up to eight precharged references",
+    "preparation": "Two aligned central phases after zero or seven units of isolated evolution. Retain the emitted material.",
+    "precision": "Detector components rounded at 1e-5. Store raw releases separately.",
+    "energy": "Count the spring energy and local release work. Processing and readout costs remain open.",
+    "duration": "Arbitrary matched hold or an explicit wait of 4,096",
+    "robustness": "Unmatched rates, outside strengths, undriven and erased signals",
+    "reuse": "Fresh release per trial. Preserve the final physical inputs for subsequent interventions."
+  }
+}

@@ -4,6 +4,7 @@ from math import isclose
 from .binding import frames, interval, metric, pitch, splitting, stability, stress, transport
 from . import bound, cavity, collective, dressing, maxwell, radial, receiver, shell, signals, transverse
 from .catalogue import ROOT, read
+from .clock_memory import CHECKS as CLOCK_STUDIES
 from .ions import clocks
 from .validation import compare
 
@@ -57,7 +58,7 @@ def microwave(data):
 
 
 FRESH = {"emitter-ring": clocks, "emitter-angle": directions}
-ARCHIVES = {"emitter-transport": transport, "emitter-stability": stability, "emitter-frame": frames,
+ARCHIVES = {**CLOCK_STUDIES, "emitter-transport": transport, "emitter-stability": stability, "emitter-frame": frames,
             "emitter-stress": stress, "emitter-splitting": splitting, "emitter-interval": interval,
             "emitter-pitch": pitch, "bound-beat": bound.beat, "bound-fall": bound.fall,
             "bound-source": bound.source, "radial-exterior": radial.verify,

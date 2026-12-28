@@ -1,0 +1,37 @@
+{
+  "id": "present-return.v1",
+  "study": "present-return",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Compare the original ramp with localized transient stiffness changes on new starts.",
+  "protocol": "foundations/present/launch/memory/switch/return-plan.md",
+  "receipt": "foundations/present/launch/memory/switch/scale-push.json",
+  "archive": "foundations/present/launch/memory/switch/return.json",
+  "sha256": "9fe3ddb37aece22dd4011ed4bcb9ff9617e7ede575ca854f3c5ccdb7c956845b",
+  "publication": "foundations/present/launch/memory/switch/README.md",
+  "requires": [
+    "present-length.v1"
+  ],
+  "assumptions": [
+    "restored-springs.v12",
+    "free-response-fit.v12"
+  ],
+  "inputs": [
+    "foundations/present/launch/memory/audit.json",
+    "foundations/present/launch/memory/memory.json",
+    "foundations/present/launch/memory/twins.json",
+    "foundations/present/launch/memory/work.json"
+  ],
+  "resources": {
+    "components": "One mass and one to eight temporary sections",
+    "preparation": "Two aligned central phases after zero or seven units of isolated evolution. Retain the emitted material.",
+    "precision": "Energy meter resolution 1e-10. Use the same 136 calibration releases.",
+    "energy": "Keep the first switch credit separate. The nominal kinetic allocation is 1e-5. Recharging is open.",
+    "duration": "Four model units in the primary apparatus",
+    "robustness": "Wrong signs, speed, reversed order, coasting, changed strength and mesh",
+    "reuse": "Fresh release per trial. Preserve the final physical inputs for subsequent interventions."
+  },
+  "expected_review_flags": [
+    "temporary springs"
+  ]
+}

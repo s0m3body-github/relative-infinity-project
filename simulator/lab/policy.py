@@ -14,6 +14,7 @@ IMPORTS = {
     "references": {"math", "contracts"},
     "observation": {"math", "contracts"},
     "binding": {"math", "decimal"},
+    "clock_memory": {"math"},
     "bound": {"math", "binding", "fractions"},
     "receiver": {"math", "bound"},
     "radial": {"math", "fractions"},
