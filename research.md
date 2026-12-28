@@ -32,6 +32,8 @@ The [second pulse](foundations/present/launch/impact/identity.md) sharpens that 
 
 A [clock that starts earlier](foundations/present/launch/link/README.md) can leave a record in the surrounding matter. In the model a second clock can recover this distinction through its own local changes even when both sender preparations show the same central phase. Replacing the complete physical state erases the distinction. The receiver’s calibration fails when the source disturbance is reversed.
 
+[A physical memory](foundations/present/launch/memory/README.md) can retain that history while all its internal coordinates keep changing. An extended calibration covers both signs. The receiver can also write one answer into a moving mass. On the same inputs the full record distinguished all 128 starts, while the best tested work measurement got 127 right. The [failed reading](foundations/present/launch/memory/work.md) survived refinement. This separates what the world retains, what reaches the observer and what its instrument preserves.
+
 ## The universal physics simulator
 
 Our central project is to build an [executable theory of physics](simulator/programme.md). We propose that the same local exchanges that change matter should also explain what a clock counts, how a body moves and what a detector receives. A candidate mechanism must account for conserved quantities, reproduce established measurements and make predictions that can distinguish it from alternative explanations.

@@ -23,6 +23,8 @@ For the [follow-up](../foundations/present/launch/impact/README.md), retain both
 
 In [two interacting clocks](../foundations/present/launch/link/README.md) the original matter field can carry a record of the source’s start. Keep the [failed distance transfers](../foundations/present/launch/link/age.md), the [one-unit precision test](../foundations/present/launch/link/cadence.md) and the [cost of the passive detector](../foundations/present/launch/link/inventory.json). A material implementation must include reference storage, recording and the reaction on the observed fields.
 
+The [spring recorder](../foundations/present/launch/memory/README.md) includes the reciprocal force and an explicit switch account. Retain the [drift and unmatched reference controls](../foundations/present/launch/memory/pairs.md), the [failed 112-answer forecast](../foundations/present/launch/memory/work.md) and the [cost of writing the decision](../foundations/present/launch/memory/inventory.json). The choice of stored quantity can introduce a failure after the original signal arrived. Check the same incoming fields before replacing a detailed memory by a single bit.
+
 ## Search over competing explanations
 
 Start with Hajduch’s thesis and specify a family of candidate simulations. Map the family to common observable parameters. Declare the cost of the law, initial information, precision and instrument before testing which candidates survive. Compare only under the same interventions. [The first comparison](candidates/README.md) tests motion, static gravity and communication. Its [dependency inventory](candidates/inventory.json) keeps additional assumptions and failed removals alongside the original two-clock inventory.

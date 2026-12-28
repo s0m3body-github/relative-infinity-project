@@ -19,7 +19,7 @@ The primary challenge uses pitch 1/32, 32 new separations from 52.125 to 67.625 
 | Magnitudes and cubic products, immediate | 137 | 253 |
 | Magnitudes and cubic products, delayed | 138 | 255 |
 
-The extra calibration matters even for the old passive detector. The loaded device retains an answer other instruments can read after the contact has ended. The first comparison above has **no waiting uncertainty**.
+The extra calibration matters even for the old passive detector. The loaded device retains an answer other instruments can read after the contact has ended. The raw comparison succeeds at immediate release, when the wait is known to be zero.
 
 ## What survives free motion?
 
@@ -63,6 +63,6 @@ The rational grid uses Python integers. The vectorized sums use signed 64-bit in
 | Common rate multiplied by 1.001, wait 4,096 | 256 | 0 | 0 |
 | Each rate multiplied by $1+0.001j/8$, wait 4,096 | 78 | 0 | **178** |
 
-The last two rows bound the search on particular rounded inputs produced by floating-point propagation. The first two range over all waits. The weakest eight-mode lower margin was about **4.275** at $L=57.625$, $a=-0.05$, older source. All 24 selected comparisons at pitch 1/32 and again at 1/64 met the eight-mode condition. The four-mode condition left one unresolved on each mesh. The 16-mode-coordinate acquisition was unchanged. Each of six fully replaced pairs produced the same answer for both nominal histories.
+The last two rows bound the search on particular rounded inputs produced by floating-point propagation. The first two range over all waits. The weakest eight-mode lower margin was about **4.275** at $L=57.625$, $a=-0.05$, older source. All 24 selected comparisons at pitch 1/32 and again at 1/64 met the eight-mode condition. The four-mode condition left one unresolved on each mesh. All eight oscillators were still present during acquisition. Each of six fully replaced pairs produced the same answer for both nominal histories.
 
 A freely changing common rate moves the record along a single orbit even if the rate varies with time. Independent changes can take it off that orbit. This motivated [matched local references](pairs.md).
