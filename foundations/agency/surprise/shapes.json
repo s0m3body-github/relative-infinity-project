@@ -1,0 +1,1198 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/surprise/shape_study.py": "6e1b07479752dd9241dcca546dd0e716de7a92f6c1ed778d8e7f35e0ee480b1d",
+    "foundations/agency/surprise/__init__.py": "5a42e5ace2f4b42a6ff2fbfe0e1f716e8b795b4dde18bca5a979670710287e0c",
+    "foundations/agency/surprise/protocol.md": "be716d4940ad2d16c23cb491f10006594d9b1eb353270e2e71a5fa96a229eb21",
+    "foundations/agency/surprise/batch.py": "2902ec7be771f72f4f8b65a5398e25f36e7b2b3f9f635165a075eb17e580e5c2",
+    "foundations/agency/surprise/compression-plan.md": "49be17fdf53a03fd45b7c95f21d7e5a9034d4c0d521fbec10474800f4a128ef2",
+    "foundations/agency/surprise/shapes.py": "e550fad62b88f10ae69eaf324c3e8bf012f5b9a93a46dcf2d0e514d897fddf6b",
+    "foundations/agency/surprise/test_shapes.py": "3e42b5b9bfab286db836ff6cfd797399b0ef7c3e012f535d0249b12beb687b2d",
+    "foundations/agency/surprise/demand.py": "cd58641cd3359889eae973900f6cd1e006ee042f287a368379d1ae7b5144951f",
+    "foundations/agency/lifetime/cell.py": "7acf7d7705eb48a85eb896e6eb95bedd0c4669fe8434438c6793199d085d064c",
+    "foundations/agency/lifetime/mark.py": "4e63e07bca609b32c315121734fe2ea6b3ea31d854c3a005aa7993fbd8baf64f",
+    "foundations/agency/lifetime/forward.py": "750f5d2b760761a10940b72e194a42b3df8e250ba1e18e46b263532bfa7dcde0",
+    "rip_queue/studies/agency-shapes.json": "140917c240b4dbeb88e7b7c35462177b026770940e1f371596684e32729a4bee",
+    "rip_queue/recipes/agency-shapes-run.json": "26123ea84f1036699a5844754dcb04a7860126c623f437fa7786b4ec696e9b21",
+    "rip_queue/recipes/agency-shapes-score.json": "a1f4ac46f6dedc1c0882cf1743639ec4ba2269a08ec015f8d842fa07d39e4995"
+  },
+  "inputs": {
+    "035da20c3a40491aad7e6b9645675dc4": "aa7d6125fbc89037bd8ed92aba7cf783a61d5d08ad19979438e4a9897052deeb",
+    "0dc335c1d7714e14bb72f0a93dd01430": "fedce9c6f6fb4c33f22772b00d30ff0be61ea555788b437505ea9b8002f95592",
+    "2643a41762a84941b2b08d650f2251dd": "a72de57cf2c3a81cb353a0aa00e6dbf93c775123f5cc949c5d5b9d3299e0fec6",
+    "27dd34097f604ec68f5aadcc35ed83d4": "e2b34bb1acdb6563502289b480cd7208e2201829c665f26191cd45ed158a9a77",
+    "2bda8dac60684f36afa4d585a41f9d02": "12d1888142ffb31b25439db3aac02e7e9cf84143d741a065e2384e2c6b3d582e",
+    "2cf36d6ab0ac428a9a79bb1fe3d5265e": "30aa890f8db3600819ecfb6877c35b9940bd1c7ac2f5680306ea6e87776f565b",
+    "37da833a8446494d9e521073368a25bd": "7164f415b7df8958a58bab589cfcd6d42eda8366c77d3734a3f92ed533cb1b00",
+    "3f2d59d848ad4fa9bdd9bc71cf0bde73": "be1b27e0881635be3b2cefc25e180201fc3290452e7ba3f3103543909a1b7535",
+    "41031a0277b94d6dbc1b2f0e9dd49bc7": "f249a6ebe88b9d91fe372a878bc6ef481a5ac9c6c538a6a9422ec5ceb3fa7234",
+    "42684308a2474fc19eb2582543216529": "b020e27c4d53b115841b6c5d624b0572ff389921e102661dc1118ddc738e901d",
+    "44b8ab15192b475c866d4898e5a06733": "5b1e74312cdd70ab15ae67a819d6cb6702f14f53a9be69cfe92411a0bca39c41",
+    "488215bf0d624e028800064643f8abd7": "0b37d476b58c97d639ef63a6c08ad8952a17979bf948053a28b6ac547167fe6d",
+    "4a355a95a60e4e29a8c030eb4ef2408f": "017aef56e63d97a414ce40dda696a0904d21f9ec78cc8b003e81b98d03c68dfd",
+    "4bf9564540014b92b9ea21b91baeb7f6": "4e4390ff7482a2b8ccabb6ba7d3b8ba999981c0ce2ad4788de538586b3f7b889",
+    "773a8d01c8274b88ab55d5c06e388bc5": "cc1150b366d86a8ba49a1db009bc40aaa60c54ee99b976b648ec9a2bc9e01452",
+    "7c631c290f9b4339a53b200bbcba5b2b": "0b54dec32d60d2be8f5b8e94aab5128bd90bdb2a6cbdad4dfec50aa6aad2e745",
+    "81b8214a5150480580e4c2a1b0807c0b": "eb0b7dfaff84578e1c0f5f06292470dfe09f4d899143b9245d24b008f5f1f421",
+    "83b8706fedcc4e6087ff8ebf54e4cc60": "5b40baf1b692267245c9f294d56280b878f1d798661ba2b1dd6ed5066ca7020b",
+    "87b8eadcbf4745d1b53141a4bf7dab1d": "cdf8de504add587e66eda20bf1b78e5f4549bd00ae7228c49d64f41a90ad6bd0",
+    "9039bde585374f7388a10cd1f39607d6": "b2895823471685a36d920a9b0c5e1afc0d6a226db6fe194a2135c1ce12f52e42",
+    "9332c5cbb0a741efb1f03600166953c6": "23c5f3d272aff6a28d63da5de608e6ec5f6723aeed5c527c5c5d59024d294f4d",
+    "96f6b53e070a4c94945c337016d6ad07": "1b959c68b5edde809b73d05cf60b54f2c90cbd15355bcba8fcb2e07cc13cf49b",
+    "a05cf7c45da94ca1aab5d8f6f8c94233": "435d73fa1483a29cad5878cf48642dda76caac39b3118a66d10018150ae2b0c0",
+    "ad795db94ac14e4fbe8dbac62a18bdb6": "c0e7accddb66996b495d25322e6a74b91b05da78dc6cfbd4afba2240f16afd55",
+    "bd973eb55d64458e9cc11f85c982d653": "9ef0c18ba7d9d98e0dfcb16a3fa4de8549b660d00e0665b1bbc3d2c25f6d7141",
+    "bd9e685ae11f41e88004ac41a5bff625": "b72ed383eafbff83dd94d8e47ce18228eeca4240755daee57655d1a21db90903",
+    "bdf11922651940a6ae75c3c95114d586": "b66ceae8cf68f5151e994b3a945261a89ef5154bfe07df2b339fa23b29965cfc",
+    "c86bb3229715480bb570beb85e295e8b": "d18aa77da39bb3eee709d213a04bdc0e8eb365bb29be9b3c8c26ce1c4256a591",
+    "d2a4069397cf4d3083303a951a801e8a": "b76ba29fa96ff9821981b1605ba164c1570bb9a6b1994964857fa01a4b4f0956",
+    "d4167dbf1b5247a784809878cc225094": "93c27dd3623ce2250494e380ffc67ecdcf7f6f88a54a71923f5442589e6dd86d",
+    "e1331a20ffa94e2a81522d3bec0e826f": "0d7cfa605fe860823b5d9f6e4eb1626fc7a03ed70952f47513c31bfe9c496789",
+    "ec1ac9be59444aed8530b3549e21919e": "714075a29c8d0d4bb668bff2e04ca62dcd73a2e81080b8ec2c4baeb06ebaff90",
+    "f89211dbf6524b84bd9a9285f32ce0a3": "0100f270764554581ffc90a9bd43209aa3259e62bc1beb862fd492c4e4c3d174",
+    "fb6edeffc04946118ef803123a0dd974": "19d9a3927daf144c6fb1e340b3cfd8a89ba840f5428565ad9cb9106b993e8c66"
+  },
+  "results": {
+    "w9": {
+      "flags": [],
+      "q": 6,
+      "h": 3,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w8": {
+      "flags": [],
+      "q": 6,
+      "h": 2,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w22": {
+      "flags": [],
+      "q": 14,
+      "h": 5,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w30": {
+      "flags": [],
+      "q": 16,
+      "h": 5,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        9,
+        9,
+        14
+      ]
+    },
+    "w1": {
+      "flags": [],
+      "q": 0,
+      "h": 3,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        3,
+        3,
+        3
+      ]
+    },
+    "w0": {
+      "flags": [],
+      "q": 0,
+      "h": 2,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        3,
+        3,
+        3
+      ]
+    },
+    "w3": {
+      "flags": [],
+      "q": 0,
+      "h": 8,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        3,
+        3,
+        3
+      ]
+    },
+    "w19": {
+      "flags": [],
+      "q": 12,
+      "h": 8,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w4": {
+      "flags": [],
+      "q": 2,
+      "h": 2,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w17": {
+      "flags": [],
+      "q": 12,
+      "h": 3,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w29": {
+      "flags": [],
+      "q": 16,
+      "h": 3,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        9,
+        9,
+        14
+      ]
+    },
+    "w31": {
+      "flags": [],
+      "q": 16,
+      "h": 8,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        9,
+        9,
+        14
+      ]
+    },
+    "w28": {
+      "flags": [],
+      "q": 16,
+      "h": 2,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        9,
+        9,
+        14
+      ]
+    },
+    "w6": {
+      "flags": [],
+      "q": 2,
+      "h": 5,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w13": {
+      "flags": [],
+      "q": 10,
+      "h": 3,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w7": {
+      "flags": [],
+      "q": 2,
+      "h": 8,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w15": {
+      "flags": [],
+      "q": 10,
+      "h": 8,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w27": {
+      "flags": [],
+      "q": 15,
+      "h": 8,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "tests": {
+      "tests": 3,
+      "flags": []
+    },
+    "w18": {
+      "flags": [],
+      "q": 12,
+      "h": 5,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w23": {
+      "flags": [],
+      "q": 14,
+      "h": 8,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w16": {
+      "flags": [],
+      "q": 12,
+      "h": 2,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w26": {
+      "flags": [],
+      "q": 15,
+      "h": 5,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w14": {
+      "flags": [],
+      "q": 10,
+      "h": 5,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w24": {
+      "flags": [],
+      "q": 15,
+      "h": 2,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w12": {
+      "flags": [],
+      "q": 10,
+      "h": 2,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w2": {
+      "flags": [],
+      "q": 0,
+      "h": 5,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        3,
+        3,
+        3
+      ]
+    },
+    "w5": {
+      "flags": [],
+      "q": 2,
+      "h": 3,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w20": {
+      "flags": [],
+      "q": 14,
+      "h": 2,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "points": {
+      "flags": [],
+      "scores": {
+        "0": [
+          "99/256",
+          "2023/8192",
+          "2023/8192"
+        ],
+        "4117/4739": [
+          "1215037/2772992",
+          "1215037/2772992",
+          "302929/693248"
+        ],
+        "7/8": [
+          "7187/16384",
+          "115229/262144",
+          "57457/131072"
+        ],
+        "2069/2359": [
+          "605729/1380352",
+          "1214779/2760704",
+          "605729/1380352"
+        ],
+        "1": [
+          "919/2048",
+          "7659/16384",
+          "3819/8192"
+        ]
+      },
+      "lethal": "237/115229",
+      "percent": 0.2056773902403041,
+      "debit": [
+        "631/2048",
+        "631/2048",
+        "631/2048"
+      ]
+    },
+    "w11": {
+      "flags": [],
+      "q": 6,
+      "h": 8,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w10": {
+      "flags": [],
+      "q": 6,
+      "h": 5,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w21": {
+      "flags": [],
+      "q": 14,
+      "h": 3,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    },
+    "w25": {
+      "flags": [],
+      "q": 15,
+      "h": 3,
+      "times": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional": [],
+      "records": [
+        24,
+        21,
+        30
+      ]
+    }
+  },
+  "audit": {
+    "flags": [],
+    "tests": 3,
+    "points": {
+      "flags": [],
+      "scores": {
+        "0": [
+          "99/256",
+          "2023/8192",
+          "2023/8192"
+        ],
+        "4117/4739": [
+          "1215037/2772992",
+          "1215037/2772992",
+          "302929/693248"
+        ],
+        "7/8": [
+          "7187/16384",
+          "115229/262144",
+          "57457/131072"
+        ],
+        "2069/2359": [
+          "605729/1380352",
+          "1214779/2760704",
+          "605729/1380352"
+        ],
+        "1": [
+          "919/2048",
+          "7659/16384",
+          "3819/8192"
+        ]
+      },
+      "lethal": "237/115229",
+      "percent": 0.2056773902403041,
+      "debit": [
+        "631/2048",
+        "631/2048",
+        "631/2048"
+      ]
+    },
+    "comparisons": 160,
+    "conditional": []
+  },
+  "flags": {}
+}

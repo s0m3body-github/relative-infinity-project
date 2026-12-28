@@ -49,6 +49,8 @@ When an observer [pays to learn which line it controls](../foundations/agency/re
 
 On [one irreversible lifetime](../foundations/agency/lifetime/README.md), reaching the next decision is itself evidence. A resource level can carry a record and a refill can erase it. Pool histories at the actual accessible record before optimizing the next action. Include early losses in every population denominator and compare survival by initial type. A change in the composition of survivors can mimic individual learning.
 
+Separate the [origin of a record](../foundations/agency/surprise/math.md) from its later use. A concealed seed can make selecting a pre-existing bit and writing a new bit agree on the entire retained law. Intervene on the write path after the command to test origin. For [continuity of the carrier](../foundations/agency/surprise/delivery.md), lock the answer before the last round, disturb only its actuator copy, and score correct deliveries and survival separately. The routing decision can itself send information.
+
 In the [three-detector example](../foundations/local_dynamics/entanglement/connectivity/choice/coalition/README.md), neither receiver can infer the sender's setting from its own sign. Their agreement rate depends on that setting. For a no-signalling claim, test the distribution of **every accessible joint record** against changes in settings outside that group, including any accessible apparatus state. State which separations and time windows the claim covers.
 
 ## One evolution, three questions

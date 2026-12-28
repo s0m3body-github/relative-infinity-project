@@ -18,6 +18,8 @@ Use five separate questions. What can this observer predict? Does the complete p
 
 ## What the simulator found
 
+[When is the original worth keeping alive?](surprise/README.md) A correct answer earns one point even if a successor delivers it. With an unreliable copy, a controller can benefit from paying to keep its own body functioning. On one set of returns the best action reduces its survival probability while increasing correct delivery. Selective interference with an earlier write distinguishes two otherwise identical records of learning.
+
 [Can survival look like learning?](lifetime/README.md) A learner pays for information from its own finite reserve and can risk losing its first round to improve its chance of reaching the eighth. Two strategies give nearly identical average survival. One leaves the two wiring types equally represented, while the other selects strongly for one type. Count every birth and compare both types separately before crediting individual learning.
 
 [When is it worth learning what you control?](reasons/README.md) A finite controller learns how to spend a diagnostic unit from the energy reserve needed to keep its memory working. A shortage can make the same test too expensive, useful or unnecessary. To test Hajduch's proposed capacity to influence available controls, substitute a learned record with the actuator connected, then disconnect it. With zero available options the capacity remains untested. Returning a mark is a supplied criterion.

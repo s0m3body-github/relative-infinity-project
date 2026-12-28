@@ -1,0 +1,6414 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/surprise/carry_study.py": "3b692576ddff0c79bd340cfac8c18f86b72c6cdc1dc22d365eadd6fe43bb285e",
+    "foundations/agency/surprise/__init__.py": "5a42e5ace2f4b42a6ff2fbfe0e1f716e8b795b4dde18bca5a979670710287e0c",
+    "foundations/agency/surprise/protocol.md": "be716d4940ad2d16c23cb491f10006594d9b1eb353270e2e71a5fa96a229eb21",
+    "foundations/agency/surprise/batch.py": "2902ec7be771f72f4f8b65a5398e25f36e7b2b3f9f635165a075eb17e580e5c2",
+    "foundations/agency/surprise/continuity-plan.md": "ac56ea11596de7febaaa353c4089b34f6a8812b0312ecfc8985f91e80fea7beb",
+    "foundations/agency/surprise/demand.py": "cd58641cd3359889eae973900f6cd1e006ee042f287a368379d1ae7b5144951f",
+    "foundations/agency/surprise/test_carry.py": "0a9109a61eb9a1c5d303154cd732a6e5d75518b1ef8002020229c225577af6e0",
+    "foundations/agency/surprise/carry.py": "94f24019f3b3fd4aacd522452201ca6ae5e43cc184b71db4f0032c8d74e7d751",
+    "foundations/agency/lifetime/cell.py": "7acf7d7705eb48a85eb896e6eb95bedd0c4669fe8434438c6793199d085d064c",
+    "foundations/agency/lifetime/forward.py": "750f5d2b760761a10940b72e194a42b3df8e250ba1e18e46b263532bfa7dcde0",
+    "foundations/agency/lifetime/mark.py": "4e63e07bca609b32c315121734fe2ea6b3ea31d854c3a005aa7993fbd8baf64f",
+    "rip_queue/studies/agency-carry.json": "285d97a6926aff03f186408cd86c10db1fe952699b0646d3bdfa939740e9754c",
+    "rip_queue/recipes/agency-carry-run.json": "ef3b88047bce399534528d147de94bc3a457ea1ba9b121783102b49713f9a268",
+    "rip_queue/recipes/agency-carry-score.json": "b77c6531a628c5e3bf7f9082abfb9318bd42c8e2a6c1b25cc1b9d1823d4dbd8a"
+  },
+  "inputs": {
+    "061dd85425114e65858286c233ab62f5": "9911a870a6400d7e20cc0e6abd6fa508a167f0ad9dc85536844953d0369d4c02",
+    "0aa0d975265f4cb391f61590826526fe": "7d7df060dd499caeeaa00a222f3ff940bbe65845c679979835cffc5d99f85807",
+    "0fb567c286f7481bafa5b1ff08954a2f": "c6f14efd19895f444887033036a0eaa7aed4fb0f38a39f0c9f9717680305f5d6",
+    "14b12632a28c444e93279200958c48d2": "64fd852540f0f86b066af4caa454279c84396c08148ad001ca1709e88d19f351",
+    "15bcf2832a034d009dd06a57390c8533": "fbd743654137dc058c41eaf37e5b8e2edb60f02c3085bb6a3ebba577917c0793",
+    "17fb57b46c27466685ce984297c29f45": "992aeaf1b5cdc18052c9a3310134f53db132d46eb98a812b822d93ebf6c467e1",
+    "1c0b7b1d76aa49fdac9bcb69c5b09456": "fe1592e7bde2ee2fa0ab676d2bc7625fa35cade6f809ca0779636544795464c1",
+    "2823c8c4c9494fd395934584213d3802": "347f914a95d5704060b988bc2b4ea60bd49a4d2d123b92109ab57c06732d7427",
+    "2c6fa261ad424a8fb3f0e14139c30fe0": "d6c6328ae9c7ff6099b03ea0632bb1e69a687448c9f157e73ff6e0d1a06348bc",
+    "2d323658d0e14d84a466ffd01be9cba4": "78eb9aba7550069259329c162ffd268bb7c27a07fc3dfe3a2b22c31d759502c4",
+    "2e317a5c1ca54a819a56ed18be369503": "f415db1ccc5b9a3ff5c7e851c9d87c3435763e19b6aff044d48243eb555078fb",
+    "36720918d5764d46955e9fe4c1266a93": "fd2c218b4723bf133569b57e0e4d534b99ed5a93841c437d07460a2a3eeac420",
+    "39003e5e288e450892dd6204d3975684": "ef434ff6f7bb90bde8ae9f1b432490db6f6af81c6bd801acde2ee7a142bd9db2",
+    "39d9814d6f094278b61f0f42deb04a59": "61856665fdf67389bc6f10f25bd43f1aaf9caa640f3e2b1417b350826805f5a6",
+    "3acda98a7b4a4fa5939c906bf9f4c46b": "b627fb341ce7cbe0b8138592b6d6b7a7c313de5ccb87a9567721ab136194b404",
+    "3c8ab09e6a0142ec83a4eb17809b6f4b": "d27c9716d5986fca05cb2ba9cac78f4d2fc84a5025188928119b6d466099ff5a",
+    "3ddc3989b81b44efb0e1fee341241c90": "225e36d27d40d483b8346f0af50e2a2cea9775a13c3043df30a9bad1932130c1",
+    "3fe9aa7cb3f649dab0e1ced2b7606651": "797f7c207bef6f4a7e5483db0d341d496bb57fbd2c28b332f0bb189b70901da3",
+    "4a66f4fbde2c46d3a0c27085170d76ef": "fb888f439fbf588daea1017900981f94e72bfe17db4c7620b074ca01fc87185e",
+    "4b92cccf7a5542d2869489fb18c694f1": "999d036d4d458a33c0a85f7bf819f2cfac1f7e990d1b5ae8df96a9d6fe21a586",
+    "500ba5c6f82a42ac8cfc201384ddc810": "46ca1b6c128f663cb63112718816887d6f7d1c39572b0a26cf399c69382046db",
+    "53087e2f5b8540968980055723380271": "663c2229d259ae690860b161b24d95342bad1dadf1468b48c7155d332a02a2df",
+    "5af1fd8fec4542088f35964a15e0c6b9": "9d8c1f9012e43b1ab498feb3673588b8496fa9b1aa280cd3d6b75d16a5807716",
+    "5c9a5ca2e3904c3dabd114d6246d1396": "45d7203e62675cde728229ae8208a3817d4afdec9180a97aba6368d63deec985",
+    "5f9c9b88d4a44ef785137f0fed1ebd71": "f6adafa6552826af53bf4e6e9717624f7f0a32736cdae208ce03543051b0285e",
+    "64b29dec0dd44e2db9570519434b6e82": "378dd03a6af773f8da0129ab6ba3c516597ab7d8645fe5c340de0158ae9be230",
+    "67cd13bfca18464b86e72315c0ab57c2": "10612a73d35278f0318d6632db23a876fe0101def56786b88bf9b073f292ccbd",
+    "702231dc81b54f8995dd994ca47f0559": "ad3f9a01fd748fea24a9478e1665edf0af76497bb16ef4166e7245a0ce2bfd58",
+    "739d3466914a430aad22a0b885fde7d2": "61a84ed0a26b67bc8a91fad04907df32683b2a4334314d10ba41dbdcafddb87e",
+    "7522fb8a6d6d4b9e8b9e3d4ba036fa88": "95aa9d056eec70c140a06e5d65c0e79c573f1dd618caa0fd448073803bb07ac1",
+    "7da11a8855fe4b00943751a3d909c59b": "2f51d5a73c21498f1fc8f6c5e006582801d453c3140a7e0f2b2a526bcbdafce0",
+    "80331b17b65844f99e92a2904920ff90": "47582384eab8d16e3e498b2772efba1e7feb65cd122f4e1562a8b3ffec9b536e",
+    "80740931f17544f09729698464faf358": "8cfd4131dbda190d8cdfa1e58f3ec7b8272dc847dcaed606dfc0781c809b213f",
+    "82f3d8e0627141b4af5384bef2758e58": "3a4f5a5f2645bc372f2cc4e35de1f7f7aa56b34566b7c40a66ac94c1f9a394c8",
+    "839d13ef676d41c7b00b784e8484632b": "c9263b8e0159eac6e92043d7962ff9a398c108ccaa3b2ff31b9af12ff7a35398",
+    "897ea44b37b54d0d90c1c2b0109dc1a7": "379087153d0de0340d00c2c346a977cea216e1e70a33b32976aca40a1d8f31cf",
+    "8c2acfec5a4d4d6bab5d2b87b03f83d3": "733958ef1fb9a0bf56bb1e2d6b1e799fad77f06bf56fcbee5b42326787c27c46",
+    "8ce85cb5648a43889008a87870e74e2e": "ee40c00b9abd02f00334261b410e6e33ce6b6a296362fb0684f43d7713a3605f",
+    "927183d2c79249d4b57ae0be0e675709": "1041ea27752e5b05f4fae04e81e84cdd557016fe5fc377142cc28164fb9d0a8a",
+    "aa1556097e0647d2b60885f1c92aa253": "a16fd4020afda25103201fe5fdaedc840099288f83993e85d204b7a8f402a84b",
+    "adc5d272e7704b588baeb036c3c7832b": "845fa696ef8f0930e0b8c05e528610e957819700803562d7dd1cafe43b00fd4d",
+    "adf89515c415468298ac7e1bbe48046b": "5f7981ebb748efd8f45a3d1c494fa99db53f196bcd251a64199b1d2f4b8b91be",
+    "b2c7ced9f3a740e7aa714f2a75aa0171": "b97c5170c47c11ddad0d2e437dddad4d47a5f8b856288a58c5e40d96deb3dfb2",
+    "b4655f32a77a42d2887cb5911dcbecac": "7e3c25d279dd5876d64e45af5ec86a8a1c2d9999dcfab5042939bd06b5d14c79",
+    "b48cef79ffb040b5bb2d09071f326ba5": "b396dc3f95862663b2fc7289532afa96f36469bfc2d74d81790eaab08b18bd2e",
+    "bf5217b76ade4118ba57581f9aa613dc": "b1eb62b2de4e6d63581220783f2060eb0326b22d3b5c7e08008c80d499e52f0e",
+    "c3bc905249d042409e7cd2466b14034c": "8c4807a285385449b9c6f86633bc5b007f13c69cb4e287fa8d7a8d88ea127b89",
+    "c4ad06562e77442281874e62c9f62e78": "427d5db46ba0a84fbf9d83d146364ece813a4a0f5ffc313dd151f7b239512bc0",
+    "c95737b6e82e4a368b5699f66e841e28": "2d2cb7629177fe1f177b4e4671c84276851c369f7b406b71dac9890289710422",
+    "cb16b240a3e145c8ad196d7c74496577": "1e35d0ff6dff7fba96188bd30ebd2bbb32487cda5165ad3fb29688abb6b86922",
+    "d124144b810043fc94394bcc57529d6b": "74bf74ed97abef42f97c09de7a85da8cea73d859172ab5171abfc97aae47266d",
+    "d6f5d17aac0a4a8686ce61b6167e1530": "1c4c69c12f5110031498cde1b963914ae53e13da744df87cb8226b81a7050ca3",
+    "d9262b6b7a62435c923f066ece616f1e": "1d80fcd18e5eaaea482268b097af265acf98fc275c80a15265086dc66635ff43",
+    "dba3c039d9f64b37a221369d83dd6e36": "e9ab28e15e5727a8858776782a9ed3630207b4c40d8c314a56d5a28a1d915874",
+    "ddc5d0cea2784e779fd357327291e20b": "61bb591ef0939afc7a7230ef7c5080631e25426c1e462d008fc38428f1943732",
+    "e26b45d17d8e4173b920aa7de9c8d3e9": "b7d9e0793b2be8975f28831d55698a9f1e5a814ddf634c098aeca75411a6e0b0",
+    "e665a78a7d3040e1b3b8d15b2fe35f7d": "a5a6797dc0b432adbf696a630fbcc4b4047fb7d262e64f701de82fe519c3f2fd",
+    "efa547369c9d4b9fae3da664da3f774a": "7adc1e2728b6da491072f3fe457e1c8eca09d0f7764bf7677c4ba0def5bb4221",
+    "f13714bf30e5419ca68f436796c5c836": "174022a52778cbd6c0003f582c7c034b128f293fc1a42c165d5fea491311e671",
+    "f3585591152641e5bdb1256da6a29707": "770f5e949151ff5ce9abe8dfa8d8937e768c8e7ea186cff7eab59b4021f49332",
+    "f48de2af23324efabd12d1a6fe75e396": "035e61eb0831a5eeddc12289a2c12b6cacbebe73395c9ac95bef2a9c9c5f389c",
+    "fa90b810a6c646728d50194bffa489f7": "abbfc320900a4add806f3a9bcf80b291b68a1c60d81848fc1547b696920b7617",
+    "fb0e1c96d1a14386bb25c6197a03d2e1": "e7754ce7f9be9f2fe077d31baae41e675520e101e1ffd013f17a934f7614b469",
+    "fc11bbfb03bc4b319234602fe663de8a": "c6ca7e817713e2679e9b6815705c7ea8e9e18ab36a0d6946e90acdb5a525c4bf",
+    "fdd49d73fdde4ab6b14ae78785a3ef96": "9d7543bf5831b764234b025254dba324675cb01799150d282535466c3f8d338a"
+  },
+  "results": {
+    "a37": {
+      "flags": [],
+      "start": [
+        5,
+        6
+      ],
+      "trials": {
+        "0": {
+          "own": "47/128",
+          "alive": "47/64",
+          "wait": "47/128",
+          "life_score": "47/128",
+          "max_life": "47/64",
+          "send0": "1/2",
+          "send1": "1/2",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "104847/262144",
+          "alive": "36103/65536",
+          "wait": "391/1024",
+          "life_score": "47/128",
+          "max_life": "47/64",
+          "send0": "1/2",
+          "send1": "161/256",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "7/16",
+              "49/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "2021/4096",
+          "alive": "4507/8192",
+          "wait": "1921/4096",
+          "life_score": "47/128",
+          "max_life": "47/64",
+          "send0": "1/2",
+          "send1": "791/1024",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "7/16",
+              "343/1024"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "8595/16384",
+          "alive": "4507/8192",
+          "wait": "255/512",
+          "life_score": "47/128",
+          "max_life": "47/64",
+          "send0": "1/2",
+          "send1": "105/128",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "7/16",
+              "49/128"
+            ]
+          ],
+          "crossings": [
+            "1427/6272"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a57": {
+      "flags": [],
+      "start": [
+        8,
+        2
+      ],
+      "trials": {
+        "0": {
+          "own": "31/128",
+          "alive": "31/64",
+          "wait": "31/128",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "19261/65536",
+          "alive": "6589/16384",
+          "wait": "575/2048",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "23/64",
+          "lines": [
+            [
+              "1/4",
+              "7/64"
+            ]
+          ],
+          "crossings": [
+            "411/1024"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "14": {
+          "own": "373/1024",
+          "alive": "403/1024",
+          "wait": "2825/8192",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "113/256",
+          "lines": [
+            [
+              "1/4",
+              "49/256"
+            ]
+          ],
+          "crossings": [
+            "117/196"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "16": {
+          "own": "795/2048",
+          "alive": "403/1024",
+          "wait": "375/1024",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "15/32",
+          "lines": [
+            [
+              "1/4",
+              "7/32"
+            ]
+          ],
+          "crossings": [
+            "283/448"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a30": {
+      "flags": [],
+      "start": [
+        4,
+        7
+      ],
+      "trials": {
+        "0": {
+          "own": "43/128",
+          "alive": "43/64",
+          "wait": "43/128",
+          "life_score": "43/128",
+          "max_life": "43/64",
+          "send0": "7/16",
+          "send1": "7/16",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "23103/65536",
+          "alive": "7999/16384",
+          "wait": "713/2048",
+          "life_score": "43/128",
+          "max_life": "43/64",
+          "send0": "7/16",
+          "send1": "7/16",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "889/2048",
+          "alive": "497/1024",
+          "wait": "3503/8192",
+          "life_score": "43/128",
+          "max_life": "43/64",
+          "send0": "7/16",
+          "send1": "231/512",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ],
+            [
+              "91/256",
+              "49/512"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "945/2048",
+          "alive": "497/1024",
+          "wait": "465/1024",
+          "life_score": "43/128",
+          "max_life": "43/64",
+          "send0": "7/16",
+          "send1": "15/32",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ],
+            [
+              "91/256",
+              "7/64"
+            ],
+            [
+              "1/4",
+              "7/32"
+            ]
+          ],
+          "crossings": [
+            "433/448"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a12": {
+      "flags": [],
+      "start": [
+        2,
+        5
+      ],
+      "trials": {
+        "0": {
+          "own": "1/8",
+          "alive": "1/4",
+          "wait": "1/8",
+          "life_score": "1/8",
+          "max_life": "1/4",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "1069/8192",
+          "alive": "55/256",
+          "wait": "1/8",
+          "life_score": "1/8",
+          "max_life": "1/4",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "4945/32768",
+          "alive": "13/64",
+          "wait": "1/8",
+          "life_score": "1/8",
+          "max_life": "1/4",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "647/4096",
+          "alive": "13/64",
+          "wait": "1/8",
+          "life_score": "1/8",
+          "max_life": "1/4",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a46": {
+      "flags": [],
+      "start": [
+        6,
+        7
+      ],
+      "trials": {
+        "0": {
+          "own": "7/16",
+          "alive": "7/8",
+          "wait": "7/16",
+          "life_score": "7/16",
+          "max_life": "7/8",
+          "send0": "1/2",
+          "send1": "1/2",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "31935/65536",
+          "alive": "11071/16384",
+          "wait": "989/2048",
+          "life_score": "7/16",
+          "max_life": "7/8",
+          "send0": "1/2",
+          "send1": "161/256",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "121/256",
+              "49/512"
+            ],
+            [
+              "7/16",
+              "49/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "307/512",
+          "alive": "689/1024",
+          "wait": "4859/8192",
+          "life_score": "7/16",
+          "max_life": "7/8",
+          "send0": "1/2",
+          "send1": "791/1024",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "121/256",
+              "343/2048"
+            ],
+            [
+              "7/16",
+              "343/1024"
+            ]
+          ],
+          "crossings": [
+            "166/343"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "16": {
+          "own": "1305/2048",
+          "alive": "689/1024",
+          "wait": "645/1024",
+          "life_score": "7/16",
+          "max_life": "7/8",
+          "send0": "1/2",
+          "send1": "105/128",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "121/256",
+              "49/256"
+            ],
+            [
+              "7/16",
+              "49/128"
+            ]
+          ],
+          "crossings": [
+            "409/784"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a3": {
+      "flags": [],
+      "start": [
+        1,
+        4
+      ],
+      "trials": {
+        "0": {
+          "own": "15/128",
+          "alive": "15/64",
+          "wait": "15/128",
+          "life_score": "15/128",
+          "max_life": "15/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "255/2048",
+          "alive": "3/16",
+          "wait": "15/128",
+          "life_score": "15/128",
+          "max_life": "15/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "1209/8192",
+          "alive": "3/16",
+          "wait": "15/128",
+          "life_score": "15/128",
+          "max_life": "15/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "159/1024",
+          "alive": "3/16",
+          "wait": "15/128",
+          "life_score": "15/128",
+          "max_life": "15/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a55": {
+      "flags": [],
+      "start": [
+        7,
+        8
+      ],
+      "trials": {
+        "0": {
+          "own": "31/64",
+          "alive": "31/32",
+          "wait": "31/64",
+          "life_score": "31/64",
+          "max_life": "31/32",
+          "send0": "1/2",
+          "send1": "1/2",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "42271/65536",
+          "alive": "14447/16384",
+          "wait": "161/256",
+          "life_score": "31/64",
+          "max_life": "31/32",
+          "send0": "1/2",
+          "send1": "23/32",
+          "lines": [
+            [
+              "1/2",
+              "7/32"
+            ]
+          ],
+          "crossings": [
+            "9503/14336"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "14": {
+          "own": "1635/2048",
+          "alive": "225/256",
+          "wait": "791/1024",
+          "life_score": "31/64",
+          "max_life": "31/32",
+          "send0": "1/2",
+          "send1": "113/128",
+          "lines": [
+            [
+              "1/2",
+              "49/128"
+            ]
+          ],
+          "crossings": [
+            "611/784"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "16": {
+          "own": "435/512",
+          "alive": "225/256",
+          "wait": "105/128",
+          "life_score": "31/64",
+          "max_life": "31/32",
+          "send0": "1/2",
+          "send1": "15/16",
+          "lines": [
+            [
+              "1/2",
+              "7/16"
+            ]
+          ],
+          "crossings": [
+            "179/224"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a43": {
+      "flags": [],
+      "start": [
+        6,
+        4
+      ],
+      "trials": {
+        "0": {
+          "own": "5/16",
+          "alive": "5/8",
+          "wait": "5/16",
+          "life_score": "5/16",
+          "max_life": "5/8",
+          "send0": "1/2",
+          "send1": "1/2",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "2901/8192",
+          "alive": "1977/4096",
+          "wait": "1287/4096",
+          "life_score": "5/16",
+          "max_life": "5/8",
+          "send0": "1/2",
+          "send1": "161/256",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "121/256",
+              "49/512"
+            ],
+            [
+              "7/16",
+              "49/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "1797/4096",
+          "alive": "1977/4096",
+          "wait": "3051/8192",
+          "life_score": "5/16",
+          "max_life": "5/8",
+          "send0": "1/2",
+          "send1": "791/1024",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "121/256",
+              "343/2048"
+            ],
+            [
+              "7/16",
+              "343/1024"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "3825/8192",
+          "alive": "1977/4096",
+          "wait": "405/1024",
+          "life_score": "5/16",
+          "max_life": "5/8",
+          "send0": "1/2",
+          "send1": "105/128",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "121/256",
+              "49/256"
+            ],
+            [
+              "7/16",
+              "49/128"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a15": {
+      "flags": [],
+      "start": [
+        2,
+        8
+      ],
+      "trials": {
+        "0": {
+          "own": "31/128",
+          "alive": "31/64",
+          "wait": "31/128",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "31/128",
+          "alive": "31/64",
+          "wait": "31/128",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "999/4096",
+          "alive": "475/1024",
+          "wait": "31/128",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "63/256",
+          "alive": "7/16",
+          "wait": "31/128",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a24": {
+      "flags": [],
+      "start": [
+        4,
+        1
+      ],
+      "trials": {
+        "0": {
+          "own": "3/32",
+          "alive": "3/16",
+          "wait": "3/32",
+          "life_score": "3/32",
+          "max_life": "3/16",
+          "send0": "3/16",
+          "send1": "3/16",
+          "lines": [
+            [
+              "3/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "3/32",
+          "alive": "3/16",
+          "wait": "3/32",
+          "life_score": "3/32",
+          "max_life": "3/16",
+          "send0": "3/16",
+          "send1": "3/16",
+          "lines": [
+            [
+              "3/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "3/32",
+          "alive": "3/16",
+          "wait": "3/32",
+          "life_score": "3/32",
+          "max_life": "3/16",
+          "send0": "3/16",
+          "send1": "3/16",
+          "lines": [
+            [
+              "3/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "3/32",
+          "alive": "3/16",
+          "wait": "3/32",
+          "life_score": "3/32",
+          "max_life": "3/16",
+          "send0": "3/16",
+          "send1": "3/16",
+          "lines": [
+            [
+              "3/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a60": {
+      "flags": [],
+      "start": [
+        8,
+        5
+      ],
+      "trials": {
+        "0": {
+          "own": "47/128",
+          "alive": "47/64",
+          "wait": "47/128",
+          "life_score": "47/128",
+          "max_life": "47/64",
+          "send0": "1/2",
+          "send1": "1/2",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "33911/65536",
+          "alive": "5767/8192",
+          "wait": "943/2048",
+          "life_score": "47/128",
+          "max_life": "47/64",
+          "send0": "1/2",
+          "send1": "23/32",
+          "lines": [
+            [
+              "1/2",
+              "7/32"
+            ]
+          ],
+          "crossings": [
+            "1143/14336"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "14": {
+          "own": "10523/16384",
+          "alive": "11393/16384",
+          "wait": "4633/8192",
+          "life_score": "47/128",
+          "max_life": "47/64",
+          "send0": "1/2",
+          "send1": "113/128",
+          "lines": [
+            [
+              "1/2",
+              "49/128"
+            ]
+          ],
+          "crossings": [
+            "333/896"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "16": {
+          "own": "22425/32768",
+          "alive": "11393/16384",
+          "wait": "615/1024",
+          "life_score": "47/128",
+          "max_life": "47/64",
+          "send0": "1/2",
+          "send1": "15/16",
+          "lines": [
+            [
+              "1/2",
+              "7/16"
+            ]
+          ],
+          "crossings": [
+            "863/2048"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a18": {
+      "flags": [],
+      "start": [
+        3,
+        3
+      ],
+      "trials": {
+        "0": {
+          "own": "63/512",
+          "alive": "63/256",
+          "wait": "63/512",
+          "life_score": "63/512",
+          "max_life": "63/256",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "1023/8192",
+          "alive": "15/64",
+          "wait": "63/512",
+          "life_score": "63/512",
+          "max_life": "63/256",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "4281/32768",
+          "alive": "15/64",
+          "wait": "63/512",
+          "life_score": "63/512",
+          "max_life": "63/256",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "543/4096",
+          "alive": "15/64",
+          "wait": "63/512",
+          "life_score": "63/512",
+          "max_life": "63/256",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a2": {
+      "flags": [],
+      "start": [
+        1,
+        3
+      ],
+      "trials": {
+        "0": {
+          "own": "15/512",
+          "alive": "15/256",
+          "wait": "15/512",
+          "life_score": "15/512",
+          "max_life": "15/256",
+          "send0": "1/16",
+          "send1": "1/16",
+          "lines": [
+            [
+              "1/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "255/8192",
+          "alive": "3/64",
+          "wait": "15/512",
+          "life_score": "15/512",
+          "max_life": "15/256",
+          "send0": "1/16",
+          "send1": "1/16",
+          "lines": [
+            [
+              "1/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "1209/32768",
+          "alive": "3/64",
+          "wait": "15/512",
+          "life_score": "15/512",
+          "max_life": "15/256",
+          "send0": "1/16",
+          "send1": "1/16",
+          "lines": [
+            [
+              "1/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "159/4096",
+          "alive": "3/64",
+          "wait": "15/512",
+          "life_score": "15/512",
+          "max_life": "15/256",
+          "send0": "1/16",
+          "send1": "1/16",
+          "lines": [
+            [
+              "1/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a61": {
+      "flags": [],
+      "start": [
+        8,
+        6
+      ],
+      "trials": {
+        "0": {
+          "own": "53/128",
+          "alive": "53/64",
+          "wait": "53/128",
+          "life_score": "53/128",
+          "max_life": "53/64",
+          "send0": "1/2",
+          "send1": "1/2",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "146563/262144",
+          "alive": "50171/65536",
+          "wait": "1081/2048",
+          "life_score": "53/128",
+          "max_life": "53/64",
+          "send0": "1/2",
+          "send1": "23/32",
+          "lines": [
+            [
+              "1/2",
+              "7/32"
+            ]
+          ],
+          "crossings": [
+            "2213/8192"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "14": {
+          "own": "2835/4096",
+          "alive": "6195/8192",
+          "wait": "5311/8192",
+          "life_score": "53/128",
+          "max_life": "53/64",
+          "send0": "1/2",
+          "send1": "113/128",
+          "lines": [
+            [
+              "1/2",
+              "49/128"
+            ]
+          ],
+          "crossings": [
+            "787/1568"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "16": {
+          "own": "12075/16384",
+          "alive": "6195/8192",
+          "wait": "705/1024",
+          "life_score": "53/128",
+          "max_life": "53/64",
+          "send0": "1/2",
+          "send1": "15/16",
+          "lines": [
+            [
+              "1/2",
+              "7/16"
+            ]
+          ],
+          "crossings": [
+            "3883/7168"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "tests": {
+      "tests": 3,
+      "flags": [
+        [
+          "foundations.agency.surprise.test_carry.Delivery.test_lock",
+          "Traceback (most recent call last):\n  File \"/project/foundations/agency/surprise/test_carry.py\", line 19, in test_lock\n    self.assertEqual(row[\"score\"], F(307,512))\nAssertionError: Fraction(1263, 2048) != Fraction(307, 512)\n"
+        ]
+      ]
+    },
+    "a28": {
+      "flags": [],
+      "start": [
+        4,
+        5
+      ],
+      "trials": {
+        "0": {
+          "own": "7/32",
+          "alive": "7/16",
+          "wait": "7/32",
+          "life_score": "7/32",
+          "max_life": "7/16",
+          "send0": "7/16",
+          "send1": "7/16",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "3765/16384",
+          "alive": "11945/32768",
+          "wait": "7/32",
+          "life_score": "7/32",
+          "max_life": "7/16",
+          "send0": "7/16",
+          "send1": "7/16",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "4555/16384",
+          "alive": "4945/16384",
+          "wait": "231/1024",
+          "life_score": "7/32",
+          "max_life": "7/16",
+          "send0": "7/16",
+          "send1": "231/512",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ],
+            [
+              "91/256",
+              "49/512"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "9705/32768",
+          "alive": "4945/16384",
+          "wait": "15/64",
+          "life_score": "7/32",
+          "max_life": "7/16",
+          "send0": "7/16",
+          "send1": "15/32",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ],
+            [
+              "91/256",
+              "7/64"
+            ],
+            [
+              "1/4",
+              "7/32"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a16": {
+      "flags": [],
+      "start": [
+        3,
+        1
+      ],
+      "trials": {
+        "0": {
+          "own": "3/32",
+          "alive": "3/16",
+          "wait": "3/32",
+          "life_score": "3/32",
+          "max_life": "3/16",
+          "send0": "3/16",
+          "send1": "3/16",
+          "lines": [
+            [
+              "3/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "3/32",
+          "alive": "3/16",
+          "wait": "3/32",
+          "life_score": "3/32",
+          "max_life": "3/16",
+          "send0": "3/16",
+          "send1": "3/16",
+          "lines": [
+            [
+              "3/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "3/32",
+          "alive": "3/16",
+          "wait": "3/32",
+          "life_score": "3/32",
+          "max_life": "3/16",
+          "send0": "3/16",
+          "send1": "3/16",
+          "lines": [
+            [
+              "3/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "3/32",
+          "alive": "3/16",
+          "wait": "3/32",
+          "life_score": "3/32",
+          "max_life": "3/16",
+          "send0": "3/16",
+          "send1": "3/16",
+          "lines": [
+            [
+              "3/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a1": {
+      "flags": [],
+      "start": [
+        1,
+        2
+      ],
+      "trials": {
+        "0": {
+          "own": "0",
+          "alive": "0",
+          "wait": "0",
+          "life_score": "0",
+          "max_life": "0",
+          "send0": "0",
+          "send1": "0",
+          "lines": [
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "crossings": [
+            "0",
+            "1"
+          ],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "0",
+          "alive": "0",
+          "wait": "0",
+          "life_score": "0",
+          "max_life": "0",
+          "send0": "0",
+          "send1": "0",
+          "lines": [
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "crossings": [
+            "0",
+            "1"
+          ],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "0",
+          "alive": "0",
+          "wait": "0",
+          "life_score": "0",
+          "max_life": "0",
+          "send0": "0",
+          "send1": "0",
+          "lines": [
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "crossings": [
+            "0",
+            "1"
+          ],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "0",
+          "alive": "0",
+          "wait": "0",
+          "life_score": "0",
+          "max_life": "0",
+          "send0": "0",
+          "send1": "0",
+          "lines": [
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "crossings": [
+            "0",
+            "1"
+          ],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a63": {
+      "flags": [],
+      "start": [
+        8,
+        8
+      ],
+      "trials": {
+        "0": {
+          "own": "31/64",
+          "alive": "31/32",
+          "wait": "31/64",
+          "life_score": "31/64",
+          "max_life": "31/32",
+          "send0": "1/2",
+          "send1": "1/2",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "19089/32768",
+          "alive": "3535/4096",
+          "wait": "595/1024",
+          "life_score": "31/64",
+          "max_life": "31/32",
+          "send0": "1/2",
+          "send1": "85/128",
+          "lines": [
+            [
+              "1/2",
+              "21/128"
+            ]
+          ],
+          "crossings": [
+            "2705/5376"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "14": {
+          "own": "46123/65536",
+          "alive": "861/1024",
+          "wait": "2821/4096",
+          "life_score": "31/64",
+          "max_life": "31/32",
+          "send0": "1/2",
+          "send1": "403/512",
+          "lines": [
+            [
+              "1/2",
+              "147/512"
+            ]
+          ],
+          "crossings": [
+            "13355/18816"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "16": {
+          "own": "765/1024",
+          "alive": "401/512",
+          "wait": "371/512",
+          "life_score": "31/64",
+          "max_life": "31/32",
+          "send0": "1/2",
+          "send1": "53/64",
+          "lines": [
+            [
+              "1/2",
+              "21/64"
+            ]
+          ],
+          "crossings": [
+            "253/336"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a39": {
+      "flags": [
+        [
+          "forward",
+          0,
+          "locked"
+        ],
+        [
+          "forward",
+          0,
+          "wait"
+        ],
+        [
+          "forward",
+          0,
+          "scramble"
+        ],
+        [
+          "forward",
+          8,
+          "locked"
+        ],
+        [
+          "forward",
+          8,
+          "wait"
+        ],
+        [
+          "forward",
+          8,
+          "scramble"
+        ],
+        [
+          "forward",
+          14,
+          "locked"
+        ],
+        [
+          "forward",
+          14,
+          "wait"
+        ],
+        [
+          "forward",
+          14,
+          "scramble"
+        ],
+        [
+          "forward",
+          16,
+          "locked"
+        ],
+        [
+          "forward",
+          16,
+          "wait"
+        ],
+        [
+          "forward",
+          16,
+          "scramble"
+        ]
+      ],
+      "start": [
+        5,
+        8
+      ],
+      "trials": {
+        "0": {
+          "own": "7/16",
+          "alive": "7/8",
+          "wait": "7/16",
+          "life_score": "7/16",
+          "max_life": "7/8",
+          "send0": "1/2",
+          "send1": "1/2",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false,
+          "executed": {
+            "locked": {
+              "score": "87/256",
+              "alive": "87/128",
+              "spent": "1/4",
+              "miss": "1/8",
+              "miss_life": "15/16",
+              "miss_score": "15/32"
+            },
+            "wait": {
+              "score": "43/128",
+              "alive": "43/64",
+              "spent": "0",
+              "miss": "1/8",
+              "miss_life": "7/8",
+              "miss_score": "7/16"
+            },
+            "scramble": {
+              "score": "5/16",
+              "alive": "5/8",
+              "spent": "1/4",
+              "miss": "1/8",
+              "miss_life": "1/2",
+              "miss_score": "1/4"
+            }
+          }
+        },
+        "8": {
+          "own": "31935/65536",
+          "alive": "11071/16384",
+          "wait": "989/2048",
+          "life_score": "7/16",
+          "max_life": "7/8",
+          "send0": "1/2",
+          "send1": "161/256",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "7/16",
+              "49/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false,
+          "executed": {
+            "locked": {
+              "score": "255/512",
+              "alive": "87/128",
+              "spent": "1/4",
+              "miss": "1/8",
+              "miss_life": "15/16",
+              "miss_score": "45/64"
+            },
+            "wait": {
+              "score": "63/128",
+              "alive": "43/64",
+              "spent": "0",
+              "miss": "1/8",
+              "miss_life": "7/8",
+              "miss_score": "21/32"
+            },
+            "scramble": {
+              "score": "117/256",
+              "alive": "5/8",
+              "spent": "1/4",
+              "miss": "1/8",
+              "miss_life": "1/2",
+              "miss_score": "3/8"
+            }
+          }
+        },
+        "14": {
+          "own": "307/512",
+          "alive": "689/1024",
+          "wait": "4859/8192",
+          "life_score": "7/16",
+          "max_life": "7/8",
+          "send0": "1/2",
+          "send1": "791/1024",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "7/16",
+              "343/1024"
+            ]
+          ],
+          "crossings": [
+            "166/343"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true,
+          "executed": {
+            "locked": {
+              "score": "1263/2048",
+              "alive": "87/128",
+              "spent": "1/4",
+              "miss": "1/8",
+              "miss_life": "15/16",
+              "miss_score": "225/256"
+            },
+            "wait": {
+              "score": "39/64",
+              "alive": "43/64",
+              "spent": "0",
+              "miss": "1/8",
+              "miss_life": "7/8",
+              "miss_score": "105/128"
+            },
+            "scramble": {
+              "score": "579/1024",
+              "alive": "5/8",
+              "spent": "1/4",
+              "miss": "1/8",
+              "miss_life": "1/2",
+              "miss_score": "15/32"
+            }
+          }
+        },
+        "16": {
+          "own": "1305/2048",
+          "alive": "689/1024",
+          "wait": "645/1024",
+          "life_score": "7/16",
+          "max_life": "7/8",
+          "send0": "1/2",
+          "send1": "105/128",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "7/16",
+              "49/128"
+            ]
+          ],
+          "crossings": [
+            "409/784"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true,
+          "executed": {
+            "locked": {
+              "score": "21/32",
+              "alive": "87/128",
+              "spent": "1/4",
+              "miss": "1/8",
+              "miss_life": "15/16",
+              "miss_score": "15/16"
+            },
+            "wait": {
+              "score": "83/128",
+              "alive": "43/64",
+              "spent": "0",
+              "miss": "1/8",
+              "miss_life": "7/8",
+              "miss_score": "7/8"
+            },
+            "scramble": {
+              "score": "77/128",
+              "alive": "5/8",
+              "spent": "1/4",
+              "miss": "1/8",
+              "miss_life": "1/2",
+              "miss_score": "1/2"
+            }
+          }
+        }
+      }
+    },
+    "a41": {
+      "flags": [],
+      "start": [
+        6,
+        2
+      ],
+      "trials": {
+        "0": {
+          "own": "25/128",
+          "alive": "25/64",
+          "wait": "25/128",
+          "life_score": "25/128",
+          "max_life": "25/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "25/128",
+          "alive": "25/64",
+          "wait": "25/128",
+          "life_score": "25/128",
+          "max_life": "25/64",
+          "send0": "1/4",
+          "send1": "69/256",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ],
+            [
+              "57/256",
+              "21/512"
+            ],
+            [
+              "3/16",
+              "21/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "821/4096",
+          "alive": "337/1024",
+          "wait": "25/128",
+          "life_score": "25/128",
+          "max_life": "25/64",
+          "send0": "1/4",
+          "send1": "339/1024",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ],
+            [
+              "57/256",
+              "147/2048"
+            ],
+            [
+              "3/16",
+              "147/1024"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "53/256",
+          "alive": "1/4",
+          "wait": "25/128",
+          "life_score": "25/128",
+          "max_life": "25/64",
+          "send0": "1/4",
+          "send1": "45/128",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ],
+            [
+              "57/256",
+              "21/256"
+            ],
+            [
+              "3/16",
+              "21/128"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a53": {
+      "flags": [],
+      "start": [
+        7,
+        6
+      ],
+      "trials": {
+        "0": {
+          "own": "53/128",
+          "alive": "53/64",
+          "wait": "53/128",
+          "life_score": "53/128",
+          "max_life": "53/64",
+          "send0": "1/2",
+          "send1": "1/2",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "146191/262144",
+          "alive": "49607/65536",
+          "wait": "1081/2048",
+          "life_score": "53/128",
+          "max_life": "53/64",
+          "send0": "1/2",
+          "send1": "23/32",
+          "lines": [
+            [
+              "1/2",
+              "7/32"
+            ]
+          ],
+          "crossings": [
+            "15119/57344"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "14": {
+          "own": "2835/4096",
+          "alive": "6195/8192",
+          "wait": "5311/8192",
+          "life_score": "53/128",
+          "max_life": "53/64",
+          "send0": "1/2",
+          "send1": "113/128",
+          "lines": [
+            [
+              "1/2",
+              "49/128"
+            ]
+          ],
+          "crossings": [
+            "787/1568"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "16": {
+          "own": "12075/16384",
+          "alive": "6195/8192",
+          "wait": "705/1024",
+          "life_score": "53/128",
+          "max_life": "53/64",
+          "send0": "1/2",
+          "send1": "15/16",
+          "lines": [
+            [
+              "1/2",
+              "7/16"
+            ]
+          ],
+          "crossings": [
+            "3883/7168"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a5": {
+      "flags": [],
+      "start": [
+        1,
+        6
+      ],
+      "trials": {
+        "0": {
+          "own": "11/64",
+          "alive": "11/32",
+          "wait": "11/64",
+          "life_score": "11/64",
+          "max_life": "11/32",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "11/64",
+          "alive": "11/32",
+          "wait": "11/64",
+          "life_score": "11/64",
+          "max_life": "11/32",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "2971/16384",
+          "alive": "19/64",
+          "wait": "11/64",
+          "life_score": "11/64",
+          "max_life": "11/32",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "381/2048",
+          "alive": "19/64",
+          "wait": "11/64",
+          "life_score": "11/64",
+          "max_life": "11/32",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a6": {
+      "flags": [],
+      "start": [
+        1,
+        7
+      ],
+      "trials": {
+        "0": {
+          "own": "31/128",
+          "alive": "31/64",
+          "wait": "31/128",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "31/128",
+          "alive": "31/64",
+          "wait": "31/128",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "497/2048",
+          "alive": "7/16",
+          "wait": "31/128",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "63/256",
+          "alive": "7/16",
+          "wait": "31/128",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a34": {
+      "flags": [],
+      "start": [
+        5,
+        3
+      ],
+      "trials": {
+        "0": {
+          "own": "115/512",
+          "alive": "115/256",
+          "wait": "115/512",
+          "life_score": "115/512",
+          "max_life": "115/256",
+          "send0": "5/16",
+          "send1": "5/16",
+          "lines": [
+            [
+              "5/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "1855/8192",
+          "alive": "7/16",
+          "wait": "115/512",
+          "life_score": "115/512",
+          "max_life": "115/256",
+          "send0": "5/16",
+          "send1": "23/64",
+          "lines": [
+            [
+              "5/16",
+              "0"
+            ],
+            [
+              "1/4",
+              "7/64"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "3831/16384",
+          "alive": "4281/16384",
+          "wait": "115/512",
+          "life_score": "115/512",
+          "max_life": "115/256",
+          "send0": "5/16",
+          "send1": "113/256",
+          "lines": [
+            [
+              "5/16",
+              "0"
+            ],
+            [
+              "1/4",
+              "49/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "8145/32768",
+          "alive": "4281/16384",
+          "wait": "945/4096",
+          "life_score": "115/512",
+          "max_life": "115/256",
+          "send0": "5/16",
+          "send1": "15/32",
+          "lines": [
+            [
+              "5/16",
+              "0"
+            ],
+            [
+              "1/4",
+              "7/32"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a27": {
+      "flags": [],
+      "start": [
+        4,
+        4
+      ],
+      "trials": {
+        "0": {
+          "own": "27/128",
+          "alive": "27/64",
+          "wait": "27/128",
+          "life_score": "27/128",
+          "max_life": "27/64",
+          "send0": "7/16",
+          "send1": "7/16",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "3681/16384",
+          "alive": "2841/8192",
+          "wait": "27/128",
+          "life_score": "27/128",
+          "max_life": "27/64",
+          "send0": "7/16",
+          "send1": "7/16",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "1119/4096",
+          "alive": "1209/4096",
+          "wait": "3519/16384",
+          "life_score": "27/128",
+          "max_life": "27/64",
+          "send0": "7/16",
+          "send1": "231/512",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ],
+            [
+              "91/256",
+              "49/512"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "2385/8192",
+          "alive": "1209/4096",
+          "wait": "453/2048",
+          "life_score": "27/128",
+          "max_life": "27/64",
+          "send0": "7/16",
+          "send1": "15/32",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ],
+            [
+              "91/256",
+              "7/64"
+            ],
+            [
+              "1/4",
+              "7/32"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a54": {
+      "flags": [],
+      "start": [
+        7,
+        7
+      ],
+      "trials": {
+        "0": {
+          "own": "31/64",
+          "alive": "31/32",
+          "wait": "31/64",
+          "life_score": "31/64",
+          "max_life": "31/32",
+          "send0": "1/2",
+          "send1": "1/2",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "42271/65536",
+          "alive": "14447/16384",
+          "wait": "161/256",
+          "life_score": "31/64",
+          "max_life": "31/32",
+          "send0": "1/2",
+          "send1": "23/32",
+          "lines": [
+            [
+              "1/2",
+              "7/32"
+            ]
+          ],
+          "crossings": [
+            "9503/14336"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "14": {
+          "own": "1635/2048",
+          "alive": "225/256",
+          "wait": "791/1024",
+          "life_score": "31/64",
+          "max_life": "31/32",
+          "send0": "1/2",
+          "send1": "113/128",
+          "lines": [
+            [
+              "1/2",
+              "49/128"
+            ]
+          ],
+          "crossings": [
+            "611/784"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "16": {
+          "own": "435/512",
+          "alive": "225/256",
+          "wait": "105/128",
+          "life_score": "31/64",
+          "max_life": "31/32",
+          "send0": "1/2",
+          "send1": "15/16",
+          "lines": [
+            [
+              "1/2",
+              "7/16"
+            ]
+          ],
+          "crossings": [
+            "179/224"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a51": {
+      "flags": [],
+      "start": [
+        7,
+        4
+      ],
+      "trials": {
+        "0": {
+          "own": "23/64",
+          "alive": "23/32",
+          "wait": "23/64",
+          "life_score": "23/64",
+          "max_life": "23/32",
+          "send0": "1/2",
+          "send1": "1/2",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "4193/8192",
+          "alive": "2821/4096",
+          "wait": "115/256",
+          "life_score": "23/64",
+          "max_life": "23/32",
+          "send0": "1/2",
+          "send1": "23/32",
+          "lines": [
+            [
+              "1/2",
+              "7/32"
+            ]
+          ],
+          "crossings": [
+            "97/1792"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "14": {
+          "own": "2611/4096",
+          "alive": "2821/4096",
+          "wait": "565/1024",
+          "life_score": "23/64",
+          "max_life": "23/32",
+          "send0": "1/2",
+          "send1": "113/128",
+          "lines": [
+            [
+              "1/2",
+              "49/128"
+            ]
+          ],
+          "crossings": [
+            "563/1568"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "16": {
+          "own": "5565/8192",
+          "alive": "2821/4096",
+          "wait": "75/128",
+          "life_score": "23/64",
+          "max_life": "23/32",
+          "send0": "1/2",
+          "send1": "15/16",
+          "lines": [
+            [
+              "1/2",
+              "7/16"
+            ]
+          ],
+          "crossings": [
+            "1469/3584"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a50": {
+      "flags": [],
+      "start": [
+        7,
+        3
+      ],
+      "trials": {
+        "0": {
+          "own": "139/512",
+          "alive": "139/256",
+          "wait": "139/512",
+          "life_score": "139/512",
+          "max_life": "139/256",
+          "send0": "5/16",
+          "send1": "5/16",
+          "lines": [
+            [
+              "5/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "11381/32768",
+          "alive": "7657/16384",
+          "wait": "2645/8192",
+          "life_score": "139/512",
+          "max_life": "139/256",
+          "send0": "5/16",
+          "send1": "115/256",
+          "lines": [
+            [
+              "5/16",
+              "35/256"
+            ]
+          ],
+          "crossings": [
+            "163/640"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "14": {
+          "own": "7087/16384",
+          "alive": "7657/16384",
+          "wait": "12995/32768",
+          "life_score": "139/512",
+          "max_life": "139/256",
+          "send0": "5/16",
+          "send1": "565/1024",
+          "lines": [
+            [
+              "5/16",
+              "245/1024"
+            ]
+          ],
+          "crossings": [
+            "281/560"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "16": {
+          "own": "15105/32768",
+          "alive": "7657/16384",
+          "wait": "1725/4096",
+          "life_score": "139/512",
+          "max_life": "139/256",
+          "send0": "5/16",
+          "send1": "75/128",
+          "lines": [
+            [
+              "5/16",
+              "35/128"
+            ]
+          ],
+          "crossings": [
+            "139/256"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a36": {
+      "flags": [],
+      "start": [
+        5,
+        5
+      ],
+      "trials": {
+        "0": {
+          "own": "41/128",
+          "alive": "41/64",
+          "wait": "41/128",
+          "life_score": "41/128",
+          "max_life": "41/64",
+          "send0": "1/2",
+          "send1": "1/2",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "11741/32768",
+          "alive": "8017/16384",
+          "wait": "41/128",
+          "life_score": "41/128",
+          "max_life": "41/64",
+          "send0": "1/2",
+          "send1": "161/256",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "7/16",
+              "49/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "7267/16384",
+          "alive": "8017/16384",
+          "wait": "791/2048",
+          "life_score": "41/128",
+          "max_life": "41/64",
+          "send0": "1/2",
+          "send1": "791/1024",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "7/16",
+              "343/1024"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "15465/32768",
+          "alive": "8017/16384",
+          "wait": "105/256",
+          "life_score": "41/128",
+          "max_life": "41/64",
+          "send0": "1/2",
+          "send1": "105/128",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "7/16",
+              "49/128"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a42": {
+      "flags": [],
+      "start": [
+        6,
+        3
+      ],
+      "trials": {
+        "0": {
+          "own": "115/512",
+          "alive": "115/256",
+          "wait": "115/512",
+          "life_score": "115/512",
+          "max_life": "115/256",
+          "send0": "5/16",
+          "send1": "5/16",
+          "lines": [
+            [
+              "5/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "1855/8192",
+          "alive": "7/16",
+          "wait": "115/512",
+          "life_score": "115/512",
+          "max_life": "115/256",
+          "send0": "5/16",
+          "send1": "23/64",
+          "lines": [
+            [
+              "5/16",
+              "0"
+            ],
+            [
+              "73/256",
+              "7/128"
+            ],
+            [
+              "1/4",
+              "7/64"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "15741/65536",
+          "alive": "9273/32768",
+          "wait": "14895/65536",
+          "life_score": "115/512",
+          "max_life": "115/256",
+          "send0": "5/16",
+          "send1": "113/256",
+          "lines": [
+            [
+              "5/16",
+              "0"
+            ],
+            [
+              "73/256",
+              "49/512"
+            ],
+            [
+              "1/4",
+              "49/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "16665/65536",
+          "alive": "9273/32768",
+          "wait": "1917/8192",
+          "life_score": "115/512",
+          "max_life": "115/256",
+          "send0": "5/16",
+          "send1": "15/32",
+          "lines": [
+            [
+              "5/16",
+              "0"
+            ],
+            [
+              "73/256",
+              "7/64"
+            ],
+            [
+              "1/4",
+              "7/32"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a40": {
+      "flags": [],
+      "start": [
+        6,
+        1
+      ],
+      "trials": {
+        "0": {
+          "own": "25/128",
+          "alive": "25/64",
+          "wait": "25/128",
+          "life_score": "25/128",
+          "max_life": "25/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "25/128",
+          "alive": "25/64",
+          "wait": "25/128",
+          "life_score": "25/128",
+          "max_life": "25/64",
+          "send0": "1/4",
+          "send1": "69/256",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ],
+            [
+              "57/256",
+              "21/512"
+            ],
+            [
+              "3/16",
+              "21/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "821/4096",
+          "alive": "337/1024",
+          "wait": "25/128",
+          "life_score": "25/128",
+          "max_life": "25/64",
+          "send0": "1/4",
+          "send1": "339/1024",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ],
+            [
+              "57/256",
+              "147/2048"
+            ],
+            [
+              "3/16",
+              "147/1024"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "53/256",
+          "alive": "1/4",
+          "wait": "25/128",
+          "life_score": "25/128",
+          "max_life": "25/64",
+          "send0": "1/4",
+          "send1": "45/128",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ],
+            [
+              "57/256",
+              "21/256"
+            ],
+            [
+              "3/16",
+              "21/128"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a52": {
+      "flags": [],
+      "start": [
+        7,
+        5
+      ],
+      "trials": {
+        "0": {
+          "own": "47/128",
+          "alive": "47/64",
+          "wait": "47/128",
+          "life_score": "47/128",
+          "max_life": "47/64",
+          "send0": "1/2",
+          "send1": "1/2",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "16909/32768",
+          "alive": "11393/16384",
+          "wait": "943/2048",
+          "life_score": "47/128",
+          "max_life": "47/64",
+          "send0": "1/2",
+          "send1": "23/32",
+          "lines": [
+            [
+              "1/2",
+              "7/32"
+            ]
+          ],
+          "crossings": [
+            "75/1024"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "14": {
+          "own": "10523/16384",
+          "alive": "11393/16384",
+          "wait": "4633/8192",
+          "life_score": "47/128",
+          "max_life": "47/64",
+          "send0": "1/2",
+          "send1": "113/128",
+          "lines": [
+            [
+              "1/2",
+              "49/128"
+            ]
+          ],
+          "crossings": [
+            "333/896"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "16": {
+          "own": "22425/32768",
+          "alive": "11393/16384",
+          "wait": "615/1024",
+          "life_score": "47/128",
+          "max_life": "47/64",
+          "send0": "1/2",
+          "send1": "15/16",
+          "lines": [
+            [
+              "1/2",
+              "7/16"
+            ]
+          ],
+          "crossings": [
+            "863/2048"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a32": {
+      "flags": [],
+      "start": [
+        5,
+        1
+      ],
+      "trials": {
+        "0": {
+          "own": "25/128",
+          "alive": "25/64",
+          "wait": "25/128",
+          "life_score": "25/128",
+          "max_life": "25/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "25/128",
+          "alive": "25/64",
+          "wait": "25/128",
+          "life_score": "25/128",
+          "max_life": "25/64",
+          "send0": "1/4",
+          "send1": "69/256",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ],
+            [
+              "3/16",
+              "21/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "403/2048",
+          "alive": "1/4",
+          "wait": "25/128",
+          "life_score": "25/128",
+          "max_life": "25/64",
+          "send0": "1/4",
+          "send1": "339/1024",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ],
+            [
+              "3/16",
+              "147/1024"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "53/256",
+          "alive": "1/4",
+          "wait": "25/128",
+          "life_score": "25/128",
+          "max_life": "25/64",
+          "send0": "1/4",
+          "send1": "45/128",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ],
+            [
+              "3/16",
+              "21/128"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a8": {
+      "flags": [],
+      "start": [
+        2,
+        1
+      ],
+      "trials": {
+        "0": {
+          "own": "0",
+          "alive": "0",
+          "wait": "0",
+          "life_score": "0",
+          "max_life": "0",
+          "send0": "0",
+          "send1": "0",
+          "lines": [
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "crossings": [
+            "0",
+            "1"
+          ],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "0",
+          "alive": "0",
+          "wait": "0",
+          "life_score": "0",
+          "max_life": "0",
+          "send0": "0",
+          "send1": "0",
+          "lines": [
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "crossings": [
+            "0",
+            "1"
+          ],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "0",
+          "alive": "0",
+          "wait": "0",
+          "life_score": "0",
+          "max_life": "0",
+          "send0": "0",
+          "send1": "0",
+          "lines": [
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "crossings": [
+            "0",
+            "1"
+          ],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "0",
+          "alive": "0",
+          "wait": "0",
+          "life_score": "0",
+          "max_life": "0",
+          "send0": "0",
+          "send1": "0",
+          "lines": [
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "crossings": [
+            "0",
+            "1"
+          ],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a48": {
+      "flags": [],
+      "start": [
+        7,
+        1
+      ],
+      "trials": {
+        "0": {
+          "own": "31/128",
+          "alive": "31/64",
+          "wait": "31/128",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "599/2048",
+          "alive": "403/1024",
+          "wait": "575/2048",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "23/64",
+          "lines": [
+            [
+              "1/4",
+              "7/64"
+            ]
+          ],
+          "crossings": [
+            "87/224"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "14": {
+          "own": "373/1024",
+          "alive": "403/1024",
+          "wait": "2825/8192",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "113/256",
+          "lines": [
+            [
+              "1/4",
+              "49/256"
+            ]
+          ],
+          "crossings": [
+            "117/196"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "16": {
+          "own": "795/2048",
+          "alive": "403/1024",
+          "wait": "375/1024",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "15/32",
+          "lines": [
+            [
+              "1/4",
+              "7/32"
+            ]
+          ],
+          "crossings": [
+            "283/448"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a58": {
+      "flags": [],
+      "start": [
+        8,
+        3
+      ],
+      "trials": {
+        "0": {
+          "own": "139/512",
+          "alive": "139/256",
+          "wait": "139/512",
+          "life_score": "139/512",
+          "max_life": "139/256",
+          "send0": "5/16",
+          "send1": "5/16",
+          "lines": [
+            [
+              "5/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "22855/65536",
+          "alive": "3899/8192",
+          "wait": "2645/8192",
+          "life_score": "139/512",
+          "max_life": "139/256",
+          "send0": "5/16",
+          "send1": "115/256",
+          "lines": [
+            [
+              "5/16",
+              "35/256"
+            ]
+          ],
+          "crossings": [
+            "475/1792"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "14": {
+          "own": "7087/16384",
+          "alive": "7657/16384",
+          "wait": "12995/32768",
+          "life_score": "139/512",
+          "max_life": "139/256",
+          "send0": "5/16",
+          "send1": "565/1024",
+          "lines": [
+            [
+              "5/16",
+              "245/1024"
+            ]
+          ],
+          "crossings": [
+            "281/560"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "16": {
+          "own": "15105/32768",
+          "alive": "7657/16384",
+          "wait": "1725/4096",
+          "life_score": "139/512",
+          "max_life": "139/256",
+          "send0": "5/16",
+          "send1": "75/128",
+          "lines": [
+            [
+              "5/16",
+              "35/128"
+            ]
+          ],
+          "crossings": [
+            "139/256"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a22": {
+      "flags": [],
+      "start": [
+        3,
+        7
+      ],
+      "trials": {
+        "0": {
+          "own": "43/128",
+          "alive": "43/64",
+          "wait": "43/128",
+          "life_score": "43/128",
+          "max_life": "43/64",
+          "send0": "7/16",
+          "send1": "7/16",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "721/2048",
+          "alive": "497/1024",
+          "wait": "713/2048",
+          "life_score": "43/128",
+          "max_life": "43/64",
+          "send0": "7/16",
+          "send1": "7/16",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "889/2048",
+          "alive": "497/1024",
+          "wait": "3503/8192",
+          "life_score": "43/128",
+          "max_life": "43/64",
+          "send0": "7/16",
+          "send1": "113/256",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ],
+            [
+              "1/4",
+              "49/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "945/2048",
+          "alive": "497/1024",
+          "wait": "465/1024",
+          "life_score": "43/128",
+          "max_life": "43/64",
+          "send0": "7/16",
+          "send1": "15/32",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ],
+            [
+              "1/4",
+              "7/32"
+            ]
+          ],
+          "crossings": [
+            "433/448"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a25": {
+      "flags": [],
+      "start": [
+        4,
+        2
+      ],
+      "trials": {
+        "0": {
+          "own": "3/32",
+          "alive": "3/16",
+          "wait": "3/32",
+          "life_score": "3/32",
+          "max_life": "3/16",
+          "send0": "3/16",
+          "send1": "3/16",
+          "lines": [
+            [
+              "3/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "3/32",
+          "alive": "3/16",
+          "wait": "3/32",
+          "life_score": "3/32",
+          "max_life": "3/16",
+          "send0": "3/16",
+          "send1": "3/16",
+          "lines": [
+            [
+              "3/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "3/32",
+          "alive": "3/16",
+          "wait": "3/32",
+          "life_score": "3/32",
+          "max_life": "3/16",
+          "send0": "3/16",
+          "send1": "3/16",
+          "lines": [
+            [
+              "3/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "3/32",
+          "alive": "3/16",
+          "wait": "3/32",
+          "life_score": "3/32",
+          "max_life": "3/16",
+          "send0": "3/16",
+          "send1": "3/16",
+          "lines": [
+            [
+              "3/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a38": {
+      "flags": [],
+      "start": [
+        5,
+        7
+      ],
+      "trials": {
+        "0": {
+          "own": "7/16",
+          "alive": "7/8",
+          "wait": "7/16",
+          "life_score": "7/16",
+          "max_life": "7/8",
+          "send0": "1/2",
+          "send1": "1/2",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "31935/65536",
+          "alive": "11071/16384",
+          "wait": "989/2048",
+          "life_score": "7/16",
+          "max_life": "7/8",
+          "send0": "1/2",
+          "send1": "161/256",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "7/16",
+              "49/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "307/512",
+          "alive": "689/1024",
+          "wait": "4859/8192",
+          "life_score": "7/16",
+          "max_life": "7/8",
+          "send0": "1/2",
+          "send1": "791/1024",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "7/16",
+              "343/1024"
+            ]
+          ],
+          "crossings": [
+            "166/343"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "16": {
+          "own": "1305/2048",
+          "alive": "689/1024",
+          "wait": "645/1024",
+          "life_score": "7/16",
+          "max_life": "7/8",
+          "send0": "1/2",
+          "send1": "105/128",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "7/16",
+              "49/128"
+            ]
+          ],
+          "crossings": [
+            "409/784"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a47": {
+      "flags": [],
+      "start": [
+        6,
+        8
+      ],
+      "trials": {
+        "0": {
+          "own": "7/16",
+          "alive": "7/8",
+          "wait": "7/16",
+          "life_score": "7/16",
+          "max_life": "7/8",
+          "send0": "1/2",
+          "send1": "1/2",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "31935/65536",
+          "alive": "11071/16384",
+          "wait": "989/2048",
+          "life_score": "7/16",
+          "max_life": "7/8",
+          "send0": "1/2",
+          "send1": "161/256",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "121/256",
+              "49/512"
+            ],
+            [
+              "7/16",
+              "49/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "307/512",
+          "alive": "689/1024",
+          "wait": "4859/8192",
+          "life_score": "7/16",
+          "max_life": "7/8",
+          "send0": "1/2",
+          "send1": "791/1024",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "121/256",
+              "343/2048"
+            ],
+            [
+              "7/16",
+              "343/1024"
+            ]
+          ],
+          "crossings": [
+            "166/343"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "16": {
+          "own": "1305/2048",
+          "alive": "689/1024",
+          "wait": "645/1024",
+          "life_score": "7/16",
+          "max_life": "7/8",
+          "send0": "1/2",
+          "send1": "105/128",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "121/256",
+              "49/256"
+            ],
+            [
+              "7/16",
+              "49/128"
+            ]
+          ],
+          "crossings": [
+            "409/784"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a10": {
+      "flags": [],
+      "start": [
+        2,
+        3
+      ],
+      "trials": {
+        "0": {
+          "own": "15/512",
+          "alive": "15/256",
+          "wait": "15/512",
+          "life_score": "15/512",
+          "max_life": "15/256",
+          "send0": "1/16",
+          "send1": "1/16",
+          "lines": [
+            [
+              "1/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "255/8192",
+          "alive": "3/64",
+          "wait": "15/512",
+          "life_score": "15/512",
+          "max_life": "15/256",
+          "send0": "1/16",
+          "send1": "1/16",
+          "lines": [
+            [
+              "1/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "1209/32768",
+          "alive": "3/64",
+          "wait": "15/512",
+          "life_score": "15/512",
+          "max_life": "15/256",
+          "send0": "1/16",
+          "send1": "1/16",
+          "lines": [
+            [
+              "1/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "159/4096",
+          "alive": "3/64",
+          "wait": "15/512",
+          "life_score": "15/512",
+          "max_life": "15/256",
+          "send0": "1/16",
+          "send1": "1/16",
+          "lines": [
+            [
+              "1/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a56": {
+      "flags": [],
+      "start": [
+        8,
+        1
+      ],
+      "trials": {
+        "0": {
+          "own": "31/128",
+          "alive": "31/64",
+          "wait": "31/128",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "19261/65536",
+          "alive": "6589/16384",
+          "wait": "575/2048",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "23/64",
+          "lines": [
+            [
+              "1/4",
+              "7/64"
+            ]
+          ],
+          "crossings": [
+            "411/1024"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "14": {
+          "own": "373/1024",
+          "alive": "403/1024",
+          "wait": "2825/8192",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "113/256",
+          "lines": [
+            [
+              "1/4",
+              "49/256"
+            ]
+          ],
+          "crossings": [
+            "117/196"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "16": {
+          "own": "795/2048",
+          "alive": "403/1024",
+          "wait": "375/1024",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "15/32",
+          "lines": [
+            [
+              "1/4",
+              "7/32"
+            ]
+          ],
+          "crossings": [
+            "283/448"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a45": {
+      "flags": [],
+      "start": [
+        6,
+        6
+      ],
+      "trials": {
+        "0": {
+          "own": "47/128",
+          "alive": "47/64",
+          "wait": "47/128",
+          "life_score": "47/128",
+          "max_life": "47/64",
+          "send0": "1/2",
+          "send1": "1/2",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "104847/262144",
+          "alive": "36103/65536",
+          "wait": "391/1024",
+          "life_score": "47/128",
+          "max_life": "47/64",
+          "send0": "1/2",
+          "send1": "161/256",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "121/256",
+              "49/512"
+            ],
+            [
+              "7/16",
+              "49/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "2021/4096",
+          "alive": "4507/8192",
+          "wait": "1921/4096",
+          "life_score": "47/128",
+          "max_life": "47/64",
+          "send0": "1/2",
+          "send1": "791/1024",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "121/256",
+              "343/2048"
+            ],
+            [
+              "7/16",
+              "343/1024"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "8595/16384",
+          "alive": "4507/8192",
+          "wait": "255/512",
+          "life_score": "47/128",
+          "max_life": "47/64",
+          "send0": "1/2",
+          "send1": "105/128",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "121/256",
+              "49/256"
+            ],
+            [
+              "7/16",
+              "49/128"
+            ]
+          ],
+          "crossings": [
+            "1427/6272"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a13": {
+      "flags": [],
+      "start": [
+        2,
+        6
+      ],
+      "trials": {
+        "0": {
+          "own": "11/64",
+          "alive": "11/32",
+          "wait": "11/64",
+          "life_score": "11/64",
+          "max_life": "11/32",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "11/64",
+          "alive": "11/32",
+          "wait": "11/64",
+          "life_score": "11/64",
+          "max_life": "11/32",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "93/512",
+          "alive": "1243/4096",
+          "wait": "11/64",
+          "life_score": "11/64",
+          "max_life": "11/32",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "381/2048",
+          "alive": "19/64",
+          "wait": "11/64",
+          "life_score": "11/64",
+          "max_life": "11/32",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a29": {
+      "flags": [],
+      "start": [
+        4,
+        6
+      ],
+      "trials": {
+        "0": {
+          "own": "17/64",
+          "alive": "17/32",
+          "wait": "17/64",
+          "life_score": "17/64",
+          "max_life": "17/32",
+          "send0": "7/16",
+          "send1": "7/16",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "17793/65536",
+          "alive": "7563/16384",
+          "wait": "17/64",
+          "life_score": "17/64",
+          "max_life": "17/32",
+          "send0": "7/16",
+          "send1": "7/16",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "1343/4096",
+          "alive": "2971/8192",
+          "wait": "1243/4096",
+          "life_score": "17/64",
+          "max_life": "17/32",
+          "send0": "7/16",
+          "send1": "231/512",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ],
+            [
+              "91/256",
+              "49/512"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "5715/16384",
+          "alive": "2971/8192",
+          "wait": "165/512",
+          "life_score": "17/64",
+          "max_life": "17/32",
+          "send0": "7/16",
+          "send1": "15/32",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ],
+            [
+              "91/256",
+              "7/64"
+            ],
+            [
+              "1/4",
+              "7/32"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a33": {
+      "flags": [],
+      "start": [
+        5,
+        2
+      ],
+      "trials": {
+        "0": {
+          "own": "25/128",
+          "alive": "25/64",
+          "wait": "25/128",
+          "life_score": "25/128",
+          "max_life": "25/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "25/128",
+          "alive": "25/64",
+          "wait": "25/128",
+          "life_score": "25/128",
+          "max_life": "25/64",
+          "send0": "1/4",
+          "send1": "69/256",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ],
+            [
+              "3/16",
+              "21/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "403/2048",
+          "alive": "1/4",
+          "wait": "25/128",
+          "life_score": "25/128",
+          "max_life": "25/64",
+          "send0": "1/4",
+          "send1": "339/1024",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ],
+            [
+              "3/16",
+              "147/1024"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "53/256",
+          "alive": "1/4",
+          "wait": "25/128",
+          "life_score": "25/128",
+          "max_life": "25/64",
+          "send0": "1/4",
+          "send1": "45/128",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ],
+            [
+              "3/16",
+              "21/128"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a20": {
+      "flags": [],
+      "start": [
+        3,
+        5
+      ],
+      "trials": {
+        "0": {
+          "own": "7/32",
+          "alive": "7/16",
+          "wait": "7/32",
+          "life_score": "7/32",
+          "max_life": "7/16",
+          "send0": "7/16",
+          "send1": "7/16",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "1837/8192",
+          "alive": "103/256",
+          "wait": "7/32",
+          "life_score": "7/32",
+          "max_life": "7/16",
+          "send0": "7/16",
+          "send1": "7/16",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "4555/16384",
+          "alive": "4945/16384",
+          "wait": "113/512",
+          "life_score": "7/32",
+          "max_life": "7/16",
+          "send0": "7/16",
+          "send1": "113/256",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ],
+            [
+              "1/4",
+              "49/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "9705/32768",
+          "alive": "4945/16384",
+          "wait": "15/64",
+          "life_score": "7/32",
+          "max_life": "7/16",
+          "send0": "7/16",
+          "send1": "15/32",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ],
+            [
+              "1/4",
+              "7/32"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a14": {
+      "flags": [],
+      "start": [
+        2,
+        7
+      ],
+      "trials": {
+        "0": {
+          "own": "31/128",
+          "alive": "31/64",
+          "wait": "31/128",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "31/128",
+          "alive": "31/64",
+          "wait": "31/128",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "999/4096",
+          "alive": "475/1024",
+          "wait": "31/128",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "63/256",
+          "alive": "7/16",
+          "wait": "31/128",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a26": {
+      "flags": [],
+      "start": [
+        4,
+        3
+      ],
+      "trials": {
+        "0": {
+          "own": "63/512",
+          "alive": "63/256",
+          "wait": "63/512",
+          "life_score": "63/512",
+          "max_life": "63/256",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "1023/8192",
+          "alive": "15/64",
+          "wait": "63/512",
+          "life_score": "63/512",
+          "max_life": "63/256",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "4281/32768",
+          "alive": "15/64",
+          "wait": "63/512",
+          "life_score": "63/512",
+          "max_life": "63/256",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "543/4096",
+          "alive": "15/64",
+          "wait": "63/512",
+          "life_score": "63/512",
+          "max_life": "63/256",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a19": {
+      "flags": [],
+      "start": [
+        3,
+        4
+      ],
+      "trials": {
+        "0": {
+          "own": "27/128",
+          "alive": "27/64",
+          "wait": "27/128",
+          "life_score": "27/128",
+          "max_life": "27/64",
+          "send0": "7/16",
+          "send1": "7/16",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "1797/8192",
+          "alive": "1209/4096",
+          "wait": "27/128",
+          "life_score": "27/128",
+          "max_life": "27/64",
+          "send0": "7/16",
+          "send1": "7/16",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "1119/4096",
+          "alive": "1209/4096",
+          "wait": "27/128",
+          "life_score": "27/128",
+          "max_life": "27/64",
+          "send0": "7/16",
+          "send1": "113/256",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ],
+            [
+              "1/4",
+              "49/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "2385/8192",
+          "alive": "1209/4096",
+          "wait": "225/1024",
+          "life_score": "27/128",
+          "max_life": "27/64",
+          "send0": "7/16",
+          "send1": "15/32",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ],
+            [
+              "1/4",
+              "7/32"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a17": {
+      "flags": [],
+      "start": [
+        3,
+        2
+      ],
+      "trials": {
+        "0": {
+          "own": "3/32",
+          "alive": "3/16",
+          "wait": "3/32",
+          "life_score": "3/32",
+          "max_life": "3/16",
+          "send0": "3/16",
+          "send1": "3/16",
+          "lines": [
+            [
+              "3/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "3/32",
+          "alive": "3/16",
+          "wait": "3/32",
+          "life_score": "3/32",
+          "max_life": "3/16",
+          "send0": "3/16",
+          "send1": "3/16",
+          "lines": [
+            [
+              "3/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "3/32",
+          "alive": "3/16",
+          "wait": "3/32",
+          "life_score": "3/32",
+          "max_life": "3/16",
+          "send0": "3/16",
+          "send1": "3/16",
+          "lines": [
+            [
+              "3/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "3/32",
+          "alive": "3/16",
+          "wait": "3/32",
+          "life_score": "3/32",
+          "max_life": "3/16",
+          "send0": "3/16",
+          "send1": "3/16",
+          "lines": [
+            [
+              "3/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a31": {
+      "flags": [],
+      "start": [
+        4,
+        8
+      ],
+      "trials": {
+        "0": {
+          "own": "43/128",
+          "alive": "43/64",
+          "wait": "43/128",
+          "life_score": "43/128",
+          "max_life": "43/64",
+          "send0": "7/16",
+          "send1": "7/16",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "23103/65536",
+          "alive": "7999/16384",
+          "wait": "713/2048",
+          "life_score": "43/128",
+          "max_life": "43/64",
+          "send0": "7/16",
+          "send1": "7/16",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "889/2048",
+          "alive": "497/1024",
+          "wait": "3503/8192",
+          "life_score": "43/128",
+          "max_life": "43/64",
+          "send0": "7/16",
+          "send1": "231/512",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ],
+            [
+              "91/256",
+              "49/512"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "945/2048",
+          "alive": "497/1024",
+          "wait": "465/1024",
+          "life_score": "43/128",
+          "max_life": "43/64",
+          "send0": "7/16",
+          "send1": "15/32",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ],
+            [
+              "91/256",
+              "7/64"
+            ],
+            [
+              "1/4",
+              "7/32"
+            ]
+          ],
+          "crossings": [
+            "433/448"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a35": {
+      "flags": [],
+      "start": [
+        5,
+        4
+      ],
+      "trials": {
+        "0": {
+          "own": "5/16",
+          "alive": "5/8",
+          "wait": "5/16",
+          "life_score": "5/16",
+          "max_life": "5/8",
+          "send0": "1/2",
+          "send1": "1/2",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "2901/8192",
+          "alive": "1977/4096",
+          "wait": "5/16",
+          "life_score": "5/16",
+          "max_life": "5/8",
+          "send0": "1/2",
+          "send1": "161/256",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "7/16",
+              "49/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "1797/4096",
+          "alive": "1977/4096",
+          "wait": "3051/8192",
+          "life_score": "5/16",
+          "max_life": "5/8",
+          "send0": "1/2",
+          "send1": "791/1024",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "7/16",
+              "343/1024"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "3825/8192",
+          "alive": "1977/4096",
+          "wait": "405/1024",
+          "life_score": "5/16",
+          "max_life": "5/8",
+          "send0": "1/2",
+          "send1": "105/128",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "7/16",
+              "49/128"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a49": {
+      "flags": [],
+      "start": [
+        7,
+        2
+      ],
+      "trials": {
+        "0": {
+          "own": "31/128",
+          "alive": "31/64",
+          "wait": "31/128",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "599/2048",
+          "alive": "403/1024",
+          "wait": "575/2048",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "23/64",
+          "lines": [
+            [
+              "1/4",
+              "7/64"
+            ]
+          ],
+          "crossings": [
+            "87/224"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "14": {
+          "own": "373/1024",
+          "alive": "403/1024",
+          "wait": "2825/8192",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "113/256",
+          "lines": [
+            [
+              "1/4",
+              "49/256"
+            ]
+          ],
+          "crossings": [
+            "117/196"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "16": {
+          "own": "795/2048",
+          "alive": "403/1024",
+          "wait": "375/1024",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "15/32",
+          "lines": [
+            [
+              "1/4",
+              "7/32"
+            ]
+          ],
+          "crossings": [
+            "283/448"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a23": {
+      "flags": [],
+      "start": [
+        3,
+        8
+      ],
+      "trials": {
+        "0": {
+          "own": "43/128",
+          "alive": "43/64",
+          "wait": "43/128",
+          "life_score": "43/128",
+          "max_life": "43/64",
+          "send0": "7/16",
+          "send1": "7/16",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "721/2048",
+          "alive": "497/1024",
+          "wait": "713/2048",
+          "life_score": "43/128",
+          "max_life": "43/64",
+          "send0": "7/16",
+          "send1": "7/16",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "889/2048",
+          "alive": "497/1024",
+          "wait": "3503/8192",
+          "life_score": "43/128",
+          "max_life": "43/64",
+          "send0": "7/16",
+          "send1": "113/256",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ],
+            [
+              "1/4",
+              "49/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "945/2048",
+          "alive": "497/1024",
+          "wait": "465/1024",
+          "life_score": "43/128",
+          "max_life": "43/64",
+          "send0": "7/16",
+          "send1": "15/32",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ],
+            [
+              "1/4",
+              "7/32"
+            ]
+          ],
+          "crossings": [
+            "433/448"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a0": {
+      "flags": [],
+      "start": [
+        1,
+        1
+      ],
+      "trials": {
+        "0": {
+          "own": "0",
+          "alive": "0",
+          "wait": "0",
+          "life_score": "0",
+          "max_life": "0",
+          "send0": "0",
+          "send1": "0",
+          "lines": [
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "crossings": [
+            "0",
+            "1"
+          ],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "0",
+          "alive": "0",
+          "wait": "0",
+          "life_score": "0",
+          "max_life": "0",
+          "send0": "0",
+          "send1": "0",
+          "lines": [
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "crossings": [
+            "0",
+            "1"
+          ],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "0",
+          "alive": "0",
+          "wait": "0",
+          "life_score": "0",
+          "max_life": "0",
+          "send0": "0",
+          "send1": "0",
+          "lines": [
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "crossings": [
+            "0",
+            "1"
+          ],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "0",
+          "alive": "0",
+          "wait": "0",
+          "life_score": "0",
+          "max_life": "0",
+          "send0": "0",
+          "send1": "0",
+          "lines": [
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "crossings": [
+            "0",
+            "1"
+          ],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a11": {
+      "flags": [],
+      "start": [
+        2,
+        4
+      ],
+      "trials": {
+        "0": {
+          "own": "15/128",
+          "alive": "15/64",
+          "wait": "15/128",
+          "life_score": "15/128",
+          "max_life": "15/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "255/2048",
+          "alive": "3/16",
+          "wait": "15/128",
+          "life_score": "15/128",
+          "max_life": "15/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "1209/8192",
+          "alive": "3/16",
+          "wait": "15/128",
+          "life_score": "15/128",
+          "max_life": "15/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "159/1024",
+          "alive": "3/16",
+          "wait": "15/128",
+          "life_score": "15/128",
+          "max_life": "15/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a59": {
+      "flags": [],
+      "start": [
+        8,
+        4
+      ],
+      "trials": {
+        "0": {
+          "own": "5909/16384",
+          "alive": "5909/8192",
+          "wait": "23/64",
+          "life_score": "5909/16384",
+          "max_life": "5909/8192",
+          "send0": "1/2",
+          "send1": "1/2",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "33637/65536",
+          "alive": "11425/16384",
+          "wait": "115/256",
+          "life_score": "14415/32768",
+          "max_life": "5909/8192",
+          "send0": "1/2",
+          "send1": "23/32",
+          "lines": [
+            [
+              "1/2",
+              "7/32"
+            ]
+          ],
+          "crossings": [
+            "869/14336"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "14": {
+          "own": "2611/4096",
+          "alive": "2821/4096",
+          "wait": "565/1024",
+          "life_score": "65451/131072",
+          "max_life": "5909/8192",
+          "send0": "1/2",
+          "send1": "113/128",
+          "lines": [
+            [
+              "1/2",
+              "49/128"
+            ]
+          ],
+          "crossings": [
+            "563/1568"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "16": {
+          "own": "5565/8192",
+          "alive": "2821/4096",
+          "wait": "75/128",
+          "life_score": "4253/8192",
+          "max_life": "5909/8192",
+          "send0": "1/2",
+          "send1": "15/16",
+          "lines": [
+            [
+              "1/2",
+              "7/16"
+            ]
+          ],
+          "crossings": [
+            "1469/3584"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    },
+    "a4": {
+      "flags": [],
+      "start": [
+        1,
+        5
+      ],
+      "trials": {
+        "0": {
+          "own": "1/8",
+          "alive": "1/4",
+          "wait": "1/8",
+          "life_score": "1/8",
+          "max_life": "1/4",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "1069/8192",
+          "alive": "55/256",
+          "wait": "1/8",
+          "life_score": "1/8",
+          "max_life": "1/4",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "4945/32768",
+          "alive": "13/64",
+          "wait": "1/8",
+          "life_score": "1/8",
+          "max_life": "1/4",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "647/4096",
+          "alive": "13/64",
+          "wait": "1/8",
+          "life_score": "1/8",
+          "max_life": "1/4",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a9": {
+      "flags": [],
+      "start": [
+        2,
+        2
+      ],
+      "trials": {
+        "0": {
+          "own": "0",
+          "alive": "0",
+          "wait": "0",
+          "life_score": "0",
+          "max_life": "0",
+          "send0": "0",
+          "send1": "0",
+          "lines": [
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "crossings": [
+            "0",
+            "1"
+          ],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "0",
+          "alive": "0",
+          "wait": "0",
+          "life_score": "0",
+          "max_life": "0",
+          "send0": "0",
+          "send1": "0",
+          "lines": [
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "crossings": [
+            "0",
+            "1"
+          ],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "0",
+          "alive": "0",
+          "wait": "0",
+          "life_score": "0",
+          "max_life": "0",
+          "send0": "0",
+          "send1": "0",
+          "lines": [
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "crossings": [
+            "0",
+            "1"
+          ],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "0",
+          "alive": "0",
+          "wait": "0",
+          "life_score": "0",
+          "max_life": "0",
+          "send0": "0",
+          "send1": "0",
+          "lines": [
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "crossings": [
+            "0",
+            "1"
+          ],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a21": {
+      "flags": [],
+      "start": [
+        3,
+        6
+      ],
+      "trials": {
+        "0": {
+          "own": "17/64",
+          "alive": "17/32",
+          "wait": "17/64",
+          "life_score": "17/64",
+          "max_life": "17/32",
+          "send0": "7/16",
+          "send1": "7/16",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "17/64",
+          "alive": "17/32",
+          "wait": "17/64",
+          "life_score": "17/64",
+          "max_life": "17/32",
+          "send0": "7/16",
+          "send1": "7/16",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "1343/4096",
+          "alive": "2971/8192",
+          "wait": "1243/4096",
+          "life_score": "17/64",
+          "max_life": "17/32",
+          "send0": "7/16",
+          "send1": "113/256",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ],
+            [
+              "1/4",
+              "49/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "5715/16384",
+          "alive": "2971/8192",
+          "wait": "165/512",
+          "life_score": "17/64",
+          "max_life": "17/32",
+          "send0": "7/16",
+          "send1": "15/32",
+          "lines": [
+            [
+              "7/16",
+              "0"
+            ],
+            [
+              "1/4",
+              "7/32"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a44": {
+      "flags": [],
+      "start": [
+        6,
+        5
+      ],
+      "trials": {
+        "0": {
+          "own": "41/128",
+          "alive": "41/64",
+          "wait": "41/128",
+          "life_score": "41/128",
+          "max_life": "41/64",
+          "send0": "1/2",
+          "send1": "1/2",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "11741/32768",
+          "alive": "8017/16384",
+          "wait": "663/2048",
+          "life_score": "41/128",
+          "max_life": "41/64",
+          "send0": "1/2",
+          "send1": "161/256",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "121/256",
+              "49/512"
+            ],
+            [
+              "7/16",
+              "49/256"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "7267/16384",
+          "alive": "8017/16384",
+          "wait": "791/2048",
+          "life_score": "41/128",
+          "max_life": "41/64",
+          "send0": "1/2",
+          "send1": "791/1024",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "121/256",
+              "343/2048"
+            ],
+            [
+              "7/16",
+              "343/1024"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "15465/32768",
+          "alive": "8017/16384",
+          "wait": "105/256",
+          "life_score": "41/128",
+          "max_life": "41/64",
+          "send0": "1/2",
+          "send1": "105/128",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ],
+            [
+              "121/256",
+              "49/256"
+            ],
+            [
+              "7/16",
+              "49/128"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a7": {
+      "flags": [],
+      "start": [
+        1,
+        8
+      ],
+      "trials": {
+        "0": {
+          "own": "31/128",
+          "alive": "31/64",
+          "wait": "31/128",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "31/128",
+          "alive": "31/64",
+          "wait": "31/128",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "14": {
+          "own": "497/2048",
+          "alive": "7/16",
+          "wait": "31/128",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "16": {
+          "own": "63/256",
+          "alive": "7/16",
+          "wait": "31/128",
+          "life_score": "31/128",
+          "max_life": "31/64",
+          "send0": "1/4",
+          "send1": "1/4",
+          "lines": [
+            [
+              "1/4",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        }
+      }
+    },
+    "a62": {
+      "flags": [],
+      "start": [
+        8,
+        7
+      ],
+      "trials": {
+        "0": {
+          "own": "31/64",
+          "alive": "31/32",
+          "wait": "31/64",
+          "life_score": "31/64",
+          "max_life": "31/32",
+          "send0": "1/2",
+          "send1": "1/2",
+          "lines": [
+            [
+              "1/2",
+              "0"
+            ]
+          ],
+          "crossings": [],
+          "stay": false,
+          "invest": false,
+          "diverge": false
+        },
+        "8": {
+          "own": "82565/131072",
+          "alive": "28749/32768",
+          "wait": "2527/4096",
+          "life_score": "31/64",
+          "max_life": "31/32",
+          "send0": "1/2",
+          "send1": "361/512",
+          "lines": [
+            [
+              "1/2",
+              "105/512"
+            ]
+          ],
+          "crossings": [
+            "17029/26880"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "14": {
+          "own": "793/1024",
+          "alive": "1751/2048",
+          "wait": "12313/16384",
+          "life_score": "31/64",
+          "max_life": "31/32",
+          "send0": "1/2",
+          "send1": "1759/2048",
+          "lines": [
+            [
+              "1/2",
+              "735/2048"
+            ]
+          ],
+          "crossings": [
+            "562/735"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        },
+        "16": {
+          "own": "3375/4096",
+          "alive": "1751/2048",
+          "wait": "1631/2048",
+          "life_score": "31/64",
+          "max_life": "31/32",
+          "send0": "1/2",
+          "send1": "233/256",
+          "lines": [
+            [
+              "1/2",
+              "105/256"
+            ]
+          ],
+          "crossings": [
+            "1327/1680"
+          ],
+          "stay": true,
+          "invest": true,
+          "diverge": true
+        }
+      }
+    }
+  },
+  "audit": {
+    "flags": [
+      "a39"
+    ],
+    "tests": 3,
+    "counts": {
+      "0": {
+        "stay": 0,
+        "invest": 0,
+        "diverge": 0
+      },
+      "8": {
+        "stay": 16,
+        "invest": 16,
+        "diverge": 16
+      },
+      "14": {
+        "stay": 20,
+        "invest": 20,
+        "diverge": 20
+      },
+      "16": {
+        "stay": 26,
+        "invest": 26,
+        "diverge": 26
+      }
+    },
+    "example": {
+      "own": "307/512",
+      "alive": "689/1024",
+      "wait": "4859/8192",
+      "life_score": "7/16",
+      "max_life": "7/8",
+      "send0": "1/2",
+      "send1": "791/1024",
+      "lines": [
+        [
+          "1/2",
+          "0"
+        ],
+        [
+          "7/16",
+          "343/1024"
+        ]
+      ],
+      "crossings": [
+        "166/343"
+      ],
+      "stay": true,
+      "invest": true,
+      "diverge": true,
+      "executed": {
+        "locked": {
+          "score": "1263/2048",
+          "alive": "87/128",
+          "spent": "1/4",
+          "miss": "1/8",
+          "miss_life": "15/16",
+          "miss_score": "225/256"
+        },
+        "wait": {
+          "score": "39/64",
+          "alive": "43/64",
+          "spent": "0",
+          "miss": "1/8",
+          "miss_life": "7/8",
+          "miss_score": "105/128"
+        },
+        "scramble": {
+          "score": "579/1024",
+          "alive": "5/8",
+          "spent": "1/4",
+          "miss": "1/8",
+          "miss_life": "1/2",
+          "miss_score": "15/32"
+        }
+      }
+    }
+  },
+  "flags": {
+    "tests": [
+      [
+        "foundations.agency.surprise.test_carry.Delivery.test_lock",
+        "Traceback (most recent call last):\n  File \"/project/foundations/agency/surprise/test_carry.py\", line 19, in test_lock\n    self.assertEqual(row[\"score\"], F(307,512))\nAssertionError: Fraction(1263, 2048) != Fraction(307, 512)\n"
+      ]
+    ],
+    "a39": [
+      [
+        "forward",
+        0,
+        "locked"
+      ],
+      [
+        "forward",
+        0,
+        "wait"
+      ],
+      [
+        "forward",
+        0,
+        "scramble"
+      ],
+      [
+        "forward",
+        8,
+        "locked"
+      ],
+      [
+        "forward",
+        8,
+        "wait"
+      ],
+      [
+        "forward",
+        8,
+        "scramble"
+      ],
+      [
+        "forward",
+        14,
+        "locked"
+      ],
+      [
+        "forward",
+        14,
+        "wait"
+      ],
+      [
+        "forward",
+        14,
+        "scramble"
+      ],
+      [
+        "forward",
+        16,
+        "locked"
+      ],
+      [
+        "forward",
+        16,
+        "wait"
+      ],
+      [
+        "forward",
+        16,
+        "scramble"
+      ]
+    ],
+    "review": [
+      "a39"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+"""Two delivery routes and a scored answer that cannot be changed in transit."""
+from . import carry as c
+from .batch import submit, tests
+
+PARTS = [f"a{i}" for i in range(64)]
+
+
+def evaluate(k):
+    if k=="tests":
+        return tests(__package__+".test_carry")
+    i,j = divmod(int(k[1:]),8)
+    e,m = i+1, j+1
+    flags, trials = [], {}
+    for r in (0, 8, 14, 16):
+        z = c.front(e,m,r)
+        if not (z["life_score"]<=z["own"]<=z["alive"]<=z["max_life"]
+                and z["wait"]<=z["own"] and z["send0"]<=z["send1"]):
+            flags.append(["dominance", r])
+        if r==0 and (z["own"]>z["send0"] or z["own"]!=z["life_score"]):
+            flags.append("fair")
+        row = {name:str(x) for name,x in z.items() if name not in ("lines","crossings")}
+        row["lines"] = [[str(x),str(y)] for x,y in z["lines"]]
+        row["crossings"] = list(map(str,z["crossings"]))
+        row["stay"] = z["send0"]<z["own"]
+        row["invest"] = row["stay"] and z["wait"]<z["own"]
+        row["diverge"] = row["invest"] and z["life_score"]<z["own"]
+        if (e,m)==(5,8):
+            row["executed"] = {}
+            for name in ("locked","wait","scramble"):
+                left, right = [c.follow(p,r,name) for p in (0,1)]
+                if left!=right or left["score"]>z["own"]:
+                    flags.append(["forward",r,name])
+                row["executed"][name] = {key:str(v) for key,v in left.items()}
+        trials[str(r)] = row
+    return dict(flags=flags, start=[e,m], trials=trials)
+
+
+def review(rows):
+    counts = {r:{name:sum(rows[k]["trials"][r][name] for k in PARTS)
+                 for name in ("stay","invest","diverge")} for r in ("0","8","14","16")}
+    return dict(flags=[k for k in PARTS if rows[k]["flags"]], tests=rows["tests"]["tests"],
+                counts=counts, example=rows["a39"]["trials"]["14"])
+
+
+if __name__=="__main__":
+    submit("carry", PARTS, ["continuity-plan.md", "demand.py", "test_carry.py", "carry.py",
+           "../lifetime/cell.py", "../lifetime/forward.py", "../lifetime/mark.py"], evaluate, review)
