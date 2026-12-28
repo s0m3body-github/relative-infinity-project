@@ -1,0 +1,32 @@
+{
+  "title": "Resolve opposed clock and matter trajectories on the same input",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "present-bracket-run",
+      "grid": {
+        "part": [
+          "tests",
+          "1932-64",
+          "1933-16",
+          "1933-32",
+          "1933-64",
+          "1934-16",
+          "1934-32",
+          "1934-64",
+          "1935-16",
+          "1935-32",
+          "1935-64"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "present-bracket-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}

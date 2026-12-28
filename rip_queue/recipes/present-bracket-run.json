@@ -1,0 +1,33 @@
+{
+  "title": "Resolve opposed clock and matter trajectories on the same input",
+  "description": "Resolve opposed clock and matter trajectories on the same input",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "1932-64",
+        "1933-16",
+        "1933-32",
+        "1933-64",
+        "1934-16",
+        "1934-32",
+        "1934-64",
+        "1935-16",
+        "1935-32",
+        "1935-64"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Resolve opposed clock and matter trajectories on the same input",
+      "module": "foundations.present.launch.bracket_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
