@@ -1,0 +1,9 @@
+# Can an independent gate record improve control without improving a guess?
+
+28 December 2026 UTC. Extension after deriving the [two-pass comparison](fold-plan.md). The first implementation omitted a maintenance argument. The corrected run has been submitted. No new readout results yet.
+
+Keep two passes before emission. After the remote contact allow an encoder access only to the actual gate status G and its ordinary output Y. There are three possible pairs. No raw switch access, return on silence, information from timing or access to the retained challenge R at the encoder. Try every deterministic code into one, two or three return symbols. Hold elapsed time, reset, read cost and the prior on the unobservable sign fixed.
+
+**Prediction.** Given a completed trip, $x=|v|h$ and body energy three, the optimal chance of guessing the new actuator polarity should already saturate at two symbols, $(1+7x/8)/2$. The gate status alone carries no polarity information. Yet, when $x>6/7$, the best ternary channel should double the binary gain in survival above $7/8$. The two binary encodings that single out either one of the open-gate outcomes should attain the same value up to relabelling. A third symbol permits the distinct decision to wait on a closed gate. Check the threshold and both sides by exhaustive terminal actions and prove sharp bounds at fixed guess accuracy.
+
+The ideal ternary letter uses an extra return line for G. Charge both lines per attempted return hop. Also impose independent losses on that line with the same per-edge survival s. Delivery fails if either is missing. Test whether a strictly finer record can then lose to its binary coarsening. Compare the *same* equilibrium of orientations and include reoptimization of the decision to launch. Keep the two lines together on the same clock, without waiting to learn whether one survived. All conclusions apply to this alphabet, task and hardware.
