@@ -1,0 +1,15 @@
+# Let the individual decide whether to acquire the payload
+
+28 December 2026 UTC. [Initial contract](protocol.md). The contributed checker has completed and the fixed-acquisition relay has been submitted. The following extensions precede the new calculations.
+
+**Release the compulsory test.** At (3,8) require the route to be chosen before evidence and offer all 327 initial rules. Pay every charge before the pulse. Only the original polarity matters. Permit an answer bit chosen from the surviving local records. Copy it through the same independent fair-replacement channel. Compare an uninformed successor after passive receipt. Predict a score per birth of
+$$
+\max\{7/16,\ s(1+rq)/4,\ (1+brq)/4\}.
+$$
+At $r=q=7/8,s=3/4$ this would eliminate the original's strict advantage for **every** b. The successor would first justify buying the test at $b>48/49$. Challenge with arbitrary commands, reserve evidence, direction after the hit flag and a grid spanning the general boundary. Charge an independent successor delivery risk in a separate control. Separate retiring the original from dropping the payload.
+
+**Learn about the task before risking a life.** Use two equally likely persistent regimes with relevance probabilities 3/4 and 1. The target itself always has fair marginal. A sample is a paired earlier use of a reference device with the same unknown-to-the-controller fair bit on both uses, independent of the tested individual. Each use independently reuses that bit with probability r, else gives a fresh fair answer. Only agreement reaches the learner. Predict likelihood $(1+r^2)/2$. Unpaired or shuffled independent targets should give no gain. H=2. A controller that sees an agreement should test and one seeing disagreement should skip under full access. Seek a positive price range with positive net gain. All reference events are during the individual's own calibration and provide no sample of its own K.
+
+**Learn about delivery.** Independently draw a persistent copy law with $b=0$ or 1, equal prior. Offer paid calibration before any decision. Each sample sends a locally chosen test bit through that same channel, returning only match or mismatch. Predict match probability $(1+b)/2$. This gives a 50% false positive when transfer always fails. For $r=q=7/8,s=3/4$ compare the optimal use of up to eight samples with and without compulsory first acquisition. When free to skip acquisition, predict **no first purchase of the diagnostic until at least six consecutive matches**, even with perfect samples on the faithful branch. Check early stopping. Keep prior-fixed and lost-association controls. Test on rates outside the two hypotheses. Charge a trial by an independent chance of irreversible termination before any further choice, explicitly separate from using the lifetime reserves. A dead learner never receives a later answer. Evaluate every birth.
+
+These protocols require supplied statistics, reference sources, time, counters, comparison, a criterion and a successor. They test instrumental reasons to continue or transfer. They do not operationalize personal identity or supply an endogenous motive.
