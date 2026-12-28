@@ -1,0 +1,1979 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/present/receiver_study.py": "2887c1fe8a7b33b567fe682dabd38e31a7567956ad930c396ad2f36c380fa9a9",
+    "foundations/present/__init__.py": "f6806844a1b850e6a4a04037feafc9238af5bac15f8142b481bf228b81e9fef9",
+    "foundations/present/protocol.md": "22653b315cf9e8d880c94ea9611202d865e6bb37b50b1460477f20c8890213d8",
+    "foundations/present/plan-push.json": "3d694c8e212672f45d111d2fd67c994568b77270a1818487fbf76863641b7c8a",
+    "foundations/present/field-plan.md": "6c2d6101d9eb7871f00d9d6decb4ee505208759a70d48d327d4153e8c3169189",
+    "foundations/present/field-push.json": "e08299881a53b06cf20dc78c3b5c613a483cfd72fc2561643ed4c6fb5610882d",
+    "foundations/present/test_field.py": "3c2079fd64adc4bb43575da2e2d677348f31d07ed85bd59050c7542606ad1efc",
+    "simulator/present/__init__.py": "155fd517e0248fc284009d593afff870ac45d83e1f6b81ad98e685be791aa71c",
+    "simulator/present/field.py": "ea9b6d75474f03f9cbbe120ffcf0a090048eeb22e7e13cd84d2e9d6a5b8b6e91",
+    "rip_queue/studies/present-field.json": "19b163e963c9093926fd22cf3b99ac57be79f33344389778ba8c14fa5f20a13c",
+    "rip_queue/recipes/present-field-run.json": "6e8e205bbff5fc511df56f8846508f802676535cb40422b343ae6cffd5fff764",
+    "rip_queue/recipes/present-field-score.json": "bd401376f86bd373971417f17fe5c72f2384a0ee6efaaa2890c0e16c8de79c8e",
+    "foundations/present/field_study.py": "acb1b2067920c8d5f4f7b2fd7002d0ea46597b0d50fd2562b2a9072d1987aadd",
+    "foundations/present/field.json": "5d5962e04e37ca316264293c432e020fa49021249d095263794e29f9d427ffa3",
+    "foundations/present/receiver-plan.md": "9167b5d421fdacbf484a51818875a0cb7fc4ffec226a3e506c2b94b80952c7ac",
+    "foundations/present/receiver-push.json": "03e4d6253526ef9296ab2d83631c6207adc91fe7d5b4128e85365fc11fcd1806",
+    "foundations/present/test_receiver.py": "ea3652d73da7e5e0cd60dadb71db43890a095a64750a26f977aacd8e3b3f278f",
+    "simulator/present/receiver.py": "1ed4faf0c97ca3aa881b3c3197f2940e0d731acd51ed12847297a77705018154",
+    "rip_queue/studies/present-receiver.json": "abe0c09af0b3af801e2ffa71b282e4d95a1b7889b5fc6528e846c5073c46144e",
+    "rip_queue/recipes/present-receiver-run.json": "484068ec654f5d45dcc301cb9a689aabd9863139b3914e8e830be6d3d1da62e0",
+    "rip_queue/recipes/present-receiver-score.json": "f087d0ffb2bd93d3ed3211e628516b05b3bcc05caa8cd1c22f47a2458cb8f66e"
+  },
+  "inputs": {
+    "03cea8e778c74fa39627cf4b974e3e3b": "b1b51328b925c30777fa8ba552878cef403ed05a82f2c05e97b0bebb39aa55ef",
+    "043dfd0f2f25474793e31248af1901da": "283cb1d8ffc5ac721bf3912303f77ccf36e9a1b174af089d23354cdfe9bd633e",
+    "056f453abdc94d4bbf0312b31471b988": "8c73b4f487afd88ea85766005a622e20408ca830a123470d5ca8b36f7d4af6f2",
+    "05a96b53c09945c8b39323d1db7006d2": "2864571765b555ea8aff6171de297a527eb39931b50dd3c5024a9a2de9ac3c6a",
+    "077ccf32314e4b4fbd8dca94d04566fc": "44a0a34dc97c3cf8d0828d3d0998922737a308d0ff5ce2d776e092b4327190e1",
+    "07ad3b606b7e407a8a6692c796b2cfe4": "ebe232eb5963b8cdda48a2a067b00c1ded969a52d7d09e0ad5b0c05d4207ada1",
+    "0eaede72851b48fa9b54289d25cb6e6c": "39672b309ce7272f4329df1363e4794ca05cbf939041b4b11fc58b0c76eebf2c",
+    "0f55802a965c479cafd54031da73e3a3": "495b51e7037c43fb0e23e2026563e7f8c4184974b10471885fdeba790df82be5",
+    "1afd61f03e1a4d6387bc4923de391383": "b583e4005a0a30e5dad85935e7137e8653b1bb9ff8137798f66a46bc98bc3ed0",
+    "1e2e3889d1d34456a325a48f3dcc654d": "38d4bc38a6e3abbaa907368513c438c58570f872a91468fbb26372674ec725e3",
+    "25e3718486b4416588cb1fa42b654bdd": "cacb3f8a40392b318417df4a9061ac367ffcb20fd1d50f623b68b05ca54c25f4",
+    "2aa8140bc7b24557b9ecbb54c032f12f": "b8b7e4df2c9dd7715170e44900354253c1ef94c006e707cbe12e148b2d11dd19",
+    "2bc6977cb69d4bc38712c6123673ebd5": "25df700e0862bef96a2762bfd1627a5be8228863f38e217d7863cfa0186cbf6d",
+    "2c63e5d238d3446faf0c302c2588915b": "2cd61ac99d4041f2b197986a5a2eb2940ea4476264b37ad5be0e759100ff7c5b",
+    "2dbcd709095543b489758bf2634d52ab": "ce2f0fc448ea10a357b4c0fdc035b5219daf4aac93121ba27d7e5917e57cf2c2",
+    "2e69e14b489047ac9d98956ffc5d2b2c": "6014a643e47d0ff976b7168f98b59f9e6e06be7740e963944b266072b6314a4a",
+    "2f509e42f5de4b4fa1809bc4c34e3e66": "72175d6ebf9e0809f17227c6cbf242a19ebe8e2f9dd91e0933d12f23f1abfeeb",
+    "30a96aa08eb04d199a5bc064eddb922f": "33dafcda303fc124817d0d5f1b1f018ba9dc9828cc2fb922bf4ebc17cedc6cd1",
+    "34086a7767eb463f89cdd541f574615a": "387a730ea8db9f252d822a7884ab64936e65bb8718a35e614a45785a93f23d1c",
+    "344443b4dec44cd4861bd58f465832fb": "9abc04b7fce54d106356ab3bafa8fd59c6791d71bf6dbde3090ac4afb12d7a4f",
+    "3dde7469452b440da6b309e727b996f2": "23268d802625d5d80553b3091e3abf1c8d6a9e6ba3da2da6896c0d0513bb12e2",
+    "430a989d2f1c4d27a3283f6ba65477b1": "434c66b0896b300def5b48daa64952f593b8f331a182fc77e5c84c8d05510719",
+    "430ce6cb849c49cfb2ec30be201c7d28": "d2f6dd2862363c76af15891fc0bcb8eb8184639b1b30140ab92139b7b5d6a544",
+    "49bebb342699423c80a04b76fa01463f": "e2d34af8e376db4e53496583980f58a0f69fbff38eb5f981f31a0938b2dcf691",
+    "49e59e2a299d474cb49536d40201d070": "046673972ed8fe4041efaae1b968ab6ff8045c494daa9f3803d500d4a3acda49",
+    "4a00812c51074d30883fc6312480b3e6": "b79cf3ec4d6ff526e41a31c4fa1d0207c1ffa5b6edf4e203dccc27598bf14ff9",
+    "4a2523387b48432499c65226c49ffbc8": "359db482606fecfd7e274f15f543afaec7ae8c8a94f2a820ce8ef8914a16c74a",
+    "4aa9ca02f0fd4e6db508a586e6f5ea6e": "67ea76de114cea345234872796b74f001a31e3d5f66dea5c3974f11198645535",
+    "4bd91c99c8824d6180f17292e37de5c7": "4da7d769edac7df8a4230e0cb1ecbb1d1c9444054a5dad9ba60c1ae4e933389d",
+    "506767dfb28244779efe18e4fda9fe77": "9a7b5f6c951ce8409a692d8c4400c707176df1a98a966f5dc617de1a3595b7f2",
+    "575d7b5ba5ca4286bd5ec10bb1f06cf7": "7aa7030cfea11f6943084c20ef68800049551b0cc444af7ad22a9929c9fba4c9",
+    "586bc974f79147cb9c70654abd36357b": "f63532be5d5923ce70608705abee3dd210d547070cdf1a3535f493cd92d70f2e",
+    "59e90d045f0b494fa21aec116bba5664": "7ff53536b2e8d1978ab8be632d11abde8fd8b1bba1b2c7840494300c3477762d",
+    "5a446c78c3e84673953d440dfa86db31": "7c202eaef782ea20851a082ffa4e08207a3abce233607b107a2880c151282618",
+    "60b8f196214d49dfacd20a8f708868aa": "43fa094cbdb0e366e22cd56bf56a6b85c3af36e831da30b240c8f55b63b49cf7",
+    "61a6957981ea452bbf989c75527a6a63": "bc138752e5c55e2704dc49c37d6d0dee58a298ed4bd71fe93c400b57aa78dc49",
+    "64aad1b380e94f63a12f3c4dd16ac36b": "7ce7eb9050283ff8f84a7179aa7bcd1b983a5fe8a8124f8ece7d6f98d0c37e14",
+    "6f235cccff5f4640bbe1542bc17c6e61": "49fba969aaa3ce6e8a5ff774649161685a0b52ac72d581fec5119ac9a8df1158",
+    "76b554cec52446e28904531afbf991dc": "1816f5ddd2e7b22cf0d08e78de7b3c1b596bdb5b2c041328acaf285074f691db",
+    "797be0e8bd254bf99e0339fae6dbc7f6": "1bdc916b87a24fc5165fdd5a41df7d2faae02e87c8d8002829a01e4d0e52b153",
+    "7a45319660e34ce184ea16bb92b42546": "3da08d2cbbd8c3fd6eb6cca8de5e6e8580047b4962694b66c962432ef100f84d",
+    "7bdf183c8b084b1fb3d2bf7998827bf0": "914ffc0fea8443e9768fce65fef98dc55ba34da2fd5be44803a4a7fca398573b",
+    "7d57a0d9c41949f1a535ad95707efc3c": "447d33cc6f05aac9efdacf7327fa8e20f90a1dfc5462b6d58cb1ef6e58c3f947",
+    "7e867b81a2204dc08ca4e9039b03bf04": "a2c42032ae45cc2b732bc79aa56dc32f07116a0f59832e99bb55aa84e4d095cd",
+    "8138f5c1726742dea0dc75c650fe8eed": "e8f41b8166251f834ef522c15e987e16ded7ad50558be007e92a7cb6dfe558ec",
+    "8a7f6c89f43e4601b2bb6113fa6c3552": "b27651b12029a6c73ba9f6e6019daf2daddff4cd12e41ef87a42bda815123f48",
+    "8cb673aeaf7a4cd2b5c28506ede046d8": "ef1a4a1e8f541bb1caf5cf304fef5690a11f51fd5e113ac4c761e5e2ee2956db",
+    "8fdeb234f1ac46d4a5ae54f3279bed0f": "28f2169e66dcc38db9fe471aa1cef93e5b4a522653af1304b5038b5f5760b9fe",
+    "909f62e8a94f4675983c89c12b8e9857": "d36fcdc176d538f97d850279b493e8a7ce2b7527d0cd353d362620444de00333",
+    "92a9a7ba744f4e6db4c29bbe3efd1ee8": "ded54b6b65b31175dff54fb15a6c79206fe35f7c676f71e8b12a411da66c8831",
+    "a29cfa339d91452b882a00e610678240": "0e9b025593785708d354348c404304bec3ad0fb0c28416ff57439252fea1fa72",
+    "a67af992330040438db897d17424f1a9": "69b57cfc218d1e61e61270dac0106514b4d6c7ff8736f72f139fd3b733d4bb5f",
+    "a9a16329cbff44a0be3c7a1316494ec7": "79aa59885bdab90ae0f5f113dae5cc0186a876b7c27b574312196ed6152b1729",
+    "aa4af614b5b64ba0b67b4a912ea6ee22": "be6acbe14345597ea58f89a3cfb05998823b350e870dc48dd52002715282e462",
+    "b0ddc276032b467fab7786312d28aaed": "a21b363ce267511250893d9b12046b88c89e7aec92c4fc9691db9397590bd323",
+    "b1d7081238f441d8a46577282cf9255a": "20855d47438da60fb7a81d6f6a8351dddb67c3f06323b70e980d607c51eaf635",
+    "b4b0aad58fb141dc9fbf3e1d35d3fb0a": "bc33a1573f6e34593f524268a29e8bf4eb026ab2fa9d2a076ee04f0e7f78b47d",
+    "b907a313bab84b738c1b3ff6ee902c99": "64336b44c234bbd546c36acb02e62880dee9daae18a6371bfe1e7463f585bf5c",
+    "ba1eff2bc629404f8eede4cc2a313b54": "02dd1fd3001979e5c9db7d1f71c37acd569e007b31684e8126cd7e437fbd16d6",
+    "c20fe231da5c4d7b9198983ec2d9323b": "bea30f6f01f8bbde5f86fd911ddfa133a71b04ae55eac72f3d062fce72d30871",
+    "c3cf3c84f1b1454d8b3677abe2dcc658": "a7a756c652436c4321825716d559a60632181a4f27514b42d2bee67636cf21ec",
+    "c46eb93c740848c4a80e1b555614334f": "f16adf72e76b3cc013f0905012bc9514311402b1f537417a495cfa6848bd986d",
+    "c6e62824a3c349e3bd4ce5839f8d32ea": "d340e3ef11b204a63aa7e7e06e297771f742bd806fce2f76de152e13327d9884",
+    "d433d541364c4f49aef1686d6af9e7cc": "59e370a87d694323e305d59b419d5919fbb52636252a95de60b32291fd903d62",
+    "d48c8544468c4913a0fe1f959d47a1bd": "7c864e36841aa51fdfbf0c413be4d9173e9848c38e0c987621231ba279a24cec",
+    "d5cfb8f00e364e91b8d07001f4db9809": "3bfb2588a81119e3f6bc969c89f84d4ee07def0f706d42ae68a888f52aacf56b",
+    "d8500f43934b43978faf611d41d0b587": "51597b47a3dfd3289c1ccee33d511172814f06d981983ac9939308838c7e4a2d",
+    "d85193d2b0b947c38690eea78e55d5ed": "dfd433cffafc4ac9c1ff498cb79d8d47b41ca0bbc7423ffaafdfe01d87004f59",
+    "d962bead18bc47c1bd9bd9f0faf7e50d": "ae69fe6e0d60abc8ba954d3dd1a732247707241fc3db54d600870c5d0562678b",
+    "db6aed63974c45ba953d5cfc615ef1ac": "c8d73854d52f408214f3eec8cb27d0cd585220647aa0274da0f27cddebae936f",
+    "db7227f92cdc453f8adc7cef3e1dd426": "c0fbd116f8ced05f86e9353becd272c051ef42a826c3a45740b94d9af4b50913",
+    "dcd0cf1dde1241e299ce843a39c8c5ba": "e8954801fe85f3d26f0f203c4187cb5040cfcc078f5af92bde616a1b8270af06",
+    "ddecae8eb1884e77bb1f646aba64a6c7": "48ac8a4dc48c13d5bee9e8a1fc12a7d7a75f7a3e053c6179e799cce9a0990937",
+    "e0face48a0e44894a84ef90836db390b": "11dd97a4aeb56e946fabf2365b73e54c16fb93dfc0c295070fe9fe735dc91829",
+    "ea67167f7b864e198574e25882786d0c": "de9338341004e927195eb5fd25c766501458f057a655071e41f059433b49e7ee",
+    "eb95d3c9c987439dba433fefe2c0a440": "9b0292d7a410f00103aef85dde6ae382e8e7242a48cdc6eadfee2d5278419ed1",
+    "f1faced233fd40e2abc00c6b461f0595": "8666102bcbafc72b17e4aa67602a3a79907f8d359b57715c52cabbdb0a2c3b39",
+    "f3bf07a6f8f94fa094f355229e326cef": "002e47fef36fa00278f220b1a06502729bd4b7861ddc030a33bb75205482ca55",
+    "f5e7f68e95c745bd9929c7a5eefe3dbd": "59eee0dbb1345dc849231bb07b8401d8cdcc3059d671b69b8bdc5c8562134205",
+    "f87ba54e26bb40509dab0166967125f3": "0c4f0f8ae898b7278ea03fc06afdd22a3ce7bb189827e6017bbf83be12034300",
+    "ff290461f295482ea2ec0094040fefec": "0896973282a57b8e87b6dc36a7ab4d938630026476bbc0448631f5a57268ce9e"
+  },
+  "results": {
+    "pulse65": {
+      "n": 16,
+      "speed": -0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "turn": 2.0625,
+      "reentry": 2.125,
+      "old": {
+        "side": "left",
+        "arrival": 10.4375,
+        "phase": 0.7932288723159167,
+        "wrapped_error": 0.011751080767223665,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 10.4375,
+        "phase": 0.7932288723159167,
+        "wrapped_error": 0.011751080767223665,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse12": {
+      "n": 8,
+      "speed": -0.8,
+      "u": 1.0,
+      "a": 0.3,
+      "turn": 2.125,
+      "reentry": 3.25,
+      "old": {
+        "side": "right",
+        "arrival": 2.25,
+        "phase": -0.17031632472577218,
+        "wrapped_error": 0.6483179174571531,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 21.625,
+        "phase": -0.3724004607299513,
+        "wrapped_error": 0.4462337814529751,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse0": {
+      "n": 8,
+      "speed": 0.0,
+      "u": 1.0,
+      "a": 0.3,
+      "turn": 6.125,
+      "reentry": 6.25,
+      "old": {
+        "side": "left",
+        "arrival": 12.375,
+        "phase": -0.7981863365781651,
+        "wrapped_error": 0.020447905604758666,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 12.375,
+        "phase": -0.7981863365781651,
+        "wrapped_error": 0.020447905604758666,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse19": {
+      "n": 64,
+      "speed": 0.8,
+      "u": 1.0,
+      "a": 0.3,
+      "turn": 18.453125,
+      "reentry": 18.46875,
+      "old": {
+        "side": "left",
+        "arrival": 20.515625,
+        "phase": -0.7974171838777966,
+        "wrapped_error": 0.021217058305130144,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 20.515625,
+        "phase": -0.7974171838777966,
+        "wrapped_error": 0.021217058305130144,
+        "gap_sites": 2
+      },
+      "flags": []
+    },
+    "pulse50": {
+      "n": 32,
+      "speed": 0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "turn": 10.34375,
+      "reentry": 10.375,
+      "old": {
+        "side": "left",
+        "arrival": 12.9375,
+        "phase": 2.9247309909305406,
+        "wrapped_error": 0.029997257347434993,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 12.9375,
+        "phase": 2.9247309909305406,
+        "wrapped_error": 0.029997257347434993,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse68": {
+      "n": 8,
+      "speed": 0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "turn": 8.25,
+      "reentry": 8.375,
+      "old": {
+        "side": "left",
+        "arrival": 10.375,
+        "phase": 0.8643130317995964,
+        "wrapped_error": 0.08283524025090318,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 10.375,
+        "phase": 0.8643130317995964,
+        "wrapped_error": 0.08283524025090318,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse47": {
+      "n": 64,
+      "speed": -0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "turn": 2.59375,
+      "reentry": 2.65625,
+      "old": {
+        "side": "right",
+        "arrival": 2.609375,
+        "phase": -0.4995826686675947,
+        "wrapped_error": 2.8888689049288865,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 12.984375,
+        "phase": 2.9423739094460464,
+        "wrapped_error": 0.04764017586294081,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse4": {
+      "n": 8,
+      "speed": -0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "turn": 3.125,
+      "reentry": 3.5,
+      "old": {
+        "side": "right",
+        "arrival": 3.25,
+        "phase": -0.27060372209781797,
+        "wrapped_error": 0.548030520085105,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 15.875,
+        "phase": -0.5751812151311515,
+        "wrapped_error": 0.24345302705177166,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse45": {
+      "n": 16,
+      "speed": -0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "turn": 2.625,
+      "reentry": 2.8125,
+      "old": {
+        "side": "right",
+        "arrival": 2.6875,
+        "phase": -0.41643465083247866,
+        "wrapped_error": 2.9720169227640025,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 13.125,
+        "phase": 3.0373288843838484,
+        "wrapped_error": 0.1425951508007428,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse18": {
+      "n": 32,
+      "speed": 0.8,
+      "u": 1.0,
+      "a": 0.3,
+      "turn": 18.46875,
+      "reentry": 18.5,
+      "old": {
+        "side": "left",
+        "arrival": 20.53125,
+        "phase": -0.7962486024539577,
+        "wrapped_error": 0.022385639728968832,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 20.53125,
+        "phase": -0.7962486024539577,
+        "wrapped_error": 0.022385639728968832,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse5": {
+      "n": 16,
+      "speed": -0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "turn": 3.125,
+      "reentry": 3.375,
+      "old": {
+        "side": "right",
+        "arrival": 3.1875,
+        "phase": -0.29349445451048534,
+        "wrapped_error": 0.5251397876724374,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 15.6875,
+        "phase": -0.6252527463152318,
+        "wrapped_error": 0.19338149586769096,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse62": {
+      "n": 32,
+      "speed": 0.0,
+      "u": 0.9,
+      "a": 0.4,
+      "turn": 4.46875,
+      "reentry": 4.5,
+      "old": {
+        "side": "left",
+        "arrival": 8.96875,
+        "phase": 1.9353722832859284,
+        "wrapped_error": 0.08006570073053722,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 8.96875,
+        "phase": 1.9353722832859284,
+        "wrapped_error": 0.08006570073053722,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse52": {
+      "n": 8,
+      "speed": -0.8,
+      "u": 0.9,
+      "a": 0.3,
+      "turn": 1.5,
+      "reentry": 2.375,
+      "old": {
+        "side": "right",
+        "arrival": 1.625,
+        "phase": -0.080477879588783,
+        "wrapped_error": 0.03877167675758677,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 14.875,
+        "phase": 0.17804932998308942,
+        "wrapped_error": 0.2972988863294595,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse74": {
+      "n": 32,
+      "speed": -0.8,
+      "u": 0.9,
+      "a": 0.4,
+      "turn": 1.125,
+      "reentry": 1.1875,
+      "old": {
+        "side": "right",
+        "arrival": 1.15625,
+        "phase": -1.8093008522803742,
+        "wrapped_error": -0.27077816943187977,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 11.34375,
+        "phase": -1.5610885008798558,
+        "wrapped_error": -0.022565818031360797,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse69": {
+      "n": 16,
+      "speed": 0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "turn": 8.25,
+      "reentry": 8.3125,
+      "old": {
+        "side": "left",
+        "arrival": 10.375,
+        "phase": 0.88760705476447,
+        "wrapped_error": 0.10612926321577756,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 10.375,
+        "phase": 0.88760705476447,
+        "wrapped_error": 0.10612926321577756,
+        "gap_sites": 2
+      },
+      "flags": []
+    },
+    "pulse41": {
+      "n": 16,
+      "speed": 0.0,
+      "u": 0.9,
+      "a": 0.3,
+      "turn": 5.5625,
+      "reentry": 5.625,
+      "old": {
+        "side": "left",
+        "arrival": 11.1875,
+        "phase": -1.9019244562239805,
+        "wrapped_error": 0.09148342317657003,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 11.1875,
+        "phase": -1.9019244562239805,
+        "wrapped_error": 0.09148342317657003,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "tests": {
+      "tests": 7,
+      "flags": []
+    },
+    "pulse33": {
+      "n": 16,
+      "speed": -0.8,
+      "u": 1.0,
+      "a": 0.4,
+      "turn": 1.625,
+      "reentry": 1.6875,
+      "old": {
+        "side": "left",
+        "arrival": 16.4375,
+        "phase": 2.695569589699371,
+        "wrapped_error": -0.06401386949323727,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 16.4375,
+        "phase": 2.695569589699371,
+        "wrapped_error": -0.06401386949323727,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse34": {
+      "n": 32,
+      "speed": -0.8,
+      "u": 1.0,
+      "a": 0.4,
+      "turn": 1.65625,
+      "reentry": 1.84375,
+      "old": {
+        "side": "right",
+        "arrival": 1.6875,
+        "phase": -1.7201232753552502,
+        "wrapped_error": 1.8034785726317275,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 16.625,
+        "phase": 2.840102094154996,
+        "wrapped_error": 0.08051863496238834,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse36": {
+      "n": 8,
+      "speed": 0.8,
+      "u": 1.0,
+      "a": 0.4,
+      "turn": 14.25,
+      "reentry": 14.375,
+      "old": {
+        "side": "left",
+        "arrival": 16.0,
+        "phase": 2.8284372596589074,
+        "wrapped_error": 0.06885380046629866,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 16.0,
+        "phase": 2.8284372596589074,
+        "wrapped_error": 0.06885380046629866,
+        "gap_sites": 2
+      },
+      "flags": []
+    },
+    "pulse61": {
+      "n": 16,
+      "speed": 0.0,
+      "u": 0.9,
+      "a": 0.4,
+      "turn": 4.4375,
+      "reentry": 4.5,
+      "old": {
+        "side": "left",
+        "arrival": 8.9375,
+        "phase": 1.9024452194868604,
+        "wrapped_error": 0.047138636931469934,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 8.9375,
+        "phase": 1.9024452194868604,
+        "wrapped_error": 0.047138636931469934,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse15": {
+      "n": 64,
+      "speed": -0.8,
+      "u": 1.0,
+      "a": 0.3,
+      "turn": 2.0625,
+      "reentry": 2.171875,
+      "old": {
+        "side": "right",
+        "arrival": 2.078125,
+        "phase": -0.3758431008372691,
+        "wrapped_error": 0.44279114134565717,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 20.640625,
+        "phase": -0.7577185281610991,
+        "wrapped_error": 0.060915714021826654,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse39": {
+      "n": 64,
+      "speed": 0.8,
+      "u": 1.0,
+      "a": 0.4,
+      "turn": 14.75,
+      "reentry": 14.765625,
+      "old": {
+        "side": "left",
+        "arrival": 16.40625,
+        "phase": 2.7760967314150005,
+        "wrapped_error": 0.016513272222392204,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 16.40625,
+        "phase": 2.7760967314150005,
+        "wrapped_error": 0.016513272222392204,
+        "gap_sites": 2
+      },
+      "flags": []
+    },
+    "pulse25": {
+      "n": 16,
+      "speed": -0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "turn": 2.5,
+      "reentry": 2.75,
+      "old": {
+        "side": "right",
+        "arrival": 2.5625,
+        "phase": -1.6740166087374384,
+        "wrapped_error": 1.8495852392495356,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 12.625,
+        "phase": 2.9301086870360047,
+        "wrapped_error": 0.17052522784339288,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse16": {
+      "n": 8,
+      "speed": 0.8,
+      "u": 1.0,
+      "a": 0.3,
+      "turn": 17.875,
+      "reentry": 18.0,
+      "old": {
+        "side": "left",
+        "arrival": 20.0,
+        "phase": -0.8802775815223112,
+        "wrapped_error": -0.061643339339384665,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 20.0,
+        "phase": -0.8802775815223112,
+        "wrapped_error": -0.061643339339384665,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse10": {
+      "n": 32,
+      "speed": 0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "turn": 12.25,
+      "reentry": 12.28125,
+      "old": {
+        "side": "left",
+        "arrival": 15.34375,
+        "phase": -0.8240934197022702,
+        "wrapped_error": -0.005459177519348167,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 15.34375,
+        "phase": -0.8240934197022702,
+        "wrapped_error": -0.005459177519348167,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse9": {
+      "n": 16,
+      "speed": 0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "turn": 12.25,
+      "reentry": 12.3125,
+      "old": {
+        "side": "left",
+        "arrival": 15.375,
+        "phase": -0.7738077442117103,
+        "wrapped_error": 0.0448264979712119,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 15.375,
+        "phase": -0.7738077442117103,
+        "wrapped_error": 0.0448264979712119,
+        "gap_sites": 2
+      },
+      "flags": []
+    },
+    "pulse24": {
+      "n": 8,
+      "speed": -0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "turn": 2.5,
+      "reentry": 2.875,
+      "old": {
+        "side": "right",
+        "arrival": 2.625,
+        "phase": -1.6514978201161332,
+        "wrapped_error": 1.8721040278708405,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 12.75,
+        "phase": 2.9596574131905613,
+        "wrapped_error": 0.20007395399794906,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse2": {
+      "n": 32,
+      "speed": 0.0,
+      "u": 1.0,
+      "a": 0.3,
+      "turn": 6.15625,
+      "reentry": 6.1875,
+      "old": {
+        "side": "left",
+        "arrival": 12.34375,
+        "phase": -0.7934757560952033,
+        "wrapped_error": 0.025158486087721022,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 12.34375,
+        "phase": -0.7934757560952033,
+        "wrapped_error": 0.025158486087721022,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse64": {
+      "n": 8,
+      "speed": -0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "turn": 2.125,
+      "reentry": 2.5,
+      "old": {
+        "side": "right",
+        "arrival": 2.25,
+        "phase": -1.702780748627607,
+        "wrapped_error": -2.4842585401763,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 10.75,
+        "phase": 0.981095151574771,
+        "wrapped_error": 0.19961736002607847,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse21": {
+      "n": 16,
+      "speed": 0.0,
+      "u": 1.0,
+      "a": 0.4,
+      "turn": 4.9375,
+      "reentry": 5.0,
+      "old": {
+        "side": "left",
+        "arrival": 9.9375,
+        "phase": 2.8180144764054957,
+        "wrapped_error": 0.058431017212886155,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 9.9375,
+        "phase": 2.8180144764054957,
+        "wrapped_error": 0.058431017212886155,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse20": {
+      "n": 8,
+      "speed": 0.0,
+      "u": 1.0,
+      "a": 0.4,
+      "turn": 4.875,
+      "reentry": 5.0,
+      "old": {
+        "side": "left",
+        "arrival": 9.875,
+        "phase": 2.7408725831027168,
+        "wrapped_error": -0.01871087608989328,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 9.875,
+        "phase": 2.7408725831027168,
+        "wrapped_error": -0.01871087608989328,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse22": {
+      "n": 32,
+      "speed": 0.0,
+      "u": 1.0,
+      "a": 0.4,
+      "turn": 4.90625,
+      "reentry": 4.9375,
+      "old": {
+        "side": "left",
+        "arrival": 9.84375,
+        "phase": 2.7371081786371785,
+        "wrapped_error": -0.022475280555431108,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 9.84375,
+        "phase": 2.7371081786371785,
+        "wrapped_error": -0.022475280555431108,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse13": {
+      "n": 16,
+      "speed": -0.8,
+      "u": 1.0,
+      "a": 0.3,
+      "turn": 2.0625,
+      "reentry": 2.375,
+      "old": {
+        "side": "right",
+        "arrival": 2.125,
+        "phase": -0.3628189933794157,
+        "wrapped_error": 0.45581524880351104,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 20.8125,
+        "phase": -0.7229625865286705,
+        "wrapped_error": 0.09567165565425612,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse53": {
+      "n": 16,
+      "speed": -0.8,
+      "u": 0.9,
+      "a": 0.3,
+      "turn": 1.4375,
+      "reentry": 1.8125,
+      "old": {
+        "side": "right",
+        "arrival": 1.5,
+        "phase": -0.33414142731424645,
+        "wrapped_error": -0.21489187096787685,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 14.4375,
+        "phase": -0.021423645136464855,
+        "wrapped_error": 0.09782591120990539,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse23": {
+      "n": 64,
+      "speed": 0.0,
+      "u": 1.0,
+      "a": 0.4,
+      "turn": 4.921875,
+      "reentry": 4.9375,
+      "old": {
+        "side": "left",
+        "arrival": 9.859375,
+        "phase": 2.7526676538655805,
+        "wrapped_error": -0.006915805327029045,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 9.859375,
+        "phase": 2.7526676538655805,
+        "wrapped_error": -0.006915805327029045,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse76": {
+      "n": 8,
+      "speed": 0.8,
+      "u": 0.9,
+      "a": 0.4,
+      "turn": 10.0,
+      "reentry": 10.125,
+      "old": {
+        "side": "left",
+        "arrival": 11.25,
+        "phase": -1.1231940145794124,
+        "wrapped_error": 0.4153286682690827,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 11.25,
+        "phase": -1.1231940145794124,
+        "wrapped_error": 0.4153286682690827,
+        "gap_sites": 2
+      },
+      "flags": []
+    },
+    "pulse38": {
+      "n": 32,
+      "speed": 0.8,
+      "u": 1.0,
+      "a": 0.4,
+      "turn": 14.75,
+      "reentry": 14.78125,
+      "old": {
+        "side": "left",
+        "arrival": 16.40625,
+        "phase": 2.773539593772199,
+        "wrapped_error": 0.013956134579590685,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 16.40625,
+        "phase": 2.773539593772199,
+        "wrapped_error": 0.013956134579590685,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse29": {
+      "n": 16,
+      "speed": 0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "turn": 9.8125,
+      "reentry": 9.875,
+      "old": {
+        "side": "left",
+        "arrival": 12.3125,
+        "phase": 2.7874934840533383,
+        "wrapped_error": 0.027910024860726492,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 12.3125,
+        "phase": 2.7874934840533383,
+        "wrapped_error": 0.027910024860726492,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse63": {
+      "n": 64,
+      "speed": 0.0,
+      "u": 0.9,
+      "a": 0.4,
+      "turn": 4.453125,
+      "reentry": 4.46875,
+      "old": {
+        "side": "left",
+        "arrival": 8.921875,
+        "phase": 1.8934930912827803,
+        "wrapped_error": 0.038186508727388956,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 8.921875,
+        "phase": 1.8934930912827803,
+        "wrapped_error": 0.038186508727388956,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse60": {
+      "n": 8,
+      "speed": 0.0,
+      "u": 0.9,
+      "a": 0.4,
+      "turn": 4.375,
+      "reentry": 4.5,
+      "old": {
+        "side": "left",
+        "arrival": 8.875,
+        "phase": 1.8282659957960266,
+        "wrapped_error": -0.027040586759363917,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 8.875,
+        "phase": 1.8282659957960266,
+        "wrapped_error": -0.027040586759363917,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse54": {
+      "n": 32,
+      "speed": -0.8,
+      "u": 0.9,
+      "a": 0.3,
+      "turn": 1.40625,
+      "reentry": 1.46875,
+      "old": {
+        "side": "right",
+        "arrival": 1.4375,
+        "phase": -0.4626658359848242,
+        "wrapped_error": -0.34341627963845384,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 14.15625,
+        "phase": -0.1405580572339179,
+        "wrapped_error": -0.02130850088754752,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse35": {
+      "n": 64,
+      "speed": -0.8,
+      "u": 1.0,
+      "a": 0.4,
+      "turn": 1.640625,
+      "reentry": 1.671875,
+      "old": {
+        "side": "right",
+        "arrival": 1.65625,
+        "phase": -1.767542354885489,
+        "wrapped_error": 1.7560594931014895,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 16.46875,
+        "phase": 2.7569443253743042,
+        "wrapped_error": -0.002639133818304029,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse8": {
+      "n": 8,
+      "speed": 0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "turn": 12.125,
+      "reentry": 12.25,
+      "old": {
+        "side": "left",
+        "arrival": 15.25,
+        "phase": -0.8702491562244351,
+        "wrapped_error": -0.05161491404151292,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 15.25,
+        "phase": -0.8702491562244351,
+        "wrapped_error": -0.05161491404151292,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse28": {
+      "n": 8,
+      "speed": 0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "turn": 9.625,
+      "reentry": 9.75,
+      "old": {
+        "side": "left",
+        "arrival": 12.125,
+        "phase": 2.6764469491989895,
+        "wrapped_error": -0.08313650999362186,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 12.125,
+        "phase": 2.6764469491989895,
+        "wrapped_error": -0.08313650999362186,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse56": {
+      "n": 8,
+      "speed": 0.8,
+      "u": 0.9,
+      "a": 0.3,
+      "turn": 12.375,
+      "reentry": 12.5,
+      "old": {
+        "side": "left",
+        "arrival": 13.875,
+        "phase": 0.16029111818588285,
+        "wrapped_error": 0.27954067453225334,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 13.875,
+        "phase": 0.16029111818588285,
+        "wrapped_error": 0.27954067453225334,
+        "gap_sites": 2
+      },
+      "flags": []
+    },
+    "pulse57": {
+      "n": 16,
+      "speed": 0.8,
+      "u": 0.9,
+      "a": 0.3,
+      "turn": 12.5625,
+      "reentry": 12.625,
+      "old": {
+        "side": "left",
+        "arrival": 14.0,
+        "phase": -0.03145452735575652,
+        "wrapped_error": 0.08779502899061356,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 14.0,
+        "phase": -0.03145452735575652,
+        "wrapped_error": 0.08779502899061356,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse75": {
+      "n": 64,
+      "speed": -0.8,
+      "u": 0.9,
+      "a": 0.4,
+      "turn": 1.140625,
+      "reentry": 1.25,
+      "old": {
+        "side": "right",
+        "arrival": 1.15625,
+        "phase": -1.7472356644201887,
+        "wrapped_error": -0.20871298157169413,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 11.421875,
+        "phase": -1.494545970601341,
+        "wrapped_error": 0.043976712247153736,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse44": {
+      "n": 8,
+      "speed": -0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "turn": 2.625,
+      "reentry": 3.0,
+      "old": {
+        "side": "right",
+        "arrival": 2.75,
+        "phase": -0.40219641326710814,
+        "wrapped_error": 2.986255160329373,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 13.25,
+        "phase": 3.043363806457809,
+        "wrapped_error": 0.14863007287470278,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse46": {
+      "n": 32,
+      "speed": -0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "turn": 2.59375,
+      "reentry": 2.65625,
+      "old": {
+        "side": "right",
+        "arrival": 2.625,
+        "phase": -0.4948042966027876,
+        "wrapped_error": 2.893647276993694,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 13.0,
+        "phase": 2.9453882363566812,
+        "wrapped_error": 0.050654502773575666,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse66": {
+      "n": 32,
+      "speed": -0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "turn": 2.0625,
+      "reentry": 2.125,
+      "old": {
+        "side": "right",
+        "arrival": 2.09375,
+        "phase": -1.8589798254726129,
+        "wrapped_error": -2.640457617021306,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 10.40625,
+        "phase": 0.7894358602673012,
+        "wrapped_error": 0.007958068718608291,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse27": {
+      "n": 64,
+      "speed": -0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "turn": 2.46875,
+      "reentry": 2.5,
+      "old": {
+        "side": "right",
+        "arrival": 2.484375,
+        "phase": -1.7508588310273954,
+        "wrapped_error": 1.7727430169595793,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 12.359375,
+        "phase": 2.7740031260371354,
+        "wrapped_error": 0.014419666844523138,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse58": {
+      "n": 32,
+      "speed": 0.8,
+      "u": 0.9,
+      "a": 0.3,
+      "turn": 12.59375,
+      "reentry": 12.625,
+      "old": {
+        "side": "left",
+        "arrival": 14.03125,
+        "phase": -0.015049399801131746,
+        "wrapped_error": 0.10420015654523798,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 14.03125,
+        "phase": -0.015049399801131746,
+        "wrapped_error": 0.10420015654523798,
+        "gap_sites": 2
+      },
+      "flags": []
+    },
+    "pulse7": {
+      "n": 64,
+      "speed": -0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "turn": 3.078125,
+      "reentry": 3.109375,
+      "old": {
+        "side": "right",
+        "arrival": 3.09375,
+        "phase": -0.403181815657652,
+        "wrapped_error": 0.4154524265252708,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 15.421875,
+        "phase": -0.8068834596188882,
+        "wrapped_error": 0.011750782564034659,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse32": {
+      "n": 8,
+      "speed": -0.8,
+      "u": 1.0,
+      "a": 0.4,
+      "turn": 1.625,
+      "reentry": 2.0,
+      "old": {
+        "side": "right",
+        "arrival": 1.75,
+        "phase": -1.7837989501193563,
+        "wrapped_error": 1.7398028978676217,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 16.625,
+        "phase": 2.7085962669299852,
+        "wrapped_error": -0.05098719226262258,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse70": {
+      "n": 32,
+      "speed": 0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "turn": 8.21875,
+      "reentry": 8.25,
+      "old": {
+        "side": "left",
+        "arrival": 10.3125,
+        "phase": 0.8165944630800905,
+        "wrapped_error": 0.03511667153139821,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 10.3125,
+        "phase": 0.8165944630800905,
+        "wrapped_error": 0.03511667153139821,
+        "gap_sites": 2
+      },
+      "flags": []
+    },
+    "pulse51": {
+      "n": 64,
+      "speed": 0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "turn": 10.328125,
+      "reentry": 10.34375,
+      "old": {
+        "side": "left",
+        "arrival": 12.921875,
+        "phase": 2.921655695050661,
+        "wrapped_error": 0.026921961467555346,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 12.921875,
+        "phase": 2.921655695050661,
+        "wrapped_error": 0.026921961467555346,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse78": {
+      "n": 32,
+      "speed": 0.8,
+      "u": 0.9,
+      "a": 0.4,
+      "turn": 10.09375,
+      "reentry": 10.125,
+      "old": {
+        "side": "left",
+        "arrival": 11.25,
+        "phase": -1.439638563645255,
+        "wrapped_error": 0.0988841192032395,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 11.25,
+        "phase": -1.439638563645255,
+        "wrapped_error": 0.0988841192032395,
+        "gap_sites": 2
+      },
+      "flags": []
+    },
+    "pulse77": {
+      "n": 16,
+      "speed": 0.8,
+      "u": 0.9,
+      "a": 0.4,
+      "turn": 10.0625,
+      "reentry": 10.125,
+      "old": {
+        "side": "left",
+        "arrival": 11.25,
+        "phase": -1.3268711133105378,
+        "wrapped_error": 0.2116515695379573,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 11.25,
+        "phase": -1.3268711133105378,
+        "wrapped_error": 0.2116515695379573,
+        "gap_sites": 2
+      },
+      "flags": []
+    },
+    "pulse14": {
+      "n": 32,
+      "speed": -0.8,
+      "u": 1.0,
+      "a": 0.3,
+      "turn": 2.0625,
+      "reentry": 2.1875,
+      "old": {
+        "side": "right",
+        "arrival": 2.09375,
+        "phase": -0.37124977128476744,
+        "wrapped_error": 0.44738447089815786,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 20.65625,
+        "phase": -0.7566979571762656,
+        "wrapped_error": 0.06193628500665987,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse17": {
+      "n": 16,
+      "speed": 0.8,
+      "u": 1.0,
+      "a": 0.3,
+      "turn": 18.3125,
+      "reentry": 18.375,
+      "old": {
+        "side": "left",
+        "arrival": 20.375,
+        "phase": -0.8609769079968739,
+        "wrapped_error": -0.04234266581394715,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 20.375,
+        "phase": -0.8609769079968739,
+        "wrapped_error": -0.04234266581394715,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse79": {
+      "n": 64,
+      "speed": 0.8,
+      "u": 0.9,
+      "a": 0.4,
+      "turn": 10.171875,
+      "reentry": 10.1875,
+      "old": {
+        "side": "left",
+        "arrival": 11.3125,
+        "phase": -1.4971770849200816,
+        "wrapped_error": 0.04134559792841344,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 11.3125,
+        "phase": -1.4971770849200816,
+        "wrapped_error": 0.04134559792841344,
+        "gap_sites": 2
+      },
+      "flags": []
+    },
+    "pulse59": {
+      "n": 64,
+      "speed": 0.8,
+      "u": 0.9,
+      "a": 0.3,
+      "turn": 12.671875,
+      "reentry": 12.6875,
+      "old": {
+        "side": "left",
+        "arrival": 14.09375,
+        "phase": -0.07380802399366475,
+        "wrapped_error": 0.04544153235270556,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 14.09375,
+        "phase": -0.07380802399366475,
+        "wrapped_error": 0.04544153235270556,
+        "gap_sites": 2
+      },
+      "flags": []
+    },
+    "pulse71": {
+      "n": 64,
+      "speed": 0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "turn": 8.25,
+      "reentry": 8.265625,
+      "old": {
+        "side": "left",
+        "arrival": 10.328125,
+        "phase": 0.794556536751885,
+        "wrapped_error": 0.01307874520319199,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 10.328125,
+        "phase": 0.794556536751885,
+        "wrapped_error": 0.01307874520319199,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse1": {
+      "n": 16,
+      "speed": 0.0,
+      "u": 1.0,
+      "a": 0.3,
+      "turn": 6.1875,
+      "reentry": 6.25,
+      "old": {
+        "side": "left",
+        "arrival": 12.4375,
+        "phase": -0.7110290361078864,
+        "wrapped_error": 0.10760520607503792,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 12.4375,
+        "phase": -0.7110290361078864,
+        "wrapped_error": 0.10760520607503792,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse26": {
+      "n": 32,
+      "speed": -0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "turn": 2.46875,
+      "reentry": 2.5,
+      "old": {
+        "side": "left",
+        "arrival": 12.375,
+        "phase": 2.779482519514861,
+        "wrapped_error": 0.019899060322249328,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 12.375,
+        "phase": 2.779482519514861,
+        "wrapped_error": 0.019899060322249328,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse73": {
+      "n": 16,
+      "speed": -0.8,
+      "u": 0.9,
+      "a": 0.4,
+      "turn": 1.125,
+      "reentry": 1.1875,
+      "old": {
+        "side": "left",
+        "arrival": 11.3125,
+        "phase": -1.5733275544683365,
+        "wrapped_error": -0.034804871619842116,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 11.3125,
+        "phase": -1.5733275544683365,
+        "wrapped_error": -0.034804871619842116,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse6": {
+      "n": 32,
+      "speed": -0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "turn": 3.09375,
+      "reentry": 3.21875,
+      "old": {
+        "side": "right",
+        "arrival": 3.125,
+        "phase": -0.3663333191813019,
+        "wrapped_error": 0.4523009230016197,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 15.53125,
+        "phase": -0.734763417620154,
+        "wrapped_error": 0.083870824562768,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse11": {
+      "n": 64,
+      "speed": 0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "turn": 12.296875,
+      "reentry": 12.3125,
+      "old": {
+        "side": "left",
+        "arrival": 15.390625,
+        "phase": -0.7994131210164328,
+        "wrapped_error": 0.01922112116648882,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 15.390625,
+        "phase": -0.7994131210164328,
+        "wrapped_error": 0.01922112116648882,
+        "gap_sites": 2
+      },
+      "flags": []
+    },
+    "pulse42": {
+      "n": 32,
+      "speed": 0.0,
+      "u": 0.9,
+      "a": 0.3,
+      "turn": 5.53125,
+      "reentry": 5.5625,
+      "old": {
+        "side": "left",
+        "arrival": 11.09375,
+        "phase": -1.985521062327451,
+        "wrapped_error": 0.007886817073100396,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 11.09375,
+        "phase": -1.985521062327451,
+        "wrapped_error": 0.007886817073100396,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse55": {
+      "n": 64,
+      "speed": -0.8,
+      "u": 0.9,
+      "a": 0.3,
+      "turn": 1.421875,
+      "reentry": 1.546875,
+      "old": {
+        "side": "right",
+        "arrival": 1.4375,
+        "phase": -0.3979928494496401,
+        "wrapped_error": -0.27874329310326984,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 14.234375,
+        "phase": -0.07024196607439391,
+        "wrapped_error": 0.04900759027197601,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse49": {
+      "n": 16,
+      "speed": 0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "turn": 10.3125,
+      "reentry": 10.375,
+      "old": {
+        "side": "left",
+        "arrival": 12.9375,
+        "phase": 2.9755302664765946,
+        "wrapped_error": 0.08079653289348901,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 12.9375,
+        "phase": 2.9755302664765946,
+        "wrapped_error": 0.08079653289348901,
+        "gap_sites": 2
+      },
+      "flags": []
+    },
+    "pulse67": {
+      "n": 64,
+      "speed": -0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "turn": 2.0625,
+      "reentry": 2.078125,
+      "old": {
+        "side": "left",
+        "arrival": 10.359375,
+        "phase": 0.7760283196778645,
+        "wrapped_error": -0.005449471870827981,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 10.359375,
+        "phase": 0.7760283196778645,
+        "wrapped_error": -0.005449471870827981,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse31": {
+      "n": 64,
+      "speed": 0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "turn": 9.859375,
+      "reentry": 9.875,
+      "old": {
+        "side": "left",
+        "arrival": 12.328125,
+        "phase": 2.7597073592882575,
+        "wrapped_error": 0.00012390009564569105,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 12.328125,
+        "phase": 2.7597073592882575,
+        "wrapped_error": 0.00012390009564569105,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse40": {
+      "n": 8,
+      "speed": 0.0,
+      "u": 0.9,
+      "a": 0.3,
+      "turn": 5.625,
+      "reentry": 5.75,
+      "old": {
+        "side": "left",
+        "arrival": 11.375,
+        "phase": -1.7471233957469443,
+        "wrapped_error": 0.2462844836536058,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 11.375,
+        "phase": -1.7471233957469443,
+        "wrapped_error": 0.2462844836536058,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse72": {
+      "n": 8,
+      "speed": -0.8,
+      "u": 0.9,
+      "a": 0.4,
+      "turn": 1.125,
+      "reentry": 1.25,
+      "old": {
+        "side": "left",
+        "arrival": 11.125,
+        "phase": -1.6229867192950211,
+        "wrapped_error": -0.08446403644652609,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 11.125,
+        "phase": -1.6229867192950211,
+        "wrapped_error": -0.08446403644652609,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse30": {
+      "n": 32,
+      "speed": 0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "turn": 9.875,
+      "reentry": 9.90625,
+      "old": {
+        "side": "left",
+        "arrival": 12.375,
+        "phase": 2.8225364700163773,
+        "wrapped_error": 0.0629530108237655,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 12.375,
+        "phase": 2.8225364700163773,
+        "wrapped_error": 0.0629530108237655,
+        "gap_sites": 2
+      },
+      "flags": []
+    },
+    "pulse37": {
+      "n": 16,
+      "speed": 0.8,
+      "u": 1.0,
+      "a": 0.4,
+      "turn": 14.5625,
+      "reentry": 14.625,
+      "old": {
+        "side": "left",
+        "arrival": 16.25,
+        "phase": 2.7920505451665605,
+        "wrapped_error": 0.032467085973952224,
+        "gap_sites": 2
+      },
+      "new": {
+        "side": "left",
+        "arrival": 16.25,
+        "phase": 2.7920505451665605,
+        "wrapped_error": 0.032467085973952224,
+        "gap_sites": 2
+      },
+      "flags": []
+    },
+    "pulse48": {
+      "n": 8,
+      "speed": 0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "turn": 10.25,
+      "reentry": 10.375,
+      "old": {
+        "side": "left",
+        "arrival": 12.875,
+        "phase": 2.921298988938374,
+        "wrapped_error": 0.02656525535526846,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 12.875,
+        "phase": 2.921298988938374,
+        "wrapped_error": 0.02656525535526846,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse3": {
+      "n": 64,
+      "speed": 0.0,
+      "u": 1.0,
+      "a": 0.3,
+      "turn": 6.171875,
+      "reentry": 6.1875,
+      "old": {
+        "side": "left",
+        "arrival": 12.359375,
+        "phase": -0.7768520463118195,
+        "wrapped_error": 0.04178219587110426,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 12.359375,
+        "phase": -0.7768520463118195,
+        "wrapped_error": 0.04178219587110426,
+        "gap_sites": 1
+      },
+      "flags": []
+    },
+    "pulse43": {
+      "n": 64,
+      "speed": 0.0,
+      "u": 0.9,
+      "a": 0.3,
+      "turn": 5.546875,
+      "reentry": 5.5625,
+      "old": {
+        "side": "left",
+        "arrival": 11.109375,
+        "phase": -1.969181195681843,
+        "wrapped_error": 0.024226683718707554,
+        "gap_sites": 1
+      },
+      "new": {
+        "side": "left",
+        "arrival": 11.109375,
+        "phase": -1.969181195681843,
+        "wrapped_error": 0.024226683718707554,
+        "gap_sites": 1
+      },
+      "flags": []
+    }
+  },
+  "audit": {
+    "tests": 7,
+    "worst": {
+      "old": [
+        2.986255160329373,
+        2.9720169227640025,
+        2.893647276993694,
+        2.8888689049288865
+      ],
+      "new": [
+        0.4462337814529751,
+        0.2116515695379573,
+        0.10420015654523798,
+        0.060915714021826654
+      ]
+    },
+    "wrong": {
+      "old": 26,
+      "new": 0
+    },
+    "unchanged": 54,
+    "flags": []
+  },
+  "flags": {}
+}
