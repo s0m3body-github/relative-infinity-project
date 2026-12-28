@@ -53,6 +53,8 @@ Separate the [origin of a record](../foundations/agency/surprise/math.md) from i
 
 When [transferring between physical observers](../foundations/agency/continuity/replacement.md), inventory three things separately. Which donor records arrive? Which local calibrations are overwritten? Which external couplings change? Compare a matched replay that preserves local statistics. State whether the donor message is available before the receiver must compress its own history. In [learning tests](../foundations/agency/continuity/priors.md), declare the prior, observable calibration histories, costs and decision margin. Test alternative priors with identical finite observation laws when possible.
 
+During [delayed receipt](../foundations/agency/retention/README.md), count the empty destination latch, any outgoing bit that preserves invertibility and every physical trace still reachable by a second contact. Test the best fixed storage rule before crediting an active controller. A noisy record can retain a correlation long after it ceases to improve the permitted decision.
+
 In the [three-detector example](../foundations/local_dynamics/entanglement/connectivity/choice/coalition/README.md), neither receiver can infer the sender's setting from its own sign. Their agreement rate depends on that setting. For a no-signalling claim, test the distribution of **every accessible joint record** against changes in settings outside that group, including any accessible apparatus state. State which separations and time windows the claim covers.
 
 ## One evolution, three questions
