@@ -1,0 +1,5 @@
+# Which decisions survive refinement?
+
+**28 December 2026 UTC, after the [guided comparison](internal.json).** At gain 1/4 the same 126 of 128 histories passed at each of three forward speeds, with two unresolved. The 16 selected releases passed at both pitches. That subset omits both ambiguities. The different, older 53.1875 challenge has a wrong sign on six of seven meshes.
+
+Replay **all** guided starts at pitches 1/96 and 1/128. Reuse the eight pairs at 1/128 already in the archive and all 1/64 results. Keep the receiver, orientation, full frozen target, trigger and meter fixed. Test 0.99, 1 and 1.01 times nominal speed. Preserve the 0.01 detector-unit two-solver check and field budgets. Predict that at least 120 histories will be right at all nine combinations, and that at least one nominal ambiguity will persist or be wrong on the finest grid. Record every changed classification, minimum signed reading, original ambiguity and error by speed. Compare with the leading form on precisely those releases. No continuum extrapolation or new calibration. This checks an observed cohort.
