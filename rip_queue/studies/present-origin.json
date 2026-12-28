@@ -1,0 +1,54 @@
+{
+  "title": "Test every common rounding offset on the three moving parts",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "present-origin-run",
+      "grid": {
+        "part": [
+          "tests",
+          "joint",
+          "64_99",
+          "64_100",
+          "64_101",
+          "96_99",
+          "96_100",
+          "96_101",
+          "128_99",
+          "128_100",
+          "128_101",
+          "64_gradient-1_99",
+          "64_gradient1_99",
+          "64_gradient-1_100",
+          "64_gradient1_100",
+          "64_gradient-1_101",
+          "64_gradient1_101",
+          "96_gradient-1_99",
+          "96_gradient1_99",
+          "96_gradient-1_100",
+          "96_gradient1_100",
+          "96_gradient-1_101",
+          "96_gradient1_101",
+          "128_gradient-1_99",
+          "128_gradient1_99",
+          "128_gradient-1_100",
+          "128_gradient1_100",
+          "128_gradient-1_101",
+          "128_gradient1_101",
+          "64_affine-1",
+          "64_affine1",
+          "64_active-1",
+          "64_active1"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "present-origin-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}

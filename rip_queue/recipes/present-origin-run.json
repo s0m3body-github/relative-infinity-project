@@ -1,0 +1,55 @@
+{
+  "title": "Test every common rounding offset on the three moving parts",
+  "description": "Test every common rounding offset on the three moving parts",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "joint",
+        "64_99",
+        "64_100",
+        "64_101",
+        "96_99",
+        "96_100",
+        "96_101",
+        "128_99",
+        "128_100",
+        "128_101",
+        "64_gradient-1_99",
+        "64_gradient1_99",
+        "64_gradient-1_100",
+        "64_gradient1_100",
+        "64_gradient-1_101",
+        "64_gradient1_101",
+        "96_gradient-1_99",
+        "96_gradient1_99",
+        "96_gradient-1_100",
+        "96_gradient1_100",
+        "96_gradient-1_101",
+        "96_gradient1_101",
+        "128_gradient-1_99",
+        "128_gradient1_99",
+        "128_gradient-1_100",
+        "128_gradient1_100",
+        "128_gradient-1_101",
+        "128_gradient1_101",
+        "64_affine-1",
+        "64_affine1",
+        "64_active-1",
+        "64_active1"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Test every common rounding offset on the three moving parts",
+      "module": "foundations.present.launch.memory.switch.transit.veto.origin_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
