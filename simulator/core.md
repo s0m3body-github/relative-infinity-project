@@ -1,5 +1,11 @@
 # Simulator core
 
+## Which changes require a shared present?
+
+The [current thesis](../research.md) starts with objective physical state. A simulator can inspect that whole state on a nominated slice. An observer can read only what interactions have brought to its instruments. Compare the two views with `python3 -S -m simulator.present train --now 0.25`. Choose a different chart with `python3 -S -m simulator.present train --frame -0.6`.
+
+The [local circuit](causal.py) checks when a global execution order can be removed while all physical inputs, outgoing values and observations are preserved. [Experiments and reproduction](../foundations/present/runs.md) cover the opposite-clock challenge, the propagation cost of shared capacity and the travelling field. These tests run alongside the calibrated measurement register.
+
 The core advances a finite state from given conditions. An experiment adds a preparation, physical controls, a detector reading and a criterion for comparison. The same scoring code compares Hajduch and the standard reference with the measurement. [Live example code](examples.py) · [Shared comparison code](comparison.py)
 
 ## Replay a clock, a light ray and binary orbits

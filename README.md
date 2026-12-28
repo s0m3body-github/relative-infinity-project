@@ -1,14 +1,17 @@
 # Relative Infinity™
 
-Relative Infinity is a scientific research programme investigating the relationships between **physical change, time, motion, observation and information**.
+**Physical reality has a state whether or not anyone can establish it.** A clock, an observer and the signals they exchange belong to that same world. Relative Infinity™ seeks the smallest consistent physical mechanism that can explain both what happens and what its inhabitants can discover.
 
 **Martin Hajduch founded Relative Infinity and remains the principal source of its scientific ideas.** He frames the physical questions, proposes mechanisms and designs tests that can challenge them.
 
-We develop mathematical models, publish predictions that can be proved wrong and seek independent experimental validation. As the evidence changes, we revise or reject individual hypotheses. We keep the original proposals and the tests that challenged them available for others to check.
+Hajduch conjectures that every event has either happened or has yet to happen at a single objective present. The project tests whether physical laws require that structure, what a preferred state of rest would explain and which dimensions each model needs. We keep the original proposals, failed tests and competing explanations available for independent checks.
+
+**[Does an objective universe require an objective present?](foundations/present/README.md)** Three moving clocks agree at every instant in a proposed rest frame. The detectors still send different numbers. A second pair can report the opposite order for the same two impacts. [Try the train offline](https://raw.githubusercontent.com/s0m3body-github/relative-infinity-project/main/foundations/present/train.html) · [See the experiments](foundations/present/runs.md)
 
 | Thesis and research | Central question |
 |---|---|
-| [Hajduch’s thesis](research.md) · Research programme | Can the same local exchanges explain how matter changes, what a clock counts, how a body moves and what a detector receives? |
+| [Hajduch’s thesis](research.md) · Research programme | Which physical transformations can produce the world we observe, including the clocks and instruments that make it observable? |
+| [Objective present](foundations/present/README.md) · Physical order | Can local observations reveal a preferred rest frame or a global order of change? |
 | [Hidden Phase](foundations/hidden_phase/README.md) · Predictive information | What must we remember about a wave today to predict what a detector will measure tomorrow? |
 | [Extended Clocks](cosmology/emergent/extended-clocks/README.md) · Physical timekeeping | If two clocks tick alike, must they move alike? |
 | [Active Observability](cosmology/emergent/observability/README.md) · Physical intervention | What can a probe reveal that a resting measurement misses, and what does the probe change in the process? |
