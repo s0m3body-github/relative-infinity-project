@@ -1,0 +1,83 @@
+{
+  "title": "Repeat the receiver phase and rotate its reference on the same captured samples",
+  "stages": [
+    {
+      "name": "source",
+      "recipe": "present-angle-capture",
+      "grid": {
+        "part": [
+          "free-3-16",
+          "free-3-32",
+          "left-3-8",
+          "linear-0-16",
+          "linear-1-16",
+          "linear-3-32",
+          "long-0-8",
+          "long-1-8",
+          "long-2-8",
+          "odd-3-16",
+          "strong-0-8",
+          "strong-1-8",
+          "strong-2-8",
+          "transparent-0-32",
+          "transparent-1-32",
+          "transparent-2-32",
+          "transparent-3-8",
+          "unreturned-0-8",
+          "unreturned-1-8",
+          "unreturned-2-8",
+          "weak-0-16",
+          "weak-0-32",
+          "weak-1-16",
+          "weak-1-32",
+          "weak-2-16",
+          "weak-2-32",
+          "weak-3-8"
+        ]
+      }
+    },
+    {
+      "name": "trials",
+      "recipe": "present-angle-run",
+      "grid": {
+        "part": [
+          "rotate0",
+          "rotate1",
+          "rotate2",
+          "rotate3",
+          "rotate4",
+          "rotate5",
+          "rotate6",
+          "rotate7",
+          "rotate8",
+          "rotate9",
+          "rotate10",
+          "rotate11",
+          "rotate12",
+          "rotate13",
+          "rotate14",
+          "rotate15",
+          "rotate16",
+          "rotate17",
+          "rotate18",
+          "rotate19",
+          "rotate20",
+          "rotate21",
+          "rotate22",
+          "rotate23"
+        ]
+      },
+      "after": [
+        "source"
+      ]
+    },
+    {
+      "name": "review",
+      "recipe": "present-angle-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}

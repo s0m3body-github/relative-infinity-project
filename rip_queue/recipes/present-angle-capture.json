@@ -1,0 +1,49 @@
+{
+  "title": "Capture the physical inputs on 27 unmatched detector records",
+  "description": "Capture the physical inputs on 27 unmatched detector records",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "free-3-16",
+        "free-3-32",
+        "left-3-8",
+        "linear-0-16",
+        "linear-1-16",
+        "linear-3-32",
+        "long-0-8",
+        "long-1-8",
+        "long-2-8",
+        "odd-3-16",
+        "strong-0-8",
+        "strong-1-8",
+        "strong-2-8",
+        "transparent-0-32",
+        "transparent-1-32",
+        "transparent-2-32",
+        "transparent-3-8",
+        "unreturned-0-8",
+        "unreturned-1-8",
+        "unreturned-2-8",
+        "weak-0-16",
+        "weak-0-32",
+        "weak-1-16",
+        "weak-1-32",
+        "weak-2-16",
+        "weak-2-32",
+        "weak-3-8"
+      ],
+      "default": "free-3-16"
+    }
+  },
+  "steps": [
+    {
+      "name": "Capture the physical inputs on 27 unmatched detector records",
+      "module": "foundations.present.launch.replay_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
