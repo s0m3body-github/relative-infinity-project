@@ -1,6 +1,6 @@
 # An earlier five-dimensional model
 
-This introduction describes a model explored by the programme. [Read the current research statement](../../research.md) or [consult the archived edition](editions/2026-12-03-public.md).
+This introduction describes a model explored by the programme. The [current thesis](../../research.md) leaves the number of dimensions open. Start with [three clocks on a train](../present/train.md) to see how simultaneous inspection differs from receiving a signal. The [archived edition](editions/2026-12-03-public.md) preserves the earlier proposal.
 
 ## What a clock counts
 

@@ -2,6 +2,8 @@
 
 **[Simulator architecture](../ARCHITECTURE.md)** · [Find a measured case and its implementation](lab/README.md) · [Check the migration evidence](lab/review.md)
 
+**[Does an objective universe require an objective present?](../foundations/present/README.md)** Inspect a train on a chosen slice, read the centre's actual memory and compare every permitted event order. `python3 -S -m simulator.present train --now 0.25` reports both views. The [moving field](../foundations/present/field.md) tests whether one local evolution can supply both a clock and a ruler.
+
 **[What leaves with a reset memory?](../synthesis/consolidation/world/relational/observer/phase.md)** One well-oriented channel identifies nine labels. A coherent reference distinguishes eighteen by reusing the existing exchange law. Preserve the [return and fault controls](../synthesis/consolidation/world/relational/observer/phase-runs.md) before simplifying a state description.
 
 **[Observer, observation and inference](observation.md)** · [Working interface](observation.py) · [Physical memory and predictive information](../synthesis/consolidation/world/relational/observer/README.md). Every simulated observer acquires information through a specified physical channel. Keep objective verification data outside its accessible record. Test both identical complete states and identical partial readings when adding an instrument.

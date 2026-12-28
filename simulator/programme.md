@@ -1,10 +1,21 @@
 # The universal physics simulator
 
-**Relative Infinity™ · Research direction · 26 December 2026**
+**Relative Infinity™ · Research direction · 28 December 2026**
 
 [Research statement](../research.md) · [Experimental scores](measurement-results.md) · [First common-history test](../synthesis/consolidation/world/relational/README.md) · [Dependency inventory](../synthesis/consolidation/world/relational/inventory.json)
 
-The central project is to build an executable physical theory. Martin Hajduch asks whether a common set of exchanges can generate matter, clocks, motion, signals and observation. The strongest test is to remove a rule, keep the same independently calibrated experiments and find out whether every reading survives.
+Build one world whose physical state evolves independently of inspection. Include the clocks, observers and interactions that make records possible. Martin Hajduch asks for the smallest consistent set of exchanges that can do this while accounting for the universe we observe. Specify dimensionality for each model and show what demands it.
+
+## Does the mechanism need a present?
+
+[Hajduch’s conjecture](../research.md#does-an-objective-universe-require-an-objective-present) gives every event an objective occurrence status. Treat that possibility as a permanent research question. A simulator can evaluate a whole state on a nominated slice. An instrument must physically acquire each record it uses.
+
+1. State which events can influence which others, what a present contains and what distinguishes a law from a choice of integration order. Specify any preferred rest separately.
+2. Run the same preparation with a fixed global schedule, other causally permitted schedules and local exchanges. Test complete states at the same causal cut. If they differ, include new references, returning fields, memory and communication in the future comparison.
+3. Test whether a shared resource can make the order matter. Include failed service and timing in local records. Reject controllable influence before the allowed propagation time for any candidate claiming that bound. Also test records brought together later.
+4. Give a candidate preferred frame its strongest alternative. Move the entire laboratory, including the forces that make the ruler, the clock, the preparation and the instrument. A reset on a privileged slice costs an independent mechanism. Seek a measurable residual, a demonstrable resource saving, or an account with no physical use for global ordering.
+
+The [first programme](../foundations/present/README.md) connects the train, competition for a single update and the dynamics of a travelling field. Its [inventory](../foundations/present/inventory.json) separates properties of that field from ideal detectors, synchronization, readout and the calibrated lithium comparison. Deriving these properties for independently constructed matter remains a test for every successor.
 
 ## Search over competing explanations
 
@@ -95,6 +106,7 @@ The [observer and observation models](observation.md) separate objective evoluti
 | Principle | Implementation test |
 |---|---|
 | Objective reality | Specify the initial state, incoming influences and boundary conditions before selecting output. Discarding a log must leave future motion unchanged. Physically adding a detector may change it. |
+| Objective present | State the proposed cut and event order. Compare a change of coordinates, a change of preparation and a change of execution order separately. Specify which intervention could read an ordering difference. |
 | Physical change | Specify the local state, evolution, allowed interactions and conserved quantities. Identify every source, sink and externally maintained support. |
 | Relational time | Identify two physical events and the count or phase accumulated by a named clock. Carry its calibration error, resolution and cycle ambiguity. Change the integration parameter and recover the same event records. |
 | Physical observation | Transfer energy and momentum to the receiver under the same dynamics. Identify which part of the readout is still idealized. |

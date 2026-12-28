@@ -4,11 +4,25 @@
 
 **Martin Hajduch founded Relative Infinity and remains the principal source of its scientific ideas.** He frames the physical questions, proposes mechanisms and designs tests that can challenge them.
 
-**Hajduch’s thesis** starts from a single objective world. Its local parts follow common rules and exchange influences with their neighbours. A clock compares physical changes. An observer infers what happened from records acquired through interactions. Whether those neighbours are always close in ordinary space is an open question.
+## Hajduch’s thesis
 
-Relative Infinity is the research programme for testing that thesis. We construct competing simulations, map them to measured quantities and look for the simplest rules that survive the same tests. A successful benchmark can also follow from established physics.
+**Physical reality has a state and undergoes changes whether or not anyone can establish what that state is.** An observer is one of the systems changing in that world. A clock accumulates a physical history. A measurement is an interaction that can leave a record. What an observer can know depends on which records reach it, what they preserve and what the observer can do with them.
 
-Hajduch proposes that time compares changes and that bodies do not travel along an independent temporal direction. He also proposes that an objective state can exist beyond any embedded observer's direct access. A single evolving world can include many local clocks. Observers who reunite can agree on their different accumulated counts. A preferred order of distant changes, if supplied, needs a separate test.
+Measured time compares physical changes. A reunion, two successive pulses or a transition can delimit an interval. A clock supplies the count or phase between them. The world can contain real events that no particular observer can reconstruct. This starting point leaves open whether the evolution is deterministic, which regions can interact directly and how many independent variables or dimensions the laws require.
+
+**Relative Infinity™ seeks the smallest consistent physical mechanism that can produce the observed world, including the apparatus by which its inhabitants discover it.** Compare alternatives on the same initial conditions, observations and allowed interventions. Count the cost of the law, initial information, precision, communication and physical memory. Simplicity can depend on the class of experiments. Keep competing explanations when their costs trade off.
+
+## Does an objective universe require an objective present?
+
+**Martin Hajduch’s central conjecture is that there is a fact of the matter, throughout the universe, about which changes have already happened.** The present may be real even if no physical instrument can inspect it everywhere. Hajduch proposes that time compares changes and that bodies need no independent temporal direction along which to travel. These claims are open to challenge.
+
+An emission can cause an absorption. Two distant absorptions can also have no influence on each other. Specifying all such causal relations leaves a further choice about assigning those two events to a common present. A privileged slicing, an ordering within a slice, a physically preferred state of rest and a universal standard of duration each require their own justification. A limiting signal speed alone selects none of the last three.
+
+Take a flash at the centre of a moving train. A simulator can inspect three equal clock displays on every slice of a proposed present. The rear and front detectors can still store **0.20 and 0.80 microseconds**. Those samples come from different slices. Place a second pair of clocks on the very same walls after a different journey and their timestamps can give the opposite order. The common cause, both impacts and all four records belong to one physical history. Which of them could identify a preferred present?
+
+The [objective present programme](foundations/present/README.md) treats this as a permanent question for the simulator. Compare a fixed global order, other orders compatible with the physical influences and a world evolving by local interactions alone. Then introduce a real cost for concurrent changes. Test whether any observer can read that cost before a signal could arrive.
+
+Three outcomes are worth pursuing. A preferred order might be indispensable and observable. It might simplify a mechanism while remaining inaccessible within a specified class of experiments. Or a consistent local account might suffice without it. Agreement on a train can establish the last outcome for that apparatus. A claim about the universe requires extending the test to the interactions that make the clocks, the matter binding them and their environment.
 
 [Which simulations can we rule out?](simulator/candidates/README.md) starts with two such tests. A second light path distinguishes changes in a clock from changes in a ruler. A third detector exposes a proposed connection that two detectors alone could miss. We state the cost of each alternative before pruning and [reserve new observations](cosmology/expansion_rate/acoustic/reservation.md) for a separate test.
 

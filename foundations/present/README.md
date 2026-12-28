@@ -1,0 +1,32 @@
+# Does an objective universe require an objective present?
+
+**28 December 2026 · [Hajduch’s thesis](../../research.md#hajduchs-thesis) · [Test protocol](protocol.md) · [Evidence and reproduction](runs.md) · [Dependencies](inventory.json)**
+
+Imagine you are running the universe. You can stop the calculation and inspect every clock without changing a single one. At the instant the rear of a moving train meets a flash, three identical clocks all read **0.20 µs**. At the front impact they all read **0.80 µs**. The centre has received neither report. Later, the two different numbers arrive together.
+
+This is a consistent history. The scientific question is which parts of your access a physical system inside that world could ever reproduce.
+
+**[Download the interactive train](https://raw.githubusercontent.com/s0m3body-github/relative-infinity-project/main/foundations/present/train.html)** and open it locally. Change the frame while keeping the clocks fixed, then select a different pair on the same walls. The [source](train.html) works offline without scripts. The [derivation](train.md) gives the same experiment in equations.
+
+## What we are testing
+
+The world has a state. Physical events can occur independently of observation. A causal link is one way those events relate to each other. Martin Hajduch’s stronger conjecture assigns every event an objective answer to “has it happened yet?” The proposal deserves a direct implementation, alongside alternatives that make different commitments.
+
+| Question | What the first test establishes |
+|---|---|
+| [What does a clock remember?](train.md) | Two pairs on the same walls give opposite differences of ±0.6 µs. A rigid acceleration leaves 93.147 ns on a common platform slice even in the gentle limit. |
+| [Must distant changes have one order?](order.md) | All 8,688 geometrically permitted schedules of the reference train agree. An extra order record can be exposed by a returning reference. |
+| [Can simultaneous work force a choice?](capacity.md) | One shared grant limits reliable immediate service to half for an isolated request under strict early independence. A causal reply can restore full service. |
+| [Can the interaction make both a clock and a ruler?](field.md) | The same travelling field supplies both factors. A local probe accepted the wrong edge 26 times. One bit of memory corrected all 26. |
+| [Can a laboratory detect absolute motion?](access.md) | Its portable records agree in 1,221 velocity combinations. A privileged initialization reveals the speed only with independent knowledge of the preparation. |
+| [Can a preferred frame survive without global scheduling?](order.md#a-preferred-lattice-can-outlive-a-global-scheduler) | A finite lattice changes wave dispersion. Its local dependencies allow many equivalent update orders. Overwriting the old values creates an early signal. |
+
+## Where this takes the thesis
+
+**A frame can matter even when the order in which the simulator updates distant sites does no physical work.** This separates a search for the underlying material law from a search for an objective present. In particular, a preferred rest frame would not by itself establish an advancing universal frontier.
+
+Three possibilities stay live. Seek a mechanism with an observable dependence on an objective present, a simpler mechanism with a hidden present, and a mechanism requiring only causal relations. Compare them on the same physical tasks and include the resources consumed by the observers. An absent observation cannot decide the ontology. A claimed simplification needs an explicit accounting of what replaced the removed structure.
+
+The most informative next test would **build the clock before moving it**. Prepare two bound clocks at rest using independent local processes. Transfer momentum by a finite pulse, account for recoil and radiation, and let the clocks settle without supplying a moving profile. Make the timing pulse, detector and stored phase out of the same exchanges. Compare a boosted laboratory with an unboosted one, keeping the accessible initial conditions fixed. A retained mismatch would identify which interaction knows about motion. Preserve the [ion calibration](../../quantum/electron_current/radiation/moving/README.md), [bound transport failures](../../quantum/electron_current/radiation/moving/transport/README.md) and [clock response to a source](../../quantum/electron_current/radiation/moving/transport/stress/clock/response/README.md).
+
+The continuum wave operator already has the requisite symmetry when its speed matches light. The travelling profiles are supplied, the detector is ideal and the ion comparison is conditional. No result here establishes the preferred present of the actual universe, rules one out or derives the whole of relativity from a simpler microscopic law.

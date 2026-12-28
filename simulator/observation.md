@@ -13,6 +13,16 @@ Martin Hajduch proposes a distinction between the **observer model** and the **o
 
 These are commitments for constructing and testing models. Whether all objective reality is calculable remains a separate hypothesis. A program that computes a chosen model cannot settle that question.
 
+## The view from the simulator
+
+For a candidate with a global present let $X_\lambda$ contain the complete state, including observers and fields in transit. An inspector may read that state on a slice at zero cost and without disturbing it. This is a legitimate mathematical question about Obj. Keep the slice fixed while changing coordinates. Choosing a different slice generally selects different events. A privileged slice is an additional physical hypothesis, even if an embedded observer cannot identify it.
+
+The [moving train](../foundations/present/train.md) implements both interfaces. At the rear impact the inspector sees all three directly initialized displays reading 0.20 µs. The centre has received nothing. At the front impact all read 0.80 µs and the rear latch retains 0.20 µs. Only later can the centre compare both stored numbers. Giving the centre a copy of the inspection output changes the apparatus and requires a channel.
+
+A **signal** reaches a detector at an event. The detector samples its own accumulated clock state, stores a number and can send it in a later signal. A receiver acquires **information about** the earlier event under a calibration of that process. Record absorption, storage, emission and receipt separately. Neither the arrival time nor the payload alone identifies simultaneity at a distance. Inference must consider the unknown preparation of the measuring clocks.
+
+A model with local causal evolution can instead specify a consistent cut. Include every cause of each included event and the outstanding messages to the remaining sites. Test whether different ways of reaching that cut leave the same physical state. The [order comparison](../foundations/present/order.md) also tests when a later probe can turn an apparently hidden difference into a readable one.
+
 ## Who can compare records?
 
 Specify the observers that can bring their records together, the physical route, the delay and which internal variables they can read. A common update order in the simulation gives no observer a clock or a view of distant events. A connection outside ordinary space, if proposed, needs endpoints, a creation rule, a propagation bound, a cost and a test for unintended signalling.

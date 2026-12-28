@@ -1,0 +1,4851 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/present/stencil_study.py": "c1aa6209e2df68c997b84e0ae39ab94124e6ef910f8f94a02512bc68547b8421",
+    "foundations/present/__init__.py": "f6806844a1b850e6a4a04037feafc9238af5bac15f8142b481bf228b81e9fef9",
+    "foundations/present/protocol.md": "22653b315cf9e8d880c94ea9611202d865e6bb37b50b1460477f20c8890213d8",
+    "foundations/present/plan-push.json": "3d694c8e212672f45d111d2fd67c994568b77270a1818487fbf76863641b7c8a",
+    "foundations/present/test_train.py": "42821273fd51ef9373dec03e085a449558b952891bfaa8bef822bf933d00d5f1",
+    "simulator/present/__init__.py": "155fd517e0248fc284009d593afff870ac45d83e1f6b81ad98e685be791aa71c",
+    "simulator/present/train.py": "1b37864175329d8f44c4fe43617add76fcc05decf21dc2df49dbb746736db15f",
+    "simulator/candidates/kinematics.py": "78ddc77d23fcb928340604c91c9e1d3e086cdeae6ea4775dc08fbade81244fe5",
+    "rip_queue/studies/present-train.json": "9b660a7ba33a70b4f11a0c205ae692361aae8533d695de1a07c22dc185af4cf5",
+    "rip_queue/recipes/present-train-run.json": "69a8b35c99ee7f2f21e3086e97dd17722b2656ab4aa6cfbab61e9ef41748a6ce",
+    "rip_queue/recipes/present-train-score.json": "df2ea9af4377e8847c0f10eea6c03908dc48a5741e70e8e177a13e7fd9f9b538",
+    "foundations/present/train_study.py": "51ab9ba62f77b33e351077733f8ff07a51b60921c428f6f4f2375f7073d5e43c",
+    "foundations/present/train.json": "57d67cf5ba68eff8cf66791b776b2ab27b9ab73e98971be9fc3124d930aba95e",
+    "foundations/present/test_order.py": "f49b27060aad9e1767187cee594ae3177239cdbe09ded28d68dded9383a207d7",
+    "simulator/causal.py": "611f54ffc2fa8b83e37823037fe2eea91cc9810527a73fe964227b8edcbb7ae2",
+    "simulator/present/order.py": "5583036c15ad38e0d6542622fd59a4d52e9aea4a9ba4853d5297ae438510520f",
+    "rip_queue/studies/present-order.json": "def161cceb3a326f1be26754bb0ac9ed247c795850bcc52c4aa2a74493917dc0",
+    "rip_queue/recipes/present-order-run.json": "703d7e959bc5347b28bf3ad19d33e6c145756473c2efda967d56816aacae3d90",
+    "rip_queue/recipes/present-order-score.json": "d67ab98a150761c75579b2bbbd9a099687b13d883ef2f0c814fcf68b20be3f12",
+    "foundations/present/test_capacity.py": "7c43f0e8c13199d092860d32b2073969489d8f1d2a32d233b6fbfc41f4d3cd31",
+    "simulator/present/capacity.py": "626e4d6dba0f6d9813e27bc3594b0a60cc119d8cd30ea095c2e390bb02b1b791",
+    "rip_queue/studies/present-capacity.json": "c0806553ac053db39eed6a34737d15129a3fbfe93f681efc85fde907e667ff14",
+    "rip_queue/recipes/present-capacity-run.json": "2cf1807f1f8d01807c11c1a832f7ea2eca4ed5476436022e54c019effa2dfff7",
+    "rip_queue/recipes/present-capacity-score.json": "d19aa76f25139bb2432d15bdc5549052af081efa1fa440d6d120e7df53a58c8d",
+    "foundations/present/field-plan.md": "6c2d6101d9eb7871f00d9d6decb4ee505208759a70d48d327d4153e8c3169189",
+    "foundations/present/field-push.json": "e08299881a53b06cf20dc78c3b5c613a483cfd72fc2561643ed4c6fb5610882d",
+    "foundations/present/test_field.py": "3c2079fd64adc4bb43575da2e2d677348f31d07ed85bd59050c7542606ad1efc",
+    "simulator/present/field.py": "ea9b6d75474f03f9cbbe120ffcf0a090048eeb22e7e13cd84d2e9d6a5b8b6e91",
+    "rip_queue/studies/present-field.json": "19b163e963c9093926fd22cf3b99ac57be79f33344389778ba8c14fa5f20a13c",
+    "rip_queue/recipes/present-field-run.json": "6e8e205bbff5fc511df56f8846508f802676535cb40422b343ae6cffd5fff764",
+    "rip_queue/recipes/present-field-score.json": "bd401376f86bd373971417f17fe5c72f2384a0ee6efaaa2890c0e16c8de79c8e",
+    "foundations/present/field_study.py": "acb1b2067920c8d5f4f7b2fd7002d0ea46597b0d50fd2562b2a9072d1987aadd",
+    "foundations/present/field.json": "5d5962e04e37ca316264293c432e020fa49021249d095263794e29f9d427ffa3",
+    "foundations/present/receiver-plan.md": "9167b5d421fdacbf484a51818875a0cb7fc4ffec226a3e506c2b94b80952c7ac",
+    "foundations/present/receiver-push.json": "03e4d6253526ef9296ab2d83631c6207adc91fe7d5b4128e85365fc11fcd1806",
+    "foundations/present/test_receiver.py": "ea3652d73da7e5e0cd60dadb71db43890a095a64750a26f977aacd8e3b3f278f",
+    "simulator/present/receiver.py": "1ed4faf0c97ca3aa881b3c3197f2940e0d731acd51ed12847297a77705018154",
+    "rip_queue/studies/present-receiver.json": "abe0c09af0b3af801e2ffa71b282e4d95a1b7889b5fc6528e846c5073c46144e",
+    "rip_queue/recipes/present-receiver-run.json": "484068ec654f5d45dcc301cb9a689aabd9863139b3914e8e830be6d3d1da62e0",
+    "rip_queue/recipes/present-receiver-score.json": "f087d0ffb2bd93d3ed3211e628516b05b3bcc05caa8cd1c22f47a2458cb8f66e",
+    "foundations/present/access-plan.md": "f4872058aa44c01052580197936c2c502c7500b221b069057666d76861de0c4d",
+    "foundations/present/access-push.json": "1d39dfc324e8fca7508f0e033ce7aa5acbccaf74f2633684720fbb88b882fbc3",
+    "foundations/present/test_access.py": "62a9cde14cac3805bc5f59849b516b49cb0794041849ad0fef8ae7e32a152f8a",
+    "foundations/present/order_study.py": "6e58810d8220ade7c5f9c8c2dc16a2df384152eaf827d645d1965286257b998b",
+    "foundations/present/capacity_study.py": "761c1944f329b29bf22cde52f2efb8b59da6f6945e4a08e8bdde11e7a833381c",
+    "foundations/present/receiver_study.py": "2887c1fe8a7b33b567fe682dabd38e31a7567956ad930c396ad2f36c380fa9a9",
+    "foundations/present/order.json": "d5aaee7340e91924fee86edabdc916e423f39e54bb7a4ced538e049f4f76802f",
+    "foundations/present/capacity.json": "e522e5883715aeb300a813376f7324b7a3ba5c30c33bcc79eb303b095c7e89a4",
+    "foundations/present/receiver.json": "8182b1de4eee48b659a51aef1e3900e5f5557994f7958b812b4a9fad71b0ba2f",
+    "simulator/present/access.py": "a35c12fdcba4871c6dc443983e57314402351a6bb883b4d58ab0844e55358433",
+    "simulator/present/__main__.py": "41f67e8a0130c38bc429a603d7f0a633949818c615a40d9c1ea6e25378476474",
+    "simulator/candidates/__init__.py": "600aa900e90869ea2dc7b5921cf8e83684af975b6b55939f1828bbbbcf945c30",
+    "simulator/candidates/audit.py": "7abe486e7e44e269a4fa2d86bfa2c9e9685788a1562fc6303a7ea1578c599432",
+    "simulator/candidates/links.py": "73a42c757410836a8e2707add0d4c7f5854bf7ebfa7c24f500c3a32ce4bdcd7a",
+    "simulator/candidates/search.py": "84c2f76c4b385a923829d006213b834fea7593fc17cf8d6a1c13abdb62018c72",
+    "simulator/candidates/test_candidates.py": "90f0e8a1cfe53e9870e7c1414857af5b79a76120a87bc96bb1eb9a68ec24af4c",
+    "rip_queue/studies/present-access.json": "57fe7d2d421aa881fc47bc18a909fa3225569de3fa4c15ae5c7080e2d1a6698c",
+    "rip_queue/recipes/present-access-run.json": "cfd09206646765d0fd1d13121029c7b9db6e80f1e87f72b82e51d9cf09a9ebeb",
+    "rip_queue/recipes/present-access-score.json": "79766d9517443700fea5b43a71f62f9d26fcdba31526d3b7a88b55b35a0dfbe4",
+    "foundations/present/access_study.py": "953c4c906318e992efb07a1b3c51eb3e6b247f120630e04a0edfb183339fced5",
+    "foundations/present/access.json": "a26df2208754cf74a6269dd49462030ec1bd580dfa78759a59080faa395062fb",
+    "foundations/present/train.html": "2a0d07d1926977c6726cdd6c7744a569a1090c1bfdc144c7f6d6530a1558509e",
+    "foundations/present/stencil-plan.md": "e8db1847362fdd4b9dd1ab8b879d37329809989ffb018f6b289a7ba12a2f5c3f",
+    "foundations/present/stencil-push.json": "8daf0dda938d7bd7d1ae170a7891a4ce8ecf97787a7a699877ecf3eccf795fb6",
+    "foundations/present/test_stencil.py": "37f2747c14eb3b3f09201d961b666c61b5a8b512dd65c1db3aa7806bead5eca3",
+    "foundations/present/stencil.py": "3ae8a5d654a647bb6fbc4bc0c20d27e7be7a79a2027ba8f5c32c27b5be5761c4",
+    "rip_queue/studies/present-stencil.json": "f8c62cff26aca5225b11b0220bfd823396db74fa34c3d7382361e2f372cf12b9",
+    "rip_queue/recipes/present-stencil-run.json": "362db35f14985bef82560aa3aba41ba9dc272a1c1145399fe38777687e4e0104",
+    "rip_queue/recipes/present-stencil-score.json": "71171ebfe9f5ec82deab45df53339841fd0fe4a590bec47a7075122ebadc84ab"
+  },
+  "inputs": {
+    "01614022a78146918b758fcf0a7e4b78": "b805a3ade36f9c5d50eaf0f2e95a6b996f96e9b39356b0a794c0e13c2a8c4e07",
+    "0241142402a64deeb879892e0292b080": "ddbd3c2c072ececfdacb7ba6d91adfcfa6b488893018d0f6760ada530486b3f0",
+    "02c77657be6b4d80afd9f457e502d310": "72cfcb4c6f35a833aa237c7a0c061c8fb559f528aebcc760f5a36aad1b8f701c",
+    "066188cb9caa4ea58e1b4718781c4dd5": "a893640a01980b06fce1f7d9d71a055195b641ce147258f1d83de201e93697fa",
+    "0fd37a1a149f4367a8ea9a37a846dc81": "2e05c1c1908bd54e60c94b21a6d35b32c23d3a0acf4d10b1de41abdb950a392f",
+    "123dedd151304e7e96d611b08aef975f": "2aabd3b2be91009176928e8729a6ac2a401803f7544346a27f76ab715af2004f",
+    "1d59da1042984e14b4523b749012ae89": "0439d85c7cedeb1569329f82356f0cb059eb9b97819fcc00f3ea09403f6c7af9",
+    "1d68e2b926174b9880de59e5e56a584f": "b9102be431b332c2c1e744c3b6127a7ad2b6d15e9a2248fb891f809db0f9d069",
+    "2ed41dc9d2d24004abd88a99f5dd80b4": "64cdd0d1378443e745839818b18eda3c2f78b450cb294d61b3f230827402a82f",
+    "3e021f569d26455394ac24d4bd9da6a4": "131df9e3df95d8fb4700219d14587f607d6591350b021bc949ae9f23fbd2b4bc",
+    "40ba4d92f8384b14bbdcb537b7199b8b": "62061ddf87f6b1bca1293684d043e742d11bfb97cc83068e7fae576519d99ae6",
+    "42e73a7c68714aa880c3ac1f81d67458": "1f0110ee81be3e6c29edccd09cc189354ffe2367db814b87c7f45ad3b52beb54",
+    "4ec0d112a503416d81feb9d337e5302e": "24f2593ccfd5910cfba94c0455ebbc6cf6507eb99b7098a836bdea2dd81a0520",
+    "5018cb86c56e456b9cf1e93a42310fa2": "ec6caff0bb7fd3ce3dbc044abb71747a11b343d1b3987c617e174b661bbcf039",
+    "502f04e0d82347c484fe7f4243d58b8b": "71791170d9aa343e3172bb74167637de8a2dc774087544c7d77812f488470d5b",
+    "5510e36423074224afcb15284658ad9a": "8bb3d5450917f8848ae257de71120deb1a126564c3cc7515a60f0c56b3b49861",
+    "589f596d17ce4f35ad4ee9cb376ffee6": "11546f90e3ba71c45279c70e1faa0525ed448ea334e23e7c17ee5ca886ae364f",
+    "59189f4dc1014185b833d217ceb186b6": "d0929c53bc44c58084ae9080e4604a1c0e103fb2b0d85dfbb7b1588b8bab5177",
+    "5be416f5b220400c9f1d92e10d6b25ae": "136eca62f096c9964df56b066dcb37abf1bf3912688d7470cfd873b0ff56ccf1",
+    "5ca43d2d14c94818943a72590c7a2086": "a6bace21a0da6aa78aad4c8572b4da29c6e7afbe1ed9a7a5413af7c3fec0877d",
+    "647166581d5247ccb9c1764abf89a6d3": "003e4707f18b7041e62ca3abf1254e813b83f3788eda331bb4e26ed739598f18",
+    "64fada22dbf14ed59007be29e2023f9b": "bf7c4f351e9da1fb5d2bfaa67c3e8713f3923ce441754eb0d2eb7529ff469f16",
+    "65f970cf6255409693cc7a4620e9bf1a": "ac50c1ff98be413509a0705248a3e86771fd9d3aedc097a69b045fab03428831",
+    "6754a4122c2b4ff0a883fd6a8ae96ca9": "b6b54722cbca56fc56ed046445bc7f3bdad8845dd1e1b575aa3bc7111729d6d2",
+    "6917767308434995ab43ba75cccc7eed": "1e755a28fc02a0ee2447260b0e07a2bae83ed02775ddc9c4d0b484149f687764",
+    "6aa1009c16104d4c83234d80c2afb022": "4a8a7314355b3008d7df62d89745ddcafd17756be7a5db3d8943164e639e0a86",
+    "6d7dd0b7ff7448ca8f29683f877e5e2e": "a6a18be921545ef28555b5a0092ebdf6362a07c4e6596b067c40ab022d5705c6",
+    "70db48eaea4045cfae1a9325ac6414eb": "060041e8f4d57a8ccc010e1bf9a190b8a1df3fbaa7d5ca73a17c6205d0d281f6",
+    "72228afa91144f93b0076844390a9287": "4ed2555976d0b9889163bdaef82bd447cbe60f4fde1f340f01378da3035dc47c",
+    "73bda93d6e1e4d0cb325b30ebc17b8c2": "0648e18655b7a45923801e6ba3bd1c61430fa2261e13cd7267459ecea7c566ab",
+    "77f28629bedd40ee88299d67d02298d3": "0172b17268439e89185bff986379ded23573c3c2b1aa805d49c05cc1e5a498e1",
+    "7a98d912c0364b498674cb5168bc6f5e": "f251ab47ac66140a16692e9dc27f108cb8aa3e46020974b81aa73401eb4b93d8",
+    "7bfaae1d342044bda0f14a988e64d38b": "63ed40d7b86cd21916c17902a7a6366ecc033603ccbe6be3452110a0c453c6b9",
+    "7c092671290a46ef96dba04c0977cfd6": "821306f55adee0ab7484a685de36fe15719f18e626ce6b6b9dac589ad8193980",
+    "7cfc3a89421f400a8242a0e4d5d3b763": "b9a03057c4f7899c4fa6cc19f98de150809493721a72596b3e36e13b5ff47d3c",
+    "7d12679deb684eb39f74dd02e2d699cf": "2f4c397e00a10bae16b780fcc10c6689e083b0f050b7564c6c06402ae275166a",
+    "7db7999fce564297af24d5a283604652": "1c2c947085f9b534be1cde7970bc010c94d91812e8c8863bc3c0ab9fad5b98ac",
+    "86eaf9c1a404449c83688caa52243a82": "202e661022a24861bbdcc5c76bfdadc4ad9526222c51d5fa4fa693c7417804e3",
+    "88ec176a36a3462a8ac0c025b7e36f4a": "441b12b13cbf0d9c7ac3cab6874088741b7804ec1f898dcccb18c4b651644344",
+    "8b0ad76e49a84c48be6eb0ed481249b8": "29f0c2bdff81e5d4b5031c749fafc17165e46e868b08c6db347ac3b6af3937c4",
+    "8dc881adc10244e5b18c189241233890": "ecdaa738d06f1b61149b1c295ab19282600859171417b385100b07e2e3dbf682",
+    "8ea3683e417144578182fd5fdff69d2a": "72b00bc5f235750fd2b3979e87d6d18675e05320ec66d0efc2a7c8c1c34fdc12",
+    "900afbcacfd148bc9b3669075535097f": "e3fe28ba78768e2ce719763353c9281c4828cdfd208c410b98e9ee18ef31f113",
+    "98c7c386ba1845d893d99f92126e36c8": "98728cb4443fb05c78af62ca34763761a58a324b00a119c4e3732e5bcf55d2e8",
+    "9e7a9e066eb64d26935b6b741f79b7d8": "f7c112b5f944e760f69c345dbcb3e6fc2a292cf43321224a844663e4fb85d07f",
+    "a325a3e87b3a4562ba92399d3b99b104": "ae63f7c3ff82d1a94a31baf54b56211b95f5f4899131f3cd6577be46f93a7e95",
+    "a46def74b58a4eef95f5ce758aa8d0f2": "5e6a30bef0d66acd0c9dbd00d10fbc3682cf22038db2fe391f7197ea507b7292",
+    "a900c06e9ec741e7a2e08c2b582f4062": "05d298369af195a9adeb6817e1ec57ce3b70ace1bb25ac6760b36a5e86f5026a",
+    "aafb3094800f400fb8b02498cfb596c9": "d223eed8f04a5907e6ce11209272cddd413f7e001eccaf0aa00e2f00cf3c6448",
+    "ad37219bbf174b86bd7b59c3800cd71b": "4ef1bcf7c500013e9e0c71230295834d32c3f05cd2f5601b27cdc1d5069a7072",
+    "ad51e1e99af84b319ad2d535fc513c46": "ff9300fb46034898a52912418f0006ddde18806ef87e40b0a66d75b5258e7168",
+    "ada78c59ee8a415980faaee8b662dc7f": "7861b861b0c66a6f1dcd6de7036e1e044aafb6d05564b5dc36d345e2e4efe0cb",
+    "b20b7d503f94412eb5ce58ae5dea2ab5": "7e3903fda10e2e334d1e2e963f9f1b03c26559e3c22b3795bde2c40306fec22d",
+    "b60429c752ee42da81401dc1c533a0fc": "7f13e4d33af09a66207a4d26e44270fe038c619d8e2363ff710f991c1c1a3dfb",
+    "c01a1bcd58e74fde9761a5a61ca78460": "73c43df91c596bd65b1dbdf8381ad424a711943d5d6cfc01c22e35b00222b2dd",
+    "c2deb77d957c4ec4bcae8a0d1ad45147": "1464badce61544b0a8a0267a51fc32a9f70e009d73a0dcc674ef5c59364290e9",
+    "c66e59ada1fd43069eab10198d02a868": "77f1e0d9072c66fed96bf66c271cc912368740c775a9c18d4b69dc8f13a60606",
+    "c8f335ec161d49328113265622d0f171": "99166c00dd22828ddb49d502c8ae54bd8e4342a0be54c0c239dc5b9bb40bd89f",
+    "d1a8c1becd8441c2af345eb69c171b7b": "2f5a328e709b3bc0fd6aa2870b5305598d4d847e53f18c50aeafb67e5d9a7fe8",
+    "d51a2dff70a34aaf88d96ef9558dbcc6": "fc17c29ee1d84db4361f1655ada5aa6b0b283da10e77cd02d6a2b169884e74d1",
+    "d6d707d2644e44e8a8dd40727ead430b": "5a4a84120f930cfd76a650e46a309b456c184bc8ea2f72189ec1fafc0aa40748",
+    "d87c442f0d6a4024b34e6a73709e688e": "19c089240061bfb48e14719a70c0c8de663d6b911f667b23acfac89b45cbf13e",
+    "e684f64cc8464fc6b53b4d01b59ae1d2": "ec8c2c0390cabc2f3bf586462c6e44043d115fbb678af945e3bf41926e530f5e",
+    "e7ac41af9fde476eaeedb66165d65a11": "7ce8d04fafa1ee85fad4cede933d2113ffdbfcc5f3204f568ba191fcd14fab2e",
+    "f17ae60381b54370bf6d0080efa565d0": "978b3dc98ee577592e3545e860f5553924ace0c6918daf11cf70207667e7039c",
+    "fa2eca1f48ca41f9997e01ae8f96a82e": "0c079d65e566c9918050d04b1209293ee6bda9143ea53f9f9251dd1b13e1520b"
+  },
+  "results": {
+    "cone37": {
+      "n": 64,
+      "v": -0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "kick": 0.0,
+      "depth": 20,
+      "events": 400,
+      "error": 9.992007221626409E-16,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24988142193922272
+        ],
+        "backward": [
+          0.24988142193922272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone8": {
+      "n": 8,
+      "v": -0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "kick": 0.0,
+      "depth": 4,
+      "events": 16,
+      "error": 2.2887833992611187E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.1653548395975013
+        ],
+        "backward": [
+          0.1653548395975013,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone27": {
+      "n": 8,
+      "v": 0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "kick": 0.25,
+      "depth": 20,
+      "events": 400,
+      "error": 7.561802698355534E-16,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.1653548395975013
+        ],
+        "backward": [
+          0.1653548395975013,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone61": {
+      "n": 64,
+      "v": 0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "kick": 0.0,
+      "depth": 20,
+      "events": 400,
+      "error": 8.95090418262362E-16,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.16987329986075272
+        ],
+        "backward": [
+          0.16987329986075272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone25": {
+      "n": 8,
+      "v": 0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "kick": 0.0,
+      "depth": 20,
+      "events": 400,
+      "error": 8.010741897413915E-16,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.1653548395975013
+        ],
+        "backward": [
+          0.1653548395975013,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone54": {
+      "n": 64,
+      "v": 0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "kick": 0.25,
+      "depth": 4,
+      "events": 16,
+      "error": 1.1123893155135927E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24988142193922272
+        ],
+        "backward": [
+          0.24988142193922272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone9": {
+      "n": 8,
+      "v": -0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "kick": 0.0,
+      "depth": 20,
+      "events": 400,
+      "error": 8.010741897413915E-16,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.1653548395975013
+        ],
+        "backward": [
+          0.1653548395975013,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone2": {
+      "n": 8,
+      "v": -0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "kick": 0.25,
+      "depth": 4,
+      "events": 16,
+      "error": 1.1443916996305594E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24255073163535434
+        ],
+        "backward": [
+          0.24255073163535434,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone45": {
+      "n": 64,
+      "v": -0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "kick": 0.0,
+      "depth": 20,
+      "events": 400,
+      "error": 8.95090418262362E-16,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.16987329986075272
+        ],
+        "backward": [
+          0.16987329986075272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone39": {
+      "n": 64,
+      "v": -0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "kick": 0.25,
+      "depth": 20,
+      "events": 400,
+      "error": 3.5596458096434965E-15,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24988142193922272
+        ],
+        "backward": [
+          0.24988142193922272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone42": {
+      "n": 64,
+      "v": -0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "kick": 0.25,
+      "depth": 4,
+      "events": 16,
+      "error": 6.938893903907228E-18,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.16987329986075272
+        ],
+        "backward": [
+          0.16987329986075272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone55": {
+      "n": 64,
+      "v": 0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "kick": 0.25,
+      "depth": 20,
+      "events": 400,
+      "error": 3.5596458096434965E-15,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24988142193922272
+        ],
+        "backward": [
+          0.24988142193922272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone12": {
+      "n": 8,
+      "v": -0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "kick": 0.0,
+      "depth": 4,
+      "events": 16,
+      "error": 2.220446049250313E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.1653548395975013
+        ],
+        "backward": [
+          0.1653548395975013,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone41": {
+      "n": 64,
+      "v": -0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "kick": 0.0,
+      "depth": 20,
+      "events": 400,
+      "error": 1.3426356273935429E-15,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.16987329986075272
+        ],
+        "backward": [
+          0.16987329986075272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone47": {
+      "n": 64,
+      "v": -0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "kick": 0.25,
+      "depth": 20,
+      "events": 400,
+      "error": 1.7798229048217483E-15,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.16987329986075272
+        ],
+        "backward": [
+          0.16987329986075272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone50": {
+      "n": 64,
+      "v": 0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "kick": 0.25,
+      "depth": 4,
+      "events": 16,
+      "error": 2.2215299868541707E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24988142193922272
+        ],
+        "backward": [
+          0.24988142193922272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone0": {
+      "n": 8,
+      "v": -0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "kick": 0.0,
+      "depth": 4,
+      "events": 16,
+      "error": 2.237726045655905E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24255073163535434
+        ],
+        "backward": [
+          0.24255073163535434,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone52": {
+      "n": 64,
+      "v": 0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "kick": 0.0,
+      "depth": 4,
+      "events": 16,
+      "error": 4.441434166503682E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24988142193922272
+        ],
+        "backward": [
+          0.24988142193922272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone14": {
+      "n": 8,
+      "v": -0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "kick": 0.25,
+      "depth": 4,
+      "events": 16,
+      "error": 2.220446049250313E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.1653548395975013
+        ],
+        "backward": [
+          0.1653548395975013,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone20": {
+      "n": 8,
+      "v": 0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "kick": 0.0,
+      "depth": 4,
+      "events": 16,
+      "error": 4.440892098500626E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24255073163535434
+        ],
+        "backward": [
+          0.24255073163535434,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "tests": {
+      "tests": 34,
+      "flags": []
+    },
+    "cone28": {
+      "n": 8,
+      "v": 0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "kick": 0.0,
+      "depth": 4,
+      "events": 16,
+      "error": 2.220446049250313E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.1653548395975013
+        ],
+        "backward": [
+          0.1653548395975013,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone60": {
+      "n": 64,
+      "v": 0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "kick": 0.0,
+      "depth": 4,
+      "events": 16,
+      "error": 3.3306690738754696E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.16987329986075272
+        ],
+        "backward": [
+          0.16987329986075272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone44": {
+      "n": 64,
+      "v": -0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "kick": 0.0,
+      "depth": 4,
+      "events": 16,
+      "error": 3.3306690738754696E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.16987329986075272
+        ],
+        "backward": [
+          0.16987329986075272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone51": {
+      "n": 64,
+      "v": 0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "kick": 0.25,
+      "depth": 20,
+      "events": 400,
+      "error": 2.010699415441723E-15,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24988142193922272
+        ],
+        "backward": [
+          0.24988142193922272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone5": {
+      "n": 8,
+      "v": -0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "kick": 0.0,
+      "depth": 20,
+      "events": 400,
+      "error": 9.550499576785472E-16,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24255073163535434
+        ],
+        "backward": [
+          0.24255073163535434,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone58": {
+      "n": 64,
+      "v": 0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "kick": 0.25,
+      "depth": 4,
+      "events": 16,
+      "error": 6.938893903907228E-18,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.16987329986075272
+        ],
+        "backward": [
+          0.16987329986075272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone36": {
+      "n": 64,
+      "v": -0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "kick": 0.0,
+      "depth": 4,
+      "events": 16,
+      "error": 4.441434166503682E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24988142193922272
+        ],
+        "backward": [
+          0.24988142193922272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone13": {
+      "n": 8,
+      "v": -0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "kick": 0.0,
+      "depth": 20,
+      "events": 400,
+      "error": 1.0370338861126152E-15,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.1653548395975013
+        ],
+        "backward": [
+          0.1653548395975013,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone17": {
+      "n": 8,
+      "v": 0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "kick": 0.0,
+      "depth": 20,
+      "events": 400,
+      "error": 1.1116099371267112E-15,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24255073163535434
+        ],
+        "backward": [
+          0.24255073163535434,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone3": {
+      "n": 8,
+      "v": -0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "kick": 0.25,
+      "depth": 20,
+      "events": 400,
+      "error": 8.473409486550036E-16,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24255073163535434
+        ],
+        "backward": [
+          0.24255073163535434,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone10": {
+      "n": 8,
+      "v": -0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "kick": 0.25,
+      "depth": 4,
+      "events": 16,
+      "error": 2.220446049250313E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.1653548395975013
+        ],
+        "backward": [
+          0.1653548395975013,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone56": {
+      "n": 64,
+      "v": 0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "kick": 0.0,
+      "depth": 4,
+      "events": 16,
+      "error": 6.938893903907228E-18,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.16987329986075272
+        ],
+        "backward": [
+          0.16987329986075272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone23": {
+      "n": 8,
+      "v": 0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "kick": 0.25,
+      "depth": 20,
+      "events": 400,
+      "error": 1.0990647210786425E-15,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24255073163535434
+        ],
+        "backward": [
+          0.24255073163535434,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone63": {
+      "n": 64,
+      "v": 0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "kick": 0.25,
+      "depth": 20,
+      "events": 400,
+      "error": 1.7798229048217483E-15,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.16987329986075272
+        ],
+        "backward": [
+          0.16987329986075272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone57": {
+      "n": 64,
+      "v": 0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "kick": 0.0,
+      "depth": 20,
+      "events": 400,
+      "error": 1.3426356273935429E-15,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.16987329986075272
+        ],
+        "backward": [
+          0.16987329986075272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone16": {
+      "n": 8,
+      "v": 0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "kick": 0.0,
+      "depth": 4,
+      "events": 16,
+      "error": 2.237726045655905E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24255073163535434
+        ],
+        "backward": [
+          0.24255073163535434,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone15": {
+      "n": 8,
+      "v": -0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "kick": 0.25,
+      "depth": 20,
+      "events": 400,
+      "error": 1.0007415106216803E-15,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.1653548395975013
+        ],
+        "backward": [
+          0.1653548395975013,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone7": {
+      "n": 8,
+      "v": -0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "kick": 0.25,
+      "depth": 20,
+      "events": 400,
+      "error": 1.0990647210786425E-15,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24255073163535434
+        ],
+        "backward": [
+          0.24255073163535434,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone40": {
+      "n": 64,
+      "v": -0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "kick": 0.0,
+      "depth": 4,
+      "events": 16,
+      "error": 6.938893903907228E-18,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.16987329986075272
+        ],
+        "backward": [
+          0.16987329986075272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone4": {
+      "n": 8,
+      "v": -0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "kick": 0.0,
+      "depth": 4,
+      "events": 16,
+      "error": 4.440892098500626E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24255073163535434
+        ],
+        "backward": [
+          0.24255073163535434,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone19": {
+      "n": 8,
+      "v": 0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "kick": 0.25,
+      "depth": 20,
+      "events": 400,
+      "error": 8.473409486550036E-16,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24255073163535434
+        ],
+        "backward": [
+          0.24255073163535434,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "view": {
+      "flags": []
+    },
+    "cone30": {
+      "n": 8,
+      "v": 0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "kick": 0.25,
+      "depth": 4,
+      "events": 16,
+      "error": 2.220446049250313E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.1653548395975013
+        ],
+        "backward": [
+          0.1653548395975013,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone6": {
+      "n": 8,
+      "v": -0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "kick": 0.25,
+      "depth": 4,
+      "events": 16,
+      "error": 1.1102230246251565E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24255073163535434
+        ],
+        "backward": [
+          0.24255073163535434,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone32": {
+      "n": 64,
+      "v": -0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "kick": 0.0,
+      "depth": 4,
+      "events": 16,
+      "error": 2.220446049250313E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24988142193922272
+        ],
+        "backward": [
+          0.24988142193922272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone59": {
+      "n": 64,
+      "v": 0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "kick": 0.25,
+      "depth": 20,
+      "events": 400,
+      "error": 8.989550626504553E-16,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.16987329986075272
+        ],
+        "backward": [
+          0.16987329986075272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone31": {
+      "n": 8,
+      "v": 0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "kick": 0.25,
+      "depth": 20,
+      "events": 400,
+      "error": 1.0007415106216803E-15,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.1653548395975013
+        ],
+        "backward": [
+          0.1653548395975013,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone22": {
+      "n": 8,
+      "v": 0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "kick": 0.25,
+      "depth": 4,
+      "events": 16,
+      "error": 1.1102230246251565E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24255073163535434
+        ],
+        "backward": [
+          0.24255073163535434,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone29": {
+      "n": 8,
+      "v": 0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "kick": 0.0,
+      "depth": 20,
+      "events": 400,
+      "error": 1.0370338861126152E-15,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.1653548395975013
+        ],
+        "backward": [
+          0.1653548395975013,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone38": {
+      "n": 64,
+      "v": -0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "kick": 0.25,
+      "depth": 4,
+      "events": 16,
+      "error": 1.1123893155135927E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24988142193922272
+        ],
+        "backward": [
+          0.24988142193922272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone53": {
+      "n": 64,
+      "v": 0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "kick": 0.0,
+      "depth": 20,
+      "events": 400,
+      "error": 9.992007221626409E-16,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24988142193922272
+        ],
+        "backward": [
+          0.24988142193922272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone1": {
+      "n": 8,
+      "v": -0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "kick": 0.0,
+      "depth": 20,
+      "events": 400,
+      "error": 1.1102230246251565E-15,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24255073163535434
+        ],
+        "backward": [
+          0.24255073163535434,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone21": {
+      "n": 8,
+      "v": 0.6,
+      "u": 1.0,
+      "a": 0.4,
+      "kick": 0.0,
+      "depth": 20,
+      "events": 400,
+      "error": 9.550499576785472E-16,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24255073163535434
+        ],
+        "backward": [
+          0.24255073163535434,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone48": {
+      "n": 64,
+      "v": 0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "kick": 0.0,
+      "depth": 4,
+      "events": 16,
+      "error": 2.220446049250313E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24988142193922272
+        ],
+        "backward": [
+          0.24988142193922272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone11": {
+      "n": 8,
+      "v": -0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "kick": 0.25,
+      "depth": 20,
+      "events": 400,
+      "error": 7.561802698355534E-16,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.1653548395975013
+        ],
+        "backward": [
+          0.1653548395975013,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone33": {
+      "n": 64,
+      "v": -0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "kick": 0.0,
+      "depth": 20,
+      "events": 400,
+      "error": 9.992970910418892E-16,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24988142193922272
+        ],
+        "backward": [
+          0.24988142193922272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone24": {
+      "n": 8,
+      "v": 0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "kick": 0.0,
+      "depth": 4,
+      "events": 16,
+      "error": 2.2887833992611187E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.1653548395975013
+        ],
+        "backward": [
+          0.1653548395975013,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone35": {
+      "n": 64,
+      "v": -0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "kick": 0.25,
+      "depth": 20,
+      "events": 400,
+      "error": 2.010699415441723E-15,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24988142193922272
+        ],
+        "backward": [
+          0.24988142193922272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone49": {
+      "n": 64,
+      "v": 0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "kick": 0.0,
+      "depth": 20,
+      "events": 400,
+      "error": 9.992970910418892E-16,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24988142193922272
+        ],
+        "backward": [
+          0.24988142193922272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone62": {
+      "n": 64,
+      "v": 0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "kick": 0.25,
+      "depth": 4,
+      "events": 16,
+      "error": 0.0,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.16987329986075272
+        ],
+        "backward": [
+          0.16987329986075272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone43": {
+      "n": 64,
+      "v": -0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "kick": 0.25,
+      "depth": 20,
+      "events": 400,
+      "error": 8.989550626504553E-16,
+      "all": null,
+      "schedules": [
+        [
+          [
+            1,
+            19
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            1,
+            17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ],
+        [
+          [
+            1,
+            -19
+          ],
+          [
+            1,
+            -18
+          ],
+          [
+            1,
+            -17
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.16987329986075272
+        ],
+        "backward": [
+          0.16987329986075272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone18": {
+      "n": 8,
+      "v": 0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "kick": 0.25,
+      "depth": 4,
+      "events": 16,
+      "error": 1.1443916996305594E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24255073163535434
+        ],
+        "backward": [
+          0.24255073163535434,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone46": {
+      "n": 64,
+      "v": -0.6,
+      "u": 0.9,
+      "a": 0.4,
+      "kick": 0.25,
+      "depth": 4,
+      "events": 16,
+      "error": 0.0,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.16987329986075272
+        ],
+        "backward": [
+          0.16987329986075272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone34": {
+      "n": 64,
+      "v": -0.6,
+      "u": 1.0,
+      "a": 0.3,
+      "kick": 0.25,
+      "depth": 4,
+      "events": 16,
+      "error": 2.2215299868541707E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.24988142193922272
+        ],
+        "backward": [
+          0.24988142193922272,
+          0.0
+        ]
+      },
+      "flags": []
+    },
+    "cone26": {
+      "n": 8,
+      "v": 0.6,
+      "u": 0.9,
+      "a": 0.3,
+      "kick": 0.25,
+      "depth": 4,
+      "events": 16,
+      "error": 2.220446049250313E-16,
+      "all": {
+        "cuts": 323,
+        "edges": 1050,
+        "diamonds": 1395,
+        "extensions": 20747520,
+        "marked": {}
+      },
+      "schedules": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -3
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "sweep": {
+        "safe": [
+          0.0,
+          0.0
+        ],
+        "forward": [
+          0.0,
+          0.1653548395975013
+        ],
+        "backward": [
+          0.1653548395975013,
+          0.0
+        ]
+      },
+      "flags": []
+    }
+  },
+  "audit": {
+    "tests": 34,
+    "worst": 3.5596458096434965E-15,
+    "sites": 13312,
+    "small": {
+      "cuts": 323,
+      "edges": 1050,
+      "diamonds": 1395,
+      "extensions": 20747520,
+      "marked": {}
+    },
+    "signal": {
+      "safe": [
+        0.0,
+        0.0
+      ],
+      "forward": [
+        0.0,
+        0.24255073163535434
+      ],
+      "backward": [
+        0.24255073163535434,
+        0.0
+      ]
+    },
+    "flags": []
+  },
+  "flags": {}
+}

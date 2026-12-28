@@ -1,6 +1,8 @@
 # What became of the five dimensions?
 
-**[Current research statement](../../research.md)** · 25 December 2026
+**[Current research statement](../../research.md)** · 28 December 2026
+
+The [objective present investigation](../present/README.md) starts from a world that exists independently of observation. It asks which relationships a physical mechanism must supply to produce events, clocks and the information available to an observer. The number of dimensions now belongs to each proposed answer.
 
 Two clocks agree when we put them side by side. Is that enough to predict whether they will move together when their surroundings change? Could a pulse tell us more? What would the pulse change in the process?
 

@@ -1,0 +1,143 @@
+{
+  "scope": "Objective present. Mathematical and conditional comparisons only. No universal mechanism is claimed.",
+  "predecessor": "../../simulator/candidates/inventory.json",
+  "shared_register": "../../synthesis/consolidation/world/relational/inventory.json",
+  "protocols": [
+    "protocol.md",
+    "field-plan.md",
+    "receiver-plan.md",
+    "access-plan.md",
+    "stencil-plan.md"
+  ],
+  "dependencies": {
+    "slice": [
+      "hypothesis",
+      "A preferred present can supply an occurrence Boolean. Nominating inertial rest P and a clock for its parameter are additional choices."
+    ],
+    "clock": [
+      "law",
+      "Flat inertial light at c, coasting length factor f and ideal proper rates are supplied in the train. Acceleration is prescribed, including phase continuity and ideal docking."
+    ],
+    "geometry": [
+      "calibration",
+      "c = 299792458 m/s. Proper light time 1 microsecond and signed 0.6 c in the example. Standard g = 9.80665 m/s^2. No measurement error assigned."
+    ],
+    "history": [
+      "initial state",
+      "P-synchronous zeros, matched boosts from opposite launch charts, Born-rigid motion, or a separately reset pair. A worldline can carry multiple displays."
+    ],
+    "acquisition": [
+      "apparatus",
+      "Passive point sampling, retained copies, two sockets, optical reflections, fixed proper write and transmission delays, clock calibration signals, ideal comparison."
+    ],
+    "schedule": [
+      "law",
+      "Finite graph, solved free motion, immutable ports, fixed incoming conditions and no order register. An optional first-event latch introduces an extra dependence."
+    ],
+    "probes": [
+      "future access",
+      "Include clocks, records, emerging references and returned copies. Probe closure covers only the specified wait, attach and return alphabet. Insert any intermediate intervention before rechecking."
+    ],
+    "capacity": [
+      "law",
+      "At most one grant. Local requests and complete early grant records. A shared mask or earlier reservation consumes a correlation. A central reply costs one light crossing."
+    ],
+    "matter": [
+      "law",
+      "Two-slice complex scalar, local polynomial, one neighbour on each side per step, matched speed or separate matter speed. Its continuum kinetic term supplies the characteristic symmetry."
+    ],
+    "branch": [
+      "initial state",
+      "Two analytic travelling layers at fixed shape, periodic box, dimensionless pitches. Existence of stable material assembly and acceleration remains open."
+    ],
+    "detector": [
+      "apparatus",
+      "Ideal passive threshold and phase memory on a unit-speed packet. A full history and unwrapped phase are available only in the exterior reconstruction."
+    ],
+    "reentry": [
+      "correction",
+      "One bit records an inside sample after reflection. All 26 wrong-edge measurements remain archived. No cycle count, detector recoil or energy model."
+    ],
+    "ion": [
+      "calibration",
+      "Reused Botermann Table I and earlier two-width screen with independent errors and a common matter rate. The laboratory is assumed stationary in P."
+    ],
+    "access": [
+      "special case",
+      "A privileged reset is supplied as an external preparation. A bank of moving midpoint clocks gives a portable control. An unknown pair offset can reproduce the special result."
+    ],
+    "memory": [
+      "resource",
+      "The local field circuit retains predecessor values and needs local message storage or scheduling constraints. In-place overwrite fails finite propagation."
+    ]
+  },
+  "comparisons": [
+    {
+      "records": [
+        "train.json",
+        "order.json"
+      ],
+      "uses": [
+        "slice",
+        "clock",
+        "geometry",
+        "history",
+        "acquisition",
+        "schedule",
+        "probes"
+      ],
+      "candidate_removal": "Single globally enforced serialization",
+      "finding": "Dispensable for the finite wire histories under the declared local rules. A readable global latch blocks removal."
+    },
+    {
+      "records": [
+        "capacity.json"
+      ],
+      "uses": [
+        "capacity",
+        "probes"
+      ],
+      "candidate_removal": "Communication or reserved capacity",
+      "finding": "Simultaneous guaranteed work-conserving local service conflicts with early independence."
+    },
+    {
+      "records": [
+        "field.json",
+        "receiver.json",
+        "stencil.json"
+      ],
+      "uses": [
+        "matter",
+        "branch",
+        "detector",
+        "reentry",
+        "memory",
+        "schedule"
+      ],
+      "candidate_removal": "Separate moving rate and ruler laws, global barrier, return memory",
+      "finding": "One travelling solution gives both continuum factors. Local predecessor access suffices. Removing the history bit defeats the receiver."
+    },
+    {
+      "records": [
+        "access.json"
+      ],
+      "uses": [
+        "matter",
+        "clock",
+        "geometry",
+        "access",
+        "ion"
+      ],
+      "candidate_removal": "Privileged preparation or matched characteristic speed",
+      "finding": "Portable records need no privileged reset. The unequal-speed control fails the conditional ion screen."
+    }
+  ],
+  "evidence": {
+    "historical_scores": "unchanged",
+    "levels": "No promotion on the six-level scale. The ion screen reuses a known calibration. The synthetic instruments have no new measured target.",
+    "independent_shared_experiments": 0,
+    "withheld_transfers": 0,
+    "verified_universal_removals": 0,
+    "regression": "regression.json"
+  }
+}

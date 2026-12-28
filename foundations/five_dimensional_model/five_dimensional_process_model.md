@@ -2,9 +2,11 @@
 
 ## Current research statement
 
-**25 December 2026 · Relative Infinity™ · Physical Observability and Predictive Information**
+**28 December 2026 · [Hajduch’s thesis](../../research.md#hajduchs-thesis) · [The objective present](../present/README.md)**
 
-**We propose that the same local exchanges that change matter should also explain what a clock counts, how a body moves and what a detector receives.** A measurement is itself a physical interaction. We ask which differences a particular instrument can reveal, what it must do to reveal them, and how much the answer matters for a later prediction.
+The world has a physical state and changes independently of anyone’s ability to observe it. Observers belong to that world. A clock stores the effects of earlier transformations and a detector acquires a record through an interaction. Measured duration compares changes. Which additional structure the physical laws require, including the number of dimensions, is a research question.
+
+Hajduch conjectures that each event has either already happened or has yet to happen at a single objective present. The [train experiment](../present/train.md) takes this conjecture seriously by giving the simulator unrestricted access to the state. An embedded observer must still acquire the numbers through real channels. We ask whether the same exchanges that change matter can explain its clock rate, motion and signals.
 
 A candidate mechanism must account for energy and momentum throughout the interaction, reproduce established measurements within their uncertainties and make a prediction that distinguishes it from a competing explanation. Compare both predictions using the same measurements, independently calibrated inputs and a criterion fixed in advance.
 
@@ -12,7 +14,7 @@ Imagine two wave clocks that tick at the same frequency and show the same bright
 
 ### What the thesis asks us to test
 
-Hajduch’s thesis posits one evolving world whose local states follow common rules. Local regions can exchange influences through their neighbours. A maximum propagation rate needs a definition of adjacency and a clock. Whether ordinary spatial distance accounts for every possible connection is an open question. The [finite path comparison](../../simulator/candidates/README.md#how-many-connections-are-needed) tests an additional connection as an explicit assumption.
+In one family of candidate mechanisms local regions exchange influences through their neighbours. A maximum propagation rate needs a definition of adjacency and a clock. Whether ordinary spatial distance accounts for every possible connection is an open question. The [finite path comparison](../../simulator/candidates/README.md#how-many-connections-are-needed) tests an additional connection as an explicit assumption.
 
 The same standard applies to a hidden order of events, a capacity for local change and any other unobserved variable. State what future physical operation could distinguish it. If two descriptions have identical consequences under every permitted operation, keep them together for that comparison. Lack of access today cannot decide what exists. The [moving-clock control](../../simulator/candidates/README.md#can-a-speed-limit-determine-clocks-length-and-simultaneity) shows where an extra material law enters the proposed explanation of time dilation.
 

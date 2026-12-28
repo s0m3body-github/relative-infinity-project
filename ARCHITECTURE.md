@@ -4,6 +4,14 @@ A change to a physical law should be easy to test and hard to hide. Start from a
 
 [Run the verification tools](simulator/lab/README.md) · [Research programme](simulator/programme.md) · [Measurement register](simulator/measurement-results.md) · [Review evidence](simulator/lab/review.md)
 
+## State, order and physical access
+
+An objective state exists independently of which records a particular observer can acquire. Describe the regions, physical influences and state on a slice or a causally closed set of events. [Hajduch’s objective present](foundations/present/README.md) is a candidate structure to test. No number of dimensions, global ordering, rest frame or universal rate follows from selecting a data structure.
+
+Keep the inspector of the joint dynamics separate from the [physical observation and inference interfaces](simulator/observation.md#the-view-from-the-simulator). Every clock offset requires a preparation. Represent delayed samples, outgoing signals, retained copies, failures and unused inputs. A simulator that sets clocks together on one privileged slice supplies an initial condition. An apparatus claiming this ability needs a physical implementation.
+
+For order-sensitive changes, use the [causal circuit checks](simulator/causal.py) or a justified extension. Hold preparation and physical inputs fixed. Check enabledness, every relevant exchange of incomparable updates, equality at common cuts and all allowed future observations. A shared mutable resource, execution log or random generator can introduce an unintended influence. Reject controllable early changes in local outcome, timing or failure laws under a claimed propagation bound. Compare joint records again after communication. Track any removal and its limits in the [dependency inventory](foundations/present/inventory.json).
+
 ## Universal interactions and binding energy
 
 Every proposed universal interaction must explain how it couples to the energy of the interactions that bind matter. Derive the response of the binding term alongside the constituent terms. Keep a prescribed rescaling as a calibration control. With one fixed source and the same composite preparations, compare the level splitting, mean rest energy, inertia, free fall and active source strength. Change composition and distance before claiming transfer. Account for moving energy, stress and the support or field carrying the reaction. Record any missing vertex, imposed correction, independent range adjustment or stability failure explicitly.
