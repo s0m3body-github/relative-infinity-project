@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/project/foundations/agency/reliance/machine_study.py", line 80, in <module>
+    submit("portmind",PARTS,["fair-plan.md","portlife.json","plans.py","machine.py","edge.py",
+  File "/project/foundations/agency/reliance/batch.py", line 7, in submit
+    prior(name,parts,["flag.py",*("../reliance/"+s for s in paths)],evaluate,review)
+  File "/project/foundations/agency/retrieval/batch.py", line 7, in submit
+    prior(name,parts,["flight.py",*("../retrieval/"+s for s in paths)],evaluate,review)
+  File "/project/foundations/agency/retention/batch.py", line 11, in submit
+    previous(name, parts, files, evaluate, review)
+  File "/project/foundations/agency/continuity/batch.py", line 12, in submit
+    run("agency-"+name, ["tests", *parts], files, evaluate, review)
+  File "/project/synthesis/consolidation/world/relational/reflector/batch.py", line 40, in run
+    audit = review(rows)
+            ^^^^^^^^^^^^
+  File "/project/foundations/agency/reliance/machine_study.py", line 76, in review
+    above=[k for k in PARTS if rows[k]["drift_up"]>0])
+                               ^^^^^^^^^^^^^^^^^^^^^
+TypeError: '>' not supported between instances of 'str' and 'int'

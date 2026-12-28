@@ -38,4 +38,4 @@ The qualifying event has probability 9/1024. Every other birth scores zero. The 
 
 These are exact results for one classical control problem. The model supplies the objective, an optimized controller, a persistent relationship between two couplings, calibrated gate behaviour and timing. A pre-existing random tape reproduces the observations. They establish no need for quantum indeterminacy, subjective experience or a preference for survival.
 
-The next test is to give the receiver a finite fuel stock shared across tasks and an orientation that may change between passes. Let it learn from its own local consequences whether the flag justifies the extra line. Keep a controller that sees only the probe records as a control. Count failed attempts from birth and test a change of orientation before providing feedback.
+The [repeated experiment](../reliance/README.md) shares finite fuel across stations and lets the reversal change. It compares receivers that can retain their movements with ones that remember only the other permitted evidence, including having survived. The controller still receives the drift calibration.

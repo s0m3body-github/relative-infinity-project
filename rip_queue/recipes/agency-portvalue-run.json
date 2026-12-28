@@ -1,0 +1,59 @@
+{
+  "title": "Classify every permission calendar and check its boundaries by independent line crossings",
+  "description": "Classify every permission calendar and check its boundaries by independent line crossings",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "v12",
+        "a12",
+        "b12",
+        "c12",
+        "v13",
+        "a13",
+        "b13",
+        "c13",
+        "v14",
+        "a14",
+        "b14",
+        "c14",
+        "v15",
+        "a15",
+        "b15",
+        "c15",
+        "v16",
+        "a16",
+        "b16",
+        "c16",
+        "v17",
+        "a17",
+        "b17",
+        "c17",
+        "v18",
+        "a18",
+        "b18",
+        "c18",
+        "v19",
+        "a19",
+        "b19",
+        "c19",
+        "v20",
+        "a20",
+        "b20",
+        "c20"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate local observations and controls",
+      "module": "foundations.agency.reliance.calendar_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

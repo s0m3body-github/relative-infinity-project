@@ -57,6 +57,8 @@ During [delayed receipt](../foundations/agency/retention/README.md), count the e
 
 When [consulting an environmental record](../foundations/agency/retrieval/README.md), include the return path, contact disturbance and any simultaneous change of the observer's actuator. Compare the joint law of the local confidence record and the controlled state. Equal accuracy of the best guess can hide different opportunities to act or abstain. Charge the timing, the status line and failed attempts.
 
+When [testing the value of remembering a command's consequences](../foundations/agency/reliance/README.md), keep selective survival as evidence in the control. Replace the input to memory only after actuation. Test both a frozen controller and one redesigned for the reduced record. A movement that changes no decision in isolation can matter jointly with another movement. Specify the permitted dates and which other copies can survive.
+
 In the [three-detector example](../foundations/local_dynamics/entanglement/connectivity/choice/coalition/README.md), neither receiver can infer the sender's setting from its own sign. Their agreement rate depends on that setting. For a no-signalling claim, test the distribution of **every accessible joint record** against changes in settings outside that group, including any accessible apparatus state. State which separations and time windows the claim covers.
 
 ## One evolution, three questions

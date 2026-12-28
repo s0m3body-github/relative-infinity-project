@@ -1,0 +1,57 @@
+{
+  "title": "Bracket two survival thresholds and audit a three-state receiver",
+  "description": "Bracket two survival thresholds and audit a three-state receiver",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "s0",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "j12",
+        "e12",
+        "j13",
+        "e13",
+        "j14",
+        "e14",
+        "j15",
+        "e15",
+        "j16",
+        "e16",
+        "j17",
+        "e17",
+        "j18",
+        "e18",
+        "j19",
+        "e19",
+        "j20",
+        "e20"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate local observations and controls",
+      "module": "foundations.agency.reliance.fair_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
