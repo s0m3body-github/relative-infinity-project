@@ -18,6 +18,8 @@ Use five separate questions. What can this observer predict? Does the complete p
 
 ## What the simulator found
 
+[Can a receiver know when to trust its own control?](retrieval/README.md) Three devices guess the same actuator setting equally well. A signal reporting whether a gate opened doubles the survival gain on a completed trip, even though it reveals no polarity by itself. A separate two-pass experiment cancels an unknown reversal without measuring it.
+
 [How long can a successor borrow its answer bit?](retention/README.md) A reversible transfer lets a receiver use the empty latch for its own evidence. At the specified noise rate that use loses its advantage by five slots for every wiring calibration. A paid return to the original switch can still help if the environment remembers.
 
 [What makes the original individual worth preserving?](continuity/README.md) Giving a successor its own vulnerable body makes the timing of a single charge decisive. On matched returns, replacing all of the receiver's history with the donor's record can erase evidence needed to control the receiver's own body. The study also tests how the assumed population of channels affects what can be learned.

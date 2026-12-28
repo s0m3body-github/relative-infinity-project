@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/project/foundations/agency/retrieval/fold_study.py", line 78, in <module>
+    submit("foldpath",PARTS,["fold-plan.md","fold.py","test_fold.py"],evaluate,review)
+  File "/project/foundations/agency/retrieval/batch.py", line 7, in submit
+    prior(name,parts,["flight.py",*("../retrieval/"+s for s in paths)],evaluate,review)
+  File "/project/foundations/agency/retention/batch.py", line 11, in submit
+    previous(name, parts, files, evaluate, review)
+  File "/project/foundations/agency/continuity/batch.py", line 12, in submit
+    run("agency-"+name, ["tests", *parts], files, evaluate, review)
+  File "/project/synthesis/consolidation/world/relational/reflector/batch.py", line 26, in run
+    row = evaluate(part)
+          ^^^^^^^^^^^^^^
+  File "/project/foundations/agency/retrieval/fold_study.py", line 31, in evaluate
+    w = solve(z,path,v,kind)
+        ^^^^^^^^^^^^^^^^^^^^
+  File "/project/foundations/agency/retrieval/fold.py", line 81, in solve
+    chance,rules = programs(route,v,kind)
+                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "/project/foundations/agency/retrieval/fold.py", line 69, in programs
+    w,neg = max((x*a+y*b,-i) for i,(a,b) in enumerate(loan.totals(4-route.fee)))
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: totals() missing 1 required positional argument: 'm'

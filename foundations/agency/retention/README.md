@@ -37,6 +37,6 @@ The optional contact gives a strict improvement over borrowing alone in 38 of th
 
 **Scope.** We supply the objective, timing, calibrated laws and controller. Reversible receipt exports a displaced bit on the departing carrier. The switch experiment consumes energy for the recheck but grants access to the surviving switch. A classical tape sampled before birth can supply all disturbances. The calculation establishes a resource limit for this task. It offers no test of subjective continuity, consciousness or fundamental indeterminacy.
 
-## Next discriminating experiment
+## Reaching the trace
 
-Send a receiver back to the old switch along a finite path. Allow only local contacts. Compare keeping the original trace, replaying an identically distributed trace independent of its wiring and carrying an internal copy. Charge travel, decay, backreaction, reset and dead arrivals on all three routes. This asks whether an apparent external memory survives the physical cost of using it.
+The [finite return experiment](../retrieval/README.md) sends a diagnostic along a local path. It compares a real trace, an independent replacement and a sealed copy. It also tests a simultaneous change of the actuator and the cost of a second return line. The preparation and reset cycle remains open.

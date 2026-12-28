@@ -55,6 +55,8 @@ When [transferring between physical observers](../foundations/agency/continuity/
 
 During [delayed receipt](../foundations/agency/retention/README.md), count the empty destination latch, any outgoing bit that preserves invertibility and every physical trace still reachable by a second contact. Test the best fixed storage rule before crediting an active controller. A noisy record can retain a correlation long after it ceases to improve the permitted decision.
 
+When [consulting an environmental record](../foundations/agency/retrieval/README.md), include the return path, contact disturbance and any simultaneous change of the observer's actuator. Compare the joint law of the local confidence record and the controlled state. Equal accuracy of the best guess can hide different opportunities to act or abstain. Charge the timing, the status line and failed attempts.
+
 In the [three-detector example](../foundations/local_dynamics/entanglement/connectivity/choice/coalition/README.md), neither receiver can infer the sender's setting from its own sign. Their agreement rate depends on that setting. For a no-signalling claim, test the distribution of **every accessible joint record** against changes in settings outside that group, including any accessible apparatus state. State which separations and time windows the claim covers.
 
 ## One evolution, three questions
