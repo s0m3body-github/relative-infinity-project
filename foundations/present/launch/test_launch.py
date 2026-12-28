@@ -62,7 +62,11 @@ class Launch(unittest.TestCase):
         panel = fit(data, 2, 38)
         self.assertAlmostEqual(panel["width"], 4.)
         self.assertAlmostEqual(panel["v"], 0.)
-        self.assertAlmostEqual(panel["rate"], .7)
+        # Original control. The two exits sampled zero amplitude, losing phase.
+        # The corrected crossing meter must recover .7 in test_shape.py.
+        self.assertAlmostEqual(panel["rate"], .35)
+        self.assertTrue(all(abs(s["rate"]-(.7 if s["station"] == s["edge"] else 0)) < 1e-10
+                            for s in panel["sides"]))
         self.assertIsNone(fit([], 2, 38))
 
     def test_branch(self):
