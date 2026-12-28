@@ -1,0 +1,51 @@
+{
+  "title": "Pair the source phases inside one executable and audit the propagation cone",
+  "description": "Pair the source phases inside one executable and audit the propagation cone",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "8_1_native_0",
+        "8_1_strict_0",
+        "8_2_native_0",
+        "8_2_native_1",
+        "8_2_native_2",
+        "8_2_native_3",
+        "8_2_native_4",
+        "8_2_strict_0",
+        "8_2_strict_1",
+        "8_2_strict_2",
+        "8_2_strict_3",
+        "8_2_strict_4",
+        "16_1_native_0",
+        "16_1_strict_0",
+        "16_2_native_0",
+        "16_2_native_1",
+        "16_2_native_2",
+        "16_2_native_3",
+        "16_2_native_4",
+        "16_2_strict_0",
+        "16_2_strict_1",
+        "16_2_strict_2",
+        "16_2_strict_3",
+        "16_2_strict_4",
+        "32_1_native_0",
+        "32_1_strict_0",
+        "32_2_native_0",
+        "32_2_strict_0"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Pair the source phases inside one executable and audit the propagation cone",
+      "module": "foundations.present.launch.link.cone_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
