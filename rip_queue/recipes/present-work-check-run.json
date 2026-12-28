@@ -1,0 +1,63 @@
+{
+  "title": "Check which part of the local energy decision failed and refine its input",
+  "description": "Check which part of the local energy decision failed and refine its input",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "same0",
+        "same1",
+        "same2",
+        "same3",
+        "same4",
+        "same5",
+        "same6",
+        "same7",
+        "same8",
+        "same9",
+        "same10",
+        "same11",
+        "same12",
+        "same13",
+        "same14",
+        "same15",
+        "16_-75",
+        "16_-45",
+        "16_45",
+        "16_75",
+        "32_-75",
+        "32_-45",
+        "32_45",
+        "32_75",
+        "48_-75",
+        "48_-45",
+        "48_45",
+        "48_75",
+        "80_-75",
+        "80_-45",
+        "80_45",
+        "80_75",
+        "96_-75",
+        "96_-45",
+        "96_45",
+        "96_75",
+        "128_-75",
+        "128_-45",
+        "128_45",
+        "128_75"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check which part of the local energy decision failed and refine its input",
+      "module": "foundations.present.launch.memory.audit_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
