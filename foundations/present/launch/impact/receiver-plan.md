@@ -1,0 +1,7 @@
+# Can an internally consistent clock still give a misleading answer?
+
+**After the [contributed controls](check.json).** The phase screen accepts the imposed slow moving profiles and abstains on the reported late windows. Test additional manufactured inputs, keeping the [old decision](protocol.md) frozen. Use $v=0,\pm0.0002$, pitches 1/32 and 1/64 and offsets of the sampling origin by 0, 0.25, 0.5 or 0.75 of a site. Test a common phase rotation, a 0.0005 rad offset in the front channel and a full-turn error. State explicitly which require known winding.
+
+A perfectly symmetric expansion and contraction leaves the mean translation unchanged. Multiply the spatial scale of the intensity profile by $1+0.01\cos(2\pi t/16)$ for two periods, while keeping the travelling phase law. Also translate the entire intensity profile back and forth by $0.01\cos(2\pi t/16)$ without modifying the phase. These are imposed detector fixtures, not solutions of the field equations. Predict false confidence about a rigid translation in at least one of the two deformed cases. Keep the direction test distinct from rigidity.
+
+Check an additional requirement using only the same records. Compare each edge with its own best straight line. Require the largest departure across all twelve tracks to be at most 0.002 in position units. Predict rejection of both prescribed oscillations. An unknown phase offset can reject a correct motion, while an integer turn can be invisible. Retain all errors. This test cannot establish equivalence under arbitrary changes of shape.
