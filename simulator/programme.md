@@ -25,6 +25,8 @@ In [two interacting clocks](../foundations/present/launch/link/README.md) the or
 
 The [spring recorder](../foundations/present/launch/memory/README.md) includes the reciprocal force and an explicit switch account. Retain the [drift and unmatched reference controls](../foundations/present/launch/memory/pairs.md), the [failed 112-answer forecast](../foundations/present/launch/memory/work.md) and the [cost of writing the decision](../foundations/present/launch/memory/inventory.json). The choice of stored quantity can introduce a failure after the original signal arrived. Check the same incoming fields before replacing a detailed memory by a single bit.
 
+For the [finite moving contact](../foundations/present/launch/memory/switch/README.md), separate restoring a Hamiltonian from restoring a state. Preserve the [incorrect length control and fine-grid reversal](../foundations/present/launch/memory/switch/finite.md), both missed temporary forecasts and the [equal-energy comparison](../foundations/present/launch/memory/switch/balance.md). The [inventory](../foundations/present/launch/memory/switch/inventory.json) charges the apparatus for an empty matched bank and an extra kinetic carrier.
+
 ## Search over competing explanations
 
 Start with Hajduch’s thesis and specify a family of candidate simulations. Map the family to common observable parameters. Declare the cost of the law, initial information, precision and instrument before testing which candidates survive. Compare only under the same interventions. [The first comparison](candidates/README.md) tests motion, static gravity and communication. Its [dependency inventory](candidates/inventory.json) keeps additional assumptions and failed removals alongside the original two-clock inventory.

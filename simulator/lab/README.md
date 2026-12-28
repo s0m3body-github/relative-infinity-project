@@ -8,6 +8,8 @@
 
 ## Portable checks
 
+The [clock-memory studies](../../foundations/present/launch/memory/switch/README.md) add ten mathematical contracts. The [portable checks](clock_memory.py) rescore archived records, including the first wrong work sign, the length correction and differential energy readings. Use `python3 -S -m simulator.lab verify present-work.v1 present-crossing.v1 present-length.v1 present-return.v1 present-spectrum.v1 present-balance.v1`. The [flight guide](../../foundations/present/launch/memory/switch/runs.md) covers fresh generation separately.
+
 From the repository root with Python 3.12, an external reviewer can inspect the contracts and replay selected calculations using only the standard library. The project cluster runs these commands through [architecture-review](../../rip_queue/studies/architecture-review.json).
 
 ```sh

@@ -1,6 +1,6 @@
 # Can a clock write an answer and restore its springs?
 
-**28 December 2026 · [Original memory](../README.md) · [Kinetic measurement](../work.md) · [Derivation](synthesis.md) · [Two-arm design](balance-plan.md) · [Records](balance.json)**
+**28 December 2026 · [Original memory](../README.md) · [Finite crossing](finite.md) · [Derivation](synthesis.md) · [Balanced reading](balance.md) · [Evidence and reproduction](runs.md) · [Physical assumptions](inventory.json)**
 
 A clock gets one extra turn before a second clock joins it. The two possible starts show the same central phase. Their different outgoing waves disturb the receiving clock in different ways. Its springs store a record. Can an entirely local interaction write the answer into a travelling mass and leave all spring constants as they were?
 
@@ -16,9 +16,9 @@ A clock gets one extra turn before a second clock joins it. The two possible sta
 | Same pair, both 1% faster | 91 | 2 | 35 |
 | Short ramp with permanent, mixed couplings | 127 | 0 | 1 |
 
-The original proposal to use a passing mass had an ideal sudden switch. The [finite ramps](protocol.md) show that the duration matters. A setting that got all 128 earlier answers right changed a correct sign to a wrong one on two finer grids. That failure is still visible in the [corrected timing study](length.json).
+The original proposal to use a passing mass had an ideal sudden switch. The [finite ramps](finite.md) show that the duration matters. A setting that got all 128 earlier answers right changed a correct sign to a wrong one on two finer grids. That failure is still visible in the [corrected timing study](length.json).
 
-The [four-section receiver](return-plan.md) missed its own forecast. The [harmonic construction](synthesis.md) explains how a position spring can respond to the momentum at release. It works exactly at first order in the interaction strength. Its first finite implementation missed the threshold too. Those misses motivated the [balanced test](balance-plan.md). The design receipts separate each new prediction from follow-ups on already seen records.
+The [four-section receiver](return-plan.md) missed its own forecast. The [harmonic construction](synthesis.md) explains how a position spring can respond to the momentum at release. It works exactly at first order in the interaction strength. Its first finite implementation missed the threshold too. Those misses motivated the [balanced test](balance.md). The design receipts separate each new prediction from follow-ups on already seen records.
 
 ## Why two arms help
 

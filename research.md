@@ -32,7 +32,9 @@ The [second pulse](foundations/present/launch/impact/identity.md) sharpens that 
 
 A [clock that starts earlier](foundations/present/launch/link/README.md) can leave a record in the surrounding matter. In the model a second clock can recover this distinction through its own local changes even when both sender preparations show the same central phase. Replacing the complete physical state erases the distinction. The receiver’s calibration fails when the source disturbance is reversed.
 
-[A physical memory](foundations/present/launch/memory/README.md) can retain that history while all its internal coordinates keep changing. An extended calibration covers both signs. The receiver can also write one answer into a moving mass. On the same inputs the full record distinguished all 128 starts, while the best tested work measurement got 127 right. The [failed reading](foundations/present/launch/memory/work.md) survived refinement. This separates what the world retains, what reaches the observer and what its instrument preserves.
+[A physical memory](foundations/present/launch/memory/README.md) can retain that history while all its internal coordinates keep changing. An extended calibration covers both signs. The receiver can also write one answer into a moving mass. On the same inputs the full record distinguished all 128 starts, while the best instantaneous work measurement got 127 right. The [failed reading](foundations/present/launch/memory/work.md) survived refinement. This separates what the world retains, what reaches the observer and what its instrument preserves.
+
+[Two opposite contacts](foundations/present/launch/memory/switch/README.md) can cancel part of the distortion produced by reading a signal. Splitting the original signal energy and kinetic reserve between two arms improved 111 to 120 correct on 128 new trials. The device requires matched hardware. A 1% speed increase cut its score to 91. Restoring the spring constants leaves the physical state changed.
 
 ## The universal physics simulator
 
