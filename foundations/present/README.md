@@ -19,6 +19,7 @@ The world has a state. Physical events can occur independently of observation. A
 | [Can simultaneous work force a choice?](capacity.md) | One shared grant limits reliable immediate service to half for an isolated request under strict early independence. A causal reply can restore full service. |
 | [Can the interaction make both a clock and a ruler?](field.md) | The same travelling field supplies both factors. A local probe accepted the wrong edge 26 times. One bit of memory corrected all 26. |
 | [Can a clock acquire its moving rate from rest?](launch/README.md) | A short pulse changes the clock. A longer pulse at the same energy preserves its rate and width much better. With two beams the surviving clock can even move against the total momentum of its matter. |
+| [Can clocks learn to agree?](launch/impact/README.md) | One moving field acquires nearly equal impact phases. Separate displays can do so by signal exchange and still differ by a full cycle. A returning wave distinguishes clocks with matching local states. |
 | [Can a laboratory detect absolute motion?](access.md) | Its portable records agree in 1,221 velocity combinations. A privileged initialization reveals the speed only with independent knowledge of the preparation. |
 | [Can a preferred frame survive without global scheduling?](order.md#a-preferred-lattice-can-outlive-a-global-scheduler) | A finite lattice changes wave dispersion. Its local dependencies allow many equivalent update orders. Overwriting the old values creates an early signal. |
 

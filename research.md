@@ -28,6 +28,8 @@ Three outcomes are worth pursuing. A preferred order might be indispensable and 
 
 A [clock pushed by radiation](foundations/present/launch/README.md) poses a further question. How does an observer know it is still comparing the same clock? At nearly equal final speeds, a short push changes the internal oscillation and the width far more than a gradual push. In a second experiment, the concentrated clock can move one way while the total momentum of its matter points the other. The simulator can inspect all the matter. An observer has to say which part its instrument follows.
 
+The [second pulse](foundations/present/launch/impact/identity.md) sharpens that question. Two preparations agree even on every local field value on both input layers. A distant wave can return and change the next reading. Specifying a physical individual for prediction requires saying what can still reach it. In the [train comparison](foundations/present/launch/impact/synchronization.md), exchanging phase can bring separate clocks into agreement while leaving an entire cycle unaccounted for.
+
 ## The universal physics simulator
 
 Our central project is to build an [executable theory of physics](simulator/programme.md). We propose that the same local exchanges that change matter should also explain what a clock counts, how a body moves and what a detector receives. A candidate mechanism must account for conserved quantities, reproduce established measurements and make predictions that can distinguish it from alternative explanations.

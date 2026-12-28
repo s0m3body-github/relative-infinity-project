@@ -2,6 +2,8 @@
 
 **28 December 2026 · [Objective state and the present](../README.md) · [Study record and reproduction](runs.md) · [Dependencies](inventory.json)**
 
+**[Follow the clock through a flash and a second push](impact/README.md)**. The new study measures boundary exchange, tests separate clocks and distinguishes preparations that agree on all six initial readings.
+
 Put a clock at rest between two radar stations. Push it with a pulse of radiation. The stations can follow its edges and count its cycles. A simulator can also inspect every bit of matter it left behind. **Which of those observations tells us how fast the clock is moving?**
 
 In the [earlier calculation](../field.md) we supplied a moving field with the required shape. This time both initial layers contain a clock at rest. The same [local exchange](interaction.md) lets the radiation scatter and the body recoil. No term supplies the clock’s final velocity, size or rate. The probes record local crossings. All field integrals are reserved for diagnosis.
@@ -35,4 +37,4 @@ A physical observer has to identify the object whose history it is comparing. Du
 
 The model assumes an initial bound state, an externally prepared beam, an ideal passive apparatus and a continuum kinetic law with a chosen characteristic speed. It tests the preparation of moving matter. The [preferred present](../order.md), the common speed of real clocks, the construction of matter from local inputs and the dynamics of the measuring device remain open. No new experimental score enters the [evidence register](inventory.json).
 
-A sharper next test would ask whether an observer can estimate momentum **crossing** the boundary of the clock. Install two local receivers for outgoing matter and compare their records with the next radar reading. Keep a return path for material that an instantaneous cut would discard. A prediction made before the return would test which physical memory the observer needs.
+The [integrated charge balance](impact/radar.md) now separates current from boundary exchange. A [returning field](impact/identity.md) changes the next echo even when the complete local state and the work of the second pulse agree. Both tests still use simulator access for the field accounts. A local observer would need physical receivers for the outgoing matter and a memory of what might return.

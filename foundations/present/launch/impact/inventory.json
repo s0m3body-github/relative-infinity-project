@@ -1,0 +1,54 @@
+{
+  "scope": "One-dimensional mathematical comparisons with prescribed initial conditions and passive observation in the launch chart.",
+  "predecessor": "../inventory.json",
+  "shared_register": "../../../../synthesis/consolidation/world/relational/inventory.json",
+  "protocols": ["protocol.md", "follow.md", "receiver-plan.md", "isolate-plan.md", "speed-plan.md"],
+  "dependencies": {
+    "fields": ["law", "Predecessor two-field kinetic law, interaction and prepared solitary wave. Rotating radiation at energy 0.2 with coupling 10 from one side or 3 for two balanced beams. Matter speeds 1 and 0.9."],
+    "drive": ["initial state", "Launch from rest with shape 0.4. Fixed pulse envelope, carrier, initial separation and relative phase. The new duration was held out of the contributed records."],
+    "apparatus": ["apparatus", "Passive tagged radar tracks, propagation speed one, absolute intensities 0.100, 0.075 and 0.050, station phase references and exterior fitting. The virtual flash requires access to the simultaneous midpoint."],
+    "scale": ["calibration", "Dimensionless units. Compare imposed analytic profiles at rest and in motion on the same contour detector. Keep detector offsets and measured winding explicit."],
+    "discrete": ["approximation", "Original two-layer rule, fourth-order split with five-point Laplacian and independent Runge-Kutta with seven-point Laplacian. Linear and cubic interpolation, finite meshes and boxes. No continuum certificate."],
+    "flux": ["correction", "Centre drift uses inclusive sites and the finite-step charge multiplier. Later centres and matter momentum use trapezoidal integration. The aperture and integration conventions are part of the observable."],
+    "readout": ["inference", "Require signed agreement on all three contour velocities and a travelling-wave phase residual. Test a separate straight-line condition. Known failures include a biased phase channel, complete cycles and oscillating shapes."],
+    "clocks": ["special case", "Three translated copies use a common path and free rate from carrier.json. Add delay lines, independent phase memories, switched sine coupling and ideal stamped returns. No carrier reaction."],
+    "challenge": ["initial state", "Reverse both old beams, optionally prepare an orthogonal velocity perturbation and choose escape or reflection. A common probe can do different work in the first experiment."],
+    "separate": ["correction", "Export radiation from the injection region and optionally the local radius 16 on both layers, introduce a disjoint probe and compare work and impulse. The field edit uses simulator access."],
+    "future": ["future access", "Retain the complete field, potential incoming waves, phase references, memory and return paths. No equivalence beyond the specified probe families."],
+    "cross": ["controls", "Cross two material speeds with two prescribed probe speeds. Vary duration and pitch, check intermediate acceleration times. The probe need not be light."]
+  },
+  "comparisons": [
+    {
+      "records": ["check.json", "refine.json", "guard.json"],
+      "uses": ["fields", "drive", "apparatus", "scale", "discrete", "flux", "readout"],
+      "candidate_removal": "Aperture, separate contour histories and direction uncertainty",
+      "finding": "Two fourth-order calculations pass the forecast. Three coarser original pitches miss. Changing only a threshold or aperture reverses a direction. The phase check misses imposed deformations."
+    },
+    {
+      "records": ["check.json", "refine.json", "speed.json"],
+      "uses": ["fields", "drive", "apparatus", "scale", "discrete", "cross"],
+      "candidate_removal": "Imposed spatial phase gradient and equality of light and matter speeds",
+      "finding": "The spatial gradient develops during launch. Steady impact agreement still requires a matched probe speed for a moving coherent profile on a known branch."
+    },
+    {
+      "records": ["carrier.json", "coupling.json"],
+      "uses": ["fields", "drive", "apparatus", "scale", "clocks", "future"],
+      "candidate_removal": "Clock reset or an independent cycle count",
+      "finding": "One-way coupling acquires near agreement without a reset. Reciprocal feedback can lock a full cycle apart. Periodic inputs do not identify the turn count."
+    },
+    {
+      "records": ["identity.json", "isolate.json"],
+      "uses": ["fields", "drive", "apparatus", "discrete", "challenge", "separate", "future"],
+      "candidate_removal": "Internal state and returning radiation beyond six matched summaries",
+      "finding": "The summaries merge four distinguishable responses in one finite family. Equal work and complete local matching still leave the exterior phase readable on return."
+    }
+  ],
+  "evidence": {
+    "historical_scores": "unchanged",
+    "levels": "No promotion on the six-level scale. The withheld interpolation and signed controls are mathematical comparisons without a new measured target.",
+    "independent_shared_experiments": 0,
+    "withheld_transfers": 0,
+    "verified_universal_removals": 0,
+    "regression": "../../regression.json"
+  }
+}
