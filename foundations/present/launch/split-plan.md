@@ -1,0 +1,7 @@
+# Can the clock go one way while matter as a whole goes the other?
+
+**28 December 2026 · After [the duration sweep](turn.json).** At pitch 1/16 the sign changes between pulse lengths 240 and 248. At 240 the total matter momentum is −0.001115 and the recovered velocity is −0.002080. If this offset persists, there could be a band with positive total matter momentum and negative remnant velocity. This is a new prediction informed by the previous endpoints.
+
+Keep the quarter-turn pair, total energy 0.2, shape 0.4, matched speed and coupling 3. Test every half-unit length from 240 through 248 at pitches 1/8, 1/16 and 1/32. Include extra 1/64 runs for lengths 241, 242 and 243. Use the same light cone, energy normalization, stored-sample meter and original late window. Recheck the signs 48 ticks later with extra empty space to prevent wrapping. Count all exterior matter, beam and interaction terms. Report the first observed positive sample for total matter momentum, central matter momentum and radar speed separately.
+
+Predict at least one band on the two finer grids in which total matter momentum is positive and the remnant speed and all three central momenta at radii 8, 12 and 16 are negative. Require the total momentum to exceed the absolute momentum balance error and check both windows. The sign of velocity comes only from the physical returns. The cut momenta are independent exterior diagnostics. Do not infer a continuum threshold or a real-world sign change from this finite test.
