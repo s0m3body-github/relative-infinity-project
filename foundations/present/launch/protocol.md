@@ -1,0 +1,22 @@
+# Can a clock acquire its moving rate by being pushed?
+
+**28 December 2026 · Register before running.** The [previous field](../field.md) started in its exact travelling shape. Here both initial layers contain a clock at rest. No boost, speed label, imposed trajectory, recovery damping or travelling profile may be supplied to the evolution. This is a mathematical test of preparation and physical access. Retain the [lithium calibration](../access.md), all original detector failures and the [one-bit correction](../receiver.json). No new measured score.
+
+## One interaction and a recoil control
+
+Couple the complex matter field $\psi$ to a massless two-component field $A$ by the positive energy $g|\psi|^2|A|^2/2$. Add $g|A|^2$ to the matter restoring coefficient and $g|\psi|^2$ to the radiation coefficient. Both updates read only the previous two layers on the original one-site light cone. A deliberately one-way control omits the reaction on matter. Expect it to leave the clock at rest while breaking total momentum balance. At zero coupling the pulse must pass freely.
+
+Launch a compact travelling pulse of support length 24 or 56, centre distance 48 and carrier $\pi/4$. Use a fourth power cosine envelope with rotating or linear polarization. Equal incident energies permit different stresses. Include reflected launches, simultaneous equal pulses from opposite sides, a low-coupling case, free pulses and undriven clocks. Use rest parameters $a=0.3,0.4$, material speeds $u=1,0.9$, and pitches $1/8,1/16,1/32$. Vary input energy, keeping the pulse unchanged between material speeds. Preserve any threshold loss, gaps, radiation, excitation or breakup. Use the same grid at both ends of each comparison. Take time 168 and a half box of 256. No pulse can wrap around. Audit total energy, momentum and matter charge against the initial layers, including the interaction. Split the accounts between outgoing radiation, core and exterior. Track the residual with refinement.
+
+## Ask the apparatus
+
+Two fixed radar stations emit tagged test rays at one site per tick. Rays report threshold entrance and exit and carry local phase back at unit speed. A bit remembers previous occupancy. Infer each sampled position and time from the two station readings. Infer velocity, width and frequency only from the returned packets. Use windows 88–120 and 136–168. Keep the two sides separate. Compare against an undriven clock of the same preparation and pitch. Inspect complete field data separately for diagnosis. A receiver must never use the incident energy, clock shape label, target velocity or simulation snapshots to assign a reading.
+
+## Predictions and failure criteria
+
+* A one-sided reciprocal drive with $g=10$ should move an intact clock in the incident direction. Reflection should reverse the motion. Equal opposing drives should leave zero centre drift. A two-sided pulse can change the internal reading at zero net momentum. Treat an absent return as unresolved.
+* Primary test at $a=0.4$, $u=1$, energy 0.2, length 56, rotating polarization and $g=10$. Require final signed speed above 0.05, and relative differences of the late rate and width from the single-speed prediction $\sqrt{1-v^2/u^2}$ below 0.005 and 0.02 respectively, on the finest grid. Demand the same tests after changing $u$ to 0.9. Compare the light-based factor $\sqrt{1-v^2}$ separately. Do not select a pulse by its success. Report the two latest pitch results and early/late changes. A screen on point estimates is distinct from convergence or a proof of universal scaling.
+* On the primary runs require absolute energy and momentum drift below 0.005 times initial energy and charge drift below 0.005 times initial charge on the finest grid. Report both signs and retain failures. Keep a separate control where the outgoing pulse can lose momentum without the matter receiving it.
+* Test a rival explanation of any disagreement. Matter travelling outside the core can change which rest clock the body resembles. Using the full state only for this diagnosis, examine the rest branch at the charge retained inside a fixed radius 12. Compare the rate, width, residual internal energy and two other cut radii. Do not fit the rate to the observed phase.
+
+The incoming radiation, ideal radar, material kinetic symmetry, threshold and two layers of rest data remain assumptions. This replaces a prescribed moving initial condition if it succeeds. It cannot alone identify a preferred present or verify an ion model.
