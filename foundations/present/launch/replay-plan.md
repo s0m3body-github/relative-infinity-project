@@ -1,0 +1,5 @@
+# Can we reproduce the clock readings on another worker?
+
+**28 December 2026 · After [the two-width run](shape.json).** The primary reconstruction passes its numerical screens, but 27 of 144 hashes of the previous detector records were different. Each mismatch crossed between the controller's two classes of compute host. Matching reduced estimates would still leave a reproducibility question.
+
+Run the old and revised instruments together on every mismatch, recording the raw complex samples behind the original timestamps. Compare packet counts, missing tracks, signed drift, widths and rate to both archives within 1e−10. Preserve the exact hashes independently. Re-evaluate the phase of identical complex inputs in separate scheduled jobs. Compare native atan2 against vector evaluation and repeat after a common phase rotation. An unobservable constant phase origin should preserve the measured rate even through a wrap. Require both exact archive digests to be recovered on the same recorded inputs before assigning a discrepancy solely to the last angle evaluation. Keep unmatched cases open.
