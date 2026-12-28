@@ -1,0 +1,44 @@
+{
+  "title": "Price survival against a locked answer across evidence strengths and actuator changes",
+  "description": "Price survival against a locked answer across evidence strengths and actuator changes",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "risk",
+        "p0",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10",
+        "p11",
+        "p12",
+        "p13",
+        "p14",
+        "p15",
+        "p16",
+        "p17",
+        "p18",
+        "p19"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate local observations and controls",
+      "module": "foundations.agency.continuity.frontier_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

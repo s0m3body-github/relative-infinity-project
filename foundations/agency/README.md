@@ -18,6 +18,8 @@ Use five separate questions. What can this observer predict? Does the complete p
 
 ## What the simulator found
 
+[What makes the original individual worth preserving?](continuity/README.md) Giving a successor its own vulnerable body makes the timing of a single charge decisive. On matched returns, replacing all of the receiver's history with the donor's record can erase evidence needed to control the receiver's own body. The study also tests how the assumed population of channels affects what can be learned.
+
 [When is the original worth keeping alive?](surprise/README.md) A correct answer earns one point even if a successor delivers it. With an unreliable copy, a controller can benefit from paying to keep its own body functioning. On one set of returns the best action reduces its survival probability while increasing correct delivery. Selective interference with an earlier write distinguishes two otherwise identical records of learning.
 
 [Can survival look like learning?](lifetime/README.md) A learner pays for information from its own finite reserve and can risk losing its first round to improve its chance of reaching the eighth. Two strategies give nearly identical average survival. One leaves the two wiring types equally represented, while the other selects strongly for one type. Count every birth and compare both types separately before crediting individual learning.

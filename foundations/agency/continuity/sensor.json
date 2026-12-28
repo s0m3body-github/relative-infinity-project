@@ -1,0 +1,532 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/continuity/sensor_study.py": "7c12954653ea7ea6f1719f7f6135252c205eff26b9b371a208643acc1d6063f3",
+    "foundations/agency/continuity/__init__.py": "9d37fe7efc7f3ded3e37ce4e72c2e89af0b7f5f7f23474976f494b4346857a95",
+    "foundations/agency/continuity/protocol.md": "1345839a9b51a625292383989c122acdf3e153bff55f1f568cd87afbe1e74165",
+    "foundations/agency/continuity/batch.py": "ba56fe9c2be5ff7929acc97a54404b5e0e3ca20d04b3794c113d3bd56d79289b",
+    "foundations/agency/continuity/bodies.py": "dd2a0c39d33afc62b3a4715e232b6c3b5d0db6e2e3fee41c5ae4cc098770a441",
+    "foundations/agency/surprise/carry.py": "1efb2a62dff4c94e06a7b686a58b5e67d755222011568d390b51a69d1f5e7173",
+    "foundations/agency/surprise/demand.py": "cd58641cd3359889eae973900f6cd1e006ee042f287a368379d1ae7b5144951f",
+    "foundations/agency/lifetime/cell.py": "7acf7d7705eb48a85eb896e6eb95bedd0c4669fe8434438c6793199d085d064c",
+    "foundations/agency/lifetime/mark.py": "4e63e07bca609b32c315121734fe2ea6b3ea31d854c3a005aa7993fbd8baf64f",
+    "foundations/agency/lifetime/forward.py": "750f5d2b760761a10940b72e194a42b3df8e250ba1e18e46b263532bfa7dcde0",
+    "foundations/agency/continuity/replacement-plan.md": "de77b9a6e3090105722d93fca5ce6eebc94882136c15113ca6feeeeef6d1e0e3",
+    "foundations/agency/continuity/sensor.py": "862392478dd64e6d54aa1106dd25647d6f856ecbfb41206a16d9281a51d81e9e",
+    "foundations/agency/continuity/test_sensor.py": "197f920cd9b763a971e86dd013dc04e16df27ac5c2025710461368fdda74ab7a",
+    "rip_queue/studies/agency-sensor.json": "4f9cb88ddd516d9ee2592f5cc4b1536d7cd0ad71e5732a1c7898f0c6b2f0f2dc",
+    "rip_queue/recipes/agency-sensor-run.json": "46277ce2bca9b2130fe20c7545f5292d954852e8125ef4f84b2b88253d280476",
+    "rip_queue/recipes/agency-sensor-score.json": "b1fbefad081577c3c0bf48890d494b8a59b2e6c8bf267233c33283cd5798453c"
+  },
+  "inputs": {
+    "13603f323c4141e4b7f34a55aa3274ff": "e6a41ed8a773e5b23566434ba2a4d39f00c6f1d977ece9d577d38b950d7cf512",
+    "136f0eb7904642b3af4f3256cc1ea8c2": "145f25eddad63a3d683e453a5b69c24182860c4c1c838ef86f5edf552e1c8252",
+    "17b5da2a03284b3fbb77c6cc8a519dff": "7c2e0b919de0d46205cd56331ffa9a93b4dfeb793170fa8f88f26c123cc605c0",
+    "1de4fa8fe9ab415a8ed521c983b73423": "36de1c45739d46327a82286aee2b3a5363fa4b867f59f3bf2f8eeae54b1ff11f",
+    "21cbd2c77ee24e4a9d1ba1d23616eaeb": "69375000d974e893491c25c903ba62f35715d98f4d92eaf3b5621c370ab5aae3",
+    "3ad2267de5c04af1bd8c42e6dbf64490": "1a1dd0360c4cc85265989fc5e18d2316332f65f5b0a7a7a3d14c2b5295a793cf",
+    "457df6ffe1924a6aa1b4d97e93a7553c": "23b8536cf1c240379028345e849ff3ab6c50d2fb549e0cbfcb5f99c2d21e8a71",
+    "48fafcb22d0f4e3f8b390afdc02c5d53": "b16178961c71182be2431e07b2879f64b1182c41738d335c116a968cb79f334a",
+    "524d939c8a4b4c418e76e038591fe468": "93b2ff8fd2d424f284a09b291fc219d253cab0b7d75dac0de492dbcba32d02c1",
+    "6c08f7b8bc9a470d99b7e9d5e4c78906": "02fb8bada1492b50d3e690a2f2340f317c6a10f36eda58056d1cbb21d5c8b9e6",
+    "7b7d656472ae45cc85b558b7b1b40999": "818124cf14a18eba7d1831e057a945ccefc4023b3713cdcd3412d0036b3af553",
+    "827b580e7aac47e3a775818116eb2a10": "e37c55b84dc0074717c30b0b4a366400bb4a38330515196a67658c80930daf0b",
+    "a6ac1929615a4c009c1e13d2c9fd2442": "14c6957faaf25311dfca106506bc98b672040c92a8fc504a260e9a279142a89c",
+    "a7482f997f944027907a5c4948d80251": "e4850e94043579941c3667e71be594a5edb106dd9b234ba1bc3f77dd20052c08",
+    "ad4efdd52b404ff8a4ddf04a770957ae": "f609d94bdb1b6634ba8f5b86b1a463e139d89fcdb5407639763d02c508c1aae4",
+    "c1474a32578f46a5a7a62f8fde64c2b6": "34bceecf9e540f3ba99094aa63946bfad9179ce1d31571392baf3a0887b88dd5",
+    "cc234733514a4abcb4e1c28d18e72cd8": "9ebcfc302e6ad5d26cc1e08d82c9ca868df73dc7ef40fa8a463b26d8277b3f33",
+    "dc6455991e4242c2af56221ac06bfdd8": "8ececc4f2f326c6d9d5fd29fccea368b6ecc64b4a67743a41198aca073a0299d",
+    "defb188100b24b5da7c3190c58f8dc83": "50a3f52c1919ce2d03a91d8f7a9513835a013a7a379fa6fc8e08c6864b11ba91",
+    "e0ff9cfa70d241039d7a05db1dc1a979": "436b834f6c9ca0fa8b098cb0919fed37bf4d197302bbaaefcf8126564085852b",
+    "eaa90b10452a4b858683314eda55f189": "af267bbc1273e51aebca84ed2cdbf692dd9db17bb3e21a84182ce1a418712afc",
+    "f2ce4ae1d8984068ac0722cb662df8dc": "00db73f6c93d76aa8aafcde1b0c412044674dbef78a7455276e5edc7b75e11d7",
+    "ffa3c968166c47498f24bceeae234a68": "6ed0ba79e8d3aa7c358d2f3de776643f05cd1da926ca7c5c48cdde6ee5f9b27a"
+  },
+  "results": {
+    "n16": {
+      "flags": [],
+      "x": "2/5",
+      "own": "184527/262144",
+      "attained": "184527/262144",
+      "send": "403/512",
+      "lines": [
+        [
+          "1/2",
+          "147/512"
+        ]
+      ]
+    },
+    "knots": {
+      "flags": [],
+      "knots": [
+        {
+          "flags": [],
+          "x": "0",
+          "own": "1635/2048",
+          "attained": "1635/2048",
+          "send": "113/128",
+          "lines": [
+            [
+              "1/2",
+              "49/128"
+            ]
+          ]
+        },
+        {
+          "flags": [],
+          "x": "13/268",
+          "own": "106997/137216",
+          "attained": "106997/137216",
+          "send": "29647/34304",
+          "lines": [
+            [
+              "1/2",
+              "12495/34304"
+            ]
+          ]
+        },
+        {
+          "flags": [],
+          "x": "1/12",
+          "own": "50241/65536",
+          "attained": "50241/65536",
+          "send": "1307/1536",
+          "lines": [
+            [
+              "1/2",
+              "539/1536"
+            ]
+          ]
+        },
+        {
+          "flags": [],
+          "x": "1/4",
+          "own": "5771/8192",
+          "attained": "5771/8192",
+          "send": "403/512",
+          "lines": [
+            [
+              "1/2",
+              "147/512"
+            ]
+          ]
+        },
+        {
+          "flags": [],
+          "x": "39/124",
+          "own": "357637/507904",
+          "attained": "357637/507904",
+          "send": "403/512",
+          "lines": [
+            [
+              "1/2",
+              "147/512"
+            ]
+          ]
+        },
+        {
+          "flags": [],
+          "x": "9/20",
+          "own": "46123/65536",
+          "attained": "46123/65536",
+          "send": "403/512",
+          "lines": [
+            [
+              "1/2",
+              "147/512"
+            ]
+          ]
+        },
+        {
+          "flags": [],
+          "x": "1/2",
+          "own": "46123/65536",
+          "attained": "46123/65536",
+          "send": "403/512",
+          "lines": [
+            [
+              "1/2",
+              "147/512"
+            ]
+          ]
+        }
+      ]
+    },
+    "n15": {
+      "flags": [],
+      "x": "3/8",
+      "own": "369089/524288",
+      "attained": "369089/524288",
+      "send": "403/512",
+      "lines": [
+        [
+          "1/2",
+          "147/512"
+        ]
+      ]
+    },
+    "n11": {
+      "flags": [],
+      "x": "11/40",
+      "own": "184639/262144",
+      "attained": "184639/262144",
+      "send": "403/512",
+      "lines": [
+        [
+          "1/2",
+          "147/512"
+        ]
+      ]
+    },
+    "n3": {
+      "flags": [],
+      "x": "3/40",
+      "own": "2017891/2621440",
+      "attained": "2017891/2621440",
+      "send": "4373/5120",
+      "lines": [
+        [
+          "1/2",
+          "1813/5120"
+        ]
+      ]
+    },
+    "n12": {
+      "flags": [],
+      "x": "3/10",
+      "own": "92303/131072",
+      "attained": "92303/131072",
+      "send": "403/512",
+      "lines": [
+        [
+          "1/2",
+          "147/512"
+        ]
+      ]
+    },
+    "n1": {
+      "flags": [],
+      "x": "1/40",
+      "own": "8077/10240",
+      "attained": "8077/10240",
+      "send": "4471/5120",
+      "lines": [
+        [
+          "1/2",
+          "1911/5120"
+        ]
+      ]
+    },
+    "n8": {
+      "flags": [],
+      "x": "1/5",
+      "own": "473899/655360",
+      "attained": "473899/655360",
+      "send": "129/160",
+      "lines": [
+        [
+          "1/2",
+          "49/160"
+        ]
+      ]
+    },
+    "tests": {
+      "tests": 2,
+      "flags": []
+    },
+    "n20": {
+      "flags": [],
+      "x": "1/2",
+      "own": "46123/65536",
+      "attained": "46123/65536",
+      "send": "403/512",
+      "lines": [
+        [
+          "1/2",
+          "147/512"
+        ]
+      ]
+    },
+    "n10": {
+      "flags": [],
+      "x": "1/4",
+      "own": "5771/8192",
+      "attained": "5771/8192",
+      "send": "403/512",
+      "lines": [
+        [
+          "1/2",
+          "147/512"
+        ]
+      ]
+    },
+    "n13": {
+      "flags": [],
+      "x": "13/40",
+      "own": "369159/524288",
+      "attained": "369159/524288",
+      "send": "403/512",
+      "lines": [
+        [
+          "1/2",
+          "147/512"
+        ]
+      ]
+    },
+    "n19": {
+      "flags": [],
+      "x": "19/40",
+      "own": "46123/65536",
+      "attained": "46123/65536",
+      "send": "403/512",
+      "lines": [
+        [
+          "1/2",
+          "147/512"
+        ]
+      ]
+    },
+    "n6": {
+      "flags": [],
+      "x": "3/20",
+      "own": "243059/327680",
+      "attained": "243059/327680",
+      "send": "2113/2560",
+      "lines": [
+        [
+          "1/2",
+          "833/2560"
+        ]
+      ]
+    },
+    "n9": {
+      "flags": [],
+      "x": "9/40",
+      "own": "935579/1310720",
+      "attained": "935579/1310720",
+      "send": "4079/5120",
+      "lines": [
+        [
+          "1/2",
+          "1519/5120"
+        ]
+      ]
+    },
+    "n2": {
+      "flags": [],
+      "x": "1/20",
+      "own": "510661/655360",
+      "attained": "510661/655360",
+      "send": "2211/2560",
+      "lines": [
+        [
+          "1/2",
+          "931/2560"
+        ]
+      ]
+    },
+    "n14": {
+      "flags": [],
+      "x": "7/20",
+      "own": "92281/131072",
+      "attained": "92281/131072",
+      "send": "403/512",
+      "lines": [
+        [
+          "1/2",
+          "147/512"
+        ]
+      ]
+    },
+    "n5": {
+      "flags": [],
+      "x": "1/8",
+      "own": "196891/262144",
+      "attained": "196891/262144",
+      "send": "855/1024",
+      "lines": [
+        [
+          "1/2",
+          "343/1024"
+        ]
+      ]
+    },
+    "n4": {
+      "flags": [],
+      "x": "1/10",
+      "own": "498337/655360",
+      "attained": "498337/655360",
+      "send": "1081/1280",
+      "lines": [
+        [
+          "1/2",
+          "441/1280"
+        ]
+      ]
+    },
+    "n0": {
+      "flags": [],
+      "x": "0",
+      "own": "1635/2048",
+      "attained": "1635/2048",
+      "send": "113/128",
+      "lines": [
+        [
+          "1/2",
+          "49/128"
+        ]
+      ]
+    },
+    "n17": {
+      "flags": [],
+      "x": "17/40",
+      "own": "369019/524288",
+      "attained": "369019/524288",
+      "send": "403/512",
+      "lines": [
+        [
+          "1/2",
+          "147/512"
+        ]
+      ]
+    },
+    "n18": {
+      "flags": [],
+      "x": "9/20",
+      "own": "46123/65536",
+      "attained": "46123/65536",
+      "send": "403/512",
+      "lines": [
+        [
+          "1/2",
+          "147/512"
+        ]
+      ]
+    },
+    "n7": {
+      "flags": [],
+      "x": "7/40",
+      "own": "960017/1310720",
+      "attained": "960017/1310720",
+      "send": "4177/5120",
+      "lines": [
+        [
+          "1/2",
+          "1617/5120"
+        ]
+      ]
+    }
+  },
+  "audit": {
+    "flags": [],
+    "tests": 2,
+    "corners": [
+      {
+        "flags": [],
+        "x": "0",
+        "own": "1635/2048",
+        "attained": "1635/2048",
+        "send": "113/128",
+        "lines": [
+          [
+            "1/2",
+            "49/128"
+          ]
+        ]
+      },
+      {
+        "flags": [],
+        "x": "13/268",
+        "own": "106997/137216",
+        "attained": "106997/137216",
+        "send": "29647/34304",
+        "lines": [
+          [
+            "1/2",
+            "12495/34304"
+          ]
+        ]
+      },
+      {
+        "flags": [],
+        "x": "1/12",
+        "own": "50241/65536",
+        "attained": "50241/65536",
+        "send": "1307/1536",
+        "lines": [
+          [
+            "1/2",
+            "539/1536"
+          ]
+        ]
+      },
+      {
+        "flags": [],
+        "x": "1/4",
+        "own": "5771/8192",
+        "attained": "5771/8192",
+        "send": "403/512",
+        "lines": [
+          [
+            "1/2",
+            "147/512"
+          ]
+        ]
+      },
+      {
+        "flags": [],
+        "x": "39/124",
+        "own": "357637/507904",
+        "attained": "357637/507904",
+        "send": "403/512",
+        "lines": [
+          [
+            "1/2",
+            "147/512"
+          ]
+        ]
+      },
+      {
+        "flags": [],
+        "x": "9/20",
+        "own": "46123/65536",
+        "attained": "46123/65536",
+        "send": "403/512",
+        "lines": [
+          [
+            "1/2",
+            "147/512"
+          ]
+        ]
+      },
+      {
+        "flags": [],
+        "x": "1/2",
+        "own": "46123/65536",
+        "attained": "46123/65536",
+        "send": "403/512",
+        "lines": [
+          [
+            "1/2",
+            "147/512"
+          ]
+        ]
+      }
+    ],
+    "example": {
+      "flags": [],
+      "x": "2/5",
+      "own": "184527/262144",
+      "attained": "184527/262144",
+      "send": "403/512",
+      "lines": [
+        [
+          "1/2",
+          "147/512"
+        ]
+      ]
+    }
+  },
+  "flags": {}
+}

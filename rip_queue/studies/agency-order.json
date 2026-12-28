@@ -1,0 +1,30 @@
+{
+  "title": "Can a protected answer reduce the number of receiver memory states?",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-order-run",
+      "grid": {
+        "part": [
+          "tests",
+          "r0",
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6",
+          "r7"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-order-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}
