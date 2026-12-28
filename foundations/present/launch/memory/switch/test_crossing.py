@@ -33,7 +33,16 @@ class Crossings(unittest.TestCase):
     def test_trigger_and_work(self):
         t=Track("cubic",self.w)
         a=timed(self.x,t,1.,128)
-        b=timed(self.x,t,1.,128,mass=4.,length=2*np.sqrt(2*E0))
+        b=timed(self.x,t,1.,128,mass=4.,length=.5*np.sqrt(2*E0))
+        np.testing.assert_allclose(a.time,b.time,atol=1.e-10,rtol=0.)
+        # This control is action-preserving. Force the test to see rate errors too.
+        nontrivial=Track("cubic",np.diag(np.tile([.1,0.],8)))
+        one=timed(self.x,nontrivial,1.,128)
+        same=timed(self.x,nontrivial,1.,128,mass=4.,length=.5*np.sqrt(2*E0))
+        wrong=timed(self.x,nontrivial,1.,128,mass=4.,length=2*np.sqrt(2*E0))
+        np.testing.assert_allclose(one.work,same.work,atol=1.e-6,rtol=0.)
+        self.assertGreater(min(wrong.time),3.9)
+        self.assertGreater(max(abs(wrong.work-one.work)),10.)
         np.testing.assert_allclose(a.work,b.work,atol=1.e-7)
         c=timed(self.x,t,1.,128,react=False)
         self.assertTrue(np.all(interpret(project(c))==-1))

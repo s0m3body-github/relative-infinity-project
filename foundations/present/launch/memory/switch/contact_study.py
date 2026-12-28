@@ -79,10 +79,10 @@ def evaluate(part):
         flags.append("zero")
     controls={}
     if shape=="cubic" and delay=="one" and group=="reserved":
-        alt=timed(x,track,tau,2*n,mass=4.,length=2*np.sqrt(2*E0))
+        alt=timed(x,track,tau,2*n,mass=4.,length=.5*np.sqrt(2*E0))
         no=timed(x,track,tau,2*n,react=False)
         same=max(abs(alt.work-check.work))
-        if same>1e-6 or np.any(project(no)):
+        if same>1e-6 or max(abs(alt.time-check.time))>1.e-9 or np.any(project(no)):
             flags.append("apparatus")
         controls=dict(scale=float(same),omit=float(max(abs(no.defect))),
                       omitted_decisions=counts(interpret(project(no))))
