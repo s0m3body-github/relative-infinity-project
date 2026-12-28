@@ -71,6 +71,8 @@ The last row works with two ordinary shared random bits prepared in advance. Any
 
 ## Where this leaves brains and artificial agents
 
+The [next experiment](../reasons/README.md) learns a probe and a response from trial receipts and tests a first decision after both need and wiring change. It keeps the criterion of success external. Learning when a revision deserves a veto in an ongoing classification task remains open.
+
 [Digital logic](https://computationstructures.org/notes/digitalabstraction/notes.html) restores degraded levels. [Primate retinal circuits](https://www.nature.com/articles/s41467-024-48750-y) can suppress individual photon responses too. The useful comparison is which fluctuations enter a computation, how far they travel and which subsequent decisions depend on the returning record. Report the physical origin of each input separately. Measured neural variability alone does not establish a quantum origin.
 
 In [human propofol recordings](https://pubmed.ncbi.nlm.nih.gov/32398367/), activity in primary auditory cortex could persist as higher-order responses weakened. [Repeated awakenings](https://pubmed.ncbi.nlm.nih.gov/40993159/) challenge a simple ranking by complexity. Of 52 attempts, 23 gave no usable report. The [earlier audit](../reports.md) keeps these apart from the five reports of no experience. Neither study identifies individual quantum alternatives in a human feedback loop.

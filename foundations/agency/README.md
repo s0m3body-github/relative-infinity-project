@@ -18,6 +18,8 @@ Use five separate questions. What can this observer predict? Does the complete p
 
 ## What the simulator found
 
+[When is it worth learning what you control?](reasons/README.md) A finite controller learns how to spend a diagnostic unit from the energy reserve needed to keep its memory working. A shortage can make the same test too expensive, useful or unnecessary. To test Hajduch's proposed capacity to influence available controls, substitute a learned record with the actuator connected, then disconnect it. With zero available options the capacity remains untested. Returning a mark is a supplied criterion.
+
 [Can a learner detect control over its own computation?](deliberation/README.md) Changing the order of evidence changes tentative answers while every completed prediction and learning update stays fixed. A duplicate can reproduce all ordinary judgements while ignoring the record on display. A learner with one internal probe can [discover which line matters](deliberation/control.md) and use it. A shared tape can also refresh each action while preserving an earlier quantum correlation. These checks distinguish causal control, source information and task performance.
 
 [When was an uncertain outcome determined?](uncertainty/README.md) A finite classical history can be supplied in advance, even with feedback. A single physical rule routes all the bits of a protected display using the optimal leading storage per site. [Writing a tag](uncertainty/mark.md) into one candidate carrier can identify a path to a later action. A second hidden store still imitates fresh uncertainty.
