@@ -1,0 +1,56 @@
+{
+  "title": "Run an independent fourth order integrator and receive the local radar packets",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "present-refine-run",
+      "grid": {
+        "part": [
+          "tests",
+          "train_16_56_1_0",
+          "train_16_448_1_0",
+          "train_32_56_1_0",
+          "train_32_448_1_0",
+          "train_48_56_1_0",
+          "train_48_448_1_0",
+          "train_16_112_1_0",
+          "train_16_224_1_0",
+          "pair_16_3866_1_0",
+          "pair_16_3866_-1_0",
+          "pair_16_3868_1_0",
+          "pair_16_3868_-1_0",
+          "pair_16_3869_1_0",
+          "pair_16_3869_-1_0",
+          "pair_16_3870_1_0",
+          "pair_16_3870_-1_0",
+          "pair_32_3866_1_0",
+          "pair_32_3866_-1_0",
+          "pair_32_3868_1_0",
+          "pair_32_3868_-1_0",
+          "pair_32_3869_1_0",
+          "pair_32_3869_-1_0",
+          "pair_32_3870_1_0",
+          "pair_32_3870_-1_0",
+          "pair_48_3866_1_0",
+          "pair_48_3866_-1_0",
+          "pair_48_3868_1_0",
+          "pair_48_3868_-1_0",
+          "pair_48_3869_1_0",
+          "pair_48_3869_-1_0",
+          "pair_48_3870_1_0",
+          "pair_48_3870_-1_0",
+          "pair_32_3869_1_160",
+          "train_16_56_1_160"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "present-refine-score",
+      "after": [
+        "trials"
+      ],
+      "grid": {}
+    }
+  ]
+}
