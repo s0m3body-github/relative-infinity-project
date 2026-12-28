@@ -36,6 +36,8 @@ A [clock that starts earlier](foundations/present/launch/link/README.md) can lea
 
 [Two opposite contacts](foundations/present/launch/memory/switch/README.md) can cancel part of the distortion produced by reading a signal. Splitting the original signal energy and kinetic reserve between two arms improved 111 to 120 correct on 128 new trials. The device requires matched hardware. A 1% speed increase cut its score to 91. Restoring the spring constants leaves the physical state changed.
 
+The [moving receiver](foundations/present/launch/memory/switch/transit/README.md) can retain an answer in the relative motion of two guided parts. A common sideways push drops out of this particular measurement, although a later interaction with either part can still reveal it. A transverse force also gives the springs a way to report energy that an axial measurement misses at first order. This example separates a symmetry of the apparatus from a claim about a universal state of rest.
+
 ## The universal physics simulator
 
 Our central project is to build an [executable theory of physics](simulator/programme.md). We propose that the same local exchanges that change matter should also explain what a clock counts, how a body moves and what a detector receives. A candidate mechanism must account for conserved quantities, reproduce established measurements and make predictions that can distinguish it from alternative explanations.

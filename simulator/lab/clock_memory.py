@@ -202,7 +202,141 @@ def balance(data):
     return dict(correct_unresolved=counts,errors=errors)
 
 
+def launch_keys(internal=False):
+    start,amps=(1689,(-74,-46,46,74)) if internal else (1681,(-71,-49,49,71))
+    return [f"64_{l}_{a}" for l in range(start,start+512,32) for a in amps]
+
+
+def transit(data):
+    rows=data["results"]
+    checks=rows["shape"]["checks"]
+    require(checks["1"]["error"]<5.e-10 and checks["1"]["bounds"]["stiffness"]<1 and
+            checks["2"]["bounds"]["stiffness"]>1)
+    entries={}
+    for k in launch_keys():
+        require(rows[k]["flags"]==[["unstable","2"]])
+        for name,d in rows[k]["readings"].items():
+            e,f=d["incoming"]
+            require(d["error"]<.01)
+            for a,b,w,q in zip(*d["change"],d["value"],d["separate"],strict=True):
+                require(abs(w-(a-b+e-f))<1.e-7 and q==round(e+a)-round(f+b))
+                entries.setdefault(name,[]).append(w)
+                entries.setdefault(name+"_two",[]).append(q)
+    scores={name:score(values) for name,values in entries.items()}
+    require(all(v==data["audit"]["fresh"][k] for k,v in scores.items()))
+    require([scores["1_"+s][0] for s in ("99","100","101")]==[121,121,120])
+    require(scores["old_101"]==[90,1] and scores["bias_101"]==scores["bias_99"]==[64,0])
+    require(max(entries["bias_101"])<0<min(entries["bias_99"]))
+    require(data["audit"]["error"]<.01 and data["audit"]["defect"]<.01)
+    return dict(correct_unresolved=scores)
+
+
+def deflection(data):
+    rows=data["results"]
+    for kind in ("axial","side"):
+        checks=rows["stability"]["checks"]
+        z=checks[kind+"2"]
+        require(checks[kind+"1"]["lower"]>0 and abs(z["rayleigh"])>1 and
+                abs(z["value"]-z["rayleigh"])<1.e-10 and abs(sum(q*q for q in z["v"])-1)<1.e-10)
+    raw={}
+    for k in launch_keys():
+        r=rows[k]["readings"]
+        for a,b in zip(r["100"]["kick"],r["mirror"]["kick"],strict=True):
+            require(abs(a+b)<1.e-8)
+        for name,d in r.items():
+            raw.setdefault(name,[]).extend(d["kick"])
+    scores={name:score(values) for name,values in raw.items()}
+    require(all(v==data["audit"]["fresh"][k] for k,v in scores.items()))
+    common=sum(all(answer(raw[s][i])==i%2 for s in ("99","100","101")) for i in range(128))
+    require(common==data["audit"]["fresh"]["all"]==119 and scores["angle100"]==[83,0])
+    require(all(z==0 for z in rows["matched"]["readings"]["off"]["kick"]))
+    require(data["audit"]["error"]<.01 and data["audit"]["defect"]<.01)
+    return dict(correct_unresolved=scores,common=common)
+
+
+def internal(data):
+    rows=data["results"]
+    for c in rows["shape"]["checks"].values():
+        require(c["bound"]<32 and c["error"]<1.e-9)
+    raw={}
+    for k in launch_keys(internal=True):
+        baseline=rows[k]["readings"]["100"]["reduced"]
+        for name,d in rows[k]["readings"].items():
+            v,c,r=d["entry"]
+            for a,b,x,y,w,z in zip(d["left"],d["right"],d["kinetic1"],d["kinetic2"],
+                                    d["reduced"],baseline,strict=True):
+                require(abs(a+b-2.e5*c)<1.e-7 and abs(a-b-w)<.01)
+                require(abs((x-y)-(a-b)*(a+b)/2.e5)<1.e-7 and x>0 and y>0)
+                if name.startswith("common"):
+                    require(v==1 and r==0 and abs(c)==.0001 and abs(a-b-z)<.01)
+                raw.setdefault(name,[]).append(a-b)
+    scores={name:score(values) for name,values in raw.items()}
+    require(all(v==data["audit"]["fresh"][k] for k,v in scores.items()))
+    require(scores["100"]==scores["common1"]==scores["common-1"])
+    flags=[]
+    if scores["100"][0]<120 or min(scores["99"][0],scores["101"][0])<116:
+        flags.append("internal forecast")
+    if scores["100"][0]<=scores["removed"][0]:
+        flags.append("trace forecast")
+    require(data["audit"]["flags"]==flags and data["audit"]["boost"]<1.e-7)
+    require(max(data["audit"]["limits"])<.01 and rows["inactive"]["variation"]<.001)
+    return dict(correct_unresolved=scores,forecasts=flags)
+
+
+def sweep(data,previous):
+    """Rebuild the nine intersections with the earlier coarse and eight fine pairs."""
+    audit=data["audit"]
+    keys=launch_keys(internal=True)
+    histories={(k,i) for k in keys for i in (0,1)}
+    surviving=histories.copy()
+    changes=[]
+    base={}
+    unresolved=set()
+    seen=set()
+    for pitch in ("64","96","128"):
+        rows={}
+        for k in keys:
+            p=pitch+k[2:]
+            reuse=pitch=="64" or pitch=="128" and k.split("_")[1] in ("1721","2169")
+            require((p in data["results"])!=reuse)
+            rows[k]=(previous if reuse else data)["results"][p]
+            seen.add(p)
+        for speed in ("99","100","101"):
+            record=audit["results"][pitch+"_"+speed]
+            lost=[]
+            signed=[]
+            for k,row in rows.items():
+                r=row["readings"][speed]
+                for b,(a,c,q) in enumerate(zip(r["left"],r["right"],r["reduced"],strict=True)):
+                    y=a-c
+                    require(abs(y-q)<.01 and answer(y)==answer(q))
+                    signed.append(y*(1-2*b))
+                    if answer(y)!=b:
+                        lost.append([k,b,y])
+                        surviving.discard((k,b))
+                    if pitch=="64":
+                        base[speed,k,b]=y
+                        if speed=="100" and answer(y)==-1:
+                            unresolved.add((k,b))
+                    elif answer(y)!=answer(base[speed,k,b]):
+                        changes.append([pitch,speed,k,b,base[speed,k,b],y])
+            require(len(signed)==128 and min(signed)==record["minimum"] and lost==record["lost"])
+            require([128-len(lost),sum(answer(w)<0 for _,_,w in lost)]==record["score"])
+    require(len(seen)==192 and changes==audit["changed"] and len(surviving)==audit["common"])
+    persistent=unresolved & {(k,b) for k,b,_ in audit["results"]["128_100"]["lost"]}
+    require(len(unresolved)==2 and sorted(unresolved)==sorted(map(tuple,audit["ambiguous"])))
+    require(sorted(persistent)==sorted(map(tuple,audit["persistent"])))
+    require(len(surviving)==126 and not changes and persistent==unresolved)
+    for speed in ("99","100","101"):
+        for k,b,y in audit["results"]["128_"+speed]["lost"]:
+            require(b==1 and -.5<base[speed,k,b]<0<y<.5)
+    flags=(["all nine"] if len(surviving)<120 else [])+([] if persistent else ["ambiguity"])
+    require(flags==audit["flags"] and max(audit["limits"])<.01 and max(audit["drift"])<.005)
+    return dict(common=len(surviving),changes=len(changes),persistent=len(persistent))
+
+
 CHECKS={"present-memory":memory,"present-hold":hold,"present-twins":twins,
         "present-work":work,"present-work-check":work_check,"present-crossing":crossing,
         "present-length":length,"present-return":springs,"present-spectrum":spectrum,
-        "present-balance":balance}
+        "present-balance":balance,"present-transit":transit,"present-deflection":deflection,
+        "present-internal":internal}

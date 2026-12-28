@@ -37,3 +37,5 @@ This keeps the linear term and cancels all even powers wherever the expansion ex
 The apparatus needs a matched empty bank, an ideal local splitter, two tracks, a trigger, and a differential energy meter. Its spatial profile encodes the calibrated frequencies and a nominal travel time. Returning to the original stiffness is compatible with a changed spring state. The remaining information in those states, the kinetic outputs, and the original emitted field can still affect later experiments.
 
 This is conditional recognition of two histories in a one-dimensional classical model. It gives a concrete test of what the receiver retains and what its physical readout can lose. It establishes no global present, autonomous learning or laboratory confirmation.
+
+The [next receivers](transit/README.md) compensate for first-order timing errors and test whether the signal can drive one internal movement without an empty copy of the memory. The unmatched launch and the negative stiffness directions remain adverse controls.

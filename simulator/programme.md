@@ -27,6 +27,8 @@ The [spring recorder](../foundations/present/launch/memory/README.md) includes t
 
 For the [finite moving contact](../foundations/present/launch/memory/switch/README.md), separate restoring a Hamiltonian from restoring a state. Preserve the [incorrect length control and fine-grid reversal](../foundations/present/launch/memory/switch/finite.md), both missed temporary forecasts and the [equal-energy comparison](../foundations/present/launch/memory/switch/balance.md). The [inventory](../foundations/present/launch/memory/switch/inventory.json) charges the apparatus for an empty matched bank and an extra kinetic carrier.
 
+The [moving receiver](../foundations/present/launch/memory/switch/transit/README.md) tests a change of apparatus on the same releases. Keep the two incoming energy conventions, failed second derivatives and the same gain after deleting the traces. The guide makes common transverse motion invisible to the relative meter. A strike by either outgoing part could reveal it. See the [dependencies and remaining costs](../foundations/present/launch/memory/switch/transit/inventory.json).
+
 ## Search over competing explanations
 
 Start with Hajduch’s thesis and specify a family of candidate simulations. Map the family to common observable parameters. Declare the cost of the law, initial information, precision and instrument before testing which candidates survive. Compare only under the same interventions. [The first comparison](candidates/README.md) tests motion, static gravity and communication. Its [dependency inventory](candidates/inventory.json) keeps additional assumptions and failed removals alongside the original two-clock inventory.

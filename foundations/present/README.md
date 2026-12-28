@@ -23,6 +23,7 @@ The world has a state. Physical events can occur independently of observation. A
 | [Can one clock detect an earlier turn of another?](launch/link/README.md) | A material disturbance distinguishes two starts even with matched central phase and the same nominal light arrival. The reading depends on the preparation. |
 | [What keeps the answer when the signal is gone?](launch/memory/README.md) | Eight springs preserve an earlier start through unknown waits. A local switch can lose the distinction when writing a single kinetic reading. |
 | [Can a clock write a decision and restore its stiffness?](launch/memory/switch/README.md) | Temporary contacts sense motion through positions. Opposite contacts improve the energy reading, with a remaining sensitivity to speed. |
+| [Can a moving receiver read the clock?](launch/memory/switch/transit/README.md) | A change of profile reduces timing sensitivity. Two guided parts retain a relative impulse under a common sideways boost. A relative launch error still biases the answer. |
 | [Can a laboratory detect absolute motion?](access.md) | Its portable records agree in 1,221 velocity combinations. A privileged initialization reveals the speed only with independent knowledge of the preparation. |
 | [Can a preferred frame survive without global scheduling?](order.md#a-preferred-lattice-can-outlive-a-global-scheduler) | A finite lattice changes wave dispersion. Its local dependencies allow many equivalent update orders. Overwriting the old values creates an early signal. |
 

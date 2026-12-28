@@ -4,7 +4,7 @@ from math import isclose
 from .binding import frames, interval, metric, pitch, splitting, stability, stress, transport
 from . import bound, cavity, collective, dressing, maxwell, radial, receiver, shell, signals, transverse
 from .catalogue import ROOT, read
-from .clock_memory import CHECKS as CLOCK_STUDIES
+from .clock_memory import CHECKS as CLOCK_STUDIES, sweep
 from .ions import clocks
 from .validation import compare
 
@@ -78,6 +78,9 @@ def replay(catalogue, name):
     if study in ARCHIVES:
         mode = "archive_verification"
         result = ARCHIVES[study](item.record)
+    elif study == "present-sweep":
+        mode = "archive_verification"
+        result = sweep(item.record, catalogue.studies["present-internal.v1"].record)
     elif study == "scale-uniform":
         mode = "archive_verification"
         result = shell.uniform(item.record, name.endswith(".v1"))

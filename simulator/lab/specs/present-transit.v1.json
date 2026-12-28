@@ -1,0 +1,40 @@
+{
+  "id": "present-transit.v1",
+  "study": "present-transit",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Cancel timing sensitivity in a returning spring contact under two budget conventions.",
+  "protocol": "foundations/present/launch/memory/switch/transit/protocol.md",
+  "receipt": "foundations/present/launch/memory/switch/transit/push.json",
+  "archive": "foundations/present/launch/memory/switch/transit/transit.json",
+  "sha256": "f70c64abdcf1d4cbea5725f74b5aa26bc906b30a5bcae69d7c3e87658a0ece54",
+  "publication": "foundations/present/launch/memory/switch/transit/README.md",
+  "requires": [
+    "present-balance.v1"
+  ],
+  "assumptions": [
+    "timing-moments.v13",
+    "speed-budget.v13",
+    "stiffness-gate.v13"
+  ],
+  "inputs": [
+    "foundations/present/launch/memory/audit.json",
+    "foundations/present/launch/memory/memory.json",
+    "foundations/present/launch/memory/switch/balance-push.json",
+    "foundations/present/launch/memory/switch/balance.json",
+    "foundations/present/launch/memory/switch/return.json",
+    "foundations/present/launch/memory/switch/spectrum-push.json",
+    "foundations/present/launch/memory/switch/spectrum.json",
+    "foundations/present/launch/memory/twins.json",
+    "foundations/present/launch/memory/work.json"
+  ],
+  "resources": {
+    "components": "Opposite spring contacts and two energy stores sharing the original input.",
+    "preparation": "The same two isolated histories and aligned central phases. Keep the emitted field.",
+    "precision": "Frozen 136-release calibration. Round the signed output to one unit on the 1e-10 scale.",
+    "energy": "Nominal kinetic supply 1e-5. Account for changes of speed at fixed mass and the separate release operation.",
+    "duration": "One nominal period of the slowest spring, with speed and reaction controls.",
+    "robustness": "Unmatched launch, common speed, two meters, harmonic order, mesh and active stiffness bounds.",
+    "reuse": "One detector and release per start. Retain all output states for possible future interactions. Recharge and reuse remain open."
+  }
+}

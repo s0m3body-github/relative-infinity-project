@@ -13,6 +13,7 @@ SPECS = Path(__file__).with_name("specs")
 RESOURCES = {"components", "preparation", "precision", "energy", "duration", "robustness", "reuse"}
 MATRIX = "simulator/lab/specs/matrix.v1.json"
 PINS = {
+    "assumptions.v13.json": "c26b26a4d1595bb23f1c18b03ee078a8926f94c08c2b845ce16f1c774e06ea8a",
     "assumptions.v12.json": "a8369e8c87e425c80b7d19c69368371ffd0f7de3e07acc851e02653cdcaff81d",
     "assumptions.v11.json": "6e5e34cd93b4dbd4a8908df18d7148a63ffc929e667781f7b22f9f6672990144",
     "assumptions.v10.json": "34a4508075c78840cebef0814c069429fefc7519e1bb8bf9da265c5242ca00f5",
@@ -240,7 +241,7 @@ def load(*, verify=True):
             for name in paths - retired:
                 contained(ROOT, name)
         paths.update({"simulator/lab/catalogue.py", "simulator/lab/experiments.py"})
-        if s["study"] in CLOCK_STUDIES:
+        if s["study"] in CLOCK_STUDIES or s["study"]=="present-sweep":
             paths.add("simulator/lab/clock_memory.py")
         elif s["study"] == "radial-exterior":
             paths.add("simulator/lab/radial.py")

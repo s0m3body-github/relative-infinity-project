@@ -1,0 +1,41 @@
+{
+  "id": "present-deflection.v1",
+  "study": "present-deflection",
+  "kind": "mathematical",
+  "mode": "archive",
+  "scope": "Measure the momentum imparted to a single carrier by one spring memory.",
+  "protocol": "foundations/present/launch/memory/switch/transit/protocol.md",
+  "receipt": "foundations/present/launch/memory/switch/transit/push.json",
+  "archive": "foundations/present/launch/memory/switch/transit/deflection.json",
+  "sha256": "a091ae9f309c82d30fe02e77fc9d46d0ddafe85185c3e159b066680cfeb214c0",
+  "publication": "foundations/present/launch/memory/switch/transit/README.md",
+  "requires": [
+    "present-transit.v1"
+  ],
+  "assumptions": [
+    "lateral-force.v13",
+    "lateral-zero.v13",
+    "lateral-impulse.v13"
+  ],
+  "inputs": [
+    "foundations/present/launch/memory/audit.json",
+    "foundations/present/launch/memory/memory.json",
+    "foundations/present/launch/memory/switch/balance-push.json",
+    "foundations/present/launch/memory/switch/balance.json",
+    "foundations/present/launch/memory/switch/return.json",
+    "foundations/present/launch/memory/switch/spectrum-push.json",
+    "foundations/present/launch/memory/switch/spectrum.json",
+    "foundations/present/launch/memory/switch/transit/transit.json",
+    "foundations/present/launch/memory/twins.json",
+    "foundations/present/launch/memory/work.json"
+  ],
+  "resources": {
+    "components": "Single mass, track and directional meter. Two-arm controls supply the comparison only.",
+    "preparation": "The same two isolated histories and aligned central phases. Keep the emitted field.",
+    "precision": "Frozen 136-release calibration. Round the signed output to one unit on the 1e-10 scale.",
+    "energy": "Nominal kinetic supply 1e-5. Account for changes of speed at fixed mass and the separate release operation.",
+    "duration": "One nominal period of the slowest spring, with speed and reaction controls.",
+    "robustness": "Two speeds on either side, drift, signed tilt, reflection, small gain and explicit negative directions.",
+    "reuse": "One detector and release per start. Retain all output states for possible future interactions. Recharge and reuse remain open."
+  }
+}
