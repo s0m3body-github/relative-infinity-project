@@ -27,6 +27,28 @@ class ClockEvidenceTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             cm.sweep(self.lab.studies[study].record,previous)
 
+    def test_meter_boundaries(self):
+        study="present-origin.v1"
+        result=replay(self.lab,study)
+        self.assertEqual(result["evidence_mode"],"archive_verification")
+        previous=self.lab.studies["present-guide.v1"].record
+        for key in ("joint","64_100","128_100"):
+            altered=deepcopy(self.lab.studies[study].record)
+            altered["results"][key]["perfect"]="1"
+            with self.assertRaises(ValueError):
+                cm.origin(altered,previous)
+        altered=deepcopy(previous)
+        altered["results"]["64_24"]["readings"]["100"]["momentum"][3][0]=0.
+        with self.assertRaises(ValueError):
+            cm.origin(self.lab.studies[study].record,altered)
+
+    def test_independent_arrivals(self):
+        readings=replay(self.lab,"present-veto.v1")["skew"]
+        self.assertEqual(len(readings),9)
+        self.assertEqual(readings["before_after"]["duplicate"],
+                         readings["after_before"]["duplicate"])
+        self.assertEqual(readings["centre_centre"]["wide"],[116,12,0,12])
+
     def test_reject_changed_witnesses(self):
         examples=[
             ("present-hold",("0","records","32_417_-7_normal",0,"full","intervals",1,0),0),
@@ -39,6 +61,8 @@ class ClockEvidenceTest(unittest.TestCase):
             ("present-transit",("64_1681_-71","readings","bias_101","incoming",1),50000.),
             ("present-deflection",("stability","checks","side2","rayleigh"),0.),
             ("present-internal",("64_1689_-74","readings","common1","left",0),float("nan")),
+            ("present-veto",("128_1709_72","readings","centre","early",0),float("nan")),
+            ("present-guide",("64_0","readings","gradient1_100","momentum",0,1),500.),
             ("present-return",("64_843_55","sections","work",0),float("nan"))]
         for name,path,value in examples:
             data=deepcopy(self.lab.studies[name+".v1"].record)

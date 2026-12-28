@@ -6,6 +6,8 @@ Give one clock about one extra turn before attaching a receiver. Align the centr
 
 **The same 126 of 128 histories were identified correctly at three tested speeds** on the new guided trials at pitch 1/64. Each setting left two undecided, with no wrong answers. The detector used the direction in which two parts of one body moved relative to each other. A common sideways push drops out of their difference. An error in their initial relative motion still matters.
 
+The [next experiment](veto/README.md) asks when two physical marks can warn of a misleading reading. Three moving parts also reject a launch gradient exactly for one collective meter. A change in the order of rounding makes a perfect coarse score disappear under refinement.
+
 ## Three steps from the earlier clock
 
 The [earlier design](../balance.md) compared outgoing energies on two tracks. A common 1% speed increase cut its score from 120 to 91. We made new releases and tested the following alternatives on identical inputs. The table shows correct counts out of 128 on this first new set. The guided test below uses a second set.

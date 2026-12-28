@@ -335,8 +335,224 @@ def sweep(data,previous):
     return dict(common=len(surviving),changes=len(changes),persistent=len(persistent))
 
 
+def losses(values):
+    yes,blank=score(values)
+    wrong=len(values)-yes-blank
+    return [yes,blank,wrong,8*wrong+blank]
+
+
+def veto(data):
+    """Read both physical arms. Check the switch and its shared error control."""
+    rows=data["results"]
+    audit=data["audit"]
+    require(all(b<32 and r<1.e-9 for b,r in rows["shape"]["bounds"].values()))
+    for row in rows.values():
+        for check in row.get("checks",{}).values():
+            require(not check["mismatch"] and max(check["error"],check["defect"])<.01)
+    def marks(keys,left="centre",right=None):
+        def read(k,key):
+            values=[v for p in keys for v in rows[p]["readings"][k][key]]
+            require(all(isfinite(v) for v in values))
+            return values
+        one=read(left,"single")
+        result={"single":list(map(round,one))}
+        for name,a,b in (("wide","early","late"),("narrow","narrow","other"),
+                         ("opposed","full","mirror"),("duplicate","full","copy")):
+            pairs=[(round(x),round(y)*(1 if name=="duplicate" else -1))
+                   for x,y in zip(read(left,a),read(right or left,b),strict=True)]
+            result[name]=[x if x*y>0 else 0 for x,y in pairs]
+            result[name+"_pool"]=[x+y for x,y in pairs]
+        if right is None:
+            require(all(answer(v)==answer(x if abs(x)>1 else 0)
+                        for v,x in zip(result["duplicate"],one,strict=True)))
+        return result
+
+    new=audit["fresh"]
+    totals={}
+    for pitch in (64,128):
+        keys=[f"{pitch}_{l}_{a}" for l in range(1677,2158,32) for a in (-72,-48,48,72)]
+        ref=new["centre"] if pitch==64 else audit["fine"]
+        primary=marks(keys)
+        scores={k:losses(v) for k,v in primary.items()}
+        require(all(ref["scores"][k]==v for k,v in scores.items()))
+        require(scores["wide"]==[112,16,0,16] and scores["single"]==[125,2,1,10])
+        one=primary["single"]
+        bad=[(keys[i//2],i%2) for i,x in enumerate(one) if x and answer(x)!=i%2]
+        require(bad==[(f"{pitch}_1709_72",0)])
+        require(bad==list(map(tuple,audit["wrong"]["coarse" if pitch==64 else "fine"]["single"])))
+        cut=max(abs(x) for i,x in enumerate(one) if x and answer(x)!=i%2)
+        require(ref["thresholds"]==[[0,sum(abs(x)<=cut for x in one)],[1,2]])
+        totals[str(pitch)]=ref["thresholds"]
+        if pitch==64:
+            for i in (-1,1):
+                for name,r in ((f"offset{i}",None),(f"opposite{i}",f"offset{-i}")):
+                    s=marks(keys,f"offset{i}",r)
+                    require(all(losses(v)==new[name]["scores"][k] for k,v in s.items()))
+                    require(losses(s["opposed_pool"])[2]==(1 if r is None else 41 if i<0 else 38))
+            for speed in ("speed95","speed105"):
+                require(losses(marks(keys,speed)["wide"])==new[speed]["scores"]["wide"])
+    mesh=marks(["mesh"])
+    idx=[2*rows["mesh"]["keys"].index(f"{p}_75") for p in (16,32,48,64,80,96,128)]
+    for name,expected in (("single",[1]+[-1]*6),("wide",[0]*7)):
+        require([int(mesh[name][i]>0)-int(mesh[name][i]<0) for i in idx]==audit["mesh"][name]==expected)
+    require(not any(marks(["ambiguous"])["wide"][1::2]))
+    # The arms evolve separately after the split. Join actual coasting times
+    # with the same preparation indices before scoring the local arrival gate.
+    older=[f"old{i}" for i in range(16)]
+    times=("before","centre","after")
+    skew={}
+    for left in times:
+        for right in times:
+            s=marks(older,left,right)
+            skew[left+"_"+right]={k:losses(s[k]) for k in ("duplicate","wide","narrow")}
+            if left==right:
+                require(all(losses(v)==audit["old"][left]["scores"][k] for k,v in s.items()))
+    require(skew["centre_centre"]["wide"]==[116,12,0,12])
+    return dict(thresholds=totals,wrong=audit["wrong"]["fine"]["single"],skew=skew)
+
+
+def guide_rows(rows,pitch):
+    blocks=[rows[f"{pitch}_{j}"] for j in range(32 if pitch=="64" else 16)]
+    require([key for b in blocks for key in b["keys"]]==
+            [pitch+key[2:] for key in launch_keys(internal=True)])
+    return blocks
+
+
+def guide(data):
+    """Project actual component momenta again, before and after rounding."""
+    audit=data["audit"]
+    common=set(range(128))
+    for pitch in ("64","96","128"):
+        blocks=guide_rows(data["results"],pitch)
+        raw={}
+        for name in blocks[0]["readings"]:
+            values=[]
+            separate=[]
+            for block in blocks:
+                record=block["readings"][name]
+                g=record["mode"]
+                if not name.startswith("rotation"):
+                    require(all(abs(a-b/2**.5)<1.e-14 for a,b in zip(g,(1,-2,1),strict=True)))
+                for p,u,v in zip(record["momentum"],record["value"],record["separate"],strict=True):
+                    x=sum(a*b for a,b in zip(g,p,strict=True))
+                    y=sum(a*round(b) for a,b in zip(g,p,strict=True))
+                    require(abs(x-u)<1.e-9 and abs(y-v)<1.e-9)
+                    values.append(x)
+                    separate.append(y)
+            require(len(values)==128 and losses(values)==audit["scores"][pitch][name])
+            require(losses(separate)==audit["scores"][pitch+"_separate"][name])
+            raw[name]=values
+        for speed in ("99","100","101"):
+            require(losses(raw[speed])==[126,2,0,2])
+            for i in (-1,1):
+                gradient=raw[f"gradient{i}_{speed}"]
+                require(all(abs(x-y)<1.e-7 for x,y in zip(gradient,raw[speed],strict=True)))
+                common.intersection_update(j for j,x in enumerate(gradient) if answer(x)==j%2)
+        if pitch=="64":
+            require([losses(raw[k])[0] for k in ("active1","active-1")]==[85,88])
+    require(len(common)==audit["common"]==126 and max(audit["limits"])<.01)
+    require(audit["scores"]["64_separate"]["affine1"]==[128,0,0,0])
+    return dict(common=len(common),unresolved=sorted(set(range(128))-common))
+
+
+def origin(data,guide_record):
+    """Integer replay. A symmetric triple with |p0-p1|>1 has a fixed sign."""
+    rows=data["results"]
+    unit=10**30
+    def ticks(x):
+        # The guide archive uses Python's shortest round-trip decimal spelling.
+        digits,_,e=str(x).partition("e")
+        n=len(digits.partition(".")[2])-int(e or 0)
+        require(n<29)
+        return int(digits.replace(".",""))*10**(30-n)
+
+    def ratio(s):
+        a,_,b=s.partition("/")
+        return int(a),int(b or 1)
+
+    def quantize(x):
+        q,r=divmod(x,unit)
+        return q+int(2*r>unit or 2*r==unit and q%2)
+
+    def check(groups,ref):
+        # Recompute only records that can cross zero, at every incident tie
+        # and on the intervening intervals. Discard all other boundaries.
+        edges={0,unit//2,2*unit}
+        variable=[]
+        fixed=[]
+        for group in groups:
+            undecided=[]
+            wrong=0
+            for i,(a,b,c) in enumerate(group):
+                require(a==c)
+                if abs(a-b)>unit:
+                    wrong+=int((a<b)!=bool(i%2))
+                else:
+                    undecided.append((a,b,(-1)**i))
+                    for x in (a,b):
+                        edge=(unit//2-x)%unit
+                        edges.update((edge,edge+unit))
+            variable.append(undecided)
+            fixed.append(wrong)
+        def scores(offset):
+            result=[]
+            for subset,wrong in zip(variable,fixed,strict=True):
+                values=[s*(quantize(a+offset)-quantize(b+offset)) for a,b,s in subset]
+                wrong+=sum(v<0 for v in values)
+                blank=values.count(0)
+                result.append([128-wrong-blank,blank,wrong])
+            return result
+        points=sorted(edges)
+        best=None
+        perfect=safe=maximum=0
+        for a,b in zip(points,points[1:]):
+            for offset,width in ((a,0),((a+b)//2,b-a)):
+                s=scores(offset)
+                yes,blank,wrong=map(sum,zip(*s))
+                if not width and offset in (0,unit//2):
+                    require([yes,blank,wrong]==ref["zero" if not offset else "half"])
+                maximum=max(maximum,yes)
+                if not wrong:
+                    safe+=width
+                    perfect+=width if not blank else 0
+                    rank=(min(v[0] for v in s),-blank)
+                    best=rank if best is None else max(best,rank)
+        for k,value in (("perfect",perfect),("safe_fraction",safe)):
+            n,d=ratio(ref[k])
+            require(2*unit*n==d*value)
+        witness=ref["safe"]
+        require(best==(witness["worst_correct"],-witness["blanks"]) and maximum==ref["max_correct"])
+        n,d=ratio(witness["sample"])
+        require(unit*n%d==0 and scores(unit*n//d)==witness["scores"])
+
+    groups=[]
+    failures=[]
+    for pitch in ("64","96","128"):
+        blocks=guide_rows(guide_record["results"],pitch)
+        for speed in ("99","100","101"):
+            name=pitch+"_"+speed
+            group=[tuple(map(ticks,p)) for b in blocks for p in b["readings"][speed]["momentum"]]
+            require(len(group)==128)
+            check([group],rows[name])
+            for i,key in ((99,"2073_-46"),(117,"2137_46")):
+                p=group[i]
+                gap=min(min(x%unit,-x%unit) for x in p)
+                passed=gap>unit//1000
+                hard=rows[name]["hard"][key]
+                a,b=ratio(hard["gap"])
+                require(a*unit==b*gap and passed==hard["passes"])
+                if not passed:
+                    failures.append(name)
+            groups.append(group)
+    check(groups,rows["joint"])
+    require(failures==data["audit"]["missed_guard"]==["96_101"])
+    require(rows["64_100"]["half"]==[128,0,0] and rows["128_100"]["half"]==[126,0,2])
+    require(rows["joint"]==data["audit"]["joint"] and rows["joint"]["max_correct"]==1142)
+    return dict(safe=rows["joint"]["safe"],guard_failures=failures)
+
+
 CHECKS={"present-memory":memory,"present-hold":hold,"present-twins":twins,
         "present-work":work,"present-work-check":work_check,"present-crossing":crossing,
         "present-length":length,"present-return":springs,"present-spectrum":spectrum,
         "present-balance":balance,"present-transit":transit,"present-deflection":deflection,
-        "present-internal":internal}
+        "present-internal":internal,"present-veto":veto,"present-guide":guide}
