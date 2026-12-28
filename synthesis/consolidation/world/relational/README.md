@@ -8,6 +8,8 @@
 
 ## What changes physically
 
+The [self-monitoring inventory](../../../../foundations/agency/deliberation/inventory.json) extends the observer comparison to local reports, uncertain inputs and interventions. Its clock ticks and delivery assumptions are supplied separately from the exchange model here.
+
 Two initially separated bodies carry oscillators. A packet leaves the left body, strikes the right body, then returns. The returning packet pushes both bodies apart over successive trips. There is no fresh launch or reset. A pulse arrival is one tick of a light clock. An oscillator counts cycles between those ticks. At the strongest equal-mass setting the first two intervals were **2 and 2.1216** in calibrated left oscillator units. The eighth was **10.02608**. The first interval alone would give a poor calibration of the later ones.
 
 In units with c = 1, use the [existing dispersion](../../../../simulator/world.py) in its flat limit. The material energy is E = √(m² + p²). The velocity is p/E. Give each body an internal action J with m = m₀ + νJ. Hamilton's equation gives νm/E cycles per coordinate unit. This supplies a clock mechanism conditional on the mass dependence of the action. It assumes an ideal linear oscillator.

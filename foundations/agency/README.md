@@ -8,6 +8,8 @@ A more surprising result came from a failed forecast. **Two devices can implemen
 
 ## What is the hypothesis?
 
+Hajduch proposes that genuine quantum alternatives can participate in the computation a subject experiences. He makes no prediction of increased intelligence from adding uncertainty. In his account free will requires both an open alternative and a conscious subject who chooses. An observer's inability to foresee an action does not establish that the prior world left it open.
+
 Hajduch asks whether a genuinely undetermined elementary alternative might have a primitive subjective aspect, whether matter can organize many such processes into a single perspective, and whether experienced duration might track the changes of that organized system. Keep these as distinct conjectures. None of the computational results here requires the conjectures to hold.
 
 An observer can lack a fact already present in the world. A second possibility is that the current state specifies only a law for future records. A finite deterministic update $X'=F(X)$ and a computable stochastic transition $K(x'|x)$ are both candidates for objective dynamics. In the latter case one can calculate probabilities without a procedure for forecasting each realized draw. For any finite classical experiment with such a transition, a hidden table of random inputs sampled in advance can give the same distribution of records as fresh draws. To distinguish them, specify a restriction on such tables or a way of interacting with them. A table serving a centralized simulator has different access from two separated laboratories.
@@ -15,6 +17,8 @@ An observer can lack a fact already present in the world. A second possibility i
 Use five separate questions. What can this observer predict? Does the complete prior state fix the result? Does changing an internal record change an action? Does that action serve a goal that persists when the immediate input changes? Is there a subjective experience? Here we can calculate restricted answers to the first, third and fourth. Goals, readout channels and input families are supplied. No subjective identity or hidden access to the evaluator is supplied to a gate.
 
 ## What the simulator found
+
+[Can a learner detect control over its own computation?](deliberation/README.md) Changing the order of evidence changes tentative answers while every completed prediction and learning update stays fixed. A duplicate can reproduce all ordinary judgements while ignoring the record on display. A learner with one internal probe can [discover which line matters](deliberation/control.md) and use it. A shared tape can also refresh each action while preserving an earlier quantum correlation. These checks distinguish causal control, source information and task performance.
 
 [When was an uncertain outcome determined?](uncertainty/README.md) A finite classical history can be supplied in advance, even with feedback. A single physical rule routes all the bits of a protected display using the optimal leading storage per site. [Writing a tag](uncertainty/mark.md) into one candidate carrier can identify a path to a later action. A second hidden store still imitates fresh uncertainty.
 

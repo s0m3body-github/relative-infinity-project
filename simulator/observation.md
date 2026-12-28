@@ -43,6 +43,8 @@ Even [identical laws for every sign history](../foundations/agency/uncertainty/c
 
 Test whether [the receiver can supply the resource being inferred](../foundations/agency/uncertainty/tandem/apparatus.md). Remove joint gates across the proposed separation, retain the allowed local resources and repeat. When reducing a [quantum memory](../foundations/agency/uncertainty/tandem/memory.md), count the classical labels used to choose its settings. Distinguish an optimum at one boundary from a single machine that works across every boundary.
 
+For [monitoring one's own computation](../foundations/agency/deliberation/README.md), preserve the completed task and intervene on the returned judgement. Test a duplicate that displays every ordinary answer accurately yet has no control. Then [give the observer its own probe](../foundations/agency/deliberation/control.md) and specify what can reach its next choice. Resample later alternatives with the earlier record fixed, then reverse the test. An action can change under fresh inputs and remain dependent on its earlier cause. Distinguish private inputs from coordinated shares and keep the question of subjective experience explicit.
+
 In the [three-detector example](../foundations/local_dynamics/entanglement/connectivity/choice/coalition/README.md), neither receiver can infer the sender's setting from its own sign. Their agreement rate depends on that setting. For a no-signalling claim, test the distribution of **every accessible joint record** against changes in settings outside that group, including any accessible apparatus state. State which separations and time windows the claim covers.
 
 ## One evolution, three questions
