@@ -1,0 +1,2938 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/deliberation/selfread.py": "ed71e7f7354d53d5036601054a5813594d17d9ad2d16a4e7a51ace9c209853f3",
+    "foundations/agency/deliberation/__init__.py": "33c9535b7e6e35bb9855b836388dfd655ef4875dbd1fbc3124dc05afd4a70961",
+    "foundations/agency/deliberation/protocol.md": "63db3b8b757174ce1838bdbb4ce3fe06b355da17b94ae62e0f6a102c6376cc9b",
+    "foundations/agency/deliberation/batch.py": "0b3e389b1982c20c3a6fc672f2e59697723d56c19c71351e9ff34aa4e81d36f7",
+    "foundations/agency/deliberation/learner.py": "d3139309a50069f7693a54cc585c644cef7a1fea610f9642a8884c008a3fec60",
+    "foundations/agency/deliberation/test_learner.py": "ecbe7456a0a243887e7886a91bc26a053af487a1154f39c43472d3c8549e0904",
+    "rip_queue/studies/agency-selfread.json": "cbdeb34314eabb01245c49b147b89f14ad56e6944a3e17ddb32a09af24861d5a",
+    "rip_queue/recipes/agency-selfread-run.json": "c895ae82b2f3ba4ee805a2ce8042fac87dc8d4fcf9ab71b36df50fa31337c14b",
+    "rip_queue/recipes/agency-selfread-score.json": "4a1d224d0d54a3d910aaa22c741b36a5a68239abf6fb391462bcde6f414a32e5"
+  },
+  "inputs": {
+    "00c22420eada44c3938f13e6611b44fd": "743e48ba84f0943b7b8e1f28290716b855b6cb54eb488d1bbc43d24193eed3a7",
+    "065f88acf99a4213a339167b9d16611b": "206856f1684465d04cad29b623ab857b065c4ffc1f1783d35a201d1f03fc001c",
+    "0a2806cc53b4457386b92aca379839a6": "a094a04837009ba64cd8237b28ed89d2795900e1694e14e5f570414a541ab2b2",
+    "0bee6040b0644bfa8727ada0f395b174": "46742644d055721876478116f895053577286294d5384637fc772dcd59d3e2ed",
+    "0d5978dcb4724ce09576cdf87c6d790c": "3d551166fa8dc4164c7950b5225b7fb5e7c59a1cbf8db0ac9aaa0df46714b86c",
+    "0d89256a614b456b902f18dac7cac573": "d7e8e5266d3dc051d3eef949a9c10c32742dcc60dca5f1895c90f2c14d935483",
+    "13fdb52f6c584315a7c3447069e263d8": "cd1692e156fd1e5d53e2bf657138457a5ca17dbaaf7375592d569d6f64de7201",
+    "1dd6405ce35e48f294b0f849065f3339": "4b726e0a65fd143379df911579884947b4c82517ab32c80418d39c774862f379",
+    "230730fd1eec486ba37b1fb77a26ea3a": "66355a8b9d79393178ef5468091eacb57acccbf40954a393562887531861e2c2",
+    "23e67a55efd64a2c8e5b069f9ec1e40a": "b985ac12637d89301f737c676d282bfb695532a561b204ef280f9347dea679e4",
+    "2de7fcb7240c47c3bbb1b43a7337ead9": "892a4b6bb59ef39f1d8543ab3e5c4ba3c754217694b76bd42c66dc76e8697f42",
+    "351401e0dad7421a8891f8c66d44992f": "872141f23ce8e002ead437bb3ad6f1326e7cc1ce1b307639f49c156faec21a4a",
+    "35ff523b353845dfa064e8ae563f3a8b": "56a1890e7b6ddd0cb9e9028a9a0c4c0f743500f6284d54cc82de026507b154f8",
+    "3c929b38e75145cd93502ad7a5ff64e8": "75538f8890a76b4d65cf1e9bd4bca9485985bfcb3e6648d85e15d2335840f992",
+    "3da639744a9a464babf9edfa0cac5be3": "0ef7a2caa2015d207ee6eca5b24c72a33b7d2c68e71e95c3c0939adc5e526e53",
+    "3fd511db88784a9399d3b0de5c1f857a": "602178ca5ec907f1b14f02884d007579c7ff197e1cce757dd83259fd3a7151f1",
+    "490348a87894453d9d00908db082f109": "efb5c69a80790351574a1d090babfe7b9c1fc096b5dc4098ec7b66c4bfecbbd7",
+    "4a3a9c09353142ad90d6c49d96ca70c8": "5025ae82c28d8e2b669de7902555528f07fc0a15678037298d7c024731d7eb14",
+    "4bae696bfa4942c3b78744b74776eb38": "4b7fe3e3c036879d0c14b593acdb230ea676f66a977586a6832ed8b8e3bd3b77",
+    "4f29f0aac1cf45cf961cd988bb752718": "0f319127f0e4dd982977ae48850c63611f30ca00678b545f29866a453a69ef1f",
+    "4f8594e959514a47b00f7602b636a32b": "54a5c54c7701824005754b517164bb35d4bc7334c26a6d121a7baa3839624f30",
+    "4ff50ca62d1c4836aae0819211f38751": "4a12267a4240f146e55d382361411fe9a195dfbc01fa5e5fecfdeaa47969df35",
+    "5025890654254232a4954fc1ef8243a4": "e4d74a4d8b88e05157bcd21d9a1892bb06177decd29748ca03d57b23c6c5aa13",
+    "569fbbed7d44421d8e070e77a59bed6e": "dd37fa938f16291cf6113fc5de388cbaff0b0070f2b5fe1de38919fbfca7fb4d",
+    "5c32e31dece546139b431e76019e31ff": "6bbac7a6923d4af51d41745b9f3d4f2da93fc64eb74966c309a625f99671859e",
+    "63e99db3aa1e4276b7dc8408e76707c3": "625a73a3406dbbd2b13234cc0eb1739f685ab05b7c48f27f3f4427a68c77f3d8",
+    "683f4f5802564f88b6e319ef25361176": "447d814856e9d89b43e04ebc5eb6e596bcd0a02b3b787c6278949073ad767be0",
+    "6bba8779c1a146fc8d1b19d673588fc3": "97400b49da23b7028e776d262bc885ecd9ab681958dd1f7b2cf3dc65a7a9fe6b",
+    "6de06c87bf0c40f08610e3a86f69db36": "0f8dd954d655e97eca8c4838314a3ddf4beb3fbb0ef9a2119372fd6181f6730b",
+    "6e41ef56c8334409a85986bda96789a0": "5a116835a255b914d54bbbb0643c55949d143501ef7a22241c807eb4bd894273",
+    "6e4d9b04f6f34a6fb90ce726392fbf38": "d0af31606b9a547a7f42ca470189cff51fbe3c0db319f3d8a1702c84b63e4d2a",
+    "6f4fe21a501f47228ba61b2972d628a5": "4c71c57aad1a3f5e0c8d70b874b79247f8e7796159efc614d84f655ac120147e",
+    "765a80e8e54748edbdded4d56b3b59d3": "a386e8289ef50625abfca1238c3cbda4411de700fe0ce6fe60260d9e4b2efee6",
+    "765cd8364d574d79b78f0f856e25780c": "a28263f8b4a069a0d0b92c35b440524389893b8ddbdfa73d002cefca94aaf973",
+    "76abe76d4fd44f7fbe62d995532fd95e": "345c47fe9bdf9eeeac3aa18d71816636bb3437e2f7e81cfd1f451adf08a1dd3a",
+    "77d5233a714c47c7b052e77c5b37544c": "2ccc318023af3cee2af33003057842ff223d7a33fde5b10ec1fe495a1fd807b5",
+    "7a1a4fd3bf734097a3a4d86a83061ff8": "a756655bd5a8e5a9b3cbddaea7455990c88ffaeca1f54e8e5e92ffded93eb1a0",
+    "7fd49f369eba4910aab07a329c87e81c": "b297761a4955405fc302a6fad88f06dba7bb37650fa218ea776dfe7747519dde",
+    "812068b370ec45e1a2c6906540de4aa1": "a0df81940c231d9180be1e17f24e3613e118a8862152ca38305ce7ed71a96e74",
+    "8301b59e08e94e78ac566d4720cd0755": "6ed959717023f47487b63fa5a995228d62ab928ec6bd4c6557ac572ab804caea",
+    "8528de16e9974fae925a7536bc16a242": "0354242e4f4c4b28b83553d183b6747c33865befe14e57b9db57c9e22cbc0497",
+    "87e76045a3264f26ac39b4d0ff7eabf0": "e3528d63130149837f85f29ba46cfe901dacdbddfb83b2d11212d339ad6c69bd",
+    "88059c64c65e447f9579feac59f9e2ce": "653e8726ad5714785ac7c50f31326205ce17381fad6e48bfdb03f937138d9689",
+    "8ace246654824da6b2841f145525a568": "f21a98ce62b1e59c94da330e444a3b7e1995c7298fea7aae8529b38b4c1a45f2",
+    "8d0833596e5a481391091bb112dfc5e5": "d7f3c554b339dc08787b2604c81373e6f686af9df9e96ae281bd86c1ede81575",
+    "916fdfbb0dbf4037a92bcb4edd69067f": "6000366db61fb26ce7cc55412ea712655ac5753c1f0dcabd7b8b0e1c7c7d412d",
+    "929e3256c77e43689ee06243d3a21a88": "91372617fb77aa3c293efbc92cdfa0c5a3c6382a9afde098602931b6b11a22f5",
+    "9541f599a96f4b3aaab0fc65b9ec1741": "98daf3de4e33c9c62739daffe211d5e6c4432e1013cbe840ef4b959bab611e72",
+    "9655a0499c9f4f0b8489705984ac575e": "68813ce60ac3111ad8ee5cfaebf03ee14ea5af0c06f3f4fe69293b9138400077",
+    "97baefbf5af94d13ab4428d3aca502ee": "93ff1c876b01c0a6e87c338c005f766f0524ceafc1bb9417b7150ded5e4fe91a",
+    "9a44bb0540e1465fa613e07d1f452baa": "c736ae98d74fbbac24cf45de1467d6b9153979721d9e90f27b1ed203bdd54d4b",
+    "9bc0a58821f04910a2c3d9e0b142f125": "28d5be29adad22016b1987c7cc0f75c03d690ee908e9266127a1d162317053de",
+    "a159adace3ca43019dd54cd008077453": "58076246bc088d36f5941100e5b0fcc097475bdd776c5bb856682fc4a653ccf9",
+    "a5c1b23477194c8bbf03a4fc5460520e": "bfce0ef83c4298362de4047697cfa51f2c83a13223a4069a0e4a4970c2501abc",
+    "a6fca545b5074967be720a85ef096e12": "4858839173bc071750fbc988109b20082ff9b5d691e0fb2a9228042ebcbb152a",
+    "a80b13871ecf4df5bcf7a2cd8101ecb1": "adf38f70bfcdb29c7901fd79221696c3a3f9563e2d5bad82c777150c723c72f1",
+    "a8fd92026b2d4f93bd9e70d6de658322": "e2789d0d50b40ae815443ff9f07b43b31d73e3b29618ebae54492112a129515a",
+    "b3889ff47c0d42d3969a182200977295": "3ca4bb7b56db615197a16fc68c903df7dd7488b9b600272cdf8a9743542c67f3",
+    "b64a63de3c99402ab7393c5343b11fdb": "16e4a3b3f2a18fee6949bcc25117c2211ddea07af792d70fcf1fa5010ac36cb1",
+    "c0a84221f24143d7907d10e942c0ecd8": "f91653a68ec505854a0aa32563b45c4d9441b143a917cbf7034ab2b6b24ce841",
+    "c35c6b83ff8a4fa297bb580648b05b05": "8ed3312b6d172fc6f12b637dcded6b62ac9fe8ddbe9f5c36f6ccb88ce392f8df",
+    "c4dd6aacd3524f858ca1de59c1716efd": "26aa7fbf79c06a4d0dd7865e2e2ded88bd99bb4541fbf3779461e072fae48cb6",
+    "c6ed2510a9c24cb391c6a59481e6aaa1": "b91cc3395934cd8754364da619a77b053bc4e72a862f13a74fed62c2d5f287d6",
+    "c6efddd95b2546b2bf88dee781d2b75f": "abb24f95ce89562c91a59247a705bfa8e636a5f5cb36364eb456755f9767789d",
+    "c7e031f2944b4b848722d1767182c585": "0c14032e543126835abf3c48721af640f510232cf490699ba3c12de4c40de95e",
+    "c9fd7546c38b4de8910c033d94d0edd8": "d372d482026e8b39af1df8e1d15b706fa3c6a5f5c5dfcea93dced9c8d0a28a97",
+    "cd671570af514557947cdbad0230a71d": "232dafdbeb93afd538019171df55c968bcfed6f1b51c9dd0ec3fad1654c2fa7f",
+    "d125d6c965bd488291b96ce5f8bee29e": "cea9c98891ea900b75081af77968c5c80aac315fdf69b0dfd4a6c1dc4cbf4527",
+    "d5f7bce2b24e491792e0aea6f9998b58": "6673d6f9ba159a7704c27061ef749d7423ac784668f947e0afdf06017d542288",
+    "d75353f260f84b379e47cbb15edc5c30": "c0ff14aa491710f5d7080a9eb648b908204c3fd0e2451d26d2c1a913c66e73f8",
+    "d78440c5030f4aeda0d31cf6e0f173b4": "320ea47f7ef0200e51529de9c747b41479055760056e06ada2c18a1d83de561c",
+    "db369c79d2244140843774b01688507a": "64c7448d8c8d6eae99f08e7460b1742fcdf4c84e4e0c30dab6e92c73f363eb93",
+    "dcfd4b8521b9464c85e79aa8b94f4524": "404eb59f535729dd48e6e23f276754924b34c33e81559326ef72299a29dad46c",
+    "dfe0d70ea4914b229441dd21e100928c": "5803a4f8cdd56d4a6dd6d43063b4d6d265807a82d18e1a46564084fb8ac6acee",
+    "e42bc7e89d5f458e8b21deb99c9e3e3c": "d01bebe7a5d314f5b5b960892ce924f50cc85552a59abab44ff8cdd36b4f567c",
+    "e6d38ef6de464f23afcf11d5437230da": "b0cbba5638ad69e0bbc129a4e976522e2c89ceb41563099cdd230bc91ddf148f",
+    "e799911703934f2fb91bb6b79f97efa7": "e76c637f75a1d9d793d0dfe09e4e17ad1d729b6ca47a56c4e1752edf78ab6e62",
+    "eb79370ddaf6442898cc4eed4d6ae33a": "4049b9d3c243da141f01f10398bffb9cd6ca546c5f26ac3631db0fb682a48b51",
+    "ecb588220ef440e28602ad75e36bf4f5": "6243ac162d6d2f092d2da378709bdd2a73fb00b8d05533e9e840c16c9313a919",
+    "ed09268c3cab4e6790456900c7fd14e0": "c42b66811fae91e008e1b2d19b7545474d119b44365ef3285701a0ff80e953ee",
+    "f2ea6f51d7ac4436bfe5812748c6d3ba": "c7d3d53c8d954d8dc47c1b7bdc1268410f1c187adf9b484549910e46d701ce28",
+    "f31498607d3448eb924fbe4a46384d65": "6cbfd82adfd7ab96928eb552faf1fc83fd86096fdba6a5d151416a603e4fa13e",
+    "f31e6fdd88aa4667b5616c1f714858bb": "8ed53f857f578c94451d6fc5585804edd4288ae58c7dcd4de1ec2804845aa678",
+    "f6114ac32bb04f20832408cf2eafa180": "9e4c67bafcb447d1a675f6a0f7548cc0a7b08c61d205f954c342d594cd07b1db",
+    "f7b030326314408ca1ffadefe03cd0f3": "7ff841d4412c13953166a7d720c6d5206bc650e8a240e590626cd4de928ecdac"
+  },
+  "results": {
+    "s48": {
+      "seed": 48,
+      "slope": 0.3333333333333333,
+      "goal": 0,
+      "m": 3,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        412,
+        0.4418028616971771
+      ],
+      "after": [
+        490,
+        0.2340862858322389
+      ],
+      "early": 1390,
+      "complete": 1968,
+      "deadline_changes": 1042,
+      "revisions": 690,
+      "flips": 1811,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 207,
+        "borrow": 81,
+        "cut": 630,
+        "invert": 1232
+      },
+      "weights": [
+        0.7144777057317132,
+        2.0,
+        1.0058971619087347,
+        2.0
+      ],
+      "flags": []
+    },
+    "h19": {
+      "flags": [],
+      "depth": 9,
+      "goal": 1,
+      "paths": 3072,
+      "flipped_by_lag": [
+        4608,
+        2048,
+        896,
+        384,
+        160,
+        64,
+        24,
+        8,
+        2
+      ]
+    },
+    "s39": {
+      "seed": 39,
+      "slope": 3,
+      "goal": 1,
+      "m": 1,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        438,
+        0.4147502357989104
+      ],
+      "after": [
+        486,
+        0.22890170570885132
+      ],
+      "early": 1589,
+      "complete": 1953,
+      "deadline_changes": 1068,
+      "revisions": 442,
+      "flips": 1048,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 938,
+        "borrow": 270,
+        "cut": 819,
+        "invert": 828
+      },
+      "weights": [
+        2.0,
+        0.7665655212739241,
+        2.0,
+        1.0185773165059466
+      ],
+      "flags": []
+    },
+    "h21": {
+      "flags": [],
+      "depth": 10,
+      "goal": 1,
+      "paths": 6144,
+      "flipped_by_lag": [
+        10240,
+        4608,
+        2048,
+        896,
+        384,
+        160,
+        64,
+        24,
+        8,
+        2
+      ]
+    },
+    "s23": {
+      "seed": 23,
+      "slope": 3,
+      "goal": 1,
+      "m": 3,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        442,
+        0.42371408342417816
+      ],
+      "after": [
+        493,
+        0.22027586514936867
+      ],
+      "early": 1486,
+      "complete": 1976,
+      "deadline_changes": 986,
+      "revisions": 594,
+      "flips": 1771,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 504,
+        "borrow": 207,
+        "cut": 1246,
+        "invert": 1237
+      },
+      "weights": [
+        1.9936559080609204,
+        0.8167275933226256,
+        2.0,
+        1.0455014495115516
+      ],
+      "flags": []
+    },
+    "s58": {
+      "seed": 58,
+      "slope": 2,
+      "goal": 0,
+      "m": 5,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        440,
+        0.42018995928977587
+      ],
+      "after": [
+        487,
+        0.2477725917665438
+      ],
+      "early": 1704,
+      "complete": 1918,
+      "deadline_changes": 1058,
+      "revisions": 244,
+      "flips": 1975,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 32,
+        "borrow": 16,
+        "cut": 236,
+        "invert": 1310
+      },
+      "weights": [
+        1.9790075096850581,
+        0.8762547370141951,
+        2.0,
+        1.534112074674434
+      ],
+      "flags": []
+    },
+    "s40": {
+      "seed": 40,
+      "slope": 0.3333333333333333,
+      "goal": 0,
+      "m": 2,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        427,
+        0.4415323008001543
+      ],
+      "after": [
+        492,
+        0.22898877134606133
+      ],
+      "early": 1384,
+      "complete": 1961,
+      "deadline_changes": 990,
+      "revisions": 691,
+      "flips": 1578,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 390,
+        "borrow": 145,
+        "cut": 517,
+        "invert": 1160
+      },
+      "weights": [
+        0.8395975589499747,
+        1.9867865027128377,
+        1.0940527695910727,
+        2.0
+      ],
+      "flags": []
+    },
+    "h20": {
+      "flags": [],
+      "depth": 10,
+      "goal": 0,
+      "paths": 6144,
+      "flipped_by_lag": [
+        10240,
+        4608,
+        2048,
+        896,
+        384,
+        160,
+        64,
+        24,
+        8,
+        2
+      ]
+    },
+    "h3": {
+      "flags": [],
+      "depth": 1,
+      "goal": 1,
+      "paths": 12,
+      "flipped_by_lag": [
+        2
+      ]
+    },
+    "s37": {
+      "seed": 37,
+      "slope": 0.5,
+      "goal": 1,
+      "m": 1,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        457,
+        0.4010032654639657
+      ],
+      "after": [
+        485,
+        0.22614503685527038
+      ],
+      "early": 1415,
+      "complete": 1931,
+      "deadline_changes": 1057,
+      "revisions": 662,
+      "flips": 1073,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 757,
+        "borrow": 221,
+        "cut": 729,
+        "invert": 848
+      },
+      "weights": [
+        0.7321561079107581,
+        1.9935237941666377,
+        1.3439795949503486,
+        2.0
+      ],
+      "flags": []
+    },
+    "s25": {
+      "seed": 25,
+      "slope": 0.5,
+      "goal": 0,
+      "m": 5,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        448,
+        0.4046356166320376
+      ],
+      "after": [
+        491,
+        0.24065327865976152
+      ],
+      "early": 1425,
+      "complete": 1921,
+      "deadline_changes": 1049,
+      "revisions": 670,
+      "flips": 1991,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 83,
+        "borrow": 47,
+        "cut": 653,
+        "invert": 1313
+      },
+      "weights": [
+        0.8314925223112912,
+        1.9539417633545566,
+        1.7413695965714173,
+        2.0
+      ],
+      "flags": []
+    },
+    "s53": {
+      "seed": 53,
+      "slope": 0.5,
+      "goal": 1,
+      "m": 3,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        450,
+        0.41532760026781673
+      ],
+      "after": [
+        485,
+        0.24570408487247183
+      ],
+      "early": 1649,
+      "complete": 1935,
+      "deadline_changes": 1024,
+      "revisions": 354,
+      "flips": 1801,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 634,
+        "borrow": 286,
+        "cut": 1478,
+        "invert": 1247
+      },
+      "weights": [
+        0.9012907481146076,
+        1.9397613756514034,
+        1.615511717006124,
+        1.97655234787185
+      ],
+      "flags": []
+    },
+    "s0": {
+      "seed": 0,
+      "slope": 0.3333333333333333,
+      "goal": 0,
+      "m": 1,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        433,
+        0.4235741028419761
+      ],
+      "after": [
+        481,
+        0.228519568924113
+      ],
+      "early": 1309,
+      "complete": 1948,
+      "deadline_changes": 1048,
+      "revisions": 801,
+      "flips": 1055,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 440,
+        "borrow": 110,
+        "cut": 404,
+        "invert": 846
+      },
+      "weights": [
+        0.5,
+        2.0,
+        1.0495136248592205,
+        2.0
+      ],
+      "flags": []
+    },
+    "h11": {
+      "flags": [],
+      "depth": 5,
+      "goal": 1,
+      "paths": 192,
+      "flipped_by_lag": [
+        160,
+        64,
+        24,
+        8,
+        2
+      ]
+    },
+    "s55": {
+      "seed": 55,
+      "slope": 3,
+      "goal": 1,
+      "m": 3,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        422,
+        0.4305539840238675
+      ],
+      "after": [
+        494,
+        0.2319173509421075
+      ],
+      "early": 1453,
+      "complete": 1959,
+      "deadline_changes": 1022,
+      "revisions": 606,
+      "flips": 1783,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 510,
+        "borrow": 219,
+        "cut": 1248,
+        "invert": 1234
+      },
+      "weights": [
+        1.9828074768909019,
+        0.8836075822179147,
+        1.981803943211791,
+        1.2725569609224348
+      ],
+      "flags": []
+    },
+    "s59": {
+      "seed": 59,
+      "slope": 3,
+      "goal": 0,
+      "m": 5,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        427,
+        0.4359588970188793
+      ],
+      "after": [
+        493,
+        0.22809158576886965
+      ],
+      "early": 1810,
+      "complete": 1954,
+      "deadline_changes": 1031,
+      "revisions": 158,
+      "flips": 1972,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 18,
+        "borrow": 8,
+        "cut": 153,
+        "invert": 1351
+      },
+      "weights": [
+        1.9938287001955137,
+        0.8105106937153632,
+        2.0,
+        1.1077920458437458
+      ],
+      "flags": []
+    },
+    "s36": {
+      "seed": 36,
+      "slope": 0.3333333333333333,
+      "goal": 1,
+      "m": 1,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        434,
+        0.42117498013145177
+      ],
+      "after": [
+        487,
+        0.23295212663230308
+      ],
+      "early": 1415,
+      "complete": 1964,
+      "deadline_changes": 1027,
+      "revisions": 673,
+      "flips": 1011,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 805,
+        "borrow": 207,
+        "cut": 659,
+        "invert": 819
+      },
+      "weights": [
+        0.7399836737899025,
+        2.0,
+        1.079343083634398,
+        2.0
+      ],
+      "flags": []
+    },
+    "s41": {
+      "seed": 41,
+      "slope": 0.5,
+      "goal": 0,
+      "m": 2,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        448,
+        0.4150941204147161
+      ],
+      "after": [
+        485,
+        0.2502182269409264
+      ],
+      "early": 1416,
+      "complete": 1936,
+      "deadline_changes": 991,
+      "revisions": 698,
+      "flips": 1495,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 352,
+        "borrow": 129,
+        "cut": 507,
+        "invert": 1115
+      },
+      "weights": [
+        0.8544049221935387,
+        2.0,
+        1.6925569474707785,
+        2.0
+      ],
+      "flags": []
+    },
+    "h17": {
+      "flags": [],
+      "depth": 8,
+      "goal": 1,
+      "paths": 1536,
+      "flipped_by_lag": [
+        2048,
+        896,
+        384,
+        160,
+        64,
+        24,
+        8,
+        2
+      ]
+    },
+    "s5": {
+      "seed": 5,
+      "slope": 0.5,
+      "goal": 1,
+      "m": 1,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        442,
+        0.4349342589558643
+      ],
+      "after": [
+        471,
+        0.25626164700162285
+      ],
+      "early": 1448,
+      "complete": 1939,
+      "deadline_changes": 1048,
+      "revisions": 639,
+      "flips": 1008,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 869,
+        "borrow": 228,
+        "cut": 688,
+        "invert": 809
+      },
+      "weights": [
+        0.5113906275437226,
+        2.0,
+        1.520486412340002,
+        2.0
+      ],
+      "flags": []
+    },
+    "s10": {
+      "seed": 10,
+      "slope": 2,
+      "goal": 0,
+      "m": 2,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        441,
+        0.41980523338173353
+      ],
+      "after": [
+        487,
+        0.24842400847638232
+      ],
+      "early": 1753,
+      "complete": 1932,
+      "deadline_changes": 1031,
+      "revisions": 207,
+      "flips": 1534,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 126,
+        "borrow": 50,
+        "cut": 165,
+        "invert": 1110
+      },
+      "weights": [
+        1.9787624668044592,
+        0.7798317434932136,
+        2.0,
+        1.6894215688114365
+      ],
+      "flags": []
+    },
+    "s44": {
+      "seed": 44,
+      "slope": 0.3333333333333333,
+      "goal": 1,
+      "m": 2,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        425,
+        0.43235236559967954
+      ],
+      "after": [
+        499,
+        0.22627073989658206
+      ],
+      "early": 1603,
+      "complete": 1960,
+      "deadline_changes": 1039,
+      "revisions": 449,
+      "flips": 1529,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 831,
+        "borrow": 291,
+        "cut": 1195,
+        "invert": 1095
+      },
+      "weights": [
+        0.8497280379280342,
+        1.9771140059370718,
+        1.16601180503861,
+        1.9977831851350636
+      ],
+      "flags": []
+    },
+    "s14": {
+      "seed": 14,
+      "slope": 2,
+      "goal": 1,
+      "m": 2,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        445,
+        0.4170245222300473
+      ],
+      "after": [
+        492,
+        0.24680595738070057
+      ],
+      "early": 1535,
+      "complete": 1939,
+      "deadline_changes": 1010,
+      "revisions": 534,
+      "flips": 1539,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 787,
+        "borrow": 286,
+        "cut": 1132,
+        "invert": 1117
+      },
+      "weights": [
+        1.976877365081766,
+        0.8771652887187767,
+        1.996082630925927,
+        1.6983003156440781
+      ],
+      "flags": []
+    },
+    "s9": {
+      "seed": 9,
+      "slope": 0.5,
+      "goal": 0,
+      "m": 2,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        441,
+        0.42882718062129904
+      ],
+      "after": [
+        485,
+        0.25187922299979837
+      ],
+      "early": 1401,
+      "complete": 1934,
+      "deadline_changes": 997,
+      "revisions": 695,
+      "flips": 1535,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 367,
+        "borrow": 124,
+        "cut": 512,
+        "invert": 1138
+      },
+      "weights": [
+        0.7536526434448174,
+        1.9688573517189223,
+        1.5183490567685045,
+        2.0
+      ],
+      "flags": []
+    },
+    "s7": {
+      "seed": 7,
+      "slope": 3,
+      "goal": 1,
+      "m": 1,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        421,
+        0.42372718532974224
+      ],
+      "after": [
+        497,
+        0.2152508282140475
+      ],
+      "early": 1621,
+      "complete": 1966,
+      "deadline_changes": 1014,
+      "revisions": 423,
+      "flips": 1026,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 948,
+        "borrow": 256,
+        "cut": 820,
+        "invert": 826
+      },
+      "weights": [
+        1.970772248471185,
+        0.8326359443991167,
+        1.9810266007830348,
+        1.0349943137837003
+      ],
+      "flags": []
+    },
+    "s31": {
+      "seed": 31,
+      "slope": 3,
+      "goal": 1,
+      "m": 5,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        429,
+        0.4472565118647924
+      ],
+      "after": [
+        498,
+        0.22146259805025204
+      ],
+      "early": 1424,
+      "complete": 1968,
+      "deadline_changes": 995,
+      "revisions": 642,
+      "flips": 1983,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 145,
+        "borrow": 63,
+        "cut": 1365,
+        "invert": 1347
+      },
+      "weights": [
+        1.9528320163863522,
+        0.8241940132334507,
+        1.9918357705670444,
+        1.10712356536341
+      ],
+      "flags": []
+    },
+    "s29": {
+      "seed": 29,
+      "slope": 0.5,
+      "goal": 1,
+      "m": 5,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        456,
+        0.4171297725442958
+      ],
+      "after": [
+        486,
+        0.24798682577384665
+      ],
+      "early": 1694,
+      "complete": 1931,
+      "deadline_changes": 1015,
+      "revisions": 259,
+      "flips": 1987,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 195,
+        "borrow": 99,
+        "cut": 1737,
+        "invert": 1354
+      },
+      "weights": [
+        0.8276902638834237,
+        1.988977140307069,
+        1.5955830900738528,
+        2.0
+      ],
+      "flags": []
+    },
+    "h8": {
+      "flags": [],
+      "depth": 4,
+      "goal": 0,
+      "paths": 96,
+      "flipped_by_lag": [
+        64,
+        24,
+        8,
+        2
+      ]
+    },
+    "s45": {
+      "seed": 45,
+      "slope": 0.5,
+      "goal": 1,
+      "m": 2,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        447,
+        0.4374344273633523
+      ],
+      "after": [
+        484,
+        0.26451430904405315
+      ],
+      "early": 1579,
+      "complete": 1941,
+      "deadline_changes": 1031,
+      "revisions": 456,
+      "flips": 1499,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 884,
+        "borrow": 335,
+        "cut": 1168,
+        "invert": 1081
+      },
+      "weights": [
+        0.9177110183372514,
+        1.9999336730265407,
+        1.5003783464745348,
+        2.0
+      ],
+      "flags": []
+    },
+    "s21": {
+      "seed": 21,
+      "slope": 0.5,
+      "goal": 1,
+      "m": 3,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        459,
+        0.4073594074089491
+      ],
+      "after": [
+        480,
+        0.25339489941859583
+      ],
+      "early": 1667,
+      "complete": 1948,
+      "deadline_changes": 984,
+      "revisions": 327,
+      "flips": 1814,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 564,
+        "borrow": 232,
+        "cut": 1522,
+        "invert": 1271
+      },
+      "weights": [
+        0.7026504651730199,
+        1.9759771296850768,
+        1.6168149638831977,
+        1.9936402437796839
+      ],
+      "flags": []
+    },
+    "h18": {
+      "flags": [],
+      "depth": 9,
+      "goal": 0,
+      "paths": 3072,
+      "flipped_by_lag": [
+        4608,
+        2048,
+        896,
+        384,
+        160,
+        64,
+        24,
+        8,
+        2
+      ]
+    },
+    "s35": {
+      "seed": 35,
+      "slope": 3,
+      "goal": 0,
+      "m": 1,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        430,
+        0.4259892804021099
+      ],
+      "after": [
+        494,
+        0.2326838322974813
+      ],
+      "early": 1881,
+      "complete": 1976,
+      "deadline_changes": 1010,
+      "revisions": 111,
+      "flips": 1024,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 77,
+        "borrow": 17,
+        "cut": 55,
+        "invert": 826
+      },
+      "weights": [
+        1.9721045814791727,
+        0.8680695307047397,
+        2.0,
+        1.2301154599363413
+      ],
+      "flags": []
+    },
+    "s54": {
+      "seed": 54,
+      "slope": 2,
+      "goal": 1,
+      "m": 3,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        446,
+        0.4302524042412256
+      ],
+      "after": [
+        504,
+        0.2659830855477067
+      ],
+      "early": 1480,
+      "complete": 1947,
+      "deadline_changes": 1006,
+      "revisions": 591,
+      "flips": 1791,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 502,
+        "borrow": 215,
+        "cut": 1282,
+        "invert": 1257
+      },
+      "weights": [
+        1.865455388814565,
+        0.9037634644907657,
+        1.9931200946534398,
+        1.8271536063410583
+      ],
+      "flags": []
+    },
+    "s26": {
+      "seed": 26,
+      "slope": 2,
+      "goal": 0,
+      "m": 5,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        450,
+        0.42512059121966045
+      ],
+      "after": [
+        477,
+        0.26257893525475307
+      ],
+      "early": 1735,
+      "complete": 1926,
+      "deadline_changes": 1033,
+      "revisions": 213,
+      "flips": 1964,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 25,
+        "borrow": 11,
+        "cut": 204,
+        "invert": 1321
+      },
+      "weights": [
+        1.9433709796223793,
+        0.813903437829229,
+        2.0,
+        1.5914909240572226
+      ],
+      "flags": []
+    },
+    "s47": {
+      "seed": 47,
+      "slope": 3,
+      "goal": 1,
+      "m": 2,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        410,
+        0.4429311632100635
+      ],
+      "after": [
+        486,
+        0.23613083734118445
+      ],
+      "early": 1483,
+      "complete": 1960,
+      "deadline_changes": 1037,
+      "revisions": 567,
+      "flips": 1551,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 790,
+        "borrow": 304,
+        "cut": 1119,
+        "invert": 1111
+      },
+      "weights": [
+        1.997529094781223,
+        0.717143003686569,
+        2.0,
+        0.9803484899921194
+      ],
+      "flags": []
+    },
+    "s50": {
+      "seed": 50,
+      "slope": 2,
+      "goal": 0,
+      "m": 3,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        445,
+        0.4228460234084258
+      ],
+      "after": [
+        488,
+        0.26179313302467444
+      ],
+      "early": 1747,
+      "complete": 1935,
+      "deadline_changes": 991,
+      "revisions": 206,
+      "flips": 1788,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 91,
+        "borrow": 44,
+        "cut": 179,
+        "invert": 1253
+      },
+      "weights": [
+        1.919347322073046,
+        0.9987194760577555,
+        2.0,
+        1.635732204234523
+      ],
+      "flags": []
+    },
+    "s57": {
+      "seed": 57,
+      "slope": 0.5,
+      "goal": 0,
+      "m": 5,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        454,
+        0.41811363402300045
+      ],
+      "after": [
+        494,
+        0.2465147264002611
+      ],
+      "early": 1463,
+      "complete": 1936,
+      "deadline_changes": 1006,
+      "revisions": 621,
+      "flips": 1971,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 77,
+        "borrow": 35,
+        "cut": 603,
+        "invert": 1354
+      },
+      "weights": [
+        0.8280132484263012,
+        1.984113292116761,
+        1.6422417238028262,
+        1.993874351098077
+      ],
+      "flags": []
+    },
+    "tests": {
+      "tests": 4,
+      "flags": [
+        [
+          "foundations.agency.deliberation.test_learner.Monitor.test_backprop",
+          "Traceback (most recent call last):\n  File \"/project/foundations/agency/deliberation/test_learner.py\", line 33, in test_backprop\n    self.assertAlmostEqual((w[i]-delta[i])/lab.RATE,\nAssertionError: 0.10464675917517141 != 1.0464675918031574e-06 within 8 places (0.10464571270757961 difference)\n"
+        ]
+      ]
+    },
+    "s51": {
+      "seed": 51,
+      "slope": 3,
+      "goal": 0,
+      "m": 3,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        439,
+        0.42807839542824705
+      ],
+      "after": [
+        495,
+        0.22490160480635984
+      ],
+      "early": 1823,
+      "complete": 1977,
+      "deadline_changes": 1006,
+      "revisions": 158,
+      "flips": 1787,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 66,
+        "borrow": 29,
+        "cut": 138,
+        "invert": 1243
+      },
+      "weights": [
+        2.0,
+        0.9560474613860319,
+        2.0,
+        1.1806051116818332
+      ],
+      "flags": []
+    },
+    "s42": {
+      "seed": 42,
+      "slope": 2,
+      "goal": 0,
+      "m": 2,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        456,
+        0.4085164576080235
+      ],
+      "after": [
+        492,
+        0.23728735696568007
+      ],
+      "early": 1766,
+      "complete": 1951,
+      "deadline_changes": 1031,
+      "revisions": 211,
+      "flips": 1554,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 124,
+        "borrow": 48,
+        "cut": 154,
+        "invert": 1114
+      },
+      "weights": [
+        1.9550055433501046,
+        0.7812117843485624,
+        2.0,
+        1.7297268826204522
+      ],
+      "flags": []
+    },
+    "h16": {
+      "flags": [],
+      "depth": 8,
+      "goal": 0,
+      "paths": 1536,
+      "flipped_by_lag": [
+        2048,
+        896,
+        384,
+        160,
+        64,
+        24,
+        8,
+        2
+      ]
+    },
+    "s12": {
+      "seed": 12,
+      "slope": 0.3333333333333333,
+      "goal": 1,
+      "m": 2,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        426,
+        0.430950419491668
+      ],
+      "after": [
+        484,
+        0.23233760905156137
+      ],
+      "early": 1577,
+      "complete": 1942,
+      "deadline_changes": 1079,
+      "revisions": 439,
+      "flips": 1555,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 867,
+        "borrow": 343,
+        "cut": 1234,
+        "invert": 1098
+      },
+      "weights": [
+        0.783464498632126,
+        1.9986198301048654,
+        1.154673513729445,
+        2.0
+      ],
+      "flags": []
+    },
+    "s30": {
+      "seed": 30,
+      "slope": 2,
+      "goal": 1,
+      "m": 5,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        444,
+        0.41226564545221334
+      ],
+      "after": [
+        486,
+        0.2438847302203951
+      ],
+      "early": 1437,
+      "complete": 1938,
+      "deadline_changes": 1038,
+      "revisions": 655,
+      "flips": 1992,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 145,
+        "borrow": 71,
+        "cut": 1355,
+        "invert": 1327
+      },
+      "weights": [
+        1.9963182488666744,
+        0.7669766830118061,
+        2.0,
+        1.606936978373713
+      ],
+      "flags": []
+    },
+    "s13": {
+      "seed": 13,
+      "slope": 0.5,
+      "goal": 1,
+      "m": 2,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        453,
+        0.4177860828595788
+      ],
+      "after": [
+        482,
+        0.24665313469562777
+      ],
+      "early": 1598,
+      "complete": 1935,
+      "deadline_changes": 1001,
+      "revisions": 443,
+      "flips": 1555,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 814,
+        "borrow": 293,
+        "cut": 1206,
+        "invert": 1132
+      },
+      "weights": [
+        0.7545784499798767,
+        1.9859428579006582,
+        1.5835240322285176,
+        1.9914966744381526
+      ],
+      "flags": []
+    },
+    "s63": {
+      "seed": 63,
+      "slope": 3,
+      "goal": 1,
+      "m": 5,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        428,
+        0.4274626998982674
+      ],
+      "after": [
+        490,
+        0.23193610667066542
+      ],
+      "early": 1425,
+      "complete": 1966,
+      "deadline_changes": 1028,
+      "revisions": 655,
+      "flips": 1980,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 126,
+        "borrow": 55,
+        "cut": 1351,
+        "invert": 1339
+      },
+      "weights": [
+        1.945415213096344,
+        0.8282906608492616,
+        2.0,
+        1.1247280201247636
+      ],
+      "flags": []
+    },
+    "s22": {
+      "seed": 22,
+      "slope": 2,
+      "goal": 1,
+      "m": 3,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        452,
+        0.41275070517132817
+      ],
+      "after": [
+        488,
+        0.2516662479101098
+      ],
+      "early": 1489,
+      "complete": 1929,
+      "deadline_changes": 1017,
+      "revisions": 592,
+      "flips": 1796,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 568,
+        "borrow": 265,
+        "cut": 1275,
+        "invert": 1252
+      },
+      "weights": [
+        1.9454610924547262,
+        0.8581566945176642,
+        1.9929586506840424,
+        1.7507252631333734
+      ],
+      "flags": []
+    },
+    "h2": {
+      "flags": [],
+      "depth": 1,
+      "goal": 0,
+      "paths": 12,
+      "flipped_by_lag": [
+        2
+      ]
+    },
+    "s49": {
+      "seed": 49,
+      "slope": 0.5,
+      "goal": 0,
+      "m": 3,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        451,
+        0.4077547179481137
+      ],
+      "after": [
+        476,
+        0.2479662065317354
+      ],
+      "early": 1425,
+      "complete": 1939,
+      "deadline_changes": 1006,
+      "revisions": 668,
+      "flips": 1813,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 255,
+        "borrow": 118,
+        "cut": 596,
+        "invert": 1262
+      },
+      "weights": [
+        0.6719328272642642,
+        2.0,
+        1.618866524202672,
+        2.0
+      ],
+      "flags": []
+    },
+    "s27": {
+      "seed": 27,
+      "slope": 3,
+      "goal": 0,
+      "m": 5,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        408,
+        0.44195654888271985
+      ],
+      "after": [
+        490,
+        0.2307482247661815
+      ],
+      "early": 1785,
+      "complete": 1961,
+      "deadline_changes": 1035,
+      "revisions": 196,
+      "flips": 1981,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 14,
+        "borrow": 6,
+        "cut": 192,
+        "invert": 1337
+      },
+      "weights": [
+        2.0,
+        0.6666967565607544,
+        2.0,
+        1.1487247827039195
+      ],
+      "flags": []
+    },
+    "h5": {
+      "flags": [],
+      "depth": 2,
+      "goal": 1,
+      "paths": 24,
+      "flipped_by_lag": [
+        8,
+        2
+      ]
+    },
+    "s3": {
+      "seed": 3,
+      "slope": 3,
+      "goal": 0,
+      "m": 1,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        415,
+        0.4370781777974014
+      ],
+      "after": [
+        488,
+        0.23232310282932223
+      ],
+      "early": 1865,
+      "complete": 1967,
+      "deadline_changes": 988,
+      "revisions": 112,
+      "flips": 1034,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 68,
+        "borrow": 21,
+        "cut": 59,
+        "invert": 825
+      },
+      "weights": [
+        2.0,
+        0.7788684013535215,
+        2.0,
+        1.0207287982360018
+      ],
+      "flags": []
+    },
+    "s43": {
+      "seed": 43,
+      "slope": 3,
+      "goal": 0,
+      "m": 2,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        427,
+        0.4319711820040026
+      ],
+      "after": [
+        492,
+        0.2336209520270588
+      ],
+      "early": 1855,
+      "complete": 1959,
+      "deadline_changes": 997,
+      "revisions": 112,
+      "flips": 1514,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 58,
+        "borrow": 17,
+        "cut": 80,
+        "invert": 1117
+      },
+      "weights": [
+        1.9894634929805897,
+        0.7739127171309598,
+        2.0,
+        1.2305470924459938
+      ],
+      "flags": []
+    },
+    "h10": {
+      "flags": [],
+      "depth": 5,
+      "goal": 0,
+      "paths": 192,
+      "flipped_by_lag": [
+        160,
+        64,
+        24,
+        8,
+        2
+      ]
+    },
+    "s20": {
+      "seed": 20,
+      "slope": 0.3333333333333333,
+      "goal": 1,
+      "m": 3,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        424,
+        0.43240881048296687
+      ],
+      "after": [
+        491,
+        0.22027011174403607
+      ],
+      "early": 1679,
+      "complete": 1958,
+      "deadline_changes": 1050,
+      "revisions": 331,
+      "flips": 1804,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 598,
+        "borrow": 264,
+        "cut": 1511,
+        "invert": 1241
+      },
+      "weights": [
+        0.6721383088622037,
+        2.0,
+        1.0983773071487366,
+        2.0
+      ],
+      "flags": []
+    },
+    "h7": {
+      "flags": [],
+      "depth": 3,
+      "goal": 1,
+      "paths": 48,
+      "flipped_by_lag": [
+        24,
+        8,
+        2
+      ]
+    },
+    "h15": {
+      "flags": [],
+      "depth": 7,
+      "goal": 1,
+      "paths": 768,
+      "flipped_by_lag": [
+        896,
+        384,
+        160,
+        64,
+        24,
+        8,
+        2
+      ]
+    },
+    "s60": {
+      "seed": 60,
+      "slope": 0.3333333333333333,
+      "goal": 1,
+      "m": 5,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        419,
+        0.4373052262759733
+      ],
+      "after": [
+        494,
+        0.24036546396155975
+      ],
+      "early": 1787,
+      "complete": 1969,
+      "deadline_changes": 1004,
+      "revisions": 208,
+      "flips": 1999,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 197,
+        "borrow": 85,
+        "cut": 1792,
+        "invert": 1349
+      },
+      "weights": [
+        0.8569544524268681,
+        1.985240565702277,
+        1.1672587172738298,
+        1.9862445997670057
+      ],
+      "flags": []
+    },
+    "s4": {
+      "seed": 4,
+      "slope": 0.3333333333333333,
+      "goal": 1,
+      "m": 1,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        425,
+        0.42893543438440435
+      ],
+      "after": [
+        483,
+        0.2350453915026186
+      ],
+      "early": 1412,
+      "complete": 1973,
+      "deadline_changes": 1008,
+      "revisions": 651,
+      "flips": 1028,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 735,
+        "borrow": 181,
+        "cut": 677,
+        "invert": 822
+      },
+      "weights": [
+        0.7634558028607817,
+        1.9865681867234284,
+        1.031834287377854,
+        1.995038773643153
+      ],
+      "flags": []
+    },
+    "h9": {
+      "flags": [],
+      "depth": 4,
+      "goal": 1,
+      "paths": 96,
+      "flipped_by_lag": [
+        64,
+        24,
+        8,
+        2
+      ]
+    },
+    "h14": {
+      "flags": [],
+      "depth": 7,
+      "goal": 0,
+      "paths": 768,
+      "flipped_by_lag": [
+        896,
+        384,
+        160,
+        64,
+        24,
+        8,
+        2
+      ]
+    },
+    "s56": {
+      "seed": 56,
+      "slope": 0.3333333333333333,
+      "goal": 0,
+      "m": 5,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        413,
+        0.43435577157952726
+      ],
+      "after": [
+        499,
+        0.21113612755298553
+      ],
+      "early": 1425,
+      "complete": 1964,
+      "deadline_changes": 1005,
+      "revisions": 659,
+      "flips": 1982,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 79,
+        "borrow": 42,
+        "cut": 645,
+        "invert": 1329
+      },
+      "weights": [
+        0.7806223935614941,
+        1.9821187549500225,
+        0.933135708025612,
+        1.975676040409092
+      ],
+      "flags": []
+    },
+    "s38": {
+      "seed": 38,
+      "slope": 2,
+      "goal": 1,
+      "m": 1,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        454,
+        0.4051779469043352
+      ],
+      "after": [
+        475,
+        0.2421298165067719
+      ],
+      "early": 1576,
+      "complete": 1928,
+      "deadline_changes": 1012,
+      "revisions": 446,
+      "flips": 1028,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 914,
+        "borrow": 232,
+        "cut": 810,
+        "invert": 818
+      },
+      "weights": [
+        2.0,
+        0.5794884523775158,
+        2.0,
+        1.562403473870101
+      ],
+      "flags": []
+    },
+    "h4": {
+      "flags": [],
+      "depth": 2,
+      "goal": 0,
+      "paths": 24,
+      "flipped_by_lag": [
+        8,
+        2
+      ]
+    },
+    "h6": {
+      "flags": [],
+      "depth": 3,
+      "goal": 0,
+      "paths": 48,
+      "flipped_by_lag": [
+        24,
+        8,
+        2
+      ]
+    },
+    "s2": {
+      "seed": 2,
+      "slope": 2,
+      "goal": 0,
+      "m": 1,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        453,
+        0.41511636112048267
+      ],
+      "after": [
+        474,
+        0.2540729208775317
+      ],
+      "early": 1753,
+      "complete": 1905,
+      "deadline_changes": 1098,
+      "revisions": 164,
+      "flips": 1001,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 77,
+        "borrow": 18,
+        "cut": 73,
+        "invert": 806
+      },
+      "weights": [
+        1.8870010090987976,
+        0.7139712564837333,
+        1.9711723496861266,
+        1.416329348607836
+      ],
+      "flags": []
+    },
+    "s62": {
+      "seed": 62,
+      "slope": 2,
+      "goal": 1,
+      "m": 5,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        455,
+        0.41333608771061714
+      ],
+      "after": [
+        484,
+        0.24918858997796486
+      ],
+      "early": 1456,
+      "complete": 1924,
+      "deadline_changes": 1038,
+      "revisions": 630,
+      "flips": 1988,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 138,
+        "borrow": 71,
+        "cut": 1373,
+        "invert": 1328
+      },
+      "weights": [
+        1.954769804019483,
+        0.89623768922528,
+        2.0,
+        1.5189449662507089
+      ],
+      "flags": []
+    },
+    "s34": {
+      "seed": 34,
+      "slope": 2,
+      "goal": 0,
+      "m": 1,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        440,
+        0.42997540772418724
+      ],
+      "after": [
+        483,
+        0.2559414266485615
+      ],
+      "early": 1763,
+      "complete": 1938,
+      "deadline_changes": 1070,
+      "revisions": 191,
+      "flips": 1034,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 111,
+        "borrow": 23,
+        "cut": 89,
+        "invert": 814
+      },
+      "weights": [
+        1.9537269508742083,
+        0.8300888256801222,
+        1.9951101178145831,
+        1.53924434347962
+      ],
+      "flags": []
+    },
+    "s19": {
+      "seed": 19,
+      "slope": 3,
+      "goal": 0,
+      "m": 3,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        427,
+        0.43279628557577254
+      ],
+      "after": [
+        491,
+        0.22835770253056956
+      ],
+      "early": 1830,
+      "complete": 1956,
+      "deadline_changes": 1052,
+      "revisions": 134,
+      "flips": 1790,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 70,
+        "borrow": 45,
+        "cut": 118,
+        "invert": 1246
+      },
+      "weights": [
+        2.0,
+        0.7660116958451683,
+        2.0,
+        1.0003730387234644
+      ],
+      "flags": []
+    },
+    "s18": {
+      "seed": 18,
+      "slope": 2,
+      "goal": 0,
+      "m": 3,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        445,
+        0.4213018529811148
+      ],
+      "after": [
+        488,
+        0.24907117893349057
+      ],
+      "early": 1724,
+      "complete": 1921,
+      "deadline_changes": 1039,
+      "revisions": 223,
+      "flips": 1792,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 72,
+        "borrow": 29,
+        "cut": 191,
+        "invert": 1244
+      },
+      "weights": [
+        1.964312715918614,
+        0.7849269490370133,
+        1.9762558078939563,
+        1.6275321584755165
+      ],
+      "flags": []
+    },
+    "h13": {
+      "flags": [],
+      "depth": 6,
+      "goal": 1,
+      "paths": 384,
+      "flipped_by_lag": [
+        384,
+        160,
+        64,
+        24,
+        8,
+        2
+      ]
+    },
+    "s16": {
+      "seed": 16,
+      "slope": 0.3333333333333333,
+      "goal": 0,
+      "m": 3,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        433,
+        0.42880957140660814
+      ],
+      "after": [
+        496,
+        0.2211349545508721
+      ],
+      "early": 1397,
+      "complete": 1962,
+      "deadline_changes": 1016,
+      "revisions": 677,
+      "flips": 1795,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 276,
+        "borrow": 119,
+        "cut": 588,
+        "invert": 1264
+      },
+      "weights": [
+        0.7533973006904979,
+        2.0,
+        1.2090434435372608,
+        2.0
+      ],
+      "flags": []
+    },
+    "s15": {
+      "seed": 15,
+      "slope": 3,
+      "goal": 1,
+      "m": 2,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        436,
+        0.4238585055737957
+      ],
+      "after": [
+        478,
+        0.2453787100674046
+      ],
+      "early": 1511,
+      "complete": 1973,
+      "deadline_changes": 1027,
+      "revisions": 538,
+      "flips": 1565,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 794,
+        "borrow": 313,
+        "cut": 1152,
+        "invert": 1140
+      },
+      "weights": [
+        1.9897347571345299,
+        0.8633260796030185,
+        1.9962786551157137,
+        0.9500987081956388
+      ],
+      "flags": []
+    },
+    "s33": {
+      "seed": 33,
+      "slope": 0.5,
+      "goal": 0,
+      "m": 1,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        446,
+        0.4252005793120275
+      ],
+      "after": [
+        476,
+        0.2651142642960671
+      ],
+      "early": 1371,
+      "complete": 1934,
+      "deadline_changes": 1023,
+      "revisions": 753,
+      "flips": 1027,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 432,
+        "borrow": 97,
+        "cut": 380,
+        "invert": 823
+      },
+      "weights": [
+        0.8439735514624876,
+        1.8942516658536108,
+        1.496083612830677,
+        1.9878939997039982
+      ],
+      "flags": []
+    },
+    "s32": {
+      "seed": 32,
+      "slope": 0.3333333333333333,
+      "goal": 0,
+      "m": 1,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        422,
+        0.43676787589976207
+      ],
+      "after": [
+        491,
+        0.22761164140752574
+      ],
+      "early": 1295,
+      "complete": 1962,
+      "deadline_changes": 1037,
+      "revisions": 801,
+      "flips": 1005,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 434,
+        "borrow": 93,
+        "cut": 382,
+        "invert": 814
+      },
+      "weights": [
+        0.7327150026464481,
+        1.9836546813248932,
+        0.9409031126910361,
+        2.0
+      ],
+      "flags": []
+    },
+    "s6": {
+      "seed": 6,
+      "slope": 2,
+      "goal": 1,
+      "m": 1,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        451,
+        0.4169680462055449
+      ],
+      "after": [
+        493,
+        0.25010171441126333
+      ],
+      "early": 1610,
+      "complete": 1932,
+      "deadline_changes": 1011,
+      "revisions": 408,
+      "flips": 1031,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 948,
+        "borrow": 231,
+        "cut": 822,
+        "invert": 828
+      },
+      "weights": [
+        1.9546531835617058,
+        0.8761072380853675,
+        1.9652697189506207,
+        1.6794975628986584
+      ],
+      "flags": []
+    },
+    "s17": {
+      "seed": 17,
+      "slope": 0.5,
+      "goal": 0,
+      "m": 3,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        452,
+        0.4184437839744065
+      ],
+      "after": [
+        484,
+        0.24163244846374357
+      ],
+      "early": 1443,
+      "complete": 1937,
+      "deadline_changes": 1014,
+      "revisions": 650,
+      "flips": 1810,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 222,
+        "borrow": 96,
+        "cut": 581,
+        "invert": 1250
+      },
+      "weights": [
+        0.6310453716198311,
+        2.0,
+        1.5499312520038244,
+        2.0
+      ],
+      "flags": []
+    },
+    "s28": {
+      "seed": 28,
+      "slope": 0.3333333333333333,
+      "goal": 1,
+      "m": 5,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        430,
+        0.4294292881977816
+      ],
+      "after": [
+        490,
+        0.22466959742967021
+      ],
+      "early": 1810,
+      "complete": 1970,
+      "deadline_changes": 995,
+      "revisions": 184,
+      "flips": 1991,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 198,
+        "borrow": 89,
+        "cut": 1814,
+        "invert": 1338
+      },
+      "weights": [
+        0.6922553464730441,
+        2.0,
+        1.1019123845687209,
+        2.0
+      ],
+      "flags": []
+    },
+    "s61": {
+      "seed": 61,
+      "slope": 0.5,
+      "goal": 1,
+      "m": 5,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        456,
+        0.41751364275840436
+      ],
+      "after": [
+        485,
+        0.2605764080284359
+      ],
+      "early": 1707,
+      "complete": 1954,
+      "deadline_changes": 1007,
+      "revisions": 277,
+      "flips": 1987,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 204,
+        "borrow": 99,
+        "cut": 1714,
+        "invert": 1351
+      },
+      "weights": [
+        0.9275299290946099,
+        1.9350057278175534,
+        1.620171323674615,
+        1.9673332597679272
+      ],
+      "flags": []
+    },
+    "s11": {
+      "seed": 11,
+      "slope": 3,
+      "goal": 0,
+      "m": 2,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        434,
+        0.42147038182307633
+      ],
+      "after": [
+        488,
+        0.2259732083406833
+      ],
+      "early": 1840,
+      "complete": 1965,
+      "deadline_changes": 1070,
+      "revisions": 129,
+      "flips": 1559,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 77,
+        "borrow": 30,
+        "cut": 93,
+        "invert": 1121
+      },
+      "weights": [
+        1.9977948905285727,
+        0.7993925702875451,
+        2.0,
+        1.1020487216143375
+      ],
+      "flags": []
+    },
+    "s8": {
+      "seed": 8,
+      "slope": 0.3333333333333333,
+      "goal": 0,
+      "m": 2,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        438,
+        0.4218401678244919
+      ],
+      "after": [
+        493,
+        0.21684630095016352
+      ],
+      "early": 1394,
+      "complete": 1967,
+      "deadline_changes": 1011,
+      "revisions": 699,
+      "flips": 1556,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 342,
+        "borrow": 125,
+        "cut": 538,
+        "invert": 1136
+      },
+      "weights": [
+        0.7993585758969979,
+        1.9772542543851748,
+        1.1149208412339402,
+        2.0
+      ],
+      "flags": []
+    },
+    "h12": {
+      "flags": [],
+      "depth": 6,
+      "goal": 0,
+      "paths": 384,
+      "flipped_by_lag": [
+        384,
+        160,
+        64,
+        24,
+        8,
+        2
+      ]
+    },
+    "s46": {
+      "seed": 46,
+      "slope": 2,
+      "goal": 1,
+      "m": 2,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        439,
+        0.4272155581270947
+      ],
+      "after": [
+        477,
+        0.26110885236731984
+      ],
+      "early": 1505,
+      "complete": 1948,
+      "deadline_changes": 1037,
+      "revisions": 549,
+      "flips": 1538,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 726,
+        "borrow": 265,
+        "cut": 1126,
+        "invert": 1117
+      },
+      "weights": [
+        1.9989270194429072,
+        0.6413753981230723,
+        1.998925262975703,
+        1.5563224577367885
+      ],
+      "flags": []
+    },
+    "s52": {
+      "seed": 52,
+      "slope": 0.3333333333333333,
+      "goal": 1,
+      "m": 3,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        419,
+        0.43855356352530517
+      ],
+      "after": [
+        483,
+        0.23707398684893943
+      ],
+      "early": 1734,
+      "complete": 1984,
+      "deadline_changes": 994,
+      "revisions": 282,
+      "flips": 1780,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 625,
+        "borrow": 263,
+        "cut": 1537,
+        "invert": 1241
+      },
+      "weights": [
+        0.719544343842893,
+        1.9869304034909256,
+        0.9688047702482184,
+        2.0
+      ],
+      "flags": []
+    },
+    "s24": {
+      "seed": 24,
+      "slope": 0.3333333333333333,
+      "goal": 0,
+      "m": 5,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        420,
+        0.4336370424743059
+      ],
+      "after": [
+        506,
+        0.21134707919732784
+      ],
+      "early": 1414,
+      "complete": 1938,
+      "deadline_changes": 1056,
+      "revisions": 676,
+      "flips": 1995,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 84,
+        "borrow": 49,
+        "cut": 663,
+        "invert": 1318
+      },
+      "weights": [
+        0.7313474196351855,
+        1.9887416116575458,
+        1.2687383745006477,
+        2.0
+      ],
+      "flags": []
+    },
+    "s1": {
+      "seed": 1,
+      "slope": 0.5,
+      "goal": 0,
+      "m": 1,
+      "rounds": 2048,
+      "held": 512,
+      "before": [
+        446,
+        0.4182552802120386
+      ],
+      "after": [
+        486,
+        0.2489873035029062
+      ],
+      "early": 1389,
+      "complete": 1937,
+      "deadline_changes": 1037,
+      "revisions": 732,
+      "flips": 1073,
+      "sensitive": 2048,
+      "route_diff": {
+        "live": 0,
+        "bypass": 0,
+        "opposite": 2048,
+        "raw": 0,
+        "donor": 427,
+        "borrow": 118,
+        "cut": 391,
+        "invert": 844
+      },
+      "weights": [
+        0.8513129854301851,
+        1.9485592943444243,
+        1.639473858779864,
+        1.9914890546126276
+      ],
+      "flags": []
+    }
+  },
+  "audit": {
+    "flags": [
+      "tests"
+    ],
+    "tests": 4,
+    "totals": {
+      "rounds": 131072,
+      "held": 32768,
+      "early": 100829,
+      "complete": 124725,
+      "deadline_changes": 65577,
+      "revisions": 29456,
+      "flips": 101626,
+      "sensitive": 131072
+    },
+    "held_hits": {
+      "before": 27995,
+      "after": 31222
+    },
+    "differences": {
+      "live": 0,
+      "bypass": 0,
+      "opposite": 131072,
+      "raw": 0,
+      "donor": 24833,
+      "borrow": 8779,
+      "cut": 49725,
+      "invert": 72438
+    },
+    "exhaustive": 24552,
+    "longest": {
+      "flags": [],
+      "depth": 10,
+      "goal": 1,
+      "paths": 6144,
+      "flipped_by_lag": [
+        10240,
+        4608,
+        2048,
+        896,
+        384,
+        160,
+        64,
+        24,
+        8,
+        2
+      ]
+    }
+  },
+  "flags": {
+    "tests": [
+      [
+        "foundations.agency.deliberation.test_learner.Monitor.test_backprop",
+        "Traceback (most recent call last):\n  File \"/project/foundations/agency/deliberation/test_learner.py\", line 33, in test_backprop\n    self.assertAlmostEqual((w[i]-delta[i])/lab.RATE,\nAssertionError: 0.10464675917517141 != 1.0464675918031574e-06 within 8 places (0.10464571270757961 difference)\n"
+      ]
+    ],
+    "review": [
+      "tests"
+    ]
+  }
+}
