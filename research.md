@@ -26,6 +26,8 @@ Three outcomes are worth pursuing. A preferred order might be indispensable and 
 
 [Which simulations can we rule out?](simulator/candidates/README.md) starts with two such tests. A second light path distinguishes changes in a clock from changes in a ruler. A third detector exposes a proposed connection that two detectors alone could miss. We state the cost of each alternative before pruning and [reserve new observations](cosmology/expansion_rate/acoustic/reservation.md) for a separate test.
 
+A [clock pushed by radiation](foundations/present/launch/README.md) poses a further question. How does an observer know it is still comparing the same clock? At nearly equal final speeds, a short push changes the internal oscillation and the width far more than a gradual push. In a second experiment, the concentrated clock can move one way while the total momentum of its matter points the other. The simulator can inspect all the matter. An observer has to say which part its instrument follows.
+
 ## The universal physics simulator
 
 Our central project is to build an [executable theory of physics](simulator/programme.md). We propose that the same local exchanges that change matter should also explain what a clock counts, how a body moves and what a detector receives. A candidate mechanism must account for conserved quantities, reproduce established measurements and make predictions that can distinguish it from alternative explanations.

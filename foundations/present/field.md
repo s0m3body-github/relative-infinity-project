@@ -29,6 +29,8 @@ $$
 
 Compare the same member of the family at each speed. One way to fix it is conserved charge. The density proportional to $\operatorname{Im}(\psi^*\psi_t)=\nu F^2$ integrates to $u\omega\int F^2 dz$, independent of $v$ for fixed $a$. We have supplied a travelling preparation. Dynamical formation or acceleration onto this branch is a further problem.
 
+The [launch study](launch/README.md) subsequently tested the acceleration step. The pulse can leave a moving clock and diffuse matter in the same field. Comparing its rate with the original branch assumes the clock has retained the relevant charge.
+
 At a fixed material point $y$, phase advances at $\nu-kv=\omega f$. Choose the two edges where the intensity equals half the rest peak. Their separation is $f W_0$ with
 
 $$

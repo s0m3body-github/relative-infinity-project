@@ -17,6 +17,8 @@ Build one world whose physical state evolves independently of inspection. Includ
 
 The [first programme](../foundations/present/README.md) connects the train, competition for a single update and the dynamics of a travelling field. Its [inventory](../foundations/present/inventory.json) separates properties of that field from ideal detectors, synchronization, readout and the calibrated lithium comparison. Deriving these properties for independently constructed matter remains a test for every successor.
 
+The [launch study](../foundations/present/launch/README.md) removes the supplied moving profile for one controlled comparison. A reciprocal field can push a resting clock onto a close approximation of the moving branch. Keep the [cost of that preparation](../foundations/present/launch/inventory.json) visible. Test distinct clocks made by different interactions and follow their emitted matter. A single moving point representing all the matter can predict the wrong direction for the local record.
+
 ## Search over competing explanations
 
 Start with Hajduch’s thesis and specify a family of candidate simulations. Map the family to common observable parameters. Declare the cost of the law, initial information, precision and instrument before testing which candidates survive. Compare only under the same interventions. [The first comparison](candidates/README.md) tests motion, static gravity and communication. Its [dependency inventory](candidates/inventory.json) keeps additional assumptions and failed removals alongside the original two-clock inventory.

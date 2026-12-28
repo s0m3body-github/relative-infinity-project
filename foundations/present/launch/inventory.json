@@ -1,0 +1,145 @@
+{
+  "scope": "A prepared solitary clock under finite radiation pressure in one spatial dimension. Mathematical tests in a chosen rest chart.",
+  "predecessor": "../inventory.json",
+  "shared_register": "../../../synthesis/consolidation/world/relational/inventory.json",
+  "protocols": [
+    "protocol.md",
+    "shape-plan.md",
+    "phase-plan.md",
+    "gentle-plan.md",
+    "replay-plan.md",
+    "turn-plan.md",
+    "split-plan.md",
+    "bracket-plan.md",
+    "timing-plan.md"
+  ],
+  "dependencies": {
+    "evolution": [
+      "law",
+      "Two complex fields on a periodic line. Two incoming layers, radius one per tick, polynomial matter potential, quadratic kinetic energies, positive reciprocal density coupling. One continuum characteristic speed is assumed in the matched case."
+    ],
+    "clock": [
+      "initial state",
+      "Analytic solitary profile at rest, frequency and both layers fixed by a and u. No imposed boost, trajectory, damping or forced relaxation."
+    ],
+    "pulse": [
+      "initial state",
+      "External compact cosine-to-the-fourth envelope, carrier pi/4, continuum energy normalization, signed relative phase or independent channels. Source generation and its recoil are outside the box."
+    ],
+    "units": [
+      "calibration",
+      "Dimensionless light speed and linear matter frequency one. Same undriven meter and pitch for the reference. Absolute contours at 1/4, 3/8 and 1/2 of the initial peak."
+    ],
+    "echo": [
+      "apparatus",
+      "Passive rays between fixed stations at -192 and +192. Common calibration, ideal tags, phase references, one occupancy bit, returning data, independent edge fits. Exterior computation of the fits."
+    ],
+    "sample": [
+      "correction",
+      "Retain a complex sample across one step. Interpolate the threshold position and phase. Compare to the original instrument on each flight. Reject missing or ambiguous tracks."
+    ],
+    "inversion": [
+      "inference",
+      "Two widths and radar drift, single solitary profile, no use of phase or charge in the parameter inversion. Third contour reserved. Earlier phase readings known."
+    ],
+    "accounts": [
+      "inspection",
+      "Central differences for energy, momentum and charge. Report all radiation, radius 8, 12 and 16 cuts and fixed charge apertures separately. Global drift gives no local truncation bound."
+    ],
+    "alternatives": [
+      "controls",
+      "Unequal matter speed, missing recoil, free passage, zero drive, reversed direction, linear polarization, shorter and slower launches, opposite phases, incoherent sum of independent channel intensities."
+    ],
+    "reduction": [
+      "approximation",
+      "Rest scattering at fixed density or an instantaneous point force using a carrier and optional Doppler weights. No fit to motion."
+    ],
+    "timing": [
+      "correction",
+      "Preserve the half-unit scan and adaptive eighth-unit trials. Compare 48 elapsed model units with 48 discrete ticks. Keep the two distinct window overlaps."
+    ],
+    "future": [
+      "future access",
+      "Include returning waves, additional phase references, retained probe states and matter outside the cut. Equal local intensities do not justify merging relative phases or deleting the exterior."
+    ]
+  },
+  "comparisons": [
+    {
+      "records": [
+        "launch.json",
+        "duration.json"
+      ],
+      "uses": [
+        "evolution",
+        "clock",
+        "pulse",
+        "units",
+        "echo",
+        "sample",
+        "accounts",
+        "alternatives"
+      ],
+      "candidate_removal": "Prepared moving profile and separate prescriptions for moving width and rate",
+      "finding": "Both original primary drives miss both screens. A longer pulse recovers both factors at each material speed in the sampled test. Assembly at rest and matching the matter and light speeds remain assumptions."
+    },
+    {
+      "records": [
+        "shape.json",
+        "replay.json",
+        "turn.json"
+      ],
+      "uses": [
+        "units",
+        "echo",
+        "sample",
+        "inversion",
+        "accounts"
+      ],
+      "candidate_removal": "Simulator access to the retained charge or initial speed for diagnosing the remnant",
+      "finding": "Two widths and drift predict the reserved width and rate on the primary trials. Some tracks are missing and one inferred speed exceeds one. Agreement of fitted readings can survive differing input bits."
+    },
+    {
+      "records": [
+        "phase.json",
+        "duration.json",
+        "turn.json"
+      ],
+      "uses": [
+        "evolution",
+        "clock",
+        "pulse",
+        "accounts",
+        "alternatives",
+        "reduction",
+        "future"
+      ],
+      "candidate_removal": "Relative phase at fixed local energy or internal dynamics in a force model",
+      "finding": "The opposite quarter turns exchange the direction of recoil. The moving point models each miss six signs."
+    },
+    {
+      "records": [
+        "split.json",
+        "bracket.json",
+        "timing.json"
+      ],
+      "uses": [
+        "echo",
+        "sample",
+        "accounts",
+        "timing",
+        "alternatives",
+        "future"
+      ],
+      "candidate_removal": "Separate tracking of the remnant and exterior field",
+      "finding": "The first common-duration test fails. Two refined samples give opposite signs of radar drift and total matter momentum on three grids. No universal definition of a body follows."
+    }
+  ],
+  "evidence": {
+    "historical_scores": "unchanged",
+    "levels": "No promotion on the six-level scale. The prepared field and probes have no new measured target.",
+    "independent_shared_experiments": 0,
+    "withheld_transfers": 0,
+    "verified_universal_removals": 0,
+    "regression": "../regression.json"
+  }
+}
