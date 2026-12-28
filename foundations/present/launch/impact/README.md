@@ -2,6 +2,8 @@
 
 **28 December 2026 · [The launch](../README.md) · [Study record and reproduction](runs.md) · [Assumptions](inventory.json)**
 
+[Can the clock report an extra turn?](../link/README.md) The next study lets the matter carry its own signal and compares two histories at the same nominal light arrival.
+
 Give two clocks the same position, speed, width, rate, charge and energy. Apply the same weak pulse. **The next readings can still differ.** In one comparison even the entire matter field and the nearby radiation on both input layers agreed. A difference in the radiation farther away became detectable when it returned.
 
 That result gives the [train experiment](../../train.md) two separate questions. How do the clock readings at the walls come to agree? How much of the physical history has to be retained to predict the next flash?

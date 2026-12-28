@@ -1,0 +1,52 @@
+{
+  "scope": "A finite one-dimensional test of two source histories in the launch chart. Model time and length units set the wave speed to one.",
+  "predecessor": "../impact/inventory.json",
+  "shared_register": "../../../../synthesis/consolidation/world/relational/inventory.json",
+  "protocols": ["protocol.md", "contact-plan.md", "age-plan.md", "cadence-plan.md", "correction.md", "margin-plan.md"],
+  "dependencies": {
+    "matter": ["law", "One original complex nonlinear scalar field, unit limiting speed, two input layers. Keep all outgoing disturbances and their possible future contacts."],
+    "wave": ["law", "Two matter channels, one massless wave, positive reciprocal phase-sensitive coupling. Density-only and missing-reaction controls."],
+    "preparation": ["initial state", "Truncated resting cores. Two independent frequency preparations for the 15/16 phase example. Single material channel with even radial initial velocity for the alternative."],
+    "history": ["initial state", "Common source start. Evolve zero or seven units, preserve both layers, align the central phase by preparation, attach a separately prepared receiver. Unaligned and full replacement controls."],
+    "meter": ["apparatus", "Fixed station, physical material disturbance, ideal nonloading phase reference, crossing count, four-sample interpolation buffers and retained intensity samples. External inference."],
+    "calibration": ["calibration", "17 integer distances at pitch 1/16, two ages at each, prepared shape and kick. Round intensities to 1e-5. Pay for interpolation and search, separate supplied-distance control."],
+    "numerics": ["approximation", "Local two-layer update and explicit half step, finite boxes and meshes. Distinct numerical propagation bounds. Cross-worker early comparison errors retained."],
+    "controls": ["special cases", "Change distance, phase alignment, field taper, sign and amplitude of the radial input, time step, orientation of the apparatus and instrument sampling. Keep the prior alias and movement failures."],
+    "correction": ["correction", "Preserve the wrong Lagrange weights and pooled summary at their issued pins. Use exact weights, independent interpolation and separate distance and amplitude groups."],
+    "future": ["future access", "A later input can use the retained exterior, introduce a phase reference, collect a returning disturbance or read more sites. Finite tests leave these distinctions live."]
+  },
+  "comparisons": [
+    {
+      "records": ["link.json", "cone.json"],
+      "uses": ["matter", "wave", "preparation", "meter", "numerics", "future"],
+      "candidate_removal": "Prescribed oscillator paths, delayed sine coupling and global switches",
+      "finding": "Two material clocks exchange phase and recoil. The new coupling and a second channel are assumptions. No proof of synchronization."
+    },
+    {
+      "records": ["contact.json"],
+      "uses": ["matter", "wave", "preparation", "meter", "numerics", "controls"],
+      "candidate_removal": "New phase-sensitive force and external sampling epoch",
+      "finding": "A radial start and a shared matter path provide a local reading with the original field. Both mechanisms miss the changed-distance transfer."
+    },
+    {
+      "records": ["age.json"],
+      "uses": ["matter", "preparation", "history", "meter", "calibration", "numerics", "controls", "future"],
+      "candidate_removal": "Prepared second-hand label",
+      "finding": "A physical extra turn leaves a different field history, measurable even at equal nominal light arrival. Complete replacement erases the difference."
+    },
+    {
+      "records": ["cadence-original.json", "rescore.json", "margin.json"],
+      "uses": ["matter", "history", "meter", "calibration", "numerics", "controls", "correction", "future"],
+      "candidate_removal": "Supplying the actual distance to the inference",
+      "finding": "Additional readings and calibration recover both histories on the reserved separations. One decision can tie under one-unit changes. Source reversal defeats the calibration."
+    }
+  ],
+  "evidence": {
+    "historical_scores": "unchanged",
+    "levels": "No promotion on the six-level scale. The held-out simulations test a model and a specified decoder without new laboratory data.",
+    "independent_shared_experiments": 0,
+    "withheld_transfers": 0,
+    "verified_universal_removals": 0,
+    "regression": "../../regression.json"
+  }
+}

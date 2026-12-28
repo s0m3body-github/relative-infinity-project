@@ -30,6 +30,8 @@ A [clock pushed by radiation](foundations/present/launch/README.md) poses a furt
 
 The [second pulse](foundations/present/launch/impact/identity.md) sharpens that question. Two preparations agree even on every local field value on both input layers. A distant wave can return and change the next reading. Specifying a physical individual for prediction requires saying what can still reach it. In the [train comparison](foundations/present/launch/impact/synchronization.md), exchanging phase can bring separate clocks into agreement while leaving an entire cycle unaccounted for.
 
+A [clock that starts earlier](foundations/present/launch/link/README.md) can leave a record in the surrounding matter. In the model a second clock can recover this distinction through its own local changes even when both sender preparations show the same central phase. Replacing the complete physical state erases the distinction. The receiver’s calibration fails when the source disturbance is reversed.
+
 ## The universal physics simulator
 
 Our central project is to build an [executable theory of physics](simulator/programme.md). We propose that the same local exchanges that change matter should also explain what a clock counts, how a body moves and what a detector receives. A candidate mechanism must account for conserved quantities, reproduce established measurements and make predictions that can distinguish it from alternative explanations.

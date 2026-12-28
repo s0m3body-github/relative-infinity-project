@@ -21,6 +21,8 @@ The [launch study](../foundations/present/launch/README.md) removes the supplied
 
 For the [follow-up](../foundations/present/launch/impact/README.md), retain both input layers, the possible return of exported radiation and the resources of the phase readout. A disjoint probe with matched work distinguished two local matches once the old waves returned. The [dependency record](../foundations/present/launch/impact/inventory.json) keeps prescribed carrier motion and ideal phase links separate from the evolving fields.
 
+In [two interacting clocks](../foundations/present/launch/link/README.md) the original matter field can carry a record of the source’s start. Keep the [failed distance transfers](../foundations/present/launch/link/age.md), the [one-unit precision test](../foundations/present/launch/link/cadence.md) and the [cost of the passive detector](../foundations/present/launch/link/inventory.json). A material implementation must include reference storage, recording and the reaction on the observed fields.
+
 ## Search over competing explanations
 
 Start with Hajduch’s thesis and specify a family of candidate simulations. Map the family to common observable parameters. Declare the cost of the law, initial information, precision and instrument before testing which candidates survive. Compare only under the same interventions. [The first comparison](candidates/README.md) tests motion, static gravity and communication. Its [dependency inventory](candidates/inventory.json) keeps additional assumptions and failed removals alongside the original two-clock inventory.
