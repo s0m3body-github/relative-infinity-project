@@ -1,5 +1,7 @@
 # Which duration survives until the question?
 
+**Follow-up with individual press times.** [Moving one tone](../sequence/README.md) tests how much timing information reaches a delayed whole-sequence report when the listener can also remember every previous trial. The single-interval request below remains open.
+
 **The requested interval changes the answer even when total time stays fixed.** In a published graph, long–short sequences produced an estimated 0.80 s longer response than short–long sequences when the first interval was requested. When the second was requested, the difference reversed to about 0.75 s in the other direction.
 
 There is a simple explanation. **One bit saying “long first” or “short first” is enough to identify either target.** The experiment does not require the listener to retain two independently varying durations. A [four-interval test](experiment.md) removes this shortcut and makes a quantitative prediction.
