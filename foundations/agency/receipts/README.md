@@ -56,4 +56,4 @@ The same one-third controller improves both outcomes throughout $3/4<w<963/1277$
 
 The model supplies the goal, priors, small action menu, clock, decision logic and lottery. One training sign selects a different physical action under a frozen rule. The controller has yet to discover the rule or learn the prior. Advance tapes reproduce all accepted contact statistics. No result here identifies native randomness, consciousness or subjective continuity.
 
-The next test is to remove the supplied prior. Can one receiver learn which checks remain useful across several paid encounters, while deaths censor the very evidence it needs? An appropriate control must match the history of the survivors and count the individuals that never report.
+[The next experiment](../odds/README.md) withholds the population odds and charges up to four practice encounters. It separates using a receipt to act from using it to decide when to buy more evidence. Every early death counts.

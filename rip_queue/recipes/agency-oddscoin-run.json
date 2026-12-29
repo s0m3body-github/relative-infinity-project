@@ -1,0 +1,68 @@
+{
+  "title": "Price random thresholds and the physical order of available marks",
+  "description": "Price random thresholds and the physical order of available marks",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "g010",
+        "g011",
+        "g012",
+        "g013",
+        "g014",
+        "g015",
+        "g016",
+        "g017",
+        "g018",
+        "g020",
+        "g030",
+        "g040",
+        "g050",
+        "g060",
+        "g070",
+        "g080",
+        "g090",
+        "g100",
+        "g110",
+        "g120",
+        "g130",
+        "g140",
+        "g150",
+        "g160",
+        "g170",
+        "g180",
+        "g190",
+        "g200",
+        "m010",
+        "m011",
+        "m012",
+        "m013",
+        "m014",
+        "m015",
+        "m016",
+        "m017",
+        "m018",
+        "m020",
+        "m021",
+        "m022",
+        "m023",
+        "m024",
+        "m030",
+        "m031",
+        "m032"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate observable responses and controls",
+      "module": "foundations.agency.odds.coin_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
