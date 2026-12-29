@@ -1,5 +1,7 @@
 # Which timing differences survive a delay?
 
+**Follow-up.** [Can one bit carry both the duration and the order?](../credit/README.md) uses partial credit for near misses across the whole block and asks how many exceptionally informative reports could explain the result.
+
 Move just the second of four tones. The first, third and last tones stay put. Can a listener still tell which way the second tone moved when asked to tap out the rhythm several seconds later?
 
 **The first two press intervals gave the right answer on 1,167 of 1,656 assigned decisions (70.5%).** Thirteen of 23 listeners cleared the individual threshold against a decoder that knows the entire past and everything about the present rhythm except the move. A second comparison found information about total duration even when the decoder knows the exact order. The harder test of complete order left a one-bit explanation open when scale was given.
