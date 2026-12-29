@@ -1,0 +1,10 @@
+# Can rare count failures buy back a coherent return?
+
+Follow-up after seeing the strict polynomial and rate checks. Same transparent fixed-order circuit and independent coherent trial. The [original contract](protocol.md) requires every word. Here keep the permitted error in the count b, but specify whether the probability of exceeding it is controlled separately for every word or only on a uniformly sampled word.
+
+**Predictions before the noisy count calculations.** Take even n and $b=n/8$. Report probability and joint return unconditionally. No postselection. Count the coin and preparation of each alternate mechanism.
+
+* With a fixed budget $\epsilon$ per word, the exponential conclusion fails. Mix the exact parallel ball meter with a blind selection from g reports covering all counts. Expect $g=\lceil(n+1)/(2b+1)\rceil$ and a branch of mass $\min(1,\epsilon/(1-1/g))$ completely untouched. Bound the exact loss of every count.
+* A meter reporting half every time has J = 1 and exponentially small **average** error. Test it on the extremes too.
+* With a vanishing per-word budget, predict that J must still tend to zero. Split reports at half and test the vector polynomial of the previous bound at real z = a between $2b/n$ and 1. Its high-report projection has norm bounded by the square root of the error plus a binomial tail under flip probability $(1-a)/2$ (take the square root after addition). Mirror on the other side. Test a disk cut along $[a,1)$ as a way to propagate this bound to z = 0. Predict exponent $1-(4/\pi)\arctan\sqrt a$ for the squared norm. Compare a separate one-point bound from overlaps of the fair and biased products. Retain the gap to the attainable device.
+* Challenge the polynomial identities with actual noncommuting meter contacts, multiple orders, additional environments and changes of read basis. Distinguish exact circuit identities from the upper bounds and from the conditional interpretation for an embedded observer. Check the loose and strict contracts on the same organisms when available. No claim about the subjective origin of any observation.
