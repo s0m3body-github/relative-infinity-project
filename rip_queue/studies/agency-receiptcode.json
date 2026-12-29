@@ -1,0 +1,52 @@
+{
+  "title": "Search all two-contact programs with a single returning wire",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-receiptcode-run",
+      "grid": {
+        "part": [
+          "tests",
+          "101",
+          "102",
+          "103",
+          "104",
+          "112",
+          "113",
+          "114",
+          "123",
+          "124",
+          "134",
+          "401",
+          "402",
+          "403",
+          "404",
+          "412",
+          "413",
+          "414",
+          "423",
+          "424",
+          "434",
+          "701",
+          "702",
+          "703",
+          "704",
+          "712",
+          "713",
+          "714",
+          "723",
+          "724",
+          "734"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-receiptcode-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}
