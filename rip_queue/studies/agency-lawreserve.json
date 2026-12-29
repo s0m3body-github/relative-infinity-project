@@ -1,0 +1,54 @@
+{
+  "title": "Buy two actual contacts, gate on current reserves and compare with waiting and matched replay",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-lawreserve-run",
+      "grid": {
+        "part": [
+          "tests",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45",
+          "46",
+          "47",
+          "48",
+          "61",
+          "62",
+          "63",
+          "64",
+          "65",
+          "66",
+          "67",
+          "68",
+          "81",
+          "82",
+          "83",
+          "84",
+          "85",
+          "86",
+          "87",
+          "88"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-lawreserve-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

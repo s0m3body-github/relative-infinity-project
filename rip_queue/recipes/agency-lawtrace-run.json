@@ -1,0 +1,43 @@
+{
+  "title": "Let a past polarity cross the deployment boundary and optimize actual lifetime contacts",
+  "description": "Let a past polarity cross the deployment boundary and optimize actual lifetime contacts",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "1relative",
+        "1unknown",
+        "1fast",
+        "1slow",
+        "2relative",
+        "2unknown",
+        "2fast",
+        "2slow",
+        "3relative",
+        "3unknown",
+        "3fast",
+        "3slow",
+        "4relative",
+        "4unknown",
+        "4fast",
+        "4slow",
+        "5relative",
+        "5unknown",
+        "5fast",
+        "5slow"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate observable responses and controls",
+      "module": "foundations.agency.uncalibrated.trace_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
