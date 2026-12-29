@@ -1,5 +1,7 @@
 # Study-specific instructions
 
+For [two readers and the return paths](../foundations/agency/through/twins/runs.md), use the scheduled agency-twinreplay comparison. Keep both Delft campaigns and all timing controls, the earlier severed path, the repeatable rewrite, common mask, replacement, hidden setting access, independent tag interventions, both leaks and infeasible designs. Separate per-history ceilings on spin sources from prospective mean dependence on the two wires.
+
 For [feedback and repeated observations](../foundations/agency/through/feedback/runs.md), replay all eight comparisons. Preserve the duplicated tracking column, both phase conventions, the 5 Hz control, the original replay failure, shared and renewed preparations, the held-out seventeenth moment and the full-renewal ambiguity. Keep overlapping sleep files excluded from the primary analysis. The gap-two covariance check followed inspection. These screens have no report labels or measured quantum inputs.
 
 For [photon counts and decisions](../foundations/agency/through/photons/runs.md), reproduce the seven primary comparisons and the two retinal unit checks. Keep the rounded endpoint failure, shared stored inputs, two and three readings, equal-level and shifted-key controls, both recording-file analyses, complete schedule access, both flash conventions and both collecting areas. The human and retinal records are unpaired.

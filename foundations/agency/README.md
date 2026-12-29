@@ -1,5 +1,7 @@
 # From elementary freedom to unified agency
 
+[Did the uncertain input actually affect the computation?](through/twins/README.md) compares a working route, a common disturbance and a substitute source. Independent interventions distinguish mechanisms that give identical records.
+
 [Can we measure uncertainty without disturbing memory?](through/feedback/README.md) tests a complete return path at fixed task performance. A check on human sleep recordings rules out applying the simple repeat model to those voltage signs.
 
 [What can light force a decision to retain?](through/photons/README.md) compares human interval reports, a separate retinal spike gate and four-pixel circuits whose output statistics conceal different amounts of internal uncertainty.

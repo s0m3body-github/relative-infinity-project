@@ -1,5 +1,7 @@
 # How much quantum uncertainty reaches a complete feedback loop?
 
+[Two readers and a wire intervention](twins/README.md) separate sensitivity to an incoming bit from information preserved about it. A common disturbance can hide the entire local signal while preserving its joint effect.
+
 [A test of the measurement itself](feedback/README.md) shows how a disturbed memory can reverse an uncertainty ranking. The timing check fails on human sleep signals, so an input model needs testing before an entropy comparison.
 
 [Photon counts and decisions](photons/README.md) connects a calibrated input to human answers under explicit assumptions. Two circuits with identical paired responses motivate testing a third reading while holding the same stored state.

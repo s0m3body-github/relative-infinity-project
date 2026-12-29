@@ -1,0 +1,41 @@
+{
+  "title": "What do the two spin campaigns allow a later instrument to infer?",
+  "description": "What do the two spin campaigns allow a later instrument to infer?",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "1_-700_3400",
+        "1_-700_3700",
+        "1_-700_4000",
+        "1_0_3400",
+        "1_0_3700",
+        "1_0_4000",
+        "1_700_3400",
+        "1_700_3700",
+        "1_700_4000",
+        "2_-700_3400",
+        "2_-700_3700",
+        "2_-700_4000",
+        "2_0_3400",
+        "2_0_3700",
+        "2_0_4000",
+        "2_700_3400",
+        "2_700_3700",
+        "2_700_4000"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate observable responses and controls",
+      "module": "foundations.agency.through.twins.wins_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
