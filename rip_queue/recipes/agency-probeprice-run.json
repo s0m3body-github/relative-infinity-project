@@ -1,0 +1,55 @@
+{
+  "title": "Measure the separate value of feedback to purchases and to probe identity across all two-slot bodies",
+  "description": "Measure the separate value of feedback to purchases and to probe identity across all two-slot bodies",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "0400",
+        "0401",
+        "0410",
+        "0411",
+        "0800",
+        "0801",
+        "0810",
+        "0811",
+        "0900",
+        "0901",
+        "0910",
+        "0911",
+        "1000",
+        "1001",
+        "1010",
+        "1011",
+        "1200",
+        "1201",
+        "1210",
+        "1211",
+        "1400",
+        "1401",
+        "1410",
+        "1411",
+        "1500",
+        "1501",
+        "1510",
+        "1511",
+        "1600",
+        "1601",
+        "1610",
+        "1611"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate observable responses and controls",
+      "module": "foundations.agency.probes.price_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

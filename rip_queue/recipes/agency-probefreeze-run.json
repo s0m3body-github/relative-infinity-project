@@ -1,0 +1,51 @@
+{
+  "title": "Challenge frozen pulse and delivery rules at every corner of independent calibration boxes",
+  "description": "Challenge frozen pulse and delivery rules at every corner of independent calibration boxes",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "12004",
+        "12005",
+        "12006",
+        "12007",
+        "12008",
+        "12009",
+        "120010",
+        "120011",
+        "120012",
+        "120013",
+        "120014",
+        "120015",
+        "120016",
+        "120017",
+        "14004",
+        "14005",
+        "14006",
+        "14007",
+        "14008",
+        "14009",
+        "140010",
+        "140011",
+        "140012",
+        "140013",
+        "140014",
+        "140015",
+        "140016",
+        "140017"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate observable responses and controls",
+      "module": "foundations.agency.probes.freeze_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

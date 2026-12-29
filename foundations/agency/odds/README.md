@@ -55,4 +55,4 @@ The largest paid reduction in worst-case regret translated into just **3.51 × 1
 
 These are mathematical results in a finite classical model. The researcher supplies possible laws, calibrated response probabilities, the task, optimization and controller. Preassigned tickets reproduce the observations. The tests establish neither native uncertainty nor an experiencing subject.
 
-The open test is to give the receiver two physically distinct probes with the same price and exposure to failure. Can the content of a first observation become essential for choosing which probe to use next, even against a controller with the same reserves, time and memory for the final decision?
+[The next experiment](../probes/README.md) lets the receiver choose between physically distinct probes with the same price and exposure to failure. It tests whether the first observation becomes essential for selecting a question, even against a controller that can read the same evidence at delivery.

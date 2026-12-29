@@ -1,0 +1,54 @@
+{
+  "title": "Install paid controllers and break only the link from a receipt to the next physical probe",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-proberouter-run",
+      "grid": {
+        "part": [
+          "tests",
+          "0400",
+          "0401",
+          "0410",
+          "0411",
+          "0800",
+          "0801",
+          "0810",
+          "0811",
+          "0900",
+          "0901",
+          "0910",
+          "0911",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1200",
+          "1201",
+          "1210",
+          "1211",
+          "1400",
+          "1401",
+          "1410",
+          "1411",
+          "1500",
+          "1501",
+          "1510",
+          "1511",
+          "1600",
+          "1601",
+          "1610",
+          "1611"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-proberouter-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

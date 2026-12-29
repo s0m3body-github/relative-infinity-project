@@ -1,0 +1,47 @@
+{
+  "title": "Compress the receiver to a single reusable bit and interrupt three distinct physical connections",
+  "description": "Compress the receiver to a single reusable bit and interrupt three distinct physical connections",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "12000normal",
+        "12000write",
+        "12000wire",
+        "12000read",
+        "12000match",
+        "12000within",
+        "12001normal",
+        "12001write",
+        "12001wire",
+        "12001read",
+        "12001match",
+        "12001within",
+        "14000normal",
+        "14000write",
+        "14000wire",
+        "14000read",
+        "14000match",
+        "14000within",
+        "14001normal",
+        "14001write",
+        "14001wire",
+        "14001read",
+        "14001match",
+        "14001within"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate observable responses and controls",
+      "module": "foundations.agency.probes.latch_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
