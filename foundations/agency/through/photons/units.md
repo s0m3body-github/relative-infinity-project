@@ -1,0 +1,3 @@
+# Does the rate convention matter?
+
+After the primary [spike analysis](lightgate.json), check the discrepancy between the released extraction code and the RGC archive README. For the newer files below a minimum of 0.01, the README gives activations per rod per second. The code treats them as per flash. Try multiplying by 0.020 on this branch alone. Retain the calibration for the high scale and the legacy files. Keep the primary gate and grouping. Check for violations of the input ceiling under the same independent-epoch limits, on both collecting areas. If there are no affected files, report that. Also check raw epochs without the response-dependent exclusion, retaining the original minimum of 20 epochs. Compare without changing the model or the thresholds.
