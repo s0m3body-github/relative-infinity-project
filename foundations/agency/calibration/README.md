@@ -56,4 +56,4 @@ At the [registered setting](lag-plan.md) the interrupted tests justify voluntary
 
 The model supplies the goal, the two candidate laws, their prior probabilities, station resets, and a controller designed offline. It demonstrates learning from local evidence within one lifetime. The policy designer already understands the apparatus. The receiver does not invent the laws it tests. Predetermined private tickets also reproduce the observations. These results leave subjective experience and the fundamental origin of uncertainty open.
 
-The next test is to hide **which component is unreliable**. Let the receiver choose its own spacing, pay for every idle slot, and keep the first decision frozen until the result arrives. Can it afford to distinguish an external change from a failed memory?
+The [hidden fault experiment](../diagnosis/README.md) lets the receiver choose the spacing and where to protect a locked answer. It also tests which physical records must persist if another observer might contribute evidence later.
