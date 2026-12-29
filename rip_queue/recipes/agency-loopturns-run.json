@@ -1,0 +1,65 @@
+{
+  "title": "Can repeated sensor signs satisfy a renewal model?",
+  "description": "Can repeated sensor signs satisfy a renewal model?",
+  "memory_class": "light",
+  "datasets": [
+    "agency-n2"
+  ],
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate observable responses and controls",
+      "module": "foundations.agency.through.feedback.turns_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

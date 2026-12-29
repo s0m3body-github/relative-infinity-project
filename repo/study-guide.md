@@ -1,5 +1,7 @@
 # Study-specific instructions
 
+For [feedback and repeated observations](../foundations/agency/through/feedback/runs.md), replay all eight comparisons. Preserve the duplicated tracking column, both phase conventions, the 5 Hz control, the original replay failure, shared and renewed preparations, the held-out seventeenth moment and the full-renewal ambiguity. Keep overlapping sleep files excluded from the primary analysis. The gap-two covariance check followed inspection. These screens have no report labels or measured quantum inputs.
+
 For [photon counts and decisions](../foundations/agency/through/photons/runs.md), reproduce the seven primary comparisons and the two retinal unit checks. Keep the rounded endpoint failure, shared stored inputs, two and three readings, equal-level and shifted-key controls, both recording-file analyses, complete schedule access, both flash conventions and both collecting areas. The human and retinal records are unpaired.
 
 For the [changing receiver and N2 reports](../foundations/agency/through/pulses/runs.md), replay the registered pair, lag, cost, precision, timing and sleep studies, their independent checks and the later spectral comparison through the scheduler. Preserve the two initial failures, instantaneous renewal, equal-task controls, all 495 timing designs, source overlap exclusions, reversed time, run order and the original forecast. Publish only aggregate EEG evidence.

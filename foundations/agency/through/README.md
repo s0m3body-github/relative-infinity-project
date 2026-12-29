@@ -1,5 +1,7 @@
 # How much quantum uncertainty reaches a complete feedback loop?
 
+[A test of the measurement itself](feedback/README.md) shows how a disturbed memory can reverse an uncertainty ranking. The timing check fails on human sleep signals, so an input model needs testing before an entropy comparison.
+
 [Photon counts and decisions](photons/README.md) connects a calibrated input to human answers under explicit assumptions. Two circuits with identical paired responses motivate testing a third reading while holding the same stored state.
 
 [Agency](../README.md) · [Proof and receiver](proof.md) · [Filtering theorem](filters.md) · [Human observations](observations.md) · [Evidence and reproduction](runs.md) · [Assumptions](inventory.json)
