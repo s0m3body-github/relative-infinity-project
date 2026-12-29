@@ -1,0 +1,7 @@
+# Can a controller protect paid experience against a hidden reset?
+
+29 December 2026 UTC. Follow [the installed controllers](replay-plan.md). The common quarter threshold has already been seen in all 235 strict gains. The first aggregate maximum compared decimal strings, so repeat the reduction with exact gains, retain the first aggregate and compare every individual record.
+
+Test this additional prediction. Write $B$ for the pair of blind minimax contrasts and $C_{ij}$ for the contrast when practice sees $i$ and deployment sees $j$. For each improving program predict that both rows of $C$ lie on the same supporting line as $B$ at a blind design prevalence $z$ equal to 1/4 or 3/4. Verify against the original menu and test both pilot instruments. Try to protect each controller by mixing it at birth with an extreme blind program from that same line. At independent redraw and $w=z$, require the mixture's average practice row to equal $B$. Supply no knowledge of the actual prevalence, retention or switch to the installed rule. Charge every acquisition including silence, preserve death and the original regime probabilities.
+
+Predict a strict advantage in the worst case for every positive guaranteed retention and a tie at complete redraw. Try a negative coupling that leaves both marginal distributions unchanged. Record the retained fraction of the learned program and the worst-case advantage with full retention. Allow failure. This construction tests sufficiency within a restricted mixture. It need not make the best possible use of paid experience.
