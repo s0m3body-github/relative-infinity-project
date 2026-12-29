@@ -1,0 +1,9 @@
+# Can an organism use experience without ever weakening its blind guarantee?
+
+29 December 2026 UTC. After [the starting-odds protocol](protocol.md). Hold the two mark laws fixed. Use every prevalence and every amount of transfer, including complete redraw, and permit a single program selected in advance. A blind lottery uses a pilot with probability 1/4 at regret 3/4. The programmed controller can use only the accumulated signs, silence and an independent physical randomizer. No program gets w.
+
+If $a,b$ are the respective probabilities of using the pilot after practice in the reset and persistent regimes, predict the following.
+
+* Safety for every w and every nonnegative retention requires $a+3b=1$ and $b\ge a$. At each training length a threshold on the likelihood ratio with a single randomized tie should maximize $b-a$ **simultaneously** for all such comparisons. Its maximum limiting sensitivity is 1/3. Check both reply preparations through 96 encounters by two methods.
+* Allow an unobserved dependence between training and deployment preserving **both** regime marginals. A small negative association at w=3/4 should defeat every strictly responsive safe rule. Test the extremal coupling and an arbitrarily small step toward it. Compare replacing the entire response by an unrelated draw of equal frequency.
+* Challenge the hidden cost of the lottery. An ideal randomized threshold may require more random bits than the observer receives. Search for a deterministic finite controller on complete sign histories that exactly meets the safety equality and still responds, without supplying any independent lottery. Include ordered words, count-only policies, missing replies and a control with a separate bounded supply of fair bits. Publish the exact search scope before interpreting any absence.
