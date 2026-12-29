@@ -47,4 +47,4 @@ The proof gives a distinguishing continuation for every pair of incompatible mes
 
 These are conditional results in a finite classical model. Priors, objectives, calibrated contact laws, reliable timing and offline controller design are supplied. Predetermined tickets reproduce the contact observations. The tests locate particular faults given specified hardware access. They leave the fundamental origin of uncertainty and subjective experience open.
 
-Next let the receiver decide whether to maintain, discard or transfer its evidence when retaining it competes with the resources needed to stay alive. Include a shared failure that can damage both the archive and the later witness. The assumption of conditional independence did substantial work here.
+The [next experiment](../preservation/README.md) lets the receiver keep, transfer, copy or discard evidence under a shared disturbance of both output lines. It also tests whether a calibration still applies when the transfer line changes after the last check.
