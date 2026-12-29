@@ -1,0 +1,9 @@
+# Can we test what reached a computation without inspecting the initial choice?
+
+Added after the first instrument and conditional entropy studies. Fix before the following circuit and channel tests.
+
+At specified prior L let X and Y be independent uniform inputs. Initially assume that the pair consisting of A's original bit and B's **final** visit has a no-signalling distribution given L. A's first visit R uses a strictly local memoryless channel with access to A and X. Its extra noise is independent of the remote record given A, X, L and has no access to Y. This is a physical restriction. We must not assume it follows from the observed marginals.
+
+* Predict a lower bound from only the CHSH score S of the **two final visits**. Put $v=(S-2)_+/2$, or $v=1-\sqrt{2-S^2/4}$ for S above two and a conditional quantum realization. Expect $I(A;R|X,L)\ge 1-h_2((1-v)/2)$. Decompose the local channel at one input into a constant part and a transmitting part. Test every setting separately, then average. Try to saturate the bound for a single nominated setting. Score the final answer independently.
+* Try to break that inference. Apply the same fresh fair flip to both returning bits using a second physical pair. Expect identical final records at the Bell optimum, zero information on either arm about its own initial bit, and perfect transmission of the joint parity. In a separate control substitute an entirely new pair. Then expect zero joint transmission too. Compare masks that belong to the initial preparation with masks realized after L. Keep separate the assumption of a sole path and an actual test for it.
+* Include a sealed source with access to the remote question, independent replay, a local bypass and a finite-speed setting message. Check the first arrival permitted to influence the order. The nominal quantum and classical tables are known calculations. No pair experiment here is a test of a human subject.
