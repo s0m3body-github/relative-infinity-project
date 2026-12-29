@@ -6,6 +6,8 @@ Relative Infinity™ · Working paper for independent review · 25 December 2026
 
 [Paper · 10 pages](waiting.pdf) · [Supplement · 4 pages](snapshot.pdf) · [Download the complete review packet](https://raw.githubusercontent.com/s0m3body-github/relative-infinity-project/main/synthesis/consolidation/world/relational/observer/calibration/review-packet.zip) · [Questions for reviewers and prior work](review.md)
 
+[Later verification of the finite counts and instrument assumptions](../../../../../../repo/publication/diligence/papers/calibration.md) · [Unsigned review sheet](../../../../../../repo/publication/diligence/papers/signoff.md)
+
 **Can waiting make prediction harder?** On one fixed instrument a snapshot at time 10 distinguishes every gain. At time 14 three gains produce identical velocities at all 352 stations, yet call for different future decisions. [When Waiting Hides a Distinction](snapshot.md) explains why retaining an earlier observation helps and when five permanent bits about the instrument suffice. This extension has its own proof and numerical checks. The original paper is unchanged.
 
 ## Physical resources of prediction

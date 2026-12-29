@@ -4,7 +4,7 @@
 
 [Illustrated article](extended-clocks/README.md) · [Manuscript](extended_clocks.md) · [Local analytic proof](analytic_response.md) · [Exact profiles and identities](moment_response.md) · [Frozen tests](extended_forecast.md) · [Reproduction ledger](runs.md)
 
-**Claim under review.** Start with [classical conformal covariance](extended_clocks.md#1-which-time-does-the-instrument-measure). The classical unit-mass Thirring matter equation in the supplied metric gives the positive prescribed mass in flat coordinates. A calibrated central phase reading has a tidal rate coefficient $K$. For any two distinct bare solitary waves with exactly equal $K$ the even, decaying, fixed-charge linear susceptibility has a second local branch of zeros with $0<\nu/k<1$ near the origin. Its [fourth-order sign proof](clock_fourth.md) is computer assisted. The claim is independent of the reciprocal cosmological histories.
+**Claim under review.** Start with [classical conformal covariance](extended_clocks.md#1-which-time-does-the-instrument-measure). The classical unit-mass Thirring matter equation in the supplied metric gives the positive prescribed mass in flat coordinates. A calibrated central phase reading has a tidal rate coefficient $K$. For any two distinct bare solitary waves with exactly equal $K$ the even, decaying, fixed-charge linear susceptibility has a second local branch of zeros with $0<\nu/k<1$ near the origin. The [elementary sign proof](clock_signs.md) and [analytic argument](clock_bridge.md) give the implication on paper. The [interval certificates](clock_fourth_checks.md) give separate numerical bounds. The claim is independent of the reciprocal cosmological histories.
 
 ### A short route through the proof
 

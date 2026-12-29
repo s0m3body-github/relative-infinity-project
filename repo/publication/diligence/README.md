@@ -1,5 +1,7 @@
 # How well does Hajduch’s thesis answer a scientific reviewer?
 
+[Which results can stand alone?](papers/README.md) The later review covers the clock theorem, calibration, reversal and setting dependence.
+
 **Internal review of the [first 20 December edition](https://github.com/s0m3body-github/relative-infinity-project/releases/tag/v2026.12.20)** · [Revised answers for readers](reader-checks/questions.md) · [Calculations and audit trail](evidence.md)
 
 ## What changed after this review

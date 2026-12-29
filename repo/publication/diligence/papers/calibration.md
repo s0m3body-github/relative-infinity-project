@@ -1,0 +1,34 @@
+# Can a clock replace calibration?
+
+[Issued manuscript](../../../../synthesis/consolidation/world/relational/observer/calibration/waiting.pdf) · [Supplement](../../../../synthesis/consolidation/world/relational/observer/calibration/snapshot.pdf) · [Original review questions](../../../../synthesis/consolidation/world/relational/observer/calibration/review.md) · [Recomputed values](review.json) · [Device comparisons](devices.json)
+
+**The finite checks agree.** The most important qualification concerns the decoder. A velocity snapshot can identify the gain on one known instrument even when two instruments with undisclosed settings can present the same noisy snapshot. A device label must work before anyone knows which gain will be used. The article and review archive remain as issued.
+
+## Independent finite reconstruction
+
+* [Enumerate](mechanics.py) every reduced $p/q$ in the gain wedge. For each phase, pack the next $2Q$ strict launch bits as an integer, including the immediate STOP. The first $q$ prefixes have at least that much common future when the horizon is $3Q$. A shared predictive state would force equal integers. Distinct integers give the lower bound. Cycles modulo $q$ give the matching realization. At $Q=1024$ the 353 starts require **241,169 states**. The centre value of $\beta$ is $10.41074^\circ$. The smallest distance of any sampled angle from its boundary is $20969/16850000$ degrees, larger than $0.00004$ degrees. This covers the full stated interval and the smaller catalogues. The strict-tie test uses a separate synthetic input.
+* For every nominal midpoint $h$ and sample $s$ integrate the signed separation $r''=\pi A(s)\sin(\pi r)$ from $(1,-v(h))$ with classical fourth-order Runge–Kutta. Read $(v+r')/2$ inside, then use zero for passage and $v$ for reflection, fixed by conservation and exit side. The critical trajectory has $V=v(1-\operatorname{sech}(\pi vT/2))/2$. A separate critical check through $T=8$ gives maximum absolute error below $2.5\times10^{-10}$. This route uses neither the manuscript's witness indices nor its elliptic-function evaluator.
+* For each left endpoint extend the right edge until a coordinate gap exceeds 0.2. The two endpoints are taken inward for the quarter-gap case. The largest common block is a lower bound since all those gains can share one observation. Colour ranks by residue modulo that size for the upper bound. Monotonicity then keeps equal colours apart. We recovered all **70** minima at both 128 and 256 steps per unit time. The closest tested distance from the cutoff was about $2.76\times10^{-6}$. At cut 174 and time 10 both extreme contacts were unfinished, with velocity difference 0.29566601.
+* The direct integrations check samples. The original [interval calculation](../../../../synthesis/consolidation/world/relational/observer/calibration/check.py) and [supplement checker](../../../../synthesis/consolidation/world/relational/observer/calibration/check_snapshot.py) were run separately, including the 36 manufacturing snapshots. Mesh agreement gives no rigorous bound on exit times. For the analytic order argument, the larger barrier reaches each common descending level earlier. On passage the return time to the same level is twice the increasing turning time minus that decreasing arrival time. Once the lower barrier turns first, its normalized inward velocity rises while the other still falls. The critical trajectory approaches zero and the two free continuations preserve the order.
+
+## Permanent labels and recording
+
+| Hardware information available | Supplementary symbols at times 10, 12, 14, 20 |
+|---|---|
+| Specific fixed example, or worst bank with its settings disclosed | 1, 1, 3, 3 |
+| One decoder for all undisclosed banks within 5 ppm | 2, 2, 3, 3 |
+
+With cuts 173 and 174 displaced by $-5,+5$ ppm, the smallest adjacent gaps are about 0.26228 and 0.20247 at the first two deadlines. By time 14 all three specified histories have left all 352 contacts on identical sides. The two future STOP answers still read **11, 01, 00**. Positions and a saved earlier reading are additional ports. Another control lets the two admissible worlds use offsets $-4.5,+4.5$ ppm at 174. Their early velocities overlap under the allowed errors. Each world keeps one bank throughout.
+
+[The extra challenge](devices.py) considers all 32 sign patterns at the five prescribed magnitudes. For each pair, try **every** station where the signs differ, assigning the lower gain to the negative offset. In all 1,280 choices across 496 pairs the maximum velocity difference over 352 coordinates stayed below 0.16172 at both resolutions. The distinct 4 ppm survey counterexample remained below 0.19374. One successful choice per pair suffices for the lower bound. The gain pair may depend on the two devices because their permanent labels must already work for every gain. The upper bound uses the separate 2.5 ppm survey, gap above 0.20125 and total timing loss at most 0.00112. No conclusion about five bits applies to a free one-use helper or a surveyed continuous record.
+
+## Two scales in the density argument
+
+The integer columns $(6,109),(11,200)$ have determinant one. Hence reduced fractions correspond exactly to coprime $(t,j)$, with gain $0.99+0.09t/q$. Restrict $Q/2<q\le Q$ and fix $0<a<0.01$.
+
+1. For $aQx\ge1$, $L=\lfloor aQx\rfloor\ge aQx/2$. Each $t=1,\ldots,L$ gives a $j$ interval of length $Q/400$. For divisor $d\ge2$ at most $L/d$ rows lose at most $Q/(400d)+1$ points each. The main fractional loss is at most $\sum_{d\ge2}d^{-2}<1$. The remaining relative error is $O(\log(2L)/Q)$ uniformly, including bounded $L$. All gains lie within $0.18ax$ of 0.99.
+2. For $aQx<1$ take $t=1$. Consecutive denominators differ by 200, hence consecutive gains differ by at most $72/Q^2$. The shorter of the whole list and $1+\lfloor axQ^2/72\rfloor$ entries suffices, since $Q^2x<Q/a$. This includes the single-point end at $x=Q^{-2}$. The list stays within $0.18/Q$ of 0.99.
+
+For $x=R=e^{-\lambda_0 T}\ge Q^{-2}$, $T\le 2\log Q/\lambda_0$. Thus $(R+1/Q)T$ is bounded independently of $Q$ and of small $a$, as required to use the manuscript's velocity estimate before choosing $a$. For the separate fabrication obstruction use $x=\rho$ when $\rho>\max(4BR,Q^{-2})$. At every station choose once the farther of $g,g+\rho$ from the cluster midpoint. Its distance from every member is at least $(1-a)\rho/2>\rho/4$. The same bank works for the whole cluster. No adversary gets to move a station during a history.
+
+**Still open for human review.** Re-derive the uniform velocity bound through the changing exit branches, the correlated full-history construction and the helper quantifiers. The ideal exact laboratory clock, simultaneous distributed velocities, common sample, adversarial errors and helper are supplied resources. Local collection, timing and reset cost extra. These are mathematical checks in that instrument model.

@@ -74,6 +74,8 @@ For a pair take the intersection. The Neumann series converges there in operator
 
 ## 4. The second curve and all its truncations
 
+[Direct verification](clock_bridge.md) gives the solution on the diagonal, checks its charge and decay, and derives the static normalization from these same equations.
+
 The transformed even solution for $k=\nu$ has unit response. Its first variation decays in space in the stated weights and has fixed charge. Uniqueness and analytic continuation give $\chi_a(u,u)=1$ locally. Divide the difference $\Delta\chi$ by $u-v$ using $\int_0^1\partial_u\Delta\chi(v+\theta(u-v),v)\,d\theta$. For exactly matched K the quotient vanishes at the origin and begins $Tu-Jv$, where $J=J_B-J_A$ and T is the temporal fourth coefficient. Assume $T\ne0,\ J/T>0,\ J/T\ne1$.
 
 Write $z=k^2,\ q=\nu/k$. The power series after substituting $u=q^2z,\ v=z$ yields an analytic function
