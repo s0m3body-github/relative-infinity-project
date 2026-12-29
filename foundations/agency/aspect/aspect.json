@@ -1,0 +1,1155 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/aspect/study.py": "cab65549cf3266749e0f6396b3cc81832cab2628451c4a2b9f6b2a69cf1d1f80",
+    "foundations/agency/continuity/__init__.py": "9d37fe7efc7f3ded3e37ce4e72c2e89af0b7f5f7f23474976f494b4346857a95",
+    "foundations/agency/continuity/protocol.md": "1345839a9b51a625292383989c122acdf3e153bff55f1f568cd87afbe1e74165",
+    "foundations/agency/continuity/batch.py": "ba56fe9c2be5ff7929acc97a54404b5e0e3ca20d04b3794c113d3bd56d79289b",
+    "foundations/agency/aspect/__init__.py": "f0c1365b68838eaae64cfdac9bd1685f3aa96607e39450caf4f04129d8698149",
+    "foundations/agency/aspect/protocol.md": "ab0c7046b9dde323aabd78399b1a9400c4419c86c47da419eafa692c91e32f65",
+    "foundations/agency/aspect/model.py": "8017773bcabab058dbdbc0c1eeb0fcbc324468b39d2b3e0aa70f2a2a5445641c",
+    "foundations/agency/aspect/test_aspect.py": "db77fee1d49e1a332a0f50a8ec3134931ecd816819a3936f90df15a6ec47ecae",
+    "rip_queue/studies/agency-aspect.json": "b76cd0814067bb4952399dd301e57d022f3f04188f85039668f4c746d071b1ea",
+    "rip_queue/recipes/agency-aspect-run.json": "69cdd5a4320be2c6c01773148fdb489752562d2d7cea8978aa3d242fa166598c",
+    "rip_queue/recipes/agency-aspect-score.json": "0140e756454b65964b39696d253feb50c6b9d641b49a84f74f7d75e74a43c407"
+  },
+  "inputs": {
+    "041cc8a6596346ea85ea6afb78085f0f": "9777ddc46de85538277c9d08b6878ed30de25d6efed788645baf4ae58cdd174e",
+    "0f9511e149e140918466d23a6b5c932f": "fc1d7888ad7b132190d57f31eca10ec36a086c9c715b519c5e5e1d0d0ced28e0",
+    "169c5d7aa7034a938507bb2d9a405c79": "d85b291f267a67004183549618529a52436931b789535ee6d7fb449b7f9c9931",
+    "1b401bcb9ab844cb8585b4106f522a34": "77dd1e1586045221cb28e62dd7b357c3253d5b5a2468e103fb5ceb2c12fedbf3",
+    "307d417f40c4452287b34255902069a4": "18ebd82e7ea641bd826aaeed75de4a4eafac090077f54f097b1c8fed522df321",
+    "331cfdad3ce54b1faa55825f56c29388": "08cc681cee374195bfe87efae6d9db29dc26f852959f205d530820b4ea18ade1",
+    "40688b6104064d49820c3d111db50db4": "d5677d5285f40c3b6d5e497ec18f189a59dba0845216d96c7b2f188dec25e099",
+    "59ae2a8b77b0476183228be591a75ebf": "ed4fe6bb1ae1d8a75df922e0895644e5a751f9d3a7209eb6459b8365adf0de3f",
+    "613ac60ea85c4850bf3838ab78b4049a": "e3dce3b499e7508d7694bf55d204fa9983c3fb3e0fbe23a8a5d49c83470361ae",
+    "6389dc9500184e9a85628415351af70e": "6e82cc178becf7c819c4f8d9bc50fb056dc3dfd4a954a6ff91eae2cf8ef4f9f6",
+    "69a124f9818e4eebb7982b0278d7b0be": "f799c2647e19fb643f4bbf656712ed8e80256f5a57a76ed5064e42689ce7c32b",
+    "7a1548cfc40f4497856221f7103effde": "9e2df7cabe15e9ec2ca4e7ae6da5dced1cd6921171d35d5f0ddd4f87b63d8b9c",
+    "81f82e4d1f1a43fdbff732e70814ef20": "55cf24166df8b227d4231c2fdb50336e9eef051f242d8aa6a5ec8f9c38d10d58",
+    "9c6120b1e4694ea0b84d2f8b205ec95b": "7965622fec1461ace307d99c54eb96bd23bf1b0d6cd6b3571e6e470d81c0a16b",
+    "a2c9aeee02974128a782ed355ae3b063": "cf75e9c9d4f677ac714bbb09d02a5e4a685405ec2e74c7cb87c3ef7b1d5f1b32",
+    "b301b0f5b6b54077a7819a4fa3235ba3": "2f7ff5c2f977808131ae15569fcf9c5c00fc24171cff7a38aba7b78526b0f25d",
+    "b42a697385d54567ba8593cb9aa6f7c1": "53a7c42b7a3e876b61bd114020242b6fff8ba8240d19a369ce3526e29df18fa8",
+    "b503a611985f412f93df601772717e59": "0bf5bbce58085d3ff08da391e509f45aac73e58e963f8620df87fc66a7da08ab",
+    "b550c130f7c645fb81711d5e66112f96": "8c06298bed457381703112155594871c731f868a4579c660aeac9aa6eaf946d6",
+    "b781e35fb2f74647af7ec0ff21d8ebe5": "89ece5cc73449d9a49b6dae6a7286045b8e018ba3b171005b2e1831832f2b5bf",
+    "df131a0daf4d4a63b748ccbf4e5a8a4e": "965c203ce6c208859ceed325f8f05cf61c0a0eebc9bec93593e26e9fb7976ae3",
+    "e502af47c59d4c51902774bcd7b2d110": "95f884192ad85d1a0909301232ac19e26f49d0fc657b83a9749d5a3ec97ed555",
+    "e5ae5c39ad1941bc82860741a188fb6c": "74f25e2cf9dcd096c2e1ca52caa6e14a6a89e06dd3f24d34499b5ab7ed75f0f4",
+    "ebe3b0cc2d6a43cc9bddbde07d4a1516": "e38304b141dbd554b1eb66711a5d339628021b38cc7c6061ee6b8f1860576f23",
+    "f15134cfec9c487a80c5e05df26a869f": "45eac95338b90edfed60defd08ed8a976480568ba6a2f8c9f135e4780e772ef1",
+    "f9ba783ad30a40bb9741bb627f9932f6": "c12271dbe95d773ce58113a87a7966af10c9fff9a8a3f4185b8bd91d9e110fcf"
+  },
+  "results": {
+    "24": {
+      "flags": [],
+      "p": "1/4",
+      "share": "1",
+      "routes": {
+        "loop": {
+          "openness": "3/4",
+          "control": "1/2",
+          "feedback": 1,
+          "score": "3/8",
+          "tap": "5/8",
+          "policies": 128,
+          "records": 1024
+        },
+        "silent": {
+          "openness": "3/4",
+          "control": "1/2",
+          "feedback": 1,
+          "score": "3/8",
+          "tap": "5/8",
+          "policies": 128,
+          "records": 1024
+        },
+        "hold": {
+          "openness": "3/4",
+          "control": "1/2",
+          "feedback": 0,
+          "score": "0",
+          "tap": "5/8",
+          "policies": 128,
+          "records": 1024
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "3/4",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "33": {
+      "flags": [],
+      "p": "3/8",
+      "share": "3/4",
+      "routes": {
+        "loop": {
+          "openness": "45/64",
+          "control": "1/4",
+          "feedback": 1,
+          "score": "45/256",
+          "tap": "83/128",
+          "policies": 128,
+          "records": 1024
+        },
+        "silent": {
+          "openness": "45/64",
+          "control": "1/4",
+          "feedback": 1,
+          "score": "45/256",
+          "tap": "83/128",
+          "policies": 128,
+          "records": 1024
+        },
+        "hold": {
+          "openness": "45/64",
+          "control": "1/4",
+          "feedback": 0,
+          "score": "0",
+          "tap": "83/128",
+          "policies": 128,
+          "records": 1024
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "5/8",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "30": {
+      "flags": [],
+      "p": "3/8",
+      "share": "0",
+      "routes": {
+        "loop": {
+          "openness": "0",
+          "control": "1/4",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 1024
+        },
+        "silent": {
+          "openness": "0",
+          "control": "1/4",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 1024
+        },
+        "hold": {
+          "openness": "0",
+          "control": "1/4",
+          "feedback": 0,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 1024
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "5/8",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "41": {
+      "flags": [],
+      "p": "1/2",
+      "share": "1/4",
+      "routes": {
+        "loop": {
+          "openness": "1/4",
+          "control": "0",
+          "feedback": 1,
+          "score": "0",
+          "tap": "7/8",
+          "policies": 128,
+          "records": 1024
+        },
+        "silent": {
+          "openness": "1/4",
+          "control": "0",
+          "feedback": 1,
+          "score": "0",
+          "tap": "7/8",
+          "policies": 128,
+          "records": 1024
+        },
+        "hold": {
+          "openness": "1/4",
+          "control": "0",
+          "feedback": 0,
+          "score": "0",
+          "tap": "7/8",
+          "policies": 128,
+          "records": 1024
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1/2",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "21": {
+      "flags": [],
+      "p": "1/4",
+      "share": "1/4",
+      "routes": {
+        "loop": {
+          "openness": "3/16",
+          "control": "1/2",
+          "feedback": 1,
+          "score": "3/32",
+          "tap": "29/32",
+          "policies": 128,
+          "records": 1024
+        },
+        "silent": {
+          "openness": "3/16",
+          "control": "1/2",
+          "feedback": 1,
+          "score": "3/32",
+          "tap": "29/32",
+          "policies": 128,
+          "records": 1024
+        },
+        "hold": {
+          "openness": "3/16",
+          "control": "1/2",
+          "feedback": 0,
+          "score": "0",
+          "tap": "29/32",
+          "policies": 128,
+          "records": 1024
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "3/4",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "22": {
+      "flags": [],
+      "p": "1/4",
+      "share": "1/2",
+      "routes": {
+        "loop": {
+          "openness": "3/8",
+          "control": "1/2",
+          "feedback": 1,
+          "score": "3/16",
+          "tap": "13/16",
+          "policies": 128,
+          "records": 1024
+        },
+        "silent": {
+          "openness": "3/8",
+          "control": "1/2",
+          "feedback": 1,
+          "score": "3/16",
+          "tap": "13/16",
+          "policies": 128,
+          "records": 1024
+        },
+        "hold": {
+          "openness": "3/8",
+          "control": "1/2",
+          "feedback": 0,
+          "score": "0",
+          "tap": "13/16",
+          "policies": 128,
+          "records": 1024
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "3/4",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "00": {
+      "flags": [],
+      "p": "0",
+      "share": "0",
+      "routes": {
+        "loop": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 128
+        },
+        "silent": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 128
+        },
+        "hold": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 0,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 128
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "32": {
+      "flags": [],
+      "p": "3/8",
+      "share": "1/2",
+      "routes": {
+        "loop": {
+          "openness": "15/32",
+          "control": "1/4",
+          "feedback": 1,
+          "score": "15/128",
+          "tap": "49/64",
+          "policies": 128,
+          "records": 1024
+        },
+        "silent": {
+          "openness": "15/32",
+          "control": "1/4",
+          "feedback": 1,
+          "score": "15/128",
+          "tap": "49/64",
+          "policies": 128,
+          "records": 1024
+        },
+        "hold": {
+          "openness": "15/32",
+          "control": "1/4",
+          "feedback": 0,
+          "score": "0",
+          "tap": "49/64",
+          "policies": 128,
+          "records": 1024
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "5/8",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "14": {
+      "flags": [],
+      "p": "1/8",
+      "share": "1",
+      "routes": {
+        "loop": {
+          "openness": "7/16",
+          "control": "3/4",
+          "feedback": 1,
+          "score": "21/64",
+          "tap": "25/32",
+          "policies": 128,
+          "records": 1024
+        },
+        "silent": {
+          "openness": "7/16",
+          "control": "3/4",
+          "feedback": 1,
+          "score": "21/64",
+          "tap": "25/32",
+          "policies": 128,
+          "records": 1024
+        },
+        "hold": {
+          "openness": "7/16",
+          "control": "3/4",
+          "feedback": 0,
+          "score": "0",
+          "tap": "25/32",
+          "policies": 128,
+          "records": 1024
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "7/8",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "03": {
+      "flags": [],
+      "p": "0",
+      "share": "3/4",
+      "routes": {
+        "loop": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 128
+        },
+        "silent": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 128
+        },
+        "hold": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 0,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 128
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "13": {
+      "flags": [],
+      "p": "1/8",
+      "share": "3/4",
+      "routes": {
+        "loop": {
+          "openness": "21/64",
+          "control": "3/4",
+          "feedback": 1,
+          "score": "63/256",
+          "tap": "107/128",
+          "policies": 128,
+          "records": 1024
+        },
+        "silent": {
+          "openness": "21/64",
+          "control": "3/4",
+          "feedback": 1,
+          "score": "63/256",
+          "tap": "107/128",
+          "policies": 128,
+          "records": 1024
+        },
+        "hold": {
+          "openness": "21/64",
+          "control": "3/4",
+          "feedback": 0,
+          "score": "0",
+          "tap": "107/128",
+          "policies": 128,
+          "records": 1024
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "7/8",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "04": {
+      "flags": [],
+      "p": "0",
+      "share": "1",
+      "routes": {
+        "loop": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 128
+        },
+        "silent": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 128
+        },
+        "hold": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 0,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 128
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "20": {
+      "flags": [],
+      "p": "1/4",
+      "share": "0",
+      "routes": {
+        "loop": {
+          "openness": "0",
+          "control": "1/2",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 1024
+        },
+        "silent": {
+          "openness": "0",
+          "control": "1/2",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 1024
+        },
+        "hold": {
+          "openness": "0",
+          "control": "1/2",
+          "feedback": 0,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 1024
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "3/4",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "10": {
+      "flags": [],
+      "p": "1/8",
+      "share": "0",
+      "routes": {
+        "loop": {
+          "openness": "0",
+          "control": "3/4",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 1024
+        },
+        "silent": {
+          "openness": "0",
+          "control": "3/4",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 1024
+        },
+        "hold": {
+          "openness": "0",
+          "control": "3/4",
+          "feedback": 0,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 1024
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "7/8",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "23": {
+      "flags": [],
+      "p": "1/4",
+      "share": "3/4",
+      "routes": {
+        "loop": {
+          "openness": "9/16",
+          "control": "1/2",
+          "feedback": 1,
+          "score": "9/32",
+          "tap": "23/32",
+          "policies": 128,
+          "records": 1024
+        },
+        "silent": {
+          "openness": "9/16",
+          "control": "1/2",
+          "feedback": 1,
+          "score": "9/32",
+          "tap": "23/32",
+          "policies": 128,
+          "records": 1024
+        },
+        "hold": {
+          "openness": "9/16",
+          "control": "1/2",
+          "feedback": 0,
+          "score": "0",
+          "tap": "23/32",
+          "policies": 128,
+          "records": 1024
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "3/4",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "12": {
+      "flags": [],
+      "p": "1/8",
+      "share": "1/2",
+      "routes": {
+        "loop": {
+          "openness": "7/32",
+          "control": "3/4",
+          "feedback": 1,
+          "score": "21/128",
+          "tap": "57/64",
+          "policies": 128,
+          "records": 1024
+        },
+        "silent": {
+          "openness": "7/32",
+          "control": "3/4",
+          "feedback": 1,
+          "score": "21/128",
+          "tap": "57/64",
+          "policies": 128,
+          "records": 1024
+        },
+        "hold": {
+          "openness": "7/32",
+          "control": "3/4",
+          "feedback": 0,
+          "score": "0",
+          "tap": "57/64",
+          "policies": 128,
+          "records": 1024
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "7/8",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "tests": {
+      "tests": 4,
+      "flags": []
+    },
+    "42": {
+      "flags": [],
+      "p": "1/2",
+      "share": "1/2",
+      "routes": {
+        "loop": {
+          "openness": "1/2",
+          "control": "0",
+          "feedback": 1,
+          "score": "0",
+          "tap": "3/4",
+          "policies": 128,
+          "records": 1024
+        },
+        "silent": {
+          "openness": "1/2",
+          "control": "0",
+          "feedback": 1,
+          "score": "0",
+          "tap": "3/4",
+          "policies": 128,
+          "records": 1024
+        },
+        "hold": {
+          "openness": "1/2",
+          "control": "0",
+          "feedback": 0,
+          "score": "0",
+          "tap": "3/4",
+          "policies": 128,
+          "records": 1024
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1/2",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "01": {
+      "flags": [],
+      "p": "0",
+      "share": "1/4",
+      "routes": {
+        "loop": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 128
+        },
+        "silent": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 128
+        },
+        "hold": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 0,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 128
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "34": {
+      "flags": [],
+      "p": "3/8",
+      "share": "1",
+      "routes": {
+        "loop": {
+          "openness": "15/16",
+          "control": "1/4",
+          "feedback": 1,
+          "score": "15/64",
+          "tap": "17/32",
+          "policies": 128,
+          "records": 1024
+        },
+        "silent": {
+          "openness": "15/16",
+          "control": "1/4",
+          "feedback": 1,
+          "score": "15/64",
+          "tap": "17/32",
+          "policies": 128,
+          "records": 1024
+        },
+        "hold": {
+          "openness": "15/16",
+          "control": "1/4",
+          "feedback": 0,
+          "score": "0",
+          "tap": "17/32",
+          "policies": 128,
+          "records": 1024
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "5/8",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "02": {
+      "flags": [],
+      "p": "0",
+      "share": "1/2",
+      "routes": {
+        "loop": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 128
+        },
+        "silent": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 128
+        },
+        "hold": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 0,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 128
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "11": {
+      "flags": [],
+      "p": "1/8",
+      "share": "1/4",
+      "routes": {
+        "loop": {
+          "openness": "7/64",
+          "control": "3/4",
+          "feedback": 1,
+          "score": "21/256",
+          "tap": "121/128",
+          "policies": 128,
+          "records": 1024
+        },
+        "silent": {
+          "openness": "7/64",
+          "control": "3/4",
+          "feedback": 1,
+          "score": "21/256",
+          "tap": "121/128",
+          "policies": 128,
+          "records": 1024
+        },
+        "hold": {
+          "openness": "7/64",
+          "control": "3/4",
+          "feedback": 0,
+          "score": "0",
+          "tap": "121/128",
+          "policies": 128,
+          "records": 1024
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "7/8",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "31": {
+      "flags": [],
+      "p": "3/8",
+      "share": "1/4",
+      "routes": {
+        "loop": {
+          "openness": "15/64",
+          "control": "1/4",
+          "feedback": 1,
+          "score": "15/256",
+          "tap": "113/128",
+          "policies": 128,
+          "records": 1024
+        },
+        "silent": {
+          "openness": "15/64",
+          "control": "1/4",
+          "feedback": 1,
+          "score": "15/256",
+          "tap": "113/128",
+          "policies": 128,
+          "records": 1024
+        },
+        "hold": {
+          "openness": "15/64",
+          "control": "1/4",
+          "feedback": 0,
+          "score": "0",
+          "tap": "113/128",
+          "policies": 128,
+          "records": 1024
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "5/8",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "40": {
+      "flags": [],
+      "p": "1/2",
+      "share": "0",
+      "routes": {
+        "loop": {
+          "openness": "0",
+          "control": "0",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 1024
+        },
+        "silent": {
+          "openness": "0",
+          "control": "0",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 1024
+        },
+        "hold": {
+          "openness": "0",
+          "control": "0",
+          "feedback": 0,
+          "score": "0",
+          "tap": "1",
+          "policies": 128,
+          "records": 1024
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1/2",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "43": {
+      "flags": [],
+      "p": "1/2",
+      "share": "3/4",
+      "routes": {
+        "loop": {
+          "openness": "3/4",
+          "control": "0",
+          "feedback": 1,
+          "score": "0",
+          "tap": "5/8",
+          "policies": 128,
+          "records": 1024
+        },
+        "silent": {
+          "openness": "3/4",
+          "control": "0",
+          "feedback": 1,
+          "score": "0",
+          "tap": "5/8",
+          "policies": 128,
+          "records": 1024
+        },
+        "hold": {
+          "openness": "3/4",
+          "control": "0",
+          "feedback": 0,
+          "score": "0",
+          "tap": "5/8",
+          "policies": 128,
+          "records": 1024
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1/2",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    },
+    "44": {
+      "flags": [],
+      "p": "1/2",
+      "share": "1",
+      "routes": {
+        "loop": {
+          "openness": "1",
+          "control": "0",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1/2",
+          "policies": 128,
+          "records": 1024
+        },
+        "silent": {
+          "openness": "1",
+          "control": "0",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1/2",
+          "policies": 128,
+          "records": 1024
+        },
+        "hold": {
+          "openness": "1",
+          "control": "0",
+          "feedback": 0,
+          "score": "0",
+          "tap": "1/2",
+          "policies": 128,
+          "records": 1024
+        },
+        "filtered": {
+          "openness": "0",
+          "control": "1",
+          "feedback": 1,
+          "score": "0",
+          "tap": "1/2",
+          "policies": 128,
+          "records": 128
+        }
+      }
+    }
+  },
+  "audit": {
+    "flags": [],
+    "tests": 4,
+    "settings": 100,
+    "trees": 12800,
+    "records": 66560,
+    "quarter": [
+      [
+        "0",
+        "1"
+      ],
+      [
+        "3/32",
+        "29/32"
+      ],
+      [
+        "3/16",
+        "13/16"
+      ],
+      [
+        "9/32",
+        "23/32"
+      ],
+      [
+        "3/8",
+        "5/8"
+      ]
+    ]
+  },
+  "flags": {}
+}

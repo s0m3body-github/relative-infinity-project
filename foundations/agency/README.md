@@ -10,7 +10,9 @@ A more surprising result came from a failed forecast. **Two devices can implemen
 
 [What the claims predict](../../repo/publication/diligence/papers/agency.md) distinguishes a physical report from the attribution of experience and the separate four-station calculation.
 
-Hajduch proposes that genuine quantum alternatives can participate in the computation a subject experiences. He makes no prediction of increased intelligence from adding uncertainty. In his account free will requires both an open alternative and a conscious subject who chooses. An observer's inability to foresee an action does not establish that the prior world left it open.
+Hajduch takes first-person experience as something an account of the universe must accommodate, even if it gives no advantage in intelligence or survival. He proposes that consciousness requires the capacity for free will and that free will requires both a conscious subject and genuinely open alternatives. Together those premises exclude consciousness in a fully deterministic system. The capacity can concern an internal choice even when the subject has no outward action available.
+
+[Can experience leave every physical prediction intact?](aspect/README.md) One possible model assigns a subjective aspect to the same event that changes a register. In the example the assigned weight can vary while the entire ordinary record law stays fixed. The proposed criterion for a positive weight is exploratory. The conditional exclusion of deterministic systems follows from the premises alone.
 
 Hajduch asks whether a genuinely undetermined elementary alternative might have a primitive subjective aspect, whether matter can organize many such processes into a single perspective, and whether experienced duration might track the changes of that organized system. Keep these as distinct conjectures. None of the computational results here requires the conjectures to hold.
 
