@@ -1,0 +1,5 @@
+# How soon does the first record need all its likelihood ratios?
+
+After the [one-cut comparison](continuation-plan.md) on 29 December 2026, 39 of 43 ratio classes are needed with three further reports in the primary example. In 18 of 27 comparisons the exact limit is still undecided. Search for short separating continuations up to six further reports. If every pair of adjacent ratios can be strictly separated at some finite depth, the same count is the sharp upper bound for any number of further reports. When a short certificate is missing, test whether the semigroup of log likelihoods is dense by exhibiting incommensurable factors on opposite sides of one.
+
+For one possible extra receiver compute the best per-started-pair loss at every first-message budget up to the exact optimum. Compare a guaranteed full second record with the scarce second birth under the unchanged gates. Recheck the binary optimum independently. Measure the extra setup mortality at which paying for the complete record loses to the binary one. Exact equality and a small permitted error are different tasks. Keep the receiver's earlier failures visible.
