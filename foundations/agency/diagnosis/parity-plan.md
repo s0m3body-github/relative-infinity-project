@@ -1,0 +1,7 @@
+# Can a single bit retain all the diagnostic value of four contacts?
+
+Before testing the [unknown rates](rates-plan.md), choose two worlds with $d,u$ shared. One has persistent fraction $a$ and temporary retention $r/2$. The other has $a/4$ and $r$. Their pair terms agree. The fourth term should differ. Ask which one-bit records distinguish them best, given the fair prior, four distinct live observations and the same sensor table. All four contacts count, including a closed gate. The sign of a decision must be fixed in advance.
+
+* Predict parity of deaths D attains the best success of all four-symbol records. An even count should favour the second world. The total variation for parity of live movements J should be exactly one sixteenth of that for D. Compare all deterministic nonconstant binary cuts applied identically at each test. Keep errors of the reporting cell separate from errors at each calibrated write.
+* Without a functioning downstream cell an observer cannot obtain the benefit just by summing on the controller. Use an explicit running XOR, erase earlier copies, and price an independent bit flip after each update. Also count deaths in the passive receiver before the report.
+* Challenge the assumed exponential sign correlation with two distinct nonzero lifetime-specific boundary retentions. Predict an excess at lag three over the two-lag forecast. Retain all rate estimates outside their domains as failures of that explanation.
