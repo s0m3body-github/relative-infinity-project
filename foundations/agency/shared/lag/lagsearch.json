@@ -1,0 +1,643 @@
+{
+  "sources": {
+    "synthesis/consolidation/world/relational/reflector/batch.py": "847d2ece1eb30b20cba409d3a2144a157d64a090e5431e693c62315b14b072f0",
+    "foundations/agency/shared/lag/search_study.py": "a562bd49bd6da9b6fbf764fe291bb59d15ffa7f16e501c60070d839414c60cd4",
+    "foundations/agency/shared/__init__.py": "105bf35a831417ccd3c81754aa282c9d147d93357052f2631282945207faf8cd",
+    "foundations/agency/shared/protocol.md": "e1d1a02deeedffdd527e09463c637c64092dc4580b34e95c5ac52c4236099214",
+    "foundations/agency/shared/law.md": "b822b92fdea1db3c4734008665f1dd92d809ffd6b8a4dacc83140de42118ddeb",
+    "foundations/agency/shared/batch.py": "1d4fd424127663d007150d0c39b984ea619ed5ee02b52cf4d0a83807b43d15a9",
+    "foundations/agency/shared/lag/__init__.py": "f1b95034ca6605c99161159be19c5d5c241dc337274e8c50915cd3309e737181",
+    "foundations/agency/shared/lag/protocol.md": "4b5a4c6b55cdab6fb51e5ef36b667eb16ebd373a91ffe7c2a564e54190dd1e56",
+    "foundations/agency/shared/lag/challenge.md": "de4831d3d9c755f9ed84676051a99ec7143dbb832d04df7da2ec7ff4bc571373",
+    "foundations/agency/shared/lag/ports.py": "d619a268ccf03d9c345fa72819e2b0265319ef2ba64f23ea27ad979caea75153",
+    "foundations/agency/shared/lag/delay.py": "be7b2891a32df50e02b42bc9b6a17ae7fb6b977f0f1ae2c0162bc5b99d4e0bef",
+    "foundations/agency/shared/lag/search.py": "ec9e9472c4230978d702220f82a8c5aca8c1e075af39446d2952c2b6bdbeb7d8",
+    "foundations/agency/shared/lag/test_search.py": "5b9b16915550c944a6b7bddf652d58f46391dc52338355e2f9de657ee0708f55",
+    "rip_queue/studies/agency-lagsearch.json": "c10688d1e6c8abefa2fc3a41be6be3dc91dd357ea21f9f87aee8715af55c8485",
+    "rip_queue/recipes/agency-lagsearch-run.json": "99bb766f830f9bf5caa1ec3ff171ecb6e964ce09a51b2f8f01e3c03e84cb5478",
+    "rip_queue/recipes/agency-lagsearch-score.json": "fd309d900b4e4db3ccdde43d5ac82709a784729706f3a853980b662f6439ff7f"
+  },
+  "results": {
+    "2-4-2": {
+      "flags": [],
+      "bound": 2,
+      "horizon": 6,
+      "first": 2,
+      "fixed": 243,
+      "wins": true,
+      "replays": 1536,
+      "nodes": 91,
+      "checked": 182
+    },
+    "4-4-1": {
+      "flags": [],
+      "bound": 4,
+      "horizon": 8,
+      "first": 1,
+      "fixed": 243,
+      "wins": true,
+      "replays": 30720,
+      "nodes": 723,
+      "checked": 1791
+    },
+    "4-2-1": {
+      "flags": [],
+      "bound": 4,
+      "horizon": 6,
+      "first": 1,
+      "fixed": 243,
+      "wins": false,
+      "replays": 0,
+      "nodes": 0,
+      "checked": 533
+    },
+    "5-3-0": {
+      "flags": [],
+      "bound": 5,
+      "horizon": 8,
+      "first": 0,
+      "fixed": 243,
+      "wins": false,
+      "replays": 0,
+      "nodes": 0,
+      "checked": 13028
+    },
+    "3-2-1": {
+      "flags": [],
+      "bound": 3,
+      "horizon": 5,
+      "first": 1,
+      "fixed": 243,
+      "wins": false,
+      "replays": 0,
+      "nodes": 0,
+      "checked": 201
+    },
+    "2-5-1": {
+      "flags": [],
+      "bound": 2,
+      "horizon": 7,
+      "first": 1,
+      "fixed": 243,
+      "wins": true,
+      "replays": 3072,
+      "nodes": 103,
+      "checked": 192
+    },
+    "4-4-2": {
+      "flags": [],
+      "bound": 4,
+      "horizon": 8,
+      "first": 2,
+      "fixed": 243,
+      "wins": true,
+      "replays": 30720,
+      "nodes": 923,
+      "checked": 1987
+    },
+    "3-4-2": {
+      "flags": [],
+      "bound": 3,
+      "horizon": 7,
+      "first": 2,
+      "fixed": 243,
+      "wins": true,
+      "replays": 7168,
+      "nodes": 283,
+      "checked": 639
+    },
+    "5-5-0": {
+      "flags": [],
+      "bound": 5,
+      "horizon": 10,
+      "first": 0,
+      "fixed": 243,
+      "wins": true,
+      "replays": 253952,
+      "nodes": 1461,
+      "checked": 4487
+    },
+    "5-5-2": {
+      "flags": [],
+      "bound": 5,
+      "horizon": 10,
+      "first": 2,
+      "fixed": 243,
+      "wins": true,
+      "replays": 253952,
+      "nodes": 3183,
+      "checked": 6011
+    },
+    "4-5-1": {
+      "flags": [],
+      "bound": 4,
+      "horizon": 9,
+      "first": 1,
+      "fixed": 243,
+      "wins": true,
+      "replays": 61440,
+      "nodes": 967,
+      "checked": 2035
+    },
+    "5-2-0": {
+      "flags": [],
+      "bound": 5,
+      "horizon": 7,
+      "first": 0,
+      "fixed": 243,
+      "wins": false,
+      "replays": 0,
+      "nodes": 0,
+      "checked": 1009
+    },
+    "2-2-0": {
+      "flags": [],
+      "bound": 2,
+      "horizon": 4,
+      "first": 0,
+      "fixed": 243,
+      "wins": false,
+      "replays": 0,
+      "nodes": 0,
+      "checked": 40
+    },
+    "4-4-0": {
+      "flags": [],
+      "bound": 4,
+      "horizon": 8,
+      "first": 0,
+      "fixed": 243,
+      "wins": true,
+      "replays": 30720,
+      "nodes": 479,
+      "checked": 1603
+    },
+    "4-3-2": {
+      "flags": [],
+      "bound": 4,
+      "horizon": 7,
+      "first": 2,
+      "fixed": 243,
+      "wins": true,
+      "replays": 15360,
+      "nodes": 1135,
+      "checked": 5958
+    },
+    "3-3-0": {
+      "flags": [],
+      "bound": 3,
+      "horizon": 6,
+      "first": 0,
+      "fixed": 243,
+      "wins": true,
+      "replays": 3584,
+      "nodes": 153,
+      "checked": 627
+    },
+    "tests": {
+      "tests": 5,
+      "flags": []
+    },
+    "4-2-0": {
+      "flags": [],
+      "bound": 4,
+      "horizon": 6,
+      "first": 0,
+      "fixed": 243,
+      "wins": false,
+      "replays": 0,
+      "nodes": 0,
+      "checked": 345
+    },
+    "5-3-2": {
+      "flags": [],
+      "bound": 5,
+      "horizon": 8,
+      "first": 2,
+      "fixed": 243,
+      "wins": false,
+      "replays": 0,
+      "nodes": 0,
+      "checked": 9534
+    },
+    "5-2-2": {
+      "flags": [],
+      "bound": 5,
+      "horizon": 7,
+      "first": 2,
+      "fixed": 243,
+      "wins": false,
+      "replays": 0,
+      "nodes": 0,
+      "checked": 1335
+    },
+    "2-4-0": {
+      "flags": [],
+      "bound": 2,
+      "horizon": 6,
+      "first": 0,
+      "fixed": 243,
+      "wins": true,
+      "replays": 1536,
+      "nodes": 47,
+      "checked": 141
+    },
+    "5-3-1": {
+      "flags": [],
+      "bound": 5,
+      "horizon": 8,
+      "first": 1,
+      "fixed": 243,
+      "wins": false,
+      "replays": 0,
+      "nodes": 0,
+      "checked": 11012
+    },
+    "3-2-2": {
+      "flags": [],
+      "bound": 3,
+      "horizon": 5,
+      "first": 2,
+      "fixed": 243,
+      "wins": false,
+      "replays": 0,
+      "nodes": 0,
+      "checked": 194
+    },
+    "3-3-2": {
+      "flags": [],
+      "bound": 3,
+      "horizon": 6,
+      "first": 2,
+      "fixed": 243,
+      "wins": true,
+      "replays": 3584,
+      "nodes": 247,
+      "checked": 697
+    },
+    "2-2-2": {
+      "flags": [],
+      "bound": 2,
+      "horizon": 4,
+      "first": 2,
+      "fixed": 243,
+      "wins": false,
+      "replays": 0,
+      "nodes": 0,
+      "checked": 67
+    },
+    "2-5-0": {
+      "flags": [],
+      "bound": 2,
+      "horizon": 7,
+      "first": 0,
+      "fixed": 243,
+      "wins": true,
+      "replays": 3072,
+      "nodes": 57,
+      "checked": 151
+    },
+    "2-2-1": {
+      "flags": [],
+      "bound": 2,
+      "horizon": 4,
+      "first": 1,
+      "fixed": 243,
+      "wins": false,
+      "replays": 0,
+      "nodes": 0,
+      "checked": 69
+    },
+    "5-4-0": {
+      "flags": [],
+      "bound": 5,
+      "horizon": 9,
+      "first": 0,
+      "fixed": 243,
+      "wins": true,
+      "replays": 126976,
+      "nodes": 1315,
+      "checked": 4593
+    },
+    "4-3-0": {
+      "flags": [],
+      "bound": 4,
+      "horizon": 7,
+      "first": 0,
+      "fixed": 243,
+      "wins": true,
+      "replays": 15360,
+      "nodes": 637,
+      "checked": 2793
+    },
+    "2-3-0": {
+      "flags": [],
+      "bound": 2,
+      "horizon": 5,
+      "first": 0,
+      "fixed": 243,
+      "wins": true,
+      "replays": 768,
+      "nodes": 37,
+      "checked": 131
+    },
+    "2-5-2": {
+      "flags": [],
+      "bound": 2,
+      "horizon": 7,
+      "first": 2,
+      "fixed": 243,
+      "wins": true,
+      "replays": 3072,
+      "nodes": 119,
+      "checked": 210
+    },
+    "3-4-0": {
+      "flags": [],
+      "bound": 3,
+      "horizon": 7,
+      "first": 0,
+      "fixed": 243,
+      "wins": true,
+      "replays": 7168,
+      "nodes": 147,
+      "checked": 507
+    },
+    "3-5-1": {
+      "flags": [],
+      "bound": 3,
+      "horizon": 8,
+      "first": 1,
+      "fixed": 243,
+      "wins": true,
+      "replays": 14336,
+      "nodes": 303,
+      "checked": 643
+    },
+    "5-5-1": {
+      "flags": [],
+      "bound": 5,
+      "horizon": 10,
+      "first": 1,
+      "fixed": 243,
+      "wins": true,
+      "replays": 253952,
+      "nodes": 2615,
+      "checked": 5467
+    },
+    "3-2-0": {
+      "flags": [],
+      "bound": 3,
+      "horizon": 5,
+      "first": 0,
+      "fixed": 243,
+      "wins": false,
+      "replays": 0,
+      "nodes": 0,
+      "checked": 127
+    },
+    "4-5-2": {
+      "flags": [],
+      "bound": 4,
+      "horizon": 9,
+      "first": 2,
+      "fixed": 243,
+      "wins": true,
+      "replays": 61440,
+      "nodes": 1167,
+      "checked": 2231
+    },
+    "5-4-1": {
+      "flags": [],
+      "bound": 5,
+      "horizon": 9,
+      "first": 1,
+      "fixed": 243,
+      "wins": true,
+      "replays": 126976,
+      "nodes": 1955,
+      "checked": 4863
+    },
+    "5-4-2": {
+      "flags": [],
+      "bound": 5,
+      "horizon": 9,
+      "first": 2,
+      "fixed": 243,
+      "wins": true,
+      "replays": 126976,
+      "nodes": 2539,
+      "checked": 5425
+    },
+    "4-5-0": {
+      "flags": [],
+      "bound": 4,
+      "horizon": 9,
+      "first": 0,
+      "fixed": 243,
+      "wins": true,
+      "replays": 61440,
+      "nodes": 561,
+      "checked": 1685
+    },
+    "2-3-1": {
+      "flags": [],
+      "bound": 2,
+      "horizon": 5,
+      "first": 1,
+      "fixed": 243,
+      "wins": true,
+      "replays": 768,
+      "nodes": 47,
+      "checked": 136
+    },
+    "3-5-0": {
+      "flags": [],
+      "bound": 3,
+      "horizon": 8,
+      "first": 0,
+      "fixed": 243,
+      "wins": true,
+      "replays": 14336,
+      "nodes": 177,
+      "checked": 537
+    },
+    "2-3-2": {
+      "flags": [],
+      "bound": 2,
+      "horizon": 5,
+      "first": 2,
+      "fixed": 243,
+      "wins": true,
+      "replays": 768,
+      "nodes": 63,
+      "checked": 154
+    },
+    "3-3-1": {
+      "flags": [],
+      "bound": 3,
+      "horizon": 6,
+      "first": 1,
+      "fixed": 243,
+      "wins": true,
+      "replays": 3584,
+      "nodes": 199,
+      "checked": 733
+    },
+    "3-5-2": {
+      "flags": [],
+      "bound": 3,
+      "horizon": 8,
+      "first": 2,
+      "fixed": 243,
+      "wins": true,
+      "replays": 14336,
+      "nodes": 367,
+      "checked": 723
+    },
+    "4-2-2": {
+      "flags": [],
+      "bound": 4,
+      "horizon": 6,
+      "first": 2,
+      "fixed": 243,
+      "wins": false,
+      "replays": 0,
+      "nodes": 0,
+      "checked": 515
+    },
+    "5-2-1": {
+      "flags": [],
+      "bound": 5,
+      "horizon": 7,
+      "first": 1,
+      "fixed": 243,
+      "wins": false,
+      "replays": 0,
+      "nodes": 0,
+      "checked": 1377
+    },
+    "4-3-1": {
+      "flags": [],
+      "bound": 4,
+      "horizon": 7,
+      "first": 1,
+      "fixed": 243,
+      "wins": true,
+      "replays": 15360,
+      "nodes": 895,
+      "checked": 4198
+    },
+    "2-4-1": {
+      "flags": [],
+      "bound": 2,
+      "horizon": 6,
+      "first": 1,
+      "fixed": 243,
+      "wins": true,
+      "replays": 1536,
+      "nodes": 75,
+      "checked": 164
+    },
+    "3-4-1": {
+      "flags": [],
+      "bound": 3,
+      "horizon": 7,
+      "first": 1,
+      "fixed": 243,
+      "wins": true,
+      "replays": 7168,
+      "nodes": 219,
+      "checked": 559
+    }
+  },
+  "audit": {
+    "flags": [],
+    "tests": 5,
+    "best": {
+      "2": {
+        "deadline": 5,
+        "sizes": [
+          [
+            0,
+            37,
+            768
+          ],
+          [
+            1,
+            47,
+            768
+          ],
+          [
+            2,
+            63,
+            768
+          ]
+        ]
+      },
+      "3": {
+        "deadline": 6,
+        "sizes": [
+          [
+            0,
+            153,
+            3584
+          ],
+          [
+            1,
+            199,
+            3584
+          ],
+          [
+            2,
+            247,
+            3584
+          ]
+        ]
+      },
+      "4": {
+        "deadline": 7,
+        "sizes": [
+          [
+            0,
+            637,
+            15360
+          ],
+          [
+            1,
+            895,
+            15360
+          ],
+          [
+            2,
+            1135,
+            15360
+          ]
+        ]
+      },
+      "5": {
+        "deadline": 9,
+        "sizes": [
+          [
+            0,
+            1315,
+            126976
+          ],
+          [
+            1,
+            1955,
+            126976
+          ],
+          [
+            2,
+            2539,
+            126976
+          ]
+        ]
+      }
+    },
+    "different_laws_same_right": 48,
+    "paths": 1556736
+  },
+  "flags": {}
+}

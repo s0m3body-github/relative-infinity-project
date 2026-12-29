@@ -24,4 +24,4 @@ The [four-station comparison](../../present/answers/README.md) now puts the stor
 
 **Open.** Which changes belong to one subject, whether any real brain uses unresolved alternatives in the required way, and whether a physical processor filters them from every relevant loop. The absence of an advantage in behavior cannot settle these questions. No human, sedation or processor data entered these calculations.
 
-A next test would hold both the source and local records fixed while moving the same return connections between two isolated controllers, a reciprocally coupled pair and one controller with a passive display. Require a proposed rule to distinguish causal participation, unity and mere duplication before using it to rank real systems.
+The [delayed-copy experiment](lag/README.md) tests two isolated feedback paths, crossed paths, reciprocal gates and a passive display. A common disturbance can hide the wiring even under repeated intervention. A one-round delay makes it accessible. A proposed account of subject unity must explain which of those differences matter and why a change of access should or should not change the assignment.
