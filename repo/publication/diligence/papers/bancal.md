@@ -15,6 +15,8 @@ The general bound is $S\le 7+16\delta$. It holds for every allowed completion of
 
 Changes are in percentage points, rounded. These are mathematical comparisons of ideal probabilities. There are no measured counts, estimates of a propagation speed or claims of priority.
 
+**How large can the minimum get?** The [universal argument](ceiling.md) bounds it by $(3\sqrt2-4)/2$, about 12.132%. The linear cluster forces 10.355%. Whether that is the largest possible minimum remains open.
+
 ## What must be preserved?
 
 Each station has two free settings and binary outcomes. Write settings $x,y,z,w$ and bits $a,b,c,d$ in station order $A,B,C,D$. Bit zero denotes sign $+1$. The settings are independent of the source. Fix the complete tables $U=ABD$ and $V=ACD$. They obey no-signalling and agree on $M=AD$. After drawing the earlier outcomes $a,d$, the late stations $B,C$ may use arbitrary shared randomness conditional on $x,w,a,d$, independent of $y,z$. Each response sees only its own late setting. Equivalently, for each early context choose nonnegative weights on the 16 tables $(b_0,b_1,c_0,c_1)$, with total mass $M(a,d\mid x,w)$.
@@ -109,7 +111,7 @@ A receiver at $(0,-5)$ at time 12 can receive $B,C,D$ by light and lies outside 
 
 For the printed example [all 24 sequential orders](bancal.json) reproduce the supplied joint Born law within $1.4\times10^{-16}$ per entry. The conditional product $U V/M$ on positive-mass branches instead changes the $ABC$ even-parity probability from 0.500000 to 0.24867045 at $xyz=001$ as $w$ changes. That 25.133-point change belongs to this simple completion.
 
-A proposed link law must justify the two kept marginals across timing arrangements. With free settings it can change at least one of them, accept the signal, or evade conditional locality of the late pair. A direct zero-delay link could evade that cut. The inequality alone neither selects such a mechanism nor requires an objective present. A law making that extra commitment must say how outcomes are coordinated and what a physical clock could read.
+A proposed link law must justify the two kept marginals across timing arrangements. With free settings it can change at least one of them, accept the signal, or evade conditional locality of the late pair. A direct zero-delay link could evade that cut. A hidden global order and an order-free joint draw can both give the same records. Distinguishing them would require a physical interaction sensitive to the order, with a record available to an observer.
 
 ## Reproduce the comparison
 

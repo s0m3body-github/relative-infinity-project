@@ -9,6 +9,7 @@
 3. **Reversal.** Obtain the two orthogonal subspaces and the return disk without choosing a matrix for the implementation. Identify what the laboratory must still access at the return. Explain why restoring the probe need not restore the blank.
 4. **Delft.** Derive the binary event bound and an attaining distribution. Check both full-string marginals and the one-trial reduction. State how a causal restriction would change the optimization.
 5. **Four stations.** Derive the signed extension and the tradeoff between pair and triple variation. Identify the four forced contrasts and follow the other three edges at fixed late settings. Rebuild the [Pauli counterexample](cluster.md) and check the maximizing substitution, both complete marginal tables and the exact supports. Compare the operational assumptions with [Jones’s cluster calculation](literature.md#four-stations).
+6. **Universal bound.** Starting from one conditional CHSH violation, find a correction proportional to the winning probability. Derive a common reference for the two settings of the changed early station. Track the spectator outcomes through the variation norm. Audit the [affine-reference limitation and zero-cost control](ceiling.md). A separate proof is needed for either nonlinear candidate.
 
 ## Second pass with sources and programs
 

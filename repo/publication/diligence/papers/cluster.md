@@ -62,6 +62,8 @@ for $(A_0,A_1,B_0,B_1,C_0,C_1,D_0,D_1)$ in the original Bancal score. Giving the
 
 The [threshold witness](attainment.json) has 106 columns. It certifies zero cost at white-noise visibility $6/T=1218/1367$. Mixing with the pure witness above that visibility and with uniform noise below it gives the exact curve $\max(0,\eta T-6)/8$. The discrepancy therefore persists over an interval with a positive Bancal violation.
 
+**Only one** of the 8,192 distinct Bancal forms exceeds 7 for the pure state. At 5% white noise even its score falls to $27189/4060=6.696798\ldots$. The minimum is still $1613/32480=0.04966133\ldots$, about **4.97 percentage points**. The [exact count and noise check](test_ceiling.py) also compare both numerical programs at this visibility.
+
 ## A family with a closed-form answer
 
 Let $r,v\in[0,1]$. Specify every nonconstant moment in the kept tables by
@@ -107,4 +109,4 @@ $$
 \delta_*=(\sqrt2-1)/4=0.10355339059\ldots .
 $$
 
-At visibility $\eta$, mix the entire distribution with uniform white noise. This gives $r=\eta/\sqrt2,v=\eta$, so the minimum is $\max(0,\eta(4+2\sqrt2)-6)/8$. The threshold $6/(4+2\sqrt2)$ agrees with the published inequality. The construction certifies zero cost below it for these full marginals. The ideal state reaches the maximum of $T$ in quantum theory because the two effective observables on $AD$ in $R$ are dichotomic, giving the CHSH bound $2\sqrt2$, and $L\le2$. This gives no global upper bound on the minimum signal across all quantum tables.
+At visibility $\eta$, mix the entire distribution with uniform white noise. This gives $r=\eta/\sqrt2,v=\eta$, so the minimum is $\max(0,\eta(4+2\sqrt2)-6)/8$. The threshold $6/(4+2\sqrt2)$ agrees with the published inequality. The construction certifies zero cost below it for these full marginals. The ideal state reaches the maximum of $T$ in quantum theory because the two effective observables on $AD$ in $R$ are dichotomic, giving the CHSH bound $2\sqrt2$, and $L\le2$. Other inequalities may still force more signal. The [universal bound](ceiling.md) addresses that separate question.
