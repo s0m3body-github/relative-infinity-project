@@ -1,5 +1,7 @@
 # From elementary freedom to unified agency
 
+[What can light force a decision to retain?](through/photons/README.md) compares human interval reports, a separate retinal spike gate and four-pixel circuits whose output statistics conceal different amounts of internal uncertainty.
+
 [Simulator programme](../../simulator/programme.md) · [Physical observer](../../simulator/observation.md) · [Assumptions](inventory.json) · [Evidence and reproduction](runs.md)
 
 **Can an observer learn a rule, act on it and leave its original alternatives coherent?** Yes, in a small reversible model. A classical bit can also learn the rule. A separate task with two isolated stations shows what the retained coherence buys under a specified restriction on communication.

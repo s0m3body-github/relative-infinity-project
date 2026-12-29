@@ -1,0 +1,41 @@
+{
+  "title": "Locate any cross-worker shift in the raw epoch reduction and single-flash ceilings",
+  "description": "Locate any cross-worker shift in the raw epoch reduction and single-flash ceilings",
+  "memory_class": "light",
+  "datasets": [
+    "agency-flashes"
+  ],
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate observable responses and controls",
+      "module": "foundations.agency.through.photons.port_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

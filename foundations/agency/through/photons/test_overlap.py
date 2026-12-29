@@ -1,9 +1,18 @@
 from unittest import TestCase
 from math import exp, log
-from .overlap import entropy, count_curve, envelope, lower, at, frontier
+from .overlap import entropy, count_curve, envelope, lower, at, frontier, point
 
 
 class Trade(TestCase):
+    def test_equal_gap(self):
+        from .limit_study import ratio
+        self.assertNotEqual(point(.4,.3)[0],point(.1,0)[0])
+        a = ratio(4,3,10)
+        b = ratio(1,0,10)
+        self.assertEqual(a[0],b[0])
+        for i in (0,1):
+            self.assertEqual(envelope([(0,0,0),a,b],i)[-1][1],b[1+i])
+
     def test_dark(self):
         for mu in (.1, log(2), 3., 10.):
             p = 1-exp(-mu)

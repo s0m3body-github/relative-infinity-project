@@ -1,5 +1,7 @@
 # Study-specific instructions
 
+For [photon counts and decisions](../foundations/agency/through/photons/runs.md), reproduce the seven primary comparisons and the two retinal unit checks. Keep the rounded endpoint failure, shared stored inputs, two and three readings, equal-level and shifted-key controls, both recording-file analyses, complete schedule access, both flash conventions and both collecting areas. The human and retinal records are unpaired.
+
 For the [changing receiver and N2 reports](../foundations/agency/through/pulses/runs.md), replay the registered pair, lag, cost, precision, timing and sleep studies, their independent checks and the later spectral comparison through the scheduler. Preserve the two initial failures, instantaneous renewal, equal-task controls, all 495 timing designs, source overlap exclusions, reversed time, run order and the original forecast. Publish only aggregate EEG evidence.
 
 For [alternatives reaching a feedback loop](../foundations/agency/through/runs.md), preserve the sealed, bypass, replay and unused controls, the exact vote endpoints, the inadmissible high-error law and both EEG linkage rules. Retain the common-driver counterexample, missing report sensitivity and pseudorandom optical timing control. Keep the four-channel extracts outside the public source tree. Run the six comparisons and their portable replay through the scheduler.

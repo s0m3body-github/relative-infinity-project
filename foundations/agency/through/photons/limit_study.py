@@ -7,6 +7,10 @@ from .overlap import at, envelope, lower, count_curve, point
 PARTS = [str(i) for i in range(24)]
 
 
+def ratio(x,y,n):
+    return abs(x-y)/n,*point(x/n,y/n)[1:]
+
+
 def finite(a,b):
     # Three possible counts per gate. Arbitrary weights include non-Poisson cases.
     import numpy as np
@@ -16,17 +20,23 @@ def finite(a,b):
     area = [(0,0)]
     for x,y in g:
         area += [(s+x,t+y) for s,t in area]
-    complete = [point(x/n,y/n) for x,y in area]
+    complete = [ratio(x,y,n) for x,y in area]
+    old = [point(x/n,y/n) for x,y in area]
     thresholds = [(0.,0.,0.)]
+    previous = thresholds.copy()
     p=q=0
     for x,y in sorted(g,key=lambda z:F(*z),reverse=True):
         if x<=y:
             break
         p,q=p+x,q+y
-        thresholds.append(point(p/n,q/n))
-    maxgap = 0.
+        thresholds.append(ratio(p,q,n))
+        previous.append(point(p/n,q/n))
+    maxgap = lp = before = 0.
     curvature = []
     for k in (0,1):
+        c,draft = envelope(previous,k),envelope(old,k)
+        for gap in [x for x,y in c+draft]:
+            before = max(before,abs(at(c,gap)-at(draft,gap)))
         hull = envelope(thresholds,k)
         brute = envelope(complete,k)
         for d in [x for x,y in hull+brute]:
@@ -38,9 +48,9 @@ def finite(a,b):
                              b_eq=[1.,d],method="highs-ds")
             if not answer.success:
                 raise ArithmeticError(answer.message)
-            maxgap = max(maxgap,abs(answer.fun-at(hull,d)))
+            lp = max(lp,abs(answer.fun-at(hull,d)))
         curvature.append(len(hull)>2)
-    return maxgap,curvature
+    return maxgap,curvature,lp,before
 
 
 def evaluate(k):
@@ -48,11 +58,15 @@ def evaluate(k):
         return tests("foundations.agency.through.photons.test_overlap",
                      "foundations.agency.through.test_optics")
     from scipy.stats import skellam
-    cases = residual = 0
+    cases = residual = lp = 0
+    miss = {}
     curved = [0,0]
     items = list(product((1,2,6,30),repeat=3))
     for a,b in islice(product(items,items),int(k),None,len(PARTS)):
-        err,nonlinear = finite(a,b)
+        err,nonlinear,linear,old = finite(a,b)
+        lp = max(lp,linear)
+        if old>miss.get("old",0):
+            miss = dict(a=a,b=b,old=old,after=err)
         cases += 1
         residual = max(err,residual)
         for w in (0,1):
@@ -81,8 +95,8 @@ def evaluate(k):
                         example[str(kind)] = dict(high=a,low=b,gap=gap,d=d,v=v,
                                                  best=at(h,d),majority=d*z[-1][1+kind]/v)
         checked += 1
-    flags = ["arithmetic"] if residual>1e-7 or discrepancy>1e-9 else []
-    return dict(flags=flags,finite=cases,curved=curved,lp=residual,poisson=checked,
+    flags = ["arithmetic"] if max(residual,lp)>1e-7 or discrepancy>1e-9 else []
+    return dict(flags=flags,finite=cases,curved=curved,lp=lp,exhaustive=residual,miss=miss,poisson=checked,
                 difference=discrepancy,split=split,example=example)
 
 
@@ -94,7 +108,10 @@ def review(rows):
         return [sum(m[name][j] for m in data) for j in (0,1)]
     examples = {str(j):max((m["example"].get(str(j),{}) for m in data),
                             key=lambda r:r.get("gap",0)) for j in (0,1)}
-    return dict(flags=[] if total("finite")==4096 and total("poisson")==204 else ["coverage"],
+    prior = max((m["miss"] for m in data),key=lambda r:r.get("old",0))
+    return dict(flags=[] if total("finite")==4096 and total("poisson")==204 and
+                abs(prior["old"]-.352002673957148)<1e-12 else ["coverage"],
+                prior=prior,exhaustive=max(m["exhaustive"] for m in data),
                 finite=total("finite"),poisson=total("poisson"),tests=rows["tests"]["tests"],
                 maps=total("finite")*512,curved=pair("curved"),split=pair("split"),examples=examples,
                 lp=max(m["lp"] for m in data),difference=max(m["difference"] for m in data))

@@ -1,5 +1,7 @@
 # How much quantum uncertainty reaches a complete feedback loop?
 
+[Photon counts and decisions](photons/README.md) connects a calibrated input to human answers under explicit assumptions. Two circuits with identical paired responses motivate testing a third reading while holding the same stored state.
+
 [Agency](../README.md) · [Proof and receiver](proof.md) · [Filtering theorem](filters.md) · [Human observations](observations.md) · [Evidence and reproduction](runs.md) · [Assumptions](inventory.json)
 
 **Microscopically uncertain devices can have perfectly determined logical behavior.** Even checking every group of seven inputs in a fifteen-input vote can leave that question open. We can bound the amount of fresh uncertainty that reaches a subsequent operation under explicit physical assumptions. The available human recordings do not establish how much of that uncertainty is quantum.

@@ -1,0 +1,37 @@
+{
+  "title": "Locate any cross-worker shift in the raw epoch reduction and single-flash ceilings",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-lightport-run",
+      "grid": {
+        "part": [
+          "tests",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-lightport-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}
