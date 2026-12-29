@@ -1,5 +1,7 @@
 # How much quantum uncertainty reaches a complete feedback loop?
 
+[What does recording a computation change?](imprint/README.md) gives a threshold for access to the matching quantum references. A travelling meter beats simultaneous contacts on a coarser task, with a large penalty for lost coherence.
+
 [A controller with one bit](keeper/README.md) can recover some of a hidden sign from delayed reports. Two compensating disturbances show why an independent record of the emitted signal can still be necessary.
 
 [Two readers and a wire intervention](twins/README.md) separate sensitivity to an incoming bit from information preserved about it. A common disturbance can hide the entire local signal while preserving its joint effect.

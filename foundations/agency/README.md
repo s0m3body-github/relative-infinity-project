@@ -1,5 +1,7 @@
 # From elementary freedom to unified agency
 
+[What does it cost to keep a record?](through/imprint/README.md) tests whether an observer can audit the operations that occurred while preserving a later coherent use. A blind disturbance can reproduce the entire signal channel of an informed observer.
+
 [Can an observer learn which signal it used?](through/keeper/README.md) asks when one bit of memory changes the next action. An isolated audit distinguishes mechanisms hidden from ordinary feedback.
 
 [Did the uncertain input actually affect the computation?](through/twins/README.md) compares a working route, a common disturbance and a substitute source. Independent interventions distinguish mechanisms that give identical records.

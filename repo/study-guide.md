@@ -1,5 +1,7 @@
 # Study-specific instructions
 
+For [recording a calculation while preserving its coherent return](../foundations/agency/through/imprint/runs.md), use the scheduled agency-imprintcheck replay. Keep the two-contact sign audit, blind disturbance, reference isolation, empty visible block, endpoint, phase and order controls. Separate count success from joint and local returns. The travelling meter has a different tolerance. Preserve the earlier fifteen observer studies.
+
 For [delayed reports and one-bit control](../foundations/agency/through/keeper/runs.md), use the scheduled agency-keepcheck replay. Preserve the earlier two-reader tests, signed mask persistence, exact two-state ceiling and first payoff, readout versus erasure, external timer, compensation and separate early and late audits. The 0.9 calibration uses aligned settings. A correlation with an emitted sign is distinct from control of a wire and from openness.
 
 For [two readers and the return paths](../foundations/agency/through/twins/runs.md), use the scheduled agency-twinreplay comparison. Keep both Delft campaigns and all timing controls, the earlier severed path, the repeatable rewrite, common mask, replacement, hidden setting access, independent tag interventions, both leaks and infeasible designs. Separate per-history ceilings on spin sources from prospective mean dependence on the two wires.
