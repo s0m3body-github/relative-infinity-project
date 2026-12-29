@@ -1,5 +1,7 @@
 # From elementary freedom to unified agency
 
+[Can an observer learn which signal it used?](through/keeper/README.md) asks when one bit of memory changes the next action. An isolated audit distinguishes mechanisms hidden from ordinary feedback.
+
 [Did the uncertain input actually affect the computation?](through/twins/README.md) compares a working route, a common disturbance and a substitute source. Independent interventions distinguish mechanisms that give identical records.
 
 [Can we measure uncertainty without disturbing memory?](through/feedback/README.md) tests a complete return path at fixed task performance. A check on human sleep recordings rules out applying the simple repeat model to those voltage signs.
