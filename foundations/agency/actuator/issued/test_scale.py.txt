@@ -1,0 +1,18 @@
+from fractions import Fraction as F
+import unittest
+
+from .scale import fixed, compare, tail
+from .meter import ahead
+
+
+class Scale(unittest.TestCase):
+    def test_schedule(self):
+        for j in (2,4,6,7):
+            for n in range(1,13):
+                value = max(ahead(j,8,m,n-m) for m in range(1+n))
+                self.assertEqual(value,(1+fixed(j,2,n))/2)
+
+    def test_adaptive(self):
+        self.assertEqual(tail(4,4,1),0)
+        z = compare(6,4)
+        self.assertGreaterEqual(z["lower_ppb"],900000000)

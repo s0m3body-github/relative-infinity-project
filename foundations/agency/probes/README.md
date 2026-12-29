@@ -59,4 +59,4 @@ The exact outgoing signs can themselves carry information. On a compulsory secon
 
 These results address the causal role of feedback. Preassigned classical tickets reproduce the calculations. The objective, controller design and channel laws are supplied. There is no evidence here of subjective experience, native randomness or spontaneous curiosity.
 
-**Next test.** Can a receiver learn how to interpret a switched actuator from its own experience under the same mortality law? A comparison between a local echo of the actual pulse and a memory of the intended pulse would separate learning about the environment from learning about the receiver's own reliability.
+**[Did I reverse the command, or did the world?](../actuator/README.md)** The same mortality law now applies to a receiver that can compare the pulse before and after its actuator. A stable pickup works even when it has unknown polarity. The cost of the reading and the routes available at delivery change when feedback becomes worthwhile.

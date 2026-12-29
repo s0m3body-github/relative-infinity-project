@@ -1,0 +1,32 @@
+{
+  "title": "Compare all probe schedules with histories chosen by availability or signed evidence",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-motorpick-run",
+      "grid": {
+        "part": [
+          "tests",
+          "27",
+          "28",
+          "47",
+          "48",
+          "67",
+          "68",
+          "77",
+          "78",
+          "87",
+          "88"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-motorpick-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Resolve overlapping calibration bounds by propagating the exact feedback policy through every slot",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-motorfront-run",
+      "grid": {
+        "part": [
+          "tests",
+          "74",
+          "68",
+          "24",
+          "44",
+          "632",
+          "78",
+          "732",
+          "72",
+          "616",
+          "62",
+          "416",
+          "22",
+          "48",
+          "64",
+          "42",
+          "764",
+          "716"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-motorfront-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

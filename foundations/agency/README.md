@@ -20,6 +20,8 @@ Use five separate questions. What can this observer predict? Does the complete p
 
 ## What the simulator found
 
+[Did I reverse the command, or did the world?](actuator/README.md) A receiver can separate a fault in its own actuator from an external reversal by measuring both sides with one stable pickup. Choosing which interface to read next saves time even when the final decision is specified later.
+
 [Can a receiver learn when to trust its controls?](calibration/README.md) Test loads can reveal how a control changes even when the sign is replaced before deployment. At one deadline, the best bit to identify the producer loses the entire survival gain. Moving one idle slot distinguishes a memory fault from a changing environment.
 
 [Can one memory change whether a risk is worth taking?](reliance/README.md) In one calibrated 18-round task, a receiver can improve survival by remembering a movement at round 15. Access to all 17 other movements together cannot replace it. Other preparations need several observations together. The gains are small and sensitive to calibration.

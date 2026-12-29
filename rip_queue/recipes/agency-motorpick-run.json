@@ -1,0 +1,33 @@
+{
+  "title": "Compare all probe schedules with histories chosen by availability or signed evidence",
+  "description": "Compare all probe schedules with histories chosen by availability or signed evidence",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "27",
+        "28",
+        "47",
+        "48",
+        "67",
+        "68",
+        "77",
+        "78",
+        "87",
+        "88"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate observable responses and controls",
+      "module": "foundations.agency.actuator.meter_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

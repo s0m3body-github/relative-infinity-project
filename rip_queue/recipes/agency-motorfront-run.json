@@ -1,0 +1,40 @@
+{
+  "title": "Resolve overlapping calibration bounds by propagating the exact feedback policy through every slot",
+  "description": "Resolve overlapping calibration bounds by propagating the exact feedback policy through every slot",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "74",
+        "68",
+        "24",
+        "44",
+        "632",
+        "78",
+        "732",
+        "72",
+        "616",
+        "62",
+        "416",
+        "22",
+        "48",
+        "64",
+        "42",
+        "764",
+        "716"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate observable responses and controls",
+      "module": "foundations.agency.actuator.front_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

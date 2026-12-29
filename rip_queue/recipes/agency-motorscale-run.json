@@ -1,0 +1,55 @@
+{
+  "title": "Compare exact open-loop and sufficient feedback budgets at ninety percent accuracy up to 256 signs",
+  "description": "Compare exact open-loop and sufficient feedback budgets at ninety percent accuracy up to 256 signs",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "22",
+        "24",
+        "28",
+        "216",
+        "232",
+        "264",
+        "2128",
+        "2256",
+        "42",
+        "44",
+        "48",
+        "416",
+        "432",
+        "464",
+        "4128",
+        "4256",
+        "62",
+        "64",
+        "68",
+        "616",
+        "632",
+        "664",
+        "6128",
+        "6256",
+        "72",
+        "74",
+        "78",
+        "716",
+        "732",
+        "764",
+        "7128",
+        "7256"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate observable responses and controls",
+      "module": "foundations.agency.actuator.scale_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

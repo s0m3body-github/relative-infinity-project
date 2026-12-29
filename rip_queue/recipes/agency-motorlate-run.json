@@ -1,0 +1,63 @@
+{
+  "title": "Test every attainable posterior breakpoint for a terminal task supplied after calibration",
+  "description": "Test every attainable posterior breakpoint for a terminal task supplied after calibration",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "272",
+        "273",
+        "274",
+        "276",
+        "282",
+        "283",
+        "284",
+        "286",
+        "472",
+        "473",
+        "474",
+        "476",
+        "482",
+        "483",
+        "484",
+        "486",
+        "672",
+        "673",
+        "674",
+        "676",
+        "682",
+        "683",
+        "684",
+        "686",
+        "772",
+        "773",
+        "774",
+        "776",
+        "782",
+        "783",
+        "784",
+        "786",
+        "872",
+        "873",
+        "874",
+        "876",
+        "882",
+        "883",
+        "884",
+        "886"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate observable responses and controls",
+      "module": "foundations.agency.actuator.late_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
