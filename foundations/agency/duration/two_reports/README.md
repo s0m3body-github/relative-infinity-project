@@ -1,6 +1,6 @@
 # Can two timing judgments come from one remembered number?
 
-People responded to two stimuli and then estimated how long each response had taken. **Both sets of reports carry timing differences that a single number read out in two fixed proportions fails to explain** under the error assumptions below. Accuracy on individual trials was modest. The way the experimenter converts a mark into milliseconds also matters.
+People responded to two stimuli and then estimated how long each response had taken. **One remembered number read out in two fixed proportions falls short** under the error assumptions below. When the proportions can vary with the stimulus, the evidence is strongest for direct estimates. The corresponding timeline result becomes inconclusive after removing unusually fast or slow responses.
 
 This is a retrospective test of a particular account of **reports**. It narrows the [duration question](../../README.md) to what information a pair of judgments preserves. The data allow memory for separate events, reconstruction from cues, or nonlinear responses to one signal. They cannot establish that a participant experienced time in two streams, identify a neural clock or distinguish quantum from classical randomness.
 
@@ -48,7 +48,7 @@ Even with **both** widths frozen, the last determinant has interval [0.00036, 0.
 
 ## Can the proportions change with every stimulus?
 
-Yes, we can allow that in a stronger test. Take three identical stimulus combinations for one person. Plot each trial as a point using its two actual times. Then plot the corresponding pairs of reports. If each expected report is a fixed multiple of one number plus an offset **within just these trials**, the expected points lie on one line. Measure twice the area of the reported triangle, positive when it turns in the same direction as the actual triangle and negative when it turns the other way. Under the same error assumptions the expected score is zero. [Derivation and plan issued after the first comparison](https://github.com/s0m3body-github/relative-infinity-project/blob/76fb6afaa3a6dcf24fb02fe5b63de66670dedacd/foundations/agency/duration/two_reports/triangles.md)
+Take three trials with the same stimulus combination for one person. Plot each trial as a point using its two actual times. Then plot the corresponding pairs of reports. If each expected report is a fixed multiple of one number plus an offset **within just these trials**, the expected points lie on one line. Measure twice the area of the reported triangle, positive when it turns in the same direction as the actual triangle and negative when it turns the other way. Under the same error assumptions the expected score is zero. [Derivation and plan issued after the first comparison](https://github.com/s0m3body-github/relative-infinity-project/blob/76fb6afaa3a6dcf24fb02fe5b63de66670dedacd/foundations/agency/duration/two_reports/triangles.md)
 
 | Sample | Triples | Positive participant means | Mean score in ms² and 97.5% interval | Same direction, ties half |
 |---|---:|---:|---:|---:|
@@ -80,7 +80,18 @@ All six error rates match. Averaging the percentages of individual participants 
 
 ### Which cut changes the result?
 
-After seeing the filtered interval, we planned a descriptive check. Repeat the score after each cut, then distinguish a change of stimulus mix from a change of trials **within** a condition. If a cell shrinks from $n$ trials to $m$, give its old mean the weight $\binom{m}{3}$ in that person's new mean. This gives the exact expected score under uniform removal within cells at those sizes. In particular any cell with fewer than three survivors drops out. Compare the observed step with this expectation and repeat the pooled timeline result leaving out each experiment. Preserve the two original tests whatever the diagnosis.
+The [diagnostic plan](https://github.com/s0m3body-github/relative-infinity-project/blob/72e6f9036d62802ee21ccfbcecd0877f54a7edef/foundations/agency/duration/two_reports/README.md#which-cut-changes-the-result) followed the filtered result. The first loss of a positive lower bound occurs at the response-time cut. Direct estimates keep a positive lower bound throughout.
+
+| Five timelines | Trials | Person and stimulus combinations with three or more trials | Mean score in ms² and 97.5% interval |
+|---|---:|---:|---:|
+| All | 17,664 | 3,840 | 10,011 [3,467, 16,556] |
+| Both answers correct | 15,400 | 3,079 | 12,156 [4,183, 20,128] |
+| Also within three standard deviations | 14,950 | 2,950 | 7,375 [−99, 14,849] |
+| Also responses separated by over 100 ms in order | 14,842 | 2,898 | 7,220 [−351, 14,791] |
+
+Why can removing 450 trials change so much? A condition with three repetitions loses its only triangle when just one trial goes. More generally, if $m$ trials remain, give the old mean of that condition the new weight $\binom{m}{3}$ in that person's average. This gives the exact expected score under uniform removal within each condition at the observed sizes, since every old triple has the same chance to survive.
+
+At that step the score falls by 4,781 ms². Reweighting the old means accounts for 3,568 of the decrease. Which trials survive **inside** conditions accounts for the remaining 1,213. This is an arithmetic decomposition. Across the entire sequence the paired change is −2,791 [−8,640, 3,057]. We cannot conclude that the complete filter reliably reduces the score. Leaving out each experiment in turn keeps all five all-trial lower bounds positive. After filtering, three of those five intervals include zero. [Calculation](selection.py) · [Results and controls](selection-results.json)
 
 ## Assumptions and adverse checks
 
@@ -91,16 +102,19 @@ For one participant write $Y_i=a_{c(i)}+z_i b+e_i$, where $a_c$ is a pair of off
 * Reconstructing the authors' filters leaves 1,871 paired direct estimates and 14,842 timelines in the two main samples. The determinants are 0.210 [0.079, 0.341] and 0.068 [0.023, 0.114]. The interval for 2C now includes zero. Some published exclusion percentages differ from the reconstruction.
 * All main reports were present. We retained very long recorded times, including a 66.8 second response in 2C, and reversed marker pairs as signed widths. The scale deposit uses order codes 0 and 1 where its dictionary says 1 and 2. We use `IntroTask` directly. No fitted design was singular.
 
-The [previous study](../order/README.md) proposed asking for just one interval chosen at random after both responses. Here people knew which reports to prepare. The randomized question remains open.
+## What should change in the next experiment?
+
+The [previous study](../order/README.md) proposed asking for just one interval chosen at random after both responses. Here people knew which reports to prepare. The randomized question remains open. Use a fixed report scale independent of the trial clock. Balance repeats within each stimulus combination and requested interval, with enough repetitions to survive exclusions. Publish the outcomes on all trials alongside the exclusions. A change of question should reverse the ordering on trials where the two times move in opposite directions if people can selectively retrieve either interval.
 
 ## Reproduce
 
 From the repository root, place [Data.csv](https://osf.io/download/pkbsn/) from [9qmn8](https://osf.io/9qmn8/) and all six `Exp*.RData` files from [kd3r2](https://osf.io/kd3r2/) in `build/reports/` unchanged. [Sources and hashes](sources.json) give direct links. The [reader](data.py) accepts only those file digests and reads the numeric columns of these particular R files. Use Python 3.12 with NumPy and SciPy.
 
 ```sh
-python3 -m unittest foundations.agency.duration.two_reports.test_data foundations.agency.duration.two_reports.test_analysis foundations.agency.duration.two_reports.test_triangles
+python3 -m unittest foundations.agency.duration.two_reports.test_data foundations.agency.duration.two_reports.test_analysis foundations.agency.duration.two_reports.test_triangles foundations.agency.duration.two_reports.test_selection
 python3 -m foundations.agency.duration.two_reports.analysis build/reports
 python3 -m foundations.agency.duration.two_reports.triangles build/reports
+python3 -m foundations.agency.duration.two_reports.selection build/reports
 ```
 
-Compare the two analyses with [results.json](results.json) and [triangle-results.json](triangle-results.json) at absolute tolerance $10^{-8}$. [Initial plan](protocol.md) · [Dependencies](inventory.json) · [Calculation](analysis.py)
+Compare the three analyses with [results.json](results.json), [triangle-results.json](triangle-results.json) and [selection-results.json](selection-results.json) at absolute tolerance $10^{-8}$. [Initial plan](protocol.md) · [Dependencies](inventory.json) · [Calculation](analysis.py)
