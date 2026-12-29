@@ -1,0 +1,9 @@
+# Can we measure the fraction of alternatives that come back?
+
+Follow-up to the matched local records in [the first protocol](protocol.md). Fix this test before its enumeration. The law has two binary maps. A sends $x$ and clears its copy. B sends $f_h(x)\oplus j$ back after a private calibration switch $j$. A's only input is the reply. Its action is $g_h$ of that bit. A prepared physical state $h$ can correlate both maps and is independent of the two assigned controls. Hold this state fixed for counterfactuals. A's receiving circuit has no command wire or knowledge of $h$ outside its local material setting. An analyst can compare the frequencies of locally recorded actions across controlled runs.
+
+* Predict six response types. For a coded action sign $(-1)^a$, let $c,d,t$ be the constant, switch and input-times-switch coefficients of its four conditional means. Predict a vanishing input coefficient, $|c|+|d|+|t|\le1$ and sharp bounds $|t|\le T\le 1-|c|-|d|$ on the fraction transmitting an open input back to the action.
+* Challenge both endpoints by grouping all weighted mixtures of the six types in units of 1/32 by their ordinary rows. Use actual compositions of all two unary Boolean maps as a separate check. Include gate reversal, ignored replies and equal sign cancellations.
+* With two opposite pulses at a common switch and a repeatable physical state, predict that disagreement of two actions measures T exactly. If a fraction at most e of states can change, test the additive e bound and independently refreshed pairs. Look for an illegal bypass that passes the four-frequency test while making the remote apparatus redundant.
+
+These calibrations test functional transmission. A probability of intrinsic openness is a separate input. No subject, medical state, extra force or performance reward enters the model.
