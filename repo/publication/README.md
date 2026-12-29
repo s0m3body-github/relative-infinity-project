@@ -1,6 +1,6 @@
 # Research notes and next steps
 
-[Current research statement](../../research.md) · [Original 5D proposal](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice) · [Space, clocks and precision](basics.md) · [How measurements are scored](how-we-test.md) · [Version history](../../CHANGELOG.md)
+[Current research](../continuity/README.md#current-research) · [Study catalogue](catalog.md) · [Review questions](diligence/papers/README.md) · [Research statement](../../research.md) · [Original 5D proposal](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice) · [Space, clocks and precision](basics.md) · [How measurements are scored](how-we-test.md) · [Version history](../../CHANGELOG.md)
 
 ## What can a physical observer learn?
 
@@ -8,7 +8,7 @@ Start with the [guide to the revised proposal](../../foundations/five_dimensiona
 
 ## Why should different clocks agree?
 
-The [Extended Clocks article](../../cosmology/emergent/extended-clocks/README.md) follows a discrepancy that survived a sixty-fourfold slowdown. [Build two clocks](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.24/Build-a-Clock.html), [check the prediction ledger](../../cosmology/emergent/extended-clocks/record.md) or [review the proof](../../cosmology/emergent/clock_review.md). The publication concerns one-dimensional mathematical physics. The laboratory and astronomical register is unchanged.
+The [Extended Clocks article](../../cosmology/emergent/extended-clocks/README.md) follows a discrepancy that survived a sixty-fourfold slowdown. [Build two clocks](../../cosmology/emergent/extended-clocks/Build-a-Clock.html), [check the prediction ledger](../../cosmology/emergent/extended-clocks/record.md) or [review the proof](../../cosmology/emergent/clock_review.md). The publication concerns one-dimensional mathematical physics. The laboratory and astronomical register is unchanged.
 
 ## Which details of a star can a clock resolve?
 
@@ -61,6 +61,6 @@ If an observation is disputed, look for independent evidence about the instrumen
 
 ## Independent checks
 
-The [simulator guide](../../simulator/core.md) includes a clock comparison and a two-photon result that both calculations miss. The [release notes](../../CHANGELOG.md) list the inputs and commands for each example. To report a replication or discrepancy, [open an issue](https://github.com/s0m3body-github/relative-infinity-project/issues/new) with the revision, data source, fitting choices, command and signed result.
+The [simulator guide](../../simulator/core.md) includes a clock comparison and a two-photon result that both calculations miss. The [release notes](../../CHANGELOG.md) link each edition to its evidence. See the [reproduction guide](../../simulator/lab/README.md) for commands and controls. To report a replication or discrepancy, [open an issue](https://github.com/s0m3body-github/relative-infinity-project/issues/new) with the revision, data source, fitting choices, command and signed result.
 
 [Hydrogen excitation and detector response](../../quantum/electron_current/collision_light/response/spectral_target/README.md) · [Cosmic distances and the microwave background](../../cosmology/expansion_rate/acoustic/recombination/README.md)

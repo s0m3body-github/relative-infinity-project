@@ -6,23 +6,25 @@
 
 Hajduch conjectures that every event has either happened or has yet to happen at a single objective present. The project tests whether physical laws require that structure, what a preferred state of rest would explain and which dimensions each model needs. We keep the original proposals, failed tests and competing explanations available for independent checks.
 
-**[Does an objective universe require an objective present?](foundations/present/README.md)** Three moving clocks agree at every instant in a proposed rest frame. The detectors still send different numbers. A second pair can report the opposite order for the same two impacts. [Try the train offline](https://raw.githubusercontent.com/s0m3body-github/relative-infinity-project/main/foundations/present/train.html) · [See the experiments](foundations/present/runs.md)
+**[Does an objective universe require an objective present?](foundations/present/README.md)** Three moving clocks agree at every instant in a proposed rest frame. The detectors still send different numbers. A second pair can report the opposite order for the same two impacts. [Train experiment for offline use](foundations/present/train.html) · [See the experiments](foundations/present/runs.md)
 
 | Thesis and research | Central question |
 |---|---|
 | [Hajduch’s thesis](research.md) · Research programme | Which physical transformations can produce the world we observe, including the clocks and instruments that make it observable? |
+| [Universal simulator](simulator/programme.md) · Measured predictions | Which clocks, distances and detector readings can one set of rules predict with the same calibration? |
 | [Objective present](foundations/present/README.md) · Physical order | Can local observations reveal a preferred rest frame or a global order of change? |
 | [Hidden Phase](foundations/hidden_phase/README.md) · Predictive information | What must we remember about a wave today to predict what a detector will measure tomorrow? |
 | [Extended Clocks](cosmology/emergent/extended-clocks/README.md) · Physical timekeeping | If two clocks tick alike, must they move alike? |
 | [Active Observability](cosmology/emergent/observability/README.md) · Physical intervention | What can a probe reveal that a resting measurement misses, and what does the probe change in the process? |
+| [Agency](foundations/agency/README.md) · Physical control | When can an observer use a record to decide which measurement to make next? |
 
 **Open calculation · [A bound pair on a spatial lattice](quantum/electron_current/radiation/moving/transport/README.md)** Relativistic motion is built into the continuum reference. A sixth-order spatial approximation for each particle leaves a fourth-order error for the pair. One correction passed a charge test while introducing an unstable mode. [Reproduce the two-frame calculation](quantum/electron_current/radiation/moving/transport/README.md#try-the-test) and challenge the stability argument.
 
-[**Current research statement**](research.md) · [A test with a physical detector](cosmology/emergent/observability/local-forecast.md) · [Research contributions](repo/publication/evidence/contributions.md)
+[**Current research and open questions**](repo/continuity/README.md#current-research) · [Study catalogue](repo/publication/catalog.md) · [Software architecture](ARCHITECTURE.md) · [Reproduction guide](simulator/lab/README.md)
 
-Our first goal is to reproduce the measurements explained by general and special relativity using one consistent set of rules. **That goal remains open.** Our studies test competing versions. We have yet to demonstrate a robust advantage over the best applicable conventional calculation or obtain independent validation of a unified model.
+Our first goal is to reproduce the measurements explained by general and special relativity using one consistent set of rules. **That goal remains open.** The [comparison on matched inputs](synthesis/consolidation/world/status.md) distinguishes separate implementations from experiments passed together. We have yet to demonstrate a robust advantage over the best applicable conventional calculation or obtain independent validation of a unified model.
 
-[**Five questions for the project**](repo/publication/evidence/questions.md) · [Audit of the 261 comparisons](repo/publication/evidence/README.md) · [Who did the work and how AI was used](repo/publication/evidence/contributions.md)
+[**Five questions for the project**](repo/publication/evidence/questions.md) · [Audit of the 261 comparisons](simulator/register-audit.md) · [Follow-up evidence](repo/publication/evidence/README.md) · [Papers for review](repo/publication/diligence/papers/README.md) · [Who did the work and how AI was used](repo/publication/evidence/contributions.md)
 
 ## How Extended Clocks Measure Spacetime
 
@@ -56,7 +58,7 @@ Three pulses can look identical to every initial brightness meter. How much does
 
 **[Open mathematical review](foundations/hidden_phase/review/README.md)** · The revised Section 9 uses the observation history to distinguish closer pulses. Inspect the original contour cells, replay the detector comparisons or [open a review issue](https://github.com/s0m3body-github/relative-infinity-project/issues/new?template=hidden-phase.md).
 
-[**New addendum**](foundations/hidden_phase/review/Hidden-Phase-Addendum.pdf) · [Norming correction and open check](foundations/hidden_phase/review/question.md) · [How the receiver sets the cost](foundations/hidden_phase/review/coefficient.md)
+[**Addendum**](foundations/hidden_phase/review/Hidden-Phase-Addendum.pdf) · [Norming correction and open check](foundations/hidden_phase/review/question.md) · [How the receiver sets the cost](foundations/hidden_phase/review/coefficient.md)
 
 This is a computer-assisted mathematical result for specified fields and observers. The measurement register and its open discrepancies are unchanged.
 

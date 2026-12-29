@@ -8,8 +8,10 @@ ROOT = Path(__file__).resolve().parents[2]
 PAGES = (
     "README.md",
     "ARCHITECTURE.md",
+    "CHANGELOG.md",
     "repo/README.md",
     "repo/continuity/README.md",
+    "repo/publication/README.md",
     "repo/publication/catalog.md",
     "repo/study-guide.md",
 )

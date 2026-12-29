@@ -14,7 +14,7 @@
 
 **Previous review** · [Uniform aperture proof and velocity integral](../../../../../foundations/hidden_phase/review/uniform.md) · [Reply on the uniform limit](../../../../../repo/publication/drafts/hidden-phase/Reply-to-colleague-Uniform-Aperture.md). Three scheduler studies and the expanded algebra check are complete. The whole-interval equality is under review. The previous internal records below retain their original scope.
 
-22 December 2026 · [Reply on the soliton reduction](../../../../../repo/publication/drafts/hidden-phase/Reply-on-the-soliton-reduction.md) · [Contour certificate](certificate.md) · [Observer proof](aperture.md) · [Audit guide](README.md) · Portable package `Compact-Contour-Audit.zip` at the project root
+22 December 2026 · [Reply on the soliton reduction](../../../../../repo/publication/drafts/hidden-phase/Reply-on-the-soliton-reduction.md) · [Contour certificate](certificate.md) · [Observer proof](aperture.md) · [Audit guide](README.md) · [Contour audit package](../../../../../repo/publication/drafts/hidden-phase/Compact-Contour-Audit.zip)
 
 Keep this an internal computer-assisted argument. The received [initial branch archive](compact_branch.zip) remains intact. Its [note](review.md) and [seeded solver](branch_probe.py) precede the enclosure. The subsequent two-pole argument was supplied in the correspondence. The first-row reduction works in both spectral variables. The [observer proposal](../../../../../foundations/Relative-Infinity-Observer-Proposal.md) gives the earlier exact-wave comparison. No measured law or parity criterion changed.
 
@@ -59,22 +59,15 @@ The [illustrated paper and code](../../../../../repo/publication/drafts/hidden-p
 
 The axis prefix bound is below 0.00245 and the small rectangle bound is below 0.000033. Curvature bounds 22602.395 and 1223.202 with node allowances 0.01973303 and 0.00028843 give the stated totals below 0.06494 and 0.000442. The coarser estimates give 0.06974 and 0.000489. The earlier propagation described in the correspondence is separate from the archived field replay. Neither contour_review.zip nor soliton_reduction.md was present in the workspace. The corner simplification was checked directly with the project code.
 
-The paper uses three small equation imprints on pages 1, 5 and 9. The [art notes](../../../../../repo/publication/drafts/hidden-phase/artwork.md) identify the source of the conceptual illustrations and record the prompts. The graphics ZIP uses the web PNGs. The release ZIP is the portable article, certificate and verifier. The larger internal audit ZIP retains the old cell subdivision as well. Keep the research correspondence and private project files out of the public tree.
+The [art notes](../../../../../foundations/hidden_phase/artwork.md) identify the source of the three illustrations. The [contour audit](../../../../../repo/publication/drafts/hidden-phase/Compact-Contour-Audit.zip) preserves the full cell subdivision. The [article](../../../../../foundations/hidden_phase/README.md), certificate, drawings and verifier are available individually. The release candidate and graphics ZIPs can be recovered from Git history.
 
 ## Collection commands from the project root
 
+Use the [current review guide](../../../../../foundations/hidden_phase/review/README.md) for subsequent corrections. To reconstruct the original 21-file article kit from the tagged public source, run
+
 ```sh
-python3 -S -m rip_queue.client studies
-python3 -S -m rip_queue.client studies 72fa688953e04431ba568cc3c7ec9ad3 --json
-python3 -S -m rip_queue.client studies 8cdbd3cc631f4292badafde8a301dd7d --json
-python3 -S -m rip_queue.client fetch d928f079d4a44e46b862d0ddf6a68eda
-git archive --format=zip --prefix=Hidden-Phase/ -o Hidden-Phase-Release-Candidate.zip bef7dc8:repo/publication/drafts/hidden-phase
-for id in 05449c1684ab4af5b9d1b342d8c8ac84 a3336c0e49dc45208c606434da533252 e120ab83b9724e51a99bd0ba6dc0e663 4295837c3b074e49993c121480ca811a b5335f7e716b453ab902834e7a73a934
-do
-    python3 -S -m rip_queue.client status "$id"
-done
-# Select a completed ID before fetching. Example for the existing cell export
-python3 -S -m rip_queue.client fetch 86304ade6f264ade8a4d5a72af933dd3
+mkdir -p build
+git archive --format=zip --prefix=Hidden-Phase/ -o build/Hidden-Phase.zip v2026.12.22:foundations/hidden_phase
 ```
 
-The exported reading contains the CSV as compressed base64 in the field gzip_b64. Preserve those exact bytes. The local project uses the scheduler recipes recurring-compact-replay and recurring-compact-cells for any new computation. The portable commands in the ZIP are for external reviewers.
+The [endpoint certificate](endpoints.json) records the margins from the integer calculation. The archive retains the earlier cell data for comparison.
