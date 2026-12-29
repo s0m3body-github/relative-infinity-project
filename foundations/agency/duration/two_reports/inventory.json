@@ -1,0 +1,26 @@
+{
+  "scope": "Two reported response times within the same trial, reanalysis of published human judgments.",
+  "predecessor": "../order/inventory.json",
+  "related": [
+    "../../../../synthesis/consolidation/world/relational/inventory.json"
+  ],
+  "contracts": [
+    "protocol.md",
+    "triangles.md"
+  ],
+  "dependencies": {
+    "initial": "The original studies set task order, stimulus delay and perceptual conditions. Participants were already selected by the authors. Individual trials include incorrect responses.",
+    "apparatus": "Two key responses, direct scale estimates or timeline positions. The first interval in 1B was supplied. Total time in the scale study was requested on other trials.",
+    "access": "Participants received the physical stimuli and recorded estimates. The analysis uses deposited response times, task codes and marker positions. It grants no simulated observer access to an event log.",
+    "calibration": "The primary timeline unit is a common four milliseconds per pixel. The alternatives import either the recorded trial length or a later marker assumed linear over the published two to six second range.",
+    "controls": "Compare correct and filtered trials with all trials. Freeze one or both widths, duplicate the total, separate supplied markers, cross early and late slopes and shuffle reports in pairs. Curved readouts can pass the test with one scalar.",
+    "uncertainty": "The participant is the sampling unit. Inference assumes suitable independent sampling and zero cross-trial error covariances. Trials, pairs and triples overlap. The original task design and the question asked may affect report strategy."
+  },
+  "replacement": {
+    "candidate": "Use a scalar record with two fixed gains and condition offsets instead of separately varying timing information. The follow-up also allows different gains for every recorded condition.",
+    "remaining": "Neither report mechanism, the meaning of relevant change, nor the physical cause of an experience is identified. Measured response times are supplied.",
+    "removed_shared_assumptions": [],
+    "new_experimental_credit": false
+  },
+  "register": "Behavioral reanalysis. The six simulator evidence levels and the shared physical mechanisms are unchanged."
+}
