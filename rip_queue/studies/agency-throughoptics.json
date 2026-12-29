@@ -1,0 +1,28 @@
+{
+  "title": "What can a two-interval photon identification rate establish?",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-throughoptics-run",
+      "grid": {
+        "part": [
+          "tests",
+          "minus2",
+          "minus1",
+          "point",
+          "plus1",
+          "plus2",
+          "chance"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-throughoptics-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

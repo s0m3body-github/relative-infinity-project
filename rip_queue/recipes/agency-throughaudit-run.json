@@ -1,0 +1,46 @@
+{
+  "title": "Rebuild sign sequences exactly and audit lost pre-awakening comparisons",
+  "description": "Rebuild sign sequences exactly and audit lost pre-awakening comparisons",
+  "memory_class": "light",
+  "datasets": [
+    "agency-eeg"
+  ],
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "1010",
+        "1016",
+        "1017",
+        "1022",
+        "1024",
+        "1033",
+        "1036",
+        "1045",
+        "1046",
+        "1054",
+        "1055",
+        "1057",
+        "1060",
+        "1061",
+        "1062",
+        "1064",
+        "1067",
+        "1068",
+        "1071",
+        "1074"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate observable responses and controls",
+      "module": "foundations.agency.through.audit_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

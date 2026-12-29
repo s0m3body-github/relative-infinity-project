@@ -1,0 +1,27 @@
+{
+  "title": "Verify the public replay of the six return and signal studies",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-throughreplay-run",
+      "grid": {
+        "part": [
+          "tests",
+          "tag",
+          "filter",
+          "optics",
+          "screen",
+          "audit"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-throughreplay-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

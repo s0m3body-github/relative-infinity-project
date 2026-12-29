@@ -1,5 +1,7 @@
 # Study-specific instructions
 
+For [alternatives reaching a feedback loop](../foundations/agency/through/runs.md), preserve the sealed, bypass, replay and unused controls, the exact vote endpoints, the inadmissible high-error law and both EEG linkage rules. Retain the common-driver counterexample, missing report sensitivity and pseudorandom optical timing control. Keep the four-channel extracts outside the public source tree. Run the six comparisons and their portable replay through the scheduler.
+
 For the [four-station tradeoff](publication/diligence/papers/bancal.md#reproduce-the-comparison), replay both programs and reconstruct the exact supports. Keep all 24 orders, both complete marginals, the product control, all 64 single-block perturbations and the original 106-column certificate. Check the four forced contrasts, the one-third bound on the others, the cost of hiding the pair and the white-noise thresholds. Retain the [Pauli counterexample](publication/diligence/papers/cluster.md) across all 8,192 distinct Bancal forms.
 
 For [stored answers across orders](../foundations/present/answers/README.md), preserve both groups of eight programs that win in both orders. They change answers at one or three settings. Check all 256 projector probabilities, common prefixes and all 24 schedules. At 80% visibility, distinguish disagreement on replay from the [signal a receiver can detect](publication/diligence/papers/cluster.md).

@@ -1,0 +1,42 @@
+{
+  "title": "Rebuild sign sequences exactly and audit lost pre-awakening comparisons",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-throughaudit-run",
+      "grid": {
+        "part": [
+          "tests",
+          "1010",
+          "1016",
+          "1017",
+          "1022",
+          "1024",
+          "1033",
+          "1036",
+          "1045",
+          "1046",
+          "1054",
+          "1055",
+          "1057",
+          "1060",
+          "1061",
+          "1062",
+          "1064",
+          "1067",
+          "1068",
+          "1071",
+          "1074"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-throughaudit-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

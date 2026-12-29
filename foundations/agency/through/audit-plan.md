@@ -1,0 +1,3 @@
+# Audit of the pre-awakening linkage
+
+After the first screen. One short and one invalid earlier control occurred. The first implementation required matching **usable** run sets for the report contrast. That can discard a perfectly good pre-awakening recording. Independently reconstruct the sign stream and two-way score. Keep the original result. In addition require exact overlap of the run numbers **present in the archive** before exclusions, and match the number of attempted awakenings. Apply quality checks only to the scored pre-awakening data. Retain the alternative-report sensitivity and both time scales. Check header, raw digests, duplicate windows, and reasons for rejection. Treat both linkages as conditional. Select neither by the observed direction.

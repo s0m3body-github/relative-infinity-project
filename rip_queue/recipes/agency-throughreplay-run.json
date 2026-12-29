@@ -1,0 +1,31 @@
+{
+  "title": "Verify the public replay of the six return and signal studies",
+  "description": "Verify the public replay of the six return and signal studies",
+  "memory_class": "light",
+  "datasets": [
+    "agency-eeg"
+  ],
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "tag",
+        "filter",
+        "optics",
+        "screen",
+        "audit"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate observable responses and controls",
+      "module": "foundations.agency.through.replay_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

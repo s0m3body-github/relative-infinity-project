@@ -1,0 +1,29 @@
+{
+  "title": "What can a two-interval photon identification rate establish?",
+  "description": "What can a two-interval photon identification rate establish?",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "minus2",
+        "minus1",
+        "point",
+        "plus1",
+        "plus2",
+        "chance"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate observable responses and controls",
+      "module": "foundations.agency.through.optics_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
