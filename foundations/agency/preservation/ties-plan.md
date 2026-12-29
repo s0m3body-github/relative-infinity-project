@@ -1,0 +1,10 @@
+# Which survival changes are forced by the objective?
+
+After the [handoff grid](custody-plan.md), 29 December 2026 UTC. The first terminal-send assertion failed at A=(2,8), B=(8,8), H=1 and p=1/2. Keeping leaves one energy before the pulse. The pulse can rescue that body. Keep the failed prediction. Predict that the two routes tie at this prior, and only the strict sides choose opposite routes exclusively (up to a global verdict convention). Test all three points. Keep the exact-exhaustion control separate.
+
+For every issued comparison compute both the lowest and highest original survival of **any** correct-delivery maximizer. Forbid a terminal debit that leaves A at zero as a further control. Count strict personal loss only if the greatest survival with optimal testing is below the least survival among untested optima. Apply the reverse test for strict personal gain. The external endpoint is always functional and hears only the delivered bit(s), their presence and the late witness. Challenge erasure by a literal fair replacement. Replay the pilots with advance tickets. Include the case in which transfer reliability is redrawn on each use.
+
+Two examples chosen after inspection deserve a continuous prior calculation.
+
+* At A=(3,4), B=(8,8), H=1 the no-check retained contrast should be $\max(1/2,p)$. A check followed by local preservation after mismatch and a terminal send after match gives $(1+3p)/4$. Predict strict improvement for $1/3<p<1$ and a forced loss of survival for $1/3<p<1/2$. Prohibit exact exhaustion and retest.
+* At A=(5,4), B=(8,8), H=3, with copies permitted, the same mismatch-to-local, match-to-copy policy appears to sacrifice survival at p=1/8 and to increase survival at p=1/2. Neither branch needs to exhaust its reserves voluntarily. Derive every policy crossing and test whether changing only prior odds can reverse the survival effect even among all tied strategies. Check a fixed policy against loss of persistence. These controls came after viewing the grid.
