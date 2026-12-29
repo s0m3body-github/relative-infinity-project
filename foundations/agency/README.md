@@ -26,6 +26,8 @@ Use five separate questions. What can this observer predict? Does the complete p
 
 ## What the simulator found
 
+[Can we measure what gets through a feedback loop?](through/pulses/README.md) Delayed comparisons can reveal transmission through a changing receiver under a persistence assumption. A separate [N2 sleep comparison](through/pulses/observations.md) failed to show the expected association between two-way forecasting and recalled experience.
+
 [How much quantum uncertainty reaches a complete feedback loop?](through/README.md) Two fifteen-input devices can match every group of seven inputs yet differ on whether the return can ever change. A paired intervention measures transmission under stable wiring. The [human recordings](through/observations.md) leave the source and the association with experience unresolved.
 
 [Can an observer afford to calibrate itself?](uncalibrated/README.md) One old sign improves the first decision by rescuing failed readings. Learning the instrument's reliability instead can justify two early payments after a long wait. The advantage depends sharply on how energy drains.

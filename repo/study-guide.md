@@ -1,5 +1,7 @@
 # Study-specific instructions
 
+For the [changing receiver and N2 reports](../foundations/agency/through/pulses/runs.md), replay the registered pair, lag, cost, precision, timing and sleep studies, their independent checks and the later spectral comparison through the scheduler. Preserve the two initial failures, instantaneous renewal, equal-task controls, all 495 timing designs, source overlap exclusions, reversed time, run order and the original forecast. Publish only aggregate EEG evidence.
+
 For [alternatives reaching a feedback loop](../foundations/agency/through/runs.md), preserve the sealed, bypass, replay and unused controls, the exact vote endpoints, the inadmissible high-error law and both EEG linkage rules. Retain the common-driver counterexample, missing report sensitivity and pseudorandom optical timing control. Keep the four-channel extracts outside the public source tree. Run the six comparisons and their portable replay through the scheduler.
 
 For the [four-station tradeoff](publication/diligence/papers/bancal.md#reproduce-the-comparison), replay both programs and reconstruct the exact supports. Keep all 24 orders, both complete marginals, the product control, all 64 single-block perturbations and the original 106-column certificate. Check the four forced contrasts, the one-third bound on the others, the cost of hiding the pair and the white-noise thresholds. Retain the [Pauli counterexample](publication/diligence/papers/cluster.md) across all 8,192 distinct Bancal forms.

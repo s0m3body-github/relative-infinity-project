@@ -10,15 +10,15 @@ def marked(i,command):
     return TYPES[i][command] * (-1)**(launch ^ switch)
 
 
-def move(permutation,stay):
-    """Transition proportional to stay times identity plus one permutation."""
-    return [[stay*(i==j)+(permutation[i]==j) for j in range(6)] for i in range(6)]
+def move(permutation,stay,bias=None):
+    """Mix the identity, one permutation and an optional fixed destination."""
+    return [[stay*(i==j)+(permutation[i]==j)+(j==bias) for j in range(6)] for i in range(6)]
 
 
 def lost(has_path):
     """One persistent record and one instantly renewed population."""
     k = 4 if has_path else 2
-    table = move(tuple(range(6)),0)
+    table = move(tuple(range(6)),1)
     table[k] = table[k+1] = [int(j//2==k//2) for j in range(6)]
     start = [1,1,0,0,0,0]
     start[k] = start[k+1] = 1

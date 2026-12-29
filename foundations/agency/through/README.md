@@ -33,6 +33,8 @@ We [locked a two-way prediction score](protocol.md) and tested it on a public re
 
 ## What would move this forward?
 
+The [delayed experiment](pulses/README.md) now relaxes the stable receiver assumption. It gives exact limits on what a changing receiver can reveal and a finite-precision design for four observation times. On a separate N2 archive the earlier two-way forecast did not show the predicted association with [explicit reports of experience](pulses/observations.md).
+
 Start with an instrument whose physical state can be held fixed between two opposing calibration pulses. Remove the local copy of each challenge, set a private switch at the remote station and record the downstream action before reset. Compare a live return, an independent replay and a bypass. Change only the source between a stored tape and an explicitly modeled quantum input. The [four-command bounds](proof.md#calibrating-causal-transmission-without-seeing-the-private-state) specify what can be learned if repeatability fails.
 
 A known carrier can establish causal sensitivity to a stimulus. The hypothesis still needs an independently defensible account of how endogenous alternatives enter the organism, which loops belong to one individual and why their operation should accompany experience. This remains a separate question even if every observed probability follows ordinary quantum theory.

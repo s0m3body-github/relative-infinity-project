@@ -25,7 +25,15 @@ class DelayedRead(TestCase):
 
     def test_hidden_refresh(self):
         left,right = [lost(i) for i in (0,1)]
+        for p,start in (left,right):
+            self.assertEqual(set(map(sum,p)),{2})
+            self.assertEqual(wire(p,start,F(1)),moments(p,start,F(1)))
         for menu in [(3,3,2,0),(0,1,2,3)]:
             self.assertEqual(history_law(*left,menu),history_law(*right,menu))
         self.assertNotEqual(left[1],right[1])
         self.assertEqual(moments(*left,F(1)),moments(*right,F(1)))
+
+    def test_bias(self):
+        p = move((1,2,3,4,5,0),3,4)
+        true = (0,0,0,0,1,0)
+        self.assertEqual(solve(wire(p,true,F(1))), (1,6))
