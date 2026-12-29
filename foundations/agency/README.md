@@ -20,6 +20,8 @@ Use five separate questions. What can this observer predict? Does the complete p
 
 ## What the simulator found
 
+[When should a receiver pay to investigate itself?](drift/README.md) Earlier readings can reveal the reliability of the instrument while leaving the actuator completely unknown. One agreement bit controls the last purchase in the cases studied. The terminal decoder has separate access to the full record.
+
 [Did I reverse the command, or did the world?](actuator/README.md) A receiver can separate a fault in its own actuator from an external reversal by measuring both sides with one stable pickup. Choosing which interface to read next saves time even when the final decision is specified later.
 
 [Can a receiver learn when to trust its controls?](calibration/README.md) Test loads can reveal how a control changes even when the sign is replaced before deployment. At one deadline, the best bit to identify the producer loses the entire survival gain. Moving one idle slot distinguishes a memory fault from a changing environment.

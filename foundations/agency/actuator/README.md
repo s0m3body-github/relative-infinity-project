@@ -38,4 +38,4 @@ Give the receiver a finite energy reserve and a maintenance reserve. It must pro
 
 These are results about causal access, physical costs and supplied decision rules in a finite classical model. The receiver starts with a purpose, a clock, memory, a selector and a calibrated model of its observations. Preassigned private tickets suffice. The comparisons cannot establish consciousness, fundamental randomness or the origin of the purpose.
 
-**Next test.** A stable reference makes the two-sided measurement possible. If the reference itself can drift, which additional contact lets a finite receiver distinguish a change in itself from a change in its measuring apparatus?
+**[When the reference drifts](../drift/README.md)**, a change of timing can restore an observable distinction. Even records that leave the actuator exactly 50–50 can tell the receiver whether to pay for another reading.

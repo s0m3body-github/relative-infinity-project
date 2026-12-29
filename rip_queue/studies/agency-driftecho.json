@@ -1,0 +1,52 @@
+{
+  "title": "Test a time-domain realization of the reference chain with a strict limit on repeated contacts",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-driftecho-run",
+      "grid": {
+        "part": [
+          "tests",
+          "20",
+          "21",
+          "22",
+          "23",
+          "25",
+          "212",
+          "40",
+          "41",
+          "42",
+          "43",
+          "45",
+          "412",
+          "60",
+          "61",
+          "62",
+          "63",
+          "65",
+          "612",
+          "70",
+          "71",
+          "72",
+          "73",
+          "75",
+          "712",
+          "80",
+          "81",
+          "82",
+          "83",
+          "85",
+          "812"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-driftecho-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

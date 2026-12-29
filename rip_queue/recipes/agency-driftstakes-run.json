@@ -1,0 +1,63 @@
+{
+  "title": "Find all changes of the first measurement as the fallback value varies continuously",
+  "description": "Find all changes of the first measurement as the fallback value varies continuously",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "7067",
+        "7068",
+        "7087",
+        "7088",
+        "7467",
+        "7468",
+        "7487",
+        "7488",
+        "7667",
+        "7668",
+        "7687",
+        "7688",
+        "7767",
+        "7768",
+        "7787",
+        "7788",
+        "7867",
+        "7868",
+        "7887",
+        "7888",
+        "8067",
+        "8068",
+        "8087",
+        "8088",
+        "8467",
+        "8468",
+        "8487",
+        "8488",
+        "8667",
+        "8668",
+        "8687",
+        "8688",
+        "8767",
+        "8768",
+        "8787",
+        "8788",
+        "8867",
+        "8868",
+        "8887",
+        "8888"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate observable responses and controls",
+      "module": "foundations.agency.drift.stakes_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
