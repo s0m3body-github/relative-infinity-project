@@ -10,6 +10,8 @@ This is a consistent history. The scientific question is which parts of your acc
 
 ## What we are testing
 
+[Four separated stations](../../repo/publication/diligence/papers/bancal.md) give the same records in 24 sampling orders. A finite-speed rule that cuts the last two stations apart while preserving two specified quantum marginals leaves a detectable difference in three records together. The minimum probability change in the worst case is about 1.26 percentage points.
+
 The world has a state. Physical events can occur independently of observation. A causal link is one way those events relate to each other. Martin Hajduch’s stronger conjecture assigns every event an objective answer to “has it happened yet?” The proposal deserves a direct implementation, alongside alternatives that make different commitments.
 
 | Question | What the first test establishes |

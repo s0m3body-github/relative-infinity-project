@@ -8,6 +8,8 @@ A more surprising result came from a failed forecast. **Two devices can implemen
 
 ## What is the hypothesis?
 
+[What the claims predict](../../repo/publication/diligence/papers/agency.md) distinguishes a physical report from the attribution of experience and the separate four-station calculation.
+
 Hajduch proposes that genuine quantum alternatives can participate in the computation a subject experiences. He makes no prediction of increased intelligence from adding uncertainty. In his account free will requires both an open alternative and a conscious subject who chooses. An observer's inability to foresee an action does not establish that the prior world left it open.
 
 Hajduch asks whether a genuinely undetermined elementary alternative might have a primitive subjective aspect, whether matter can organize many such processes into a single perspective, and whether experienced duration might track the changes of that organized system. Keep these as distinct conjectures. None of the computational results here requires the conjectures to hold.

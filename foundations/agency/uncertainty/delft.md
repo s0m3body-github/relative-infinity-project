@@ -4,6 +4,8 @@
 
 Whether a question was written long ago and whether a device has information about that question are separate physical issues. A sealed, independently prepared uniform tape of measurement settings gives the same local Bell bound as fresh independent settings, provided past trials leak nothing about future settings. The following comparison keeps the **entire observable setting distribution** unchanged while relaxing independence from the device preparation.
 
+[Comparison with Hall and Branciard and with Pope and Kay](../../../repo/publication/diligence/papers/literature.md#measurement-dependence) identifies the known one-trial case and the separate threshold question.
+
 ## What was measured
 
 We replayed both event-ready electron-spin campaigns of [Hensen et al. (2015)](https://arxiv.org/abs/1508.05949) and [the second experiment](https://arxiv.org/abs/1603.05705) using the existing CSV records. Keep the primary gate and trials fixed. The second sample includes both heralds. Inputs $a,b$ are local binary settings, $x,y$ are outcomes in $\{-1,+1\}$, and the win criterion is $xy=(-1)^{a(b\oplus h)}$ for herald $h$. The first two numeric columns below are observations. The third uses the existing calibrated local ceiling $0.75+3(\tau+\tau^2)$ with $\tau=1.08\times10^{-5}$. The final column starts a separate calculation with ideal independent fair settings.

@@ -11,6 +11,18 @@
     "stencil-plan.md"
   ],
   "dependencies": {
+    "four_station_target": [
+      "initial state and calibration",
+      "Bancal et al. supplement, explicit four-qubit state, two ideal binary projectors per station setting and Born law. Both ABD and ACD tables are imposed exactly. No fitted corrections or detector noise."
+    ],
+    "four_station_cut": [
+      "law and special case",
+      "Independent inputs, prescribed frame and relative speeds 1 and 10. A and D can influence B and C. Conditional on x,w,a,d the late responses are local, with arbitrary shared randomness independent of y,z. A direct nonspatial BC link would leave this class."
+    ],
+    "four_station_record": [
+      "apparatus and future access",
+      "Retained outcome bits with light-speed copies. Compare one omitted setting at fixed other settings. A receiver collects three outcomes and applies a fixed event test. No hidden state, sender input or order tag is supplied."
+    ],
     "slice": [
       "hypothesis",
       "A preferred present can supply an occurrence Boolean. Nominating inertial rest P and a clock for its parameter are additional choices."
@@ -73,6 +85,15 @@
     ]
   },
   "comparisons": [
+    {
+      "records": [
+        "../../repo/publication/diligence/papers/bancal.json",
+        "../../repo/publication/diligence/papers/sharp.json"
+      ],
+      "uses": ["four_station_target", "four_station_cut", "four_station_record"],
+      "candidate_removal": "Coordination between B and C beyond conditional local responses",
+      "finding": "With the two marginals held fixed, the cut incurs worst triple total variation of at least (S_Q - 7)/16, attained in this example. Joint and ordered sampling agree without the cut. No update law for making links is inferred."
+    },
     {
       "records": [
         "train.json",

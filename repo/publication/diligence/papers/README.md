@@ -8,7 +8,7 @@
 | [Calibration paper](../../../../synthesis/consolidation/world/relational/observer/calibration/README.md) | [Reconstruction](calibration.md) of all finite phases and 70 nominal minima, two density scales and 496 device conflicts. | Second candidate. Have a reader audit the uniform estimates and the physical access assumptions. |
 | [Reversal](../../../../foundations/agency/echo.md) | [Short proof by completing two isometries](literature.md#device-specific-reversal). | Keep as a circuit example pending a closer comparison with dilation reversals. |
 | [Delft](../../../../foundations/agency/uncertainty/delft.md) | [Exact agreement with known single-trial information cost](literature.md#measurement-dependence). | A finite-run remark. |
-| Subjectivity and the present | A physical report, an interpretation and a constraint on distant outcome laws require distinct evidence. | Research in progress. No consciousness manuscript proposed. |
+| Subjectivity and the present | [Duration and subjectivity](agency.md) and [the exact four-station signal bound](bancal.md) address different questions. | Research in progress. No consciousness manuscript proposed. |
 
 Read the [prior-art comparisons](literature.md) and use the [unsigned review sheet](signoff.md). The computations were designed within the project. Separate implementations reduce some common errors, and do not supply independent human review.
 

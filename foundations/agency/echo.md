@@ -18,6 +18,8 @@ We replaced one message with a fair donor in two ways. A swap with half of a Bel
 
 ## A sharper question
 
+[Prior work and a short alternative construction](../../repo/publication/diligence/papers/literature.md#device-specific-reversal) isolate what is specific to the retained decision.
+
 Could full characterization of the forward operation settle the discrepancy? Require the **same isometry into the message and every work register**, including its action on superpositions. Even that leaves the following range under device-specific reversal.
 
 **Proposition.** For the early circuit below with a balanced probe, a forward device that completely replaces the message by $I/2$ can have any probe return fidelity in $[1/2,1]$. A common forward isometry realizes the entire range. Returning the message and donor to their initial joint blank succeeds with probability exactly $1/2$ throughout. Joint return including the probe also succeeds with probability $1/2$.
