@@ -1,0 +1,47 @@
+{
+  "title": "Bound the contribution of independent photon counts under two exchanged intensities",
+  "description": "Bound the contribution of independent photon counts under two exchanged intensities",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate observable responses and controls",
+      "module": "foundations.agency.through.photons.limit_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
