@@ -65,6 +65,8 @@ We tried the [448 specified combinations](comparison.md#an-independent-check-of-
 
 Ask the same person to report either the first or the second interval, with the requested interval randomized and revealed only after both responses. On trials with opposite rankings, a report tied to the requested interval should reverse direction when the requested interval changes. A report based solely on total time should keep the same direction. Counterbalance which hand supplies each response, keep both intervals in range and record errors. This would test what information the participant can retrieve. Neither experiment determines whether an elementary event has a subjective aspect.
 
+The [paired-report follow-up](../two_reports/README.md) tests a related prediction with two estimates on one trial. Participants knew which questions were coming, so it leaves the randomized request open.
+
 ## Reproduce the comparison
 
 Use Python 3.12 with NumPy and SciPy from the repository root. Download [Data.csv](https://osf.io/download/apcwj/) from the [authors' deposit](https://osf.io/ygk96/) into `build/Data.csv` without modifying it. The [reader](readout.py) verifies the original bytes. The [scorer](score.py) rebuilds the predictions, verifies the digest, then scores the switch reports. It prints only aggregate statistics. Compare with [results.json](results.json) allowing numerical differences below $10^{-8}$.

@@ -46,6 +46,42 @@ With the second width frozen the recorded scale alone produces a slope of 0.250 
 
 Even with **both** widths frozen, the last determinant has interval [0.00036, 0.00571]. The ratio of the two frozen widths varies between stimulus conditions. This prompted the [three-trial test](triangles.md) allowing that ratio to change.
 
+## Can the proportions change with every stimulus?
+
+Yes, we can allow that in a stronger test. Take three identical stimulus combinations for one person. Plot each trial as a point using its two actual times. Then plot the corresponding pairs of reports. If each expected report is a fixed multiple of one number plus an offset **within just these trials**, the expected points lie on one line. Measure twice the area of the reported triangle, positive when it turns in the same direction as the actual triangle and negative when it turns the other way. Under the same error assumptions the expected score is zero. [Derivation and plan issued after the first comparison](https://github.com/s0m3body-github/relative-infinity-project/blob/76fb6afaa3a6dcf24fb02fe5b63de66670dedacd/foundations/agency/duration/two_reports/triangles.md)
+
+| Sample | Triples | Positive participant means | Mean score in ms² and 97.5% interval | Same direction, ties half |
+|---|---:|---:|---:|---:|
+| Separate scales | 7,680 | 15/16 | 3,690 [1,295, 6,085] | 53.52% |
+| Separate scales after exclusions | 4,376 | 14/16 | 4,386 [1,138, 7,633] | 54.17% |
+| Five timelines | 74,496 | 57/80 | 10,011 [3,467, 16,556] | 50.86% |
+| Five timelines after exclusions | 46,765 | 49/80 | 7,220 [−351, 14,791] | 50.68% |
+
+Both planned all-trial comparisons pass. **The filtered timeline result is inconclusive.** Only 2B and 2C individually have positive lower endpoints with all trials. Neither retains one after exclusions. The area score weights larger report triangles more heavily. The same-direction share shows how little trial-level agreement this can take. The scale of the area itself depends on the units chosen for the markers. Inference still uses people, with each person weighted equally.
+
+Taking each point from a different recorded block leaves 30,720 timeline triples and a mean of 9,833 [3,102, 16,564]. No three-block combination exists for the separate estimates. This check is unavailable for all 16 people in that study. The duplicated total and both frozen widths each give exactly zero for **every** triple, even when the widths use the recorded total. Freezing only the second width and using the recorded total still yields 19,912 [2,803, 37,020]. The first width can vary independently of the conversion.
+
+The [calculation](triangles.py) also reconstructs each original determinant from pair differences. The largest discrepancy in the reported means is below $5\times10^{-16}$. The [two analyses](triangle-results.json) share participants, source files and decoding. Agreement is a check on the arithmetic.
+
+## Can we reproduce the exclusions?
+
+Two implementations of the [filters](exclusions.py) retained exactly the same rows. We apply the deposited scripts' rules for correct answers, both response times inside three sample standard deviations by participant, onset delay and difficulty, then a response separation above 100 ms. For the scale study, both report tasks enter the thresholds together. This gives 4,608 → 3,909 → 3,783 → 3,748 as in the script. The timeline percentages below use the number reaching each step as the denominator.
+
+| Experiment | Trials through the three cuts | Outliers, pooled / printed | Grouped or reversed, pooled / printed |
+|---|---|---:|---:|
+| 1A | 3,456 → 3,039 → 2,958 → 2,949 | 2.67 / 2.67% | 0.30 / 0.30% |
+| 1B | 3,456 → 3,096 → 3,023 → 3,015 | 2.36 / 2.36% | 0.26 / 0.30% |
+| 1C | 3,456 → 2,999 → 2,911 → 2,901 | 2.93 / 2.89% | 0.34 / 0.36% |
+| 2A | 3,840 → 3,294 → 3,188 → 3,176 | 3.22 / 3.22% | 0.38 / 0.38% |
+| 2B | 3,456 → 2,980 → 2,898 → 2,844 | 2.75 / 2.75% | 1.86 / 1.68% |
+| 2C | 3,456 → 3,088 → 2,995 → 2,972 | 3.01 / 3.13% | 0.77 / 0.71% |
+
+All six error rates match. Averaging the percentages of individual participants recovers the differences in 1C and 2B. Neither that average nor pooling recovers all printed percentages in 1B and 2C. We leave those differences unresolved. These are reconstructions from the deposits, with no access to the authors' original analysis environment.
+
+### Which cut changes the result?
+
+After seeing the filtered interval, we planned a descriptive check. Repeat the score after each cut, then distinguish a change of stimulus mix from a change of trials **within** a condition. If a cell shrinks from $n$ trials to $m$, give its old mean the weight $\binom{m}{3}$ in that person's new mean. This gives the exact expected score under uniform removal within cells at those sizes. In particular any cell with fewer than three survivors drops out. Compare the observed step with this expectation and repeat the pooled timeline result leaving out each experiment. Preserve the two original tests whatever the diagnosis.
+
 ## Assumptions and adverse checks
 
 For one participant write $Y_i=a_{c(i)}+z_i b+e_i$, where $a_c$ is a pair of offsets for each condition, $z_i$ is any scalar and $b$ is a fixed pair of gains. Conditional on the times, conditions and signals, assume errors with zero means and zero cross-trial covariances. Write $B=PY$ for the least-squares map after centering. Its mean is an outer product since $P$ kills offsets. The two noise products in its determinant have the same within-trial covariance term $P_{1i}P_{2i}\,\mathrm{Cov}(e_{i1},e_{i2})$. They cancel. Cross-trial terms vanish by assumption. Arbitrary nonlinear readouts evade this test. For instance, if both the times and the reports are $(z,z^2)$, one varying number can give $B=I$.
@@ -62,8 +98,9 @@ The [previous study](../order/README.md) proposed asking for just one interval c
 From the repository root, place [Data.csv](https://osf.io/download/pkbsn/) from [9qmn8](https://osf.io/9qmn8/) and all six `Exp*.RData` files from [kd3r2](https://osf.io/kd3r2/) in `build/reports/` unchanged. [Sources and hashes](sources.json) give direct links. The [reader](data.py) accepts only those file digests and reads the numeric columns of these particular R files. Use Python 3.12 with NumPy and SciPy.
 
 ```sh
-python3 -m unittest foundations.agency.duration.two_reports.test_data foundations.agency.duration.two_reports.test_analysis
+python3 -m unittest foundations.agency.duration.two_reports.test_data foundations.agency.duration.two_reports.test_analysis foundations.agency.duration.two_reports.test_triangles
 python3 -m foundations.agency.duration.two_reports.analysis build/reports
+python3 -m foundations.agency.duration.two_reports.triangles build/reports
 ```
 
-Compare the second output with [the aggregate results](results.json) at absolute tolerance $10^{-8}$. [Initial plan](protocol.md) · [Dependencies](inventory.json) · [Calculation](analysis.py)
+Compare the two analyses with [results.json](results.json) and [triangle-results.json](triangle-results.json) at absolute tolerance $10^{-8}$. [Initial plan](protocol.md) · [Dependencies](inventory.json) · [Calculation](analysis.py)

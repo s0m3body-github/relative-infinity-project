@@ -55,6 +55,7 @@ The [uncertainty experiments](regulation/README.md) separate generating a physic
 | [Reuse a predictor or pass its state down a chain](feedback.md#six-decisions) | All 16,777,216 contexts agree at the ordinary ports. Perturbing one identified physical cell distinguishes the circuits. |
 | [Compare published responses during sedation](reports.md) | The two scalar thresholds each fail on selected opposite-report pairs, even allowing favourable reading errors. |
 | [Estimate the duration of the second of two decisions](duration/order/README.md) | Swapping the order of the same two tasks puts a memory search inside or outside the reported interval. On 2,560 switch trials, the smaller average error for the second-response model fell short of both planned criteria. |
+| [Report both response times on the same trial](duration/two_reports/README.md) | Two reports challenge a single number read in fixed proportions. A stronger three-trial test survives exclusions for direct estimates. Its timeline result becomes inconclusive. Scaling by measured trial length can make fixed markers appear responsive. |
 
 ## Where subjectivity would enter
 
