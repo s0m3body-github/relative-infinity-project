@@ -15,7 +15,7 @@ LOCAL = ["test_queries.py","queries.py","query-protocol.md","protocol.md",
          "path.py","test_path.py","recorder.py","test_recorder.py"]
 OLD = ["prediction_study.py","prediction.py","forecast.json","test_prediction.py","test_rule.py",
        "test_loop.py","test_time.py","test_clock.py","test_reports.py","test_extension.py",
-       "loop.py","rule.py","extension.py","cursor.py","duration.py","reports.py","reports.json"]
+       "loop.py","rule.py","extension.py","cursor.py","branch_clock.py","reports.py","reports.json"]
 FILES = [*(D / p for p in LOCAL),*(D.parent / p for p in OLD),
          f"rip_queue/studies/{NAME}.json",f"rip_queue/recipes/{NAME}-run.json",
          f"rip_queue/recipes/{NAME}-score.json"]

@@ -49,7 +49,7 @@ For the balanced pair, a reversible phase shift of $\pi/2$, a retained orthogona
 
 ## Which clock counts?
 
-[Timed protocol](time-protocol.md) · [Route and markers](duration.py) · [9,600 comparisons](timing.json)
+[Timed protocol](time-protocol.md) · [Route and markers](branch_clock.py) · [9,600 comparisons](timing.json)
 
 Let the observer send a carrier to a remote objective $G$ at distance $d$ links. Use the [early or late order](echo.md). Make $m$ decisions with the same probe and fresh decision blanks. Uncompute the carrier each time. The two trips out and back, remote gates and two decision slots expose $L=4d+4$ slots per round. Loading and clearing cost two additional slots per round, and preparing and decoding the reply cost three per experiment. The elapsed duration is $s[m(L+2)+3]$ at external slot duration $s$.
 

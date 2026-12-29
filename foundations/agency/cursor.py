@@ -8,7 +8,7 @@ from math import comb, pi, sqrt
 import numpy as np
 from scipy.sparse import coo_matrix
 from scipy.sparse.linalg import expm_multiply
-from . import duration, rule
+from . import branch_clock, rule
 
 WORDS = "RAYDME"
 N = 2**len(WORDS)
@@ -53,7 +53,7 @@ def build(path, frequency, c, g, marked, broken):
 
 
 def run(d, s, early, marked, c, g, *, broken=False):
-    path = tuple(duration.program(d,1,early,"active"))
+    path = tuple(branch_clock.program(d,1,early,"active"))
     L = len(path)
     end = L*s
     w = pi/(2*end)

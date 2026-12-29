@@ -2,12 +2,12 @@
 from itertools import product
 from math import sqrt, isfinite
 from pathlib import Path
-from . import duration as t
+from . import branch_clock as t
 from synthesis.consolidation.world.relational.reflector.batch import run, tests
 
 D = Path(__file__).parent
 NAME = "agency-time"
-FILES = [*(D / p for p in ["protocol.md","loop-protocol.md","time-protocol.md","duration.py","rule.py","test_time.py"]),
+FILES = [*(D / p for p in ["protocol.md","loop-protocol.md","time-protocol.md","branch_clock.py","rule.py","test_time.py"]),
          f"rip_queue/studies/{NAME}.json", f"rip_queue/recipes/{NAME}-run.json",
          f"rip_queue/recipes/{NAME}-score.json"]
 

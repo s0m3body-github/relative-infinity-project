@@ -1,5 +1,5 @@
 from unittest import TestCase
-from . import duration as t
+from . import branch_clock as t
 
 
 class Duration(TestCase):

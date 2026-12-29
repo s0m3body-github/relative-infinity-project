@@ -2,12 +2,12 @@
 from itertools import product
 from pathlib import Path
 from math import isfinite
-from . import cursor, duration
+from . import cursor, branch_clock
 from synthesis.consolidation.world.relational.reflector.batch import run, tests
 
 D = Path(__file__).parent
 NAME = "agency-clock"
-FILES = [*(D / p for p in ["clock-protocol.md","time-protocol.md","cursor.py","test_clock.py","test_time.py","timing.json","duration.py","rule.py"]),
+FILES = [*(D / p for p in ["clock-protocol.md","time-protocol.md","cursor.py","test_clock.py","test_time.py","timing.json","branch_clock.py","rule.py"]),
          f"rip_queue/studies/{NAME}.json", f"rip_queue/recipes/{NAME}-run.json",
          f"rip_queue/recipes/{NAME}-score.json"]
 
@@ -26,7 +26,7 @@ def evaluate(part):
     rows,err = {},[]
     for c,g,tag in product((0,1), repeat=3):
         z = cursor.run(d,s,early,tag,c,g)
-        ref = duration.trial(d,s,1,"contact" if tag else "clean",c,g,early)
+        ref = branch_clock.trial(d,s,1,"contact" if tag else "clean",c,g,early)
         delta = [abs(z[key]-ref[key]) for key in ("F","full","game")]
         delta.extend([abs(z["answer"]-(c^g)),abs(z["rule"]-1),abs(1-z["endpoint"]),
                       abs(z["L"]-4*d-9),abs(z["duration"]-ref["time"]),z["error"]])
