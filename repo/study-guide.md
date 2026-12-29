@@ -1,5 +1,7 @@
 # Study-specific instructions
 
+For [ordered quantum counts](../foundations/agency/through/counting/runs.md), use the scheduled agency-countingcheck replay. Keep the one-use restriction, isolated Bell partners, every-word tolerance, exact basis transparency, original controller checks, signed numerical errors and the two missed order targets in the risk study. Compare an average error with the worst error on the same inputs. Count failure and coherent return have separate scores.
+
 For [recording a calculation while preserving its coherent return](../foundations/agency/through/imprint/runs.md), use the scheduled agency-imprintcheck replay. Keep the two-contact sign audit, blind disturbance, reference isolation, empty visible block, endpoint, phase and order controls. Separate count success from joint and local returns. The travelling meter has a different tolerance. Preserve the earlier fifteen observer studies.
 
 For [delayed reports and one-bit control](../foundations/agency/through/keeper/runs.md), use the scheduled agency-keepcheck replay. Preserve the earlier two-reader tests, signed mask persistence, exact two-state ceiling and first payoff, readout versus erasure, external timer, compensation and separate early and late audits. The 0.9 calibration uses aligned settings. A correlation with an emitted sign is distinct from control of a wire and from openness.

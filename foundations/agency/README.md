@@ -1,5 +1,7 @@
 # From elementary freedom to unified agency
 
+[Can time replace access to a quantum reference?](through/counting/README.md) determines the count precision at which a travelling meter can preserve almost all the coherence. Average success can conceal a device that never listens.
+
 [What does it cost to keep a record?](through/imprint/README.md) tests whether an observer can audit the operations that occurred while preserving a later coherent use. A blind disturbance can reproduce the entire signal channel of an informed observer.
 
 [Can an observer learn which signal it used?](through/keeper/README.md) asks when one bit of memory changes the next action. An isolated audit distinguishes mechanisms hidden from ordinary feedback.
