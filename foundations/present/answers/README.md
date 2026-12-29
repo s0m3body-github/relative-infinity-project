@@ -4,6 +4,16 @@
 
 **All 24 orders can produce exactly the same four-station distribution.** If the simulator reuses the same private program and the same settings, the output words must nevertheless disagree across orders on at least 10.355% of the programs at some setting of the ideal linear cluster. Both statements can hold because an observer receives only one word per trial.
 
+## What survives a change of mechanism?
+
+| What the world supplies | Does a station have to go first? | Are answers open given the complete prior and inputs? | Distribution of one word |
+|---|---|---|---|
+| Stored response program | Yes, in this construction | No | Same |
+| Fresh conditional draws | Yes | Yes, where branches have positive weight on both answers | Same |
+| One fresh joint event | No | Yes, when more than one word is possible | Same |
+
+The [three implementations and two-trial experiment](records.md) agree on the full table at both visibility levels. With a memory between trials the receiver can detect a particular kind of reuse. It cannot infer when the reused program first came into existence. This separates the [openness hypothesis](../../agency/shared/README.md) from both order and communication.
+
 ## Two different comparisons
 
 Draw a deterministic program independently of the settings and schedule. When a station is called, it sees its own setting and the earlier transcript. Its answer becomes final. Identical prefixes must produce identical answers. The schedule represents which stations have already supplied information. Arbitrary permutations need not correspond to realizable inertial frames.
@@ -81,7 +91,7 @@ Only the last component changes answers across orders. This proves attainment. A
 From the repository root with Python, NumPy and SciPy, run
 
 ```sh
-python3 -m unittest foundations.present.answers.test_pair foundations.present.answers.test_cluster
+python3 -m unittest foundations.present.answers.test_pair foundations.present.answers.test_cluster foundations.present.answers.test_records
 ```
 
-The [protocol](protocol.md) also proposed physically retaining or revealing a program across trials. That intervention was not performed. These results concern mathematical couplings of ideal distributions. They do not establish an objective present, a hidden memory in a real apparatus or any claim about experience.
+The [original protocol](protocol.md) proposed retaining or revealing a program across trials. The [follow-up](records-plan.md) adds an explicit latch, an alternative repeat coupling and disclosure of B's first table. [Exact results](jointrecords.json) · [Full reproduction](../../agency/shared/runs.md). These are mathematical simulations. They establish neither an objective present nor a hidden memory in a real apparatus.

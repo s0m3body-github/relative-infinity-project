@@ -9,7 +9,8 @@
     "receiver-plan.md",
     "access-plan.md",
     "stencil-plan.md",
-    "answers/protocol.md"
+    "answers/protocol.md",
+    "answers/records-plan.md"
   ],
   "dependencies": {
     "four_station_target": [
@@ -27,6 +28,10 @@
     "order_replay": [
       "preparation, interaction and access",
       "Compare deterministic programs drawn independently of settings and schedule. Each station sees its setting and the earlier transcript. Reuse the program across orderings and require identical responses to identical prefixes. An ordinary receiver gets only one output word. No physical reuse or access to the private state is assumed for that receiver."
+    ],
+    "order_retention": [
+      "change to apparatus and access",
+      "Ideal private latch independent of settings at retention 0, 1/2 or 1. Compare two delivered words in fixed or switched schedules. Separate tests complement the program or copy B's first-response table with a matched independent donor. No physical timing or energy calibration."
     ],
     "slice": [
       "hypothesis",
@@ -106,6 +111,12 @@
       "uses": ["four_station_target", "order_replay"],
       "candidate_removal": "Dependence of each fixed program's answers on the order in which the settings arrive",
       "finding": "The whole cluster distribution agrees across 24 orders. At 80 percent visibility the minimum worst disagreement of the coupled words is about 5.78 percent, while the separate conditional-local receiver minimum is zero. No intervention revealing an objective order was demonstrated."
+    },
+    {
+      "records": ["answers/jointrecords.json"],
+      "uses": ["four_station_target", "order_replay", "order_retention"],
+      "candidate_removal": "Pre-existing tickets or serial order for the observed word",
+      "finding": "Three different laws preserve all ordinary words. A new physical record can detect retention or an exposed correlation. Fresh first preparation plus retention preserves both-trial observations. No universal removal."
     },
     {
       "records": [

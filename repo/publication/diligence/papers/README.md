@@ -9,7 +9,7 @@
 | [Reversal](../../../../foundations/agency/echo.md) | [Short proof by completing two isometries](literature.md#device-specific-reversal). | Keep as a circuit example pending a closer comparison with dilation reversals. |
 | [Delft](../../../../foundations/agency/uncertainty/delft.md) | [Exact agreement with known single-trial information cost](literature.md#measurement-dependence). | A finite-run remark. |
 | Four stations | [Bancal tradeoff](bancal.md), [quantum counterexample](cluster.md) and [12.132% upper bound](ceiling.md). | The conjectured 10.355% ceiling remains open. Check the [prior work](literature.md#four-stations) and the [unproved qubit inequalities](selection.md) separately. |
-| Subjectivity and the present | [Duration and subjectivity](agency.md) assess a separate claim about reports. | Research in progress. No consciousness manuscript proposed. |
+| Subjectivity and the present | [Stored and fresh answers](../../../../foundations/present/answers/README.md) agree on ordinary records. [Duration and subjectivity](agency.md) assess a separate claim about reports. | A latch can expose reuse. Experience remains an interpretation. No consciousness manuscript proposed. |
 
 Read the [prior-art comparisons](literature.md) and use the [unsigned review sheet](signoff.md). A separately supplied implementation and log reproduced the original four-station calculation numerically. Its different optimal support prompted the test of which contrasts must be tight. The [four-station reproduction guide](bancal.md#reproduce-the-comparison) includes the exact checks. Independent human sign-off remains open.
 

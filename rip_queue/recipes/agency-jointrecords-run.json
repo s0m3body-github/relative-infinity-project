@@ -1,0 +1,55 @@
+{
+  "title": "Distinguish joint draws and program renewal under a two-trial latch",
+  "description": "Distinguish joint draws and program renewal under a two-trial latch",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "ideal-0000",
+        "ideal-0001",
+        "ideal-0010",
+        "ideal-0011",
+        "ideal-0100",
+        "ideal-0101",
+        "ideal-0110",
+        "ideal-0111",
+        "ideal-1000",
+        "ideal-1001",
+        "ideal-1010",
+        "ideal-1011",
+        "ideal-1100",
+        "ideal-1101",
+        "ideal-1110",
+        "ideal-1111",
+        "noisy-0000",
+        "noisy-0001",
+        "noisy-0010",
+        "noisy-0011",
+        "noisy-0100",
+        "noisy-0101",
+        "noisy-0110",
+        "noisy-0111",
+        "noisy-1000",
+        "noisy-1001",
+        "noisy-1010",
+        "noisy-1011",
+        "noisy-1100",
+        "noisy-1101",
+        "noisy-1110",
+        "noisy-1111"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate observable responses and controls",
+      "module": "foundations.present.answers.records_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

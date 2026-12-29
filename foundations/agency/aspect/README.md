@@ -74,6 +74,10 @@ A positive human value would outrank every closed deterministic computation unde
 
 One useful challenge is that this trial rule admits a very small open controller. If that is too permissive, the missing ingredient is a law specifying which events belong to **one** subject. Compare interacting and disjoint copies under the same supply of alternatives before adjusting any human score. [Boundary experiments](../boundaries/README.md) provide controls. No neural or processor data have been fitted here.
 
+## What happens with several records?
+
+The [joint-event test](../shared/README.md) keeps the binary score on a single choice, including one copied onto many displays. Ordinary sequential addition can make the answer depend on the order of calculation. The [four-station comparison](../../present/answers/records.md) tests three mechanisms on the same physical records and describes what a latch can reveal.
+
 ## Evidence and reproduction
 
 The [plan](protocol.md) preceded the calculation. The [27-job study](aspect.json) covered 100 combinations of disturbance, opening share and circuit, all 128 three-step binary command trees per combination and 66,560 positive-mass record comparisons. Commands can depend on previous internal results. The [independent tape enumeration](model.py) chooses all disturbances before reading any commands. The tests separately sum over the assigned aspect and compare both the hidden-source and ticket-channel predictions. The finite sweep illustrates the two proofs above. It is a mathematical check, with no hardware intervention or empirical evidence for consciousness.
