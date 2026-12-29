@@ -106,6 +106,8 @@ For one participant write $Y_i=a_{c(i)}+z_i b+e_i$, where $a_c$ is a pair of off
 
 The [previous study](../order/README.md) proposed asking for just one interval chosen at random after both responses. Here people knew which reports to prepare. The randomized question remains open. Use a fixed report scale independent of the trial clock. Balance repeats within each stimulus combination and requested interval, with enough repetitions to survive exclusions. Publish the outcomes on all trials alongside the exclusions. A change of question should reverse the ordering on trials where the two times move in opposite directions if people can selectively retrieve either interval.
 
+The [late-cue follow-up](../after_cue/README.md) found an auditory experiment that asks the question after retention. It shows why remembering which of two known durations came first can suffice and proposes a test that removes that shortcut.
+
 ## Reproduce
 
 From the repository root, place [Data.csv](https://osf.io/download/pkbsn/) from [9qmn8](https://osf.io/9qmn8/) and all six `Exp*.RData` files from [kd3r2](https://osf.io/kd3r2/) in `build/reports/` unchanged. [Sources and hashes](sources.json) give direct links. The [reader](data.py) accepts only those file digests and reads the numeric columns of these particular R files. Use Python 3.12 with NumPy and SciPy.

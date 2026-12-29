@@ -56,6 +56,7 @@ The [uncertainty experiments](regulation/README.md) separate generating a physic
 | [Compare published responses during sedation](reports.md) | The two scalar thresholds each fail on selected opposite-report pairs, even allowing favourable reading errors. |
 | [Estimate the duration of the second of two decisions](duration/order/README.md) | Swapping the order of the same two tasks puts a memory search inside or outside the reported interval. On 2,560 switch trials, the smaller average error for the second-response model fell short of both planned criteria. |
 | [Report both response times on the same trial](duration/two_reports/README.md) | Two reports challenge a single number read in fixed proportions. A stronger three-trial test survives exclusions for direct estimates. Its timeline result becomes inconclusive. Scaling by measured trial length can make fixed markers appear responsive. |
+| [Ask which duration to reproduce after a delay](duration/after_cue/README.md) | Changing the requested interval reverses the order of the plotted means. One order bit can identify either target. A four-interval design with fixed total time and rank limits a two-state record to 75% expected accuracy. |
 
 ## Where subjectivity would enter
 
