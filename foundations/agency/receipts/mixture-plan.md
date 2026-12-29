@@ -1,0 +1,9 @@
+# Can a small lottery reverse the survival comparison?
+
+29 December 2026 UTC after [the off-peak search](receiptsides.json). At some prior values the optimal untrained action changes. Probe whether a fixed lottery can give a strict improvement in both objectives against the most protected maximizing skipper. The reference objective remains correct diagnosis only.
+
+Use (2,4), one task round, no copy, p=1/2 and noisy pilot. Set w=217/288, a probe point selected by that search. Use an independent draw before the bridge. With probability 1/3 pay one unit to store the receipt. Otherwise skip, keep at energy six and send at four without checking. In the paid arm send without checking except at energy five after a positive receipt. In this case buy the pilot, keep after a mismatch and send after a match. Compare predicted gains under the actual history and under independent replay. Predict strict improvement on both axes at this prior. Find the full interval around this point for that fixed program. Test whether a fair half also suffices.
+
+For every family with a previous witness, try mixing the two previously selected deterministic plans using probabilities representable by at most three fair bits. Evaluate on the same histories. Count strict improvements on both axes and do not infer optimal bit requirements from a restricted pair.
+
+The first supporting-price test left 32 subdivisions of the (3,6) direct check unresolved on the left of w=3/4. It tried selected endpoint prices, and omitted an unbounded upper endpoint. Try one finite constant price common to the entire left piece. More generally, if either upper endpoint is infinite, check the intersection of both price intervals. A common supporting price at both ends bounds every fixed program on the whole piece by linearity. Keep the first unresolved entries.
