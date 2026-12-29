@@ -1,0 +1,21 @@
+{
+  "scope": "A reanalysis of reported second-response durations with two ordered tasks. A second design compares pairs of trials where two response-time measures disagree.",
+  "predecessor": "../../inventory.json",
+  "related": ["../../../../synthesis/consolidation/world/relational/inventory.json"],
+  "contracts": ["protocol.md", "forecast.md", "comparison.md"],
+  "dependencies": {
+    "initial": "Published letter sets, trial order, stimuli and response codes. No assumptions about the subject's unobserved memory representation.",
+    "apparatus": "The original experiment supplies timed stimuli, two key responses and a mouse report from 0 to 2000 ms. The two response times exclude list presentation and intervening gaps.",
+    "access": "Participants receive the displayed inputs and act on the keys. The analysis reads the recorded stimuli, codes, response times and reports. The timing predictors have instrument access to response times. No embedded observer is given a log or an estimated duration to predict.",
+    "calibration": "The 2,560 repeated-task reports supply personal slopes. A separate constant uses two printed slopes from Fortin et al. (2007). Switch reports are masked through saving the numerical forecasts. The original paper and the dataset were already public.",
+    "controls": "Change task order, condition on required answers, retain errors, score correct and trimmed variants, compare within second-time windows, and rotate block labels for the follow-up. The two key mappings disagree in the paper. Neither mapping is selected by fit.",
+    "uncertainty": "The sample unit is the participant. Pair counts are descriptive. All-person Student intervals assume independent participants and suitable sampling distributions. Repeated trials share responses and conditions. Generalization to another cohort is untested."
+  },
+  "replacement": {
+    "candidate": "Use a common item price, the entire response interval or one of its stages to predict the duration report.",
+    "remaining": "Actual response times are supplied. Attention, motor preparation, cue-based inference, subject strategy and the cause of the report remain open.",
+    "removed_shared_assumptions": [],
+    "new_experimental_credit": false
+  },
+  "register": "Behavioral reanalysis only. The physical simulator, its six evidence levels and its shared assumptions are unchanged."
+}
