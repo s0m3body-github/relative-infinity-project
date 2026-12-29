@@ -8,9 +8,10 @@
 | [Calibration paper](../../../../synthesis/consolidation/world/relational/observer/calibration/README.md) | [Reconstruction](calibration.md) of all finite phases and 70 nominal minima, two density scales and 496 device conflicts. | Second candidate. Have a reader audit the uniform estimates and the physical access assumptions. |
 | [Reversal](../../../../foundations/agency/echo.md) | [Short proof by completing two isometries](literature.md#device-specific-reversal). | Keep as a circuit example pending a closer comparison with dilation reversals. |
 | [Delft](../../../../foundations/agency/uncertainty/delft.md) | [Exact agreement with known single-trial information cost](literature.md#measurement-dependence). | A finite-run remark. |
-| Subjectivity and the present | [Duration and subjectivity](agency.md) and [the exact four-station signal bound](bancal.md) address different questions. | Research in progress. No consciousness manuscript proposed. |
+| Four stations | [Bancal bound, exact optima and cost of hiding the pair signal](bancal.md). A [quantum counterexample](cluster.md) defeats the proposed universal formula. | Conditional result. Compare the [existing cluster certificates](literature.md#four-stations) before assessing originality. |
+| Subjectivity and the present | [Duration and subjectivity](agency.md) assess a separate claim about reports. | Research in progress. No consciousness manuscript proposed. |
 
-Read the [prior-art comparisons](literature.md) and use the [unsigned review sheet](signoff.md). The computations were designed within the project. Separate implementations reduce some common errors, and do not supply independent human review.
+Read the [prior-art comparisons](literature.md) and use the [unsigned review sheet](signoff.md). A separately supplied implementation and log reproduced the original four-station calculation numerically. Its different optimal support prompted the test of which contrasts must be tight. The [four-station reproduction guide](bancal.md#reproduce-the-comparison) includes the exact checks. Independent human sign-off remains open.
 
 ## Reproduce the checks
 

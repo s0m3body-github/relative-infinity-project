@@ -198,8 +198,12 @@ def controls():
     )
 
 
-def best(q, return_basis=False):
-    """Minimise worst triple TV with arbitrary conditional local shared randomness."""
+# Contrast order is BCD settings yzw followed by ABC settings xyz.
+FORCED = (0, 4, 8 + 1, 8 + 3)
+
+
+def best(q, return_basis=False, *, quiet=None, hide_pair=False):
+    """Minimise worst triple TV. Optional constraints cap other contrasts or hide BC."""
     from scipy.optimize import linprog
 
     m = np.zeros((2,) * 8 + (257,))
@@ -216,9 +220,13 @@ def best(q, return_basis=False):
         for k in bits(3):
             # For each spectator outcome the BC change is a checkerboard.
             pair = delta[k][0, 0, :, :] if i == 0 else delta[k][:, 0, 0, :]
+            ratio = 1
+            if quiet is not None and len(bound) // 4 not in FORCED:
+                ratio = quiet[0] / quiet[1]
             for signs in product((-2, 2), repeat=2):
                 row = np.array(signs) @ pair
-                row[-1] = -1
+                # Equal signs sum over the spectator and bound the BC pair.
+                row[-1] = 0 if hide_pair and signs[0] == signs[1] else -ratio
                 bound.append(row)
     cost = np.eye(1, 257, 256)[0]
     ub = np.array(bound)
@@ -237,10 +245,15 @@ def best(q, return_basis=False):
     if not s.success:
         raise ArithmeticError(s.message)
     if return_basis:
-        return dict(
+        basis = dict(
             columns=np.where(s.x[:-1] > 1e-10)[0].tolist(),
             faces=np.where(abs(ub @ s.x) < 1e-10)[0].tolist(),
         )
+        if quiet is not None:
+            basis["quiet"] = list(quiet)
+        if hide_pair:
+            basis["hide_pair"] = True
+        return basis
     y, z = s.eqlin.marginals, s.ineqlin.marginals
     err = max(
         abs(eq @ s.x - rhs).max(),

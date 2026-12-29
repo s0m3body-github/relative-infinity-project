@@ -10,7 +10,7 @@ This is a consistent history. The scientific question is which parts of your acc
 
 ## What we are testing
 
-[Four separated stations](../../repo/publication/diligence/papers/bancal.md) give the same records in 24 sampling orders. A finite-speed rule that cuts the last two stations apart while preserving two specified quantum marginals leaves a detectable difference in three records together. The minimum probability change in the worst case is about 1.26 percentage points.
+[Four separated stations](../../repo/publication/diligence/papers/bancal.md) give the same records in all 24 sampling orders. If a link law makes the late stations conditionally local while preserving two specified quantum marginals, the high-scoring Bancal example forces a worst probability change of at least **2.176 percentage points**. Requiring every pair of records to hide that signal doubles the minimum. A [linear cluster state](../../repo/publication/diligence/papers/cluster.md) forces **10.355 points** and can hide the entire effect from pairs. A direct link could evade conditional locality. These calculations leave the physical need for an objective present open.
 
 The world has a state. Physical events can occur independently of observation. A causal link is one way those events relate to each other. Martin Hajduch’s stronger conjecture assigns every event an objective answer to “has it happened yet?” The proposal deserves a direct implementation, alongside alternatives that make different commitments.
 

@@ -13,7 +13,7 @@
   "dependencies": {
     "four_station_target": [
       "initial state and calibration",
-      "Bancal et al. supplement, explicit four-qubit state, two ideal binary projectors per station setting and Born law. Both ABD and ACD tables are imposed exactly. No fitted corrections or detector noise."
+      "Bancal's printed example, a rational approximation to a numerically optimized state and settings, a Pauli counterexample selected after search, and the Li et al. linear cluster. Binary projective Born probabilities fix both ABD and ACD exactly. White noise is an explicit mathematical mixture. No detector data or empirical calibration."
     ],
     "four_station_cut": [
       "law and special case",
@@ -88,11 +88,12 @@
     {
       "records": [
         "../../repo/publication/diligence/papers/bancal.json",
-        "../../repo/publication/diligence/papers/sharp.json"
+        "../../repo/publication/diligence/papers/sharp.json",
+        "../../repo/publication/diligence/papers/attainment.json"
       ],
       "uses": ["four_station_target", "four_station_cut", "four_station_record"],
       "candidate_removal": "Coordination between B and C beyond conditional local responses",
-      "finding": "With the two marginals held fixed, the cut incurs worst triple total variation of at least (S_Q - 7)/16, attained in this example. Joint and ordered sampling agree without the cut. No update law for making links is inferred."
+      "finding": "The bound S <= 7 + 16 delta is sharp for both Bancal targets and their mixtures with white noise. Suppressing all pair signals doubles the positive minimum there. A competing cluster inequality fixes the Pauli minimum at 149/1624 even though the strongest Bancal floor is only 5/1624. No physical link law or verified removal follows."
     },
     {
       "records": [

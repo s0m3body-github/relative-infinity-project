@@ -8,6 +8,7 @@
 2. **Calibration.** Write the quantifiers for the helper, sample, instrument, noise and deadline in order. Construct the minimal cyclic machine. Check the two density regimes and the growth estimate through exit, then find a common observation for two gains on one undisclosed device family. Try breaking the five-bit necessity argument if the label can depend on the gain. Compare with the [issued questions](../../../../synthesis/consolidation/world/relational/observer/calibration/review.md).
 3. **Reversal.** Obtain the two orthogonal subspaces and the return disk without choosing a matrix for the implementation. Identify what the laboratory must still access at the return. Explain why restoring the probe need not restore the blank.
 4. **Delft.** Derive the binary event bound and an attaining distribution. Check both full-string marginals and the one-trial reduction. State how a causal restriction would change the optimization.
+5. **Four stations.** Derive the signed extension and the tradeoff between pair and triple variation. Identify the four forced contrasts and follow the other three edges at fixed late settings. Rebuild the [Pauli counterexample](cluster.md) and check the maximizing substitution, both complete marginal tables and the exact supports. Compare the operational assumptions with [Jones’s cluster calculation](literature.md#four-stations).
 
 ## Second pass with sources and programs
 

@@ -146,13 +146,18 @@ def differences(p, i):
 
 
 def validate(q, basis):
+    return reconstruct(q, basis, floor(q))
+
+
+def reconstruct(q, basis, objective, *, mass=E(1)):
+    """Verify all probabilities and TV inequalities at a common positive scale."""
     # Reconstruct a candidate using only integer row and column numbers.
     # A bad basis must fail before any claim of feasibility.
-    objective = floor(q)
     if (
-        objective.sign() <= 0
+        objective.sign() < 0
+        or mass.sign() <= 0
         or any(v.sign() < 0 for v in q.flat)
-        or any(v != 1 for v in q.sum(axis=(4, 5, 6, 7)).flat)
+        or any(v != mass for v in q.sum(axis=(4, 5, 6, 7)).flat)
     ):
         raise ValueError("invalid input")
     if any(v != 0 for i in range(4) for v in differences(q, i).flat):
@@ -173,12 +178,20 @@ def validate(q, basis):
             for l, v in zip(m.sum(axis=i).reshape(-1, n), q.sum(axis=i).flat)
         )
     tv = []
+    quiet = fmpq(*basis.get("quiet", [1, 1]))
+    hide_pair = basis.get("hide_pair", False)
+    if not 0 <= quiet <= 1:
+        raise ValueError("invalid auxiliary bound")
     for i in (0, 3):
         delta = differences(m, i)
         for k in b.bits(3):
             pair = delta[k][0, 0, :, :] if i == 0 else delta[k][:, 0, 0, :]
+            cap = objective if len(tv) // 4 in b.FORCED else objective * quiet
             for signs in product((-2, 2), repeat=2):
-                tv.append((np.array(signs) @ pair).tolist() + objective.q)
+                rhs = E(0) if hide_pair and signs[0] == signs[1] else cap
+                tv.append((np.array(signs) @ pair).tolist() + rhs.q)
+    if not set(basis["faces"]) <= set(range(len(tv))):
+        raise ValueError("invalid face")
     rows.extend(tv[j] for j in basis["faces"])
     reduced, rank = fmpq_mat(rows).rref()
     if rank != n or any(reduced[j, j] != 1 for j in range(n)):
@@ -193,13 +206,26 @@ def validate(q, basis):
         a != c for i in (5, 6) for a, c in zip(p.sum(axis=i).flat, q.sum(axis=i).flat)
     ):
         raise ValueError("marginal changed")
+    if hide_pair:
+        bc = p.sum(axis=(4, 7))
+        if any(v != 0 for axis in (0, 3) for v in np.diff(bc, axis=axis).flat):
+            raise ValueError("BC pair signals")
     # Check every triple directly, including B and C as potential senders.
     tight = 0
+    contrast = 0
     for i in range(4):
         for delta in differences(p, i).reshape(-1, 8):
-            slack = 2 * objective - sum(v * v.sign() for v in delta)
+            change = sum(v * v.sign() for v in delta)
+            slack = 2 * objective - change
             if slack.sign() < 0:
                 raise ValueError("excess signalling")
+            if i in (0, 3):
+                if (
+                    contrast not in b.FORCED
+                    and (2 * objective * quiet - change).sign() < 0
+                ):
+                    raise ValueError("auxiliary bound exceeded")
+                contrast += 1
             tight += int(slack == 0)
     if not tight or b.witness(p).sign() < 0:
         raise ValueError("bound not attained")
