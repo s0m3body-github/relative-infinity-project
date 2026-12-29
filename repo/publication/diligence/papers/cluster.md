@@ -103,6 +103,8 @@ to each deterministic quadruple. The bracket is always $\pm2$. These are local r
 
 ## The linear cluster and white noise
 
+The [order comparison](../../../../foundations/present/answers/README.md) uses the same full projector table. It holds the settings and a private program fixed across schedules. The receiver bound below changes a setting and holds the two specified marginals fixed. At 80% visibility the two costs separate.
+
 Use the linear cluster state $CZ_{AB}CZ_{BC}CZ_{CD}|+\rangle^{\otimes4}$ with the settings of [Li et al.](https://arxiv.org/pdf/2608.05271#page=3). The pairs at $A,C,D$ are $(X,Z),(Z,X),(X,Z)$. At $B$ use $(Z+X)/\sqrt2$ and $(Z-X)/\sqrt2$. Expanding the projectors gives precisely the kept moments above with $r=1/\sqrt2,v=1$. The [projector test](test_attainment.py) compares both full tables. The strongest Bancal score is only $4+2\sqrt2<7$. Nevertheless
 
 $$

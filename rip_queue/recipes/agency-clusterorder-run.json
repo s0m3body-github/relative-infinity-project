@@ -1,0 +1,39 @@
+{
+  "title": "Check coupled stored answers on all settings, prefixes, and orders of the four stations",
+  "description": "Check coupled stored answers on all settings, prefixes, and orders of the four stations",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "0000",
+        "0001",
+        "0010",
+        "0011",
+        "0100",
+        "0101",
+        "0110",
+        "0111",
+        "1000",
+        "1001",
+        "1010",
+        "1011",
+        "1100",
+        "1101",
+        "1110",
+        "1111"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate observable responses and controls",
+      "module": "foundations.present.answers.cluster_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

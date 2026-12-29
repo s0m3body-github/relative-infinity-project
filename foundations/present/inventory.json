@@ -8,7 +8,8 @@
     "field-plan.md",
     "receiver-plan.md",
     "access-plan.md",
-    "stencil-plan.md"
+    "stencil-plan.md",
+    "answers/protocol.md"
   ],
   "dependencies": {
     "four_station_target": [
@@ -22,6 +23,10 @@
     "four_station_record": [
       "apparatus and future access",
       "Retained outcome bits with light-speed copies. Compare one omitted setting at fixed other settings. A receiver collects three outcomes and applies a fixed event test. No hidden state, sender input or order tag is supplied."
+    ],
+    "order_replay": [
+      "preparation, interaction and access",
+      "Compare deterministic programs drawn independently of settings and schedule. Each station sees its setting and the earlier transcript. Reuse the program across orderings and require identical responses to identical prefixes. An ordinary receiver gets only one output word. No physical reuse or access to the private state is assumed for that receiver."
     ],
     "slice": [
       "hypothesis",
@@ -95,6 +100,12 @@
       "uses": ["four_station_target", "four_station_cut", "four_station_record"],
       "candidate_removal": "Coordination between B and C beyond conditional local responses",
       "finding": "The bound S <= 7 + 16 delta is sharp for both Bancal targets and their mixtures with white noise. Suppressing all pair signals doubles the positive minimum there. A competing cluster inequality fixes the Pauli minimum at 149/1624 even though the strongest Bancal floor is only 5/1624. A conditional CHSH construction gives a universal upper bound (3 sqrt(2) - 4)/2. Its saturation on a zero-cost input leaves the sharp bound open. No physical link law or verified removal follows."
+    },
+    {
+      "records": ["answers/bellorder.json", "answers/clusterorder.json"],
+      "uses": ["four_station_target", "order_replay"],
+      "candidate_removal": "Dependence of each fixed program's answers on the order in which the settings arrive",
+      "finding": "The whole cluster distribution agrees across 24 orders. At 80 percent visibility the minimum worst disagreement of the coupled words is about 5.78 percent, while the separate conditional-local receiver minimum is zero. No intervention revealing an objective order was demonstrated."
     },
     {
       "records": [

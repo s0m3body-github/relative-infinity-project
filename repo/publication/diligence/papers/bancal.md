@@ -111,7 +111,7 @@ A receiver at $(0,-5)$ at time 12 can receive $B,C,D$ by light and lies outside 
 
 For the printed example [all 24 sequential orders](bancal.json) reproduce the supplied joint Born law within $1.4\times10^{-16}$ per entry. The conditional product $U V/M$ on positive-mass branches instead changes the $ABC$ even-parity probability from 0.500000 to 0.24867045 at $xyz=001$ as $w$ changes. That 25.133-point change belongs to this simple completion.
 
-A proposed link law must justify the two kept marginals across timing arrangements. With free settings it can change at least one of them, accept the signal, or evade conditional locality of the late pair. A direct zero-delay link could evade that cut. A hidden global order and an order-free joint draw can both give the same records. Distinguishing them would require a physical interaction sensitive to the order, with a record available to an observer.
+A proposed link law must justify the two kept marginals across timing arrangements. With free settings it can change at least one of them, accept the signal, or evade conditional locality of the late pair. A direct zero-delay link could evade that cut. A hidden global order and an order-free joint draw can both give the same distribution of records. The [stored-program comparison](../../../../foundations/present/answers/README.md) shows why even a forced disagreement between executions need not be visible in one trial. Distinguishing the two laws would require a physical interaction sensitive to the order, with a record available to an observer.
 
 ## Reproduce the comparison
 
