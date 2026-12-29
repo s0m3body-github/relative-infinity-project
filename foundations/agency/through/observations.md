@@ -4,6 +4,8 @@
 
 **The records below do not identify a fraction of genuinely open events.** One can compare a possible sign of reciprocal interaction with reports of experience, and separately ask how strongly a known physical stimulus affects a response. Neither archive supplies both a tagged endogenous quantum alternative and the path by which it returns. These checks constrain ways of looking for that path.
 
+**Retrospective sensitivity.** For the 20-person state comparison, 15 signs in one direction reach the two-sided 5% threshold. Achieving 80% power requires about **79.88%** of independent untied people to share a direction. The tentative within-sedation links give only one or two such people, too few to reject even at complete agreement. See the [power calculation and limits of the score](../validation/README.md). Protocol timestamps provide no evidence of blindness on their own.
+
 ## A paired screen before awakening
 
 [Bajwa and colleagues](https://doi.org/10.1038/s41598-025-12695-z) reported 24 experiences, 5 explicit reports of none and 23 uninformative awakenings during propofol sedation. Their complexity scores differed between waking and sedation. They did not establish reliable separation by reported experience within sedation. See also the [earlier threshold check](../reports.md). We used the raw recordings for a different, exploratory comparison. Report categories measure what could be recalled and communicated. They supply neither a calibrated level of consciousness nor grounds for assigning zero experience to an unresponsive person.

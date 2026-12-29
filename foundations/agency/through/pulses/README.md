@@ -4,7 +4,7 @@
 
 **The receiver can change before we measure it again.** In a binary feedback experiment, twelve exact delayed averages still recover the fraction of launches that affected an internal operation, under explicit assumptions about how the receiver changes. Even an unlimited history can fail if a hidden state is renewed instantly.
 
-A separate test on human recordings failed to show the proposed association with reports of experience. Both results matter to Hajduch's hypothesis that genuinely open alternatives participate in experience even if they confer no advantage on an intelligence test.
+A separate test on human recordings failed to show the proposed association with reports of experience. The [interpretation](../../aspect/individual.md) concerns genuine quantum alternatives in an individual's activity. This forecast cannot identify their origin.
 
 ## What survives the journey?
 

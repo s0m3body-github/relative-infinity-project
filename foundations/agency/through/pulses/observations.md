@@ -4,6 +4,8 @@
 
 **The forecast failed its directional test.** After removing both participant identifiers implicated in a file overlap, the score was higher with recalled experience in 17 paired comparisons and lower in 20. The data are compatible with differences in either direction. A change in the score is also possible in a system with no feedback. This is adverse evidence for using the score as a stand-alone indicator of experience.
 
+**Retrospective sensitivity.** With 37 independent untied people the two-sided 5% sign test requires 25 in one direction. For 80% power the underlying directional probability must reach about **72.35%**. The posterior scalp comparison reached 24. It uses a different measurement from the published source reconstruction. See [all participant counts and the derivation](../../validation/README.md). Reusing this cohort or naming the protocol before execution cannot establish blindness.
+
 ## What was measured
 
 We applied the [existing sign forecast](../screen.py) unchanged to a different cohort with an explicit report category attached to each recording. The older [propofol comparison](../observations.md) had only two usable within-sedation contrasts under a tentative report linkage. A waking versus sedation difference can reflect many changes besides experience. Here both kinds of report occur following the same nominal sleep stage. No claim is made about awareness of a particular event while asleep.

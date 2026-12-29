@@ -2,7 +2,7 @@
 
 [One-page law](law.md) · [Joint scores](math.md) · [Physical controller](receiver.md) · [Three cluster mechanisms](../../present/answers/records.md) · [Reproduction](runs.md) · [Assumptions](inventory.json)
 
-**Making a copy of an unresolved event adds a record. It need not add an alternative.** A copy can still matter. In a controller with twelve identical inputs, changing fewer than six at once could never reveal which one was disconnected. Four well-chosen tests of six inputs located the missing connection. The controller used that knowledge to protect its next memory update.
+**Recording the outcome of one event on several displays adds records. It creates no additional draw.** A [copied record](../aspect/individual.md) can still matter. In a controller with twelve identical inputs, changing fewer than six at once could never reveal which one was disconnected. Four well-chosen tests of six inputs located the missing connection. The controller used that knowledge to protect its next memory update.
 
 This is a test of [Hajduch's proposed necessary condition for experience](../aspect/README.md). If a physical choice requires alternatives that were still open given the complete preceding world, counting how surprised an observer is can get the answer wrong. A sealed program can surprise that observer every time.
 

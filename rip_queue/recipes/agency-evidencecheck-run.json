@@ -1,0 +1,27 @@
+{
+  "title": "Quantify what the recording sign comparisons could detect and check the movie replay",
+  "description": "Quantify what the recording sign comparisons could detect and check the movie replay",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Check recording aggregates and exact sign power",
+      "module": "foundations.agency.validation.check_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

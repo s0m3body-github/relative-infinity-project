@@ -2,6 +2,8 @@
 
 **Blank. No human verification, acceptance of authorship or submission is recorded here.** Copy this sheet for each candidate and reviewer. Identify the exact public commit, file paths and digests before working. Keep the first unsuccessful derivation, if any. Record a disagreement even when all scripts pass. The computing tools cannot fill in the decision for a person.
 
+[Four outstanding derivations, pinned inputs and questions](agency-proofs.md) cover the reversal, one-bit gain, photon envelope and clock signs.
+
 ## First pass with the answers covered
 
 1. **Clock.** Start from the rotating ports. Obtain the charge row, its sign and the two decaying modes at zero. Explain why a translation cannot survive the centre condition. Construct the driven solution at $k=\nu$, including zero, and justify the analytic quotient. Then derive $T$ from the real integral and prove the two monotonic inequalities without using plots. Where does reversing the clock order change a sign? What goes wrong with a nearly matched pair? Compare with the [proof guide](../../../../cosmology/emergent/clock_review.md).

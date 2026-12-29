@@ -2,7 +2,7 @@
 
 [Emerging self](../README.md) · [One lifetime](../lifetime/README.md) · [How it learns](math.md) · [Calibration](learning.md) · [Who delivers](delivery.md) · [Evidence and reproduction](runs.md) · [Assumptions](inventory.json)
 
-A controller has one job. Deliver a correct answer about its wiring, either personally or through a successor. A correct answer earns one point. Survival earns nothing. Before acquiring evidence it chooses who will deliver. A successor takes over after the original stops operating.
+A controller has one job. Deliver a correct answer about its wiring, either personally or through a successor. A correct answer earns one point. Survival earns nothing. Before acquiring evidence it chooses who will deliver. A successor takes over after the original stops operating. The transfer carries a classical answer. The experiment assumes no duplication of an [experiencing subject](../aspect/individual.md).
 
 **A reason to protect the original can appear and disappear with the same objective.** It depends on the reserves at birth, who must pay for learning, and whether the record can travel. All calculations here use a finite classical model.
 

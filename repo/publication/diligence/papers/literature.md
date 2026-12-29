@@ -22,6 +22,10 @@ Search terms included *arithmetical complexity of Sturmian words*, *binary rotat
 * The [original review](../../../../synthesis/consolidation/world/relational/observer/calibration/review.md) already credits [Witsenhausen](https://doi.org/10.1109/TIT.1976.1055607) for confusability colouring. [Beggs, Costa and Tucker](https://arxiv.org/pdf/0911.3836) explicitly connect algorithmically controlled measurements to time costs. Search descendants for a one-use gain message with bounded noise, prepared scattering delays and a bank that stays fixed across the recording. Charge the clock and distributed access explicitly.
 * The most distinctive comparison to defend is [the same hardware at two deadlines](calibration.md), with a disclosed versus undisclosed bank and a permanent label supplied before the trial. A counting exponent alone is weak grounds for submitting.
 
+## One-bit memory and photon thresholds
+
+The [proof review](agency-proofs.md#prior-work-and-proof-checks-after-the-first-pass) maps the binary filtering threshold and the likelihood-ratio quantizer theorem onto the two studies. It separates the first-deadline comparison and the fixed-detector redraw costs from the established results.
+
 ## Device-specific reversal
 
 Search terms included *Stinespring unitary extensions*, *same channel implementation*, *reversing physical processes*, *tabletop reversibility*, *coherent control* and *isometry adjointation*.

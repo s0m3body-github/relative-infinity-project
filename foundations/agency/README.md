@@ -1,5 +1,7 @@
 # From elementary freedom to unified agency
 
+[Hajduch’s interpretation and the uniqueness of an individual](aspect/individual.md) · [Movie test and replay](duration/movie.md) · [What the recordings could detect](validation/README.md) · [Four proofs awaiting human review](../../repo/publication/diligence/papers/agency-proofs.md)
+
 [Can time replace access to a quantum reference?](through/counting/README.md) determines the count precision at which a travelling meter can preserve almost all the coherence. Average success can conceal a device that never listens.
 
 [What does it cost to keep a record?](through/imprint/README.md) tests whether an observer can audit the operations that occurred while preserving a later coherent use. A blind disturbance can reproduce the entire signal channel of an informed observer.
@@ -18,11 +20,13 @@
 
 A more surprising result came from a failed forecast. **Two devices can implement the same forward transformation, including all their work registers on the permitted inputs, yet yield any probe return probability between 50% and 100% when each runs its own inverse after a decision.** The difference becomes accessible through an intermediate physical intervention. The probability of restoring the probe *and* the blank work stays at 50%. [Proof and counterexamples](echo.md)
 
-## What is the hypothesis?
+## What does Hajduch’s interpretation assume?
 
 [What the claims predict](../../repo/publication/diligence/papers/agency.md) distinguishes a physical report from the attribution of experience and the separate four-station calculation.
 
 Hajduch takes first-person experience as something an account of the universe must accommodate, even if it gives no advantage in intelligence or survival. He proposes that consciousness requires the capacity for free will and that free will requires both a conscious subject and genuinely open alternatives. Together those premises exclude consciousness in a fully deterministic system. The capacity can concern an internal choice even when the subject has no outward action available.
+
+**What makes this person unique?** In [Hajduch’s interpretation](aspect/individual.md), quantum alternatives genuinely open in the person’s ongoing activity are part of what individuates that subject. A successor can inherit an answer or even reproduce a pattern of behaviour. Calling it an identical copy of the person would assume away the very distinction under study. How distant quantum outcomes settle remains an open problem.
 
 [Can experience leave every physical prediction intact?](aspect/README.md) One possible model assigns a subjective aspect to the same event that changes a register. In the example the assigned weight can vary while the entire ordinary record law stays fixed. The proposed criterion for a positive weight is exploratory. The conditional exclusion of deterministic systems follows from the premises alone.
 
@@ -30,7 +34,7 @@ Hajduch takes first-person experience as something an account of the universe mu
 
 [Can a delay reveal who controls whom?](shared/lag/README.md) A common fair disturbance conceals the difference between separate loops and reciprocal gates. Delaying one copy reveals the difference. With an unknown travel time the controller can always learn exactly one component of an arbitrary two-output law. Reversing the delay recovers the other.
 
-Hajduch asks whether a genuinely undetermined elementary alternative might have a primitive subjective aspect, whether matter can organize many such processes into a single perspective, and whether experienced duration might track the changes of that organized system. Keep these as distinct conjectures. None of the computational results here requires the conjectures to hold.
+Hajduch asks whether a genuinely undetermined elementary alternative might have a primitive subjective aspect, whether matter can organize many such processes into a single perspective, and whether experienced duration might track the changes of that organized system. These are separate parts of an interpretation. The calculations do not require it.
 
 An observer can lack a fact already present in the world. A second possibility is that the current state specifies only a law for future records. A finite deterministic update $X'=F(X)$ and a computable stochastic transition $K(x'|x)$ are both candidates for objective dynamics. In the latter case one can calculate probabilities without a procedure for forecasting each realized draw. For any finite classical experiment with such a transition, a hidden table of random inputs sampled in advance can give the same distribution of records as fresh draws. To distinguish them, specify a restriction on such tables or a way of interacting with them. A table serving a centralized simulator has different access from two separated laboratories.
 

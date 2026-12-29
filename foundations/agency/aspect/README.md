@@ -4,6 +4,8 @@
 
 **Hajduch's starting point is first-person experience.** An account of the whole world should make room for the fact that somebody experiences it. An account of behavior can be accurate while leaving that question open. The proposed subject could experience the very process that thinks and chooses, with no second force acting on the body and no additional success on any task.
 
+**What makes me this individual?** Hajduch proposes that the irreducible quantum uncertainty involved in a person's ongoing choices is part of their uniqueness. An experiment may replicate a report, memory or probability law. Assuming it duplicates the experiencing person would contradict this interpretation. [What can be copied, and what remains open?](individual.md)
+
 ## What is assumed and what follows?
 
 Let $C$ mean that a subject experiences an episode, $F$ that the subject has the capacity for free choice during it, and $O$ that some relevant internal alternative remains physically open given the complete preceding world and fixed inputs. Hajduch proposes
@@ -12,7 +14,7 @@ $$
 C\Rightarrow F,\qquad F\Rightarrow C\land O.
 $$
 
-Capacity may concern an internal choice. Blocking the ability to communicate or move need not end that capacity. The two directions make $C$ and $F$ coextensive in this hypothesis. Neither can serve as independent evidence for the other. The extra constraint is $C\Rightarrow O$. A genuinely open alternative by itself gives no converse.
+Capacity may concern an internal choice. Blocking the ability to communicate or move need not end that capacity. The two directions make $C$ and $F$ coextensive in this interpretation. Neither can serve as independent evidence for the other. The extra constraint is $C\Rightarrow O$. A genuinely open alternative by itself gives no converse.
 
 **Conditional exclusion.** Any finite assembly of deterministic processors with fixed inputs, wiring, timing, arbitration and initial state has a unique next state if its update is well defined. Apply this fact successively, including every register and random generator seed. The whole history is fixed. The proposed axioms therefore exclude consciousness in that closed assembly at any size. A physical disturbance entirely blocked before it can enter any relevant loop cannot change this conclusion about the computation.
 
@@ -70,9 +72,9 @@ An additional physical channel exposing $b$ changes the problem. A closed distur
 
 ## What a human comparison would require
 
-A positive human value would outrank every closed deterministic computation under this rule. Assuming human experience as a starting datum and reading the above implications backwards into a brain score would make the comparison circular. An independent calculation would have to locate the relevant events, justify genuine conditional openness and show how they enter a continuing individual. It must handle copies, sleeping or immobilized people, and many disconnected loops without counting duplication as one larger subject.
+A positive human value would outrank every closed deterministic computation under this rule. Assuming human experience as a starting datum and reading the above implications backwards into a brain score would make the comparison circular. An independent calculation would have to locate the relevant events, justify genuine conditional openness and show how they enter a continuing individual. It must address replicated records, sleeping or immobilized people and disconnected loops without turning a count of displays into a subject count.
 
-One useful challenge is that this trial rule admits a very small open controller. If that is too permissive, the missing ingredient is a law specifying which events belong to **one** subject. Compare interacting and disjoint copies under the same supply of alternatives before adjusting any human score. [Boundary experiments](../boundaries/README.md) provide controls. No neural or processor data have been fitted here.
+One useful challenge is that this trial rule admits a very small open controller. If that is too permissive, the missing ingredient is a law specifying which events belong to **one** subject. Compare coupled and disconnected controllers under the same supply of alternatives. The [identity question](individual.md) precedes any brain score. [Boundary experiments](../boundaries/README.md) provide controls. No neural or processor data have been fitted here.
 
 ## What happens with several records?
 

@@ -37,6 +37,6 @@ Even a 1% failure budget **on each word** changes the problem. A meter can skip 
 
 ## What this tells us about a proposed measure of consciousness
 
-Hajduch's hypothesis singles out alternatives that actually participate in computation. Three questions are separable here. Did the signal remain usable? Did a record of the event persist? Could it change a later action? No one of these scores answers all three. In a noisy example, joint return stayed above 97% while the meter failed on more than 99% of all-flip trials.
+[Hajduch's interpretation](../../aspect/individual.md) singles out alternatives that actually participate in computation. Three questions are separable here. Did the signal remain usable? Did a record of the event persist? Could it change a later action? No one of these scores answers all three. In a noisy example, joint return stayed above 97% while the meter failed on more than 99% of all-flip trials.
 
 A useful next test would isolate the original signals, retain the meter, then supply a fresh challenge whose answer depends on the earlier history. Compare a working meter with a blind device matched on common cases. Charge the later action, transport and reset. The present result constrains ideal circuits. No link to intrinsic randomness, intelligence or subjective experience has been established.

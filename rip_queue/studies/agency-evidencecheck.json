@@ -1,0 +1,26 @@
+{
+  "title": "Quantify what the recording sign comparisons could detect and check the movie replay",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-evidencecheck-run",
+      "grid": {
+        "part": [
+          "tests",
+          "0",
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-evidencecheck-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}
