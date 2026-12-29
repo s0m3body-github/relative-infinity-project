@@ -126,7 +126,7 @@ For directional stress, one moving shell and the cross-binary radiation bound, r
 
 For the material transfer option, use the stationary clock and the Earth–Moon fall study. Keep the finite boundary, source work, two clock laws, both supports, independent calibrations and the conditional inertia explicit. For a translating closed support, derive the weak inertia from the moving contact and its balanced stress. Keep the external-frame alternative, the distinction between an event and a flight record, and the published orbital reductions. The driven flash now tests retarded momentum through an internal cut. Run `python3 -S -m unittest simulator.test_contact_recoil`. [Moving material and both spin measurements](../foundations/local_dynamics/contact_clock/recoil/README.md) [Study and commands](../foundations/local_dynamics/contact_clock/README.md)
 
-Use these instructions when changing the corresponding study. Reproduction commands run from the project root. [Current project instructions](../AGENTS.md) · [Current research](continuity/README.md#current-research)
+Use these instructions when changing the corresponding study. Reproduction commands run from the project root. [Project architecture](../ARCHITECTURE.md) · [Current research](continuity/README.md#current-research)
 
 For the J0348 spectrum, run `python3 -S -m unittest simulator.test_j0348_spectra` and the cases `j0348-spectrum-decay`, `j0348-spectrum-scalar-decay` and `j0348-geometric-parallax`. Preserve the original 2013 calibration and the signed Gaia measurement. [Raw reduction and checks](../gravity/compact_binary/strong_fall/moving_shell/stress/spectra/README.md)
 
@@ -176,7 +176,7 @@ For the closed source, read the spring and both optical returns. Preserve the co
 
 ## Project documents
 
-- To resume the current research, start with the [repository continuity note](continuity/README.md). It records the finite clock and action tests, the Cassini forecast of the force left undetermined by the wheel, and the unresolved 100 eV collision calculation. Keep the dated handoff aligned with the signed measurement table when the evidence or the active question changes.
+- Start with the [current research handoff](continuity/README.md#current-research). Put the protocol, accepted and failed attempts, signed readings and reproduction details beside the study. Update the handoff when a decision changes. Earlier status reports are available in Git history.
 
 ## Gravity
 

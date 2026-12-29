@@ -1,70 +1,33 @@
 # Study and publication catalogue
 
+[Research questions](../../research.md) · [Current evidence](../continuity/README.md#current-research) · [Study controls](../study-guide.md) · [Papers and downloads](#papers)
+
+| Start with a question | Where to look |
+|---|---|
+| Can one simulator explain the measurements? | [Programme and evidence levels](../../simulator/programme.md#keep-two-assessments) · [Individual GR/SR comparisons](../../synthesis/relativity/individual/README.md) · [Shared inputs](../../synthesis/consolidation/world/status.md) |
+| What does the historical score mean? | [Audit of 261 comparisons](../../simulator/register-audit.md) · [Assumptions](../../simulator/lab/assumptions.md) · [Reserved acoustic test](../../cosmology/expansion_rate/acoustic/reservation.md) |
+| What can a detector or an observer learn? | [Objective present](../../foundations/present/README.md) · [Active observability](../../cosmology/emergent/observability/README.md) · [Agency](../../foundations/agency/README.md) · [Duration and order](../../foundations/agency/duration/credit/README.md) |
+| How can I check a claim? | [Architecture](../../ARCHITECTURE.md) · [Reproduction guide](../../simulator/lab/README.md) · [Independent review questions](diligence/papers/README.md) |
+
+[Foundations](#foundations) · [Gravity](#gravity) · [Cosmology](#cosmology) · [Quantum physics](#quantum-physics) · [Clocks](#clocks-and-local-processes) · [Synthesis](#synthesis) · [Simulator](#simulator) · [Discarded directions](#discarded-directions)
+
+## Selected papers and experiments
+
 **25 December 2026 · Working paper for independent review · [How Much Calibration Information Can Waiting Replace?](../../synthesis/consolidation/world/relational/observer/calibration/README.md)** · [Paper](../../synthesis/consolidation/world/relational/observer/calibration/waiting.pdf) · [When Waiting Hides a Distinction](../../synthesis/consolidation/world/relational/observer/calibration/snapshot.md) · [Review packet](../../synthesis/consolidation/world/relational/observer/calibration/review-packet.zip) · [Physical memory experiment](../../synthesis/consolidation/world/relational/observer/snapshot-physical.md)
 
-**24 December 2026 · [How Extended Clocks Measure Spacetime](../../cosmology/emergent/extended-clocks/README.md)** · [Paper](../../cosmology/emergent/extended-clocks/How-Extended-Clocks-Measure-Spacetime.pdf) · [Evidence and reproduction](../../cosmology/emergent/extended-clocks/record.md) · [Downloads](https://github.com/s0m3body-github/relative-infinity-project/releases/tag/v2026.12.24)
+**24 December 2026 · [How Extended Clocks Measure Spacetime](../../cosmology/emergent/extended-clocks/README.md)** · [Paper](../../cosmology/emergent/extended-clocks/How-Extended-Clocks-Measure-Spacetime.pdf) · [Evidence and reproduction](../../cosmology/emergent/extended-clocks/record.md) · [Offline experiment](../../cosmology/emergent/extended-clocks/Build-a-Clock.html)
 
 **19 December 2026 · [Rubidium, forward change and a negative weak reading](../../quantum/energy_exchange/excitation_time/README.md)** · [Paper](../../quantum/energy_exchange/excitation_time/Hajduch-forward-change.pdf) · [Signed results](../../quantum/energy_exchange/excitation_time/results.json) · [Caesium trajectory constraint and detector study](../../gravity/material_universality/exchange_clock/capacity/progression/transport/README.md)
 
-[Five hydrogen spin measurements, the Williams 100° counterexample and the independent solver checks](../../quantum/electron_current/collision_light/response/distorted_return/README.md)
+## Foundations
 
-[One rotation per encounter, a finite interaction range and the signed 16.5 eV hydrogen polarization](../../quantum/electron_current/collision_light/response/separated_pair/README.md)
-
-[A common local electron contact tested against absolute light, directional counts and the independent 16.5 eV experiment](../../quantum/electron_current/collision_light/response/pair_contact/README.md)
-
-[Hydrogen’s third shell, tested at two beam energies with six to thirty-six orbitals](../../quantum/electron_current/collision_light/response/spectral_target/README.md)
-
-[One stellar return time tested on two eclipse clocks and 24 Keck velocities, with a bound on the error from dropping 97 modes](../../gravity/compact_binary/strong_fall/moving_shell/stress/delay/structure/overlap/eclipse/README.md)
+[Material clock and data](../../foundations/local_dynamics/contact_clock/README.md) · [The cost of a physical reference](../../cosmology/emergent/observability/physical-references.md)
 
 [Corrected Stanford atom trajectories and a measured test of whether gravity distinguishes how often a path is occupied](../../foundations/five_dimensional_model/clock_and_fall/ring/timing/README.md)
 
 [A local rest-energy rule tested on lunar fall and nine Stanford tungsten-ring runs, including a finite bound on the missed narrow phase](../../foundations/five_dimensional_model/clock_and_fall/ring/README.md)
 
 [A clock and a falling body from one computational direction, with two terrestrial experiments and a four-source counterexample](../../foundations/five_dimensional_model/clock_and_fall/README.md)
-
-[What arrivals and polarization tell us about the hydrogen collision, with two absolute calibrations and a bound at complementary angles](../../quantum/electron_current/collision_light/response/prompt_light/README.md)
-
-[Can the collision supply both excited hydrogen orbitals? A finite bound, three quench readings and two standard references](../../quantum/electron_current/collision_light/response/orbital_mixing/README.md)
-
-[Which hydrogen orbital receives the energy? Measurements, two material interactions and the 100° constraint](../../quantum/electron_current/collision_light/response/material_channels/README.md)
-
-Use the subject links to find a calculation, its assumptions, measured inputs and reproducible results. Printable papers and source bundles follow the study index. The current material-clock study includes the finite transfer, equilibrium support, eclipse, Mercury, lunar ranging and tungsten results. [Material clock and data](../../foundations/local_dynamics/contact_clock/README.md) [Project overview](../../README.md) · [Papers](#papers)
-
-[Which existing measurements must Hajduch explain first? Reference successes, same-data repairs and regression controls.](../../synthesis/counterexamples/README.md#first-priority-for-research) · [What light leaves an argon ion? Measured lifetimes, a magnetic fraction and a finite current.](../../quantum/electromagnetism/two_photon/current.md)
-
-[Hydrogen and helium lifetimes, fifteen gas scans and a finite-cell bound](../../quantum/electron_current/radiation/plaquette.md) · [Three helium experiments and a detector-level bound on extra radiation](../../quantum/electron_current/radiation/quench.md)
-
-[Two local contacts and a reserved 50 eV hydrogen experiment](../../quantum/electron_current/collision_light/response/angular_exchange/README.md) · [Hydrogen electron and photon measurements, finite orbital return and angular exclusion](../../quantum/electron_current/collision_light/response/channel_transfer/README.md) · [Earlier gain and its flux bound](../../quantum/electron_current/collision_light/response/README.md)
-
-[Can radio data distinguish the two J0348 masses? Public pulse times, MeerKAT polarization and the Parkes projected orbit.](../../gravity/compact_binary/strong_fall/moving_shell/stress/spectra/inclination/README.md)
-
-[Can a white dwarf store enough stress to change its orbital clock? Independent material inputs, a finite compliance bound and eight repaired eclipse arrivals.](../../gravity/compact_binary/strong_fall/moving_shell/stress/delay/structure/overlap/README.md)
-
-[Can the same stellar interior predict spin, the radiation delay and two observed binary clocks?](../../gravity/compact_binary/strong_fall/moving_shell/stress/delay/structure/README.md)
-
-[J0651 pressure and velocity from Sloan, Keck and MMT, with an independent Gaia distance check](../../gravity/compact_binary/j0651/secondary/scale/README.md) · [Signed model and measurement contrasts](../../gravity/compact_binary/j0651/secondary/scale/method.md#rotating-surfaces-and-the-differential-spectrum)
-
-[Gemini eclipses, Keck magnesium and the two stellar speeds needed to test J0651 radiation](../../gravity/compact_binary/j0651/secondary/quadrature/README.md)
-
-[Keck spectra of J0651 and the secondary speed needed by the eclipse clock](../../gravity/compact_binary/j0651/secondary/README.md)
-
-[Stellar impedances, a J0651 mass test and PSR J1012+5307](../../gravity/compact_binary/strong_fall/moving_shell/stress/delay/impedance.md)
-
-[Finite material radiation times and the 2011–2025 eclipse clock](../../gravity/compact_binary/strong_fall/moving_shell/stress/delay/README.md) · [ZTF photometry, spectroscopy and pulsar timing](../../gravity/compact_binary/strong_fall/moving_shell/stress/delay/observations.md)
-
-[J0348 optical spectra, two radiation laws and the Gaia DR4 parallax](../../gravity/compact_binary/strong_fall/moving_shell/stress/spectra/README.md) · [Exposure, photometry and distance calculations](../../gravity/compact_binary/strong_fall/moving_shell/stress/spectra/method.md)
-
-[Directional stress, a finite shell clock and the cross-binary radiation bound](../../gravity/compact_binary/strong_fall/moving_shell/stress/README.md) · [VLT, Gaia and radio timing calibrations](../../gravity/compact_binary/strong_fall/moving_shell/stress/observations.md)
-
-Two observed binaries reject the simplest single-wave extension of the neighbouring-clock work. A separate simulated pressure pulse tests how to distinguish material laws that give the same resting clock. [Signed clock predictions, measured orbits and source data](../../gravity/compact_binary/strong_fall/moving_shell/kick/README.md)
-
-[Counterexamples across the simulator](../../synthesis/counterexamples/README.md) · [Excited hydrogen survival and the beam-energy ceiling](../../quantum/electron_current/radiation/beam_test/README.md) · [Unequal clock intervals and six calibration changes](../../cosmology/expansion_rate/acoustic/recombination/supplies/local_clocks/intervals.md)
-
-[The inertia of bound matter, 620 lunar echoes, pulsar timing and a shadow](../../gravity/compact_binary/strong_fall/README.md) · [Derivation from the clock and a translating field](../../gravity/compact_binary/strong_fall/derivation.md)
-
-[Bound shell in motion, clock refinement and M87](../../gravity/compact_binary/strong_fall/moving_shell/README.md) · [Same material in two fields](../../gravity/compact_binary/strong_fall/moving_shell/derivation.md) · [Radio and stellar datasets](../../gravity/compact_binary/strong_fall/moving_shell/observations.md)
-
-## Foundations
 
 [A clock forecast from a measured drive material](../../foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/Hajduch_Calibrated_Drive.pdf) · [Measured optics, stored energy and the second pulse](../../foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/README.md) · [Whole-sheet calorimetry](../../foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/heat.md) [Heat-yield and pulse-delay records](../../foundations/local_dynamics/contact_clock/recoil/driven/absorbing_drive/photothermal/README.md)
 
@@ -123,6 +86,34 @@ Two observed binaries reject the simplest single-wave extension of the neighbour
 [Can a finite update budget produce an event horizon?](../../foundations/process_budget/horizons.md) · [v1.1](../../foundations/process_budget/process_budget_baseline_v1_1.md) · [Process Budget Theory v1.2](../../foundations/process_budget/process_budget_theory_baseline_v1_2.md)
 
 ## Gravity
+
+[One stellar return time tested on two eclipse clocks and 24 Keck velocities, with a bound on the error from dropping 97 modes](../../gravity/compact_binary/strong_fall/moving_shell/stress/delay/structure/overlap/eclipse/README.md)
+
+[Can radio data distinguish the two J0348 masses? Public pulse times, MeerKAT polarization and the Parkes projected orbit.](../../gravity/compact_binary/strong_fall/moving_shell/stress/spectra/inclination/README.md)
+
+[Can a white dwarf store enough stress to change its orbital clock? Independent material inputs, a finite compliance bound and eight repaired eclipse arrivals.](../../gravity/compact_binary/strong_fall/moving_shell/stress/delay/structure/overlap/README.md)
+
+[Can the same stellar interior predict spin, the radiation delay and two observed binary clocks?](../../gravity/compact_binary/strong_fall/moving_shell/stress/delay/structure/README.md)
+
+[J0651 pressure and velocity from Sloan, Keck and MMT, with an independent Gaia distance check](../../gravity/compact_binary/j0651/secondary/scale/README.md) · [Signed model and measurement contrasts](../../gravity/compact_binary/j0651/secondary/scale/method.md#rotating-surfaces-and-the-differential-spectrum)
+
+[Gemini eclipses, Keck magnesium and the two stellar speeds needed to test J0651 radiation](../../gravity/compact_binary/j0651/secondary/quadrature/README.md)
+
+[Keck spectra of J0651 and the secondary speed needed by the eclipse clock](../../gravity/compact_binary/j0651/secondary/README.md)
+
+[Stellar impedances, a J0651 mass test and PSR J1012+5307](../../gravity/compact_binary/strong_fall/moving_shell/stress/delay/impedance.md)
+
+[Finite material radiation times and the 2011–2025 eclipse clock](../../gravity/compact_binary/strong_fall/moving_shell/stress/delay/README.md) · [ZTF photometry, spectroscopy and pulsar timing](../../gravity/compact_binary/strong_fall/moving_shell/stress/delay/observations.md)
+
+[J0348 optical spectra, two radiation laws and the Gaia DR4 parallax](../../gravity/compact_binary/strong_fall/moving_shell/stress/spectra/README.md) · [Exposure, photometry and distance calculations](../../gravity/compact_binary/strong_fall/moving_shell/stress/spectra/method.md)
+
+[Directional stress, a finite shell clock and the cross-binary radiation bound](../../gravity/compact_binary/strong_fall/moving_shell/stress/README.md) · [VLT, Gaia and radio timing calibrations](../../gravity/compact_binary/strong_fall/moving_shell/stress/observations.md)
+
+Two observed binaries reject the simplest single-wave extension of the neighbouring-clock work. A separate simulated pressure pulse tests how to distinguish material laws that give the same resting clock. [Signed clock predictions, measured orbits and source data](../../gravity/compact_binary/strong_fall/moving_shell/kick/README.md)
+
+[The inertia of bound matter, 620 lunar echoes, pulsar timing and a shadow](../../gravity/compact_binary/strong_fall/README.md) · [Derivation from the clock and a translating field](../../gravity/compact_binary/strong_fall/derivation.md)
+
+[Bound shell in motion, clock refinement and M87](../../gravity/compact_binary/strong_fall/moving_shell/README.md) · [Same material in two fields](../../gravity/compact_binary/strong_fall/moving_shell/derivation.md) · [Radio and stellar datasets](../../gravity/compact_binary/strong_fall/moving_shell/observations.md)
 
 [Copper and sapphire measurements of gravitational torque](../../gravity/torsion_modes/README.md)
 
@@ -256,6 +247,24 @@ Two observed binaries reject the simplest single-wave extension of the neighbour
 
 ## Quantum physics
 
+[Five hydrogen spin measurements, the Williams 100° counterexample and the independent solver checks](../../quantum/electron_current/collision_light/response/distorted_return/README.md)
+
+[One rotation per encounter, a finite interaction range and the signed 16.5 eV hydrogen polarization](../../quantum/electron_current/collision_light/response/separated_pair/README.md)
+
+[A common local electron contact tested against absolute light, directional counts and the independent 16.5 eV experiment](../../quantum/electron_current/collision_light/response/pair_contact/README.md)
+
+[Hydrogen’s third shell, tested at two beam energies with six to thirty-six orbitals](../../quantum/electron_current/collision_light/response/spectral_target/README.md)
+
+[What arrivals and polarization tell us about the hydrogen collision, with two absolute calibrations and a bound at complementary angles](../../quantum/electron_current/collision_light/response/prompt_light/README.md)
+
+[Can the collision supply both excited hydrogen orbitals? A finite bound, three quench readings and two standard references](../../quantum/electron_current/collision_light/response/orbital_mixing/README.md)
+
+[Which hydrogen orbital receives the energy? Measurements, two material interactions and the 100° constraint](../../quantum/electron_current/collision_light/response/material_channels/README.md)
+
+[Hydrogen and helium lifetimes, fifteen gas scans and a finite-cell bound](../../quantum/electron_current/radiation/plaquette.md) · [Three helium experiments and a detector-level bound on extra radiation](../../quantum/electron_current/radiation/quench.md)
+
+[Two local contacts and a reserved 50 eV hydrogen experiment](../../quantum/electron_current/collision_light/response/angular_exchange/README.md) · [Hydrogen electron and photon measurements, finite orbital return and angular exclusion](../../quantum/electron_current/collision_light/response/channel_transfer/README.md) · [Earlier gain and its flux bound](../../quantum/electron_current/collision_light/response/README.md)
+
 [Electromagnetic phase and QED](../../quantum/electromagnetism/hajduch_qed.md)
 
 [Metastable ions and deuterium coincidences](../../quantum/electromagnetism/two_photon/README.md)
@@ -320,15 +329,17 @@ Two observed binaries reject the simplest single-wave extension of the neighbour
 
 ## Simulator
 
+[Which existing measurements must Hajduch explain first? Reference successes, same-data repairs and regression controls.](../../synthesis/counterexamples/README.md#first-priority-for-research) · [What light leaves an argon ion? Measured lifetimes, a magnetic fraction and a finite current.](../../quantum/electromagnetism/two_photon/current.md)
+
+[Counterexamples across the simulator](../../synthesis/counterexamples/README.md) · [Excited hydrogen survival and the beam-energy ceiling](../../quantum/electron_current/radiation/beam_test/README.md) · [Unequal clock intervals and six calibration changes](../../cosmology/expansion_rate/acoustic/recombination/supplies/local_clocks/intervals.md)
+
 [Case-specific preparations and interpretations](../../simulator/case-notes.md)
 
 [local simulator, paired standard-theory predictions and open measurement cases](../../simulator/README.md) · [Simulator core](../../simulator/core.md) · [Simulator measurement results](../../simulator/measurement-results.md)
 
 ## Project documents
 
-[Follow-up session handoff](../continuity/README.md) · [Current session handoff](../continuity/README.md#current-research)
-
-[Reading guide](README.md)
+[Research handoff](../continuity/README.md#current-research) · [Document sources](../README.md) · [Reading guide](README.md)
 
 ## Discarded directions
 

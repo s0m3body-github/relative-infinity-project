@@ -1,10 +1,12 @@
 # Project documentation
 
-The working sources live with the experiments. Start with the short account for readers, the physical inputs for researchers or the current task for a follow-up session. [Current research programme](../research.md) · [Study and publication catalogue](publication/catalog.md) · [Current handoff](continuity/README.md#current-research) · [GitHub editions](https://github.com/s0m3body-github/relative-infinity-project/releases) · [Instructions by study](study-guide.md)
+[Research programme](../research.md) · [Current handoff](continuity/README.md#current-research) · [Catalogue](publication/catalog.md) · [Study controls](study-guide.md) · [Reproduction guide](../simulator/lab/README.md)
+
+Run `python3 -S repo/publication/check_links.py` from the root to check inline links to local files in the main guides and catalogue. To check a specific guide, pass its path. Run the same check in the publication checkout before pushing.
 
 ## Rebuild the public documents
 
-For *How Extended Clocks Measure Spacetime*, use the [release source](../cosmology/emergent/extended-clocks/README.md), [paper source](../cosmology/emergent/extended-clocks/paper.typ) and [reproduction record](../cosmology/emergent/extended-clocks/record.md#reproduction). The [24 December release](https://github.com/s0m3body-github/relative-infinity-project/releases/tag/v2026.12.24) preserves the tagged source. The web edition includes later layout corrections.
+The [Extended Clocks article](../cosmology/emergent/extended-clocks/README.md), [paper source](../cosmology/emergent/extended-clocks/paper.typ) and [reproduction record](../cosmology/emergent/extended-clocks/record.md#reproduction) live with the experiments. The original issue is marked by `v2026.12.24`. The current article includes the web layout corrections.
 
 The current introduction and QED brief are printed from Markdown. The simulator report is a two-page Typst brief. Use Pandoc 3.9 and Typst 0.14.2 from the project root.
 
@@ -27,4 +29,4 @@ typst compile --root . simulator/brief.typ simulator/Hajduch_Executable_Theory.p
 | 3 December, falling clock and fixed rods | [Falling clock](../foundations/five_dimensional_model/editions/2026-12-03-falling-clock.pdf) · [Joint-action test](../foundations/five_dimensional_model/editions/2026-12-03-exchange-action.pdf) · [Signed-angle result](../foundations/five_dimensional_model/editions/2026-12-03-signed-angle.pdf) · [Simulator](../simulator/editions/2026-12-03-clock-comparison.pdf) |
 | 3 December, stationary and relaxed contact clock | [Plain words](../foundations/five_dimensional_model/editions/2026-12-03-contact-clock.pdf) · [Simulator](../simulator/editions/2026-12-03-contact-clock.pdf) |
 
-Individual research papers and release archives document their own issue dates and preparations. The catalogue links each to its current study guide. [Papers and companion files](publication/catalog.md#papers) · [Verified GitHub snapshot](continuity/github.md#published-snapshot)
+Individual research papers and release archives document their own issue dates and preparations. The catalogue links each to its current study guide. [Papers and companion files](publication/catalog.md#papers) · [Source and measurement audit](../simulator/register-audit.md)

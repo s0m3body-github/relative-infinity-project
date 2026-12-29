@@ -19,6 +19,8 @@ jobs:
           persist-credentials: false
       - name: Check published sources, layer boundaries and scheduler definitions
         run: python3 -S -m simulator.lab lint
+      - name: Check relative links in the project guides and catalogue
+        run: python3 -S repo/publication/check_links.py
       - name: Require new versions for changed experimental contracts
         env:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
