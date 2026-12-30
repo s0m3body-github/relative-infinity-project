@@ -1,5 +1,7 @@
 # From elementary freedom to unified agency
 
+[Can forgetting restore the ability to change?](aspect/sequence/finite/README.md) Capping a simulated memory raised identification from 50.85% to 99.63% on the same reversed schedule. A separate [three-symbol device](aspect/sequence/finite/symbol.md) can retain a command indefinitely while matching every ordinary report.
+
 [Does the order of delivery matter?](aspect/sequence/port/README.md) A one-bit reader identified feedback with 99.63% accuracy in a simulated device. Reversing the same delivery times capped even an adaptive reader at 51.23%. A separate display could imitate the late answers.
 
 [Does catching one switch help you catch the next?](aspect/sequence/README.md) Across four experiments the raw increase was 59.32 points. Stable personal and position effects gave 59.13 after conditioning on totals. In the [simulator](aspect/sequence/exchange.md), swapping two counters reveals a difference that every ordinary history misses.

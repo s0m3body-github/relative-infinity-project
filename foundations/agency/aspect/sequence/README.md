@@ -8,6 +8,8 @@ This is a retrospective analysis of concurrent reports. Silence can mean many th
 
 [A test using only returned messages](port/README.md) removes the need to open the device. It also shows how a downstream display can imitate learning.
 
+[Finite memory](finite/README.md) tests how long a change persists after the sender disconnects. Matching every pair of wire errors can still conceal a device that reverses on command.
+
 ## A striking example
 
 In [Taya et al. (2014)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0108515), 32 participants encountered five switched choices. In [Figure 2A](https://doi.org/10.1371/journal.pone.0108515.g002), 12 people made at least one report. They reported 14 of the 30 subsequent switches. Against 12 reports in the other 130 opportunities, that gives a **37.44 percentage point gap**.

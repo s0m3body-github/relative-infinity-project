@@ -8,6 +8,8 @@ This is a mathematical result for two simulated devices, with equal prior odds. 
 
 [Proofs](proof.md) · [Reproduction](checks.md) · [Assumptions](inventory.json) · [Earlier counter exchange](../exchange.md) · [Human reports](../README.md)
 
+**What if the device forgets?** [Capping the balance at twelve](../finite/README.md) raises the reversed score to 99.63% on this schedule. The ceiling above relies on the growing balance.
+
 ## Two causes of the same behaviour
 
 One device has a **fixed disposition**. At preparation it picks a probability of saying yes, either 1/8 or 7/8 with equal chances. It keeps that probability for life.
