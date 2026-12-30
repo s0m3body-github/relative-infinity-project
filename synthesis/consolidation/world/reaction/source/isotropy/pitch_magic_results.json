@@ -1,0 +1,281 @@
+{
+ "assumptions": [
+  "The integrated field is the linear gravitational field. Only the two gravitational-wave rows apply to it directly.",
+  "The photon and resonator rows assume that light propagates on the same link rule.",
+  "A rescaled photon row carries the published quadratic delay to another order using only the extreme energy bins. It is our estimate and no published limit.",
+  "The resonator rows use the median or fifth-percentile second-harmonic amplitude over 400 frozen lattice orientations. A turntable axis along a lattice axis gives none.",
+  "The 100 Hz wave frequency and the vacuum wavelength of the microwave resonator are our inputs. Neither paper prints them."
+ ],
+ "flags": [],
+ "inputs": {
+  "51f5aa4af2be4fbd8c463387c295d4a5": "3a8a5530d99ff5dc57acc653f3f33c45081c4a42c6257761d0edc56fe77eabe6",
+  "7c2e7b9940ab461d85fe7bf053ba702b": "7599381714d0797fb8952f1348fdad452950ed85edb1b883d54f94f474821ddb",
+  "82b7422f87c445d182a2168f91116ced": "dba1f9645c73398839b1e99f7c81ec2ee65287aa3fafa410b07044b88c506944"
+ },
+ "limits": {
+  "gw170817": {
+   "assumed_frequency_Hz": 100.0,
+   "confidence": "none stated",
+   "lower": -3e-15,
+   "quote": "between -3 x 10^-15 and +7 x 10^-16 times the speed of light",
+   "source": "arXiv:1710.05834, ApJL 848, L13",
+   "upper": 7e-16
+  },
+  "gwtc3": {
+   "A4_negative_eV-2": 7400.0,
+   "A4_positive_eV-2": 3000.0,
+   "confidence": "90%",
+   "convention": "E^2 = p^2 c^2 + A_alpha p^alpha c^alpha",
+   "source": "arXiv:2112.06861v3, Phys. Rev. D 112, 084080"
+  },
+  "herrmann": {
+   "confidence": "none stated",
+   "limit": 1e-17,
+   "quote": "sets a limit on an anisotropy of the speed of light of dc/c ~ 1 x 10^-17",
+   "source": "arXiv:1002.1284, Phys. Rev. D 80, 105011",
+   "wavelength_m": 1.064e-06
+  },
+  "lhaaso": {
+   "E_QG1_subluminal_eV": 1e+29,
+   "E_QG1_superluminal_eV": 1.1e+29,
+   "E_QG2_subluminal_eV": 6.9e+20,
+   "E_QG2_superluminal_eV": 7e+20,
+   "E_high_eV": 1601000000000.0,
+   "E_low_eV": 354000000000.0,
+   "H0_km_s_Mpc": 67.36,
+   "Omega_m": 0.315,
+   "confidence": "95%",
+   "convention": "v = c[1 - s (n+1)/2 (E/E_QG,n)^n]",
+   "quote": "the 95% confidence level lower limits on the QG energy scales are EQG,1 > 10 times of the Planck energy EPl for the linear, and EQG,2 > 6 x 10^-8 EPl",
+   "source": "arXiv:2402.06009, Phys. Rev. Lett. 133, 071501",
+   "z": 0.151
+  },
+  "nagel": {
+   "confidence": "95%",
+   "limit": 1.99e-18,
+   "note": "Limit is the upper edge 9.2 + 10.7. Wavelength is c divided by the printed 12.97 GHz, our derived vacuum value.",
+   "quote": "orientation-dependent relative frequency changes dv/v to 9.2 +/- 10.7 x 10^-19 (95% confidence interval)",
+   "source": "arXiv:1412.6954, Nature Communications 6, 8174",
+   "wavelength_m": 0.023114299
+  },
+  "transcription": "Copied on 30 December 2026 from the arXiv text by an automated reader. Human verification is open."
+ },
+ "rows": {
+  "full-magic": {
+   "anisotropic": {
+    "at": 0.1,
+    "coefficient": 0.0003735003417659753,
+    "local_order": 6.007288790496162,
+    "order": 6,
+    "settled": true
+   },
+   "axes": {
+    "body": [
+     0.00029466586874460354,
+     1.7648474746279064e-05,
+     1.091630775551522e-06,
+     6.803210705896845e-08,
+     4.244173901213344e-09,
+     2.639390928038665e-10
+    ],
+    "edge": [
+     0.0002930938204726008,
+     1.7624433668039785e-05,
+     1.0912570265197985e-06,
+     6.802627372515246e-08,
+     4.24408264088072e-09,
+     2.639373164470271e-10
+    ],
+    "face": [
+     0.00029423867850209007,
+     1.7642005642581893e-05,
+     1.0915304515801694e-06,
+     6.803054186654833e-08,
+     4.244149254262197e-09,
+     2.6393842667005174e-10
+    ]
+   },
+   "isotropic": {
+    "at": 0.0125,
+    "coefficient": 0.010810920166022695,
+    "local_order": 4.007200971631881,
+    "order": 4,
+    "settled": true
+   },
+   "maximum_pitch_m": {
+    "gw170817": 160.95600288465246,
+    "herrmann-low": 1.4348842103457547e-09,
+    "herrmann-median": 1.1450587010139015e-09,
+    "lhaaso-delay-seconds": 0.5752252297364984,
+    "lhaaso-rescaled": 1.2869871605070046e-23,
+    "nagel-low": 2.3817607546406605e-05,
+    "nagel-median": 1.9006801079632446e-05
+   },
+   "stability": {
+    "largest_root": 1.2304453738092318,
+    "largest_stable_step_per_pitch": 1.6254277049361152,
+    "limit": 1.0469534522085873,
+    "stable": false
+   },
+   "step_per_pitch": 1.910304604069002,
+   "tightest_gravity_m": 160.95600288465246,
+   "tightest_if_light_shares_the_rule_m": 1.2869871605070046e-23,
+   "tightest_in_planck_lengths": 796277295666.2189,
+   "turntable": {
+    "axis_aligned_second": 0.0,
+    "fourth_harmonic_median": 1.486475292061943e-11,
+    "second_harmonic": {
+     "high": 0.0002251476588964207,
+     "low": 2.7019009132030422e-05,
+     "median": 0.00010461743081101072
+    }
+   }
+  },
+  "mean-magic": {
+   "anisotropic": {
+    "at": 0.0125,
+    "coefficient": 0.0023572829377371813,
+    "local_order": 4.0001443674827675,
+    "order": 4,
+    "settled": true
+   },
+   "axes": {
+    "body": [
+     0.0003040746333351496,
+     1.8213289532553745e-05,
+     1.1265815091920928e-06,
+     7.020855985473418e-08,
+     4.3794332604818464e-09,
+     2.722195802107308e-10
+    ],
+    "edge": [
+     0.0003165526389783402,
+     1.905568790960821e-05,
+     1.180197287453666e-06,
+     7.357459796963894e-08,
+     4.590045454833103e-09,
+     2.853863811935753e-10
+    ],
+    "face": [
+     0.0003667737402257565,
+     2.202276975493689e-05,
+     1.3630780801854314e-06,
+     8.496505743416094e-08,
+     5.301332040019702e-09,
+     3.298321615829991e-10
+    ]
+   },
+   "isotropic": {
+    "at": 0.0125,
+    "coefficient": 0.012382978165987877,
+    "local_order": 4.007128381622851,
+    "order": 4,
+    "settled": true
+   },
+   "maximum_pitch_m": {
+    "gw170817": 155.584585327876,
+    "herrmann-low": 9.145403699552839e-11,
+    "herrmann-median": 6.252219474608969e-11,
+    "lhaaso-delay-seconds": 0.5752252297364984,
+    "lhaaso-rescaled": 1.2440378743331468e-23,
+    "nagel-low": 1.3269521090246167e-06,
+    "nagel-median": 9.071656200723869e-07
+   },
+   "stability": {
+    "largest_root": 1.3030996092828062,
+    "largest_stable_step_per_pitch": 1.5348020870797057,
+    "limit": 1.0452465395509645,
+    "stable": false
+   },
+   "step_per_pitch": 1.9134241772847154,
+   "tightest_gravity_m": 155.584585327876,
+   "tightest_if_light_shares_the_rule_m": 1.2440378743331468e-23,
+   "tightest_in_planck_lengths": 769703960286.6792,
+   "turntable": {
+    "axis_aligned_second": 0.0,
+    "fourth_harmonic_median": 5.873649715295766e-10,
+    "second_harmonic": {
+     "high": 0.0012858873614817704,
+     "low": 0.00011755348650919822,
+     "median": 0.0005381584687655597
+    }
+   }
+  },
+  "old-magic": {
+   "anisotropic": {
+    "at": 0.0125,
+    "coefficient": 0.0009187442628899587,
+    "local_order": 4.000048199950761,
+    "order": 4,
+    "settled": true
+   },
+   "axes": {
+    "body": [
+     2.3746472377794703e-05,
+     1.4564474517531067e-06,
+     9.059488315088515e-08,
+     5.652984524928684e-09,
+     3.525515435143234e-10,
+     2.186850700525156e-11
+    ],
+    "edge": [
+     4.75719439552158e-05,
+     2.9317115215476974e-06,
+     1.8258814815652613e-07,
+     1.1399290622549074e-08,
+     7.116445210897382e-10,
+     4.431099931423432e-11
+    ],
+    "face": [
+     3.996840960129866e-05,
+     2.454340133350996e-06,
+     1.5271911957270845e-07,
+     9.531957001485125e-09,
+     5.949278847339201e-10,
+     3.701572381942242e-11
+    ]
+   },
+   "isotropic": {
+    "at": 0.0125,
+    "coefficient": 0.0014420068519029878,
+    "local_order": 4.006814697203951,
+    "order": 4,
+    "settled": true
+   },
+   "maximum_pitch_m": {
+    "gw170817": 266.3366988344109,
+    "herrmann-low": 9.978094966328633e-11,
+    "herrmann-median": 6.860623935993552e-11,
+    "lhaaso-delay-seconds": 0.5752252297364984,
+    "lhaaso-rescaled": 2.1296000498804129e-23,
+    "nagel-low": 1.4477714264560106e-06,
+    "nagel-median": 9.9544204938012e-07
+   },
+   "stability": {
+    "largest_root": 1.9188618924519807,
+    "largest_stable_step_per_pitch": 1.0422844957561477,
+    "limit": 1.6525316529370344,
+    "stable": false
+   },
+   "step_per_pitch": 1.210264261168863,
+   "tightest_gravity_m": 266.3366988344109,
+   "tightest_if_light_shares_the_rule_m": 2.1296000498804129e-23,
+   "tightest_in_planck_lengths": 1317613897485.4912,
+   "turntable": {
+    "axis_aligned_second": 0.0,
+    "fourth_harmonic_median": 6.542058892514248e-10,
+    "second_harmonic": {
+     "high": 0.0005176122728402623,
+     "low": 8.295766248604124e-05,
+     "median": 0.0003711868495792693
+    }
+   }
+  }
+ },
+ "sources": {
+  "modes.py": "56831303ab10595d0c637b12a8338d915fbcfdf450223f90e5851f53b70ceb76",
+  "pitch.py": "5c513f514dfa86b4512faf5fb0c0aa4c4a8e17d78e609575d624d35437dd2eb0",
+  "pitch_limits.json": "c19eb5c751298d30523d2404f95c9c0c9281e07ed3c0e6522a1bf553a1a19e1d",
+  "witness_results.json": "fc705060f9cb8e9fada6650d7bbe90132c159a026ece5e6143dc1ab5e698e6f0"
+ }
+}

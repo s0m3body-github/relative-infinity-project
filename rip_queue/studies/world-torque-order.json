@@ -1,0 +1,69 @@
+{
+ "title": "Does the unassigned source torque vanish under refinement?",
+ "stages": [
+  {
+   "name": "meshes",
+   "recipe": "world-torque-order-run",
+   "grid": {
+    "part": [
+     "full-640-16-sphere-eight-axis",
+     "full-640-16-product-eight-axis",
+     "full-640-32-sphere-eight-axis",
+     "full-640-32-product-eight-axis",
+     "full-768-16-sphere-eight-axis",
+     "full-768-16-product-eight-axis",
+     "full-768-32-sphere-eight-axis",
+     "full-768-32-product-eight-axis",
+     "mean-640-16-sphere-eight-axis",
+     "mean-640-16-product-eight-axis",
+     "mean-640-32-sphere-eight-axis",
+     "mean-640-32-product-eight-axis",
+     "mean-768-16-sphere-eight-axis",
+     "mean-768-16-product-eight-axis",
+     "mean-768-32-sphere-eight-axis",
+     "mean-768-32-product-eight-axis"
+    ]
+   }
+  },
+  {
+   "name": "orders",
+   "recipe": "world-torque-order-score",
+   "grid": {
+    "kind": [
+     "run"
+    ]
+   },
+   "after": [
+    "meshes"
+   ]
+  },
+  {
+   "name": "finest",
+   "recipe": "world-torque-order-fine",
+   "grid": {
+    "part": [
+     "full-1024-16-sphere-eight-axis",
+     "full-1024-16-product-eight-axis",
+     "full-1024-32-sphere-eight-axis",
+     "full-1024-32-product-eight-axis",
+     "mean-1024-16-sphere-eight-axis",
+     "mean-1024-16-product-eight-axis",
+     "mean-1024-32-sphere-eight-axis",
+     "mean-1024-32-product-eight-axis"
+    ]
+   }
+  },
+  {
+   "name": "finest-orders",
+   "recipe": "world-torque-order-score",
+   "grid": {
+    "kind": [
+     "fine"
+    ]
+   },
+   "after": [
+    "finest"
+   ]
+  }
+ ]
+}

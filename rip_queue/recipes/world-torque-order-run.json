@@ -1,0 +1,38 @@
+{
+ "title": "Measure the refinement order of the odd angular peak above the archived 512 mesh",
+ "description": "Freeze an order-five forecast for the extended eight-site instrument and test for a plateau",
+ "memory_class": "large",
+ "parameters": {
+  "part": {
+   "type": "choice",
+   "choices": [
+    "full-640-16-sphere-eight-axis",
+    "full-640-16-product-eight-axis",
+    "full-640-32-sphere-eight-axis",
+    "full-640-32-product-eight-axis",
+    "full-768-16-sphere-eight-axis",
+    "full-768-16-product-eight-axis",
+    "full-768-32-sphere-eight-axis",
+    "full-768-32-product-eight-axis",
+    "mean-640-16-sphere-eight-axis",
+    "mean-640-16-product-eight-axis",
+    "mean-640-32-sphere-eight-axis",
+    "mean-640-32-product-eight-axis",
+    "mean-768-16-sphere-eight-axis",
+    "mean-768-16-product-eight-axis",
+    "mean-768-32-sphere-eight-axis",
+    "mean-768-32-product-eight-axis"
+   ],
+   "default": "full-640-16-sphere-eight-axis"
+  }
+ },
+ "steps": [
+  {
+   "name": "Measure the refinement order of the odd angular peak above the archived 512 mesh",
+   "module": "synthesis.consolidation.world.reaction.source.isotropy.order",
+   "args": [
+    "{part}"
+   ]
+  }
+ ]
+}

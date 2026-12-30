@@ -1,0 +1,38 @@
+{
+ "title": "Which candidate forms meet the vacuum and processor anchors?",
+ "stages": [
+  {
+   "name": "networks",
+   "recipe": "agency-index-toy-run",
+   "grid": {
+    "part": [
+     "recurrent-0.25-open",
+     "recurrent-0.5-open",
+     "recurrent-0.75-open",
+     "recurrent-1-open",
+     "recurrent-1.5-open",
+     "recurrent-2-open",
+     "recurrent-3-open",
+     "recurrent-4-open",
+     "recurrent-6-open",
+     "recurrent-8-open",
+     "recurrent-16-open",
+     "forward-1-open",
+     "forward-2-open",
+     "forward-4-open",
+     "empty-0-open",
+     "recurrent-2-none",
+     "forward-2-none",
+     "empty-0-none"
+    ]
+   }
+  },
+  {
+   "name": "anchors",
+   "recipe": "agency-index-toy-score",
+   "after": [
+    "networks"
+   ]
+  }
+ ]
+}

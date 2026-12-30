@@ -28,6 +28,8 @@ For a new result, record the measurement, independent calibration, uncertainty, 
 
 ## The two measurements to resolve
 
+**30 December 2026.** Both archived 46-orbital targets give 16.82 and 16.74 at 45° and 16.81 and 16.96 at 60°. They pass at three quoted errors and stay far from the measurement. Two larger targets, a fixed-law transfer to six new binaries, a pitch bound for the link rules and a torque refinement forecast are in the [latest handoff](frontier.md).
+
 | Electron angle at 100 eV | Measured elastic / summed $n=2$ | Nominal | Nominal minus measured | Published reference | Reference minus measured |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 45° | 14.5 ± 0.8 | 16.9209 | +2.4209 (+3.03 quoted errors) | 16.1 | +1.6 |

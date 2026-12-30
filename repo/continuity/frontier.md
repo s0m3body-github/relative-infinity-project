@@ -1,0 +1,193 @@
+# Fixed-law transfer, link pitch, torque order and the 100 eV ratio
+
+30 December 2026 UTC. [New binaries](../../synthesis/relativity/individual/binaries/README.md) · [Link pitch](../../synthesis/consolidation/world/reaction/source/isotropy/pitch.md) · [Torque order forecast](../../synthesis/consolidation/world/reaction/source/isotropy/order.py) · [100 eV reducer](../../rip_queue/ladder_100.py)
+
+**Resume here.** Two studies are still running on Brain, D1 and D2. Collect them first. No ChatGPT task or Codex automation was created.
+
+~~~sh
+python3 -S -m rip_queue.client studies 7a789ffaec16489c878a4a53009fc918 --json
+python3 -S -m rip_queue.client studies 266a8657ff5b4b70a517693c6ae010ed --json
+python3 -S -m rip_queue.client fetch REDUCTION_ID
+~~~
+
+| Study | Pin | Study or job ID | State at handoff |
+|---|---|---|---|
+| world-binary-transfer | c06159ff4132ab3c92340e55c0fef27cfb18ffea | 7ef898f0aad146f281b5efa5203651e7, job 37c603c0d298495db0c7cf037956250a | Completed, diagnostic, archived |
+| world-pitch | c06159ff4132ab3c92340e55c0fef27cfb18ffea | 6a1376845ca84f5c8b8334784e3f2e0b, reduction 00658073f0034e00a0e1890bb5c13b2c | 16 completed, archived |
+| world-pitch-magic | a0648b182c2b9c0c991a4e7f4ea697cd88282685 | bcb4fd31d51a47a4b6d52a3b6510f098, reduction 8131065b131147ebaa1d3a2bc0a14357 | 4 completed, archived |
+| hydrogen-ladder100-ratio, radial 46 | c06159ff4132ab3c92340e55c0fef27cfb18ffea | f01166f7cc1f47dd9bdef4c1f530a825 | Completed, archived |
+| hydrogen-ladder100-ratio, angular 46 | c06159ff4132ab3c92340e55c0fef27cfb18ffea | 514c2bd9b5794576855cf05febd6ce91 | Completed, archived |
+| world-pitch-positive | d2eb87bb6ab9feac89868c4622b4e9bb95da4b1b | f2bf308cad524612bc921906a94988d2, reduction 8f054bdda468472d98ba66638f02285a | 11 completed, archived |
+| world-pitch-positive, first attempt | 3ac9f73ba5756a134df2fba0c13c01606a994a69 | 7645e5d758e748ef941928fca8bbf4d1 | 10 failed. The evidence held a NumPy boolean |
+| world-torque-order | c06159ff4132ab3c92340e55c0fef27cfb18ffea | 7a789ffaec16489c878a4a53009fc918 | 26 jobs, running. Stages `orders` and `finest-orders` score the forecast |
+| hydrogen-ladder100 | c06159ff4132ab3c92340e55c0fef27cfb18ffea | 266a8657ff5b4b70a517693c6ae010ed | 88 jobs, running. Stage `ratio` scores both targets |
+
+The two 46-orbital reductions used the 86 waves submitted at `b80572d553db643b358a1e52454246c21770800e`. Their job IDs are in [the suspension record](suspension-experiments.json) under `waves-cosmos`. All 86 had completed and had never been reduced to this ratio.
+
+## Does a larger hydrogen target move the 100 eV ratio?
+
+**No. Four targets from 34 to 46 orbitals stay between 16.70 and 16.82 at 45° and between 16.81 and 17.04 at 60°.** The measurement is 14.5 ± 0.8 and 14.8 ± 0.8. Every one of these targets is inside three quoted errors and outside two.
+
+| Target | 45° | In quoted errors | 60° | In quoted errors |
+|---|---:|---:|---:|---:|
+| 24 nominal, registered | 16.921 | +3.03 | 17.458 | +3.32 |
+| 34 seeded | 16.703 | +2.75 | 17.042 | +2.80 |
+| 46 radial, 13/12/11/10 | 16.822 | +2.90 | 16.807 | +2.51 |
+| 46 angular, 10/9/8/7/6/6 | 16.744 | +2.80 | 16.955 | +2.69 |
+| Published reference | 16.1 | +2.00 | 15.0 | +0.25 |
+
+At 30° the two 46-orbital values are 10.638 and 10.452 against 11.4 ± 0.7. The largest flux defect is 1.5 × 10⁻¹¹. The registered 24-orbital case and its verdict are unchanged. The series is not nested, so the plateau is evidence against a truncation explanation and no bound on omitted channels. The remaining gap to the published reference at 60° is about 1.8. Compare the reference calculation's own target and its treatment of the continuum before another basis increase. [Radial](../../quantum/electron_current/collision_light/response/ratio100-radial46.json) · [Angular](../../quantum/electron_current/collision_light/response/ratio100-angular46.json)
+
+The running ladder adds g states to the radial target (13/12/11/10/6, 52 orbitals) and two i states to the angular target (10/9/8/7/6/6/2, 51 orbitals). Each contains one 46-orbital target. If both stay near 16.8, treat basis size as excluded for this discrepancy.
+
+## Does the fixed orbital law carry to binaries we never used?
+
+**Yes for all seven readings of six systems, for prompt and stored emission alike.** Masses come from the periastron advance and Einstein delay alone. Nothing was adjusted. The B1913 regression reproduces the archived stored value exactly and the reference to 10⁻¹⁰ fs/s. The kernel also reproduces the two printed GR values to 4 × 10⁻¹⁷ and 2 × 10⁻¹⁷.
+
+| Binary | Intrinsic derivative | Prompt minus observed, in errors | Stored minus prompt, in errors |
+|---|---:|---:|---:|
+| J1756−2251 | −2.34 (+0.09, −0.06) × 10⁻¹³ | +1.91 | 0.00002 |
+| J1141−6545 | −4.01 ± 0.25 × 10⁻¹³ | +0.59 | 0.00001 |
+| B2127+11C | −3.95 ± 0.13 × 10⁻¹² | +0.07 | 0.0067 |
+| J1946+2052, two distances | −1828.8 and −1828.4 ± 1.6 fs/s | +0.05 and −0.20 | 0.0003 |
+| J1913+1102, conditional | −4.8 ± 0.4 × 10⁻¹³ | +0.49 | 0.000003 |
+| J1829+2456, conditional | −4.4 ± 1.2 × 10⁻¹⁴ | +1.70 | 0.0000004 |
+
+This is a retrospective transfer. The values were public, so it is a candidate for level 3 and makes no level 4 claim. The transcription was automated and needs a human check. J1913 has no printed kinematic term. For J1829 the authors report a discrepancy above three errors, while our subtraction of their printed kinematic total gives 1.7. That difference is unresolved. Keep J1829 as conditional.
+
+**No measured binary can separate stored from prompt emission.** The most sensitive is B2127+11C, where the two laws differ by 0.0067 quoted errors. Its error would have to shrink about 300 times. Storage stays a distinct prediction that timing cannot test today. [Inputs](../../synthesis/relativity/individual/binaries/inputs.json) · [Returned evidence](../../synthesis/relativity/individual/binaries/results.json)
+
+## How fine must a link rule be?
+
+**Every tested rule lags at second order in pitch over wavelength, in all directions equally.** The 574-link rule improves the directional error from fourth to sixth order. It leaves the mean lag in place, and that lag sets every bound.
+
+| Rule, continuous time | Mean lag coefficient | Directional order | Pitch allowed by gravitational waves | Pitch allowed if light shares the rule |
+|---|---:|---:|---:|---:|
+| old, 62 links | −0.061 | 4 | 49 µm | 8.2 × 10⁻²⁸ m |
+| full, 574 links | −0.152 | 6 | 31 µm | 5.2 × 10⁻²⁸ m |
+| mean, 574 links | −0.153 | 4 | 31 µm | 5.2 × 10⁻²⁸ m |
+
+The gravitational column uses the published 90% bound on quartic dispersion from the third transient catalogue. It applies to this field directly. The light column uses the published quadratic photon limit from GRB 221009A and assumes light propagates on the same rule. It corresponds to 3 to 8 × 10⁷ Planck lengths. The rotating resonators allow 7 × 10⁻¹¹ m for the fourth-order rules and 1.1 × 10⁻⁹ m for the sixth-order rule, some seventeen orders weaker than the photon delay.
+
+A time step of 1.21 (old) or 1.91 (full, mean) pitches cancels the mean lag. **None is stable.** The largest stable steps are 1.04, 1.63 and 1.53 pitches. If the lag were cancelled, the light bound would relax to about 1.3 × 10⁻²³ m by our rescaling of the published delay, which is an estimate and no published limit. [Limits and quotes](../../synthesis/consolidation/world/reaction/source/isotropy/pitch_limits.json) · [Rules at their steps](../../synthesis/consolidation/world/reaction/source/isotropy/pitch_results.json) · [Cancelling step](../../synthesis/consolidation/world/reaction/source/isotropy/pitch_magic_results.json)
+
+### Is the lag avoidable with positive links?
+
+**In continuous time, no. With a stable explicit step, no rule within five pitches avoids it.** Write the operator as a sum of nonnegative link weights times one minus the cosine of the phase across each link. Normalize the wave speed. The direction-averaged frequency is then k(1 − M₄k²/240 + k²/(24a²)), where M₄ is the weighted sum of fourth powers of the link lengths and 1/a is the step in pitches. Every link is at least one pitch long, so M₄ ≥ 6 and the continuous lag coefficient is at most −1/40. Equality needs the six nearest links alone.
+
+A stable step can cancel the lag exactly when M₄ times the largest symbol is at most 40. A linear programme over every cubic link orbit inside a cube of half-width 1 to 5 minimized that product, with and without an isotropic fourth moment.
+
+| Half-width | Orbits | Smallest product | Lag at the largest stable step |
+|---:|---:|---:|---:|
+| 1 | 3 | 48.10 | −0.0084 |
+| 2 | 9 | 44.42 | −0.0136 |
+| 3 | 19 | 44.07 | −0.0220 |
+| 4 | 34 | 43.99 | −0.0408 |
+| 5 | 55 | 43.90 | −0.0403 |
+
+The six-link control returns 72 exactly. The values approach 43.82, which is 36 times the maximum of 1 − sin(x)/x for a single thin shell of links. No counterexample appeared. This is a numerical search on a 96-point wedge of the zone and no proof that the infimum is 43.82. The isotropic half-width-1 row is flagged because its single admissible fourth moment fell between scan values.
+
+The smallest lag found, 0.0084, belongs to the 26 nearest links at a step of exactly one pitch. If light used that rule the photon delay would still require a pitch below about 2.2 × 10⁻²⁷ m. So a positive, explicit, single-field link rule for light cannot hide a pitch much above 10⁸ Planck lengths. Escaping needs negative weights, an implicit or multi-field update, or a rule that is not a sum over fixed links. This parallels the [one-dimensional obstruction](../../gravity/material_universality/exchange_clock/capacity/lorentz.md). [Search](../../synthesis/consolidation/world/reaction/source/isotropy/positive.py) · [Results](../../synthesis/consolidation/world/reaction/source/isotropy/positive_results.json)
+
+Next: prove or refute the single-shell infimum, then test whether the positive fourth-moment choice behind the original 62 links is the ingredient that fixes its lag at −0.061. A short-range force test would constrain the same pitch independently.
+
+## Does the unassigned source torque vanish under refinement?
+
+The forecast was frozen before any mesh above 512 ran: the extended eight-site odd peak keeps falling at order five or better. A physical recipient would leave a plateau. The first two 640 meshes at radius 1/16 give 6.06 × 10⁻¹⁰ for the sphere and 2.93 × 10⁻¹⁰ for the product, orders 6.0 and 6.5 from 512. Meshes 768 and 1024, radius 1/32 and the mean rule are running. The paragraph on a missing torque term in the [status page](../../synthesis/consolidation/world/status.md#where-to-focus) predates the [isotropy results](../../synthesis/consolidation/world/reaction/source/isotropy/findings.md).
+
+## An index calibrated on known systems
+
+[Protocol and anchors](../../foundations/agency/aspect/index/README.md) · [Toy study](../../foundations/agency/aspect/index/toy.py) · [Results](../../foundations/agency/aspect/index/toy_results.json)
+
+The author fixed the anchors on 30 December 2026: awake human brain 1 as a scale, empty vacuum 0, a deterministic processor at most a small tolerance. No value is imposed elsewhere. A language model with a quantum sampler stays undecided and is read off after the fit.
+
+Study `agency-index-toy`, pin `79c81c889e8d4780fae13023192bbb976b9eeaf0`, ID `859fd11c1f0b4fa3bc56a03964f26b58`, reduction `42e0db78a91143b2bc216f4b70ffa884`. All 19 jobs completed. Each job flips one open outcome in a 256-unit threshold network and follows its use, spread, return to its origin and lasting coarse effect, over 400 trials and six networks.
+
+| Candidate | Vacuum with fluctuations | Noiseless loop | Forward wiring only | Outcome |
+|---|---:|---:|---:|---|
+| Source alone | 1.04 | 0 | 0.48 | Rejected by the vacuum anchor |
+| Source × spread | 0 | 0 | 0.0064 | Meets both anchors, counts forward wiring |
+| Source × return | 0 | 0 | 0 | Meets both anchors |
+| Source × return × lasting change | 0 | 0 | 0 | Meets both anchors |
+
+Values are relative to each candidate's best noisy loop. That unit is a toy stand-in and no estimate for a brain. The 10⁻³ tolerance is our choice. Both surviving candidates peak where the recurrent drive and the noise are comparable, at gain 0.75 to 1. They fall toward zero when noise dominates, since outcomes are used and never return, and when the loop dominates, since outcomes are rarely used. A stored tape gives the same trajectories and scores zero by definition. One network family at one size supports these statements.
+
+The anchors cannot choose between the two survivors. The proposed graded points can: anaesthesia and dreamless sleep in the same brain, the cerebellum and the macaque. A literature transcription of perturbational complexity by brain state, single-spike amplification in cortex, cell and synapse counts, release probability and logic error rates was requested for the substrate estimates. Next: confirm the graded points with the author, then estimate the three factors for cortex awake and anaesthetized, cerebellum and logic hardware from those published numbers.
+
+**Length-weighted loops.** The author then refined the quantity: count calculation loops that contain an open outcome, weighted by their length, so that the vacuum's many short loops earn nothing. He accepted anaesthesia and dreamless sleep as calibration points. Study `agency-index-loops`, pin `5ef769fa8e7866f0a423ab8248a8a02ede4b3ee4`, ID `7c652dc793144db9a7cf579b063f3b87`, 18 jobs, completed. It measures the first-return length and breadth of one flipped outcome in self, pair, ring, forward and recurrent wiring. The ring only passes a difference on and is the adverse control for length without calculation. The [published brain-state values](../../foundations/agency/aspect/index/calibration.json) are archived as ordered constraints.
+
+~~~sh
+python3 -S -m rip_queue.client studies 7c652dc793144db9a7cf579b063f3b87 --json
+~~~
+
+**Collected.** Reduction `f5db8870df80422dba5bd778d2e522af`, all 18 jobs completed. Values are relative to the best noisy recurrent network.
+
+| Weight on a returning loop | Self and pair loops | Noiseless loop | Forward wiring | Passing ring |
+|---|---:|---:|---:|---:|
+| None, any return | 0.21 | 0 | 0 | 0.05 |
+| Its length | 0.028 | 0 | 0 | 0.10 |
+| Its length beyond four links | 0 | 0 | 0 | 0.11 |
+| Its length times the units it passed through | 0.0003 | 0 | 0 | 0.02 |
+
+Counting returns without weight fails the vacuum anchor. A weight proportional to length still leaves short loops 3% of the unit. The real vacuum has vastly more short loops than this toy, so any positive weight on a short loop would let the vacuum win by count. The weight must vanish below a minimum length, or the index must not add over separate loops. A ring that only passes a difference around scores 2% to 11%. Length alone credits transport. Breadth reduces that and does not remove it. What makes a step a calculation is still undefined. [Results](../../foundations/agency/aspect/index/loops_results.json)
+
+Next: collect it, then build a modular network in which the drug analogue cuts only the coupling between modules, and check that the length-weighted candidate falls there, stays high for the dreaming analogue and gives a large forward-wired module little weight.
+
+**Brain-state analogues.** Study `agency-index-modules`, pin `5c86358ae18351ede32bca2b5abb60261352ee22`, ID `ca1e7871dd3f474a90da4eabf04d1228`, reduction `e0b20a975bf347938a48de2686177e91`, 11 jobs completed. Eight modules of 64 units. The drug analogue scales only the links between modules. The dreaming analogue removes the external drive. The cerebellum analogue is a forward appendage of 1,024 units that receives from the core and projects back. The unit is the intact driven network with the appendage. The three thresholds are ours: fall to a quarter or less, keep 80% without input, and stay within 0.8 to 1.25 when the appendage is absent.
+
+| Candidate, per unit | Links fully cut, relative to intact | No input, relative to input | Without appendage | All three |
+|---|---:|---:|---:|---|
+| Length beyond four links | 0.62 | 1.02 | 0.87 | No, barely falls when cut |
+| Length × units passed | 0.10 | 1.02 | 0.30 | No, depends on the appendage |
+| Length beyond four × further modules reached | 0 | 1.02 | 0.76 | No, just outside our band |
+
+Summed over units, every candidate gives the network without the appendage 0.10 to 0.29 of the unit and fails that constraint clearly. **No tested form meets all three constraints.** Length counted in links barely notices the cut, since a loop inside one module is as long as one across modules. Extent is needed. Every form that rewards extent also credits a forward structure that sits on a return path. A cut to 10% coupling keeps about half of the value, so the fall is gradual. Removing the external drive changes nothing. The author fixed the unit as the average human and asked for life-cycle, disease and surgery observations. Three literature transcriptions are out: development and ageing, lesions and operations, and body loops with anaesthesia of single cells. [Results](../../foundations/agency/aspect/index/modules_results.json)
+
+Open alternatives to carry next: count molecular steps inside each cell along a loop, weight re-entry at each stage above relay length, and let convergence average an open outcome away. Score them against all returned observations together.
+
+**Lesions and the dreaming anchor.** Study `agency-index-lesions`, pin `1b9053c798e761763d7b76e967230f5ce95fb572`, ID `17488cd407ed49699e2c90d0cb896d59`. Collect with `python3 -S -m rip_queue.client studies 17488cd407ed49699e2c90d0cb896d59 --json`; the reduction is the job in stage `constraints`. One network of two hemispheres and a hub receives a hemisphere removal, callosal cut, hub lesion, low gain and seizure drive. Clinical readings require the first two to preserve the value and the last three to abolish it. Archived transcriptions: [lesions and operations](../../foundations/agency/aspect/index/lesions.json), [development and ageing](../../foundations/agency/aspect/index/lifecycle.json). A third on body loops and anaesthesia of single cells is still out. The author fixed dreaming at no more than about 0.1, against the published complexity of 0.48. The earlier "survives without input" constraint is withdrawn. Every tested form gave 1.02 there and now fails the dreaming anchor.
+
+**Lesions collected.** Reduction `5ac3c38bd55d4004a2b998411bacef96`, 12 jobs completed. Values per unit, relative to the intact network.
+
+| Lesion | Clinical reading | Length beyond four links | Length beyond four × further modules | Late returns × further modules |
+|---|---|---:|---:|---:|
+| One hemisphere removed | Preserved | 1.22 | 0.61 | 0.39 |
+| Callosal links cut | Preserved | 1.09 | 1.08 | 0.97 |
+| Hub removed | Abolished or impaired | 1.18 | 1.01 | 0.76 |
+| All gains × 0.5 | | 2.31 | 2.30 | 0.64 |
+| All gains × 0.25 | | 0.054 | 0.048 | 0.001 |
+| All gains × 0.1 | Abolished | 0 | 0 | 0 |
+| Common drive × 1 | | 1.07 | 1.07 | 0.49 |
+| Common drive × 3 | Abolished | 0.002 | 0.002 | 0.0001 |
+
+Hemisphere removal and the callosal cut preserve the per-unit value. A strong common drive removes it, since the drive fixes every outcome. Lower gain removes it between 0.5 and 0.25, a sharp loss with the noise unchanged. **Removing the hub as a relay does not remove the value. No form meets all five readings.** In this model a thalamic or brainstem lesion can only act by lowering cortical gain. The archived observations fit that: paramedian thalamic impairment is mostly transient and central lateral stimulation restores arousal under anaesthesia. The author's rule that the indeterminacy never sleeps is now protocol: no candidate may explain a state by changing the noise. Summed forms give the single hemisphere 0.22 to 0.68. Anaesthetics also stop organisms without nervous systems within a tenfold concentration range (Kelz and Mashour 2019), so the drug acts on cells as well as on links. [Results](../../foundations/agency/aspect/index/lesions_results.json) · [Body loops and cells](../../foundations/agency/aspect/index/body.json)
+
+Next: add a slow memory store and an action-sensation loop, weight loops by duration, and test waking, dreaming, lucid dreaming, low gain and amnesia against the anchors. A transcription of REM physiology is out.
+
+**Waking and dreaming.** Study `agency-index-states`, pin `9c99d8e723b59551c6a30f95cb74fab2e65c1768`, ID `b6c1258c12ef4c45a4df60cd5c58368b`, 20 states and one reduction. Collect with `python3 -S -m rip_queue.client studies b6c1258c12ef4c45a4df60cd5c58368b --json`; the reduction is the job in stage `anchors`. The core gains a slow store with a write gate and a delayed path from its last module to its first. Dreaming closes both. Anchors: awake 1, dreaming at most 0.1, low gain no higher. Memory-only and world-only states are read off the fit. Core gains 0.4 to 1 test whether a difference must die out in the core for the slow paths to matter.
+
+**Waking and dreaming collected.** Reduction `a7d45748078341c689a3ccd57f3b8bff`, 21 jobs completed. Duration-weighted returns over 512 steps, relative to waking at the same core gain. The noise is identical in every state.
+
+| Core gain | Dreaming | Memory loop only | World loop only | All couplings × 0.25 | Core differences still alive at the end, dreaming |
+|---|---:|---:|---:|---:|---:|
+| 0.4 | 0.015 | 0.81 | 0.21 | 0.002 | 0.6% |
+| 0.5 | 0.31 | 0.91 | 0.42 | 0.002 | 19% |
+| 0.6 | 0.44 | 0.91 | 0.55 | 0.003 | 21% |
+| 1 | 0.64 | 1.03 | 0.71 | 0.013 | 19% |
+
+Duration weighting puts low gain at 0.2% to 1.3% and dreaming between 0.015 and 0.64. The dreaming value is set by whether the core alone can keep a difference alive. The author's range of 0.1 to 0.6 corresponds to core gains from just below 0.5 to about 0.9. Within a state the outcome is all or nothing: a flipped outcome dies within 32 steps or persists to the end, with equal fractions at 32, 128 and 511 steps. The mean is the fraction of outcomes that win. First-return length fails here. It ranks low gain above waking, up to 19.6 times. The author widened dreaming to a range after this study was scored against 0.1, so the `meets_anchors` flags in the archive use the old threshold. Readings off the fit, not anchors: memory alone carries 0.8 to 1.0 and the world loop alone 0.2 to 0.7. People who cannot form new memories are conscious, so the low world-only reading at small gain is a possible conflict. Toy limits: the store never forgets a difference, and the world path only transports it. [Results](../../foundations/agency/aspect/index/states_results.json) · [Dreaming physiology](../../foundations/agency/aspect/index/dreaming.json)
+
+Next: give the store a finite lifetime and a recall gate, grade dreams by frontal re-entry, report the distribution over moments, and place development and ageing on the same axis using the archived synapse, myelin and fibre-length curves.
+
+**Graded states and the life cycle.** Both at pin `ae3fea26e761cca6a2d8dd76a90e8c6ef940c57b`.
+
+| Study | ID | Jobs | Reduction |
+|---|---|---:|---|
+| `agency-index-graded` | `2eaa9a59917246db895c8c748f50851c` | 32 + 1 | Its own `compare` job fails by our error: it expects a state missing from the grid. Use run `e4b4051f841a48e49e393f944d1ae1d8`, recipe `agency-index-graded-compare` at `3249dfb33f3cabf27af27b6f62761d6dd12ccdf1`, which reads the same 32 runs. |
+| `agency-index-life` | `572ea8619cee4c17add5fe79522435ef` | 168 + 1 | Job in stage `ages` |
+
+The graded study adds frontal deactivation, a lucid state, amnesia, sedation and a doubled transport delay as an adverse control. Each state also receives a strong pulse, and the phrase count of the response is compared with the published complexity, which stays high in dreaming. The life study varies synapse number, long-range fibres and a factor on every coupling. It places childhood, age 80 and dementia on that grid from the archived anatomy and compares the dose at which the index collapses with sevoflurane requirements: 1.45% at 76 against 2.6% at 25, and Mapleson's 6% per decade. The dose law and the placement are our assumptions.
+
+## Checks and attempts
+
+The first positive-link search failed in all ten rule jobs while writing evidence. The corrected study replaced it. No other job failed. No simulator law, register entry, criterion or public release changed. The local unittest suite was not run, since calculations belong on the cluster and no shared code changed. The pulsar and propagation numbers were copied from arXiv text by automated readers that returned a verbatim quote for each. The 100 Hz wave frequency and the vacuum wavelength of the microwave resonator are our inputs.

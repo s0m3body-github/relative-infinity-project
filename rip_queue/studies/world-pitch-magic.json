@@ -1,0 +1,23 @@
+{
+ "title": "Can a time step remove the second-order lag of a link rule, and what pitch is then allowed?",
+ "stages": [
+  {
+   "name": "steps",
+   "recipe": "world-pitch-magic-run",
+   "grid": {
+    "part": [
+     "old-magic",
+     "full-magic",
+     "mean-magic"
+    ]
+   }
+  },
+  {
+   "name": "bounds",
+   "recipe": "world-pitch-magic-score",
+   "after": [
+    "steps"
+   ]
+  }
+ ]
+}

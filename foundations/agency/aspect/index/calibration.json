@@ -1,0 +1,39 @@
+{
+ "transcription": "Copied on 30 December 2026 from opened full texts or PubMed abstracts by an automated reader. Human verification is open.",
+ "complexity_by_state": {
+  "definition": "Perturbational complexity index: normalized Lempel-Ziv complexity of the cortical response to a magnetic pulse.",
+  "casali_2013": {"source": "doi:10.1126/scitranslmed.3006294", "read": "full text",
+   "wakefulness": {"range": [0.44, 0.67], "mean": 0.55, "sd": 0.05, "sessions": 110, "subjects": 32},
+   "unconscious_pooled": {"range": [0.12, 0.31], "mean": 0.23, "sd": 0.04, "sessions": 42, "subjects": 24},
+   "nrem_sleep": {"range": [0.18, 0.28], "mean": 0.24, "sd": 0.02},
+   "midazolam": {"range": [0.23, 0.31], "mean": 0.28, "sd": 0.03},
+   "propofol": {"range": [0.13, 0.30], "mean": 0.23, "sd": 0.04},
+   "xenon": {"range": [0.12, 0.31], "mean": 0.23, "sd": 0.06},
+   "intermediate_propofol_sedation": {"range": [0.34, 0.42], "mean": 0.39, "sd": 0.03, "sessions": 6},
+   "rem_sleep_with_dream_report": {"value": 0.46, "subjects": 1},
+   "quote": "PCI was reduced to values between 0.12 and 0.31 [mean +/- SD, 0.23 +/- 0.04; N = 42] when subjects lost consciousness"},
+  "casarotto_2016": {"source": "doi:10.1002/ana.24779", "read": "full text", "statistic": "maximum over stimulation sites, median (min-max)",
+   "wakefulness": [0.53, 0.39, 0.70, 102], "nrem_sleep": [0.25, 0.15, 0.31, 18], "midazolam": [0.30, 0.23, 0.31, 6],
+   "xenon": [0.23, 0.11, 0.31, 6], "propofol": [0.26, 0.23, 0.31, 6], "rem_sleep": [0.48, 0.36, 0.56, 8], "ketamine": [0.43, 0.36, 0.52, 6],
+   "cutoff": 0.31, "caveat": "The authors say the cutoff is no absolute boundary and that values depend on the protocol."}
+ },
+ "response_extent": {
+  "massimini_2005": {"source": "doi:10.1126/science.1117256", "read": "abstract",
+   "quote": "an initial response (approximately 15 milliseconds) at the stimulation site was followed by a sequence of waves that moved to connected cortical areas several centimeters away", "nrem": "rapidly extinguished and did not propagate beyond the stimulation site"},
+  "ferrarelli_2010": {"source": "doi:10.1073/pnas.0913008107", "read": "abstract",
+   "quote": "TMS triggered responses in multiple cortical areas lasting for >300 ms, during midazolam-induced LOC, TMS-evoked activity was local and of shorter duration"}
+ },
+ "single_spike": {"source": "doi:10.1038/nature09086", "read": "full text", "preparation": "urethane-anaesthetised juvenile rat barrel cortex, layer 5",
+  "extra_spikes_per_spike": [28, 13], "probability_per_unitary_input": [0.019, 0.0053], "connections_per_neuron": [1500, 500],
+  "quote": "Multiplying pe (0.019+/-0.0053) by the average number of connections made by each neuron (1500+/-500) yields 28+/-13 extra spikes/spike."},
+ "counts": {"human_neurons_billion": {"whole": [86.1, 8.1], "cerebral_cortex": 16, "cerebellum": 69, "sources": ["doi:10.1002/cne.21974 (abstract)", "doi:10.3389/neuro.09.031.2009 (full text)"]},
+  "neocortical_synapses": {"tang_2001": "164e12, CV 0.17, five brains, doi:10.1002/syn.1083 (abstract)", "pakkenberg_2003": "about 0.15e15, doi:10.1016/s0531-5565(02)00151-1 (abstract)"}},
+ "release_probability": {"source": "doi:10.1111/j.1469-7793.2001.0481i.x", "read": "abstract", "preparation": "single CA1 sites, neonatal rat slice",
+  "range": [0, 0.87], "mean": 0.35, "sd": 0.28, "sites": 52},
+ "cerebellum": {"sources": ["doi:10.1093/brain/awu239 (through a summarizing reader)", "doi:10.1017/cjn.2021.199 (first page)"],
+  "statement": "Adults with complete cerebellar agenesis live with motor deficits and mild or no mental impairment. Two reported cases worked as an accountant and a mechanic.",
+  "our_arithmetic": "The cerebellum holds 69 of 86 billion neurons."},
+ "memory_errors": {"source": "Schroeder, Pinheiro and Weber 2009, DRAM Errors in the Wild", "read": "author copy",
+  "rate": "25,000 to 70,000 failures per billion device hours per megabit", "caveat": "Correctable errors in memory, mostly hard faults. No figure for logic was found."},
+ "not_verified": ["macaque and mouse cell counts", "mean cortical firing rate in the awake state", "release probability in vivo", "soft-error rate of logic", "full texts for response extent"]
+}

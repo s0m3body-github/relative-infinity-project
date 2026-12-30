@@ -1,0 +1,32 @@
+{
+ "title": "Propagate the outer partial waves of the larger 100 eV targets",
+ "description": "Eight total angular momenta per block through J = 112",
+ "memory_class": "heavy",
+ "parameters": {
+  "model": {
+   "type": "choice",
+   "choices": [
+    "deep",
+    "seven"
+   ],
+   "default": "deep"
+  },
+  "block": {
+   "type": "integer",
+   "min": 33,
+   "max": 42,
+   "default": 33
+  }
+ },
+ "steps": [
+  {
+   "name": "Propagate the outer partial waves of the larger 100 eV targets",
+   "module": "rip_queue.ladder_100",
+   "args": [
+    "sector",
+    "{model}",
+    "{block}"
+   ]
+  }
+ ]
+}

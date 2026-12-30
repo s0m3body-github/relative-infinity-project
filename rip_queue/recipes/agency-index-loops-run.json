@@ -1,0 +1,39 @@
+{
+ "title": "Length-weighted loops that carry an open outcome",
+ "description": "First-return length and breadth of one flipped outcome in self, pair, ring, forward and recurrent wiring",
+ "memory_class": "light",
+ "parameters": {
+  "part": {
+   "type": "choice",
+   "choices": [
+    "self-1-open",
+    "self-2-open",
+    "pairs-1-open",
+    "pairs-2-open",
+    "ring-1-open",
+    "ring-2-open",
+    "ring-3-open",
+    "forward-2-open",
+    "recurrent-0.5-open",
+    "recurrent-0.75-open",
+    "recurrent-1-open",
+    "recurrent-1.5-open",
+    "recurrent-2-open",
+    "recurrent-3-open",
+    "recurrent-4-open",
+    "recurrent-8-open",
+    "recurrent-2-none"
+   ],
+   "default": "self-1-open"
+  }
+ },
+ "steps": [
+  {
+   "name": "Length-weighted loops that carry an open outcome",
+   "module": "foundations.agency.aspect.index.loops",
+   "args": [
+    "{part}"
+   ]
+  }
+ ]
+}

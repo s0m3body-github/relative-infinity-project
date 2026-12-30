@@ -69,6 +69,8 @@ The [regression tests](reaction/test_matched_grid.py) recovered every grid decis
 
 ## Where to focus
 
+**30 December 2026 · [Refinement order and new binaries](../../../repo/continuity/frontier.md)** The unassigned spherical torque had already fallen to 2.3 × 10⁻⁹ at 512 in the [isotropy study](reaction/source/isotropy/findings.md). A frozen order-five forecast is being tested on finer meshes. The fixed kernel passes seven readings of six binaries new to the project for both emission laws.
+
 **24 December 2026 · [Actuator comparison](reaction/source/rotation/flux/isolated/drive/README.md)** Equal spherical deformations in two orientations require unequal work on the tested finite links. The contrast is visible in the commanded force alone, and the direct field energy confirms it. For smooth pulses the difference shrinks rapidly under refinement with four-site placement. This locates a finite directional response before any choice of field angular momentum. The body is still driven at a fixed centre. The results leave the timing comparisons and register above unchanged.
 
 The [Stanford tungsten result](reaction/source/laboratory/response/crossing/flight.md#what-changes-below-300-µs) is classified as atom interferometry. The extra +8.95 cm upper miss is against the published semiclassical curve. Shorter kicks still require an unmeasured field and timing choice. Further fits to the same pooled readings cannot establish those settings independently.

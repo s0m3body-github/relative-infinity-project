@@ -1,0 +1,27 @@
+{
+ "title": "Elastic to n = 2 ratio at 30, 45 and 60 degrees from all 113 waves",
+ "description": "Score the published 1987 weighted ratios and keep the signed residuals and the two-degree pointwise range",
+ "memory_class": "light",
+ "parameters": {
+  "model": {
+   "type": "choice",
+   "choices": [
+    "radial",
+    "angular",
+    "deep",
+    "seven"
+   ],
+   "default": "radial"
+  }
+ },
+ "steps": [
+  {
+   "name": "Elastic to n = 2 ratio at 30, 45 and 60 degrees from all 113 waves",
+   "module": "rip_queue.ladder_100",
+   "args": [
+    "ratio",
+    "{model}"
+   ]
+  }
+ ]
+}

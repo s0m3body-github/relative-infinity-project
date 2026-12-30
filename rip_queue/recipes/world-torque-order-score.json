@@ -1,0 +1,24 @@
+{
+ "title": "Fit the refinement order across archived and new meshes and score the frozen forecast",
+ "description": "Join the 1,392 archived rows with the finer meshes and retain sign changes",
+ "memory_class": "light",
+ "parameters": {
+  "kind": {
+   "type": "choice",
+   "choices": [
+    "run",
+    "fine"
+   ],
+   "default": "run"
+  }
+ },
+ "steps": [
+  {
+   "name": "Fit the refinement order across archived and new meshes and score the frozen forecast",
+   "module": "synthesis.consolidation.world.reaction.source.isotropy.order",
+   "args": [
+    "{kind}"
+   ]
+  }
+ ]
+}

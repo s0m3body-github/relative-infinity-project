@@ -1,0 +1,30 @@
+{
+ "title": "Measure the odd angular peak on the 1024 mesh",
+ "description": "Freeze an order-five forecast for the extended eight-site instrument and test for a plateau",
+ "memory_class": "large",
+ "parameters": {
+  "part": {
+   "type": "choice",
+   "choices": [
+    "full-1024-16-sphere-eight-axis",
+    "full-1024-16-product-eight-axis",
+    "full-1024-32-sphere-eight-axis",
+    "full-1024-32-product-eight-axis",
+    "mean-1024-16-sphere-eight-axis",
+    "mean-1024-16-product-eight-axis",
+    "mean-1024-32-sphere-eight-axis",
+    "mean-1024-32-product-eight-axis"
+   ],
+   "default": "full-1024-16-sphere-eight-axis"
+  }
+ },
+ "steps": [
+  {
+   "name": "Measure the odd angular peak on the 1024 mesh",
+   "module": "synthesis.consolidation.world.reaction.source.isotropy.order",
+   "args": [
+    "{part}"
+   ]
+  }
+ ]
+}

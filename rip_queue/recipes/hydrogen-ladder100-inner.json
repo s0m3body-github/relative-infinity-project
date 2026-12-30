@@ -1,0 +1,32 @@
+{
+ "title": "Propagate two targets above 46 orbitals at 100 eV",
+ "description": "Add g states to the radial target and i states to the angular target with both spins and exchange",
+ "memory_class": "large",
+ "parameters": {
+  "model": {
+   "type": "choice",
+   "choices": [
+    "deep",
+    "seven"
+   ],
+   "default": "deep"
+  },
+  "block": {
+   "type": "integer",
+   "min": 0,
+   "max": 32,
+   "default": 0
+  }
+ },
+ "steps": [
+  {
+   "name": "Propagate two targets above 46 orbitals at 100 eV",
+   "module": "rip_queue.ladder_100",
+   "args": [
+    "sector",
+    "{model}",
+    "{block}"
+   ]
+  }
+ ]
+}

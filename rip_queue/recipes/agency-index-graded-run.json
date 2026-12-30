@@ -1,0 +1,55 @@
+{
+ "title": "Loop index and evoked complexity in graded waking, dreaming and sedation",
+ "description": "Duration-weighted returns of one flipped outcome and the complexity of the response to a pulse in each state",
+ "memory_class": "medium",
+ "parameters": {
+  "part": {
+   "type": "choice",
+   "choices": [
+    "state:awake:0.45",
+    "state:dream:0.45",
+    "state:dream_frontal:0.45",
+    "state:lucid:0.45",
+    "state:amnesia:0.45",
+    "state:sedated:0.45",
+    "state:deep:0.45",
+    "state:awake_slow_world:0.45",
+    "state:awake:0.5",
+    "state:dream:0.5",
+    "state:dream_frontal:0.5",
+    "state:lucid:0.5",
+    "state:amnesia:0.5",
+    "state:sedated:0.5",
+    "state:deep:0.5",
+    "state:awake_slow_world:0.5",
+    "state:awake:0.6",
+    "state:dream:0.6",
+    "state:dream_frontal:0.6",
+    "state:lucid:0.6",
+    "state:amnesia:0.6",
+    "state:sedated:0.6",
+    "state:deep:0.6",
+    "state:awake_slow_world:0.6",
+    "state:awake:0.8",
+    "state:dream:0.8",
+    "state:dream_frontal:0.8",
+    "state:lucid:0.8",
+    "state:amnesia:0.8",
+    "state:sedated:0.8",
+    "state:deep:0.8",
+    "state:awake_slow_world:0.8"
+   ],
+   "default": "state:awake:0.45"
+  }
+ },
+ "steps": [
+  {
+   "name": "Loop index and evoked complexity in graded waking, dreaming and sedation",
+   "module": "foundations.agency.aspect.index.graded",
+   "args": [
+    "run",
+    "{part}"
+   ]
+  }
+ ]
+}

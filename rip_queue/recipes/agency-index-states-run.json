@@ -1,0 +1,42 @@
+{
+ "title": "Loop index awake, dreaming and at low gain with a memory store and an action-sensation loop",
+ "description": "Returns of one flipped outcome over 512 steps when the memory write and the path through the world are open or closed",
+ "memory_class": "medium",
+ "parameters": {
+  "part": {
+   "type": "choice",
+   "choices": [
+    "awake-0.4",
+    "dream-0.4",
+    "memory_only-0.4",
+    "world_only-0.4",
+    "low_gain-0.4",
+    "awake-0.5",
+    "dream-0.5",
+    "memory_only-0.5",
+    "world_only-0.5",
+    "low_gain-0.5",
+    "awake-0.6",
+    "dream-0.6",
+    "memory_only-0.6",
+    "world_only-0.6",
+    "low_gain-0.6",
+    "awake-1",
+    "dream-1",
+    "memory_only-1",
+    "world_only-1",
+    "low_gain-1"
+   ],
+   "default": "awake-0.4"
+  }
+ },
+ "steps": [
+  {
+   "name": "Loop index awake, dreaming and at low gain with a memory store and an action-sensation loop",
+   "module": "foundations.agency.aspect.index.states",
+   "args": [
+    "{part}"
+   ]
+  }
+ ]
+}

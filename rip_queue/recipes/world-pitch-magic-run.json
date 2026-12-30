@@ -1,0 +1,25 @@
+{
+ "title": "Find the time step that cancels the mean second-order lag of each link rule",
+ "description": "Bisect the step, test stability over the whole zone and repeat the dispersion and turntable analysis there",
+ "memory_class": "light",
+ "parameters": {
+  "part": {
+   "type": "choice",
+   "choices": [
+    "old-magic",
+    "full-magic",
+    "mean-magic"
+   ],
+   "default": "old-magic"
+  }
+ },
+ "steps": [
+  {
+   "name": "Find the time step that cancels the mean second-order lag of each link rule",
+   "module": "synthesis.consolidation.world.reaction.source.isotropy.pitch",
+   "args": [
+    "{part}"
+   ]
+  }
+ ]
+}

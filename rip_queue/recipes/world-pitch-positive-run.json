@@ -1,0 +1,32 @@
+{
+ "title": "Search nonnegative cubic link rules for a stable step that cancels the second-order lag",
+ "description": "Linear programmes over all link orbits within a cube, with and without an isotropic fourth moment, and a six-link control",
+ "memory_class": "medium",
+ "parameters": {
+  "part": {
+   "type": "choice",
+   "choices": [
+    "1-free",
+    "1-isotropic",
+    "2-free",
+    "2-isotropic",
+    "3-free",
+    "3-isotropic",
+    "4-free",
+    "4-isotropic",
+    "5-free",
+    "5-isotropic"
+   ],
+   "default": "1-free"
+  }
+ },
+ "steps": [
+  {
+   "name": "Search nonnegative cubic link rules for a stable step that cancels the second-order lag",
+   "module": "synthesis.consolidation.world.reaction.source.isotropy.positive",
+   "args": [
+    "{part}"
+   ]
+  }
+ ]
+}

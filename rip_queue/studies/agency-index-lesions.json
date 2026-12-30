@@ -1,0 +1,31 @@
+{
+ "title": "Which loop index follows the clinical lesion readings?",
+ "stages": [
+  {
+   "name": "lesions",
+   "recipe": "agency-index-lesions-run",
+   "grid": {
+    "part": [
+     "intact",
+     "hemisphere",
+     "callosal",
+     "hub",
+     "callosal+hub",
+     "local",
+     "gain-0.5",
+     "gain-0.25",
+     "gain-0.1",
+     "seizure-1",
+     "seizure-3"
+    ]
+   }
+  },
+  {
+   "name": "constraints",
+   "recipe": "agency-index-lesions-score",
+   "after": [
+    "lesions"
+   ]
+  }
+ ]
+}
