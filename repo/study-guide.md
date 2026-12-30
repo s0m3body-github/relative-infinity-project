@@ -1,5 +1,7 @@
 # Study-specific instructions
 
+For the [joint calibration and spin challenge](../foundations/agency/through/revision/README.md), follow the [reproduction guide](../foundations/agency/through/revision/reproduce.md). Preserve the earlier timing and two-wire experiments, every local table, the 3 versus 7/2 counterexample, the failed 10% boundary assertion, both pilot interventions, fixed and adaptive perfect inspections and the concealed deployment address. Keep the two [human archives](../foundations/agency/aspect/control/README.md) separate with all discrepancy flags and fixed-weight controls. Keep the raw data local.
+
 For [repeated use of a returning signal](../foundations/agency/through/relay/runs.md), use the scheduled agency-relayverify replay. Keep the 72-controller groups, all adaptive second commands, fresh and reused masks, latched switch, both source assumptions, mouse unit intersections, delayed templates and adverse timing direction. The archive cannot resolve the identity of a returning input.
 
 For [ordered quantum counts](../foundations/agency/through/counting/runs.md), use the scheduled agency-countingcheck replay. Keep the one-use restriction, isolated Bell partners, every-word tolerance, exact basis transparency, original controller checks, signed numerical errors and the two missed order targets in the risk study. Compare an average error with the worst error on the same inputs. Count failure and coherent return have separate scores.

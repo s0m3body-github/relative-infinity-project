@@ -1,5 +1,7 @@
 # From elementary freedom to unified agency
 
+[Can the same decision use a learned correction and an unpredictable signal?](through/revision/README.md) A simulated receiver with noisy probes beats every advance list of eight perfect inspections. A [human comparison](aspect/control/README.md) shows how a constant can outperform the previous confidence rating in a forecast of control judgments.
+
 [Can a controller discover when its actions matter?](aspect/sequence/ordering/README.md) A simulated controller learned which return times worked. Shuffling its flags preserved the number of requests but dropped success from 99.24% to 10.27%. A [29-trial test](aspect/sequence/ordering/probe.md) can detect a response while leaving the ability to steer it unresolved.
 
 [Can forgetting restore the ability to change?](aspect/sequence/finite/README.md) Capping a simulated memory raised identification from 50.85% to 99.63% on the same reversed schedule. A separate [three-symbol device](aspect/sequence/finite/symbol.md) can retain a command indefinitely while matching every ordinary report.

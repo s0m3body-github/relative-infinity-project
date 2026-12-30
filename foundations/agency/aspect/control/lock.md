@@ -1,0 +1,3 @@
+# Last check with the fitted coefficients fixed
+
+After the constant and centering controls. Changing a feature before training changes the penalty. Keep the original three fitted models and change only evaluation time access to previous confidence. Replace the variation by its direction-specific training mean, or by the value two trials back, leaving every other variable fixed. Score both the interaction model and the model with only a common confidence slope. Repeat with the separately centered training. Use the same people, first halves, ridge penalties and 10,000 resampled groups. Preserve all earlier gaps. No outcome here is a fresh confirmation.
