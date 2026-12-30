@@ -1,0 +1,42 @@
+{
+ "title": "Does the loop index grow with size, and do arms take part?",
+ "stages": [
+  {
+   "name": "networks",
+   "recipe": "agency-index-scale-run",
+   "grid": {
+    "part": [
+     "size:1:1",
+     "size:2:1",
+     "size:4:1",
+     "size:8:1",
+     "size:16:1",
+     "size:32:1",
+     "size:1:0.25",
+     "size:2:0.25",
+     "size:4:0.25",
+     "size:8:0.25",
+     "size:16:0.25",
+     "size:32:0.25",
+     "arms:1:1",
+     "arms:0.5:1",
+     "arms:0.25:1",
+     "arms:0.1:1",
+     "arms:0:1",
+     "arms:1:0.25",
+     "arms:0.5:0.25",
+     "arms:0.25:0.25",
+     "arms:0.1:0.25",
+     "arms:0:0.25"
+    ]
+   }
+  },
+  {
+   "name": "scaling",
+   "recipe": "agency-index-scale-score",
+   "after": [
+    "networks"
+   ]
+  }
+ ]
+}

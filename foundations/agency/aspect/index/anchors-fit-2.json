@@ -38,14 +38,16 @@
  "ordered_observations": [
   {
    "ladder": "Perturbational complexity, maximum per subject (Casarotto 2016, doi:10.1002/ana.24779)",
-   "order": [
-    "propofol 0.26, xenon 0.23, NREM 0.25, midazolam 0.30 (all at or below 0.31)",
-    "minimally conscious patients, median 0.40, 36 of 38 above 0.31",
-    "ketamine 0.43",
-    "REM sleep 0.48",
+   "use": "Rows with behavioural ground truth are ordered constraints. The REM and ketamine rows label the subject conscious from a report after awakening, as an outside reader notes from the paper's figure legend. We have not yet confirmed that wording ourselves. They are retrospective estimates of the same kind as the author's dreaming anchor, with more subjects.",
+   "behavioural_ground_truth": [
+    "propofol 0.26, xenon 0.23, NREM 0.25, midazolam 0.30 (all at or below 0.31), unresponsive and no report",
+    "minimally conscious patients, median 0.40, 36 of 38 above 0.31, graded on behavioural scales",
     "healthy wakefulness, median 0.53 (0.39 to 0.70)"
    ],
-   "use": "Ordered comparison for states with behavioural ground truth. Intermediate propofol sedation 0.39 lies between."
+   "delayed_report_only": [
+    "ketamine 0.43",
+    "REM sleep 0.48"
+   ]
   },
   {
    "within_dream": "Konkoly 2021 (doi:10.1016/j.cub.2021.01.026, PMID 33607035): two-way communication in polysomnographically verified REM sleep, 36 individuals, correct answers on 29 occasions across 6 individuals, four laboratory groups.",
@@ -54,12 +56,17 @@
   {
    "lesions": "Hemispherectomy and callosotomy preserve consciousness. Bilateral tegmental brainstem lesions, deep anaesthesia and generalized tonic-clonic seizures abolish it.",
    "use": "Ordered constraints, see lesions.json."
+  },
+  {
+   "serial_awakenings": "Siclari 2017 (doi:10.1038/nn.4545): 32, 7 and 7 subjects, 233, 815 and 84 awakenings. Reports of experience against no experience within NREM and within REM follow lower 1-4 Hz power in a posterior region. Real-time prediction 87% correct in NREM. Siclari 2013 (doi:10.3389/fpsyg.2013.00542): content recalled in 77% of REM and 34% of NREM awakenings, 23% in N3.",
+   "use": "Within one sleep stage, moments with reported experience must rank above moments without. The low anchor for dreamless sleep applies to moments without experience, not to a sleep stage. This is the route to a many-subject grading of dreams. Numerical scales are being transcribed."
   }
  ],
  "undecided_before_scoring": [
   {
    "system": "Chaotic classical medium such as weather",
-   "status": "Not an anchor in fit-2. No candidate is selected or rejected on its weather score in this fit. Every candidate must report it. The author decides before fit-3 whether a clearly positive weather value disqualifies a form."
+   "status": "Not an anchor in fit-2. No candidate is selected or rejected on its weather score in this fit. Every candidate must report it. The author decides before fit-3 whether a clearly positive weather value disqualifies a form.",
+   "author_decision": "31 December 2026: ignore weather for now, it is not the focus. It may stay 'almost 0' without fixation. It is no anchor and no candidate is judged on it."
   },
   {
    "system": "Deterministic simulation of a brain",
@@ -95,5 +102,13 @@
    ],
    "note": "A range of 0.1 to 0.6 is wide. The states study spans 0.015 to 0.64 by one free core gain, so meeting it is weak evidence."
   }
- ]
+ ],
+ "derived_before_scoring": [
+  {
+   "added": "2026-12-31, before any candidate was scored under fit-2",
+   "constraint": "Anaesthesia and dreamless sleep must lie below every dreaming value and the dreaming floor is 0.1. So the unconscious brain must score below 0.1 of waking. The published complexity puts it near 0.26 against 0.53, about half. A candidate must suppress the unconscious brain about five times more sharply than that measure does.",
+   "exploratory_status": "From earlier fits: first-return length fails (0.62 under a full cut, 0.75 to 19.6 at low gain). Length times breadth sits at the limit (0.10). Duration-weighted returns pass (0.002 to 0.013). Every lesion-study form passes at a quarter gain (at most 0.054)."
+  }
+ ],
+ "priority": "By the limits stated in the protocol, the dreaming anchor is the only place where this index can differ from the published complexity on a measurable case. Pinning the dreaming value with graded many-subject data comes before scoring more candidates. If dreaming sits near waking, the index reduces to the published complexity plus an untestable premise."
 }
