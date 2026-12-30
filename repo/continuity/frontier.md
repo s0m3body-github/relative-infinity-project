@@ -226,6 +226,8 @@ The old-age dose falls inside the two published values. The childhood dose is to
 
 **Species.** [Archive](../../foundations/agency/aspect/index/species.json). Neuron counts from worm to elephant, unnormalised complexity in rats and mice under anaesthesia, anaesthetic potency across species and octopus anatomy, sleep and anaesthesia. The octopus vertical lobe is feedforward with feedback cycles below chance (Bidel 2023).
 
+**Fit-3, 31 December 2026.** The author answered which dimension the index tracks: a dream in which the person reports 'myself' is conscious experience, above 0.5. [Fit-3](../../foundations/agency/aspect/index/anchors-fit-3.json) replaces the dreaming range. Fit-2 closed with no candidate scored under it. Consequences recorded before scoring: the unconscious brain must lie below 0.5, a dream with a self must exceed 0.5 on loops inside the brain alone, and the index no longer disagrees in order with the published complexity on any measurable state. A transcription of self-presence in dream reports by stage, selfless sleep experience and children's dreams is out.
+
 ## Checks and attempts
 
 The first positive-link search failed in all ten rule jobs while writing evidence. The corrected study replaced it. No other job failed. No simulator law, register entry, criterion or public release changed. The local unittest suite was not run, since calculations belong on the cluster and no shared code changed. The pulsar and propagation numbers were copied from arXiv text by automated readers that returned a verbatim quote for each. The 100 Hz wave frequency and the vacuum wavelength of the microwave resonator are our inputs.

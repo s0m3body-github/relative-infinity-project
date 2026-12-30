@@ -8,19 +8,20 @@
 
 Fix known points first. Fit the candidates. Then read what the fit says about systems nobody can vouch for.
 
-**Freezing rule, 31 December 2026.** Anchors go into a dated file before any candidate is scored against them. A later change opens a new fit with a new name. Results keep the name of the fit they were scored against. The current file is [fit-2](anchors-fit-2.json). On 30 December the anchors moved twice while candidates were being scored. Those moves and the studies scored under each set are in the file's history. Everything scored before the freeze is exploratory.
+**Freezing rule, 31 December 2026.** Anchors go into a dated file before any candidate is scored against them. A later change opens a new fit with a new name. Results keep the name of the fit they were scored against. The current file is [fit-3](anchors-fit-3.json). [Fit-2](anchors-fit-2.json) was closed on 31 December before any candidate was scored under it, when the author named the dimension the index tracks. On 30 December the anchors moved twice while candidates were being scored. Those moves and the studies scored under each set are in the file's history. Everything scored before the freeze is exploratory.
 
-| Anchor in fit-2 | Required value | Source |
+| Anchor in fit-3 | Required value | Source |
 |---|---|---|
 | Average healthy adult human, awake | 1. Sets the scale and is no maximum. | Author |
 | Empty vacuum | 0 | Author |
 | Deterministic processor | At most a small tolerance | Author |
 | Dreamless sleep and general anaesthesia | Low, below every dreaming value | Author |
-| Dreaming | 0.1 to 0.6 | Author's own retrospective report. One subject. The weakest anchor. |
+| Dream in which the person reports 'myself' | Above 0.5 | Author, 31 December 2026. Presence of a self in the experience is the dimension the index tracks. |
+| Dream or sleep experience without a reported self | Not fixed | Read off after the fit |
 
-**Derived before scoring.** Unconsciousness must lie below every dreaming value, so below 0.1 of waking. The published complexity puts it near half of waking. A candidate must suppress the unconscious brain about five times more sharply. Among the exploratory forms, first-return length already fails this and duration-weighted returns pass.
+**Derived before scoring.** Unconsciousness must lie below every dream with a self, so below 0.5 of waking. A dream with a self must exceed 0.5 with the world path and the memory write closed. The exploratory toy reached that only at full core gain. The forms must carry more than half of the waking value on loops inside the brain.
 
-**Priority.** The dreaming anchor is the only measurable case where this index can differ from the published complexity. It is also the weakest anchor. Pinning it with graded data from many subjects comes before scoring more candidates.
+**What can still distinguish the index.** With such dreams above 0.5, the index and the published complexity agree in order on every measurable state. The remaining difference is the size of the gap between dreams with and without a reported self, and between lucid and ordinary dreams. [Graded reports](reports.json)
 
 Higher primates are the only systems the author accepts as known to be conscious. A language model with a quantum sampler, the cerebellum, a macaque and a single cell are read off after the fit.
 
