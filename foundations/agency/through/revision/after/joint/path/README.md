@@ -2,6 +2,8 @@
 
 **A spare spin defeats the earlier reversal test.** A device can keep its original spin on another route, send a spare through the switch, and use the spare's response to correct its later answer. At the previous two-type boundary this reproduces every ordinary, reversed and reset probability. A locally entangled probe can also handle either single-axis sign change.
 
+[Follow-up on optical returns](echo/README.md) shows that the exchange bit alone can enable a bypass. It also gives sufficient limits on the field reaching the reader.
+
 [Earlier experiment](../README.md) · [What the new bound rules out](bound.md) · [Procedure and cost](protocol.md) · [Photon evidence](photons.md) · [Replay](reproduce.md)
 
 ![Comparison of spare probes under six interventions, and launch budgets under three noise models](comparison.svg)

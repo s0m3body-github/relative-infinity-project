@@ -1,0 +1,5 @@
+# A reflected field is not a rare flag
+
+Condition initially on a binary return whose state depends just on the exchange bit. It is prepared independently of the probe, reference and device. Work with the entire field accessible to the receiver and allow joint measurements. For the physical example use opposite coherent displacements with mean returned occupation mu and a phase reference. Verify the overlap by a photon basis truncation with a tail bound. Keep a phase-randomized control.
+
+Now use fresh independent, uniformly signed switches in series, once each, with one useful qubit on the entire route. Reduce their effective exchange to parity. Compare one through eight modules and more demanding limits. Test pure and tagged classical returns with the same single-bit distinguishability. Compute both trace distance and the norm of the complex combination required for the matched product. Compare the direct mixtures with a complement-pair reduction. Retain the odd/even effect and a correlated return that completely defeats an assumption of independent sources. No laboratory calibration of this switch is supplied.

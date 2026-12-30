@@ -1,5 +1,7 @@
 # From elementary freedom to unified agency
 
+[Can a reflection imitate continuity?](through/revision/after/joint/path/echo/README.md) One exchange bit and an independent probe reproduce the tested probabilities. The [return limits](through/revision/after/joint/path/echo/energy.md) explain when a private switch still tests the path and why an average power reading can miss a shared return.
+
 [Did the quantum signal cross the tested path?](through/revision/after/joint/path/README.md) A spare spin can imitate a private reversal. A hidden exchange of the two axes adds a test against independent probes even when another quantum path remains available. A shared correction bit limits what the observed state can establish about individuality.
 
 [A hidden change to the travelling spin](through/revision/after/joint/README.md) separates devices that give identical ordinary probabilities. A second reader given the same spin and record can still reproduce a single reader. The [measured photon histories](through/revision/after/joint/photons.md) also constrain which discrepancies can come from the source alone.
