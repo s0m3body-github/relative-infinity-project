@@ -6,6 +6,8 @@
 
 The first-person premise is that experience exists. The further assumptions are that experience requires a capacity for free choice, that such choice requires genuine alternatives given the complete prior world, and that their quantum realization matters to personal identity. The first premise alone does not entail the others. A stored program can remain a useful control even when every permitted reading agrees.
 
+[The first-person question](perspective.md) is separate. Even a complete account of what makes a process unique could leave the existence of experience unexplained.
+
 ## What does copying mean here?
 
 * **A record.** After a detector settles, several displays may read the same answer. The [successor experiment](../surprise/README.md) transfers a bit. Even perfect task performance would establish only that the bit sufficed.

@@ -6,6 +6,8 @@
 
 The most useful correction to our earlier intuition is that uncertainty can contribute to a reliable decision and then disappear from it. A private action can serve as a reference. What matters for recognition is the relation between the remembered action and what comes back.
 
+[When does a second probe pay?](../aspect/perspective.md#what-happened-on-stored-inputs) A controller trained on terminal credits learns when the first echo is ambiguous. Rewiring the load leaves the echoes unchanged and reverses the value of its answer.
+
 ## What was tested?
 
 | Test | Result | What limits the inference |

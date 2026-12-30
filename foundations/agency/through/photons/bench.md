@@ -67,6 +67,10 @@ python3 -S -m foundations.agency.through.photons.bench build/bench.csv
 
 The tests use a balanced deterministic fixture to check arithmetic and deliberately inject a bypass. Its known sequence is unsuitable for statistical inference. No physical data accompany the reader.
 
+## When would buying the parts help?
+
+The [second-probe simulation](../../aspect/perspective.md#what-happened-on-stored-inputs) already shows that stored inputs can buy useful evidence. Start there. A physical extension could connect a second indicator to an imitation and let it see the next pulse either before or after it must commit its own output. Require an independent time record and a separate load. Preserve the same outward indicators while swapping which connection actually drives that load. If the question is solely why anybody feels like a subject, this bench supplies no distinguishing observation. The additional wiring and load have no cost estimate yet.
+
 ## Could ordinary pet videos help?
 
 A separate, zero-purchase observation can ask whether a cat's next movement tracks the consequence of its previous one. Use existing footage of voluntary play with a familiar toy. Mark a paw contact, the direction the toy actually moved, and the next paw direction or no further contact within a preset interval. Keep stops and misses. Mark who initiated play, as [owner reports of fetching](https://pmc.ncbi.nlm.nih.gov/articles/PMC10721921/) suggest that sessions can differ by initiator.

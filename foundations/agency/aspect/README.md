@@ -6,6 +6,8 @@
 
 **What makes me this individual?** Hajduch proposes that the irreducible quantum uncertainty involved in a person's ongoing choices is part of their uniqueness. An experiment may replicate a report, memory or probability law. Assuming it duplicates the experiencing person would contradict this interpretation. [What can be copied, and what remains open?](individual.md)
 
+[Why does it feel like being me?](perspective.md) separates the first-person question from uniqueness and asks when a system would need to investigate its own control.
+
 ## What is assumed and what follows?
 
 Let $C$ mean that a subject experiences an episode, $F$ that the subject has the capacity for free choice during it, and $O$ that some relevant internal alternative remains physically open given the complete preceding world and fixed inputs. Hajduch proposes

@@ -15,6 +15,8 @@ Read the [prior-art comparisons](literature.md) and use the [unsigned review she
 
 [The supplied cross-check](reader.md) covers the clocks, the three agency proofs, Particle Love and the four-station examples. The [test at 80% visibility](tolerance.md#a-fixed-sample-test) shows what a receiver can still detect when the model can hide every signalling contrast.
 
+[Missed detections](loss.md) change the question again. Saving which detector missed can restore a nonzero bound. [Trial counts](readout.md) show how expensive a small recovered effect can be.
+
 ## Reproduce the checks
 
 Use the repository root with Python 3.12, NumPy, Numba and python-flint. The paper check invokes the issued standard-library scripts as separate processes and can take several minutes. Redirect regenerated output under `build/`. The original packets stay unchanged.

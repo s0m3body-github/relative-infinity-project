@@ -2,7 +2,16 @@
 
 [Cluster experiment](cluster.md) · [Code](tolerance.py) · [Controls](test_tolerance.py) · [Results and sample sizes](tolerance.json)
 
-**At 80% visibility a model can reproduce both specified three-station records with zero signalling. Every such model with isolated, conditionally local late stations still misses some complete outcome distribution by at least 3.284 percentage points.** A parity check on the same apparatus can detect the discrepancy. Both statements concern probabilities calculated for a model. No laboratory counts enter.
+**The full-record check is CHSH after using the early signs to relabel the late pair.** At $x=w=1$ the four signed correlators use $(-1)^y a$ when $z=0$ and $d$ when $z=1$. Without those early signs the late correlators average to zero on this target. Write $S_{BC}=4r$ for the corrected CHSH value and $T=4(r+v)$ for the [six terms](cluster.md) measured without ever scoring B and C together. Then
+
+$$
+D_{\min}=[S_{BC}-2-2\tau]_+/8,\qquad
+\delta_{\min}=[(T-6-2\tau)/8-\epsilon_B-\epsilon_C]_+ .
+$$
+
+At 80% visibility the first cost is 3.284 percentage points at zero contact and the second is zero even for exact triples. This is a negative control for the claim that detecting a discrepancy implies a signal. At this visibility contact on $(S_{BC}-2)/2\simeq13.14\%$ of trials suffices to erase even the full discrepancy. The fraction equals the minimum average communication in bits in [Pironio (2003), Proposition 4](https://arxiv.org/pdf/quant-ph/0304176#page=5) for these no-signalling CHSH pairs. The identification works here because every exceptional trial can use one bit. A physical contact allowance still needs its own justification.
+
+The [loss study](loss.md) asks what can be inferred when only the two triples are observed and a missing detection is itself a record. All results are model predictions. No laboratory counts enter.
 
 ## Two demands on one model
 
