@@ -1,5 +1,7 @@
 # From elementary freedom to unified agency
 
+[When does an error provoke a correction?](aspect/choice/distance.md) The size of two false marks predicts the total number of corrections. A controller that reproduces group averages within a point misses how the first later ratings vary with the two displays.
+
 [Does explaining a false answer change later ratings?](aspect/choice/README.md) In two randomized experiments, people asked to explain moved further toward false feedback on average a week later. A stored revision and a reconstruction at the time of the question can give exactly the same answers.
 
 [How could an experience enter a report about it?](aspect/reports.md) Three reports about a single action can separate two physical mechanisms that agree under every single intervention. The [sealed-tape theorem](uncertainty/sealed.md) explains why even adaptive questions can leave the origin of randomness undecided.

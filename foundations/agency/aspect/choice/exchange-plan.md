@@ -1,0 +1,9 @@
+# Can we permute the two marks?
+
+Challenge after viewing [the first comparisons](tag.json). The two sides use different positions. Two displays in experiment 1 are on the original side. The unrestricted within-person swap does not follow from the protocol. Preserve its failure. The following sensitivity analysis uses people as the randomization unit.
+
+Order the two altered items by statement number. Match people on experiment, instruction, both statement IDs and both original sides. Keep complete non-midpoint starts, displays on the opposite side and complete paired outcomes. Exchange the **two positions together** between matched people. Assume position pairs exchangeable within the resulting groups including selection into the observed sample. The archive contains no allocation log to guarantee this. Singles and blocks without contrast supply no slope information.
+
+Use the difference of display depths and difference of directional shifts at one week. Estimate the common slope with one intercept per group, scaling to eight display points. Check minutes, the initial distance, later level, correction and both previously specified gain residuals, plus the sum of the two items in place of the difference. For the second experiment use the first experiment’s gains. Compare the gain to a device keeping the same correction action but replacing the depth with 25. Check two alternative groupings, ignoring item identity and ignoring instructions while still matching side and experiment. Show separate samples and pool only with the sample distinction retained.
+
+Use 20,000 blocked permutations and invert the two tails under a sharp common additive response. These tests are model checks conditional on exchangeability. For binary correction only test zero. Show every probe unadjusted. No independent replication or claim about what is experienced.

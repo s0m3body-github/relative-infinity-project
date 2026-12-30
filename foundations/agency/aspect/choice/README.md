@@ -4,6 +4,8 @@
 
 **A week later the group asked to give reasons showed a larger shift toward the false feedback in both experiments.** The estimated differences were 3.25 and 5.51 points on a 0–100 scale after subtracting the change on untouched items. Only the second experiment individually excludes zero at the nominal 95% level. The same later answers can arise with the original mark still intact.
 
+[Does a bigger discrepancy persuade more or provoke a correction?](distance.md) A model of movement toward the display can fit the group means closely yet fail when tested against the size of the false mark. The [assignment audit](distance-checks.md) explains why the first attempt to use this perturbation was unreliable.
+
 ## What was changed?
 
 [Nisbett and Wilson](https://doi.org/10.1037/0033-295X.84.3.231) questioned how much a verbal explanation reveals about the process that produced a judgment. In [Johansson et al.'s face choices](https://www.lucs.lu.se/fileadmin/user_upload/lucs/2011/01/Johansson-et-al.-2005-Failure-to-Detect-Mismatches-Between-Intention-and-Outcome-in-a-Simple-Decision-Task.pdf#page=3), participants detected 46 of 354 swaps during the task. People could give reasons for a face they had passed over. [Their follow-up](https://www.lucs.lu.se/fileadmin/user_upload/lucs/2011/01/Johansson-et-al.-2006-How-Something-Can-Be-Said-About-Telling-More-Than-We-Can-Know.pdf) takes up what such accounts tell us. Failure to correct a display does not establish that the earlier choice was forgotten. [A separate recall experiment](https://pmc.ncbi.nlm.nih.gov/articles/PMC4033137/#s5) recovered some original ratings even after undetected changes.

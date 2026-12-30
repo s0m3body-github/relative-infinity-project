@@ -1,0 +1,7 @@
+# Can forgetting detail preserve both calibration and response?
+
+Retrospective follow-up. We know the outcomes of the [two free gains](gain.json) challenge. A gain of one on a fixed depth of 25 is a candidate for the minutes contrast. Check its arm means before giving this mechanism credit.
+
+Retain the first study's calibration and the same eligible items as the original transfer. Fit the clipped gain for the displayed mark and separately for a fixed 25. Also try the centres of the observed five-level grids, 21 on the left and 19 on the right, and their common centre 20. Round calibrated gains to five decimal places as part of the controller. Transfer to experiment 2 without using its information to set gains. Score arm means and define the second test as in [the correction challenge](gain-plan.md).
+
+In each arm allow **any convex mixture of the two calibrated displacements**, mark and chosen fixed centre. A separate mixing weight can apply to each instruction. This covers continuous suppression of within-side variation under this calibration. Keep the actual correction gate. Test the full square with integer permutation gaps and both missing-label completions. Repeat the two seeds and both delays. Put the slope screen alongside the mean error. Do not treat either outcome as a new independent test. A reversal of slope can come from the correction process even with a nonnegative direct shift.

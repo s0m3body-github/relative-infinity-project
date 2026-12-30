@@ -4,7 +4,7 @@
 
 **A controller says which action it took.** It could be reading an internal memory, watching an indicator or sensing what moved. Even if we change each of those signals independently, the distribution of answers can conceal whether individual controllers use one source or all three. Two questions about the same action can expose the difference.
 
-[What happens after people explain a false answer?](choice/README.md) Two human experiments vary the request for reasons. A week later both contrasts favor a shift toward the displayed answer. The original memory could still be intact. Disconnecting the saved display in the simulator separates two explanations that agree on ordinary reports.
+[What happens after people explain a false answer?](choice/README.md) Two human experiments vary the request for reasons. A week later both contrasts favor a shift toward the displayed answer. The original memory could still be intact. Disconnecting the saved display in the simulator separates two explanations that agree on ordinary reports. The [size of the false mark](choice/distance.md) supplies a second test. Keeping only the suggested side can reproduce the group averages while missing a within-person response.
 
 This is a small part of a larger question. [David Chalmers](https://consc.net/papers/metaproblem.pdf#page=2) distinguishes explaining experience from explaining why people say that experience is puzzling. Our circuit has a supplied question and a one-bit response. It neither invents that question nor explains a human report of feeling.
 
