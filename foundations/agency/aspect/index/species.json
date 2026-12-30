@@ -1,0 +1,331 @@
+{
+ "scope": "Published neuron counts, complexity under anaesthesia in rodents, anaesthetic potency across species and octopus anatomy, sleep and anaesthesia, transcribed by an automated reader on 31 December 2026. Not yet checked by a person.",
+ "cautions": [
+  "The octopus vertical lobe is feedforward: feedback cycles are below chance (Bidel 2023).",
+  "Rodent complexity values are unnormalised and not comparable with the human 0.31 cutoff. Use ratios within a study.",
+  "Chimpanzee and gorilla neuron counts are predictions.",
+  "Octopus neuron shares come from secondary reviews that disagree on the arm share.",
+  "Olkowicz table values were relayed by a fetch model.",
+  "Anaesthetic concentration is roughly constant across mammals and a frog. Invertebrate endpoints need different concentrations."
+ ],
+ "not_verified": [
+  "Zhang & Sejnowski exponent",
+  "Wang 2008 per-species delays",
+  "Synapses per neuron across species",
+  "Elephant, bird, fish and C. elegans anaesthetic values",
+  "Octopus primary neuron counts",
+  "Honeybee sleep or anaesthesia"
+ ],
+ "rows": [
+  {
+   "item": "1 human",
+   "finding": "Whole brain 86 billion neurons; cerebral cortex 16 billion; cerebellum 69 billion; cortex holds 19% of neurons",
+   "numbers": "86.1 ± 8.1 billion NeuN+ cells; 84.6 ± 9.8 billion non-neuronal; cortex 1233 g, 16 billion; cerebellum 154 g, 69 billion",
+   "n": "not stated in abstract (adult male brains)",
+   "source": "Azevedo 2009 J Comp Neurol doi:10.1002/cne.21974 PMID 19226510; Herculano-Houzel 2009 Front Hum Neurosci doi:10.3389/neuro.09.031.2009 PMID 19915731",
+   "read": "Azevedo abstract only; Herculano-Houzel 2009 full text (local)",
+   "quote": "We find that the adult male human brain contains on average 86.1 +/- 8.1 billion NeuN-positive cells (\"neurons\") and 84.6 +/- 9.8 billion NeuN-negative (\"nonneuronal\") cells.",
+   "caveats": "Isotropic fractionator; males only."
+  },
+  {
+   "item": "1 mouse, rat, squirrel, macaque, baboon, human (one table)",
+   "finding": "Whole-brain / cortical / cerebellar neuron numbers from one table",
+   "numbers": "Whole brain: mouse 70.89×10^6 (0.416 g); rat 200.13×10^6 (1.802 g); squirrel 472.44×10^6; macaque monkey 6.38×10^9 (87.346 g); baboon 10.91×10^9 (148.80 g); human 86.06×10^9 (1508.91 g). Cortex: mouse 13.69×10^6; rat 31.02×10^6; monkey 1.59×10^9; baboon 2.84×10^9; human 16.34×10^9. Cerebellum: mouse 42.22×10^6; rat 137.17×10^6; monkey 4.55×10^9; baboon 7.79×10^9; human 69.03×10^9",
+   "n": "per-species n not given in this table (values from the group's earlier papers)",
+   "source": "Herculano-Houzel 2011 PLoS ONE doi:10.1371/journal.pone.0017514 PMID 21390261 PMC3046985, Table 1",
+   "read": "full text (local)",
+   "quote": "three rodents (mouse, rat, and squirrel [24], [28]) and three primates (macaque monkey, baboon, and human [25], [27])",
+   "caveats": "Secondary table. Original rodent (PNAS 2006, doi:10.1073/pnas.0604911103) and primate (PNAS 2007, doi:10.1073/pnas.0611396104) full texts were blocked; abstracts only."
+  },
+  {
+   "item": "1 great apes",
+   "finding": "Chimpanzee and gorilla whole-brain numbers are predictions from primate scaling rules",
+   "numbers": "chimpanzee 28 billion, gorilla 33 billion (predicted)",
+   "n": "n/a",
+   "source": "Herculano-Houzel 2012 PNAS (PMC3386878); Herculano-Houzel & Kaas 2011 Brain Behav Evol doi:10.1159/000322729 PMID 21228547",
+   "read": "2012 PNAS full text via WebFetch summariser; 2011 abstract only",
+   "quote": "28 and 33 billion neurons that we have predicted for the chimpanzee and gorilla brains, respectively",
+   "caveats": "Not measured. DOI of the 2012 PNAS paper was not captured. Measured cerebellar counts in the 2011 paper not opened."
+  },
+  {
+   "item": "1 elephant",
+   "finding": "African elephant: 257 billion neurons, 97.5% in cerebellum; cortex 5.6 billion",
+   "numbers": "brain 4618.6 g; 257.0 billion total; 251 billion cerebellar; cortex 2848.0 g, 5.6 billion (human cortex 16.3 billion)",
+   "n": "one brain (not re-verified in text)",
+   "source": "Herculano-Houzel et al. 2014 Front Neuroanat doi:10.3389/fnana.2014.00046 PMID 24971054 PMC4053853",
+   "read": "full text (local)",
+   "quote": "the cerebral cortex of the elephant brain, which weighs 2848.0 g (gray and white matter combined)... is composed of only 5.6 billion neurons",
+   "caveats": "The n=1 is from my reading of the paper's design, not a located sentence."
+  },
+  {
+   "item": "1 cetacean",
+   "finding": "Long-finned pilot whale neocortex has more neurons than human neocortex",
+   "numbers": "37.2×10^9 neocortical neurons (range 29.1–46.3×10^9); 127×10^9 glia; glia:neuron 3.4/1; density 30.9×10^6/cm3",
+   "n": "10 whales",
+   "source": "Mortensen et al. 2014 Front Neuroanat doi:10.3389/fnana.2014.00132 PMID 25505387 PMC4244864",
+   "read": "full text (local)",
+   "quote": "We found that, on average, long-finned pilot whales possess 37.2 × 109 neocortical neurons and 127 × 109 neocortical glial cells, with a glial cell to neuron ratio of 3.4/1.",
+   "caveats": "Stereology (optical disector), not isotropic fractionator; neocortex only, no whole-brain count."
+  },
+  {
+   "item": "1 corvid, parrot",
+   "finding": "Raven and kea ~1.2 billion pallial neurons; macaw ~1.9 billion; songbird and parrot brains hold about twice the neurons of primate brains of equal mass",
+   "numbers": "Text: raven/kea ~1.2 billion pallial; blue-and-yellow macaw ~1.9 billion pallial. Songbirds: brain 0.36–14.13 g, 136 million–2.17 billion neurons. Parrots: 1.15–20.73 g, 227 million–3.14 billion. Table (relayed): raven 14.135 g, 2,170.68 M total, 1,355.34 M telencephalon; macaw 20.731 g, 3,135.79 M total, 2,459.15 M telencephalon",
+   "n": "73 birds, 28 species; 3 per species with exceptions (large parrots 1–2)",
+   "source": "Olkowicz et al. 2016 PNAS doi:10.1073/pnas.1517131113 PMID 27298365 PMC4932926",
+   "read": "full text via WebFetch summariser (not locally re-verified)",
+   "quote": "the raven or the kea have ∼1.2 billion pallial neurons, more than in the pallium of a capuchin monkey",
+   "caveats": "Table values relayed by the fetch model; telencephalon figures include subpallium and exceed the pallial figures in the text."
+  },
+  {
+   "item": "1 honeybee",
+   "finding": "Honeybee brain 960,000 neurons",
+   "numbers": "960,000",
+   "n": "n/a",
+   "source": "Insects 2014 review doi:10.3390/insects5010120 PMC4592634 (cites its ref [1])",
+   "read": "full text (local), secondary",
+   "quote": "with a brain of only 960,000 neurons [1] and the ability to perform sophisticated cognitive tasks",
+   "caveats": "Secondary citation; primary source not opened. Review authors not captured."
+  },
+  {
+   "item": "1 Drosophila",
+   "finding": "Adult fly brain ~200,000 neurons by isotropic fractionator; connectome has 139,255 neurons and 5×10^7 chemical synapses",
+   "numbers": "199,380 ± 3,400 neurons; 217 ± 4 ×10^3 total cells; connectome 139,255 neurons, 5 × 10^7 synapses",
+   "n": "Raji: not captured; connectome: one adult female",
+   "source": "Raji & Potter 2021 PLoS ONE doi:10.1371/journal.pone.0250381 PMID 33989293; Dorkenwald et al. 2024 Nature doi:10.1038/s41586-024-07558-y PMID 39358518",
+   "read": "Raji full text (local); Dorkenwald abstract only",
+   "quote": "a whole brain containing 5 × 107 chemical synapses7 between 139,255 neurons reconstructed from an adult female Drosophila melanogaster",
+   "caveats": "The two methods differ by ~60,000 neurons. Ratio 5×10^7/139,255 ≈ 360 synapses per neuron is my arithmetic, not printed."
+  },
+  {
+   "item": "1 C. elegans",
+   "finding": "Hermaphrodite 302 neurons, male 385",
+   "numbers": "302; 385",
+   "n": "n/a",
+   "source": "Cook et al. 2019 Nature doi:10.1038/s41586-019-1352-7 PMID 31270481 PMC6889226",
+   "read": "full text (local, author manuscript)",
+   "quote": "The graph of the hermaphrodite connectome has 460 nodes (302 neurons, 132 muscles, and 26 non-muscle end organs), whereas the male graph has 579 nodes (385 neurons",
+   "caveats": ""
+  },
+  {
+   "item": "1 zebrafish",
+   "finding": "Larval zebrafish ~100,000 neurons; adult brain ~10 million cells (implied)",
+   "numbers": "larva ~100,000 neurons; adult: 6000 new cells = 0.06% of total brain cells",
+   "n": "n/a",
+   "source": "Bolton et al. 2019 eLife doi:10.7554/eLife.51975 PMC6930116 (larva, secondary); Hinsch & Zupanc 2007 Neuroscience doi:10.1016/j.neuroscience.2007.01.071 PMID 17395385 (adult)",
+   "read": "Bolton full text (local); Hinsch abstract only",
+   "quote": "The larval zebrafish, a teleost with ~100,000 neurons, is a tractable model organism",
+   "caveats": "Adult ~10^7 is my division of 6000 by 0.06% and counts cells, not neurons."
+  },
+  {
+   "item": "2 synapses",
+   "finding": "Human neocortex total 164×10^12 synapses; order of 10,000 synapses per neuron in primate neocortex (secondary); no verified per-neuron cross-species numbers",
+   "numbers": "164 × 10^12 (CV = 0.17); ~10,000 per neuron (secondary)",
+   "n": "5 young male brains",
+   "source": "Tang et al. 2001 Synapse doi:10.1002/syn.1083 PMID 11418939; secondary statement in PMC9950635",
+   "read": "Tang abstract only; PMC9950635 full text (local)",
+   "quote": "The average total number of synapses in the neocortex of five young male brains was 164 x 10(12) (CV = 0.17).",
+   "caveats": "DeFelipe 2011 (doi:10.3389/fnana.2011.00029) shows human/rat/mouse synapses per neuron only as a figure; values not in text. PMC9950635 bibliographic details not captured."
+  },
+  {
+   "item": "2 white matter scaling",
+   "finding": "White matter grows faster than grey; predicted exponent 4/3 minus a correction; in primates fewer neurons send axons into white matter as cortex grows",
+   "numbers": "Zhang & Sejnowski: exponent 4/3 minus correction (abstract). Herculano-Houzel 2010: white-matter surface ~ N^0.87; connected fraction ~ N^-0.16; 11 primate species + 1 Scandentia. Herculano-Houzel 2013: rodents A_W ~ N^1.308 (95% CI 1.230–1.384), primates N^0.873 (0.695–1.051); V_W ~ V_G^1.22 to V_G^1.33 across studies",
+   "n": "12 species (2010 paper)",
+   "source": "Zhang & Sejnowski 2000 PNAS doi:10.1073/pnas.090504197 PMID 10792049; Herculano-Houzel et al. 2010 PNAS doi:10.1073/pnas.1012590107 PMID 20956290; Front Neuroanat 2013 doi:10.3389/fnana.2013.00003 PMC3620553",
+   "read": "first two abstract only; 2013 full text (local)",
+   "quote": "a slowly diminishing fraction of neurons, which varies with N(-0.16), sends myelinated axons into the white matter",
+   "caveats": "The empirical Zhang–Sejnowski exponent (1.23 ± 0.01) appeared only in a search snippet and is not verified. The DOI of the 2013 paper is from a search-result URL."
+  },
+  {
+   "item": "2 conduction delays",
+   "finding": "Fastest axons cross neocortex in 1–5 ms in brains from shrew to whale; unmyelinated axons carry much larger delays; mean supportable firing rate 7 Hz",
+   "numbers": "1–5 ms across neocortex; <1 ms eye to brain; 7 ± 2 Hz",
+   "n": "species count not in abstract",
+   "source": "Wang et al. 2008 J Neurosci doi:10.1523/JNEUROSCI.5559-05.2008 PMID 18400904",
+   "read": "abstract only (PMC XML withheld by publisher; jneurosci.org 403)",
+   "quote": "The fastest axons have conduction times of 1-5 ms across the neocortex and <1 ms from the eye to the brain",
+   "caveats": "Per-species delay tables and axon diameters not obtained."
+  },
+  {
+   "item": "3 rat PCI (wake vs propofol, sevoflurane, ketamine)",
+   "finding": "PCI-ST falls ~6-fold under propofol, ~4-fold under sevoflurane, ~2-fold under ketamine",
+   "numbers": "wake 42.35 ± 3.47 vs propofol 6.63 ± 1.38; wake 32.50 ± 4.60 vs sevoflurane 8.57 ± 1.85; wake 41.80 ± 5.17 vs ketamine 21.14 ± 4.48 (window 0.08–0.6 s). Doses: propofol ~1.1 mg/kg/min i.v.; sevoflurane ~2.6%; ketamine ~1.8 mg/kg/min i.v. Stimulus 1 ms, 50 μA, right M2; 16 EEG screws",
+   "n": "propofol 9 rats; sevoflurane 10; ketamine 8",
+   "source": "Arena et al. 2021 eNeuro doi:10.1523/ENEURO.0343-20.2021 PMID 34301724 PMC8354715",
+   "read": "full text (local)",
+   "quote": "PCISTshowed a clear reduction from wakefulness to propofol anesthesia, for both single rats and the population (wakefulness: 42.35 ± 3.47, propofol: 6.63 ± 1.38",
+   "caveats": "PCI-ST is unnormalised; mean ± SEM. PCI-ST rose with stimulation depth in M2."
+  },
+  {
+   "item": "3 rat PCI (ketamine dose)",
+   "finding": "Light ketamine leaves PCI-ST near wake; double dose collapses it; PCI-ST tracks posteromedial HF/LF ratio",
+   "numbers": "W 78.47 ± 8.44; K1 59.57 ± 5.77; K2 23.75 ± 6.55; W vs K1 P = 0.0535; W vs K2 P = 0.0028; K1 vs K2 P = 0.0005. K1 = 1.78 ± 0.02 mg/kg/min; K2 = 3.5 mg/kg/min. Left RS/V2 R2 = 0.590, P = 0.0016; right R2 = 0.568, P = 0.0024",
+   "n": "6 rats",
+   "source": "Arena et al. 2022 Neurosci Conscious doi:10.1093/nc/niac004 PMID 35261778 PMC8896332",
+   "read": "full text (local)",
+   "quote": "With a high ketamine dose, however, PCIST was significantly lower than the other conditions (Fig. 2e; W: 78.47 ± 8.44, K1: 59.57 ± 5.77, K2: 23.75 ± 6.55",
+   "caveats": "Title journal is Neuroscience of Consciousness, not eNeuro as in the request. Authors attribute the non-significant W vs K1 difference to small sample."
+  },
+  {
+   "item": "3 mouse PCI (awake vs isoflurane)",
+   "finding": "PCI-ST about 3-fold lower under isoflurane; quiet wake higher than running; deep stimulation gives higher PCI than superficial",
+   "numbers": "N=31: awake 45.5 ± 3.6, anesthetized 16.5 ± 2.4, p = 2.508E-11. N=8: quiet 55.2 ± 10.3, running 39.9 ± 7.7, anesthetized 14.0 ± 5.8. Superficial (N=13) 35.6 ± 4.8 vs deep (N=18) 52.7 ± 4.4. Recovery (N=13): 48.0 ± 4.0 awake, 14.3 ± 2.3 anesthetized, 32.7 ± 4.9 at 0–30 min, 36.4 ± 5.0 at 30–60 min. Isoflurane 1–1.5% maintenance; off period 25–150 ms window",
+   "n": "31 mice",
+   "source": "Claar et al. 2023 eLife doi:10.7554/eLife.84630 PMID 37358562 PMC10328504",
+   "read": "full text (local)",
+   "quote": "PCIST was higher during the awake state than during the isoflurane-anesthetized state in all subjects (N=31; awake PCIST 45.5±3.6; anesthetized PCIST 16.5±2.4",
+   "caveats": "Unnormalised PCI-ST."
+  },
+  {
+   "item": "3 mouse PCI across anaesthesia depth",
+   "finding": "Perturbational and spontaneous complexity rise as anaesthesia lightens, within the slow-oscillation regime",
+   "numbers": "32-channel surface arrays; slow oscillations 0.1–1.5 Hz; isoflurane levels 0.1%, 0.34%, 1.16% (as described by Claar 2023)",
+   "n": "not in abstract",
+   "source": "Dasilva et al. 2021 NeuroImage doi:10.1016/j.neuroimage.2020.117415 PMID 33011419",
+   "read": "abstract only; concentrations from Claar 2023 full text",
+   "quote": "Both perturbational and spontaneous complexity increased with decreasing anesthesia levels, in correlation with the decrease in coherence of the underlying network.",
+   "caveats": "No PCI values in abstract; no awake condition."
+  },
+  {
+   "item": "3 cortical slices",
+   "finding": "Slice PCI rises when bistability is reduced pharmacologically, less so with enhanced excitability",
+   "numbers": "none in abstract",
+   "n": "not in abstract (ferret visual cortex slices per MeSH terms)",
+   "source": "D'Andola et al. 2018 Cereb Cortex doi:10.1093/cercor/bhx122 PMID 28525544",
+   "read": "abstract only",
+   "quote": "perturbational complexity can be effectively modulated by pharmacological reduction of bistability and, albeit to a lesser extent, by enhancement of excitability",
+   "caveats": "Values not obtained."
+  },
+  {
+   "item": "4 MAC across species",
+   "finding": "Alveolar anaesthetic concentration roughly constant across mammals; frog similar; mouse 1.3–1.8%, horse 1.3%, human 1.15% isoflurane",
+   "numbers": "11 volatile anaesthetics correlated with body weight; frog isoflurane ED50 1.15 and 1.25% atm (intact, pithed); mouse isoflurane MAC 1.3–1.8%, sevoflurane 3.25%; 10-day-old mice 2.3%; horse isoflurane 1.3%; human MACs enflurane 1.68%, halothane 0.77%, isoflurane 1.15%, sevoflurane 1.71%",
+   "n": "frogs 10; Travis & Bowers species count not in abstract",
+   "source": "Travis & Bowers 1991 Toxicol Ind Health doi:10.1177/074823379100700402 PMID 1776156; Barter et al. 2007 Vet Res Commun doi:10.1007/s11259-007-0077-5 PMID 17237983; Navarro et al. ILAR J doi:10.1093/ilar/ilab016 PMC9236661; equine review PMC3601575; MAK documentation PMC13846507",
+   "read": "Travis and Barter abstract only; other three full text (local)",
+   "quote": "The results indicate that the alveolar concentration necessary to produce anesthesia is approximately constant across species.",
+   "caveats": "No single table across species was opened; values come from different papers with different stimuli. Quasha 1980, Eger and Sonner 2003 tables not obtained. Equine review DOI is truncated in my capture (10.1016/j.cveq.2012...). No elephant, dog, bird, fish or C. elegans value verified."
+  },
+  {
+   "item": "4 MAC, invertebrates",
+   "finding": "Across animals the endpoints need significantly different concentrations; more complex behaviours are more sensitive",
+   "numbers": "none in abstract; fly recordings used 0.6% isoflurane (Cohen 2018); octopus induction 0.5–2.0% v/v isoflurane (Winlow 2018)",
+   "n": "review",
+   "source": "Zalucki & van Swinderen 2016 Conscious Cogn doi:10.1016/j.concog.2016.06.017 PMID 27366985",
+   "read": "abstract only",
+   "quote": "Across animals, anesthesia endpoints such as loss of responsiveness or immobility appear to require significantly different drug concentrations.",
+   "caveats": "Counter-evidence to strict MAC constancy; numbers not in abstract."
+  },
+  {
+   "item": "5 octopus neuron counts",
+   "finding": "~500 million neurons; arms ~350 million; optic lobes 120–180 million; central brain 45–50 million",
+   "numbers": "500 million total; brain 45–50 million; optic lobes 120–180 million; arms 350 million across eight arms; arm share stated as three-fifths",
+   "n": "n/a",
+   "source": "Carls-Diamante 2022 Front Syst Neurosci doi:10.3389/fnsys.2022.840022 PMC8988249; Front Robot AI 2022 doi:10.3389/frobt.2022.862391 PMC9339708",
+   "read": "full text (local), both secondary",
+   "quote": "The central nervous system (CNS) consists of the brain, which with 45–50 million neurons is the smallest component of the nervous system.",
+   "caveats": "Secondary; they cite Young 1963 and Hochner 2004. Hochner 2012 (doi:10.1016/j.cub.2012.09.001) abstract has no numbers and cell.com was 403. 350/500 is 70%, which does not match 'three-fifths'. Both DOIs reconstructed from XML metadata strings; confirm before citing."
+  },
+  {
+   "item": "5 arm autonomy",
+   "finding": "Arm extension can be evoked in arms severed from the brain with near-normal kinematics",
+   "numbers": "none in abstract",
+   "n": "not in abstract",
+   "source": "Sumbre et al. 2001 Science doi:10.1126/science.1060976 PMID 11546877",
+   "read": "abstract only",
+   "quote": "arm extensions can be evoked mechanically or electrically in arms whose connection with the brain has been severed",
+   "caveats": ""
+  },
+  {
+   "item": "5 central control of arms",
+   "finding": "Octopus can guide a single arm to a visually marked goal in a three-choice maze",
+   "numbers": "three-choice maze; no success rates in abstract",
+   "n": "not in abstract",
+   "source": "Gutnick et al. 2011 Curr Biol doi:10.1016/j.cub.2011.01.052 PMID 21396818",
+   "read": "abstract only",
+   "quote": "octopuses can combine peripheral arm location information with visual input to control goal-directed complex movements",
+   "caveats": ""
+  },
+  {
+   "item": "6 octopus sleep (behaviour)",
+   "finding": "Quiet and active sleep alternate; active sleep is periodic and has the highest arousal latency",
+   "numbers": "Quiet sleep median 415.2 s; active sleep median 40.8 s (quartiles 25.8, 52.2 s); 60% of recurrences between 26 and 39 min; 82% of transitions follow quiet sleep. Latency to react to visual stimulus: active sleep median 32.0 s, quiet sleep 6.0 s, alert 4.0 s; Kruskal-Wallis p = 1.30 × 10^-12",
+   "n": "4 Octopus insularis; 180 h 49 min video; arousal tests in 3 animals",
+   "source": "Medeiros et al. 2021 iScience doi:10.1016/j.isci.2021.102223 PMID 33997665 PMC8101055",
+   "read": "full text (local)",
+   "quote": "The highest latency was observed in the ‘Active sleep’ state (median 32.0 s, first quartile 22.5 s, third quartile 38.0 s), followed by the ‘Quiet sleep’ (median 6.0 s",
+   "caveats": "Behaviour only, no neural recording; daytime."
+  },
+  {
+   "item": "6 octopus sleep (neural)",
+   "finding": "Active sleep is homeostatically regulated with raised arousal threshold; LFP resembles waking; quiet sleep shows spindle-like 12–18 Hz events",
+   "numbers": "Active bouts roughly every 60 min, ~1 min long; at 22 °C: 10 ± 3.5 active bouts of 75 ± 28 s and 12 ± 3 quiet bouts of 50.5 ± 16.43 min per 24 h (n = 3, mean ± s.d.); 1 °C warmer shortens interval by ~5 min (R2 = 0.55, n = 243 bouts, 10 animals); 12–18 Hz events up to 1 s; sFL 30-Hz oscillations; rebound after 2 days deprivation P = 0.0065 and 0.0216; stimuli 6, 40, 86 dbV",
+   "n": "arousal threshold 5 animals; homeostasis 6; electrophysiology 9 (Neuropixels)",
+   "source": "Pophale et al. 2023 Nature doi:10.1038/s41586-023-06203-4 PMID 37380770 PMC10322707",
+   "read": "full text (local)",
+   "quote": "In a typical 24-h period at 22 °C animals underwent 10 ± 3.5 active bouts of 75 ± 28 s in duration and 12 ± 3 QS bouts of 50.5 ± 16.43 min in duration",
+   "caveats": "Species Octopus laqueus (from my recollection of the paper; not re-located in text). Arousal-threshold response rates are in a figure and not transcribed."
+  },
+  {
+   "item": "7 cephalopod anaesthesia",
+   "finding": "Ethanol and MgCl2 abolish behaviour and afferent/efferent pallial-nerve signal reversibly; cold seawater, diethyl ether and MS-222 ineffective; isoflurane 0.5–2% works in octopus",
+   "numbers": "Ethanol effective at 1–4% in seawater; MgCl2:seawater 1:3 to 1:1; effect within 5 min; euthanasia 330 mM MgCl2; 1% diethyl ether, 500 mg/L MS-222 and 4 °C seawater ineffective; under MgCl2 neural signal persisted 4–8 min after behaviour stopped. Isoflurane: 0.5% to 2.0% v/v over about 40 min",
+   "n": "cuttlefish 7 per agent; octopus 6 ethanol, 5 MgCl2",
+   "source": "Butler-Struben et al. 2018 Front Physiol doi:10.3389/fphys.2018.00109 PMID 29515454 PMC5826266; Winlow et al. 2018 Front Physiol doi:10.3389/fphys.2018.01147 PMID 30197598 PMC6117391",
+   "read": "both full text (local)",
+   "quote": "Effective doses (those that clearly affected both behavior and neural signal in fewer than 5 min from introduction) varied from 1 to 4% for cuttlefish and octopuses exposed to ethanol",
+   "caveats": "Recording was from the pallial nerve, not the brain; 'loss of consciousness' is an operational definition (loss of efferent signal). Species Sepia bandensis, Abdopus aculeatus, Octopus bocki."
+  },
+  {
+   "item": "8 vertical lobe",
+   "finding": "LTP is present and needed for long-term memory; wiring is fan-out fan-in and feedforward, with almost no feedback",
+   "numbers": "~25 × 10^6 cells; simple amacrines 89.3%, complex amacrines 1.6%; 1.8 × 10^6 input axons; each input on ~12 ± 3.4 simple amacrines; 65 × 10^3 large efferent neurons (Young 1963); amacrine-to-large-neuron convergence ~400:1; reciprocal synapses n=4; one self-recurrent connection (N=1/271); feedback cycles below chance (p<0.05)",
+   "n": "one small EM volume from one Octopus vulgaris lobe; 110 classified cells",
+   "source": "Bidel et al. 2023 eLife doi:10.7554/eLife.84257 PMID 37410519 PMC10325715; Hochner et al. 2003 J Neurophysiol doi:10.1152/jn.00645.2003 PMID 12917390; Shomrat et al. 2008 Curr Biol doi:10.1016/j.cub.2008.01.056 PMID 18328706; Shomrat et al. 2011 Curr Biol doi:10.1016/j.cub.2011.09.011 PMID 22018541",
+   "read": "Bidel full text (local); the other three abstract only",
+   "quote": "The connectivity among neurons in the VL is feedforward; neural activity is transmitted in one direction between populations of neurons without any feedback sub-circuitry among neurites",
+   "caveats": "Authors note extrasynaptic neuromodulation, not in the connectivity analysis, could carry feedback. Shomrat 2008: tetanisation sped short-term learning, transection slowed it, both impaired next-day recall; no numbers in abstract."
+  },
+  {
+   "item": "9 sentience criteria",
+   "finding": "Eight criteria; octopods meet seven at high or very high confidence and criterion 5 at medium",
+   "numbers": "Criteria: 1 nociceptors; 2 integrative brain regions; 3 connections between them; 4 responses affected by local anaesthetics or analgesics; 5 motivational trade-offs; 6 flexible self-protective behaviour; 7 associative learning beyond habituation and sensitisation; 8 valuing anaesthetics or analgesics when injured. Octopod confidence: 1 very high; 2 very high; 3 high; 4 high; 5 medium; 6 very high; 7 very high; 8 high (single study)",
+   "n": "review of over 300 studies (figure from search summary, not from the PDF)",
+   "source": "Birch, Burn, Schnell, Browning, Crump 2021, LSE report, final report November 2021 (PDF from lse.ac.uk; no DOI)",
+   "read": "full text (PDF converted locally)",
+   "quote": "We have either high or very high confidence that octopods satisfy criteria 1, 2, 3, 4, 6, 7 and 8, and medium confidence for criterion 5.",
+   "caveats": "The quote is joined across a line break in the PDF text. Criterion 8 rests on Crook 2021 alone."
+  },
+  {
+   "item": "9 octopus pain experiment",
+   "finding": "Octopuses avoid a chamber paired with acetic-acid injection and prefer one paired with lidocaine only if in pain",
+   "numbers": "0.5% acetic acid, n = 8; avoidance p = 0.003; group difference p = 0.006; lidocaine preference after acid p = 0.005, after saline p = 0.51; group difference p = 0.003; arm nerve activity >30 min after acid, silenced by 2% lidocaine",
+   "n": "8 in the acid group; other group sizes not transcribed",
+   "source": "Crook 2021 iScience doi:10.1016/j.isci.2021.102229 PMID 33733076 PMC7941037",
+   "read": "full text (local)",
+   "quote": "octopuses that received a subcutaneous injection of dilute (0.5%) acetic acid (AA) into one arm (n = 8) showed clear avoidance of their initially preferred chamber",
+   "caveats": "Single training session; Octopus bocki (species from recollection, not re-located)."
+  },
+  {
+   "item": "10 fly anaesthesia",
+   "finding": "In the fly brain low frequencies carry feedback and higher frequencies feedforward; isoflurane preferentially reduces low-frequency feedback",
+   "numbers": "feedback 0.1–5 Hz; feedforward 10–45 Hz; isoflurane 0% vs 0.6%; 14 channels, 8 epochs",
+   "n": "13 flies",
+   "source": "Cohen, van Swinderen, Tsuchiya 2018 eNeuro doi:10.1523/ENEURO.0329-17.2018 PMID 29541686 PMC5846228",
+   "read": "full text (local)",
+   "quote": "For directional connectivity, we found that both FF and FB were reduced, but that for low frequencies isoflurane preferentially reduced FB.",
+   "caveats": "The body text is more qualified than the title: both directions fell. Effect sizes not transcribed."
+  },
+  {
+   "item": "10 fly sleep",
+   "finding": "Flies show at least two sleep stages; a sleep/wake circuit also sets isoflurane sensitivity",
+   "numbers": "7–10 Hz central-brain oscillation in transitional sleep",
+   "n": "not transcribed",
+   "source": "Yap et al. 2017 Nat Commun doi:10.1038/s41467-017-02024-y PMID 29180766 PMC5704022; Kottler et al. 2013 Curr Biol doi:10.1016/j.cub.2013.02.021 PMID 23499534",
+   "read": "Yap full text (local, abstract-level use); Kottler abstract only",
+   "quote": "Sleep in flies thus appears to involve at least two distinct stages: increased oscillatory activity, particularly during sleep induction, followed by desynchronized or decreased brain activity.",
+   "caveats": "No honeybee sleep or anaesthesia source was opened."
+  }
+ ]
+}

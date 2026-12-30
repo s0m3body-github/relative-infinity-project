@@ -210,6 +210,22 @@ The graded study adds frontal deactivation, a lucid state, amnesia, sedation and
 
 In one model the evoked complexity stays near waking in a dream while the loop index falls. The published complexity gives 0.48 against 0.53, a ratio of 0.91. Quarter coupling lies below 0.1 as the derived constraint requires. Doubling a pure transport delay does not raise the index. The index separates lucid from ordinary dreams by a factor of two or more where the complexity differs by under a third. Adverse: a waking state without memory write scores 0.31 to 0.56, and people who cannot form memories are conscious. The normalised complexity rises as the response shrinks and is not usable. The study's own `compare` job failed by our error, as recorded above. [Results](../../foundations/agency/aspect/index/graded_results.json)
 
+**Life-cycle grid collected.** Reduction `ee6d5edb97aa4933a01480db8eb1d490`, 169 jobs completed. Exploratory. The placement of ages and the dose law are our assumptions.
+
+| Placement | Index awake | Collapse dose relative to adult | Published sevoflurane requirement relative to adult |
+|---|---:|---:|---|
+| Adult | 1 | 1 | |
+| 80 years: synapse density 0.875, long fibres 0.55 | 0.74 | 0.62 | 0.56 (76 against 25 years), 0.73 (6% per decade over 51 years) |
+| 1 to 2 years: synapses 1.5, fibres 0.8 to 1 | 1.17 to 1.20 | 1.58 to 1.70 | 0.96 against 25 years, 1.2 to 1.5 against the two adult studies |
+| Synapses 0.64, fibres 0.55 | 0.29 | 0.28 | |
+| Synapses 0.5, fibres 0.55 | 0.14 | 0.08 | |
+
+The old-age dose falls inside the two published values. The childhood dose is too high against the 25-year reference. The adult index falls from 0.50 at 0.65 coupling to 0.035 at 0.4. Adverse: the last two rows apply hippocampal synapse losses of mild dementia to the whole network and give 0.14 to 0.29, although such patients are conscious. The toddler value above the adult is unsupported, since no memory, conduction or neuromodulator development is modelled. [Results](../../foundations/agency/aspect/index/life_results.json)
+
+**Graded dream reports.** [Archive](../../foundations/agency/aspect/index/reports.json). Relative to waking, dreaming sleep reads near 0 on reflective consciousness (Siclari 2013, 7 subjects, figure-read) and 0.03 on rated metacognition (Perogamvros 2017, 69 participants), 0.57 on diversity of experience (Aamodt 2022, one REM report), 1.3 on richness and 0.91 on evoked complexity. The author's range of 0.1 to 0.6 is bracketed by reflection and diversity. Lucid against ordinary dreams differ about eightfold on insight and sevenfold on control (Voss 2013, inconsistent tables). Casarotto's delayed-report labelling and the minimally conscious median of 0.40 are confirmed from the full text. Open for the author before fit-3: which rated dimension the index is meant to track.
+
+**Species.** [Archive](../../foundations/agency/aspect/index/species.json). Neuron counts from worm to elephant, unnormalised complexity in rats and mice under anaesthesia, anaesthetic potency across species and octopus anatomy, sleep and anaesthesia. The octopus vertical lobe is feedforward with feedback cycles below chance (Bidel 2023).
+
 ## Checks and attempts
 
 The first positive-link search failed in all ten rule jobs while writing evidence. The corrected study replaced it. No other job failed. No simulator law, register entry, criterion or public release changed. The local unittest suite was not run, since calculations belong on the cluster and no shared code changed. The pulsar and propagation numbers were copied from arXiv text by automated readers that returned a verbatim quote for each. The 100 Hz wave frequency and the vacuum wavelength of the microwave resonator are our inputs.
