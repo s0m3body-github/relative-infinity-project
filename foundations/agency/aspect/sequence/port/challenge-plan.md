@@ -1,0 +1,7 @@
+# Can a private instruction survive ordinary distraction?
+
+After collecting the reversal results, keep the same device rates and four-phase calendar. Add an independent fair challenge C after the first majority M is committed. Return T = MC whenever the channel accepts a message. The receiver has one latch M and the eventual output block, with no view of C, T, phase or delay reports. Read C as M times the last majority. Test both directions without selecting successful histories.
+
+* Predict no information about C in the last block alone under sign symmetry. With the latch the updating mechanism can transmit almost one bit at the earlier forward settings. No direct input of C to the fixed emitter. Ordinary reports for any fixed gap should preserve the subsequent law, though the physical counts continue to move.
+* Give a rival display its own memory. Let it see M and the intended message T at commitment, use publicly calibrated probabilities and retain one bit over the gap. Try to reproduce the entire permitted record of the updating mechanism using a fixed emitter behind this display. Add one clean witness before the display. This tests where the write occurred.
+* Verify on short experiments with exact probabilities and on the long schedules with bounded rounding. Also charge a new preparation on each trial of the three-probe reset control. The prior, independent challenges, clean readout and calibrated mimic are supplied. Tests identify no subject or fresh fundamental randomness.

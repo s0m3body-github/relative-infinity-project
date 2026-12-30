@@ -4,6 +4,8 @@
 
 This is an experiment on two finite controllers. The [human data](README.md) motivate the question. We did not estimate the controller parameters from those people.
 
+[What if we cannot touch either counter?](port/README.md) A sequence of ordinary messages can expose feedback. Reversing the same delivery opportunities can make identification approach chance.
+
 ## The same record from two different causes
 
 A probe elicits a bit. Both devices increment a zero or a one counter on each emission. At a given horizon each counter is bounded by the number of probes. Both devices use the same known constants $a<b$ and $0<w<1$.

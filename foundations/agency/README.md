@@ -1,5 +1,7 @@
 # From elementary freedom to unified agency
 
+[Does the order of delivery matter?](aspect/sequence/port/README.md) A one-bit reader identified feedback with 99.63% accuracy in a simulated device. Reversing the same delivery times capped even an adaptive reader at 51.23%. A separate display could imitate the late answers.
+
 [Does catching one switch help you catch the next?](aspect/sequence/README.md) Across four experiments the raw increase was 59.32 points. Stable personal and position effects gave 59.13 after conditioning on totals. In the [simulator](aspect/sequence/exchange.md), swapping two counters reveals a difference that every ordinary history misses.
 
 [When does an error provoke a correction?](aspect/choice/distance.md) The size of two false marks predicts the total number of corrections. A controller that reproduces group averages within a point misses how the first later ratings vary with the two displays.
