@@ -1,0 +1,68 @@
+{
+ "title": "Which reading orders the known states best?",
+ "stages": [
+  {
+   "name": "states",
+   "recipe": "agency-index-ranking-run",
+   "grid": {
+    "part": [
+     "awake:0.6",
+     "paralysed:0.6",
+     "amnesia:0.6",
+     "one_hemisphere:0.6",
+     "callosal_cut:0.6",
+     "lucid_dream:0.6",
+     "dream:0.6",
+     "sedated:0.6",
+     "deep:0.6",
+     "seizure:0.6",
+     "noiseless:0.6",
+     "self_loops:0.6",
+     "awake:0.8",
+     "paralysed:0.8",
+     "amnesia:0.8",
+     "one_hemisphere:0.8",
+     "callosal_cut:0.8",
+     "lucid_dream:0.8",
+     "dream:0.8",
+     "sedated:0.8",
+     "deep:0.8",
+     "seizure:0.8",
+     "noiseless:0.8",
+     "self_loops:0.8",
+     "awake:1",
+     "paralysed:1",
+     "amnesia:1",
+     "one_hemisphere:1",
+     "callosal_cut:1",
+     "lucid_dream:1",
+     "dream:1",
+     "sedated:1",
+     "deep:1",
+     "seizure:1",
+     "noiseless:1",
+     "self_loops:1",
+     "awake:1.2",
+     "paralysed:1.2",
+     "amnesia:1.2",
+     "one_hemisphere:1.2",
+     "callosal_cut:1.2",
+     "lucid_dream:1.2",
+     "dream:1.2",
+     "sedated:1.2",
+     "deep:1.2",
+     "seizure:1.2",
+     "noiseless:1.2",
+     "self_loops:1.2"
+    ]
+   }
+  },
+  {
+   "name": "order",
+   "recipe": "agency-index-ranking-score",
+   "after": [
+    "states"
+   ]
+  }
+ ]
+}
