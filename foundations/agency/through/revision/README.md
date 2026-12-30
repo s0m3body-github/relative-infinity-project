@@ -2,7 +2,7 @@
 
 **In this model a learner with noisy observations beats every list of eight connections chosen in advance, even when the list gets perfect readings.** This is a calculation with ideal pairs of spins and classical controllers. It suggests a way to challenge an explanation in which all the usable quantum uncertainty is confined to the occasions when the controller ignores its memory.
 
-[Agency](../../README.md) · [Plan](plan.md) · [Proof and assumptions](proof.md) · [Cost of choosing in advance](inspection.md) · [Reproduction](reproduce.md) · [Human comparison](../../aspect/control/README.md)
+[Agency](../../README.md) · [Plan](plan.md) · [Proof and assumptions](proof.md) · [Cost of choosing in advance](inspection.md) · [Reproduction](reproduce.md) · [Human comparison](../../aspect/control/README.md) · [Many readers](sharing.md) · [What survives a decision?](delay.md)
 
 ## A receiver that can change its mind
 
@@ -40,4 +40,8 @@ At 2.698 the [bound](proof.md) requires at least **0.602** of a fair bit's varia
 
 The calculation concerns the participation of an uncertain event in an internal choice. It does not establish that the outcome was unsettled given the entire universe. A simulator allowed a message about the remote setting reproduces the maximum using prewritten signs. A backup path can also reproduce it after the intended latch has been erased. [The counterexamples](proof.md#how-the-test-can-be-fooled) specify the extra access.
 
-We have no spin experiment with this receiver and no evidence that the controller experiences anything. A [human judgment of control](../../aspect/control/README.md) is a separate observation. Whether the responding parts form one experiencing individual is still open. One useful next challenge is to send the same calibration to two receivers, then test which one can revise the other's commitment after their connection ends. Keep the distinction between copying a record and [assuming a copy of a person](../../aspect/individual.md).
+We have no spin experiment with this receiver and no evidence that the controller experiences anything. A [human judgment of control](../../aspect/control/README.md) is a separate observation. Whether the responding parts form one experiencing individual is still open. Keep the distinction between copying a record and [assuming a copy of a person](../../aspect/individual.md).
+
+## Can several readers share the same success?
+
+[One classical result can serve any number of readers](sharing.md) when they all receive the same question. With two independent requests the best mean falls to 2.414. [Sealing the first answer before drawing the second question](delay.md) separates a device retaining any classical data from one that can still measure a quantum system. With one hidden reversal the noisy receiver reaches 2.253 against the perfect classical-record ceiling of 2.236. Four reversals erase that advantage.
