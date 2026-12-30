@@ -1,0 +1,3 @@
+# End-to-end replay
+
+Check the earlier 1,160 comparisons, the retained failure of the first detour certificate and all seven new studies. Recompute the link error products using the opposite vote count and the three betting-factor budgets using high-precision logarithms. Propagate actual hidden gates, signs and delivery errors to the trial score. Compare a quiet nonleaking device, a mark reversal, an overwrite, classical write and a bypass that receives a copy of the gate. Use both rounded designs. Keep calibration hardware and measurement labels separate. The sign of the reverse-path optical offset must agree in the independent state-vector and operator computations. Preserve each failed attempt and its original inputs.

@@ -1,0 +1,5 @@
+# Does an independent probe ever work for one of the first questions?
+
+For each earlier classical prior take the union of the two capped CHSH scores and a cut on either first setting. At a cut, conditional on the committed sign the whole joint state must admit a mixture of states in each of which the wire and the distant station have a product marginal. The rest of the late memory can purify that marginal. This covers an independent probe even with a bypass, and any wholly classical continuation. A separable marginal alone is weaker. Test the latter separately with a correction key.
+
+Keep the three old normalized means and add the product of the two local signs on a logical match. Try L=(1-d)a+b m+c o+d h. Balance the first two caps. Bound the third for the entire distant angle and both choices of setting. Use the same distant outcome and keep the early sign independent of the hidden gate. Vary b and d, include the old two-cap plane, distant sign noise, uniform background and two noisy reports. Find a rounded design to verify independently, including any sensitivity to bad trials. No experiment has yet used these new settings.

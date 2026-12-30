@@ -1,0 +1,5 @@
+# Rounded comparison and stress tests
+
+Use one fixed strength of 0.8201 for the score that includes the matched product. Use b = 0.184, c = d = 0.697650877, first weight 1-d and ceiling 1.38442046. For a visibility model unknown in advance use 0.8212, b = 0.206, c = 0.694776480, d = 0, ceiling 1.40438796. Check the ceilings with rational upper bounds in 8,192 distant-angle intervals. The settings follow the exploratory scan. Choose the statistic before collecting data.
+
+Retain the earlier 32 links, four reversals, 360 probes and all three randomized arms. Distinct addresses within a delivery, fresh draws for each action and the same residual calibration imply correlated errors. Use the complete earlier distribution. Compare 1, 3, 5 and 7 deliveries, whole-launch noise on the distant sign, uniform replacement and independent sign errors. Test 1% axis reversal or a conditional unit allowance of 0.001 separately. A measured preparation visibility alone is insufficient. Report the fractions of all launches assigned to each contrast, including controls and defaults.

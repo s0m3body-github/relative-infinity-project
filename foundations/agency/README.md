@@ -1,5 +1,7 @@
 # From elementary freedom to unified agency
 
+[Did the quantum signal cross the tested path?](through/revision/after/joint/path/README.md) A spare spin can imitate a private reversal. A hidden exchange of the two axes adds a test against independent probes even when another quantum path remains available. A shared correction bit limits what the observed state can establish about individuality.
+
 [A hidden change to the travelling spin](through/revision/after/joint/README.md) separates devices that give identical ordinary probabilities. A second reader given the same spin and record can still reproduce a single reader. The [measured photon histories](through/revision/after/joint/photons.md) also constrain which discrepancies can come from the source alone.
 
 [Two decisions on the same preparation](through/revision/after/README.md) tests what survives the first answer. A mixture with a Bell violation at only one stage per component can reproduce seven printed photon pairs. A [masked physical record](through/revision/after/protocol.md) gives a stricter test.

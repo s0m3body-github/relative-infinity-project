@@ -1,0 +1,3 @@
+# A second restriction on a detour
+
+The first bound left the matched local product unconstrained except by one and by the joint sign triangle. At b=0.24 and d=0.25 it failed the proposed ceiling. Preserve the failed comparison. The matched local product involves a Z measurement on the wire and the opposite contribution uses X with the same memory observable. Their anticommutation gives another disk. Combine it with the original disk, product-state restriction and a split of the sign triangle. Revisit the failed settings and the entire b grid. Verify the product restriction against complex qubit states, including entangled probe ancillas. Keep the 0.8218 strength, the old three losses and both one-sided failures.

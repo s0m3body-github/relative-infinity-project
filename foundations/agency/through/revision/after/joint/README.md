@@ -2,6 +2,8 @@
 
 The first reader commits an action. A second reader receives a physical mark and a surviving quantum system. A distant station supplies one result for both comparisons. **Recording every outcome still allows two very different devices to look identical.** A private reversal of the travelling spin separates a concrete pair of them.
 
+The [next experiment](path/README.md) shows how a spare spin can duplicate that reversal. It tests a private exchange of the axes against a wider class of routes.
+
 [Earlier problem](../README.md) · [Derivation](bound.md) · [Proposed experiment](protocol.md) · [Measured photon histories](photons.md) · [Reproduction](reproduce.md)
 
 ![Visibility thresholds by first strength, and predicted change under a hidden spin reversal](comparison.svg)
