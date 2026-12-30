@@ -1,5 +1,7 @@
 # From elementary freedom to unified agency
 
+[Does catching one switch help you catch the next?](aspect/sequence/README.md) Across four experiments the raw increase was 59.32 points. Stable personal and position effects gave 59.13 after conditioning on totals. In the [simulator](aspect/sequence/exchange.md), swapping two counters reveals a difference that every ordinary history misses.
+
 [When does an error provoke a correction?](aspect/choice/distance.md) The size of two false marks predicts the total number of corrections. A controller that reproduces group averages within a point misses how the first later ratings vary with the two displays.
 
 [Does explaining a false answer change later ratings?](aspect/choice/README.md) In two randomized experiments, people asked to explain moved further toward false feedback on average a week later. A stored revision and a reconstruction at the time of the question can give exactly the same answers.

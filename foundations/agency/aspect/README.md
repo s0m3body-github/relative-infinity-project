@@ -1,6 +1,6 @@
 # Can experience be part of a world without improving its performance?
 
-[Agency](../README.md) · [Study plan](protocol.md) · [Model](model.py) · [Exact results](aspect.json) · [Assumptions](inventory.json)
+[Agency](../README.md) · [Study plan](protocol.md) · [Model](model.py) · [Exact results](aspect.json) · [Assumptions](inventory.json) · [Ordered human reports](sequence/README.md) · [Counter exchange](sequence/exchange.md)
 
 **Hajduch's starting point is first-person experience.** An account of the whole world should make room for the fact that somebody experiences it. An account of behavior can be accurate while leaving that question open. The proposed subject could experience the very process that thinks and chooses, with no second force acting on the body and no additional success on any task.
 

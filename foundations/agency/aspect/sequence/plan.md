@@ -1,0 +1,11 @@
+# Does a first detection change what follows?
+
+Retrospective test on [Taya et al. (2014), Figure 2A](https://doi.org/10.1371/journal.pone.0108515.g002). We read the paper and saw the figure before formulating the comparison. The article reports 27 detections among 160 trials and mentions a verbal report. The plotted marks appear to give 26. Check the figure by a separate pixel extraction and keep the discrepancy. Do not assign the verbal report to a person.
+
+1. Reconstruct the five successive concurrent detection bits for each participant. Exclude later recollections. Keep the 20 zero rows. Check both paper counts and conditional proportions by trial. Try adding a single hit at every zero. Report the full range and the subset retaining 12 ever-detecting people.
+2. First allow each position its own detection probability, common to independent participants. Count the probability of at most the observed number of people ever detecting conditional on all five column totals.
+3. Main control. Allow a stable personal log odds plus a separate increment for each of the five positions with independent outcomes given these propensities. Condition on both sets of margins. Enumerate labelled matrices exactly. The primary statistic is the pooled difference in detection rates after a previous hit versus no previous hit, upper tail. At fixed margins this is equivalent to the lower tail of the number of opportunities after the first hit. Report the expected contrast too.
+4. Check adjacent hit pairs (upper), span from first through last hit (lower), and forward minus reverse opportunities (lower). Keep the reverse-history control. These secondary checks have no multiplicity correction. Validate against brute force on small tables. Test sensitivity to a single added hit on the primary comparison and adjacency.
+5. The schedule was fixed, the faces randomized. No participant was randomized to having made a report. A deviation from the main control cannot alone identify a change of memory. A non-rejection cannot establish absence of change.
+
+The [source](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0108515) is a separate experiment from [the display task](../choice/README.md). Nothing in these tests equates a spoken or typed detection with all conscious awareness.

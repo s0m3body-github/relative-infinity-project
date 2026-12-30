@@ -1,0 +1,39 @@
+{
+  "scope": "Conditional analysis of ordered mismatch reports, followed by two interventions on explicit finite controllers.",
+  "predecessor": "../inventory.json",
+  "related": [
+    "../choice/inventory.json",
+    "../../uncertainty/sealed.md"
+  ],
+  "contracts": [
+    "plan.md",
+    "paths-plan.md",
+    "carry-plan.md",
+    "swap-plan.md",
+    "mirror-plan.md"
+  ],
+  "dependencies": {
+    "preparation": "Fixed schedules from Taya et al. and the first two experiments each of Marchant et al. and Grassi et al. Experiments treated independently. Published figure and separate OSF data releases.",
+    "calibration": "No fitted control rates for the margin tests. Common log odds slopes conditional on the specified blocks for image similarity. Simulator rates and priors are chosen examples.",
+    "apparatus": "Verbal, typed or button report according to task. Separate simulated emitter, two bounded counters, independent outputs given current rate, timed exchange and an external majority reader. Clock and exact arithmetic supplied.",
+    "corrections": "Preserve the 26 versus 27 discrepancy, both readings of uncertain codes, the reverse-order and following-image failures, groupings and actual positions. Tests are exploratory.",
+    "special_cases": "Independent fixed types versus an updating mixture predictor. One-device optimality assumes equal weights, complementary rates, a single law-preserving count rewrite and no other readout. Two-device design assumes independent preparations and a common schedule.",
+    "resources": "Two counts including redundant total, a timed switch, stored rate constants and conditional probability mechanism. The majority receiver has work storage and a one-bit latch between blocks. Energy and latency are uncalibrated."
+  },
+  "replacement": {
+    "candidate": "Remove the causal return from the two report counters and initialize a fixed rate once.",
+    "survives": "All ordinary output histories. For the symmetric one-device exchange either block alone still agrees. With two devices, continuations without their labels still agree.",
+    "fails": "A reader retaining the association across the exchange distinguishes the two specified devices for separated rates and informative block lengths.",
+    "remaining": "No verified replacement in the physical simulator. No controlled operation on human memory and no identification of openness or experience."
+  },
+  "records": [
+    "order.json",
+    "paths.json",
+    "carry.json",
+    "joint.json",
+    "swap.json",
+    "mirror.json"
+  ],
+  "verified_removals": [],
+  "measurement_register_change": false
+}

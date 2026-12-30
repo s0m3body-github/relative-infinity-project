@@ -46,6 +46,8 @@ An obvious error can exert less influence if it is more often corrected. This ex
 
 ## A sharper experiment
 
+[Five experiments with actual presentation order](../sequence/README.md) now test the relationship between successive reports. A large raw difference survives even when the reports are rearranged subject to each person's total and each position's total. The following intervention remains open.
+
 Randomize the first display's depth. Hold the second display fixed and record presentation order. An item-local correction rule predicts no change in correction of the second display. A persistent increase in suspicion predicts more second corrections after a larger first discrepancy. Include an unchanged second display to measure false alarms. Then independently randomize whether the first delayed question asks for the original mark or the current judgment. Record the first response before asking the other question.
 
 [Salti et al.](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0108579) examined memory of choices after a second rating and discuss the difficulty of identifying which process changed first. Their task differs from the false-display experiment. Here the archive contains current judgments at two delays, with no separate recall of the original mark. Nor does it isolate the effect of having been asked again minutes later. Updating a retained mark and reconstructing a judgment can still agree under every ordinary read of this controller.
