@@ -8,22 +8,19 @@
 
 Fix known points first. Fit the candidates. Then read what the fit says about systems nobody can vouch for.
 
-| Anchor | Required value | Status |
+**Freezing rule, 31 December 2026.** Anchors go into a dated file before any candidate is scored against them. A later change opens a new fit with a new name. Results keep the name of the fit they were scored against. The current file is [fit-2](anchors-fit-2.json). On 30 December the anchors moved twice while candidates were being scored. Those moves and the studies scored under each set are in the file's history. Everything scored before the freeze is exploratory.
+
+| Anchor in fit-2 | Required value | Source |
 |---|---|---|
-| Average human, awake | 1. This sets the scale and is no maximum. Individuals, ages and conditions may lie above or below. We read it as the average healthy adult. | Fixed, 30 December 2026 |
-| Dreaming | A range, about 0.1 to 0.6, depending on the dream. The author first gave at most 0.1 and widened it the same day. Within an ordinary dream there is no sensation of continuous consciousness. | Fixed by the author from his own experience, 30 December 2026 |
-| Empty vacuum | 0 | Fixed |
-| Deterministic processor | At most a small tolerance. We do not know that it is exactly zero. | Fixed, relaxed the same day |
+| Average healthy adult human, awake | 1. Sets the scale and is no maximum. | Author |
+| Empty vacuum | 0 | Author |
+| Deterministic processor | At most a small tolerance | Author |
+| Dreamless sleep and general anaesthesia | Low, below every dreaming value | Author |
+| Dreaming | 0.1 to 0.6 | Author's own retrospective report. One subject. The weakest anchor. |
 
-Higher primates are the only systems the author accepts as known to be conscious. No value is imposed on any other configuration of matter. A language model with a quantum sampler stays undecided. It is a system to read off after the fit.
+Higher primates are the only systems the author accepts as known to be conscious. A language model with a quantum sampler, the cerebellum, a macaque and a single cell are read off after the fit.
 
-One positive anchor fixes only the scale. Two zeros exclude candidates that count noise with no loop or loops with no noise. They cannot choose among the remaining forms. The following graded points use the same substrate and are our proposal, awaiting the author's decision.
-
-| Proposed point | Why it discriminates |
-|---|---|
-| Dreamless sleep and general anaesthesia in the same brain, low. **Accepted by the author.** | Synaptic noise persists. Only the return through long loops changes. |
-| Cerebellum, low contribution | More neurons than the cortex and mostly forward wiring. |
-| Macaque, comparable to human | The one other accepted class. |
+**Ordered observations with outside ground truth.** The published perturbational complexity gives a ladder across the same substrate: anaesthesia and dreamless sleep at or below 0.31, minimally conscious patients at a median of 0.40, ketamine 0.43, REM sleep 0.48 and wakefulness 0.53 (Casarotto 2016). Two-way communication inside verified REM sleep shows perception of new input, working memory, computation and volitional reply in lucid dreams, with correct answers on 29 occasions across 6 of 36 individuals in four laboratories (Konkoly 2021). That is the only dream evidence that is not retrospective. It requires lucid episodes to rank above ordinary dreaming. It does not grade ordinary dreams. The cerebellum holds most of the brain's neurons and people born without one are conscious. That argument is standard in the integrated information literature (Tononi; Koch and colleagues 2016), which we read in abstract only. [Brain states](calibration.json) · [Lesions](lesions.json) · [Dreaming](dreaming.json)
 
 ## What counts, as refined by the author
 
@@ -33,7 +30,7 @@ The author accepted anaesthesia and dreamless sleep as calibration points on 30 
 
 **Published measurements for those points.** The cortical response to a magnetic pulse has complexity 0.55 ± 0.05 awake. It falls to 0.24 ± 0.02 in dreamless sleep and to 0.23 to 0.28 under propofol, xenon and midazolam. Awake, the response travels several centimetres and lasts over 300 ms. Unconscious, it stays local and short. Dreaming sleep (0.48) and ketamine (0.43) stay near the awake range although the person does not respond. Intermediate sedation gives 0.39. A person without a cerebellum, which holds 69 of 86 billion neurons, is conscious. [Values, quotes and sources](calibration.json)
 
-These points constrain the form. A candidate must fall when long-range return is cut at unchanged local noise. It must stay high in dreaming and under ketamine. It must give the cerebellum little weight despite its cell count. The complexity scale has no zero for an unconscious brain, so we use these points as ordered constraints and not as target numbers. The length-weighted study is [loops.py](loops.py).
+These points constrained the form in fit-1: fall when long-range return is cut at unchanged local noise, stay high in dreaming and under ketamine, give the cerebellum little weight. The second was withdrawn when the author fixed dreaming. The complexity scale has no zero for an unconscious brain, so we use these points as ordered constraints and not as target numbers. The length-weighted study is [loops.py](loops.py).
 
 ## Candidates
 
@@ -47,11 +44,15 @@ A fourth factor asks whether the flip changes a coarse, lasting state. The toy s
 
 ## Limits
 
-The index is a property of the substrate. Replacing open outcomes by a stored tape leaves every record unchanged and sets the index to zero. Under purely unitary dynamics the source term needs a stated rule for what makes an outcome open. Keep that rule symbolic. A chaotic medium such as weather returns its own disturbances and may score above zero. The anchors do not forbid that.
+**What the index adds to the published complexity.** The perturbational complexity index is published, clinically validated and needs no quantum indeterminacy. It satisfies every fit-1 constraint. Replacing open outcomes by a stored tape leaves every record unchanged and sets this index to zero. The two measures can therefore differ in only two places. One is a deterministic simulation of a brain, which scores high on complexity and zero here. No measurement decides that case. It is the premise of the index and not a result. The other is the author's dreaming anchor, which rests on one retrospective report. On every case with outside ground truth, this index has not yet been shown to predict anything the published complexity does not.
+
+**Weather.** A chaotic medium such as weather returns its own disturbances and may score above zero. Fit-2 leaves this undecided before scoring. No candidate is selected or rejected on its weather score in this fit, and every candidate must report it. The author decides before fit-3 whether a clearly positive value disqualifies a form.
+
+Under purely unitary dynamics the source term needs a stated rule for what makes an outcome open. Keep that rule symbolic.
 
 ## Dreaming against the published complexity
 
-The author's dreaming range of 0.1 to 0.6 only partly agrees with the perturbational complexity index, which gives REM sleep 0.48 against 0.53 awake. The index therefore cannot be a function of that measure alone. REM sleep moves from the high group of ordered constraints to an anchor near the floor. Candidates must now separate waking from dreaming with intact cortical loops in both. Two physical differences are open hypotheses: the loop through action, world and sensation is cut in a dream, and loops that close through stored memory over long times are absent. Both count length in duration as well as in steps.
+The author's dreaming range of 0.1 to 0.6 only partly agrees with the perturbational complexity index, which gives REM sleep 0.48 against 0.53 awake. The index therefore cannot be a function of that measure alone. REM sleep moved from the high group of ordered constraints to the author's range. Candidates must now separate waking from dreaming with intact cortical loops in both. Two physical differences are open hypotheses: the loop through action, world and sensation is cut in a dream, and loops that close through stored memory over long times are absent. Both count length in duration as well as in steps.
 
 ## The supply never sleeps
 

@@ -1,0 +1,99 @@
+{
+ "name": "fit-2",
+ "frozen": "2026-12-31",
+ "rule": "Anchors are frozen in a dated file before any candidate is scored against them. A later change opens a new fit with a new name and a new file. Results keep the name of the fit they were scored against. A candidate is never credited across fits.",
+ "anchors": [
+  {
+   "system": "Average healthy adult human, awake",
+   "value": 1,
+   "source": "Author, 30 December 2026. Sets the scale, no maximum."
+  },
+  {
+   "system": "Empty vacuum",
+   "value": 0,
+   "source": "Author, 30 December 2026."
+  },
+  {
+   "system": "Deterministic processor",
+   "value": "at most a small tolerance, not fixed numerically",
+   "source": "Author, 30 December 2026."
+  },
+  {
+   "system": "Dreamless sleep and general anaesthesia, same brain",
+   "value": "low, below every dreaming value",
+   "source": "Author, 30 December 2026."
+  },
+  {
+   "system": "Dreaming",
+   "value": [
+    0.1,
+    0.6
+   ],
+   "source": "Author's own retrospective report, one subject. Weakest anchor. See within_dream."
+  }
+ ],
+ "rules": [
+  "The supply of open outcomes is fixed by the material. No candidate may explain a state by changing the noise."
+ ],
+ "ordered_observations": [
+  {
+   "ladder": "Perturbational complexity, maximum per subject (Casarotto 2016, doi:10.1002/ana.24779)",
+   "order": [
+    "propofol 0.26, xenon 0.23, NREM 0.25, midazolam 0.30 (all at or below 0.31)",
+    "minimally conscious patients, median 0.40, 36 of 38 above 0.31",
+    "ketamine 0.43",
+    "REM sleep 0.48",
+    "healthy wakefulness, median 0.53 (0.39 to 0.70)"
+   ],
+   "use": "Ordered comparison for states with behavioural ground truth. Intermediate propofol sedation 0.39 lies between."
+  },
+  {
+   "within_dream": "Konkoly 2021 (doi:10.1016/j.cub.2021.01.026, PMID 33607035): two-way communication in polysomnographically verified REM sleep, 36 individuals, correct answers on 29 occasions across 6 individuals, four laboratory groups.",
+   "use": "The only dream evidence that is not retrospective. It shows perception of novel input, working memory, computation and volitional reply inside lucid REM. A candidate must place such episodes above ordinary dreaming. It does not grade ordinary dreams."
+  },
+  {
+   "lesions": "Hemispherectomy and callosotomy preserve consciousness. Bilateral tegmental brainstem lesions, deep anaesthesia and generalized tonic-clonic seizures abolish it.",
+   "use": "Ordered constraints, see lesions.json."
+  }
+ ],
+ "undecided_before_scoring": [
+  {
+   "system": "Chaotic classical medium such as weather",
+   "status": "Not an anchor in fit-2. No candidate is selected or rejected on its weather score in this fit. Every candidate must report it. The author decides before fit-3 whether a clearly positive weather value disqualifies a form."
+  },
+  {
+   "system": "Deterministic simulation of a brain",
+   "status": "Zero by construction when its open outcomes come from a stored tape. No measurement decides this. It is the premise of the index, not a result."
+  },
+  {
+   "system": "Language model with a quantum sampler, cerebellum, macaque, single cell",
+   "status": "Read off after the fit."
+  }
+ ],
+ "history": [
+  {
+   "name": "fit-0",
+   "anchors": "awake 1, vacuum 0, deterministic processor 0",
+   "change": "Processor relaxed to almost 0 by the author the same day, before any score."
+  },
+  {
+   "name": "fit-1",
+   "anchors": "fit-0 plus low anaesthesia and dreamless sleep. We added 'stays high in dreaming and ketamine' from the published complexity.",
+   "scored": [
+    "agency-index-loops",
+    "agency-index-modules",
+    "agency-index-lesions"
+   ],
+   "change": "After the modules scores (dreaming analogue 1.02 for every form) the author set dreaming to at most 0.1 from his own experience. That removed our constraint. Then, while agency-index-states was running and before its scores were read, he widened dreaming to 0.1 to 0.6."
+  },
+  {
+   "name": "fit-2",
+   "anchors": "this file",
+   "scored_before_freeze": [
+    "agency-index-states was scored against 'dreaming at most 0.1' and is exploratory for fit-2",
+    "agency-index-graded and agency-index-life were designed before the freeze and are exploratory"
+   ],
+   "note": "A range of 0.1 to 0.6 is wide. The states study spans 0.015 to 0.64 by one free core gain, so meeting it is weak evidence."
+  }
+ ]
+}
