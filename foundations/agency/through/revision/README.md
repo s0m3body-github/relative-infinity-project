@@ -45,3 +45,5 @@ We have no spin experiment with this receiver and no evidence that the controlle
 ## Can several readers share the same success?
 
 [One classical result can serve any number of readers](sharing.md) when they all receive the same question. With two independent requests the best mean falls to 2.414. [Sealing the first answer before drawing the second question](delay.md) separates a device retaining any classical data from one that can still measure a quantum system. With one hidden reversal the noisy receiver reaches 2.253 against the perfect classical-record ceiling of 2.236. Four reversals erase that advantage.
+
+[Did the same preparation support both decisions?](after/README.md) A mixture of devices that each exceed two at only one stage can reproduce seven reported pairs of photon scores with fitted output errors. A weighted comparison, a private change to the stored mark and a physical replacement of the remaining spin challenge this explanation.

@@ -1,0 +1,9 @@
+# A fixed budget and a test valid at any stopping time
+
+Use the [masked request](latch-plan.md). Choose independently with equal probability among keeping both resources, overwriting the first mark and making a classical record of the complementary measurement before discarding the spin. Draw the assignment after the first commitment and before the secret flip and new request. Keep all heralded trials. Include the undisclosed-return control separately. For each nominated design test the ceiling using kept trials. Also compare the second scores of keep versus overwrite and keep versus write using the randomized arms. For a joint claim require all three tests. Allocate 1/300 per test and bound the simultaneous miss probability by 0.1. Permit arbitrary earlier history when the current trial obeys the corresponding conditional mean bound. Allow a symbolic conditional fraction of completely uncontrolled trials per arm. Show an attack if the timing premise fails. Include fair defaults after unannounced loss in the power model only.
+
+Compare the one-third weight at strength 0.8 with the same-preparation test at weight 0.4 and at the best ideal point found on the preceding grid. Keep the two-reversal and four-reversal primary cases. Vary seven learner errors, a perfect reading, primary signal visibility, mark error, adversarial allowance and the finite budget. Freeze each target before use. This is design work with no actual rejection. No switching designs in response to observed trials.
+
+## Correction after the power calculation
+
+The original test assumed the four-reversal primary design still worked with a 0.01 adverse shift of the unit score. Its actual gap was only 0.006252. A larger run cannot compensate for this shift. Keep the adverse case and compare the finite budget at 0.001 to the clean budget. The design and score calculation stay unchanged.

@@ -1,5 +1,7 @@
 # How much quantum uncertainty reaches a complete feedback loop?
 
+[Did the same preparation support both decisions?](revision/after/README.md) A weighted score tests whether both Bell violations must occur within some common part of the preparation. Seven published pairs still fit a mixture.
+
 [Calibration, memory and a later spin](revision/README.md) tests whether the same preparations can require both a responsive controller and a conditionally unpredictable input. The learner also faces a rival with perfect readings.
 
 [Did the same circuit use a returning signal twice?](relay/README.md) shows why even all paired histories can miss persistent use. Switching commands closes the gap only under extra conditions. [Mouse spikes](relay/opto.md) test a separate timing prediction.

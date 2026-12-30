@@ -1,0 +1,3 @@
+# What needs a second calculation?
+
+Reconstruct all six studies with the old deadlines and matched triples. Keep the failed one-percent expectation in the historical record. Verify every selection probability at all counts of wrong signs by fixing the selected set first. Check stopping budgets at higher precision and the one-setting classical alternative by a supporting tangent. Determine the continuous weight balancing the two single-stage endpoints, compare it with the original 0.419 design and retain the latter unchanged. Check the first sign, second sign and both replacement conditions on the same budget. Challenge the replay with a damaged value. Plot the published pairs and the same-preparation comparison without pooling experiments.
