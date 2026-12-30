@@ -1,0 +1,38 @@
+{
+  "title": "Measure three matched histories with one travelling sign and test independent replacement",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-relaymeter-run",
+      "grid": {
+        "part": [
+          "tests",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-relaymeter-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

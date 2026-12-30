@@ -1,5 +1,7 @@
 # Study-specific instructions
 
+For [repeated use of a returning signal](../foundations/agency/through/relay/runs.md), use the scheduled agency-relayverify replay. Keep the 72-controller groups, all adaptive second commands, fresh and reused masks, latched switch, both source assumptions, mouse unit intersections, delayed templates and adverse timing direction. The archive cannot resolve the identity of a returning input.
+
 For [ordered quantum counts](../foundations/agency/through/counting/runs.md), use the scheduled agency-countingcheck replay. Keep the one-use restriction, isolated Bell partners, every-word tolerance, exact basis transparency, original controller checks, signed numerical errors and the two missed order targets in the risk study. Compare an average error with the worst error on the same inputs. Count failure and coherent return have separate scores.
 
 For [recording a calculation while preserving its coherent return](../foundations/agency/through/imprint/runs.md), use the scheduled agency-imprintcheck replay. Keep the two-contact sign audit, blind disturbance, reference isolation, empty visible block, endpoint, phase and order controls. Separate count success from joint and local returns. The travelling meter has a different tolerance. Preserve the earlier fifteen observer studies.

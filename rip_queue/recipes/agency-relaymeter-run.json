@@ -1,0 +1,39 @@
+{
+  "title": "Measure three matched histories with one travelling sign and test independent replacement",
+  "description": "Measure three matched histories with one travelling sign and test independent replacement",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate the matched preparations and adverse controls",
+      "module": "foundations.agency.through.relay.meter_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

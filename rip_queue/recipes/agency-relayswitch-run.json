@@ -1,0 +1,33 @@
+{
+  "title": "Test two switched commands against latched gates and ordinary source entropy",
+  "description": "Test two switched commands against latched gates and ordinary source entropy",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate the matched preparations and adverse controls",
+      "module": "foundations.agency.through.relay.switch_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

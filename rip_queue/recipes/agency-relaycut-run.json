@@ -1,0 +1,31 @@
+{
+  "title": "Separate an effective delayed change from an equally strong cancellation",
+  "description": "Separate an effective delayed change from an equally strong cancellation",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate the matched preparations and adverse controls",
+      "module": "foundations.agency.through.relay.cut_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

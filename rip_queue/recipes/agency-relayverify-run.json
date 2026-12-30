@@ -1,0 +1,42 @@
+{
+  "title": "Replay the five response studies and challenge the bound from separate frequencies",
+  "description": "Replay the five response studies and challenge the bound from separate frequencies",
+  "memory_class": "light",
+  "datasets": [
+    "agency-rebound"
+  ],
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate the matched preparations and adverse controls",
+      "module": "foundations.agency.through.relay.verify_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}

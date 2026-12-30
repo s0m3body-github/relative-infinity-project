@@ -2,6 +2,8 @@
 
 [Hajduch’s interpretation and the uniqueness of an individual](aspect/individual.md) · [Movie test and replay](duration/movie.md) · [What the recordings could detect](validation/README.md) · [Four proofs awaiting human review](../../repo/publication/diligence/papers/agency-proofs.md)
 
+[Did the same circuit use a returning signal twice?](through/relay/README.md) Two populations have identical ordinary responses and different uses of feedback. The mouse comparison preserves a failed timing prediction.
+
 [Can time replace access to a quantum reference?](through/counting/README.md) determines the count precision at which a travelling meter can preserve almost all the coherence. Average success can conceal a device that never listens.
 
 [What does it cost to keep a record?](through/imprint/README.md) tests whether an observer can audit the operations that occurred while preserving a later coherent use. A blind disturbance can reproduce the entire signal channel of an informed observer.

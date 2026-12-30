@@ -1,0 +1,32 @@
+{
+  "title": "Test two switched commands against latched gates and ordinary source entropy",
+  "stages": [
+    {
+      "name": "trials",
+      "recipe": "agency-relayswitch-run",
+      "grid": {
+        "part": [
+          "tests",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ]
+      }
+    },
+    {
+      "name": "review",
+      "recipe": "agency-relayswitch-score",
+      "grid": {},
+      "after": [
+        "trials"
+      ]
+    }
+  ]
+}

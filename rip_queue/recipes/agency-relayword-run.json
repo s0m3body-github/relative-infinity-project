@@ -1,0 +1,30 @@
+{
+  "title": "Search for persistent return missed by all paired response histories",
+  "description": "Search for persistent return missed by all paired response histories",
+  "memory_class": "light",
+  "parameters": {
+    "part": {
+      "type": "choice",
+      "choices": [
+        "tests",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "default": "tests"
+    }
+  },
+  "steps": [
+    {
+      "name": "Evaluate the matched preparations and adverse controls",
+      "module": "foundations.agency.through.relay.word_study",
+      "args": [
+        "{part}"
+      ]
+    }
+  ]
+}
