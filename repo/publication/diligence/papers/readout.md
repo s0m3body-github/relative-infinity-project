@@ -1,5 +1,7 @@
 # Can we afford to detect the effect?
 
+**At 92% visibility and 99% independent efficiency the flag test needs 30,000 trials on our grid for one layout.** The [rate comparison](rate.md) works through the four-node preparation time and the [rectangle](rectangle.md) covers the possible boost directions using two assignments. The 30 million case below illustrates how the cost grows near the threshold.
+
 [Loss theorem and definitions](loss.md) · [Trial design](readout.py) · [29 forecasts](readout.json) · [Tests](test_readout.py)
 
 **No verified €10,000 build yet.** The relevant efficiency is per prepared trial. A high fidelity calculated only after detecting all four photons does not supply that efficiency. For example, [Zhang et al.](https://arxiv.org/pdf/1610.00232#page=3) select fourfold coincidences. Their fidelity cannot be substituted for white-noise visibility or for the probability of successful delivery.
@@ -54,7 +56,7 @@ At 90% visibility and 99% efficiency the flag test rejects at 24,003,605 wins ou
 ## Conditions before spending money
 
 * Require an independently characterized source, measured conditional efficiencies, multipair and dark-count controls, and a definition of every trial before the setting choices. The [Excelitas family brochure](https://www.excelitas.com/assets/productcategory/document/single-photon-counting-modules-family-brochure.pdf) lists component efficiencies. Even a pair of 70% end-to-end late channels would fail the setting-guess check here. This screen does not exclude other architectures or give a complete price quotation.
-* [Bancal et al., Appendix E](https://arxiv.org/pdf/1110.3795#page=10) explain the missing-setting protocol. Transferring measured marginals to the hypothetical isolated configuration requires independence from advance knowledge of which measurement will be skipped. Establish the possible orderings and collection points before interpreting a change in a triple as a usable signal. The eight orientations for an unknown frame require separate coverage and a joint power design. Our table covers one orientation. No spacetime certification is claimed.
+* [Bancal et al., Appendix E](https://arxiv.org/pdf/1110.3795#page=10) explain the missing-setting protocol. Transferring measured marginals to the hypothetical isolated configuration requires independence from advance knowledge of which measurement will be skipped. Establish the possible orderings and collection points before interpreting a change in a triple as a usable signal. This table covers one orientation. The [joint design](rate.md#stay-off-the-threshold) compares the eight squares and the two role assignments. No hardware timing certification is claimed.
 * A violation would challenge the joint premises of that class of finite-speed models. It would leave instantaneous order, the origin of uncertainty and experience undecided. The [ordinary light bench](../../../../foundations/agency/through/photons/bench.md) can test a different claim about feedback. It supplies no cluster state.
 
 ~~~sh

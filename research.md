@@ -12,6 +12,8 @@ Measured time compares physical changes. A reunion, two successive pulses or a t
 
 **Hajduch’s interpretation of consciousness makes a stronger commitment.** Starting from his own experience and the premise that experience requires free-will capacity, he concludes that the world cannot be wholly predetermined. He proposes that the quantum uncertainty participating in a person’s ongoing choices is constitutive of that individual’s uniqueness. Reproducing memories, skills or response probabilities would leave the [identity of the experiencing subject](foundations/agency/aspect/individual.md) unaccounted for. This interpretation has no extra observational prediction in the present laws.
 
+Prioritizing open alternatives is a research choice. A deterministic system can still deliberate, and that deliberation can cause what it does. The simulator keeps both cases. We can ask [which physical process produces a report about a decision](foundations/agency/aspect/reports.md) without assuming that answering the question explains why the process feels like anything.
+
 **Relative Infinity™ seeks the smallest consistent physical mechanism that can produce the observed world, including the apparatus by which its inhabitants discover it.** Compare alternatives on the same initial conditions, observations and allowed interventions. Count the cost of the law, initial information, precision, communication and physical memory. Simplicity can depend on the class of experiments. Keep competing explanations when their costs trade off.
 
 ## Does an objective universe require an objective present?

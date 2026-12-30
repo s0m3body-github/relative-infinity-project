@@ -1,5 +1,9 @@
 # From elementary freedom to unified agency
 
+[How could an experience enter a report about it?](aspect/reports.md) Three reports about a single action can separate two physical mechanisms that agree under every single intervention. Both mechanisms work with predetermined inputs.
+
+[Which inputs changed the same decision?](coordination/README.md) Two populations pass the same three-input test 75% of the time. In one, changing any input alone reverses the answer on every trial. In the other this never holds for all three inputs at once. [Why does it feel like being me?](aspect/perspective.md) keeps the first-person question separate.
+
 [Hajduch’s interpretation and the uniqueness of an individual](aspect/individual.md) · [Movie test and replay](duration/movie.md) · [What the recordings could detect](validation/README.md) · [Four proofs awaiting human review](../../repo/publication/diligence/papers/agency-proofs.md)
 
 [Did the same circuit use a returning signal twice?](through/relay/README.md) Two populations have identical ordinary responses and different uses of feedback. The mouse comparison preserves a failed timing prediction.

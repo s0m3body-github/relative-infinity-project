@@ -8,6 +8,8 @@
 
 [Why does it feel like being me?](perspective.md) separates the first-person question from uniqueness and asks when a system would need to investigate its own control.
 
+[How does an action get into a report?](reports.md) compares a controller that consults one record with another that can use all three. Two reads of the same decision can uncover a difference invisible to every single probe. This tests a causal route to an answer.
+
 ## What is assumed and what follows?
 
 Let $C$ mean that a subject experiences an episode, $F$ that the subject has the capacity for free choice during it, and $O$ that some relevant internal alternative remains physically open given the complete preceding world and fixed inputs. Hajduch proposes
@@ -55,6 +57,12 @@ $$
 The result follows because closed slots have zero conditional variance, open slots have variance $p(1-p)$, the two conditional decision probabilities are $p$ and $1-p$, and $R=1$. The product is one choice of scale. These axioms do not specify a unique scale.
 
 At fixed $0<p<1/2$, increasing $\lambda$ makes more choices genuinely open while preserving all ordinary statistics. Disconnecting the external display preserves $W$. Blocking the write and holding memory fixed gives $R=0$. Filtering the disturbance before $Y$ gives $U=0$. With $p=1/2$, even an open source has $D=0$. Raw unpredictability can be maximal while the register has lost distributional control. If every isolated random event is to rank above every deterministic process, that ordering can be kept for **openness** alone. Requiring a consequential loop restricts which openings enter $W$.
+
+## What a deterministic alternative keeps
+
+Choosing to study open alternatives gives one hypothesis research priority. It gives up generality if we exclude deterministic alternatives at the outset. Deliberation can be the physical cause of an action even when the preceding state determines both. Change the evidence available before deliberation and the same deterministic rule can produce a different action. That intervention compares different preparations. Openness asks whether several outcomes remain possible from **one complete preparation**. A [compatibilist](https://plato.stanford.edu/entries/compatibilism/) can accept the causal point and reject the requirement of openness for free will.
+
+Observers can disagree about a common event. Agreement can provide evidence of access to the same event, subject to shared errors. Agreement plays no role in making that event real. The [report study](reports.md) treats the emitted command and the claims about it as distinct events within one history.
 
 ## Identical behavior, different assignments
 

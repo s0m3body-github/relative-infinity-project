@@ -2,7 +2,9 @@
 
 [Cluster test](cluster.md) · [Conditional CHSH control](tolerance.md) · [Power and cost](readout.md) · [Ternary programs](loss.py) · [Bound and construction](flags.py)
 
-**Keep the identity of the detector that missed.** At 90% white-noise visibility and 99% independent efficiency at each site, fair replacement gives $T=5.993171$, below six. The same triples with erasure flags force at least **0.05058 percentage points** of change in some receiver probability in the comparison class below. This is a theoretical lower bound on competing models. Quantum theory predicts no such signal. No experimental data enter this calculation.
+**Keep the identity of the detector that missed.** At 92% visibility and 99% independent efficiency, the flagged triples force a change of **1.707 percentage points** in some receiver probability in the comparison class below. [Trial counts and preparation rates](rate.md) show how the cost rises at the threshold.
+
+At 90% white-noise visibility and the same efficiency, fair replacement gives $T=5.993171$, below six. The same triples with erasure flags still force **0.05058 percentage points** of change. This is a theoretical lower bound on competing models. Quantum theory predicts no such signal. No experimental data enter this calculation.
 
 ## What is compared
 

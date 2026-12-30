@@ -2,7 +2,9 @@
 
 [Experience premise](README.md) · [Individual continuity](individual.md) · [Action and return](../recognition/return.md)
 
-A fingerprint may distinguish one individual from every other. It leaves unexplained why anything feels like being that individual. Even an account of how a person identifies their own hand would leave that question open.
+**A controller that trusts a perfect echo can do worse than guessing.** Keep both indicators exactly as they were and switch the load behind them. The same controller now gets the load right **1 time in 8**, down from 7 in 8. Guessing gives 4 in 8. The controller learned a reliable way of finding its echo, then relied on a relationship that the new wiring broke. [See the controls below](#what-happened-on-stored-inputs).
+
+That error is measurable. Why anything feels like being the one who acted is a separate question. A fingerprint may identify the actor uniquely and leave the question untouched.
 
 ## Does one world have to pick one person?
 
@@ -12,11 +14,19 @@ Keep the last three. Give up the first in List's strong sense. When Martin says 
 
 [Vincent Conitzer](https://arxiv.org/abs/2008.13207) argues for connecting a privileged present and a privileged subject. Try a world with one common update and two local observers. The update number could be shared while the origin of each action depends on the local body. A dynamics that picked out one time slice would still need a separate rule to pick one of those bodies. This example separates bookkeeping choices. It gives no account of why there is a feeling in either body.
 
+### How this fits the simulator
+
+For each preparation and realized history the simulator generates every observer’s local record from the same events. List’s §3.1 answer fits that design. It lets us write down both speakers’ reports without selecting a privileged speaker. The design by itself cannot decide whether those records leave something out of reality.
+
+The [physical study](../coordination/README.md) asks which inputs can change a decision. The [interpretation](README.md) adds a condition on what could experience it. It excludes a fully predetermined subject by assumption. It gives no sufficient condition for feeling, no rule that picks one subject and no reason why either speaker asks the question. A successful prediction of control earns no evidence for that extra premise.
+
 ## When does a report count?
 
 Take another person's testimony seriously. Record what they report, with the conditions for attention, recall and communication. Keep the report distinct from its proposed cause. Under the [matched experiment](../validation/README.md#what-follows-from-the-interpretation), changing the origin of the choices leaves the joint law of every accessible report unchanged. Every report with positive probability then has likelihood ratio one for the two origins. Asking “why me?” is itself such a report. The openness premise received no test here.
 
 The clockwork person is a cost of the interpretation. It would deny experience even to a wholly predetermined speaker giving the same account. Discarding that speaker's evidence solely because the thesis requires the verdict, then counting the remaining agreement as support, would be circular. Keep the inference rule fixed across preparations or give independent evidence for changing it. [Kleiner and Hoel's substitution argument](individual.md#what-if-two-systems-give-the-same-report) explains the conflict if predictions are disjoint.
+
+[How does a report get produced?](reports.md) compares three readings of one command and tests competing routes to a statement about it. A common cause, an additional physical influence and one process described from two perspectives have different explanatory commitments. The question of why anyone feels anything remains open.
 
 ## A question a machine could need to ask
 
