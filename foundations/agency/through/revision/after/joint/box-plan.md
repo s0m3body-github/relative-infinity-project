@@ -1,0 +1,3 @@
+# Between the optical settings
+
+The exclusions held at the printed settings and sampled extremes. Check the continuous range before extending that conclusion. Use the fixed ideal instrument, an arbitrary common two-qubit input, the same ±0.005 angle perturbations and two printed errors plus 0.005 per reading. Keep the four independent sign choices of the experiment as in the table. Tie opposite signed settings at opposite angles and leave exact rotations unchanged. Use six relevant continuous variables. The final X-path angle for CHSH never enters an observed value, since that subset has only witness measurements. Cover any remaining boxes conservatively. Do not turn this rounding challenge into a measured systematic budget.

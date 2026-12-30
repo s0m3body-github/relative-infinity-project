@@ -1,0 +1,5 @@
+# Adverse case for the split score
+
+The split plane for the two capped scores missed the one-request writer on all 204 active examples. Add this rival. Seek a common supporting plane through the two older points with perfect matched score and a third point that uses a classical continuation for just one request. Check whether their convex mixture hits the symmetric visibility ray, and if so whether it reproduces the matched first and second signs as well. If the third point is outside the segment needed, retain the inequality only. Keep the trials with independent requests. Test whether the same score can be estimated with less range by changing how the first term is counted after commitment. Include a worst-case allowance for timing exceptions, and the ideal and 99% forecasts.
+
+In the optical study, the calibrated model misses three changes with the first sign. Test whether a general source bias could explain them. Use linear constraints on the unnormalized filtered moments, including all printed errors. Report exclusion only for the assumptions actually tested. Unknown systematics can change this result.

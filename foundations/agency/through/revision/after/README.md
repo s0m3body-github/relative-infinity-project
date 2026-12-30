@@ -2,6 +2,8 @@
 
 Two readers examine a system in sequence. Both can score above the usual Bell limit of two. **The high scores can come from different preparations.** There is a way to challenge this explanation using the same two averages and a common distant result.
 
+The [full-record follow-up](joint/README.md) keeps the matched and opposite requests separate. It gives a more tolerant test, an explicit imitation of every probability and a hidden intervention that distinguishes those devices.
+
 [Agency](../../../README.md) · [Earlier deadline](../delay.md) · [Derivation](bounds.md) · [Photon evidence](photons.md) · [Experiment and cost](protocol.md) · [Reproduction](reproduce.md)
 
 ## A counterexample using published measurements
