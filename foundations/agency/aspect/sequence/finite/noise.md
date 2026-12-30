@@ -30,6 +30,8 @@ Buy the largest likelihood ratios first, in descending order of $k$, fractionall
 
 For $e>0$ the simpler bound $q\le(s/e)^L p$ also follows. At fixed $L$ a device matching the original fixed disposition under these **noisy** ordinary returns must therefore lose the ability to reverse long majorities as $m$ grows. Under that disposition $p=2u_m(1-u_m)$, where $u_m$ is the majority error at agreement rate $7/8$. Noiseless calibration alone gives no such assurance. At $e=0$ the upper bound becomes $1-(1-r)^L(1-p)$.
 
+[How much independence do we need?](../ordering/degree.md) The next study preserves even the complete fault histogram and every conditional pair. It also gives a [blind intervention](../ordering/probe.md) that avoids calibrating spontaneous faults.
+
 ## A test with finite observations
 
 For $e=1\%$, $r=1/4$, $L=32$, a device capable of at least **99%** commanded reversals must reverse at least **0.28190%** of the time on its own. This is a necessary condition on a claimed capability. It does not show that a reversing device is controllable.

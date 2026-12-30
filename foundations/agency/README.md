@@ -1,5 +1,7 @@
 # From elementary freedom to unified agency
 
+[Can a controller discover when its actions matter?](aspect/sequence/ordering/README.md) A simulated controller learned which return times worked. Shuffling its flags preserved the number of requests but dropped success from 99.24% to 10.27%. A [29-trial test](aspect/sequence/ordering/probe.md) can detect a response while leaving the ability to steer it unresolved.
+
 [Can forgetting restore the ability to change?](aspect/sequence/finite/README.md) Capping a simulated memory raised identification from 50.85% to 99.63% on the same reversed schedule. A separate [three-symbol device](aspect/sequence/finite/symbol.md) can retain a command indefinitely while matching every ordinary report.
 
 [Does the order of delivery matter?](aspect/sequence/port/README.md) A one-bit reader identified feedback with 99.63% accuracy in a simulated device. Reversing the same delivery times capped even an adaptive reader at 51.23%. A separate display could imitate the late answers.
