@@ -196,6 +196,20 @@ The graded study adds frontal deactivation, a lucid state, amnesia, sedation and
 
 **Second outside review, 31 December 2026.** Accepted in full. The complexity ladder is split into rows with behavioural ground truth and rows that rest on delayed report (REM, ketamine). The fit-2 file gains a constraint derived before scoring: the unconscious brain below 0.1 of waking, about five times sharper than the published complexity. Serial awakenings (Siclari 2013, 2017) enter as a within-stage ordered observation. Priority moves to pinning the dreaming value with graded many-subject data. A transcription of rated dream scales by stage is out. The reviewer could not second the minimally conscious median of 0.40. Our archive has it from the full text with range 0.27 to 0.55. We have not confirmed the Casarotto figure legend wording ourselves.
 
+**Graded states collected.** Corrected reduction `e4b4051f841a48e49e393f944d1ae1d8`, 32 runs. Exploratory, designed before the fit-2 freeze. Ranges are over core gains 0.45 to 0.8, relative to waking.
+
+| State | Loop index | Evoked complexity |
+|---|---:|---:|
+| Dream, frontal module quiet | 0.04 to 0.45 | 0.66 to 0.92 |
+| Dream, frontal module active | 0.15 to 0.51 | 0.84 to 1.00 |
+| Lucid dream, memory write on | 0.91 to 0.95 | 0.97 to 1.00 |
+| No memory write, world loop on | 0.31 to 0.56 | 0.90 to 1.00 |
+| Half coupling | 0.06 to 0.41 | 0.21 to 0.49 |
+| Quarter coupling | 0.002 to 0.004 | 0.11 to 0.16 |
+| Awake, world delay doubled | 0.94 to 1.00 | 0.95 to 0.99 |
+
+In one model the evoked complexity stays near waking in a dream while the loop index falls. The published complexity gives 0.48 against 0.53, a ratio of 0.91. Quarter coupling lies below 0.1 as the derived constraint requires. Doubling a pure transport delay does not raise the index. The index separates lucid from ordinary dreams by a factor of two or more where the complexity differs by under a third. Adverse: a waking state without memory write scores 0.31 to 0.56, and people who cannot form memories are conscious. The normalised complexity rises as the response shrinks and is not usable. The study's own `compare` job failed by our error, as recorded above. [Results](../../foundations/agency/aspect/index/graded_results.json)
+
 ## Checks and attempts
 
 The first positive-link search failed in all ten rule jobs while writing evidence. The corrected study replaced it. No other job failed. No simulator law, register entry, criterion or public release changed. The local unittest suite was not run, since calculations belong on the cluster and no shared code changed. The pulsar and propagation numbers were copied from arXiv text by automated readers that returned a verbatim quote for each. The 100 Hz wave frequency and the vacuum wavelength of the microwave resonator are our inputs.
