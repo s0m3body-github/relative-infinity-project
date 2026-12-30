@@ -13,6 +13,8 @@ $$
 
 The supremum here is for four stations. The lower endpoint comes from the [linear cluster](cluster.md#the-linear-cluster-and-white-noise). [Steven W. Jones’s research memorandum, section on universal bounds](https://github.com/stevenwarejones/forced-signaling/blob/main/paper/main.tex) gives the upper bound $(\sqrt2-1)/2$ and conjectures the lower endpoint is exact. The construction below improves that upper bound. **The conjecture remains open.** No new experimental data or expert sign-off are involved.
 
+A [separate implementation](reader.md) reproduced the three benchmark minima. Its 766 climbs began at selected positive inputs. The [bounds for imperfect measurements](tolerance.md) address one family of targets. Neither closes the gap above.
+
 ## 1. A local table for each early record
 
 Fix an early setting tuple and outcome record of positive probability. Condition the quantum table on that record. Write $E_{yz}$ for its $BC$ sign correlators. The single-station means $m_y,n_z$ must be preserved. In each context the four probabilities are

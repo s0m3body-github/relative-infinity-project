@@ -1,0 +1,95 @@
+{
+  "checks": {
+    "clock": {
+      "lines": [
+        "  a=0.6000  |chi(nu,nu)-1| at nu=0.05, 0.1: 4e-15, 7e-15",
+        "  a=1.0000  |chi(nu,nu)-1| at nu=0.05, 0.1: 1e-13, 6e-14",
+        "  a=1.2988  |chi(nu,nu)-1| at nu=0.05, 0.1: 5e-13, 6e-14",
+        "  a=0.6000  K formula -1.4705865 solver -1.4705865   T formula -40.80517 solver -40.80516",
+        "  a=0.8500  K formula -0.9971554 solver -0.9971554   T formula -6.86396 solver -6.86396",
+        "  a=1.0000  K formula -0.9541178 solver -0.9541178   T formula -3.38741 solver -3.38741",
+        "  a=1.2988  K formula -1.4705865 solver -1.4705865   T formula -1.78015 solver -1.78015",
+        "  a=1.4500  K formula -3.1809195 solver -3.1809195   T formula -2.56572 solver -2.56573",
+        "  matched pair: dT=39.025019  dJ=2.760419  predicted limiting slope sqrt(dJ/dT)=0.265960",
+        "  k=0.16: the two clocks agree again at slope nu/k = 0.262432",
+        "  k=0.12: the two clocks agree again at slope nu/k = 0.263975",
+        "  k=0.08: the two clocks agree again at slope nu/k = 0.265077",
+        "  extrapolated to k=0: 0.265960"
+      ],
+      "versions": {
+        "mpmath": "1.3.0",
+        "numpy": "1.26.4",
+        "scipy": "1.16.3"
+      }
+    },
+    "detectors": {
+      "lines": [
+        "  at 45 degrees, without random numbers: selectors differ 0.43399, sign product changes 0.13679, record changes 0.28539",
+        "  project: record changes 0.28559 and 0.28524(22), sign product changes 0.13694"
+      ],
+      "versions": {
+        "numpy": "1.26.4"
+      }
+    },
+    "onebit": {
+      "lines": [
+        "  one bit captures exactly half of the first improvement in 40 of 40 random cases (exact fractions, first useful deadline 3-5)",
+        "  no gain at the claimed threshold c=(1+v^2)/2, up to 12 hints: True"
+      ],
+      "versions": {
+        "numpy": "1.26.4"
+      }
+    },
+    "photons": {
+      "lines": [
+        "  all 65,536 decision rules on counts 0-3, five pairs of means: threshold formula exact within 6e-15"
+      ],
+      "versions": {
+        "numpy": "1.26.4"
+      }
+    },
+    "reversal": {
+      "lines": [
+        "  3000 devices with one forward action: probe fidelity 0.547-0.967, formula (3-Re h)/4 off by at most 9e-16, joint return 1/2 within 3e-16",
+        "  extreme device h=+1: fidelity 0.500",
+        "  extreme device h=-1: fidelity 1.000"
+      ],
+      "versions": {
+        "numpy": "1.26.4"
+      }
+    },
+    "signs": {
+      "lines": [
+        "  identity N' = s(2-P): holds",
+        "  identity H' = -2wL - s(3p-P/2): holds",
+        "  identity split of D2: holds",
+        "  identity 3p-P/2 as a quadratic in P: holds",
+        "  identity G' (terms in L cancel): holds",
+        "  identity (J/K)' = -D2/(2 s^3 N^2): holds",
+        "  identity ((T-J)/K)' = -D4/(8 s^5 N^2): holds",
+        "  F' <= -s(78w+3+2N): True   G' <= -s(6w+3/2+2N): True",
+        "  smallest D2 2.106 (project's lower bound 1.652), smallest D4 55.319 (49.393)"
+      ],
+      "versions": {
+        "mpmath": "1.3.0",
+        "numpy": "1.26.4",
+        "sympy": "1.14.0"
+      }
+    },
+    "stations": {
+      "lines": [
+        "  linear cluster: minimum forced signal 10.3553 points (project 10.3553)",
+        "  Bancal et al. example: minimum forced signal 1.2587 points (project 1.2587)",
+        "  Pauli counterexample: minimum forced signal 9.1749 points (project 9.1749)",
+        "  30 of 4000 random graph-state set-ups also force a signal and join the starting points",
+        "  766 climbs from perturbed starting points: best 10.3553390593 points, conjectured ceiling 10.3553390593; 746 climbs reach it, 0 exceed it"
+      ],
+      "versions": {
+        "numpy": "1.26.4",
+        "scipy": "1.16.3"
+      }
+    }
+  },
+  "python": "3.12.16",
+  "source_sha256": "8e9bfe4b21d6b1575eb1f8962253847dc52c7aa81ed05b65ac47dade243b6b75"
+}

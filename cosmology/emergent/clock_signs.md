@@ -43,7 +43,7 @@ $$
  >1/8+1-10/9>0.
 $$
 
-At $s=0$ the first term is strictly positive. For $P<1$ we have $a>\sqrt{2}>\pi/3$, so $s>3/4$, $L\ge a\pi^2/8>a$ and $N<1+2a<3a$. Thus $sL>N/4$. Also $C_4\ge s^2(2-P)>s^2$ and $3p-P/2>-1/4$. The second term alone exceeds $s^2N/4$, which covers the possible negative contribution of the last term. This proves $D_2>0$ including the other endpoint.
+At $s=0$ the first term is strictly positive. For $P<1$ we have $a>\sqrt{2}>\pi/3$, so $s>3/4$, $L\ge a\pi^2/8>a$ and $N<1+2a<3a$. Thus $sL>N/4$. Also $C_4\ge s^2(2-P)>s^2$ by the definition of $C_4$. Since $p\ge p_*>1/12$ by §1 and $P<1$, we have $3p-P/2>3/12-1/2=-1/4$. The second term alone exceeds $s^2N/4$, which covers the possible negative contribution of the last term. This proves $D_2>0$ including the other endpoint.
 
 ## 3. The temporal numerator
 

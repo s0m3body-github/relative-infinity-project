@@ -11,6 +11,8 @@
 | [Sharp photon envelope](../../../../foundations/agency/through/photons/bound.md) | `7ee83237652aa9283f5361a7ec1eddd81148c79f41c34aef061bc1eb808e4123` | Pending |
 | [Clock signs](../../../../cosmology/emergent/clock_signs.md) | `fcec5a4694493a5c58b9cfc834796c077c5bbf4307b93e208f4fadcea37d225f` | Pending |
 
+**30 December 2026.** The [supplied machine check](reader.md) used the same four file digests at public revision `0fe7672e`. Since then [§2 of the clock proof](../../../../cosmology/emergent/clock_signs.md#2-the-spatial-numerator) has made the $p_*$ step explicit. The new clock digest is `59b2a2797ab92f185737a093159e95fc4f3a0c57beedc9f387f5a84333f33a33`. The table preserves the original review inputs. The shortest first assignment for a probability reader is question 2 below. Derive the optimum before opening the proof or replay log.
+
 ## First pass
 
 1. **Reversal.** Require complete replacement of a qubit by the maximally mixed state for every input operator. Hold the forward isometry on the blank subspace fixed, vary its unitary extension and use each device's own inverse. Derive the attainable balanced probe fidelities and joint blank returns when the decision is retained. Identify the outputs the inverse needs. Check what fails for a single prescribed inverse.

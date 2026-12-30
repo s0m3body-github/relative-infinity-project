@@ -15,6 +15,20 @@ The first-person premise is that experience exists. The further assumptions are 
 
 Equal answers do not disprove uniqueness. Different answers do not prove it either. There is no requirement that two people must eventually make different decisions.
 
+## Could a perfect forecast count against this view?
+
+Two otherwise identical clocks are already different physical objects. The distinctive claim here is stronger. In Hajduch’s interpretation a completely predetermined clockwork person would have no experience, even if they gave the same reports.
+
+[Scott Aaronson, *The Ghost in the Quantum Turing Machine*](https://arxiv.org/pdf/1306.0159) (§§2.5, 3.2–3.4 and 9) connects copying and personal identity to limits on prediction. His proposed “freebits” carry uncertainty about initial quantum states that an outsider cannot reduce to a single probability distribution. The proposal needs that uncertainty to reach decisions. A demonstration that people are as probabilistically predictable as computers with random inputs would undermine it. No-cloning alone supplies neither the uncertain initial conditions nor their amplification.
+
+Here an outsider could know the probability of the next outcome exactly, say $1/4$, while the complete prior world still leaves that outcome unsettled. Conversely a fixed, hidden ticket can defeat a particular forecaster. **Even perfect probability forecasts cannot decide openness in this model.** A failed forecast can challenge a stated physical mechanism. Ordinary records cannot falsify the experience premise in the [matched experiment](../validation/README.md#what-follows-from-the-interpretation).
+
+## What if two systems give the same report?
+
+[Kleiner and Hoel, *Falsification and consciousness*](https://doi.org/10.1093/nc/niab001) (Definition 3.1 and Lemma 3.3) distinguish what a theory predicts from what an investigator infers about experience. If a replacement preserves the basis for the inference and makes the predicted experiences disjoint, the same inference must disagree with at least one prediction. They also consider strict dependence, which can make a test circular, and intermediate possibilities.
+
+Our [trial weight](README.md#identical-behavior-different-assignments) changes from $0$ to $3/8$ at fixed ordinary records. **Treating those numbers as distinct experienced states and trusting the same report rule in both systems would create exactly that conflict.** The current calculation supplies neither a way to measure the hidden preparation from those records nor a map from the weight to what one person feels. The necessary condition excludes experience in the closed system. It allows either possibility in the open one. Those predictions overlap. This example establishes a limit on inference. A universal substitution result would require more.
+
 ## What could the simulator test?
 
 Start with **one** physical process. Transfer a specified record to a separate apparatus. Vary what continues to interact with the source, who receives subsequent evidence and whether either can still affect the other. Compare performance and intervention responses under the same future inputs. The target is how far the consequences of an individual's choices travel. The experiment grants no access to a subject label.

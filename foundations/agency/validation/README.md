@@ -10,6 +10,16 @@ Consider two mechanisms with the same probability law for the full accessible re
 
 There are two different reasons this can happen here. [Attributing experience](../aspect/README.md) to an existing physical history changes no readings in these equations. Separately, a table of predetermined inputs and fresh draws can generate the same records at the allowed ports. An observer with access to a previously hidden register would pose a different problem. First-person experience is a premise in Hajduch’s interpretation. A statistic computed from a report is not a measurement of that premise.
 
+**How different would the records have to be?** Suppose an additional claim assigns opposite binary labels to two mechanisms. Let $d$ be the total variation distance of their *complete* accessible record laws $P_0,P_1$ under the same protocol. If a report rule returns one with probability $f(R)$, its two error rates satisfy
+
+$$
+e_0+e_1=1-(\mathbb E_1 f-\mathbb E_0 f)\ge 1-d.
+$$
+
+Equality holds for the event where the record is more likely under mechanism one. Claiming 90% accuracy in each mechanism requires $d\ge0.8$. For identical records at least one error is at least 50%. More generally, if numerical assignments differ by $h$, integrate the triangle inequality over the common mass $1-d$. The larger mean absolute error is at least $h(1-d)/2$. For the [trial weight](../aspect/README.md#identical-behavior-different-assignments) this recovers $3/16$ when $d=0$.
+
+These are requirements on any proposed report rule. The [interpretation](../aspect/individual.md#what-if-two-systems-give-the-same-report) does not predict that an open system necessarily has an experience. A test would need a further prediction and a reason to trust its independent readout on both preparations.
+
 ## What does the EEG statistic measure?
 
 Fix a direction. Let $Y$ be the next sign of a bipolar voltage change, $H$ its preceding two signs, and $X$ the most recent other-channel sign. For fixed trained predictors $f(Y|H)$ and $g(Y|H,X)$ let $P$ describe the test samples. Adding and subtracting the logs of the corresponding true conditional probabilities gives, in bits,

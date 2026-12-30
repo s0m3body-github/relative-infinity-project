@@ -126,6 +126,8 @@ The sign-change estimates below give **one Monte Carlo standard error in percent
 
 The review supplied six rounded means without trial records. Its SE is inferred from the stated size and proportion. Differences assume independent runs and divide by the square root of the sum of their variances. We keep the runs separate. In our [new replay](pair_check.py), 11,417,258 of 40,000,000 pairs changed at least one sign. All four correlations were within 1.27 Monte Carlo standard errors of their exact targets. The `local` fit in the results refers to the first-candidate rule.
 
+A [separate integration](../../diligence/papers/reader.md) over candidate directions at 45° gives 28.539% for a change in at least one sign and 13.679% for a change of the sign product. The integration uses a fixed grid. Its discretization error has yet to be bounded.
+
 ## Reproduction
 
 From the repository root with Python 3.12 and NumPy, run
