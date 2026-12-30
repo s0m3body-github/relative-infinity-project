@@ -8,7 +8,7 @@
 
 [Why does it feel like being me?](perspective.md) separates the first-person question from uniqueness and asks when a system would need to investigate its own control.
 
-[How does an action get into a report?](reports.md) compares a controller that consults one record with another that can use all three. Two reads of the same decision can uncover a difference invisible to every single probe. This tests a causal route to an answer.
+[How does an action get into a report?](reports.md) compares a controller that consults one record with another that can use all three. Two reads of the same decision can uncover a difference invisible to every single probe. This tests a causal route to an answer. The [choice-blindness comparison](choice/README.md) asks what changes when people have to give reasons. The [sealed-tape theorem](../uncertainty/sealed.md) sets the limit on conclusions about openness.
 
 ## What is assumed and what follows?
 

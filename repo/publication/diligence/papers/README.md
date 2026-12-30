@@ -15,6 +15,8 @@ Read the [prior-art comparisons](literature.md) and use the [unsigned review she
 
 [The supplied cross-check](reader.md) covers the clocks, the three agency proofs, Particle Love and the four-station examples. The [test at 80% visibility](tolerance.md#a-fixed-sample-test) shows what a receiver can still detect when the model can hide every signalling contrast.
 
+[Four-station technical note](network-note.md) gives the two-assignment timing argument, explains how link faults of equal fidelity can reverse the verdict, and lists the measurements needed to assess a network.
+
 [Missed detections](loss.md) change the question again. Saving which detector missed can restore a nonzero bound. The [trial score](readout.md), [four-node rates](rate.md) and [two-assignment geometry](rectangle.md) separate statistical power, the preparation bottleneck and timing assumptions.
 
 ## Reproduce the checks

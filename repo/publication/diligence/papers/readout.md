@@ -1,10 +1,10 @@
-# Can we afford to detect the effect?
+# How many complete trials would detect the effect?
 
 **At 92% visibility and 99% independent efficiency the flag test needs 30,000 trials on our grid for one layout.** The [rate comparison](rate.md) works through the four-node preparation time and the [rectangle](rectangle.md) covers the possible boost directions using two assignments. The 30 million case below illustrates how the cost grows near the threshold.
 
 [Loss theorem and definitions](loss.md) · [Trial design](readout.py) · [29 forecasts](readout.json) · [Tests](test_readout.py)
 
-**No verified €10,000 build yet.** The relevant efficiency is per prepared trial. A high fidelity calculated only after detecting all four photons does not supply that efficiency. For example, [Zhang et al.](https://arxiv.org/pdf/1610.00232#page=3) select fourfold coincidences. Their fidelity cannot be substituted for white-noise visibility or for the probability of successful delivery.
+**Count heralded preparations and characterize their errors together.** See the [two timing assignments and link diagnostic](network-note.md). The relevant efficiency is per prepared trial. A high fidelity calculated only after detecting all four photons does not supply that efficiency. For example, [Zhang et al.](https://arxiv.org/pdf/1610.00232#page=3) select fourfold coincidences. Their fidelity cannot be substituted for white-noise visibility or for the probability of successful delivery.
 
 ## A target for a less efficient detector
 

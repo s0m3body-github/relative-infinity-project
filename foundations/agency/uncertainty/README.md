@@ -14,11 +14,7 @@ The most useful question for an embedded observer is **where could the informati
 
 ## A limit on any finite classical test
 
-Suppose ordinary experiments can interact only through specified ports. At each step a stochastic device computes a transition from its current state, the received inputs and a fresh independent draw. Prepare all the needed draws in a concealed store instead. Use the same transition in response to each actual input. Couple both descriptions to the same sequence of draws. By induction the states, records and next questions agree step by step even for feedback chosen from earlier records. Additional observers with the same collective access cannot separate these laws. Each allowed policy has the same distribution in both models.
-
-For finite outcomes one can use input-dependent cumulative probabilities and a stored uniform variate per draw. Exact arbitrary real variates need not have finite binary encodings. For a finite tree of finite alternatives an alternative exact construction samples a contingent table with its stipulated distribution. For fair binary choices one stored bit per possible live draw on the path is enough. An isolated list of answers to **one** policy is insufficient if a different question changes the response law. Respect the causal topology of the original implementation. A central sampler of joint outcomes does not automatically implement separated local measurements.
-
-This construction moves the uncertainty into a distribution of initial preparations. It does not explain that distribution. An observer restricted to those ports cannot settle whether one individual future was already determined. A deterministic machine with an independently justified resource bound is a much more exposed claim.
+**[Sealed-tape theorem and the exact cost of a uniform seed](sealed.md).** One hidden source can match every allowed adaptive intervention, including choices made in response to earlier answers. Its store must remain inaccessible and supply fresh positions on repeats. The proof preserves the original causal connections. It also shows how to test a specific proposal by limiting its resources or opening a new port.
 
 ## What makes the question experimentally different?
 

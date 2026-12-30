@@ -2,7 +2,7 @@
 
 [Trial score](readout.md) · [Two assignments](rectangle.md) · [Model](rate.py) · [Tests](test_rate.py) · [Computed rates and powers](rate.json)
 
-**At 92% cluster visibility and 99% independent efficiency, plan for 30,000 trials per assignment.** The [two-assignment geometry](rectangle.md) would require **6.85 usable four-station preparations per hour** over a full year. This is a target conditional on the timing and statistical assumptions below. None of the cited platforms demonstrates the whole combination. We have no verified €10,000 build.
+**A one-year run needs 6.85 usable four-station preparations per hour at the target quality.** At 92% global cluster visibility and 99% independent efficiency the [two assignments](rectangle.md) take 30,000 trials each on the tested grid. Even granting perfect storage and preparation yield, a parallel star with the Delft pair rate on each link takes about **11.3 years** for both assignments on one network. None of the cited platforms demonstrates the joint rate, error and separation requirements. The [short technical note](network-note.md) spells out what to measure.
 
 A usable herald announces a suitable preparation **before** the settings. Count every scheduled trial after that announcement, including missed detections and wrong signs. A source must deliver enough trials, enough correlation *on those same trials*, and the required separation. Optimizing each figure on a different run gives no feasibility certificate.
 
@@ -36,7 +36,7 @@ With unlimited storage this is $6y\lambda/11$. With very short storage it approa
 | 1 hour | 0.40825 | 6.29 |
 | Unlimited | 0.60744 | 6.28 |
 
-These are optimistic examples with $y=1$. The last row still takes about 2,058 days for **one** 30,000-trial series at that link speed. Rates for unequal paths, dead time, decay during storage, swaps, feed-forward, alignment and duty cycle need measurements. The Delft data do not establish three independent links at the rectangle’s separations.
+These are optimistic examples with $y=1$. The last row still takes about 2,058 days for **one** 30,000-trial series at that link speed. The 6.28/hour per link in the table applies to one series. Running both in the same year with unlimited storage doubles that requirement to about 12.56/hour per link. Rates for unequal paths, dead time, decay during storage, swaps, feed-forward, alignment and duty cycle need measurements. The Delft data do not establish three independent links at the rectangle’s separations.
 
 ## Equal fidelity can give opposite answers
 

@@ -1,6 +1,8 @@
 # From elementary freedom to unified agency
 
-[How could an experience enter a report about it?](aspect/reports.md) Three reports about a single action can separate two physical mechanisms that agree under every single intervention. Both mechanisms work with predetermined inputs.
+[Does explaining a false answer change later ratings?](aspect/choice/README.md) In two randomized experiments, people asked to explain moved further toward false feedback on average a week later. A stored revision and a reconstruction at the time of the question can give exactly the same answers.
+
+[How could an experience enter a report about it?](aspect/reports.md) Three reports about a single action can separate two physical mechanisms that agree under every single intervention. The [sealed-tape theorem](uncertainty/sealed.md) explains why even adaptive questions can leave the origin of randomness undecided.
 
 [Which inputs changed the same decision?](coordination/README.md) Two populations pass the same three-input test 75% of the time. In one, changing any input alone reverses the answer on every trial. In the other this never holds for all three inputs at once. [Why does it feel like being me?](aspect/perspective.md) keeps the first-person question separate.
 

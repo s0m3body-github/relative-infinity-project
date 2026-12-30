@@ -20,7 +20,7 @@
 
 Hajduch proposes that experience requires alternatives genuinely open in the preceding world and participating in a subject's own activity. There need be no gain in intelligence. We therefore ask three questions independently.
 
-1. **Was the event open?** The physical model must say which alternatives remained real possibilities given the entire initial state. A sealed tape and an open source can have identical observable statistics.
+1. **Was the event open?** The physical model must say which alternatives remained real possibilities given the entire initial state. See the [sealed-tape theorem](../uncertainty/sealed.md) for what the accessible records can decide.
 2. **Did it get through?** Count the joint bits remaining in an internal action after a verified physical round trip. An intervention can test this route. A noisy input or a surprise at the output alone cannot.
 3. **Did someone experience anything?** Check separately against reports of experience, preserving missing and uncertain reports. This study supplies no rule for turning the first two answers into a subject.
 
