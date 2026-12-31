@@ -1,0 +1,50 @@
+{
+ "title": "What does a loop carry?",
+ "description": "Return readings, identity of a reversed outcome and memory of an input pattern in one system",
+ "memory_class": "heavy",
+ "parameters": {
+  "part": {
+   "type": "choice",
+   "choices": [
+    "awake",
+    "sedated",
+    "deep",
+    "seizure",
+    "noiseless",
+    "no_outside_loop",
+    "release_half",
+    "release_0_36",
+    "size_128",
+    "size_2048",
+    "size_2048_internal",
+    "size_128_internal",
+    "forward_only",
+    "recurrent_2",
+    "recurrent_10",
+    "recurrent_25",
+    "recurrent_10_internal",
+    "recurrent_25_internal",
+    "recurrent_100_internal",
+    "loop_2",
+    "loop_4",
+    "loop_8",
+    "loop_16",
+    "loop_32",
+    "loop_8_quiet",
+    "loop_32_quiet",
+    "awake_quiet",
+    "sampled_stack"
+   ],
+   "default": "awake"
+  }
+ },
+ "steps": [
+  {
+   "name": "One system",
+   "module": "foundations.agency.aspect.index.carry",
+   "args": [
+    "{part}"
+   ]
+  }
+ ]
+}

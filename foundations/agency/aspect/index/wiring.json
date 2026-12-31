@@ -587,5 +587,492 @@
    "quote": "Six somatic cell types are deployed in stereotyped positions.",
    "caveats": "No total cell count or response time extracted."
   }
- ]
+ ],
+ "second_pass": {
+  "scope": "Gap-filling pass on 31 December 2026, same automated reader and the same caveats. Several figures are secondary citations.",
+  "rows": [
+   {
+    "system": "honeybee",
+    "property": "count",
+    "quantity": "total brain neurons",
+    "value": "960,000",
+    "n": null,
+    "source": "Frasnelli et al. 2014 Insects, PMC4592634 (secondary; primary reference stripped, presumably Witthöft 1967 - not seen)",
+    "read": "full text",
+    "quote": "The honeybee Apis mellifera L. (Hymenoptera: Apidae), with a brain of only 960,000 neurons [] and the ability to perform sophisticated cognitive tasks",
+    "caveats": "Secondary citation; primary not opened."
+   },
+   {
+    "system": "honeybee",
+    "property": "recurrence",
+    "quantity": "mushroom-body GABAergic feedback (A3/PCT) neurons, lobes/pedunculus back to calyces",
+    "value": "about 50",
+    "n": null,
+    "source": "Haehnel & Menzel 2010 Front Syst Neurosci, PMC3014600",
+    "read": "full text",
+    "quote": "About 50 feedback neurons connect the dorsal and median alpha lobe (αL), the beta lobe (βL), and the pedunculus with all ipsilateral ca[lyces]",
+    "caveats": "Count of one recurrent neuron class, not a reciprocity fraction. Final word truncated in my extract."
+   },
+   {
+    "system": "honeybee",
+    "property": "loop_time",
+    "quantity": "visual choice response time",
+    "value": "no single value extracted; response times analysed in 0.5 s bins",
+    "n": "20 bees (easy test), 18 (reduced evidence)",
+    "source": "MaBouDi et al. 2023 eLife, doi:10.7554/eLife.86176, PMC10299826",
+    "read": "full text",
+    "quote": "Response times were divided into 0.5 s bins and, for each bin, we calculated the proportion of correct acceptances",
+    "caveats": "Mean acceptance/rejection times are in figures; not transcribed. Order of magnitude only (sub-second to seconds)."
+   },
+   {
+    "system": "pigeon",
+    "property": "recurrence",
+    "quantity": "telencephalon mesoscale connectome size",
+    "value": "52 regions, 344 directed connections",
+    "n": "1 hemisphere, meta-analysis of tracer studies",
+    "source": "Shanahan et al. 2013 Front Comput Neurosci, doi:10.3389/fncom.2013.00089",
+    "read": "full text",
+    "quote": "The matrix, which contains 344 connections, is therefore a distillation of the complete connectome of a single hemisphere of the pigeon forebrain",
+    "caveats": "Density 344/(52*51)=13.0% is my derivation, not printed. Reciprocity fraction not found."
+   },
+   {
+    "system": "pigeon",
+    "property": "long_range",
+    "quantity": "clustering coefficient; small-world index (degree-preserving null)",
+    "value": "γ = 0.3647; σio = 1.4004 (macaque 1.7050, cat 1.3027)",
+    "n": "52 regions",
+    "source": "Shanahan et al. 2013, doi:10.3389/fncom.2013.00089",
+    "read": "full text",
+    "quote": "a small-world index for the pigeon telencephalon of σio = 1.4004, which falls between the corresponding indices for macaque cortex (σio = 1.7050) and cat cortex (σio = 1.3027)",
+    "caveats": "Index vs random-graph null is insignificant (σ = 1.0356)."
+   },
+   {
+    "system": "zebra finch",
+    "property": "loop_time",
+    "quantity": "HVC synaptic and spike latency through distributed recurrent network (HVC stimulation)",
+    "value": "synaptic 18.5 ± 0.7 ms; action potential 23.3 ± 2.3 ms; consistent with ~4-5 synapses",
+    "n": "7 HVC-RA + 4 HVC-X neurons",
+    "source": "Hamaguchi, Tanaka & Mooney 2016 Neuron, doi:10.1016/j.neuron.2016.06.019",
+    "read": "full text",
+    "quote": "consistent with a circuit involving ~4-5 synapses (synaptic latency; 18.5 ± 0.7 ms; action potential latency; 23.3 ± 2.3 ms; n = 7 HVCRA neurons, n = 4 HVCX neurons)",
+    "caveats": "Network-latency window was preset to 10-50 ms. Stimulation site/context not re-read in full."
+   },
+   {
+    "system": "zebra finch",
+    "property": "loop_time",
+    "quantity": "latency from Uva / HVC stimulation to song truncation; thalamic (UvD) lead before vocal onset",
+    "value": "Uva modal 47, 49, 60, 71 ms; HVC modal ~60 ms (49-65); UvD spikes ~25 ms before onsets",
+    "n": "4 birds (Uva), 3 birds (HVC)",
+    "source": "Moll et al. 2023 Nature, PMC11967199",
+    "read": "full text",
+    "quote": "truncated singing throughout the entirety of the song with a modal latency of ~ 60 ms (range: 49 – 65 ms, n = 3 birds)",
+    "caveats": "Behavioural truncation latency, not a pure loop conduction time."
+   },
+   {
+    "system": "birds (pigeon, barn owl)",
+    "property": "recurrence",
+    "quantity": "qualitative: cortex-like canonical columnar circuitry",
+    "value": "no numbers in abstract",
+    "n": null,
+    "source": "Stacho et al. 2020 Science, doi:10.1126/science.abc5534",
+    "read": "abstract",
+    "quote": "We discovered an iteratively repeated, column-like neuronal circuitry across the layer-like nuclear boundaries of the hyperpallium and the sensory dorsal ventricular ridge.",
+    "caveats": "Full text not opened (403)."
+   },
+   {
+    "system": "carrion crow",
+    "property": "loop_time",
+    "quantity": "qualitative: two-stage NCL response, late component predicts report",
+    "value": "no numbers in abstract",
+    "n": null,
+    "source": "Nieder, Wagener & Rinnert 2020 Science, doi:10.1126/science.abb1447",
+    "read": "abstract",
+    "quote": "the first activity component mainly reflects physical stimulus intensity, whereas the later component predicts the crows' perceptual reports",
+    "caveats": "Effect sizes, neuron counts and ms timings NOT verified (403)."
+   },
+   {
+    "system": "corvids and parrots",
+    "property": "count",
+    "quantity": "pallial/forebrain neuron numbers",
+    "value": "qualitative only",
+    "n": "28 avian species",
+    "source": "Olkowicz et al. 2016 PNAS, doi:10.1073/pnas.1517131113",
+    "read": "abstract",
+    "quote": "the brains of parrots and songbirds contain on average twice as many neurons as primate brains of the same mass",
+    "caveats": "Species-level counts NOT verified: PMC XML withheld, PMC page behind reCAPTCHA, pnas.org 403."
+   },
+   {
+    "system": "octopus",
+    "property": "count",
+    "quantity": "neurons in peripheral (arm) ganglia vs central brain incl. optic lobes",
+    "value": "350 million peripheral; 170 million central; >500 million total; 140 thousand afferent and 32 thousand efferent connecting fibres",
+    "n": null,
+    "source": "Sivitilli et al. 2022 Front Robot AI, PMC9339708 (secondary; references stripped, Young not seen)",
+    "read": "full text",
+    "quote": "the central brain (optic lobes and brain, 170 million neurons) and peripheral ganglia (350 million neurons) that are connected by orders of magnitude fewer neurons (140 thousand afferent and 32 thousand efferent)",
+    "caveats": "Secondary source."
+   },
+   {
+    "system": "octopus",
+    "property": "count",
+    "quantity": "brain proper vs optic lobes",
+    "value": "brain 45-50 million; optic lobes 120-180 million; total 500 million",
+    "n": null,
+    "source": "Carls-Diamante 2022 Front Syst Neurosci, PMC8988249 (secondary, cites Hochner 2012 p. R889)",
+    "read": "full text",
+    "quote": "the brain, which with 45–50 million neurons is the smallest component of the nervous system",
+    "caveats": "Secondary source."
+   },
+   {
+    "system": "octopus vertical lobe",
+    "property": "count",
+    "quantity": "VL cell numbers and convergence (attributed to Young)",
+    "value": "25 × 10^6 amacrine cells; 65 × 10^3 large neurons; 1.8 × 10^6 SFL axons; ~400:1 convergence",
+    "n": null,
+    "source": "Bidel et al. 2023 eLife, doi:10.7554/eLife.84257",
+    "read": "full text",
+    "quote": "25 × 106 small AM and 65 × 103 large efferent neurons (LN) (). The main sensory input to the VL is conveyed via 1.8 × 106 axons",
+    "caveats": "Introduction, citing Young; superscripts flattened."
+   },
+   {
+    "system": "octopus vertical lobe",
+    "property": "recurrence",
+    "quantity": "feedback cycles in EM-reconstructed VL",
+    "value": "feedforward; only 4 reciprocal AF-AF pairs",
+    "n": "1 EM volume (ROI)",
+    "source": "Bidel et al. 2023 eLife, doi:10.7554/eLife.84257",
+    "read": "full text",
+    "quote": "The few feedback circuitry cycles found in the ROI were all associated with bidirectional (reciprocal) synapses between pairs of AFs, which themselves were rare (n=4).",
+    "caveats": "Small ROI; extrasynaptic neuromodulatory feedback excluded. Outside-VL loops (SFL-VL-subvertical) not verified."
+   },
+   {
+    "system": "octopus amacrine cell (SAM)",
+    "property": "inputs_per_neuron",
+    "quantity": "SFL inputs per simple amacrine cell",
+    "value": "1",
+    "n": "35 SFL axons, 45/161 synapses",
+    "source": "Bidel et al. 2023 eLife, doi:10.7554/eLife.84257",
+    "read": "full text",
+    "quote": "This synaptic connection is unique as each SAM received only a single SFL input.",
+    "caveats": "Applies to SAMs; complex AMs receive more (number not transcribed)."
+   },
+   {
+    "system": "octopus (O. laqueus)",
+    "property": "loop_time",
+    "quantity": "active sleep cycle and bout length",
+    "value": "roughly every 60 min; roughly 1-minute bouts",
+    "n": "not transcribed",
+    "source": "Pophale et al. 2023 Nature, doi:10.1038/s41586-023-06203-4",
+    "read": "full text",
+    "quote": "Roughly every 60 min, this behaviour was interrupted by roughly 1-minute periods of rapid transitions through a series of skin patterns",
+    "caveats": "Animal N not extracted."
+   },
+   {
+    "system": "octopus (O. laqueus)",
+    "property": "loop_time",
+    "quantity": "quiet-sleep LFP oscillations in sFL/VL",
+    "value": "12-18 Hz events lasting up to 1 s; N = 2111 events in one anterior-VL recording",
+    "n": "2111 events",
+    "source": "Pophale et al. 2023 Nature, doi:10.1038/s41586-023-06203-4",
+    "read": "full text",
+    "quote": "a nearly silent LFP was punctuated by 12–18-Hz oscillatory events lasting up to 1 s",
+    "caveats": "Compared by the authors to mammalian sleep spindles."
+   },
+   {
+    "system": "ctenophore (Mnemiopsis cydippid)",
+    "property": "recurrence",
+    "quantity": "nerve-net topology",
+    "value": "5 nerve-net neurons form one continuous syncytial network; no synapses between them; also 6 mesogleal neurons, 22 putative sensory cells",
+    "n": "1 SBFSEM volume",
+    "source": "Burkhardt et al. 2023 Science, doi:10.1126/science.ade5645",
+    "read": "full text (author manuscript)",
+    "quote": "The neurites of all five SNN cells were connected through an anastomosed continuous network",
+    "caveats": "Early cydippid stage only. No latency found."
+   },
+   {
+    "system": "Clytia medusa",
+    "property": "count",
+    "quantity": "total neurons",
+    "value": "approximately 10,000 in a 1 cm adult; RFa+ about 80% of nerve-net neurons",
+    "n": null,
+    "source": "Weissbourd et al. 2021 Cell, doi:10.1016/j.cell.2021.10.021",
+    "read": "full text",
+    "quote": "have approximately 10,000 neurons in a 1cm adult",
+    "caveats": "No recurrence statistic or ms latency found."
+   },
+   {
+    "system": "Aurelia (model)",
+    "property": "count",
+    "quantity": "motor nerve net size needed to match measured delays/density",
+    "value": "typically 4000 neurons or more (5000-8000 to match synaptic density)",
+    "n": "simulation",
+    "source": "Pallasdies et al. 2019 eLife, doi:10.7554/eLife.50084",
+    "read": "full text",
+    "quote": "Our simulations indicate that MNN networks typically have 4000 neurons or more",
+    "caveats": "Model inference, not a count."
+   },
+   {
+    "system": "Hydra",
+    "property": "loop_time",
+    "quantity": "calcium-signal propagation speeds",
+    "value": "251 ± 54.6 μm/s (STN, n=5); 63 ± 30 μm/s (slow tentacle, n=4); coactivation >7 mm/s; prior electrophysiology 4.6 cm/s",
+    "n": "5; 4",
+    "source": "Dupre & Yuste 2017 Curr Biol, doi:10.1016/j.cub.2017.02.049",
+    "read": "full text",
+    "quote": "The propagation speed of the calcium signal was 251 μm/sec ±54.6 (SEM, n=5).",
+    "caveats": "Network members co-fire within 100 ms; connectivity unknown."
+   },
+   {
+    "system": "Hydra",
+    "property": "loop_time",
+    "quantity": "mechanosensory stimulus-to-contraction response time",
+    "value": "0.5 s average; response probability 0.60 ± 0.06 and 0.77 ± 0.08 within 1 s at 20/25 psi",
+    "n": "not transcribed",
+    "source": "Badhiwala et al. 2021 eLife, PMC8324302",
+    "read": "full text",
+    "quote": "the 0.5 s average response time in our data could not be explained by calcium diffusion alone",
+    "caveats": "Indicator cannot resolve latencies under 50 ms."
+   },
+   {
+    "system": "zebrafish larva",
+    "property": "recurrence",
+    "quantity": "recurrence among proofread tectal SINs (EM)",
+    "value": "none apparent among 11 neurons",
+    "n": "11 SINs",
+    "source": "Svara et al. 2022 Nat Methods, doi:10.1038/s41592-022-01621-0",
+    "read": "full text",
+    "quote": "in a network of 11 proofread SINs, synaptic connectivity is unidirectional without apparent recurrency",
+    "caveats": "One small cell class, not a whole-brain statistic."
+   },
+   {
+    "system": "zebrafish larva",
+    "property": "recurrence",
+    "quantity": "inputs to recurrently connected hindbrain integrator (iMI) neurons",
+    "value": "273 inputs onto 4 recurrently connected neurons, from 66 presynaptic neurons",
+    "n": "4 neurons",
+    "source": "Boulanger-Weill et al. 2025 bioRxiv, doi:10.1101/2025.03.14.643363",
+    "read": "full text (preprint)",
+    "quote": "We next reconstructed all 273 inputs onto four recurrently connected iMI neurons, identifying 66 presynaptic neurons",
+    "caveats": "Preprint. No loop share for the whole brain."
+   },
+   {
+    "system": "zebrafish larva",
+    "property": "count",
+    "quantity": "mesoscale atlas size",
+    "value": "over 2,000 neurons, 72 regions",
+    "n": null,
+    "source": "Kunst et al. 2019 Neuron, doi:10.1016/j.neuron.2019.04.034",
+    "read": "abstract",
+    "quote": "based on the reconstructions of over 2,000 individually GFP-labeled neurons",
+    "caveats": "Inter-areal reciprocity NOT verified (full text not open)."
+   },
+   {
+    "system": "mouse",
+    "property": "long_range",
+    "quantity": "global hierarchy score (0 = none, vs maximum)",
+    "value": "0.069 (CC), 0.120 (CC+TC), 0.128 (CC+TC+CT); maxima 0.679, 0.636, 0.683",
+    "n": "37 cortical areas, 24 thalamic nuclei",
+    "source": "Harris et al. 2019 Nature, doi:10.1038/s41586-019-1716-z",
+    "read": "full text",
+    "quote": "Adding thalamus connections essentially doubled the hierarchy scores (0.069, 0.120, and 0.128, CC, CC+TC, CC+TC+CT respectively)",
+    "caveats": "Authors call it 'a rather shallow hierarchy'. Not a feedforward/feedback count."
+   },
+   {
+    "system": "mouse visual cortex",
+    "property": "recurrence",
+    "quantity": "interareal pathways dense enough to analyse; pathways with a dense reciprocal partner",
+    "value": "80 of 90 possible; 74 pathways have a dense reciprocal connection",
+    "n": "10 areas",
+    "source": "D'Souza et al. 2022 Nat Commun, doi:10.1038/s41467-022-28035-y",
+    "read": "full text",
+    "quote": "Out of the 90 possible cortico-cortical connections between any two of the ten injected areas, 80 pathways exhibited projections in the target area that were sufficiently dense",
+    "caveats": "Feedforward/feedback split by ODR not transcribed."
+   },
+   {
+    "system": "mouse and human cortex",
+    "property": "recurrence",
+    "quantity": "local connection probability, multipatch",
+    "value": "overall 7.3% mouse (1,526/20,949), 7.7% human (205/2,671); peak E→E 5%, I→I 12%, E→I 12%, I→E 15%",
+    "n": "23,620 probed pairs",
+    "source": "Campagnola et al. 2022 Science, doi:10.1126/science.abj5861",
+    "read": "full text (author manuscript)",
+    "quote": "giving an overall connectivity rate of 7.3% (mouse: 1,526 (7.3%); human: 205 (7.7%))",
+    "caveats": "Peak values are from a Gaussian distance model (species scope of that sentence not checked). Slice multipatch, not MICrONS."
+   },
+   {
+    "system": "macaque",
+    "property": "long_range",
+    "quantity": "feedforward/feedback definition by SLN",
+    "value": "FF: SLN > 0.5; FB: SLN < 0.5",
+    "n": null,
+    "source": "Markov et al. 2014 J Comp Neurol, doi:10.1002/cne.23458",
+    "read": "full text",
+    "quote": "underestimate the true SLN values (SLN > 0.5) and to overestimate FB values (SLN < 0.5)",
+    "caveats": "Counts of feedforward vs feedback pathways NOT found; Felleman & Van Essen numbers not verified."
+   },
+   {
+    "system": "human",
+    "property": "loop_time",
+    "quantity": "CCEP N1 peak latency; axonal conduction delay (medians over parcel pairs)",
+    "value": "N1 median 37.0 ms; axonal delay median 10.2 ms; inter-contact distance median 42.9 mm",
+    "n": "large SEEG cohort (N not transcribed)",
+    "source": "Lemaréchal et al. 2022 Brain, PMC9166555",
+    "read": "full text",
+    "quote": "N1 peak latencies (median: 37.0 ms), axonal conduction delays (median: 10.2 ms), distances between contacts (median: 42.9 mm)",
+    "caveats": "Delays are model-based estimates; 29% below 2 ms, 55% below 10 ms. Example: pars opercularis to STG 5.1 ms, reverse 6.2 ms."
+   },
+   {
+    "system": "human",
+    "property": "loop_time",
+    "quantity": "conventional N1 window",
+    "value": "10-50 ms post-stimulus",
+    "n": null,
+    "source": "Silverstein et al. 2020 NeuroImage, PMC7292749",
+    "read": "full text",
+    "quote": "A negative deflection (N1) which occurs 10 – 50 ms post-stimulus is considered to be a marker for direct cortico-cortical connectivity.",
+    "caveats": "Definition window, not a measurement."
+   },
+   {
+    "system": "human vs rat cortex",
+    "property": "reliability",
+    "quantity": "release probability, pyramidal-to-interneuron, MPFA at 1.5 mM Ca",
+    "value": "human 0.33 ± 0.10 (0.18-0.48); rat 0.17 ± 0.13 (0.05-0.53); docked vesicles 4.2 ± 2.2 per AZ human",
+    "n": "7 human, 12 rat",
+    "source": "Molnár et al. 2016 eLife, doi:10.7554/eLife.18167",
+    "read": "full text",
+    "quote": "Pr(at 1.5 mM [Ca2+]o: human: 0.33 ± 0.10, range: 0.18–0.48, n = 7; rat: 0.17 ± 0.13, range: 0.05–0.53, n = 12; p = 0.01",
+    "caveats": "Slice; per release site."
+   },
+   {
+    "system": "human vs mouse cortex",
+    "property": "reliability",
+    "quantity": "recovery time constant from synaptic depression",
+    "value": "144 ± 13 ms human; 536 ± 40 ms young mouse; 483 ± 91 ms adult mouse",
+    "n": "not transcribed",
+    "source": "Testa-Silva et al. 2014 PLoS Biol, doi:10.1371/journal.pbio.1002007",
+    "read": "full text",
+    "quote": "144±13 ms in human versus 536±40 ms and 483±91 ms in young and adult mice, respectively; p<0.001",
+    "caveats": "No release probability value found in this paper."
+   },
+   {
+    "system": "mammal in vivo vs slice",
+    "property": "reliability",
+    "quantity": "average release probability in vitro",
+    "value": "as high as 0.5 in vitro; 'much lower' in vivo (no number)",
+    "n": null,
+    "source": "Borst 2010 Trends Neurosci, doi:10.1016/j.tins.2010.03.003",
+    "read": "abstract",
+    "quote": "on average it is estimated to be as high as 0.5. In vivo, however, the size of synaptic potentials is relatively independent of recent history",
+    "caveats": "Full text NOT opened; no in vivo number."
+   },
+   {
+    "system": "C. elegans",
+    "property": "inputs_per_neuron",
+    "quantity": "whole-animal graph size and density",
+    "value": "hermaphrodite 460 nodes (302 neurons), 4,887 chemical and 1,447 gap-junction edges, 3.2% of possible edges; male 579 nodes (385 neurons), 5,315 and 1,755, 2.4%",
+    "n": null,
+    "source": "Cook et al. 2019 Nature, doi:10.1038/s41586-019-1352-7",
+    "read": "full text",
+    "quote": "The respective graphs have 4,887 chemical (or directed) edges and 1,447 gap junction (or undirected) edges in the hermaphrodite",
+    "caveats": "Mean chemical in-degree ~10.6 per node (4,887/460) is my derivation; includes muscles/end organs."
+   },
+   {
+    "system": "Drosophila",
+    "property": "inputs_per_neuron",
+    "quantity": "mean in/out-degree (partners) of an intrinsic neuron; totals",
+    "value": "20.5 partners; 139,255 neurons; 54.5 million synapses",
+    "n": null,
+    "source": "Lin et al. 2024 Nature, doi:10.1038/s41586-024-07968-y; Dorkenwald et al. 2024 Nature, doi:10.1038/s41586-024-07558-y",
+    "read": "full text",
+    "quote": "The average in/out-degree of an intrinsic neuron in the brain is 20.5",
+    "caveats": "Degree counts partners above the FlyWire synapse threshold, not synapses."
+   },
+   {
+    "system": "Drosophila",
+    "property": "recurrence",
+    "quantity": "neurons participating in reciprocal pairs / 3-unicycles",
+    "value": "77,607 reciprocal participants; 66,835 3-unicycle participants; 113,978 feedforward-loop participants",
+    "n": "139,255 neurons",
+    "source": "Lin et al. 2024 Nature, doi:10.1038/s41586-024-07968-y",
+    "read": "full text (table)",
+    "quote": "Reciprocal connection participants / 77,607 / 3-neuron motifs / Feedforward loop participants / 113,978 / 3-unicycle participants / 66,835",
+    "caveats": "Share ~56% reciprocal is my derivation."
+   },
+   {
+    "system": "human cortex L2/3 pyramidal cell",
+    "property": "inputs_per_neuron",
+    "quantity": "excitatory synapses / spines per cell",
+    "value": "~30,000",
+    "n": null,
+    "source": "Eyal et al. 2018 Front Cell Neurosci, PMC6034553",
+    "read": "full text",
+    "quote": "together with the large (~30,000) excitatory synapses/cell, equip human L2/L3 PCs with enhanced computational capabilities",
+    "caveats": "Model-based estimate."
+   },
+   {
+    "system": "cerebellar Purkinje cell",
+    "property": "inputs_per_neuron",
+    "quantity": "parallel-fibre synapses",
+    "value": "more than 100,000",
+    "n": null,
+    "source": "Hoxha et al. 2016 Front Synaptic Neurosci, PMC5093118",
+    "read": "full text (review)",
+    "quote": "the Purkinje cell dendritic tree is a site of remarkable convergence of more than 100,000 parallel fiber synapses",
+    "caveats": "Review statement."
+   },
+   {
+    "system": "cerebellar granule cell",
+    "property": "inputs_per_neuron",
+    "quantity": "mossy-fibre inputs",
+    "value": "4 on average",
+    "n": null,
+    "source": "Huang et al. 2013 eLife, PMC3582988; Gilmer & Person 2017 J Neurosci, PMC5729189 (abstract)",
+    "read": "full text / abstract",
+    "quote": "having on average only four dendrites, each of which receives a single, large, excitatory mossy fiber input",
+    "caveats": "Introductory statement."
+   },
+   {
+    "system": "B. subtilis biofilm",
+    "property": "loop_time",
+    "quantity": "growth/metabolic oscillation period",
+    "value": "2.5 ± 0.8 h (s.d.)",
+    "n": "63 colonies",
+    "source": "Liu et al. 2015 Nature, doi:10.1038/nature14660",
+    "read": "full text (author manuscript)",
+    "quote": "The period of oscillations has a mean of 2.5 ± 0.8 hours (s.d., n = 63 colonies)",
+    "caveats": "Prindle et al. 2015 (doi:10.1038/nature15709) was opened but prints no period; it says the potassium/ThT oscillations are 'consistent with the reported period of the metabolic oscillations'."
+   },
+   {
+    "system": "human cells, p53-Mdm2",
+    "property": "loop_time",
+    "quantity": "oscillation period after gamma irradiation",
+    "value": "about 5.5 h (cells classed in 4-7 h)",
+    "n": "not transcribed",
+    "source": "Geva-Zatorsky et al. 2006 Mol Syst Biol, doi:10.1038/msb4100068",
+    "read": "full text",
+    "quote": "The oscillations following DNA-damaging gamma irradiation had a period of about 5.5 h",
+    "caveats": ""
+   },
+   {
+    "system": "NF-kB",
+    "property": "loop_time",
+    "quantity": "oscillation period, temperature dependent",
+    "value": "121 min at 32°C; 74.1 min at 39.5°C",
+    "n": "single time series each",
+    "source": "Heltberg et al. 2022 Front Cell Dev Biol, PMC9251302",
+    "read": "full text",
+    "quote": "which corresponds to a period of 121 min",
+    "caveats": "Not the canonical ~100 min at 37°C; Nelson 2004 abstract (doi:10.1126/science.1099962) gives no number."
+   }
+  ],
+  "not_verified": [
+   "bird pallial neuron counts (Olkowicz 2016)",
+   "crow effect sizes (Nieder 2020)",
+   "octopus arm and attack latencies and loops outside the vertical lobe",
+   "whole-brain zebrafish reciprocity",
+   "mouse and macaque feedback against feedforward shares",
+   "in vivo release probability and invertebrate synapses",
+   "mouse pyramidal synapse count"
+  ]
+ }
 }
