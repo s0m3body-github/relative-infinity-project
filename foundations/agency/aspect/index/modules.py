@@ -1,4 +1,4 @@
-"""Cut the coupling between modules, remove the input, or remove a forward appendage."""
+"""Does one open outcome decide the content held in many self-tuned modules, and does that grow with their number?"""
 import json
 from math import pi,sqrt
 from pathlib import Path
@@ -13,131 +13,101 @@ NAME = "agency-index-modules-run"
 RECIPE = HERE.parents[3]/f"rip_queue/recipes/{NAME}.json"
 GRID = dict(part=json.loads(RECIPE.read_bytes())["parameters"]["part"]["choices"])
 SOURCES = {"modules.py":sha(HERE/"modules.py")}
-MODULES,SIZE,K,BETWEEN = 8,64,8,.25
-LAYERS,WIDTH,BACK = 4,256,2
-CORE = MODULES*SIZE
-BURN,WINDOW,TRIALS,NETWORKS = 64,128,1500,3
-GAIN,STRENGTH,DRIVE,SEED,SHORT = 1.,.5,.5,20261230,4
-CANDIDATES = ("beyond_short","length_breadth","beyond_short_across_modules")
-# Ordered constraints from the published brain states. The three thresholds are our choice.
-FALL,KEEP,SPARE = .25,.8,(.8,1.25)
+UNITS,STORED,K,TAU,FATIGUE,LEVEL,SHARE,TARGET = 256,8,8,16,1.,1.,.5,.16
+TUNE,RATE,TUNERS,BURN,WINDOW,TRIALS,NETWORKS,SEED,LATE = 3000,.02,24,256,1024,96,2,20270115,64
+LAGS,NEAR = (128,511,1023),.5
+COUNTS,LINKS,PAIRINGS = (1,2,4,8,16),("0","0.1","0.3","1"),("same","shuffled")
+STATES = {"awake":(1.,1.,0.),"sedated":(.5,1.,0.),"noiseless":(1.,0.,0.),"seizure":(1.,1.,3.)}
 
 
-def build(cut,appendage,rng):
-    n = CORE+(LAYERS*WIDTH if appendage!="none" else 0)
-    W = np.zeros((n,n))
-    for i in range(CORE):
-        home = i//SIZE
-        for _ in range(K):
-            if rng.random()<BETWEEN:
-                other = (home+rng.integers(1,MODULES))%MODULES
-                W[i,other*SIZE+rng.integers(SIZE)] += cut*rng.normal()*GAIN/sqrt(K)
-            else:
-                W[i,home*SIZE+rng.integers(SIZE)] += rng.normal()*GAIN/sqrt(K)
-    if appendage!="none":
-        for i in range(CORE,n):
-            layer = (i-CORE)//WIDTH
-            pool = np.arange(CORE) if layer==0 else CORE+(layer-1)*WIDTH+np.arange(WIDTH)
-            W[i,rng.choice(pool,K,replace=False)] = rng.normal(size=K)*GAIN/sqrt(K)
-        if appendage=="back":
-            last = CORE+(LAYERS-1)*WIDTH+np.arange(WIDTH)
-            for i in range(CORE):
-                W[i,rng.choice(last,BACK,replace=False)] += cut*rng.normal(size=BACK)*GAIN/sqrt(K)
-    return W
-
-
-def network(cut,driven,appendage,rng):
-    W = build(cut,appendage,rng)
-    n = len(W)
-    bias = 1.e-6*rng.normal(size=n)
-    phase = rng.uniform(0,2*pi,size=(TRIALS,1))
-    target = np.zeros(n)
-    target[:SIZE] = DRIVE if driven else 0.
-    clock = [0]
-    def step(x,noise):
-        clock[0] += 1
-        return np.where(x@W.T+bias+STRENGTH*noise+target*np.sin(2*pi*clock[0]/32+phase)>=0,1.,-1.)
-    a = rng.choice((-1.,1.),size=(TRIALS,n))
-    for _ in range(BURN):
-        a = step(a,rng.normal(size=(TRIALS,n)))
-    b = a.copy()
-    rows = np.arange(TRIALS)
-    site = rng.integers(n,size=TRIALS)
-    first,breadth,span = np.zeros(TRIALS,int),np.zeros(TRIALS),np.zeros(TRIALS)
-    touched = np.zeros((TRIALS,n),bool)
+def network(state,count,link,pairing,rng,noise):
+    factor,keep,drive = STATES[state]
+    n = UNITS*count
+    xi = rng.choice((-1.,1.),size=(count,STORED,UNITS)).astype(np.float32)
+    W = np.zeros((n,n),np.float32)
+    scale = sqrt(UNITS/STORED)/UNITS
+    for a in range(count):
+        A = slice(a*UNITS,(a+1)*UNITS)
+        H = xi[a].T@xi[a]*scale
+        np.fill_diagonal(H,0)
+        R = np.zeros((UNITS,UNITS),np.float32)
+        for i in range(UNITS):
+            R[i,rng.choice(UNITS,K,replace=False)] = rng.normal(size=K)/sqrt(K)
+        W[A,A] = SHARE*H+(1-SHARE)*R
+        for b in range(count):
+            if b!=a and link:
+                # Pattern k here is associated with pattern k there, or with a different one for every pair of modules.
+                order = np.arange(STORED) if pairing=="same" else rng.permutation(STORED)
+                W[A,b*UNITS:(b+1)*UNITS] = link*SHARE*scale/(count-1)*(xi[a].T@xi[b][order])
+    gain = np.ones(n,np.float32)
+    def step(x,a,z,t,factor=1.,level=LEVEL,drive=0.):
+        h = factor*(gain*(x@W.T)-FATIGUE*a)+level*z+drive*np.sin(2*pi*t/8)+1e-9
+        x = np.where(h>=0,1.,-1.).astype(np.float32)
+        return x,a+(x-a)/TAU
+    draw = lambda m:noise.standard_normal((m,n),dtype=np.float32)
+    # Awake tuning: each unit moves its own input gain from its own flip rate. The gains are then frozen for every state.
+    x,a = noise.choice((-1.,1.),size=(TUNERS,n)).astype(np.float32),np.zeros((TUNERS,n),np.float32)
+    for t in range(TUNE):
+        y,a = step(x,a,draw(TUNERS),t)
+        gain *= np.exp(RATE*np.sign((y!=x).mean(axis=0)-TARGET)).astype(np.float32)
+        gain = np.clip(gain,.01,100.)
+        x = y
+    go = lambda x,a,z,t:step(x,a,z,t,factor,LEVEL*keep,drive)
+    def held(x):
+        o = np.einsum("tmu,mpu->tmp",x.reshape(len(x),count,UNITS),xi)/UNITS
+        return np.abs(o).argmax(axis=2),np.abs(o).max(axis=2)>NEAR
+    xa,aa = noise.choice((-1.,1.),size=(TRIALS,n)).astype(np.float32),np.zeros((TRIALS,n),np.float32)
+    for t in range(BURN):
+        xa,aa = go(xa,aa,draw(TRIALS),t)
+    xb,ab,rows,site = xa.copy(),aa.copy(),np.arange(TRIALS),noise.integers(UNITS,size=TRIALS)   # the reversed outcome is in module 0
+    count_ret,near,switches,last = np.zeros(TRIALS),0.,np.zeros(TRIALS),held(xa)[0][:,0]
+    total,origin,elsewhere,joint = {},{},{},{}
     for t in range(WINDOW):
-        na = rng.normal(size=(TRIALS,n))
-        nb = na.copy()
+        za = draw(TRIALS)
+        zb = za.copy()
         if t==0:
-            nb[rows,site] *= -1
-        clock[0] = BURN+t
-        a = step(a,na)
-        clock[0] = BURN+t
-        b = step(b,nb)
-        differ = a!=b
-        if t==0:
-            used = float(differ[rows,site].mean())
-        else:
-            home = differ[rows,site]&(first==0)
-            if home.any():
-                first[home] = t
-                breadth[home] = touched[home].sum(axis=1)
-                span[home] = (touched[home,:CORE].reshape(-1,MODULES,SIZE).any(axis=2).sum(axis=1)
-                              +(touched[home,CORE:].any(axis=1) if n>CORE else 0))
-        touched |= differ
-    beyond = np.maximum(0,first-SHORT)
-    core = site<CORE
-    values = dict(beyond_short=beyond,length_breadth=first*breadth,
-                  beyond_short_across_modules=beyond*np.maximum(0,span-1))
-    out = dict(units=n,used=used,returned=float((first>0).mean()),
-               mean_length=float(first[first>0].mean()) if (first>0).any() else None,
-               mean_breadth=float(breadth[first>0].mean()) if (first>0).any() else None,
-               mean_span=float(span[first>0].mean()) if (first>0).any() else None)
-    for k,v in values.items():
-        out[k] = float(v.mean())
-        out[k+"_core_sites"] = float(v[core].mean())
-        out[k+"_appendage_sites"] = float(v[~core].mean()) if (~core).any() else None
-    return out
+            zb[rows,site] *= -1
+        xa,aa = go(xa,aa,za,BURN+t)
+        xb,ab = go(xb,ab,zb,BURN+t)
+        ia,na = held(xa)
+        near += float(na.mean())/WINDOW
+        switches += na[:,0]&(ia[:,0]!=last)
+        last = np.where(na[:,0],ia[:,0],last)
+        if t>LATE:
+            count_ret += (xa!=xb)[rows,site]
+        if t in LAGS:
+            ib,nb = held(xb)
+            differ = na&nb&(ia!=ib)
+            total[t] = float(differ.sum(axis=1).mean())
+            origin[t] = float(differ[:,0].mean())
+            elsewhere[t] = float(differ[:,1:].mean()) if count>1 else 0.
+            joint[t] = float((differ.sum(axis=1)>count/2).mean())
+    return dict(modules_decided=float(np.mean(list(total.values()))),modules_decided_late=total[LAGS[-1]],
+                origin_decided_late=origin[LAGS[-1]],other_module_decided_late=elsewhere[LAGS[-1]],most_modules_decided_late=joint[LAGS[-1]],
+                late_return_count=float(count_ret.mean()),time_near_a_pattern=near,switches=float(switches.mean()),
+                mean_gain=float(gain.mean()),units=float(n))
 
 
 def run(part):
-    cut,driven,appendage = part.split("-")
-    rng = np.random.default_rng([SEED,sum(map(ord,part))])
-    nets = [network(float(cut),driven=="on",appendage,rng) for _ in range(NETWORKS)]
-    z = {}
-    for k in nets[0]:
-        v = [x[k] for x in nets if x[k] is not None]
-        z[k] = float(np.mean(v)) if v else None
-    for k in CANDIDATES:
-        z[k+"_total"] = z[k]*z["units"]
-        z[k+"_scatter"] = float(np.std([x[k] for x in nets]))
-    return z
+    state,count,link,pairing = part.split(":")
+    nets = [network(state,int(count),float(link),pairing,np.random.default_rng([SEED,i,int(count)]),
+                    np.random.default_rng([SEED,i,sum(map(ord,part))])) for i in range(NETWORKS)]
+    return {k:float(np.mean([x[k] for x in nets])) for k in nets[0]}
 
 
 def score():
     data,ids = collect(NAME,GRID,lambda z:z["sources"]==SOURCES)
     rows = {p:r["row"] for (p,),r in data.items()}
-    out = {}
-    for name in CANDIDATES:
-        for form,key in (("per_unit",name),("summed",name+"_total")):
-            unit = rows["1-on-back"][key]
-            v = {p:(z[key]/unit if unit else None) for p,z in rows.items()}
-            deep,dream,without = v["0-on-none"]/v["1-on-none"],v["1-off-none"]/v["1-on-none"],v["1-on-none"]
-            out[f"{name}/{form}"] = dict(
-                unit=unit,values=v,
-                coupling_sweep={c:v[f"{c}-on-none"] for c in ("1","0.5","0.25","0.1","0")},
-                cut_over_intact=deep,falls_when_cut=bool(deep<=FALL),
-                no_input_over_input=dream,survives_without_input=bool(dream>=KEEP),
-                without_appendage=without,spares_appendage_loss=bool(SPARE[0]<=without<=SPARE[1]),
-                cut_with_appendage=v["0.1-on-back"],blind_appendage=v["1-on-blind"])
-            out[f"{name}/{form}"]["meets_all"] = all(out[f"{name}/{form}"][k] for k in
-                                                     ("falls_when_cut","survives_without_input","spares_appendage_loss"))
-    return dict(sources=SOURCES,inputs=ids,thresholds=dict(fall=FALL,keep=KEEP,spare=SPARE,short=SHORT),
-                candidates=out,
-                raw={p:{k:z[k] for k in ("units","used","returned","mean_length","mean_breadth","mean_span",*CANDIDATES)}
-                     for p,z in rows.items()},
-                scope="Toy network of eight modules. The unit is the intact driven network with a returning forward appendage. "
-                      "The cut scales only links between modules. Local noise and local links stay unchanged.")
+    table = {s:{f"{l}:{p}":{str(c):rows[f"{s}:{c}:{l}:{p}"] for c in COUNTS} for l in LINKS for p in PAIRINGS} for s in STATES}
+    x = np.log(COUNTS[1:])
+    growth = {k:float(np.polyfit(x,np.log([max(z[str(c)]["modules_decided_late"],1e-4) for c in COUNTS[1:]]),1)[0])
+              for k,z in table["awake"].items()}
+    return dict(sources=SOURCES,inputs=ids,key="link between modules : pairing of patterns",by_state=table,
+                exponent_of_modules_decided_with_count=growth,
+                scope="Modules of 256 units with eight stored patterns each, fatigue 1, noise 1, gains tuned awake by each unit from its "
+                      "own flip rate and then frozen. One noise sample is reversed in module 0. Modules decided: the number of modules "
+                      "in which both copies are near a stored pattern and the patterns differ. Exponent 1 means the reading grows in "
+                      "proportion to the number of modules; 0 means it does not grow.")
 
 
 if __name__=="__main__":

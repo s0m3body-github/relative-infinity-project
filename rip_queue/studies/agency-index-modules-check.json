@@ -1,0 +1,68 @@
+{
+ "title": "Does decided content grow with module count on fresh networks?",
+ "stages": [
+  {
+   "name": "networks",
+   "recipe": "agency-index-modules-check-run",
+   "grid": {
+    "part": [
+     "1:4:0:shuffled",
+     "1:4:0.1:shuffled",
+     "1:4:0.3:shuffled",
+     "1:4:0.1:same",
+     "1:8:0:shuffled",
+     "1:8:0.1:shuffled",
+     "1:8:0.3:shuffled",
+     "1:8:0.1:same",
+     "1:16:0:shuffled",
+     "1:16:0.1:shuffled",
+     "1:16:0.3:shuffled",
+     "1:16:0.1:same",
+     "1:32:0:shuffled",
+     "1:32:0.1:shuffled",
+     "1:32:0.3:shuffled",
+     "1:32:0.1:same",
+     "2:4:0:shuffled",
+     "2:4:0.1:shuffled",
+     "2:4:0.3:shuffled",
+     "2:4:0.1:same",
+     "2:8:0:shuffled",
+     "2:8:0.1:shuffled",
+     "2:8:0.3:shuffled",
+     "2:8:0.1:same",
+     "2:16:0:shuffled",
+     "2:16:0.1:shuffled",
+     "2:16:0.3:shuffled",
+     "2:16:0.1:same",
+     "2:32:0:shuffled",
+     "2:32:0.1:shuffled",
+     "2:32:0.3:shuffled",
+     "2:32:0.1:same",
+     "3:4:0:shuffled",
+     "3:4:0.1:shuffled",
+     "3:4:0.3:shuffled",
+     "3:4:0.1:same",
+     "3:8:0:shuffled",
+     "3:8:0.1:shuffled",
+     "3:8:0.3:shuffled",
+     "3:8:0.1:same",
+     "3:16:0:shuffled",
+     "3:16:0.1:shuffled",
+     "3:16:0.3:shuffled",
+     "3:16:0.1:same",
+     "3:32:0:shuffled",
+     "3:32:0.1:shuffled",
+     "3:32:0.3:shuffled",
+     "3:32:0.1:same"
+    ]
+   }
+  },
+  {
+   "name": "forecast",
+   "recipe": "agency-index-modules-check-score",
+   "after": [
+    "networks"
+   ]
+  }
+ ]
+}

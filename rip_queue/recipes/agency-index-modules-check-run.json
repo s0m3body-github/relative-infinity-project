@@ -1,0 +1,70 @@
+{
+ "title": "Fresh coupled modules, awake",
+ "description": "Repeat of the modules reading on new networks, up to 32 modules",
+ "memory_class": "large",
+ "parameters": {
+  "part": {
+   "type": "choice",
+   "choices": [
+    "1:4:0:shuffled",
+    "1:4:0.1:shuffled",
+    "1:4:0.3:shuffled",
+    "1:4:0.1:same",
+    "1:8:0:shuffled",
+    "1:8:0.1:shuffled",
+    "1:8:0.3:shuffled",
+    "1:8:0.1:same",
+    "1:16:0:shuffled",
+    "1:16:0.1:shuffled",
+    "1:16:0.3:shuffled",
+    "1:16:0.1:same",
+    "1:32:0:shuffled",
+    "1:32:0.1:shuffled",
+    "1:32:0.3:shuffled",
+    "1:32:0.1:same",
+    "2:4:0:shuffled",
+    "2:4:0.1:shuffled",
+    "2:4:0.3:shuffled",
+    "2:4:0.1:same",
+    "2:8:0:shuffled",
+    "2:8:0.1:shuffled",
+    "2:8:0.3:shuffled",
+    "2:8:0.1:same",
+    "2:16:0:shuffled",
+    "2:16:0.1:shuffled",
+    "2:16:0.3:shuffled",
+    "2:16:0.1:same",
+    "2:32:0:shuffled",
+    "2:32:0.1:shuffled",
+    "2:32:0.3:shuffled",
+    "2:32:0.1:same",
+    "3:4:0:shuffled",
+    "3:4:0.1:shuffled",
+    "3:4:0.3:shuffled",
+    "3:4:0.1:same",
+    "3:8:0:shuffled",
+    "3:8:0.1:shuffled",
+    "3:8:0.3:shuffled",
+    "3:8:0.1:same",
+    "3:16:0:shuffled",
+    "3:16:0.1:shuffled",
+    "3:16:0.3:shuffled",
+    "3:16:0.1:same",
+    "3:32:0:shuffled",
+    "3:32:0.1:shuffled",
+    "3:32:0.3:shuffled",
+    "3:32:0.1:same"
+   ],
+   "default": "1:4:0:shuffled"
+  }
+ },
+ "steps": [
+  {
+   "name": "One network",
+   "module": "foundations.agency.aspect.index.modules_check",
+   "args": [
+    "{part}"
+   ]
+  }
+ ]
+}
