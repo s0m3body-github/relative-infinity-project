@@ -45,7 +45,7 @@ def observations():
 def ratio(model):
     packets, hashes = parents(EXTENDED if model in NESTED.values() else LADDER)
     mine = [p for p in packets if p[0]["model"] == model]
-    if any(p[0]["energy"] != "100" for p in mine):
+    if any(p[0].get("energy", "100") != "100" for p in mine):  # the ladder sectors run at 100 eV only
         raise ValueError("Mixed beam energies")
     packet, worst_flux, _ = t.collision_packet(model, (mine, hashes), ENERGY)
     rows = []
