@@ -88,3 +88,7 @@ The author asked on 31 December 2026 for a higher order and no exact fit, since 
 ## Other wiring plans
 
 Read off ten caricature wiring plans, the duration-weighted return per open outcome is 0.97 to 1.2 of the modular recurrent plan for a chain, a layer loop and random networks of 64 and 302 units, 0.8 to 0.9 for a lattice, 0.5 to 0.7 for a ring and 0.03 for a forward-only plan. It separates return from no return and little else. A stack whose only noise sits in its last layer, fed back to the first, scores 1.6 to 1.8 per open outcome with about an eighth as many open outcomes. Coarser descriptions leave the ratios unchanged. The low-coupling collapse used for anaesthesia requires noise in most units. With noise in few units it does not occur. [Study](zoo.py) · [Results](zoo_results.json) · [Gain window](window_results.json) · [Randomness across substrates](substrates.json)
+
+## Definitions against systems
+
+Eleven candidate definitions were read off nineteen systems. Three paired-copy definitions (duration-weighted returns, late-return count, mean return time) order the tiered rows at 0.84 and are indistinguishable from each other. Pulse complexity orders the clinical rows at 0.75 and fails on the noiseless row. A record definition, in which a linear reader of the output units guesses one earlier open outcome from a single copy, returned chance in every system and is not yet a usable definition. [Study](matrix.py) · [Results](matrix_results.json) · [Wiring across species](wiring.json) · [Species map](species.py)
