@@ -1,0 +1,83 @@
+name: Publish The Vanishing Signal
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-2026-12-31.yml']
+
+permissions: {}
+
+jobs:
+  publish:
+    if: github.repository == 's0m3body-github/relative-infinity-project' && github.event.before == '86bbf4d57e854c4a3a8d2327f469443e5cbfb9de'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    env:
+      TAG: v2026.12.31
+      REVISION: 86bbf4d57e854c4a3a8d2327f469443e5cbfb9de
+      ARTICLE: 31c353f3e9c9f8edb29ffdb094c28c51084ff783
+    steps:
+      - name: Verify the exact public edition
+        run: |
+          set -euo pipefail
+          git init -q source
+          git -C source fetch --quiet --depth=1 --no-tags "https://github.com/$GITHUB_REPOSITORY.git" "refs/tags/$TAG:refs/tags/$TAG"
+          test "$(git -C source rev-parse "refs/tags/$TAG")" = "$REVISION"
+          test "$(git -C source rev-parse "$REVISION:repo/publication/vanishing-signal")" = "$ARTICLE"
+      - name: Check the seven inputs and package the article and graphics
+        run: |
+          set -euo pipefail
+          lab=synthesis/consolidation/world/relational/observer
+          edition=The-Vanishing-Signal
+          content=repo/publication/vanishing-signal
+          git -C source archive --format=tar --prefix="$edition/" "$REVISION" \
+            LICENSE "$content" "$lab"/observer-{snapshot,capture,transfer,separation}.json \
+            "$lab"/calibration/{check.py,check_snapshot.py,witnesses.json,waiting.pdf,snapshot.pdf,snapshot.md} \
+            | tar -xf -
+          cp "$edition/$content/START.txt" "$edition/START.txt"
+          cp "$edition/$content/"{The-Vanishing-Signal.pdf,Keep-the-Signal.html} .
+          sed -n '/id="readings">/,/<\/script>/p' Keep-the-Signal.html | sed '1d;$d' \
+            | jq -er '.sha256 | select(length == 7) | to_entries[] | "\(.value)  \(.key)"' > sources.txt
+          (cd "$edition/$lab" && sha256sum --check -) < sources.txt
+          (cd "$edition" && find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS && sha256sum --check SHA256SUMS)
+          zip -q -r "$edition.zip" "$edition"
+          zip -q -j "$edition-Graphics.zip" "$edition/$content/cover.png" "$edition/$content/"*.svg "$edition/LICENSE"
+          unzip -tq "$edition.zip"
+          unzip -tq "$edition-Graphics.zip"
+      - name: Prepare the illustrated release
+        run: |
+          cat > notes.md <<'END_NOTES'
+          [![The Vanishing Signal · A wave of light in front of distant galaxies](https://raw.githubusercontent.com/s0m3body-github/relative-infinity-project/v2026.12.31/repo/publication/vanishing-signal/cover.png)](https://github.com/s0m3body-github/relative-infinity-project/tree/v2026.12.31/repo/publication/vanishing-signal)
+
+          *What must an observer remember when the evidence disappears?*
+
+          You get one photograph of 352 speedometers. Would you take it while the needles are swinging, or wait for them to settle?
+
+          An early reading distinguishes every setting in our model. A little later, three settings produce **exactly the same velocities at all 352 stations**. They still call for different decisions. We gave two probes a memory and sent a courier to find out what happens when the evidence leaves early.
+
+          [**Read the illustrated article**](https://github.com/s0m3body-github/relative-infinity-project/tree/v2026.12.31/repo/publication/vanishing-signal) · [See the evidence and failed trials](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.31/repo/publication/vanishing-signal/record.md)
+
+          - [Seven-page PDF](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.31/repo/publication/vanishing-signal/The-Vanishing-Signal.pdf) with four diagrams and the three-trial example.
+          - [Keep the Signal](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.31/Keep-the-Signal.html) lets you move the clock, try a blind prediction and change when the records leave. Download the file and open it in a browser.
+          - [Reader kit](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.31/The-Vanishing-Signal.zip) includes the article, source files, mathematical paper, supplement, checkers and saved evidence. Start with `START.txt`.
+          - [Illustrations](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.31/The-Vanishing-Signal-Graphics.zip) include the original cover and four vector diagrams.
+
+          This is a mathematical study and a classical simulation. The probe positions still differ. The result depends on which observations and interactions are available. [Research direction and AI contributions](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.31/repo/publication/vanishing-signal/README.md#how-we-worked-with-ai) · [Questions for independent review](https://github.com/s0m3body-github/relative-infinity-project/blob/v2026.12.31/synthesis/consolidation/world/relational/observer/calibration/review.md)
+          END_NOTES
+      - name: Publish three downloads and compare their digests
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$TAG" --jq .object.sha)" = "$REVISION"
+          files=(Keep-the-Signal.html The-Vanishing-Signal.zip The-Vanishing-Signal-Graphics.zip)
+          gh release create "$TAG" "${files[@]}" --repo "$GITHUB_REPOSITORY" --verify-tag --latest \
+            --title "The Vanishing Signal" --notes-file notes.md
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG" > published.json
+          jq -e '(.prerelease | not) and (.draft | not) and (.assets | length == 3)' published.json
+          for name in "${files[@]}"; do
+            digest="sha256:$(sha256sum "$name" | cut -d' ' -f1)"
+            jq -e --arg name "$name" --arg digest "$digest" '.assets[] | select(.name == $name and .state == "uploaded" and .digest == $digest) | .name' published.json
+          done
