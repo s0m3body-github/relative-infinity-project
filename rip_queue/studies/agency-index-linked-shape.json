@@ -1,0 +1,53 @@
+{
+ "title": "Do module size, content and link density change what one outcome decides?",
+ "stages": [
+  {
+   "name": "shapes",
+   "recipe": "agency-index-linked-shape-run",
+   "grid": {
+    "part": [
+     "1:base",
+     "1:units_64",
+     "1:units_128",
+     "1:units_512",
+     "1:patterns_2",
+     "1:patterns_4",
+     "1:patterns_16",
+     "1:patterns_32",
+     "1:density_0.5",
+     "1:density_0.25",
+     "1:density_0.1",
+     "2:base",
+     "2:units_64",
+     "2:units_128",
+     "2:units_512",
+     "2:patterns_2",
+     "2:patterns_4",
+     "2:patterns_16",
+     "2:patterns_32",
+     "2:density_0.5",
+     "2:density_0.25",
+     "2:density_0.1",
+     "3:base",
+     "3:units_64",
+     "3:units_128",
+     "3:units_512",
+     "3:patterns_2",
+     "3:patterns_4",
+     "3:patterns_16",
+     "3:patterns_32",
+     "3:density_0.5",
+     "3:density_0.25",
+     "3:density_0.1"
+    ]
+   }
+  },
+  {
+   "name": "table",
+   "recipe": "agency-index-linked-shape-score",
+   "after": [
+    "shapes"
+   ]
+  }
+ ]
+}

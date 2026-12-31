@@ -17,6 +17,7 @@ UNITS,STORED,K,TAU,FATIGUE,LEVEL,SHARE,TARGET = 256,8,8,16,1.,1.,.5,.16
 TUNE,RATE,TUNERS,BURN,WINDOW,TRIALS,NETWORKS,SEED,LATE = 3000,.02,24,256,1024,96,2,20270115,64
 LAGS,NEAR = (128,511,1023),.5
 COUNTS,LINKS,PAIRINGS = (1,2,4,8,16),("0","0.1","0.3","1"),("same","shuffled")
+BETWEEN,DENSITY = 1.,1.   # DENSITY: share of ordered module pairs that are linked
 STATES = {"awake":(1.,1.,0.),"sedated":(.5,1.,0.),"noiseless":(1.,0.,0.),"seizure":(1.,1.,3.)}
 
 
@@ -34,11 +35,12 @@ def network(state,count,link,pairing,rng,noise):
         for i in range(UNITS):
             R[i,rng.choice(UNITS,K,replace=False)] = rng.normal(size=K)/sqrt(K)
         W[A,A] = SHARE*H+(1-SHARE)*R
-        for b in range(count):
-            if b!=a and link:
+        sources = [b for b in range(count) if b!=a and (DENSITY>=1 or rng.random()<DENSITY)]
+        for b in sources:
+            if link:
                 # Pattern k here is associated with pattern k there, or with a different one for every pair of modules.
                 order = np.arange(STORED) if pairing=="same" else rng.permutation(STORED)
-                W[A,b*UNITS:(b+1)*UNITS] = link*SHARE*scale/(count-1)*(xi[a].T@xi[b][order])
+                W[A,b*UNITS:(b+1)*UNITS] = link*SHARE*scale/len(sources)*(xi[a].T@xi[b][order])
     gain = np.ones(n,np.float32)
     def step(x,a,z,t,factor=1.,level=LEVEL,drive=0.):
         h = factor*(gain*(x@W.T)-FATIGUE*a)+level*z+drive*np.sin(2*pi*t/8)+1e-9
@@ -52,6 +54,9 @@ def network(state,count,link,pairing,rng,noise):
         gain *= np.exp(RATE*np.sign((y!=x).mean(axis=0)-TARGET)).astype(np.float32)
         gain = np.clip(gain,.01,100.)
         x = y
+    if BETWEEN!=1:   # links between modules weakened after the awake tuning, as in a disconnection
+        inside = np.kron(np.eye(count,dtype=np.float32),np.ones((UNITS,UNITS),np.float32))
+        W = W*inside+BETWEEN*W*(1-inside)
     go = lambda x,a,z,t:step(x,a,z,t,factor,LEVEL*keep,drive)
     def held(x):
         o = np.einsum("tmu,mpu->tmp",x.reshape(len(x),count,UNITS),xi)/UNITS
