@@ -1,0 +1,41 @@
+{
+ "title": "Index definitions against systems",
+ "description": "Eleven candidate index definitions read off one system: paired-copy returns, spread, pulse complexity and the record of an open outcome in the output units",
+ "memory_class": "medium",
+ "parameters": {
+  "part": {
+   "type": "choice",
+   "choices": [
+    "awake",
+    "sedated",
+    "deep",
+    "no_outside_loop",
+    "seizure",
+    "one_hemisphere",
+    "callosal_cut",
+    "noiseless",
+    "self_loops",
+    "ring",
+    "lattice",
+    "forward_only",
+    "recurrent_2_percent",
+    "recurrent_10_percent",
+    "recurrent_50_percent",
+    "layer_loop",
+    "sampled_stack",
+    "rare_noise",
+    "sampled_stack_no_feedback"
+   ],
+   "default": "awake"
+  }
+ },
+ "steps": [
+  {
+   "name": "One system",
+   "module": "foundations.agency.aspect.index.matrix",
+   "args": [
+    "{part}"
+   ]
+  }
+ ]
+}

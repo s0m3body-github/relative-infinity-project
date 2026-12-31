@@ -1,0 +1,39 @@
+{
+ "title": "Which index definition orders the known systems?",
+ "stages": [
+  {
+   "name": "systems",
+   "recipe": "agency-index-matrix-run",
+   "grid": {
+    "part": [
+     "awake",
+     "sedated",
+     "deep",
+     "no_outside_loop",
+     "seizure",
+     "one_hemisphere",
+     "callosal_cut",
+     "noiseless",
+     "self_loops",
+     "ring",
+     "lattice",
+     "forward_only",
+     "recurrent_2_percent",
+     "recurrent_10_percent",
+     "recurrent_50_percent",
+     "layer_loop",
+     "sampled_stack",
+     "rare_noise",
+     "sampled_stack_no_feedback"
+    ]
+   }
+  },
+  {
+   "name": "matrix",
+   "recipe": "agency-index-matrix-score",
+   "after": [
+    "systems"
+   ]
+  }
+ ]
+}
