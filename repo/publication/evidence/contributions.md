@@ -1,5 +1,11 @@
 # Contributions and checks
 
+## The Vanishing Signal
+
+Martin Hajduch set the research objectives, manufacturing challenge and resource comparisons, and directed the cover design. The supplied technical note and Python check credit OpenAI ChatGPT. Their answers were available before the project replay. OpenAI Codex contributed mathematical development, apparatus design, software, simulations, analysis, illustrations, writing and typesetting. The cover was created with OpenAI image generation under Hajduch’s direction.
+
+The [chronology](../../../synthesis/consolidation/world/relational/observer/snapshot-runs.md) shows when the failed preparation and subsequent tests were recorded. The [article and reproduction guide](../vanishing-signal/record.md) distinguish the velocity proof from the simulated transport of the record.
+
 ## How Extended Clocks Measure Spacetime
 
 Martin Hajduch brought the physical questions, creative direction, analytical proposals and challenges to successive interpretations. He chose the focus of the article and the cover. OpenAI Codex, called Astra in the research conversation, worked through derivations, developed solvers, tested forecasts, found counterexamples, checked the literature and prepared the publication with him. The ideas developed through that exchange. The project makes no attempt to assign a percentage to each contributor.

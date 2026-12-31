@@ -6,6 +6,8 @@ Run `python3 -S repo/publication/check_links.py` from the root to check inline l
 
 ## Rebuild the public documents
 
+For [The Vanishing Signal](publication/vanishing-signal/README.md), follow the [reproduction guide](publication/vanishing-signal/record.md#reproduce-the-article) to verify the readings and rebuild the four diagrams and [seven-page PDF](publication/vanishing-signal/The-Vanishing-Signal.pdf). The [31 December release](https://github.com/s0m3body-github/relative-infinity-project/releases/tag/v2026.12.31) includes the offline experiment and both illustrated archives. The tag preserves the first cover.
+
 The [Extended Clocks article](../cosmology/emergent/extended-clocks/README.md), [paper source](../cosmology/emergent/extended-clocks/paper.typ) and [reproduction record](../cosmology/emergent/extended-clocks/record.md#reproduction) live with the experiments. The original issue is marked by `v2026.12.24`. The current article includes the web layout corrections.
 
 The current introduction and QED brief are printed from Markdown. The simulator report is a two-page Typst brief. Use Pandoc 3.9 and Typst 0.14.2 from the project root.

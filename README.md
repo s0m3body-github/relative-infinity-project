@@ -19,7 +19,7 @@ Hajduch conjectures that every event has either happened or has yet to happen at
 | [Active Observability](cosmology/emergent/observability/README.md) · Physical intervention | What can a probe reveal that a resting measurement misses, and what does the probe change in the process? |
 | [Agency](foundations/agency/README.md) · Physical control | When can an observer use a record to decide which measurement to make next? |
 
-**Open calculation · [A bound pair on a spatial lattice](quantum/electron_current/radiation/moving/transport/README.md)** Relativistic motion is built into the continuum reference. A sixth-order spatial approximation for each particle leaves a fourth-order error for the pair. One correction passed a charge test while introducing an unstable mode. [Reproduce the two-frame calculation](quantum/electron_current/radiation/moving/transport/README.md#try-the-test) and challenge the stability argument.
+**[A test on six more binary systems](synthesis/relativity/individual/binaries/README.md)** · We kept the orbital law fixed and predicted how fast each orbital period would shorten. Prompt and stored emission both passed seven published readings at the central inputs, two of them conditionally. Even the largest difference between the predictions was just 0.0067 of one quoted error. [What else changed on 31 December?](#current-research)
 
 [**Current research and open questions**](repo/continuity/README.md#current-research) · [Study catalogue](repo/publication/catalog.md) · [Software architecture](ARCHITECTURE.md) · [Reproduction guide](simulator/lab/README.md)
 
@@ -62,6 +62,19 @@ Can we remove a star’s internal delay model and still predict its orbital cloc
 [**Run ten readings**](synthesis/consolidation/world/README.md) · [Download the standalone Python replay](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.23-preview.1/Hajduch-world-replay-preview.zip) · [Inspect the assumptions](synthesis/consolidation/world/MODEL.md)
 
 The preview revisits the selected relativity comparisons and preserves the 261-case register. It includes a timing-selected agreement for J0651, the central mass miss and an earlier success lost under the simpler rule.
+
+## Current research
+
+**31 December 2026** · The [binary comparison](repo/continuity/frontier.md#does-the-fixed-orbital-law-carry-to-binaries-we-never-used) used existing observations. Two distance estimates for J1946 share one system. The corrections for J1913 and J1829 still need checking. Both emission laws fit too closely for these readings to distinguish them.
+
+| Question | What we learned |
+|---|---|
+| [Does the unexplained torque persist on a finer grid?](repo/continuity/frontier.md#does-the-unassigned-source-torque-vanish-under-refinement) | The unexplained angular impulse shrank in every series. The full rule met the predicted rate of decrease in all 16 series. The averaged rule missed it in all 16. Neither showed a persistent torque at the resolutions tested. |
+| [Can more directions remove the wave delay?](synthesis/consolidation/world/reaction/source/isotropy/pitch.md) | The 574-link rule reduced the dependence on direction. The average delay remained. A [proposed bound](repo/publication/drafts/positive-links/README.md) for positive links awaits independent mathematical review. |
+| [Does a larger hydrogen model explain the 100 eV measurements?](repo/continuity/frontier.md#does-a-larger-hydrogen-target-move-the-100-ev-ratio) | Two 46-orbital calculations brought the 45° and 60° ratios within three quoted errors. Both remained more than two errors high at both angles. The original 24-orbital result stays in the record. |
+| [Can a network remember an input and still respond to a changed event?](repo/continuity/frontier.md#memory-and-feedback) | The simulation showed both effects together over a narrow range of settings. This tests memory and feedback in a model. Its proposed connection to experience remains unverified. |
+
+**Open calculation · [A bound pair on a spatial lattice](quantum/electron_current/radiation/moving/transport/README.md)** Relativistic motion is built into the continuum reference. A sixth-order spatial approximation for each particle leaves a fourth-order error for the pair. One correction passed a charge test while introducing an unstable mode. [Reproduce the two-frame calculation](quantum/electron_current/radiation/moving/transport/README.md#try-the-test) and challenge the stability argument.
 
 ## Hidden Phase
 
@@ -117,7 +130,7 @@ A telescope tracks the star S2 across the sky. A spectrograph records the shifti
 
 [![Schematic of the same S2 orbit predicting five pairs of sky coordinates and nineteen velocities inferred from spectra](repo/publication/figures/orbit.svg)](gravity/orbits/s2_redshift/README.md)
 
-[**Follow the S2 experiment**](gravity/orbits/s2_redshift/README.md) · [Earlier models and their assumptions](foundations/five_dimensional_model/README.md) · [All 261 comparisons](simulator/measurement-results.md)
+[**Follow the S2 experiment**](gravity/orbits/s2_redshift/README.md) · [Earlier models and their assumptions](foundations/five_dimensional_model/README.md) · [14 December register · 261 comparisons](simulator/measurement-results.md)
 
 ## If a clock counts changes, how can a measurement give a negative time?
 
@@ -163,4 +176,4 @@ python3 -m gravity.orbits.clock_case.replay
 
 We welcome independent fits of the S2 spectra and independent reductions of the [36 ns rubidium trace](quantum/energy_exchange/excitation_time/methods.md#data-audit). [Report a discrepancy](https://github.com/s0m3body-github/relative-infinity-project/issues/new) with the revision, input data, command and result. If you changed a calibration, include the original result alongside the new one.
 
-[Research notes and next steps](repo/publication/README.md) · [Release history](CHANGELOG.md) · [Cite this edition](CITATION.cff) · [Apache 2.0 for original project material](LICENSE)
+[Research notes and next steps](repo/publication/README.md) · [Release history](CHANGELOG.md) · [Cite the 31 December edition](CITATION.cff) · [Apache 2.0 for original project material](LICENSE)
