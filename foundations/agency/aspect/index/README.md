@@ -92,3 +92,7 @@ Read off ten caricature wiring plans, the duration-weighted return per open outc
 ## Definitions against systems
 
 Eleven candidate definitions were read off nineteen systems. Three paired-copy definitions (duration-weighted returns, late-return count, mean return time) order the tiered rows at 0.84 and are indistinguishable from each other. Pulse complexity orders the clinical rows at 0.75 and fails on the noiseless row. A record definition, in which a linear reader of the output units guesses one earlier open outcome from a single copy, returned chance in every system and is not yet a usable definition. [Study](matrix.py) · [Results](matrix_results.json) · [Wiring across species](wiring.json) · [Species map](species.py)
+
+## First placement of species
+
+On the current index a nervous system is placed by its recurrent share. Without the loop through body and world the index is 0 below 5% recurrence, 0.5 at 25% and 0.8 from 50%. Worm, adult fly, mouse and macaque read 0.8. The octopus vertical lobe and cerebellar cortex read 0 and depend on the outside loop. The index per open outcome does not separate a worm from a primate. [Placement](placement.json) · [Map](species_results.json)
