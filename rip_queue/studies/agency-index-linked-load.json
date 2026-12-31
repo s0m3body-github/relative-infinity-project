@@ -1,0 +1,38 @@
+{
+ "title": "Does a larger module decide more content when it stores more?",
+ "stages": [
+  {
+   "name": "sizes",
+   "recipe": "agency-index-linked-load-run",
+   "grid": {
+    "part": [
+     "1:units_64",
+     "1:units_128",
+     "1:units_256",
+     "1:units_512",
+     "1:units_1024",
+     "1:sparse_1024",
+     "2:units_64",
+     "2:units_128",
+     "2:units_256",
+     "2:units_512",
+     "2:units_1024",
+     "2:sparse_1024",
+     "3:units_64",
+     "3:units_128",
+     "3:units_256",
+     "3:units_512",
+     "3:units_1024",
+     "3:sparse_1024"
+    ]
+   }
+  },
+  {
+   "name": "table",
+   "recipe": "agency-index-linked-load-score",
+   "after": [
+    "sizes"
+   ]
+  }
+ ]
+}

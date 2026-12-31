@@ -1,0 +1,40 @@
+{
+ "title": "Linked modules at fixed load",
+ "description": "Sixteen linked modules with stored patterns in proportion to module size",
+ "memory_class": "large",
+ "parameters": {
+  "part": {
+   "type": "choice",
+   "choices": [
+    "1:units_64",
+    "1:units_128",
+    "1:units_256",
+    "1:units_512",
+    "1:units_1024",
+    "1:sparse_1024",
+    "2:units_64",
+    "2:units_128",
+    "2:units_256",
+    "2:units_512",
+    "2:units_1024",
+    "2:sparse_1024",
+    "3:units_64",
+    "3:units_128",
+    "3:units_256",
+    "3:units_512",
+    "3:units_1024",
+    "3:sparse_1024"
+   ],
+   "default": "1:units_64"
+  }
+ },
+ "steps": [
+  {
+   "name": "One network",
+   "module": "foundations.agency.aspect.index.linked_load",
+   "args": [
+    "{part}"
+   ]
+  }
+ ]
+}
