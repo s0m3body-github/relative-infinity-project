@@ -1,0 +1,214 @@
+{
+ "lag": {
+  "large_m": {
+   "above_40": true,
+   "statement": "m >= 23 gives (m-2) Z >= 36 A (m-2)/m",
+   "value_at_23": 40.00994012729059
+  },
+  "reduction": "L = m/240 - h^2/24 and h^2 Z <= 4 give L >= (m - 40/Z)/240, so (m-2) Z >= 40 gives L >= 1/120",
+  "rows": [
+   {
+    "endpoint_products": [
+     48,
+     48
+    ],
+    "endpoints_reach_40": true,
+    "intercept_nonpositive_from_n_7": true,
+    "printed_values_match": true,
+    "range": [
+     6,
+     8
+    ],
+    "smallest_slack_over_all_types_to_reach_7": 0.0
+   },
+   {
+    "endpoint_products": [
+     40.0,
+     40.0
+    ],
+    "endpoints_reach_40": true,
+    "intercept_nonpositive_from_n_7": true,
+    "printed_values_match": true,
+    "range": [
+     8,
+     12
+    ],
+    "smallest_slack_over_all_types_to_reach_7": 0.0
+   },
+   {
+    "endpoint_products": [
+     40.0,
+     40.00000000000001
+    ],
+    "endpoints_reach_40": true,
+    "intercept_nonpositive_from_n_7": true,
+    "printed_values_match": true,
+    "range": [
+     12,
+     17
+    ],
+    "smallest_slack_over_all_types_to_reach_7": 0.0
+   },
+   {
+    "endpoint_products": [
+     41.437499999999986,
+     40.68749999999999
+    ],
+    "endpoints_reach_40": true,
+    "intercept_nonpositive_from_n_7": true,
+    "printed_values_match": true,
+    "range": [
+     17,
+     23
+    ],
+    "smallest_slack_over_all_types_to_reach_7": 0.015000000000000568
+   }
+  ]
+ },
+ "ranking": {
+  "duration_and_late_returns_order_ten_states_identically": {
+   "0.6": true,
+   "0.8": true,
+   "1": true,
+   "1.2": true
+  },
+  "factorisation_exact": false,
+  "self_loops_gain_0_6": {
+   "duration": 1.7441666666666666,
+   "won": 0.0
+  }
+ },
+ "rounded_spheres": [
+  {
+   "Z": 1.5401599637164427,
+   "above_lower": true,
+   "below_upper": true,
+   "links": 124,
+   "lower": 43.82041061560398,
+   "m": 30.352532647773707,
+   "product": 46.747755581497294,
+   "radius": 2,
+   "upper": 175.28164246241593
+  },
+  {
+   "Z": 0.7471871372924075,
+   "above_lower": true,
+   "below_upper": true,
+   "links": 292,
+   "lower": 43.82041061560398,
+   "m": 60.69587288281596,
+   "product": 45.35117550477512,
+   "radius": 3,
+   "upper": 102.24762476974261
+  },
+  {
+   "Z": 0.43506006274684994,
+   "above_lower": true,
+   "below_upper": true,
+   "links": 556,
+   "lower": 43.82041061560398,
+   "m": 102.82366530073531,
+   "product": 44.734470277599,
+   "radius": 4,
+   "upper": 76.68571857730697
+  },
+  {
+   "Z": 0.19848691773679045,
+   "above_lower": true,
+   "below_upper": true,
+   "links": 1300,
+   "lower": 43.82041061560398,
+   "m": 222.92058898084167,
+   "product": 44.24682060687719,
+   "radius": 6,
+   "upper": 58.42721415413864
+  },
+  {
+   "Z": 0.11271019600258794,
+   "above_lower": true,
+   "below_upper": true,
+   "links": 2332,
+   "lower": 43.82041061560398,
+   "m": 390.9551431468938,
+   "product": 44.06463081230623,
+   "radius": 8,
+   "upper": 52.03673760602973
+  },
+  {
+   "Z": 0.07245102881436458,
+   "above_lower": true,
+   "below_upper": true,
+   "links": 3676,
+   "lower": 43.82041061560398,
+   "m": 606.9712322569517,
+   "product": 43.97569023773878,
+   "radius": 10,
+   "upper": 49.07885988947646
+  }
+ ],
+ "scalar_inequality": {
+  "A": 1.2172336282112217,
+  "alpha": 4.493409457909063,
+  "bernstein": [
+   "1",
+   "9/14",
+   "251/616",
+   "4031/16016",
+   "19113/128128",
+   "359027/4356352",
+   "1886941/47297536",
+   "59981433/4635158528"
+  ],
+  "bernstein_minimum": "59981433/4635158528",
+  "bernstein_positive": true,
+  "bound": 43.82041061560398,
+  "grid_gap_at_1": 0.0,
+  "grid_minimum_gap": 0.0,
+  "moment_identity": "sum w x = 36/m and sum w x^2 = 36/m with R^2 = m/6 give Z >= 36 A / m",
+  "tail_ratio_at_first_dropped_term": 0.12228260869565218,
+  "z_at_x_2": 40.38145711285325,
+  "z_below_45": true
+ },
+ "scope": "A second implementation of the finite steps of the reviewer's note. The Bernstein certificate is exact. The lag rows, stencils and rounded spheres are floating point with zone scans. The analytic steps (spherical average, aliasing bound, concavity) are read and not machine-checked.",
+ "sources": {
+  "bound.py": "404764476e5efff96eecd004b02bf44d178188c00549eecefed0d8765cc34ac5"
+ },
+ "stencils": {
+  "isotropic_quartic": {
+   "Z": 5.333333333333333,
+   "cubic_defect": 5.551115123125783e-17,
+   "lag_at_limiting_step": 0.010416666666666657,
+   "m": 9.999999999999998,
+   "product": 53.33333333333332,
+   "second_moment_is_twice_identity": true
+  },
+  "minimum_mean_lag": {
+   "Z": 4.000000000000001,
+   "cubic_defect": -1.0,
+   "lag_at_limiting_step": 0.008333333333333345,
+   "m": 12.0,
+   "product": 48.000000000000014,
+   "second_moment_is_twice_identity": true
+  }
+ },
+ "two_units": {
+  "crossed": {
+   "decoding_accuracy_by_parity_error": {
+    "0.0": 1.0,
+    "0.1": 0.899999999999999,
+    "0.5": 0.5
+   },
+   "duration_score": 65274,
+   "next_state_uniform_from_every_state": true
+  },
+  "replacement": {
+   "decoding_accuracy_by_parity_error": {
+    "0.0": 0.5,
+    "0.1": 0.5,
+    "0.5": 0.5
+   },
+   "duration_score": 0,
+   "next_state_uniform_from_every_state": true
+  }
+ }
+}
