@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keep the Signal · Relative Infinity</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#f4f7ff;--muted:#aec1d6;--edge:#304258;--gold:#ffaf50;--blue:#6ccaff;--mint:#7be1bc}
+body{margin:0;color:var(--ink);font:16px/1.53 system-ui,sans-serif;background:radial-gradient(ellipse at 82% 0%,#142844,transparent 52rem),#070e19}
+main{width:min(100% - 32px,960px);margin:auto;padding:30px 0}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand,small{font-size:.77rem;letter-spacing:.18em;font-weight:700;text-transform:uppercase}
+.brand{color:var(--gold)}
+h1,h2,p{margin:0}h1{font-size:clamp(2rem,6.6vw,4.7rem);line-height:1.04;letter-spacing:-.05em;margin:24px 0 12px}
+h1 span{color:var(--gold)}h2{font-size:clamp(1.35rem,3vw,1.8rem);line-height:1.2;letter-spacing:-.025em}
+p{max-width:76ch;color:var(--muted);margin:10px 0}
+section{margin:28px 0;padding:clamp(14px,3vw,26px);border:1px solid var(--edge);background:#0b1524ed;border-radius:20px}
+strong{color:var(--ink)}small{color:var(--blue)}.top,.actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.top{justify-content:space-between;margin-bottom:8px}
+button,input{font:inherit;cursor:pointer;accent-color:var(--gold)}
+button{color:var(--ink);padding:9px 15px;min-height:44px;background:#17283f;border:1px solid #425978;border-radius:10px;font-weight:600}
+button:hover{background:#263b55}button:focus-visible,input:focus-visible{outline:3px solid white;outline-offset:3px}
+button[aria-pressed=true],button.primary{background:var(--gold);color:#110f0b;border-color:transparent}
+button:disabled{opacity:.55;cursor:default}
+.timing{display:grid;grid-template-columns:1fr auto;align-items:center;gap:16px;margin:12px 0}
+input[type=range]{width:100%;margin:0;min-height:36px}
+output,.digits{font:600 1rem/1.5 ui-monospace,monospace;font-variant-numeric:tabular-nums}
+output{color:var(--gold);font-size:1.3rem;min-width:3ch}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:16px 0 8px}
+.probe{background:#101f32;border-radius:14px;padding:16px}
+.row{display:grid;grid-template-columns:20px 1fr auto;gap:12px;align-items:center;padding-top:14px;color:var(--tone)}
+.track{position:relative;background:#35475e;border-radius:4px;height:4px;margin:0 6px}
+.mark{position:absolute;background:var(--tone);height:12px;width:12px;top:-4px;margin-left:-6px;border-radius:50%;box-shadow:0 0 12px var(--tone)}
+.b .mark{border-radius:1px;transform:rotate(45deg)}.c .mark{border-radius:1px}
+.a{--tone:var(--gold)}.b{--tone:var(--blue)}.c{--tone:var(--mint)}
+.axis,.fine{color:var(--muted);font-size:.88rem}.axis{display:flex;justify-content:space-between;margin:9px 98px 0 37px}
+.note{border-left:3px solid var(--blue);padding:0 0 0 15px;margin-top:18px;min-height:3em}
+#blind{color:var(--gold);font-size:clamp(.95rem,3vw,1.24rem)}
+#memory{color:var(--mint)}#feedback{color:var(--ink)}
+hr{border:none;border-top:1px solid var(--edge);margin:20px 0}
+label{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:42px}
+input[type=checkbox]{width:20px;height:20px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:left;border-bottom:1px solid var(--edge);padding:9px 5px}
+th{font-size:.88rem;color:var(--muted)}td:first-child{color:var(--tone);font-weight:700}
+.bad{color:#ffb095}.good{color:var(--mint)}
+summary{cursor:pointer;color:var(--blue)}footer,details{font-size:.92rem;color:var(--muted);margin:20px 0}
+@media(max-width:680px){.grid{grid-template-columns:1fr;gap:10px}.probe{padding:12px}.row{padding-top:8px}.brand,small{font-size:.68rem;letter-spacing:.11em}button{padding:8px 11px}body{font-size:15px}.digits{font-size:.92rem}.axis{margin-right:91px}header span:last-child{font-size:12px}th,td{font-size:.86rem}main{padding-top:20px}}
+</style>
+</head>
+<body>
+<main>
+<header><span class="brand">Relative Infinity™</span><span class="fine">The Vanishing Signal &nbsp; / &nbsp; 01</span></header>
+<h1>Keep the <span>signal</span></h1>
+<p>Three trials. Two targets. A single instrument. Move the clock from 10 to 14 and watch two of its 352 velocity readings. Can you tell the trials apart after the collisions end?</p>
+<noscript>This offline exhibit uses JavaScript. The companion article includes the readings and controls.</noscript>
+<section aria-labelledby="sampleTitle">
+<div class="top"><h2 id="sampleTitle">1 &nbsp;Choose when to look</h2><small id="mode">Velocity</small></div>
+<div class="timing"><input type="range" min="0" max="20" value="10" step="1" id="time" aria-label="Time since contact"><output id="timeLabel" for="time"></output></div>
+<div class="actions">
+<button data-time="0">Start</button><button data-time="10">Time 10</button><button data-time="12">12</button><button data-time="14">14</button><button data-time="20">20</button><button id="position" aria-pressed="false">Positions at 14</button>
+</div>
+<div class="grid"><div class="probe" id="left"></div><div class="probe" id="right"></div></div>
+<p class="fine" id="scale"></p>
+<p class="note" id="story" aria-live="polite"></p>
+</section>
+<section aria-labelledby="trialTitle">
+<h2 id="trialTitle">2 &nbsp;Try a blind prediction</h2>
+<p>A trial has been drawn from A, B and C. At time 14 you can read only velocities. Which targets should move? You can choose to keep an earlier record before you answer.</p>
+<p class="digits" id="blind"></p>
+<label><input type="checkbox" id="retain">Keep the time 10 readings</label>
+<p class="digits" id="memory" aria-live="polite"></p>
+<p class="fine">Use the early readings above as your key. A calls for both targets, B for the second alone and C for neither.</p>
+<div class="actions"><button data-guess="11">Both</button><button data-guess="01">Second only</button><button data-guess="00">Neither</button></div>
+<p id="feedback" aria-live="polite">A guess can succeed even if the record gives no clue.</p>
+<button id="new">Draw another trial</button>
+</section>
+<section aria-labelledby="swapTitle">
+<h2 id="swapTitle">3 &nbsp;Move the record</h2>
+<p>The simulated courier arrives after time 16. At time 10 two local memories have recorded the signals. Send the records away before pickup or leave them until afterwards.</p>
+<div class="actions"><button data-swap="0" aria-pressed="true">Export after pickup</button><button data-swap="1" aria-pressed="false">Export before pickup</button></div>
+<hr>
+<table><thead><tr><th>Trial</th><th>Required</th><th>Moved</th><th>Result</th></tr></thead><tbody id="results"></tbody></table>
+<p id="resultNote" class="note" aria-live="polite"></p>
+</section>
+<details><summary>What the display can tell you</summary>
+<p>The slider selects 21 integer times in dimensionless laboratory units. Velocities are rounded from interval calculations for three samples on the same calibrated bank. The article explains the ±0.1 error allowance. The dots show the central readings for those samples. No noise is added here.</p>
+<p>The three samples have identical late velocity vectors because every contact finishes on the same branch across the three trials. The positions come from the finer full simulation. The position switch grants extra access that the courier lacks.</p>
+<p>The blind draw is a teaching exercise. Its random selection is local to your browser. The last table reads the actual movements at times 56 and 64 from saved numerical runs. The courier uses physical records, never the trial names. This page replays evidence offline. It does not integrate the equations of motion.</p>
+</details>
+<footer>Relative Infinity™ &nbsp; · &nbsp; 31 December 2026 &nbsp; · &nbsp; No network connection required</footer>
+</main>
+<script type="application/json" id="readings">
+{"traces":[[[0.0,0.0],[0.197584,0.197584],[0.345352,0.345329],[0.390416,0.390305],[0.403024,0.402593],[0.406532,0.404953],[0.407529,0.401814],[0.407887,0.387288],[0.408277,0.334615],[0.409434,0.16749],[0.413531,0.0],[0.428256,0.0],[0.480751,0.0],[0.647291,0.0],[0.815739,0.0],[0.815739,0.0],[0.815739,0.0],[0.815739,0.0],[0.815739,0.0],[0.815739,0.0],[0.815739,0.0]],[[0.0,0.0],[0.197589,0.197589],[0.34537,0.345347],[0.390478,0.390366],[0.403244,0.402814],[0.407327,0.405748],[0.410392,0.404677],[0.418195,0.397587],[0.445331,0.371223],[0.539549,0.279067],[0.767018,0.052749],[0.815739,0.0],[0.815739,0.0],[0.815739,0.0],[0.815739,0.0],[0.815739,0.0],[0.815739,0.0],[0.815739,0.0],[0.815739,0.0],[0.815739,0.0],[0.815739,0.0]],[[0.0,0.0],[0.197594,0.197594],[0.345386,0.345364],[0.390537,0.390425],[0.403455,0.403024],[0.408085,0.406506],[0.41312,0.407405],[0.428011,0.407412],[0.480224,0.406541],[0.645936,0.403154],[0.815739,0.390894],[0.815739,0.347026],[0.815739,0.202468],[0.815739,0.000151],[0.815739,0.0],[0.815739,0.0],[0.815739,0.0],[0.815739,0.0],[0.815739,0.0],[0.815739,0.0],[0.815739,0.0]]],"positions":[[5.75968,3.02771],[7.17767,3.25021],[7.38894,4.31111]],"deliveries":[["11","11"],["01","11"],["00","11"]],"words":["11","01","00"],"sha256":{"calibration/check.py":"47ccfeac722a67cb036ddfa60e516778155609fe90c7883eba096492c7437858","calibration/check_snapshot.py":"cbf57aa4d927f007ddac67ebc8313dbb1f959f3358d77e2c46a70b81ca2b2bc7","calibration/witnesses.json":"de0d11f3dfe4059b14f501400a72c12ea6ba4fbda598616f338a68be3ec5ced6","observer-snapshot.json":"5f00a89afb98978f8d98b3ca8f248f0f1d4b18057d8311c4e7af446702b6f164","observer-capture.json":"904b8a2dae0b2a36f93472ce6f43bfcd524324e394a4d4c3802428859784d9ea","observer-transfer.json":"70069f1fd6e9d66e10b738394f976a8c3aaa59af90b72d67b87a58f052639969","observer-separation.json":"e5da6f4f1668c997997650b81c05700d56dbc555de20a12841cec80ec72a4337"}}
+</script>
+<script>
+"use strict";
+const byId=id=>document.getElementById(id);
+const data=JSON.parse(byId("readings").textContent);
+const buttons=attr=>Array.from(document.querySelectorAll("button[data-"+attr+"]"));
+const names=["A","B","C"], actions={"11":"Both","01":"Second only","00":"Neither"};
+const set=(key,value)=>{byId(key).textContent=value};
+const pressed=(button,active)=>button.setAttribute("aria-pressed",String(active));
+let positions=false, trial=0;
+function show(){
+  const time=Number(byId("time").value), maximum=positions?8:0.9;
+  const rows=positions?data.positions:data.traces.map(trace=>trace[time]);
+  set("timeLabel","t = "+time);
+  set("mode",positions?"Position":"Velocity");
+  buttons("time").forEach(b=>pressed(b,!positions && Number(b.dataset.time)===time));
+  pressed(byId("position"),positions);
+  ["left","right"].forEach((key,j)=>{
+    const lanes=rows.map((r,i)=>'<div class="row '+names[i].toLowerCase()+'"><b>'+names[i]+'</b><div class="track"><span class="mark" style="left:'+100*r[j]/maximum+'%"></span></div><span class="digits">'+r[j].toFixed(positions?5:6)+'</span></div>');
+    byId(key).innerHTML="<strong>Probe "+(173+j)+"</strong>"+lanes.join("")+'<div class="axis"><span>0</span><span>'+maximum+'</span></div>';
+  });
+  set("scale",positions?"Positions in model units. These are additional measurements.":"Velocities in model units. Each dot is one recorded value, shown without added error.");
+  const text=positions?"The probes are in different places. Equal velocities can hide a difference in the paths travelled.":
+    time===0?"All probes start at rest. The first snapshot gives no velocity clue.":
+    time<10?"The drivers are interacting with the probes. Compare the rows as the clock advances.":
+    time===10?"Probe 173 picks out A. Probe 174 separates C from B. On the full calibrated instrument, even the allowed errors leave all 353 gains distinguishable.":
+    time===12?"Look at probe 174. Its B and C readings still differ by just over 0.2, enough to survive errors of ±0.1.":
+    time>=14?"All 352 velocities now agree across A, B and C. Try the positions at time 14, or keep the earlier readings below.":
+    "Some contacts are still in progress. Compare each pair of readings with the next time step.";
+  set("story",text);
+}
+function pick(t,place=false){byId("time").value=String(t);positions=place;show()}
+byId("time").oninput=()=>pick(byId("time").value);
+buttons("time").forEach(b=>b.onclick=()=>pick(b.dataset.time));
+byId("position").onclick=()=>pick(14,!positions);
+function pair(t){return data.traces[trial][t].map(x=>x.toFixed(6)).join("  /  ")}
+function remember(){set("memory",byId("retain").checked?"At 10   "+pair(10):"No earlier reading retained.")}
+function draw(){
+  trial=Math.floor(Math.random()*3);
+  set("blind","At 14   "+pair(14));
+  byId("retain").disabled=false;
+  buttons("guess").forEach(b=>{b.disabled=false;pressed(b,false)});
+  remember();
+  set("feedback","Choose the required action for this trial.");
+}
+byId("new").onclick=draw;
+byId("retain").onchange=remember;
+buttons("guess").forEach(b=>b.onclick=()=>{
+  const answer=data.words[trial], correct=b.dataset.guess===answer;
+  pressed(b,true);
+  buttons("guess").forEach(other=>{other.disabled=true});
+  byId("retain").disabled=true;
+  set("feedback",(correct?"Correct. ":"Missed. ")+"Trial "+names[trial]+" required "+actions[answer].toLowerCase()+". "+
+    (byId("retain").checked?"The time 10 pair identifies this trial.":"All three trials offered the same late readings."));
+});
+function swap(early){
+  buttons("swap").forEach(b=>pressed(b,Number(b.dataset.swap)===early));
+  byId("results").innerHTML=names.map((n,i)=>{
+    const actual=data.deliveries[i][early], needed=data.words[i], ok=needed===actual;
+    return '<tr class="'+n.toLowerCase()+'"><td>'+n+'</td><td>'+actions[needed]+'</td><td>'+actions[actual]+'</td><td class="'+(ok?"good":"bad")+'">'+(ok?"Match":"Miss")+'</td></tr>';
+  }).join("");
+  set("resultNote",early?"The records leave between 14 and 16. The courier finds two ready states and sends both targets moving every time. The outgoing carriers still hold the records.":"The records stay until the exchange around time 34. The courier reads both memories first and all three actions match.");
+}
+buttons("swap").forEach(b=>b.onclick=()=>swap(Number(b.dataset.swap)));
+show();draw();swap(0);
+</script>
+</body>
+</html>

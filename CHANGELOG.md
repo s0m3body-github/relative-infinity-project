@@ -15,6 +15,7 @@ The tags mark the original public editions. The links open the maintained studie
 
 | Public tag | Study and evidence |
 |---|---|
+| `v2026.12.31` | [The Vanishing Signal](repo/publication/vanishing-signal/README.md) shows when three preparations give identical late velocities. The [courier experiment and controls](repo/publication/vanishing-signal/record.md) test which records can still move a target. |
 | `v2026.12.24` | [Extended Clocks](cosmology/emergent/extended-clocks/README.md) connects two response coefficients in a one-dimensional wave model. The [prediction ledger](cosmology/emergent/extended-clocks/record.md) retains the failed slowdown forecast. |
 | `v2026.12.23-preview.1` | [One energy account](synthesis/consolidation/world/README.md) tests how a return delay affects orbital timing. The [matched comparison](synthesis/consolidation/world/status.md) distinguishes a conditional fit from an independent prediction. |
 | `v2026.12.22` | [Hidden Phase](foundations/hidden_phase/README.md) asks what a brightness record leaves unresolved. The [subsequent review](foundations/hidden_phase/review/README.md) includes the normalization correction and [four missed crossings](foundations/hidden_phase/review/returns.md). |

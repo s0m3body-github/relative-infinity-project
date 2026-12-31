@@ -15,6 +15,7 @@ Hajduch conjectures that every event has either happened or has yet to happen at
 | [Objective present](foundations/present/README.md) · Physical order | Can local observations reveal a preferred rest frame or a global order of change? |
 | [Hidden Phase](foundations/hidden_phase/README.md) · Predictive information | What must we remember about a wave today to predict what a detector will measure tomorrow? |
 | [Extended Clocks](cosmology/emergent/extended-clocks/README.md) · Physical timekeeping | If two clocks tick alike, must they move alike? |
+| [The Vanishing Signal](repo/publication/vanishing-signal/README.md) · Physical memory | Can waiting make a measurement less useful? |
 | [Active Observability](cosmology/emergent/observability/README.md) · Physical intervention | What can a probe reveal that a resting measurement misses, and what does the probe change in the process? |
 | [Agency](foundations/agency/README.md) · Physical control | When can an observer use a record to decide which measurement to make next? |
 
@@ -25,6 +26,20 @@ Hajduch conjectures that every event has either happened or has yet to happen at
 Our first goal is to reproduce the measurements explained by general and special relativity using one consistent set of rules. **That goal remains open.** The [comparison on matched inputs](synthesis/consolidation/world/status.md) distinguishes separate implementations from experiments passed together. We have yet to demonstrate a robust advantage over the best applicable conventional calculation or obtain independent validation of a unified model.
 
 [**Five questions for the project**](repo/publication/evidence/questions.md) · [Audit of the 261 comparisons](simulator/register-audit.md) · [Follow-up evidence](repo/publication/evidence/README.md) · [Papers for review](repo/publication/diligence/papers/README.md) · [Who did the work and how AI was used](repo/publication/evidence/contributions.md)
+
+## The Vanishing Signal
+
+*What must an observer remember when the evidence disappears?*
+
+[![The Vanishing Signal. A luminous wave crosses a field of galaxies beside a face traced in blue and gold.](repo/publication/vanishing-signal/cover.png)](repo/publication/vanishing-signal/README.md)
+
+You get one photograph of 352 speedometers. Would you take it while the needles are swinging, or wait for them to settle?
+
+In our model, an early photograph distinguishes all 353 settings of a machine. Wait a little longer and **three settings give exactly the same readings on every dial**. One calls for both targets to move, one for the second alone and one for neither. We gave two probes a memory, sent a courier to collect the records and then let the records leave early.
+
+[**Read the illustrated article**](repo/publication/vanishing-signal/README.md) · [7-page PDF](repo/publication/vanishing-signal/The-Vanishing-Signal.pdf) · [Try a blind prediction offline](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.31/Keep-the-Signal.html) · [Evidence, failures and code](repo/publication/vanishing-signal/record.md) · [Release and downloads](https://github.com/s0m3body-github/relative-infinity-project/releases/tag/v2026.12.31)
+
+A mathematical study and a simulation of a physical observer. [Research direction and AI contributions](repo/publication/vanishing-signal/README.md#how-we-worked-with-ai) · [Questions for independent review](synthesis/consolidation/world/relational/observer/calibration/review.md)
 
 ## How Extended Clocks Measure Spacetime
 

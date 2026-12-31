@@ -13,6 +13,8 @@
 
 ## Selected papers and experiments
 
+**31 December 2026 · [The Vanishing Signal](vanishing-signal/README.md)** · [Illustrated PDF](vanishing-signal/The-Vanishing-Signal.pdf) · [Offline experiment](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.31/Keep-the-Signal.html) · [Evidence and reproduction](vanishing-signal/record.md) · [Release](https://github.com/s0m3body-github/relative-infinity-project/releases/tag/v2026.12.31)
+
 **25 December 2026 · Working paper for independent review · [How Much Calibration Information Can Waiting Replace?](../../synthesis/consolidation/world/relational/observer/calibration/README.md)** · [Paper](../../synthesis/consolidation/world/relational/observer/calibration/waiting.pdf) · [When Waiting Hides a Distinction](../../synthesis/consolidation/world/relational/observer/calibration/snapshot.md) · [Review packet](../../synthesis/consolidation/world/relational/observer/calibration/review-packet.zip) · [Physical memory experiment](../../synthesis/consolidation/world/relational/observer/snapshot-physical.md)
 
 **24 December 2026 · [How Extended Clocks Measure Spacetime](../../cosmology/emergent/extended-clocks/README.md)** · [Paper](../../cosmology/emergent/extended-clocks/How-Extended-Clocks-Measure-Spacetime.pdf) · [Evidence and reproduction](../../cosmology/emergent/extended-clocks/record.md) · [Offline experiment](../../cosmology/emergent/extended-clocks/Build-a-Clock.html)

@@ -2,6 +2,8 @@
 
 **Relative Infinity™ · 25 December 2026 · Universal physics simulator**
 
+**[The Vanishing Signal](../../../../../repo/publication/vanishing-signal/README.md)** · [Illustrated article in PDF](../../../../../repo/publication/vanishing-signal/The-Vanishing-Signal.pdf) · [Try the offline experiment](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.31/Keep-the-Signal.html) · [Reproduce the figures and target decisions](../../../../../repo/publication/vanishing-signal/record.md)
+
 **[How Much Calibration Information Can Waiting Replace?](calibration/README.md)** The working manuscript covers the cost of obtaining a distributed record, the memory required after calibration and the precision required to make the bank. [Paper](calibration/waiting.pdf) · [When Waiting Hides a Distinction](calibration/snapshot.md) · [Review packet](calibration/review-packet.zip) · [Review questions](calibration/review.md)
 
 **[Can an observer remember a signal after it disappears?](snapshot-physical.md)** Three histories produce the same late velocities. Recording early lets a courier move different targets. Exporting the records before pickup removes the distinction for that reader. [Controls, comparator change and evidence](snapshot-runs.md)

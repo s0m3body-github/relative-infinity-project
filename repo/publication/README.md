@@ -2,6 +2,10 @@
 
 [Current research](../continuity/README.md#current-research) · [Study catalogue](catalog.md) · [Review questions](diligence/papers/README.md) · [Research statement](../../research.md) · [Original 5D proposal](https://github.com/s0m3body-github/relative-infinity-project/blob/a14245214ea902ef0c1e330ac873db9f09930732/foundations/five_dimensional_model/five_dimensional_process_model.md#the-idea-in-the-authors-voice) · [Space, clocks and precision](basics.md) · [How measurements are scored](how-we-test.md) · [Version history](../../CHANGELOG.md)
 
+## When should an observer look?
+
+[The Vanishing Signal](vanishing-signal/README.md) follows three trials from the moment their velocity readings coincide to a test of what a moving courier can still collect. [Try the experiment offline](https://github.com/s0m3body-github/relative-infinity-project/releases/download/v2026.12.31/Keep-the-Signal.html), [read the illustrated PDF](vanishing-signal/The-Vanishing-Signal.pdf) or [reproduce the figures and examine the failed recorder](vanishing-signal/record.md).
+
 ## What can a physical observer learn?
 
 Start with the [guide to the revised proposal](../../foundations/five_dimensional_model/README.md). For a specific challenge, compare the [resting wave preparations](../../cosmology/emergent/observability/hidden-state.md) with an [active pulse](../../cosmology/emergent/observability/pulse-forecast.md). State what the observer receives and what the intervention changes. Then ask whether the record suffices to predict [motion under a different drive](../../cosmology/emergent/observability/inference-forecast.md). These are tests of a specified model and receiver. The dimensional interpretation needs independent evidence.
