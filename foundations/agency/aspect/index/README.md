@@ -59,7 +59,7 @@ The returns above never changed what a network held. Once each unit is [fatigued
 
 ## Growth with size
 
-Inside one network the reading above [does not grow with size](steer_size_results.json), and at fixed parameters it exists only near one size. A rule in which each unit adjusts its input gain from its own flip rate [holds the regime](steer_tune_results.json) from 128 to 2,048 units. When such self-tuned modules are [linked so that each pattern is associated with a different pattern in every other module](modules.py), one reversed outcome changes the pattern held in 0.1 modules of one and in 1.4 to 2.0 modules of sixteen. Without links only the origin module changes. Under half coupling, without noise and under a seizure drive the reading is [zero at every count](modules_results.json). The growth rests on two networks per point and is being repeated on fresh networks against a stated forecast.
+Inside one network the reading above [does not grow with size](steer_size_results.json), and at fixed parameters it exists only near one size. A rule in which each unit adjusts its input gain from its own flip rate [holds the regime](steer_tune_results.json) from 128 to 2,048 units. When such self-tuned modules are [linked so that each pattern is associated with a different pattern in every other module](linked.py), one reversed outcome changes the pattern held in 0.1 modules of one and in 1.4 to 2.0 modules of sixteen. Without links only the origin module changes. Under half coupling, without noise and under a seizure drive the reading is [zero at every count](linked_results.json). The growth rests on two networks per point and is being repeated on fresh networks against a stated forecast.
 
 ## Limits
 

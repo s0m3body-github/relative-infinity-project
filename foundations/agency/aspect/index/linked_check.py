@@ -6,13 +6,13 @@ import numpy as np
 from rip_queue.data import sha
 from rip_queue.science import evidence,verdict
 from synthesis.consolidation.shear.summarize import collect
-from foundations.agency.aspect.index import modules
+from foundations.agency.aspect.index import linked as modules
 
 HERE = Path(__file__).parent
-NAME = "agency-index-modules-check-run"
+NAME = "agency-index-linked-check-run"
 RECIPE = HERE.parents[3]/f"rip_queue/recipes/{NAME}.json"
 GRID = dict(part=json.loads(RECIPE.read_bytes())["parameters"]["part"]["choices"])
-SOURCES = {"modules_check.py":sha(HERE/"modules_check.py"),"modules.py":sha(HERE/"modules.py")}
+SOURCES = {"linked_check.py":sha(HERE/"linked_check.py"),"linked.py":sha(HERE/"linked.py")}
 SEEDS,COUNTS,CASES = (1,2,3),(4,8,16,32),("0:shuffled","0.1:shuffled","0.3:shuffled","0.1:same")
 # Stated before the run: with shuffled links of 0.1 or 0.3 the exponent over 4 to 32 modules exceeds 0.5 in the pooled data,
 # and without links it stays below 0.3.
