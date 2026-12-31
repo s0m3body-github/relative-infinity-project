@@ -236,6 +236,20 @@ The old-age dose falls inside the two published values. The childhood dose is to
 
 **Fourth outside review, 31 December 2026.** Accepted. With a dream that contains a self above 0.5, the published complexity (0.91) satisfies every anchor, and no measurable case remains where the index must differ from it. The fit-3 bound on unconsciousness (0.5) is vacuous against the published 0.47. Sedation binds the gain from above, so the dial is constrained from both sides. The fit-3 file now states these costs, and a change of the anchored dimension counts as an anchor change. One correction to the review: the second dreaming anchor did not land where the form could reach. The form scored 0.04 to 0.45. What remains for the index is scope beyond a cortex that can be stimulated, after agreement with the published complexity where both exist.
 
+**Independent reproduction, 31 December 2026.** The outside reviewer rebuilt the graded-state model from the equations in `graded.py` without importing it and reproduced all eight state values at core gain 0.5 to within 4.6e-4, with the same seeds, 1,000 trials and three networks. The script hash matched the one in the results file. The factorisation into surviving fraction and persistence is therefore a property of the model. The reviewer expects sedation to cross dreaming between gains 0.8 and 1.0. The rank-order study covers 0.8, 1 and 1.2 and will show it.
+
+**Order across states collected.** Reduction `d02ccaf6f5a941b0912372b014aba3e0`, 49 jobs, the first study scored under fit-3. Kendall rank agreement with five tiers, mean over core gains 0.6 to 1.2 (worst gain in brackets).
+
+| Reading | All twelve states | Ten measurable states, our arithmetic on the archive |
+|---|---:|---:|
+| Duration-weighted returns | 0.71 (0.66) | 0.62 |
+| Late extent of the pulse response | 0.48 (0.40) | 0.66 |
+| Evoked complexity | 0.32 (0.30) | 0.61 |
+| Surviving fraction | 0.43 (0.28) | 0.14 |
+| First-return length | 0.24 (0.09) | -0.16 |
+
+The loop index orders all twelve states best. Its lead over the evoked complexity comes only from the two states the author places at zero by premise: a network without noise, where the complexity is 1.1 to 1.3 of waking, and self-loops only. On the ten states with clinical or reported ground truth the two readings agree with the tiers equally. That is the reviewer's point shown in one model. The bottom tiers are robust: deep coupling, seizure drive, no noise and self-loops all lie below 0.05. One hemisphere keeps 0.78 to 0.97 and a callosal cut 0.83 to 1.0. Reversed pairs, kept as open items: no memory write (0.51 to 0.78) below a lucid dream at every gain, and a dream below half-coupling sedation from gain 1 upward (0.57 against 0.66, then 0.60 against 0.92). A dream with a self exceeds 0.5 only from about gain 0.9, where sedation has overtaken it, as the reviewer predicted. The half-coupling dose for sedation is our choice. The evoked complexity halves with one hemisphere removed (0.55 to 0.61), which the tiers count against it. First-return length and the surviving fraction do not order the states. [Results](../../foundations/agency/aspect/index/ranking_results.json)
+
 ## Checks and attempts
 
 The first positive-link search failed in all ten rule jobs while writing evidence. The corrected study replaced it. No other job failed. No simulator law, register entry, criterion or public release changed. The local unittest suite was not run, since calculations belong on the cluster and no shared code changed. The pulsar and propagation numbers were copied from arXiv text by automated readers that returned a verbatim quote for each. The 100 Hz wave frequency and the vacuum wavelength of the microwave resonator are our inputs.

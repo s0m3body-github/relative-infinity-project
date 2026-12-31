@@ -72,3 +72,7 @@ The author's rule, 30 December 2026: whatever is attributed to quantum indetermi
 ## Which loops win
 
 The author's question, 30 December 2026: a dream cannot be observed from outside, so is the value set by which neural loops win? Hypothesis to test: the value at a moment is carried by the longest loops then closed, and it varies within one state. Report the distribution over moments as well as the mean. Observable grades of dreaming exist: reports on awakening, eye signals from lucid dreamers, posterior slow-wave power and 40 Hz power. [Archived physiology](dreaming.json)
+
+## Order across known states
+
+The author asked on 31 December 2026 for a higher order and no exact fit, since the reports can be wrong. Candidates are scored by rank agreement with ordered tiers of known states, and reversed pairs stay listed as open items. In the first such study the duration-weighted index agrees with the tiers at 0.71 over twelve states. An evoked-complexity reading of the same network agrees at 0.32. On the ten states with clinical or reported ground truth both agree at about 0.6. The index leads only on a network without noise and on self-loops, which are zero by the author's premise. [Study](ranking.py) · [Results](ranking_results.json)
