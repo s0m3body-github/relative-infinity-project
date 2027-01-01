@@ -1,0 +1,59 @@
+{
+ "title": "Replay from one complete state",
+ "description": "Two replays of linked modules under a seeded, kernel or measured-clock supply, and seeded replays across jobs",
+ "memory_class": "light",
+ "parameters": {
+  "part": {
+   "type": "choice",
+   "choices": [
+    "1:seeded",
+    "1:other_seed",
+    "1:seed_once",
+    "1:kernel",
+    "1:clock_first",
+    "1:clock_1",
+    "1:clock_64",
+    "2:seeded",
+    "2:other_seed",
+    "2:seed_once",
+    "2:kernel",
+    "2:clock_first",
+    "2:clock_1",
+    "2:clock_64",
+    "3:seeded",
+    "3:other_seed",
+    "3:seed_once",
+    "3:kernel",
+    "3:clock_first",
+    "3:clock_1",
+    "3:clock_64",
+    "1:machine:1",
+    "1:machine:2",
+    "1:machine:3",
+    "1:machine:4",
+    "1:machine:5",
+    "1:machine:6",
+    "1:machine:7",
+    "1:machine:8",
+    "2:machine:1",
+    "2:machine:2",
+    "2:machine:3",
+    "2:machine:4",
+    "2:machine:5",
+    "2:machine:6",
+    "2:machine:7",
+    "2:machine:8"
+   ],
+   "default": "1:seeded"
+  }
+ },
+ "steps": [
+  {
+   "name": "Two replays",
+   "module": "foundations.agency.aspect.index.replay",
+   "args": [
+    "{part}"
+   ]
+  }
+ ]
+}
