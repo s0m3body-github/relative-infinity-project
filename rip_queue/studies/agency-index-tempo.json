@@ -1,0 +1,41 @@
+{
+ "title": "Does a larger linked network decide more often, or more at once?",
+ "stages": [
+  {
+   "name": "networks",
+   "recipe": "agency-index-tempo-run",
+   "grid": {
+    "part": [
+     "1:count_8",
+     "1:count_16",
+     "1:count_32",
+     "1:count_64",
+     "1:link_0",
+     "1:link_0.1",
+     "1:link_1",
+     "2:count_8",
+     "2:count_16",
+     "2:count_32",
+     "2:count_64",
+     "2:link_0",
+     "2:link_0.1",
+     "2:link_1",
+     "3:count_8",
+     "3:count_16",
+     "3:count_32",
+     "3:count_64",
+     "3:link_0",
+     "3:link_0.1",
+     "3:link_1"
+    ]
+   }
+  },
+  {
+   "name": "table",
+   "recipe": "agency-index-tempo-score",
+   "after": [
+    "networks"
+   ]
+  }
+ ]
+}

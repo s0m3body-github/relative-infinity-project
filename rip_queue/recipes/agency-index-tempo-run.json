@@ -1,0 +1,43 @@
+{
+ "title": "Tempo of decisions in linked modules",
+ "description": "Time course of reach, replacement of held content and bunching of changes",
+ "memory_class": "heavy",
+ "parameters": {
+  "part": {
+   "type": "choice",
+   "choices": [
+    "1:count_8",
+    "1:count_16",
+    "1:count_32",
+    "1:count_64",
+    "1:link_0",
+    "1:link_0.1",
+    "1:link_1",
+    "2:count_8",
+    "2:count_16",
+    "2:count_32",
+    "2:count_64",
+    "2:link_0",
+    "2:link_0.1",
+    "2:link_1",
+    "3:count_8",
+    "3:count_16",
+    "3:count_32",
+    "3:count_64",
+    "3:link_0",
+    "3:link_0.1",
+    "3:link_1"
+   ],
+   "default": "1:count_8"
+  }
+ },
+ "steps": [
+  {
+   "name": "Networks",
+   "module": "foundations.agency.aspect.index.tempo",
+   "args": [
+    "{part}"
+   ]
+  }
+ ]
+}
