@@ -1,0 +1,59 @@
+{
+ "title": "Why does the free side give way while its counterpart is silenced?",
+ "stages": [
+  {
+   "name": "checks",
+   "recipe": "agency-index-trace-test"
+  },
+  {
+   "name": "networks",
+   "recipe": "agency-index-trace-run",
+   "grid": {
+    "part": [
+     "scramble:2.0:1",
+     "scramble:2.0:2",
+     "scramble:2.0:3",
+     "scramble:2.0:4",
+     "scramble:8.0:1",
+     "scramble:8.0:2",
+     "scramble:8.0:3",
+     "scramble:8.0:4",
+     "zero:2.0:1",
+     "zero:2.0:2",
+     "zero:2.0:3",
+     "zero:2.0:4",
+     "zero:8.0:1",
+     "zero:8.0:2",
+     "zero:8.0:3",
+     "zero:8.0:4",
+     "no_ring:2.0:1",
+     "no_ring:2.0:2",
+     "no_ring:2.0:3",
+     "no_ring:2.0:4",
+     "no_ring:8.0:1",
+     "no_ring:8.0:2",
+     "no_ring:8.0:3",
+     "no_ring:8.0:4",
+     "uncoupled:2.0:1",
+     "uncoupled:2.0:2",
+     "uncoupled:2.0:3",
+     "uncoupled:2.0:4",
+     "uncoupled:8.0:1",
+     "uncoupled:8.0:2",
+     "uncoupled:8.0:3",
+     "uncoupled:8.0:4"
+    ]
+   },
+   "after": [
+    "checks"
+   ]
+  },
+  {
+   "name": "table",
+   "recipe": "agency-index-trace-score",
+   "after": [
+    "networks"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "title": "The free side during a silence",
+ "description": "Step-by-step overlaps of the free side while its counterpart is scrambled, sends nothing, or is uncoupled",
+ "memory_class": "light",
+ "parameters": {
+  "part": {
+   "type": "choice",
+   "choices": [
+    "scramble:2.0:1",
+    "scramble:2.0:2",
+    "scramble:2.0:3",
+    "scramble:2.0:4",
+    "scramble:8.0:1",
+    "scramble:8.0:2",
+    "scramble:8.0:3",
+    "scramble:8.0:4",
+    "zero:2.0:1",
+    "zero:2.0:2",
+    "zero:2.0:3",
+    "zero:2.0:4",
+    "zero:8.0:1",
+    "zero:8.0:2",
+    "zero:8.0:3",
+    "zero:8.0:4",
+    "no_ring:2.0:1",
+    "no_ring:2.0:2",
+    "no_ring:2.0:3",
+    "no_ring:2.0:4",
+    "no_ring:8.0:1",
+    "no_ring:8.0:2",
+    "no_ring:8.0:3",
+    "no_ring:8.0:4",
+    "uncoupled:2.0:1",
+    "uncoupled:2.0:2",
+    "uncoupled:2.0:3",
+    "uncoupled:2.0:4",
+    "uncoupled:8.0:1",
+    "uncoupled:8.0:2",
+    "uncoupled:8.0:3",
+    "uncoupled:8.0:4"
+   ],
+   "default": "scramble:2.0:1"
+  }
+ },
+ "steps": [
+  {
+   "name": "Networks",
+   "module": "foundations.agency.aspect.index.trace",
+   "args": [
+    "{part}"
+   ]
+  }
+ ]
+}
