@@ -1,0 +1,2011 @@
+{
+ "sources": {
+  "ignite.py": "ba2dfeab21d0a3bff24d074ffbe87a9876c683d78536b18e58d4ec5e2815dc09",
+  "wired.py": "82dc2a7fc33ee689ba09c118f4652bed437f22adaf05eb622d57b5adc6ef002d",
+  "engine.py": "2c53b52e679beb350b08fded369e745282e02f6740a79cebf556e805bec05e6c",
+  "wiring/worm_turned.csv": "d1523295fc0bb935d8d3e91aad349746e950bec887262a89e7cdf53b5f791d42",
+  "wiring/ciona.csv": "d1022b1b6d98db4543483c4c1930dc02c60fa17e0c2e3a8493e6cb8523043b5b",
+  "wiring/macaque71.csv": "ab8a3016f77ac162a2179cfced06c0f35ad5303a40624ad3ce613f72defc4ae1"
+ },
+ "inputs": {
+  "001f29b5c26241f884a8b1a04ffecf0a": "68bcef39f8a45f058839305a9b11b54ecb009f58a1c7e0a84ed829cee219515b",
+  "06cac56ccec64d7aadd30946051f1e16": "3c48499002384301d67312caf2135e93f11a3517b8b40f2f73d9892b256a7f12",
+  "07bbeaf4bb1c474e8c69db7f77ea8b58": "e3255b317fba8c39726d6c51756919367d4610259633170a417971a738398151",
+  "083aef047af74944b7f3e158f6b178af": "f5a0cfb3a48628666f42a30ceb44b6ec74b3770edb013122f6298cf1bd4c046e",
+  "0862ab7a97ac4206bfb06ed0a2e344a1": "270bfe26033b6a45149084827033770cda276bdb60fd230744c50479753403b9",
+  "08a6cc567dff4e25b720ba216c3789cb": "068f0aeb10feefbe94fb243cbbae265f0d2eec3a6d4f4ef79cf51bd75c9fd74e",
+  "0997fd4bb4414ea183d0edcb12a843ea": "311d6b616d69f72aabd65d8b9d24191523501e45559a0e6ed33541b71da708a9",
+  "16d50060aab044d9b4064c8fb94acd75": "eab97f7112779c55650b79f802c6882f324a8e7b26b855c04723de05a65f48b1",
+  "1c0586b233ce45b3b7d2e90ac407fde1": "dff909d25e9a8e019a2ac3551aa3af8c1c3780177991f9b8714e896085f00674",
+  "2293304f095142bbb6e05247bb1bc6b6": "290045e3cf269e1911e8ca8d5af27704161b92c84802d14d24f0b93a32d3ca8d",
+  "23d5758d1bb2455ebc2adb6cba234c08": "639023c5bd8c0441c8cb8614435086ee5150bda28cdb6adfb0eaa6f34ec0fb7b",
+  "25a51eba1dbe4c949b165c33e830eb9c": "6f4530689b01bae4948dac0a18c533f6f07b31bde69c9840a0d2666427c8b77d",
+  "293eb09ef94141d398b9ccc096dc7a82": "758f6f653f4cc64c3359ccd32a9abb503a353e025baca2283617c6d8985cff1e",
+  "30dccd2152764f8498d48cdd571a4396": "37f9b6023021b9ac584947f3d4e49f54b3e2c21a95b82de025017dea77bcfc63",
+  "3258283baf46426391d6ae5aa960e637": "9d77bcce2e000c820a797015755a6429f597cde60eff389ea1009e501bae2d97",
+  "378392d633764e5b9f13a25665b7940a": "4188b23132fe617419cb4361234ebefcf2ba87eee8daa280997e52b37a15d75c",
+  "38e5a90a7d414670a8d4c99ec32760fb": "d7adf6c5d0e5255a714c0b548c12bd6b0cafa761dce6d7c13c6f37fd233e821d",
+  "40cd85bc48c44c62aa1887ad339ef1a2": "898953ce49b7b687068ac3512ae6e8c4987364ccaa2c970e8e702d69292bc7e7",
+  "4207b308e2cd4380a1dc35e86b7cac8d": "71e61f9bcfb2d0504aa6bbaa8adc315a1ca121ffce5fd57f02f5256c15fdb1d4",
+  "4733e47c56154c32a626e0e0ce08f98b": "18dddcf3725321c4c3541f45813ac1f3b68c1db29aafec014490210ec4f9fe37",
+  "4abbfba0e0684e6ebf48b988c7273211": "ebf12830d4e651496237c35d27c0f4a33ec8a8799a8d6a40142d061c9dc6c2fb",
+  "5261fa6313ce4cde8426c17e3792c298": "e56d3ea6af8c44520513049ee5f9c817aea854902f9dd2ee39111a83444c87e6",
+  "5356aa61bc874a518b933387c7338aa6": "6f9a33bc61fae75a83a08bc873c13ea7cb4cc10fd6b24ffe61ceaf1c145273f9",
+  "5474bb95c269489198daad5b1346b053": "1b1690d967c0ffa2b744378bc35e328f85f59b19a24f3eedf857e7f544ec31aa",
+  "58c6f5b4015347d79a659c7974474ebd": "bbb75848ab9ff3edbd2e0706233ab3e5084edf2c20c44a9c94a054db83f77adc",
+  "591111d9440a4687b36bc81e22b76106": "896f97b99f9c70771083b60e753d46dc7fe3ea4ed084089fd86114fa207ea5be",
+  "594879e4c40f4ad786bcce594aaec276": "af90e41d3b3de9c6565ef5d8f824f3c58438516857d27da6c2eb03a26027ac6b",
+  "5bf481b5ff714aa7b56917cf0f4877c8": "79e83c998196b46ea3d5c7b1878b612f0de3f1bbecf288727953fd800d99c874",
+  "5c68c968643f486dadb9271641a54c20": "1008b36d45ca4cad52f9b52a7b7098f0d0beaa2a83249f3c801f1a7ab3dd7fa8",
+  "64a9c1e46d7e41afb7a9748f8ec33748": "b0883a35f326f97adc594e4f7b6751f375ac17a6dc75f4a2809151b45dec3da1",
+  "673fd576ce104006a5b306c1c6fa2615": "1ef140dbed434ccdad662813686ce54c94b7856515e6049526f5a20d5ee62c69",
+  "6751d5076e4f40a1b33582a1b56811fa": "53e3bf50e0970b552c6261e70bd90c14bc1403ad94e88d9e0f73532858057433",
+  "6a5c7a81c2df4f09b28de84d2b893a21": "bdae6334d416712a4c7f5386dcc5de9906c61ea1f671e102064366afd45f2da7",
+  "6b78e650e6f9414ebea566c196aeb3b3": "20370fb1ce67a39aa8bed24e315a38136a06e6c8645f70c340127df57ca7bc2c",
+  "6f4d1ad6392441a6a5cd48a048715968": "cce0a07d016a9571a997c287ce056591d045c19df65b485f9e3ca80cab2ffa6f",
+  "795fb5627e2249a5b1cf90e364252ab5": "42dd4d147b4e12334f764324a92ef906f6b63998ef0dda0ba982e0fe261fe26c",
+  "7c9dbeb041c3456db527e3568b627cda": "58ef981a1335da224054103e9cd7305458f42e1b35d2104bd75d22950ae876a8",
+  "7f895ce9ed0b4a6994a6859fe93ad208": "9dc7e5eef19990053d1bac31e3d6541ffcd2188ee8c9a9df2689b9d06bd22922",
+  "812e7ada82ce403f953d5b20c02bffc9": "77fdeb9a2dbbedd3dd5735482b83082932b0554a6c9017b62077fe682fc3b315",
+  "8c3eb0c73af046f3b59576f6f0ad9116": "059ec87899530ae705120ef325e141a67c88aa6feda035ff1a26c92cbb7cb3a4",
+  "8cff3b7d7a024c9cb98b4d5648f006d3": "214f5116e3b26a69edc27b4c493436f34f26f804497de94f5af461c3b3236522",
+  "8dc0fba998ff446db33e5e605148326b": "b94b34eadb6d438bee4bebb4351b32163c75c80764073f44d7b4f0435d2937f3",
+  "8f9cfcd54ae244f5a4cf7ab09b1383dc": "2c3b95cd93264a79afbecfc58e334415b7c89883bda34bedc62eed169cdf27e9",
+  "982d711aea6d4755853ddb16dcbf6c0a": "9ce6113601e3a06121615a352ade7ccf7b988f9f0c6fb2573a63af06c141740e",
+  "9c6b06d671b746d59886eec3efcae957": "58954c1c4f0074de824214525eaeaa7ec1b2e5ab42a89d782aef8dadae7db5aa",
+  "a0f8bfd4422943228fd9a0ec079463cf": "9d7f780f07c187a3806e131477cd520118c6cbfbe44d70d1d566554b9c663659",
+  "a3b9baa5878e4563914830feb14bdfba": "3b77d76f84f1f0e498c22e0225ae72c6ac77ab88b8298aaf4e990aab16474f1a",
+  "a91b56664fdb43aa826c5112638eb118": "839d6351a48c9364eeadbfa8635e70405d15de4f98ffd7521c2726d6cd1fa9e0",
+  "aabd45e47c504afb813e379080a5033a": "f734131bcc547c252120c2bb722f2f52c835dc0b31df8982cbcdaee1111c3687",
+  "ad1b875f9c074e65a307996e16093369": "826ef4ed770a30efa712b6e1bf3b1738287849cfca0874de049fdfe7a52ee6e8",
+  "ada1c5179be64eddb1d02ace8d4c92bb": "60a42fcdf1307e3a6c246a57aabfb2ad013d3709b208f83b0ea9541a90dedb1a",
+  "b023cb84f7834881820a65ab1df05b1e": "c51d80f357b7e26363848e8cf1dd75ba2c5797841bf5f6c8adf19da0ea0d2562",
+  "b5041e3f463d4fa29eced2255d5076a3": "abd3cd94f0e0bb863064da6425fee59baf4f31d44dcd38eba7f2f6c138df6797",
+  "bc8e43b5b7704cb491f1f102d906b2ab": "6b1ed280da36ee1e70ffa730d42e56cbe68223a7caf68b05bd389d12e8d14dfd",
+  "bfbf631eda8e4aac83cfd98851df6740": "5139ebf159cf5098a1ca7bbb3639d567f48caf9d923576bfc03ca642ea415032",
+  "c1bfe2ef1bee4ce59200ef325022106f": "9db204a94ab9418fc4bc688161986e2362444fd32ec3ee9c78f11521685ad8cd",
+  "c36bf4af975343aba8017a5c36ef1c0a": "30df04827dc80ff8ac31e267187ba78cfa2a7c7885e846d4df21f74abc6b230a",
+  "c6b0acac01274a658a3e8520c044c76e": "2a726bf9d8182b43de75bb8883a794924b264e5fb5a57949a5dc3bd6c518b5da",
+  "c937e0842fe948a2829d43e19b1cedcc": "0479da2a6e790a21e50af7ef0e0ca70739d8bb5ef1cd78c4cfdc9031f714d584",
+  "c98c4212b9854c838c5f515608932a6c": "4cb733866d394cf84ea733d5026947d9877755493e51c769ef9f52c8573be306",
+  "caadcb8c3bd945388fe8550de5ec84f2": "a8b715ab4c4742cb997a44f00cdcbad0d7fd64b6c006c72ca97cdf9dce19efd7",
+  "d13d95b62fbd4bd19d1a66924a7b689e": "32660dc8fcd5e51ebb23d02d59d98477a54a1b7628c66f4d31f205fc1743056b",
+  "d9139322516c44f18219a9d7dced4f0e": "dba0b72f826e3576f2367642fdc2576cc281f13d0da54cb50e485f67f754b4ff",
+  "d981b38d53234045bbbc1c525741edbf": "b2089f5dea3dcfbb25888431ea8dad660815c1e716e9d8c0508b774f9cdf8e80",
+  "da64183c380146b0a869ef067745adaa": "7086351efd09ff94582009e747aa41466055213873e4a5a0eabf5443a14e62fd",
+  "dd322b7f6d0f42f3be98536852d0edae": "7fef513aea1f44edbd7ef7d509a2f07e1f117b16a5ffbc2461827ec37b4a5996",
+  "e6708ee422a546a19d5f7c031fbba3f3": "bc820508891445511957d42c4e3619295c69f0069b75b8102097a70e976117f9",
+  "e87a395d527e4ce78b45da6baa179958": "8653c89091862587a6335daedbbc65a76dabcdf9fd09af3185db471ed54a8814",
+  "f15b278510b34dca8c285f4decd2e750": "86dfe4a46814a5db71c09a8e74822237145dc4b2583bd5bdf013427c31c744c9",
+  "f8caa7080a0943cfa4bfef1eca928244": "988dffd0894db92a6b334c22f3ebdde496bda01782ee0d94c008ccb61bb8e0d9",
+  "fa86ad88f4da4d23b258fa7e8ea2cca7": "6bef481bb52198805fc6545c62ec4b23851639326b8d0e4e9527aed8a5f7d69e",
+  "ff52122a174045d6bd51be5840936a6f": "6b5f73766fa9f3e818460af3099ee22f57e195317119c667204cc30479acd286"
+ },
+ "key": "diagram : incoming strength per node",
+ "table": {
+  "ciona:0.3": {
+   "networks": 4,
+   "nodes": 205,
+   "time_near_a_pattern": 0.9972043572194947,
+   "after_64": {
+    "unrelated_histories": 0.07672764227642276,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0026041666666666665,
+     "decided_when_anything": 0.014634146341463415,
+     "between_one_node_and_half_the_ceiling": 0.0026041666666666665,
+     "histogram_over_the_ceiling": [
+      383,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.16666666666666666,
+     "decided_when_anything": 0.020198170731707318,
+     "between_one_node_and_half_the_ceiling": 0.14322916666666666,
+     "histogram_over_the_ceiling": [
+      320,
+      33,
+      22,
+      7,
+      1,
+      1,
+      0
+     ]
+    }
+   },
+   "after_512": {
+    "unrelated_histories": 0.17334857723577238,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0026041666666666665,
+     "decided_when_anything": 0.08292682926829269,
+     "between_one_node_and_half_the_ceiling": 0.0026041666666666665,
+     "histogram_over_the_ceiling": [
+      383,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.2526041666666667,
+     "decided_when_anything": 0.14010560724163945,
+     "between_one_node_and_half_the_ceiling": 0.0390625,
+     "histogram_over_the_ceiling": [
+      287,
+      2,
+      13,
+      31,
+      29,
+      13,
+      9
+     ]
+    }
+   },
+   "after_2048": {
+    "unrelated_histories": 0.2626905487804878,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0026041666666666665,
+     "decided_when_anything": 0.25365853658536586,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      383,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.2526041666666667,
+     "decided_when_anything": 0.247975861201911,
+     "between_one_node_and_half_the_ceiling": 0.018229166666666668,
+     "histogram_over_the_ceiling": [
+      287,
+      1,
+      6,
+      20,
+      29,
+      23,
+      18
+     ]
+    }
+   }
+  },
+  "ciona:0.4": {
+   "networks": 4,
+   "nodes": 205,
+   "time_near_a_pattern": 0.9949799234354677,
+   "after_64": {
+    "unrelated_histories": 0.12238313008130082,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0026041666666666665,
+     "decided_when_anything": 0.00975609756097561,
+     "between_one_node_and_half_the_ceiling": 0.0026041666666666665,
+     "histogram_over_the_ceiling": [
+      383,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.2916666666666667,
+     "decided_when_anything": 0.032099303135888504,
+     "between_one_node_and_half_the_ceiling": 0.24739583333333334,
+     "histogram_over_the_ceiling": [
+      272,
+      65,
+      30,
+      14,
+      2,
+      1,
+      0
+     ]
+    }
+   },
+   "after_512": {
+    "unrelated_histories": 0.27461890243902437,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0026041666666666665,
+     "decided_when_anything": 0.2682926829268293,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      383,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.375,
+     "decided_when_anything": 0.25179539295392955,
+     "between_one_node_and_half_the_ceiling": 0.0390625,
+     "histogram_over_the_ceiling": [
+      240,
+      3,
+      12,
+      40,
+      39,
+      25,
+      25
+     ]
+    }
+   },
+   "after_2048": {
+    "unrelated_histories": 0.3820757113821138,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0026041666666666665,
+     "decided_when_anything": 0.47804878048780486,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      383,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.375,
+     "decided_when_anything": 0.37371273712737124,
+     "between_one_node_and_half_the_ceiling": 0.03125,
+     "histogram_over_the_ceiling": [
+      240,
+      0,
+      12,
+      23,
+      45,
+      34,
+      30
+     ]
+    }
+   }
+  },
+  "ciona:0.5": {
+   "networks": 4,
+   "nodes": 205,
+   "time_near_a_pattern": 0.9900495997807439,
+   "after_64": {
+    "unrelated_histories": 0.2524009146341464,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.010416666666666666,
+     "decided_when_anything": 0.07804878048780488,
+     "between_one_node_and_half_the_ceiling": 0.0078125,
+     "histogram_over_the_ceiling": [
+      380,
+      2,
+      1,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.40625,
+     "decided_when_anything": 0.11053783614759223,
+     "between_one_node_and_half_the_ceiling": 0.24739583333333334,
+     "histogram_over_the_ceiling": [
+      228,
+      53,
+      42,
+      31,
+      19,
+      8,
+      3
+     ]
+    }
+   },
+   "after_512": {
+    "unrelated_histories": 0.49028201219512196,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.010416666666666666,
+     "decided_when_anything": 0.374390243902439,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      380,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.4609375,
+     "decided_when_anything": 0.4784070552569933,
+     "between_one_node_and_half_the_ceiling": 0.020833333333333332,
+     "histogram_over_the_ceiling": [
+      207,
+      0,
+      8,
+      22,
+      63,
+      63,
+      21
+     ]
+    }
+   },
+   "after_2048": {
+    "unrelated_histories": 0.5643927845528456,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.010416666666666666,
+     "decided_when_anything": 0.5158536585365854,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      380,
+      0,
+      0,
+      1,
+      1,
+      2,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.4609375,
+     "decided_when_anything": 0.5615819209039549,
+     "between_one_node_and_half_the_ceiling": 0.005208333333333333,
+     "histogram_over_the_ceiling": [
+      207,
+      0,
+      2,
+      18,
+      57,
+      88,
+      12
+     ]
+    }
+   }
+  },
+  "ciona:0.6": {
+   "networks": 4,
+   "nodes": 205,
+   "time_near_a_pattern": 0.9794987613418177,
+   "after_64": {
+    "unrelated_histories": 0.45532266260162607,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.013020833333333334,
+     "decided_when_anything": 0.37365853658536585,
+     "between_one_node_and_half_the_ceiling": 0.0026041666666666665,
+     "histogram_over_the_ceiling": [
+      379,
+      0,
+      1,
+      2,
+      0,
+      1,
+      1
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.6041666666666666,
+     "decided_when_anything": 0.2508410428931876,
+     "between_one_node_and_half_the_ceiling": 0.24739583333333334,
+     "histogram_over_the_ceiling": [
+      152,
+      34,
+      61,
+      83,
+      44,
+      9,
+      1
+     ]
+    }
+   },
+   "after_512": {
+    "unrelated_histories": 0.6511305894308942,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.013020833333333334,
+     "decided_when_anything": 0.6741463414634147,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      379,
+      0,
+      0,
+      0,
+      1,
+      4,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.6380208333333334,
+     "decided_when_anything": 0.6549925335988053,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      139,
+      0,
+      0,
+      10,
+      102,
+      131,
+      2
+     ]
+    }
+   },
+   "after_2048": {
+    "unrelated_histories": 0.6578506097560974,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.013020833333333334,
+     "decided_when_anything": 0.5814634146341463,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      379,
+      0,
+      0,
+      1,
+      2,
+      2,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.6380208333333334,
+     "decided_when_anything": 0.6638924838227973,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      139,
+      0,
+      0,
+      4,
+      103,
+      137,
+      1
+     ]
+    }
+   }
+  },
+  "ciona:0.75": {
+   "networks": 4,
+   "nodes": 205,
+   "time_near_a_pattern": 0.962291532223583,
+   "after_64": {
+    "unrelated_histories": 0.5953125,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.013020833333333334,
+     "decided_when_anything": 0.4692682926829268,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      379,
+      0,
+      0,
+      2,
+      2,
+      1,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.7786458333333334,
+     "decided_when_anything": 0.4377518557794273,
+     "between_one_node_and_half_the_ceiling": 0.10677083333333333,
+     "histogram_over_the_ceiling": [
+      85,
+      9,
+      32,
+      103,
+      127,
+      28,
+      0
+     ]
+    }
+   },
+   "after_512": {
+    "unrelated_histories": 0.6965574186991867,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.013020833333333334,
+     "decided_when_anything": 0.6848780487804879,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      379,
+      0,
+      0,
+      0,
+      3,
+      2,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.796875,
+     "decided_when_anything": 0.698772517136936,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      78,
+      0,
+      0,
+      2,
+      142,
+      162,
+      0
+     ]
+    }
+   },
+   "after_2048": {
+    "unrelated_histories": 0.6918318089430894,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.013020833333333334,
+     "decided_when_anything": 0.7092682926829268,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      379,
+      0,
+      0,
+      0,
+      2,
+      3,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.796875,
+     "decided_when_anything": 0.697242148892077,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      78,
+      0,
+      0,
+      3,
+      116,
+      187,
+      0
+     ]
+    }
+   }
+  },
+  "ciona:0.9": {
+   "networks": 4,
+   "nodes": 205,
+   "time_near_a_pattern": 0.9440340798650219,
+   "after_64": {
+    "unrelated_histories": 0.6153455284552845,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.010416666666666666,
+     "decided_when_anything": 0.4317073170731707,
+     "between_one_node_and_half_the_ceiling": 0.0026041666666666665,
+     "histogram_over_the_ceiling": [
+      380,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.828125,
+     "decided_when_anything": 0.5043564963951527,
+     "between_one_node_and_half_the_ceiling": 0.06770833333333333,
+     "histogram_over_the_ceiling": [
+      66,
+      7,
+      19,
+      68,
+      176,
+      47,
+      1
+     ]
+    }
+   },
+   "after_512": {
+    "unrelated_histories": 0.6820757113821138,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.010416666666666666,
+     "decided_when_anything": 0.6902439024390244,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      380,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.8333333333333334,
+     "decided_when_anything": 0.6785823170731706,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      64,
+      0,
+      0,
+      2,
+      157,
+      161,
+      0
+     ]
+    }
+   },
+   "after_2048": {
+    "unrelated_histories": 0.6896849593495933,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.010416666666666666,
+     "decided_when_anything": 0.6817073170731707,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      380,
+      0,
+      0,
+      0,
+      1,
+      3,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.8333333333333334,
+     "decided_when_anything": 0.6842073170731706,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      64,
+      0,
+      0,
+      3,
+      154,
+      162,
+      1
+     ]
+    }
+   }
+  },
+  "macaque71:0.3": {
+   "networks": 4,
+   "nodes": 71,
+   "time_near_a_pattern": 0.9966908760500053,
+   "after_64": {
+    "unrelated_histories": 0.0736869131455399,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0026041666666666665,
+     "decided_when_anything": 0.028169014084507043,
+     "between_one_node_and_half_the_ceiling": 0.0026041666666666665,
+     "histogram_over_the_ceiling": [
+      383,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.2552083333333333,
+     "decided_when_anything": 0.036073584363322794,
+     "between_one_node_and_half_the_ceiling": 0.171875,
+     "histogram_over_the_ceiling": [
+      286,
+      49,
+      17,
+      6,
+      12,
+      7,
+      7
+     ]
+    }
+   },
+   "after_512": {
+    "unrelated_histories": 0.1505281690140845,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0026041666666666665,
+     "decided_when_anything": 0.15492957746478872,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      383,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.390625,
+     "decided_when_anything": 0.13145539906103285,
+     "between_one_node_and_half_the_ceiling": 0.09635416666666667,
+     "histogram_over_the_ceiling": [
+      234,
+      6,
+      31,
+      32,
+      25,
+      28,
+      28
+     ]
+    }
+   },
+   "after_2048": {
+    "unrelated_histories": 0.22857981220657275,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0026041666666666665,
+     "decided_when_anything": 0.28169014084507044,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      383,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.3932291666666667,
+     "decided_when_anything": 0.2143456767092622,
+     "between_one_node_and_half_the_ceiling": 0.06770833333333333,
+     "histogram_over_the_ceiling": [
+      233,
+      6,
+      20,
+      29,
+      41,
+      23,
+      32
+     ]
+    }
+   }
+  },
+  "macaque71:0.4": {
+   "networks": 4,
+   "nodes": 71,
+   "time_near_a_pattern": 0.9939040072038485,
+   "after_64": {
+    "unrelated_histories": 0.13996478873239435,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0026041666666666665,
+     "decided_when_anything": 0.08450704225352113,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      383,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.3802083333333333,
+     "decided_when_anything": 0.07186957360601967,
+     "between_one_node_and_half_the_ceiling": 0.1953125,
+     "histogram_over_the_ceiling": [
+      238,
+      37,
+      38,
+      40,
+      15,
+      11,
+      5
+     ]
+    }
+   },
+   "after_512": {
+    "unrelated_histories": 0.2828271713615023,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.005208333333333333,
+     "decided_when_anything": 0.15492957746478872,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      382,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.4739583333333333,
+     "decided_when_anything": 0.2741835629159573,
+     "between_one_node_and_half_the_ceiling": 0.041666666666666664,
+     "histogram_over_the_ceiling": [
+      202,
+      3,
+      13,
+      40,
+      50,
+      34,
+      42
+     ]
+    }
+   },
+   "after_2048": {
+    "unrelated_histories": 0.365793720657277,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.005208333333333333,
+     "decided_when_anything": 0.21830985915492956,
+     "between_one_node_and_half_the_ceiling": 0.0026041666666666665,
+     "histogram_over_the_ceiling": [
+      382,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.4765625,
+     "decided_when_anything": 0.369737550988994,
+     "between_one_node_and_half_the_ceiling": 0.028645833333333332,
+     "histogram_over_the_ceiling": [
+      201,
+      1,
+      10,
+      33,
+      41,
+      53,
+      45
+     ]
+    }
+   }
+  },
+  "macaque71:0.5": {
+   "networks": 4,
+   "nodes": 71,
+   "time_near_a_pattern": 0.9868656471824585,
+   "after_64": {
+    "unrelated_histories": 0.2511737089201878,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0026041666666666665,
+     "decided_when_anything": 0.056338028169014086,
+     "between_one_node_and_half_the_ceiling": 0.0026041666666666665,
+     "histogram_over_the_ceiling": [
+      383,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.5989583333333334,
+     "decided_when_anything": 0.14733619105939985,
+     "between_one_node_and_half_the_ceiling": 0.2552083333333333,
+     "histogram_over_the_ceiling": [
+      154,
+      44,
+      54,
+      57,
+      41,
+      27,
+      7
+     ]
+    }
+   },
+   "after_512": {
+    "unrelated_histories": 0.43999413145539906,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0026041666666666665,
+     "decided_when_anything": 0.5633802816901409,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      383,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.6432291666666666,
+     "decided_when_anything": 0.4697496721217996,
+     "between_one_node_and_half_the_ceiling": 0.015625,
+     "histogram_over_the_ceiling": [
+      137,
+      0,
+      6,
+      19,
+      77,
+      88,
+      57
+     ]
+    }
+   },
+   "after_2048": {
+    "unrelated_histories": 0.5034477699530516,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0026041666666666665,
+     "decided_when_anything": 0.7323943661971831,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      383,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.6432291666666666,
+     "decided_when_anything": 0.5215829389291213,
+     "between_one_node_and_half_the_ceiling": 0.010416666666666666,
+     "histogram_over_the_ceiling": [
+      137,
+      0,
+      4,
+      31,
+      64,
+      95,
+      53
+     ]
+    }
+   }
+  },
+  "macaque71:0.6": {
+   "networks": 4,
+   "nodes": 71,
+   "time_near_a_pattern": 0.9690491330193511,
+   "after_64": {
+    "unrelated_histories": 0.4412778755868545,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.005208333333333333,
+     "decided_when_anything": 0.29577464788732394,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      382,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.7760416666666666,
+     "decided_when_anything": 0.32715757633046605,
+     "between_one_node_and_half_the_ceiling": 0.15885416666666666,
+     "histogram_over_the_ceiling": [
+      86,
+      13,
+      48,
+      92,
+      95,
+      39,
+      11
+     ]
+    }
+   },
+   "after_512": {
+    "unrelated_histories": 0.5905589788732394,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.005208333333333333,
+     "decided_when_anything": 0.6690140845070423,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      382,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.7838541666666666,
+     "decided_when_anything": 0.5870104347012306,
+     "between_one_node_and_half_the_ceiling": 0.005208333333333333,
+     "histogram_over_the_ceiling": [
+      83,
+      0,
+      2,
+      19,
+      120,
+      146,
+      14
+     ]
+    }
+   },
+   "after_2048": {
+    "unrelated_histories": 0.6094850352112676,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.005208333333333333,
+     "decided_when_anything": 0.5140845070422535,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      382,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.7838541666666666,
+     "decided_when_anything": 0.6019372046230873,
+     "between_one_node_and_half_the_ceiling": 0.005208333333333333,
+     "histogram_over_the_ceiling": [
+      83,
+      0,
+      2,
+      14,
+      147,
+      133,
+      5
+     ]
+    }
+   }
+  },
+  "macaque71:0.75": {
+   "networks": 4,
+   "nodes": 71,
+   "time_near_a_pattern": 0.9287828050146599,
+   "after_64": {
+    "unrelated_histories": 0.5502494131455399,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.015625,
+     "decided_when_anything": 0.5046948356807511,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      378,
+      0,
+      0,
+      2,
+      1,
+      2,
+      1
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.921875,
+     "decided_when_anything": 0.4779581443463038,
+     "between_one_node_and_half_the_ceiling": 0.041666666666666664,
+     "histogram_over_the_ceiling": [
+      30,
+      0,
+      16,
+      86,
+      163,
+      77,
+      12
+     ]
+    }
+   },
+   "after_512": {
+    "unrelated_histories": 0.6138130868544601,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.015625,
+     "decided_when_anything": 0.5258215962441314,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      378,
+      0,
+      0,
+      0,
+      5,
+      1,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.9244791666666666,
+     "decided_when_anything": 0.6124181709978179,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      29,
+      0,
+      0,
+      11,
+      160,
+      175,
+      9
+     ]
+    }
+   },
+   "after_2048": {
+    "unrelated_histories": 0.6186913145539906,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.015625,
+     "decided_when_anything": 0.6126760563380282,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      378,
+      0,
+      0,
+      0,
+      3,
+      3,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.9244791666666666,
+     "decided_when_anything": 0.6048006347946837,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      29,
+      0,
+      0,
+      16,
+      175,
+      155,
+      9
+     ]
+    }
+   }
+  },
+  "macaque71:0.9": {
+   "networks": 4,
+   "nodes": 71,
+   "time_near_a_pattern": 0.8666385516237374,
+   "after_64": {
+    "unrelated_histories": 0.4678697183098592,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0,
+     "decided_when_anything": null,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      384,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.9453125,
+     "decided_when_anything": 0.43134287820587436,
+     "between_one_node_and_half_the_ceiling": 0.041666666666666664,
+     "histogram_over_the_ceiling": [
+      21,
+      2,
+      14,
+      66,
+      150,
+      99,
+      32
+     ]
+    }
+   },
+   "after_512": {
+    "unrelated_histories": 0.5266285211267605,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0,
+     "decided_when_anything": null,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      384,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.9505208333333334,
+     "decided_when_anything": 0.5195832529423113,
+     "between_one_node_and_half_the_ceiling": 0.0026041666666666665,
+     "histogram_over_the_ceiling": [
+      19,
+      0,
+      1,
+      39,
+      149,
+      149,
+      27
+     ]
+    }
+   },
+   "after_2048": {
+    "unrelated_histories": 0.5255648474178404,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0,
+     "decided_when_anything": null,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      384,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.9505208333333334,
+     "decided_when_anything": 0.5184642099170365,
+     "between_one_node_and_half_the_ceiling": 0.0026041666666666665,
+     "histogram_over_the_ceiling": [
+      19,
+      0,
+      1,
+      35,
+      165,
+      135,
+      29
+     ]
+    }
+   }
+  },
+  "worm_turned:0.3": {
+   "networks": 4,
+   "nodes": 453,
+   "time_near_a_pattern": 0.9972618885202731,
+   "after_64": {
+    "unrelated_histories": 0.06938120860927152,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0,
+     "decided_when_anything": null,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      384,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.1796875,
+     "decided_when_anything": 0.006910452058738843,
+     "between_one_node_and_half_the_ceiling": 0.1796875,
+     "histogram_over_the_ceiling": [
+      315,
+      63,
+      6,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "after_512": {
+    "unrelated_histories": 0.15620401030169243,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0,
+     "decided_when_anything": null,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      384,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.2890625,
+     "decided_when_anything": 0.07746156752779271,
+     "between_one_node_and_half_the_ceiling": 0.140625,
+     "histogram_over_the_ceiling": [
+      273,
+      32,
+      22,
+      34,
+      17,
+      5,
+      1
+     ]
+    }
+   },
+   "after_2048": {
+    "unrelated_histories": 0.23727809970566593,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0,
+     "decided_when_anything": null,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      384,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.28125,
+     "decided_when_anything": 0.1551181424249857,
+     "between_one_node_and_half_the_ceiling": 0.08072916666666667,
+     "histogram_over_the_ceiling": [
+      276,
+      12,
+      19,
+      34,
+      32,
+      9,
+      2
+     ]
+    }
+   }
+  },
+  "worm_turned:0.4": {
+   "networks": 4,
+   "nodes": 453,
+   "time_near_a_pattern": 0.995230577276419,
+   "after_64": {
+    "unrelated_histories": 0.12434464679911698,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0,
+     "decided_when_anything": null,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      384,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.2942708333333333,
+     "decided_when_anything": 0.01611674383168259,
+     "between_one_node_and_half_the_ceiling": 0.2864583333333333,
+     "histogram_over_the_ceiling": [
+      271,
+      97,
+      13,
+      3,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "after_512": {
+    "unrelated_histories": 0.27396063281824873,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0,
+     "decided_when_anything": null,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      384,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.3489583333333333,
+     "decided_when_anything": 0.17267964811703077,
+     "between_one_node_and_half_the_ceiling": 0.1171875,
+     "histogram_over_the_ceiling": [
+      250,
+      21,
+      24,
+      40,
+      29,
+      15,
+      5
+     ]
+    }
+   },
+   "after_2048": {
+    "unrelated_histories": 0.3933728844738778,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0,
+     "decided_when_anything": null,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      384,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.3411458333333333,
+     "decided_when_anything": 0.293092698380601,
+     "between_one_node_and_half_the_ceiling": 0.0546875,
+     "histogram_over_the_ceiling": [
+      253,
+      11,
+      10,
+      40,
+      45,
+      22,
+      3
+     ]
+    }
+   }
+  },
+  "worm_turned:0.5": {
+   "networks": 4,
+   "nodes": 453,
+   "time_near_a_pattern": 0.9905837302198801,
+   "after_64": {
+    "unrelated_histories": 0.23023017844002944,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0026041666666666665,
+     "decided_when_anything": 0.12141280353200883,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      383,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.4557291666666667,
+     "decided_when_anything": 0.04891832229580574,
+     "between_one_node_and_half_the_ceiling": 0.4088541666666667,
+     "histogram_over_the_ceiling": [
+      209,
+      112,
+      45,
+      15,
+      1,
+      2,
+      0
+     ]
+    }
+   },
+   "after_512": {
+    "unrelated_histories": 0.4550795621780721,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0026041666666666665,
+     "decided_when_anything": 0.4988962472406181,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      383,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.4921875,
+     "decided_when_anything": 0.36394641251153403,
+     "between_one_node_and_half_the_ceiling": 0.057291666666666664,
+     "histogram_over_the_ceiling": [
+      195,
+      13,
+      9,
+      48,
+      75,
+      36,
+      8
+     ]
+    }
+   },
+   "after_2048": {
+    "unrelated_histories": 0.5415516924208977,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.0026041666666666665,
+     "decided_when_anything": 0.5761589403973509,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      383,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.484375,
+     "decided_when_anything": 0.4668755489093024,
+     "between_one_node_and_half_the_ceiling": 0.026041666666666668,
+     "histogram_over_the_ceiling": [
+      198,
+      8,
+      2,
+      29,
+      97,
+      50,
+      0
+     ]
+    }
+   }
+  },
+  "worm_turned:0.6": {
+   "networks": 4,
+   "nodes": 453,
+   "time_near_a_pattern": 0.9819699363275014,
+   "after_64": {
+    "unrelated_histories": 0.3966094094922737,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.010416666666666666,
+     "decided_when_anything": 0.16501103752759383,
+     "between_one_node_and_half_the_ceiling": 0.005208333333333333,
+     "histogram_over_the_ceiling": [
+      380,
+      2,
+      0,
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.546875,
+     "decided_when_anything": 0.15249658362241145,
+     "between_one_node_and_half_the_ceiling": 0.34375,
+     "histogram_over_the_ceiling": [
+      174,
+      77,
+      55,
+      50,
+      26,
+      2,
+      0
+     ]
+    }
+   },
+   "after_512": {
+    "unrelated_histories": 0.6041839128035319,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.010416666666666666,
+     "decided_when_anything": 0.5573951434878588,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      380,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.5520833333333334,
+     "decided_when_anything": 0.546013994751968,
+     "between_one_node_and_half_the_ceiling": 0.010416666666666666,
+     "histogram_over_the_ceiling": [
+      172,
+      4,
+      0,
+      14,
+      147,
+      47,
+      0
+     ]
+    }
+   },
+   "after_2048": {
+    "unrelated_histories": 0.6256725993377483,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.010416666666666666,
+     "decided_when_anything": 0.5921633554083885,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      380,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.5494791666666666,
+     "decided_when_anything": 0.5725181256081102,
+     "between_one_node_and_half_the_ceiling": 0.0078125,
+     "histogram_over_the_ceiling": [
+      173,
+      3,
+      0,
+      6,
+      165,
+      36,
+      1
+     ]
+    }
+   }
+  },
+  "worm_turned:0.75": {
+   "networks": 4,
+   "nodes": 453,
+   "time_near_a_pattern": 0.9663729138826537,
+   "after_64": {
+    "unrelated_histories": 0.5442190949227373,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.010416666666666666,
+     "decided_when_anything": 0.38796909492273735,
+     "between_one_node_and_half_the_ceiling": 0.0026041666666666665,
+     "histogram_over_the_ceiling": [
+      380,
+      0,
+      1,
+      1,
+      2,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.7213541666666666,
+     "decided_when_anything": 0.28024959954096634,
+     "between_one_node_and_half_the_ceiling": 0.2838541666666667,
+     "histogram_over_the_ceiling": [
+      107,
+      57,
+      52,
+      108,
+      59,
+      1,
+      0
+     ]
+    }
+   },
+   "after_512": {
+    "unrelated_histories": 0.6525823215599705,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.010416666666666666,
+     "decided_when_anything": 0.6147902869757175,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      380,
+      0,
+      0,
+      0,
+      3,
+      1,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.7109375,
+     "decided_when_anything": 0.5861614470885994,
+     "between_one_node_and_half_the_ceiling": 0.0078125,
+     "histogram_over_the_ceiling": [
+      111,
+      3,
+      0,
+      4,
+      233,
+      33,
+      0
+     ]
+    }
+   },
+   "after_2048": {
+    "unrelated_histories": 0.6542149558498896,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.010416666666666666,
+     "decided_when_anything": 0.6153421633554084,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      380,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.7083333333333334,
+     "decided_when_anything": 0.5925042202311389,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      112,
+      0,
+      0,
+      6,
+      235,
+      31,
+      0
+     ]
+    }
+   }
+  },
+  "worm_turned:0.9": {
+   "networks": 4,
+   "nodes": 453,
+   "time_near_a_pattern": 0.947804668483617,
+   "after_64": {
+    "unrelated_histories": 0.5972107247976454,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.010416666666666666,
+     "decided_when_anything": 0.5160044150110376,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      380,
+      0,
+      0,
+      1,
+      3,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.8359375,
+     "decided_when_anything": 0.3889335891564028,
+     "between_one_node_and_half_the_ceiling": 0.1640625,
+     "histogram_over_the_ceiling": [
+      63,
+      26,
+      37,
+      137,
+      119,
+      2,
+      0
+     ]
+    }
+   },
+   "after_512": {
+    "unrelated_histories": 0.6706907652685797,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.010416666666666666,
+     "decided_when_anything": 0.598233995584989,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      380,
+      0,
+      0,
+      0,
+      3,
+      1,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.8333333333333334,
+     "decided_when_anything": 0.6024765452538631,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      64,
+      0,
+      0,
+      7,
+      293,
+      20,
+      0
+     ]
+    }
+   },
+   "after_2048": {
+    "unrelated_histories": 0.6700124172185431,
+    "1x1": {
+     "events": 384,
+     "deciding_anything": 0.010416666666666666,
+     "decided_when_anything": 0.5739514348785872,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      380,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0
+     ]
+    },
+    "128x8": {
+     "events": 384,
+     "deciding_anything": 0.8333333333333334,
+     "decided_when_anything": 0.6018349889624723,
+     "between_one_node_and_half_the_ceiling": 0.0,
+     "histogram_over_the_ceiling": [
+      64,
+      0,
+      0,
+      3,
+      290,
+      27,
+      0
+     ]
+    }
+   }
+  }
+ },
+ "checks": {
+  "eight_step_events_between": {
+   "ciona:0.5": 0.005208333333333333,
+   "ciona:0.6": 0.0,
+   "ciona:0.75": 0.0,
+   "ciona:0.9": 0.0,
+   "macaque71:0.5": 0.010416666666666666,
+   "macaque71:0.6": 0.005208333333333333,
+   "macaque71:0.75": 0.0,
+   "macaque71:0.9": 0.0026041666666666665,
+   "worm_turned:0.5": 0.026041666666666668,
+   "worm_turned:0.6": 0.0078125,
+   "worm_turned:0.75": 0.0,
+   "worm_turned:0.9": 0.0
+  },
+  "unrelated_histories_at_0_3": {
+   "ciona:0.3": 0.2626905487804878,
+   "macaque71:0.3": 0.22857981220657275,
+   "worm_turned:0.3": 0.23727809970566593
+  },
+  "one_unit_one_step_deciding_anything": {
+   "ciona:0.3": 0.0026041666666666665,
+   "ciona:0.4": 0.0026041666666666665,
+   "ciona:0.5": 0.010416666666666666,
+   "ciona:0.6": 0.013020833333333334,
+   "ciona:0.75": 0.013020833333333334,
+   "ciona:0.9": 0.010416666666666666,
+   "macaque71:0.3": 0.0026041666666666665,
+   "macaque71:0.4": 0.005208333333333333,
+   "macaque71:0.5": 0.0026041666666666665,
+   "macaque71:0.6": 0.005208333333333333,
+   "macaque71:0.75": 0.015625,
+   "macaque71:0.9": 0.0,
+   "worm_turned:0.3": 0.0,
+   "worm_turned:0.4": 0.0,
+   "worm_turned:0.5": 0.0026041666666666665,
+   "worm_turned:0.6": 0.010416666666666666,
+   "worm_turned:0.75": 0.010416666666666666,
+   "worm_turned:0.9": 0.010416666666666666
+  },
+  "forecast_met": {
+   "all_or_nothing": true,
+   "ceiling_was_the_reading_time": false,
+   "rises_without_a_jump": false
+  }
+ },
+ "forecast": {
+  "between": 0.2,
+  "ceiling": 0.4,
+  "slack": 0.005
+ },
+ "scope": "Measured wiring with published weights; every node one self-tuned module of 128 units and eight patterns, noise 1, fatigue 2.5, gains tuned and multiplied by 4. Shares of all nodes holding another pattern 64, 512 and 2,048 steps after a difference began: the noise of one unit at one step, of the whole entry module for 8 steps, and of every node from then on (unrelated histories). Four networks per cell, 32 entries each and three events. Histogram bins: nothing, then up to 0.25, 0.5, 0.75, 1, 1.25 and above of the cell's unrelated-history mean. A caricature, as in wired.py."
+}
