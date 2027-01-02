@@ -1,0 +1,1812 @@
+{
+ "sources": {
+  "wired.py": "82dc2a7fc33ee689ba09c118f4652bed437f22adaf05eb622d57b5adc6ef002d",
+  "engine.py": "2c53b52e679beb350b08fded369e745282e02f6740a79cebf556e805bec05e6c",
+  "wiring/worm.csv": "2758843aaebfba68cdb49e5696df81b67a28390b72519151fc0b1ba2adb2b1a3",
+  "wiring/ciona.csv": "d1022b1b6d98db4543483c4c1930dc02c60fa17e0c2e3a8493e6cb8523043b5b",
+  "wiring/fly_larva.csv": "595a7d068745ff83a8cb612f653fb1de1f0fb4b89125b2965c44713418134a2c",
+  "wiring/macaque47.csv": "76ef65d9595257153023f5e5cb37ffd70cc20d0ba5d7ba80355896b52f6c3578",
+  "wiring/macaque71.csv": "ab8a3016f77ac162a2179cfced06c0f35ad5303a40624ad3ce613f72defc4ae1"
+ },
+ "inputs": {
+  "02730413b11b4de69cc675a57e7af16b": "6b1c4a5e0978277f673372b42e98cd76fe2079992e35a2abd1032513620257b1",
+  "027ceff53a0e4089a6ed69017195e725": "aae400d7ad8e60ad11869ba1d6303428d54ba2d4b278f0b962ae6ae788c65d27",
+  "02b63fa4a06a4d4695c9bb9d7116be49": "bbb958ca4abe3342747265f97cd488770c957ad90fe95f1d3b2518670f2dd93b",
+  "0369d9ed12e94079a66f227dd15e92c5": "e5ba35ffedc3bf04ecb8703853a6d5dd5de49d42aa4bd8cf537b2e192d144f82",
+  "037a6d1d3fe845a18e0cf5c5b98286e4": "268953e9438032b6b27bb14be5dc02400e99fa4f08876ca8be9e9bb687c701aa",
+  "07a527e6615c47afb429af26a3337a7b": "aa6f13cf9579a2ec0a6bf898668839689d8f54d5aa690fa1b97420958060acef",
+  "095c1f5893fa43a18bb7965770b12be0": "37f2823a24d20b4e806643ce4b4a1541d2d8de2575f9814465ccfbc7fa46cb7f",
+  "0b47fe7371094658800f5a0fb33a64e5": "a62deeeefac975ae8f853938251bcd9ffd13233cb7bafc5194fd51446b4b157b",
+  "0d1b0bd233f54547b5950ecf928cdaf3": "eeceb705a14b650659c6764e7acc026953736a0d2605a7d3d6b68e3016c1aea8",
+  "0eb0f6a97e2d440ca47bcd83469d49f8": "0d644430759e02b9482605e4997fb83f90530505cde753731e2aa64757e2c629",
+  "12600821a74b440eb837947330513dc1": "435845bf3f627529146cef34520aa489d10dea220777d770adc31f35d85c6c9c",
+  "16133ad7a1844c9bb6276a8d384257c4": "2b1e47c3151f5588dcc7a6536f1d39d53b84516d33674039ba34f1982ef83db4",
+  "1666957238e144c09195438cfdf640d3": "d9bab4985c7cbd6bb9ba3ff543efc661d0d527e35df29acb92aae98417fc4545",
+  "17ea843908ce4bb7a7a4143b74763754": "f9d410953b93d435851924f750f79df9da9697031ebdbb37d8fd1084cd086961",
+  "18452adf11e94bbe8bd3c64f2cb2c7b5": "b6d22f4238329e83750875a60e695fa70dfd90ecb1cc819bffe9c52df75c4983",
+  "1a469ab9f3874a2e9ed0147e617b4d42": "8620dcfdbe8a2d1da522582ee7c75386ffc7661f9b3b0b67bbab1c2dbe101eec",
+  "1b204098d3a74cfab38994059f6a627b": "a800be06459baa115b95d6baf5bd3a7ac29aa483297d54768036e5e9b1801348",
+  "1b271e19e5f9410c9e56e1191d26bacd": "d39fbf09cff905e3e541c8c4d53f9aa0815e00539e6af83f0f018fc61c41c426",
+  "1bed785cc19647899e9ec45abff6f3a3": "d0acf4dd478186755ce854592ab56fca3675e57311d2b4ec8e1c0da6660f1545",
+  "1e3ab05ed8244772aecbd32a2e7ad904": "350d601e575efd712dc7805171b6feb1a433d384bd689fc2ac6576bf3d2d58f6",
+  "1f46a17089784759a18751ee46ba2a7b": "c1cfeb17bb7760927f4bf5399f2685e1fa9542ee4ce5d178186245d9da939fa3",
+  "24bf26ce61f24bad8b9ce492a01a1875": "a67c1e4663992d111896a8ddbc58b7826548ed8ac6d5f01494eff8bd2a62262a",
+  "26152ce2c68d433a93f30edd4fe3a4ed": "f98a8f5f4894ec8b23f099313bffbccb67609a8086136d3f3b137e15a63790db",
+  "28ea556912354372b36ce93d945efb99": "a3024b9b9e33e32f412e858ef1231d0d287b3821dae4df6442c1881a80b420c4",
+  "2a7b8b6b0e234d4bbb95fc218e5eac21": "1bb6678fcb6d05333d9d79618c46076eac4092ca2baa3404cc0f6eab90d6aebd",
+  "2b9a17adfc0a4328a05b8ec635d8117f": "4f8be3957556dd85abaaab97b14e20e6cc0e5be1ec103e6ec1bcd685a26dce3d",
+  "2e0ffbaf1b5e42f692c09621d94e178d": "b03aaafa2a07fefc21d128c85351735695fc50a89eb387fb5e7b600cddad848f",
+  "3222ee12fe3e4219886d5d0f25f710de": "b93b9f7bcfdb47b45b800cd579e8ba8e7e19da74a09557ab39bcae13b45961b3",
+  "325bc84cdbe24e0f93c268b04720e573": "137b0b7ec446aa12a255d138b5ca7704884c248032a24b818e0d24f96c13541e",
+  "36aa3c075077438380a6ff8e75cf83fe": "76a02c7768634b8e925f17ed253ceff380f823dc7f19cd14ce13ed9278710b8c",
+  "39d56035610743f496e4cd1971d3086c": "9aebef6d3cd7fc5c4a37faf25003fb1ff8f8d6de23eddd1254179426213133cd",
+  "3c4914f3f9984a76a1762f4bda7ccc4a": "8487b1be97d74a729c77136030463ecca8556d04091d04aa4eaadd1346fbca9b",
+  "3caad6154e0f409a9d6eeba770cb0f5f": "b26629e84aaac29d5a192abbdeaad4be001e1781a81bb498b21c18773d76298c",
+  "42af9e0149d840e09a3705376ccc5d10": "44af6d9ccb0de3496b244639de6189b877633bcfdc66e9e3ebda14bfff8463ff",
+  "42da910f905446c4998df72e4296e6e8": "391f44f6725f8fcbd572b53b54ffdd5c27796db1a05fedf85bc1fc7368b36bbb",
+  "435deba2050a431997d722b36248bd49": "8b19c346ee580f85728facb021a45263f3fcb87b723e77985aa2fa4e64409f28",
+  "43a62ba4cdb6480f8204a34897b01828": "613b78dd5b035528c5532903b72b8090bd53d48126d01054a0ece89377477fad",
+  "4484f8891c2d49bcb3450e1dc3c1a78f": "94a9a969a2423a342e5970ae515992f861e85083846617e8ce3f2a5440dde03b",
+  "46413022c2794255859f23c3490f1cfb": "2fa40841126609bec61d4a0fb4450d43293f843d2cc00f1b2d40549ec5b352ea",
+  "47ff2123800741c79f9bf2663fd7eec1": "4c1d0d6ae4cec24b1635e432d84be73d0c77decb979403a78f6c814713de4cd8",
+  "49ccab9dc39744cda6c3390ace7d558f": "d18bbf21471601e331d1975ef09a0ae7234931655aebcbf2dc03b8e56e2f65fc",
+  "4b44a4f786304f9991584395e6bb6165": "9efb2a9ec3d1f09b719716e0d994259a2a1662840a5ed9dcc4285576b4e22082",
+  "4bbb991d990a4722bde6be68fde2bded": "b98b985bfb5532a800733478a19b8d703535384617d3906324a76b9109aa76d5",
+  "4eb42c3f37454f96b9fc26a079115bc9": "ec8440b0ec35d56462fa77cd28ca4bae3d1f94320d94f66b53469f355931b104",
+  "5169c83ebc4c4a48b22a1768fe4506fc": "c91b02f0d3d3c973269c01eba038abf912537a42b196452cf3e14b4221b1d02e",
+  "51a1d6ade15f432c8c4e0e064f3137ec": "19881d8e0ba7f17536a83a21cbfa0be9aa2242790a66de0c8eb2c5da561ac32e",
+  "52459d16ae4b4fb082140b497d2cf55c": "c44d49eea2ac551bb7610cee0c7b79d8c75eaa045df2f587e2751184a80fd692",
+  "52ebb92a296945cd91547c14b3e996a0": "3e70bb2619b318c2cb475da1654069eb275ad79aa0ab333a6ae28ec96da07bc4",
+  "54297e24afdc4127a6fb56c14c9ca697": "0c006365d90324d67a1405759265d4a61240ce75352a375f27e2cb85d2d54ca9",
+  "544a3e9795ea463591ca5d418d11895e": "fafaa694caf4cc2ef1dbdb781216000092b07112b7c636d0ac51a6c9b43e6e8f",
+  "5c9c5814f5aa478a8dc812a2f07d50b9": "bae8cdaeac54327707e2fb7c78beacd7bf7c1b0738f606c155b700064f4c5648",
+  "5edc3f2428fb45688a35044f3254585c": "2b22c214f9928eb0e8298b5ed707ae1bd24bb7a183f7df2c7b9cdf9e2b52e603",
+  "6017e6ae1b4844fdb1bd973b8d9b7828": "f086f0ad77d637781add2cab2479ebea13717001127fae0ac6aa5d27db3e5f22",
+  "6191c4c184df46fcb1b9e8e22d3fcfbc": "de0fa507555b2a43235bee0ae2aba25b7cbfd5e4be4115180b2311fb83720249",
+  "6302eceff7914e9e93025afbf819e19a": "98e9282ac53dbdd9188e58c31fbf2a97ed1e4bdfece1aa98929f7060edb9e253",
+  "67127fe4fdbf46d4a0e38f2eaa9c940d": "b1a175848ea875b422fd546317f458048f16a46ac99426041d50eed14482cf5c",
+  "6b3241047a3349848df1b3474b1bf34c": "dadc95820aa05039e4cd142e69c1434be2d037924ccd2080d82fe27d5e94f0f1",
+  "6cb751d021b54199a73f481dd7f654f0": "51d27566a0efb072fef0cb4e3244166ade0e4b83fd5a1d0694cb8f002a04b833",
+  "6f0ab5c773014cd5aa9e2900634c9585": "d19c9319d7c4dcc6e3bab9852d827e5f014bfd34083d642c1e4774456545faea",
+  "7143238b53794cb799e0d5b14183909d": "1db2ce1affa04d028d72c9e16581adc2da0056c50c823e6f1be7b8763766da15",
+  "7165ae39a3774a628c1aca57f4417aa2": "100c53b521d07de58ff8ede1532ba9d14e0a4b6d3f8f7a73e42d239785847216",
+  "737e9c723f3746ddbb2995d179767048": "0de334e9376d6fbb44fc7210c5eadc775d3ff168b05244cb02a3124b52724572",
+  "77ab3ff2061242cdb399a48d726d4623": "67c2c8c0ae7825e0fbdd21c517462ccb2268d06bf511a55ddcdbe5db2c422ac4",
+  "780f5668b6494f35a12293b813639865": "885497cce07edaea319fc6e105a2752ebec615aeb3d74982bbfb914a6481cc24",
+  "7c892baea5f14a219d967858bfb8aa0e": "47cf58fb6f88bd587b09263ad214beba48673054adb8973fddbed0037e7e5802",
+  "7e5baa0caf864f0083f769e9d92f9131": "7e298f34384a68746c44a8c223439d79b6265e35873079d70815f4cb3e031620",
+  "7ea9b05771ae4ce981aea73e68c9f421": "6e0a8b648f6abd16c4cda37cb7f04713004db06a3cee9ccf184fb52f599e060c",
+  "86a18f3952d041fc98c5d62feeef9be4": "480d067948634d3cfe2fb5e6aacbd4ca2bd2543804ad1932609fd5dd58812002",
+  "88e40dcbc4f946898117fb50f207bbf9": "09d1ac4f60bab7e7eb026bd3c7655387905aad0158628cdc4589b480eef17a5e",
+  "8add85649edf4991a2ed3d8d314fa33c": "1c57f71747290a64f8a4cef47e2225ca91e75b7c91766c012d277693c8411c87",
+  "8d13123657ee4b84a17b32ce0f952048": "7a3b040004e017efa76c95f5f65fcb6166c324bc6db7998bed840674a7007e20",
+  "9197014f8dc6463595e4018d922c3bce": "87da1ee09a7f55f519ab07d70a7e1c4c238f19ed722001e1e2f7823652adc0ea",
+  "9846e02a682f4d4188e3427b8c59e8c0": "a19efefc95eb9372e3496a66828451005de9f65da3212553dae3395f89e7e241",
+  "98685b053ea74cc49e21d737578af724": "6a1886af892b2ad78799acaefa830b94741fbb638f0b30f07a30d599e6dabfe3",
+  "98c717518db24471b984261959aeab7a": "f17a487862bc37d4c45cd71b1727c704f02b8aa3199980859a114b3eeb8b47fe",
+  "9c5daa5edc844ef6b32534c972f04678": "7da6cd6abc06251748c8d4f1f11d61c38d1dce60b10d3e582b249d3795ff462b",
+  "9ea3ea3537854eab923f93f3deffb464": "889227c9e1beac8892c52d456ad39cf4dbc3ab89d86445e53f8b1ec28e9c4d37",
+  "a281dd0523a44382b2696066d0881d8d": "753cc14f5bd1c0f15550fb477b302d06c2845aa18a24645242fc59e038646a95",
+  "a5561aa5c8b540dc84d69a328079b63a": "f90cea85be568460cacea46488d22f48e03d47d7db2365e7b5aceada0cc526a6",
+  "a5dbbc108b87494a98a0474a4f910d05": "6c190aef891969c64ca275c222a8c58cabe2f416f7f3b81cf3a0731539e2dbd0",
+  "a6414ffd63504f36a8880181838a2738": "35053101e8739a8bf5c0bf105f5510b641e31dab1aa4f17de4355c4ef572d4ae",
+  "a6a9ed9d4be34e20b9c898c2cbeefcaf": "257a7bd46e99fb772b93aff98d1a113aab091ee14b178781efaf296331efd622",
+  "a89787a637c24e9892c8b83b24641159": "09d6a9b768c121e7de587c549d2fa9d0b62d14d6a7f9b8289318969c6b473f21",
+  "ada151ea5f59428c9adb1e2ce14c3007": "5f3c4c74b854d8e9e26cdccd336734d7d0ed363c7f9a7e4aaa51bd051f92e20d",
+  "b1a5bab350bc4121a22af3d5cbec53a3": "afe4e03072b63af302025e3ad2baa9b4e2aded3d1329ac2591687a580a978010",
+  "b352ffaca5d64550a887a6cc7bc1652f": "49c615710445df51ebc398cc084de21f25edddba5c34bdf0cf6c6765794d999d",
+  "b3e2266262f744359c1bcb509266b456": "a517e0653022e2331718a1a16bf01d5c8628eaa330121b632d6f9b1c8f9a7bd9",
+  "b58d342758bf47a495d0c0f5b06dbdac": "bdab8112734c380fcf6d0893e22c5d4905dcb6fe343deaaf290e2382bd5ba57e",
+  "b58e7c5e65a94c60a8c775e6a2f0c6e7": "077de0a2ba56a573091d956e1918487896d279ed08a5b6296d54fac8274efd9a",
+  "b8c8c67e57bd4207a685ea758c3331c2": "3c555a8e8c84d2f3c88063ff590a130e14b2b376ac8430eea75a3084bf9b0da5",
+  "b8f12e0689ec44bab7fc3d36ffec6a97": "38aac6dad52a8e29acfa9ae6a1fe7af9ac0be212e08eeedcc2d51f47d530fc5c",
+  "c17e9e9b396144948a1bf4dc5503a64e": "4ea1c65a9b2e5f4eb7c001c35e8f1404ddf7da13e5cc976af88d36e22525c625",
+  "c877e040b7644b04b34e3838461121e5": "fd0a7e0c785cb3a6d918b52a319aabed8145b7be35bb14c9dadb5b7543903d7a",
+  "c9353482a96a4b99980424a50c4a79e4": "de1a6defafaa68f6c05397258cbd1a50b09632ec54722b58e31660d35545585d",
+  "c9796c551c294ea7af049e7f21cebd69": "7becf757f16cf0a0bf0ef2b1e214d09a248b76b204c81f0190c0b08fd0684bf4",
+  "ce97b0341b834090a20b6631d4db58f6": "c22ff57b4d0fda59a3098b02e38a153983f8ef50b30d615c9e593736bb6b08b8",
+  "cf1ba4d58e394044bd98caec23587bdd": "b30d61bee02c2b7d5611b8b4fedf7c024d7115d4d38034c755b5a6fc3a3b02ae",
+  "d0699287e0f646d984f4cccef35e7b02": "616dc559371f417b8b9e27addca5f8f44acc28c50f019fcfadaa844dcf0a532d",
+  "d15b2f1a0dfa424aa4b85058f09f765e": "a248d1fc35706ed4faab7d719f1af2bdbc0dee940d9342cbcbfcc14863aaf2b4",
+  "d2488427009040b4bad30c238f5403aa": "a86b0236bf4b1080c68d73148715da4072b3c01efb2f8e911cbff82c939194a9",
+  "d6c4ea2a82994c28a0546e42b1fb3c1c": "c8ccac1f102b1a338ffb0ba7bf944d661d982ad37ed069a50613f47a84fa2f17",
+  "d744998bbb5c4cd0bcec52792c0efedb": "bb0765df746ca546751dec6f79cca22de999d5001685ea5cf8ac3be8a13a72f3",
+  "da4a208642dc4e1ab0850aef17203369": "91689b459c47eb2181976c706f425ecb74449968614b5b4a859aa422be238a29",
+  "dd733512701944c88d93f0b960d2405d": "155ee134146f4c15396b8c1fb06d8fe18ef3467d9594d38de6b3dcf196e2cf13",
+  "de95acf39f9b4f46a24d6cda4fc16d6d": "e8ec0ab15331947acf015f4dba808ab3026097804867392de38800930e354544",
+  "dfa827ff60dd47b7895ebd805b31cf76": "2d029032155f5d405e332559a4c89191657591a2b5d4a514f4165411d632e018",
+  "dfdebc3ac0ee456bb4cc6012f64f6ee6": "4b306cfff5dfad5a3ca5464c2ca22e3e7b6a1a2101886032a1679582f6b3404e",
+  "e13590150aed468f9ffcbfa5b7f39fa6": "01d4ac9aaf80c85d17af8e4b3a8394640a26d5f1108a78be86fcff3694d41651",
+  "e415a3ca9bfb4519b070070062cd2c54": "06c4da438e5f6945d86e24f6d06475686131b027ab50ff98ea47a3dbf08405f9",
+  "e68d169ae6924381a17257d395fe0e64": "1c721695a1b70e9790fab3329edc8fe36f83f2a7753104a73c2f59b7468f23f7",
+  "e6beb38edcac4712ad4ee40fd966424c": "29713526f275945aa03abe742a50f84c3f96da4d186b803021eb7e68d7b3b834",
+  "ebfc620f1b4745bdb2f11f92cc5a9048": "7abb25a90733a43d27abc4c8f2c045edff365660d0803c155852b0985b0ee163",
+  "ec6e8b2f1c424e0eb7a41836f1ea45d4": "6b783488923a30c8fb45e8e773e9cc1d466b8d360bee5c95a1b902e3f84782b4",
+  "f1eb737e24b24eb28e3bf3275e6be7db": "d85dda6bbca82d5337637ec143b2c11a661d50cc1d83dfe7265a671acd563196",
+  "f1fa6f39b3e9446cb95e5c42a3f552ed": "e501a4caed2b7247cdd0e614dd12453297505c12744d9bf580f0aa8ae68fa098",
+  "f602bcee1a234a1f85640d30cc014cf6": "dc80fd1aa25104cf87b5a95d6f77e7d42bda688207c29fc4f66f859ee697340e",
+  "fa5758f8242246358738a49fa5ac03ef": "f36cc066c60373fdcaf50bbf4dc098a9b60b1ba98c24f102475a277a868a9899",
+  "fcd43b5cd53e4e7bb8c2bff6aef020c5": "c46ea0f3f23c3f4a8aa4659158c9f1fe155ca7a62658f04d815e729efeeafb6c",
+  "fe14c03b566042a2a5780c9f6a4da2fc": "3d7fc9d201a76914c6e91a569638c3d33a4663e227c630a76c6f7a52aa3ed1b6",
+  "ffe40977cd4f4cce8aabb7cb2348fade": "e449218c4e30099c9ccc61e6d0e574cdf25f2f8364f28819ac78ab6261316ce3"
+ },
+ "key": "diagram : variant : total strength of the links a node receives",
+ "table": {
+  "ciona:forward:0.3": {
+   "nodes": 205,
+   "links": 1987.0,
+   "nodes_on_a_closed_path": 0.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.8146401009908537,
+   "predicted": 0.0,
+   "held_before_reset": 16.890625,
+   "held": 16.203125,
+   "held_standard_error": 1.0224407800895599,
+   "ceiling": 97.44270833333333,
+   "held_over_ceiling": 0.16628360682024695,
+   "entry_units_after_reset": 0.0,
+   "units_inside": null,
+   "units_outside": 0.19304212558652317,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": 0.0,
+   "held_by_kind": {}
+  },
+  "ciona:forward:1.0": {
+   "nodes": 205,
+   "links": 1987.0,
+   "nodes_on_a_closed_path": 0.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.8000583555640244,
+   "predicted": 0.0,
+   "held_before_reset": 3.234375,
+   "held": 2.6354166666666665,
+   "held_standard_error": 0.21515392172413564,
+   "ceiling": 93.5625,
+   "held_over_ceiling": 0.028167446003117345,
+   "entry_units_after_reset": 0.0,
+   "units_inside": null,
+   "units_outside": 0.03775105765478848,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": 0.0,
+   "held_by_kind": {}
+  },
+  "ciona:real:0.3": {
+   "nodes": 205,
+   "links": 2854.0,
+   "nodes_on_a_closed_path": 201.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.8202136528201222,
+   "predicted": 200.8125,
+   "held_before_reset": 97.33333333333333,
+   "held": 101.46875,
+   "held_standard_error": 1.13062603288487,
+   "ceiling": 103.57291666666667,
+   "held_over_ceiling": 0.9796841999396559,
+   "entry_units_after_reset": 0.4343668619791667,
+   "units_inside": 0.4426078301691046,
+   "units_outside": null,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": 0.0,
+   "held_by_kind": {}
+  },
+  "ciona:real:1.0": {
+   "nodes": 205,
+   "links": 2854.0,
+   "nodes_on_a_closed_path": 201.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.7208631065802846,
+   "predicted": 200.8125,
+   "held_before_reset": 74.234375,
+   "held": 75.52083333333333,
+   "held_standard_error": 1.4494139128722157,
+   "ceiling": 81.546875,
+   "held_over_ceiling": 0.9261033403589448,
+   "entry_units_after_reset": 0.3980305989583333,
+   "units_inside": 0.40753121271656817,
+   "units_outside": null,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": 0.0,
+   "held_by_kind": {}
+  },
+  "ciona:shuffled:0.3": {
+   "nodes": 205,
+   "links": 2854.0,
+   "nodes_on_a_closed_path": 201.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.8182212271341464,
+   "predicted": 199.75,
+   "held_before_reset": 100.35416666666667,
+   "held": 100.94270833333333,
+   "held_standard_error": 1.276183769635019,
+   "ceiling": 104.89583333333333,
+   "held_over_ceiling": 0.9623138033763654,
+   "entry_units_after_reset": 0.4314371744791667,
+   "units_inside": 0.4512949129119734,
+   "units_outside": null,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": 0.0,
+   "held_by_kind": {}
+  },
+  "ciona:shuffled:1.0": {
+   "nodes": 205,
+   "links": 2854.0,
+   "nodes_on_a_closed_path": 201.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.732125730436992,
+   "predicted": 199.75,
+   "held_before_reset": 82.296875,
+   "held": 84.09375,
+   "held_standard_error": 1.5072732421198853,
+   "ceiling": 87.02083333333333,
+   "held_over_ceiling": 0.9663634187215706,
+   "entry_units_after_reset": 0.4510904947916667,
+   "units_inside": 0.463656556372549,
+   "units_outside": null,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": 0.0,
+   "held_by_kind": {}
+  },
+  "fly_larva:forward:0.3": {
+   "nodes": 2956,
+   "links": 71926.0,
+   "nodes_on_a_closed_path": 0.0,
+   "entries": 48,
+   "time_near_a_pattern": 0.8179101870841792,
+   "predicted": 0.0,
+   "held_before_reset": 325.7083333333333,
+   "held": 322.5,
+   "held_standard_error": 36.436195659902076,
+   "ceiling": 1440.4166666666667,
+   "held_over_ceiling": 0.22389354932021982,
+   "entry_units_after_reset": 0.0,
+   "units_inside": null,
+   "units_outside": 0.2670143408958754,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": 0.0,
+   "held_by_kind": {
+    "DN-SEZ": {
+     "entries": 3,
+     "held": 2.3333333333333335
+    },
+    "DN-VNC": {
+     "entries": 6,
+     "held": 1.8333333333333333
+    },
+    "LHN": {
+     "entries": 4,
+     "held": 305.5
+    },
+    "LN": {
+     "entries": 2,
+     "held": 547.0
+    },
+    "MB-FBN": {
+     "entries": 4,
+     "held": 312.5
+    },
+    "MB-FFN": {
+     "entries": 2,
+     "held": 194.0
+    },
+    "MBIN": {
+     "entries": 1,
+     "held": 313.0
+    },
+    "MBON": {
+     "entries": 1,
+     "held": 171.0
+    },
+    "PN": {
+     "entries": 1,
+     "held": 776.0
+    },
+    "PN-somato": {
+     "entries": 2,
+     "held": 428.5
+    },
+    "ascending": {
+     "entries": 2,
+     "held": 741.0
+    },
+    "pre-DN-SEZ": {
+     "entries": 2,
+     "held": 378.5
+    },
+    "pre-DN-VNC": {
+     "entries": 8,
+     "held": 349.875
+    },
+    "sensory": {
+     "entries": 7,
+     "held": 453.42857142857144
+    }
+   }
+  },
+  "fly_larva:forward:1.0": {
+   "nodes": 2956,
+   "links": 71926.0,
+   "nodes_on_a_closed_path": 0.0,
+   "entries": 48,
+   "time_near_a_pattern": 0.7902258295275146,
+   "predicted": 0.0,
+   "held_before_reset": 96.125,
+   "held": 94.02083333333333,
+   "held_standard_error": 11.441673099633016,
+   "ceiling": 1412.0625,
+   "held_over_ceiling": 0.06658404520574218,
+   "entry_units_after_reset": 0.0,
+   "units_inside": null,
+   "units_outside": 0.07784864024053277,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": 0.0,
+   "held_by_kind": {
+    "DN-SEZ": {
+     "entries": 3,
+     "held": 0.6666666666666666
+    },
+    "DN-VNC": {
+     "entries": 6,
+     "held": 0.16666666666666666
+    },
+    "LHN": {
+     "entries": 4,
+     "held": 85.0
+    },
+    "LN": {
+     "entries": 2,
+     "held": 156.0
+    },
+    "MB-FBN": {
+     "entries": 4,
+     "held": 89.75
+    },
+    "MB-FFN": {
+     "entries": 2,
+     "held": 57.0
+    },
+    "MBIN": {
+     "entries": 1,
+     "held": 90.0
+    },
+    "MBON": {
+     "entries": 1,
+     "held": 20.0
+    },
+    "PN": {
+     "entries": 1,
+     "held": 273.0
+    },
+    "PN-somato": {
+     "entries": 2,
+     "held": 107.5
+    },
+    "ascending": {
+     "entries": 2,
+     "held": 207.0
+    },
+    "pre-DN-SEZ": {
+     "entries": 2,
+     "held": 114.0
+    },
+    "pre-DN-VNC": {
+     "entries": 8,
+     "held": 109.5
+    },
+    "sensory": {
+     "entries": 7,
+     "held": 133.42857142857142
+    }
+   }
+  },
+  "fly_larva:real:0.3": {
+   "nodes": 2956,
+   "links": 110140.0,
+   "nodes_on_a_closed_path": 2829.0,
+   "entries": 48,
+   "time_near_a_pattern": 0.8131225200510263,
+   "predicted": 2747.6041666666665,
+   "held_before_reset": 1199.0625,
+   "held": 1298.7708333333333,
+   "held_standard_error": 40.458668463074474,
+   "ceiling": 1403.8125,
+   "held_over_ceiling": 0.9251740053129127,
+   "entry_units_after_reset": 0.42138671875,
+   "units_inside": 0.44510725780637256,
+   "units_outside": 0.1875,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": 0.0,
+   "held_by_kind": {
+    "CN": {
+     "entries": 3,
+     "held": 1333.3333333333333
+    },
+    "DN-VNC": {
+     "entries": 2,
+     "held": 1415.5
+    },
+    "KC": {
+     "entries": 3,
+     "held": 1352.3333333333333
+    },
+    "LHN": {
+     "entries": 3,
+     "held": 1309.6666666666667
+    },
+    "LN": {
+     "entries": 4,
+     "held": 1393.5
+    },
+    "MB-FBN": {
+     "entries": 1,
+     "held": 1404.0
+    },
+    "MB-FFN": {
+     "entries": 1,
+     "held": 1126.0
+    },
+    "MBON": {
+     "entries": 2,
+     "held": 1366.0
+    },
+    "PN": {
+     "entries": 3,
+     "held": 1411.0
+    },
+    "PN-somato": {
+     "entries": 2,
+     "held": 1394.5
+    },
+    "RGN": {
+     "entries": 2,
+     "held": 0.0
+    },
+    "ascending": {
+     "entries": 1,
+     "held": 1504.0
+    },
+    "pre-DN-SEZ": {
+     "entries": 2,
+     "held": 1339.0
+    },
+    "pre-DN-VNC": {
+     "entries": 13,
+     "held": 1349.5384615384614
+    },
+    "sensory": {
+     "entries": 4,
+     "held": 1363.5
+    }
+   }
+  },
+  "fly_larva:real:1.0": {
+   "nodes": 2956,
+   "links": 110140.0,
+   "nodes_on_a_closed_path": 2829.0,
+   "entries": 48,
+   "time_near_a_pattern": 0.6616388234029658,
+   "predicted": 2747.6041666666665,
+   "held_before_reset": 751.0,
+   "held": 834.5416666666666,
+   "held_standard_error": 36.41838237679057,
+   "ceiling": 972.5416666666666,
+   "held_over_ceiling": 0.8581037659054882,
+   "entry_units_after_reset": 0.40283203125,
+   "units_inside": 0.42055852860388826,
+   "units_outside": 0.0,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": 0.0,
+   "held_by_kind": {
+    "CN": {
+     "entries": 3,
+     "held": 1031.3333333333333
+    },
+    "DN-VNC": {
+     "entries": 2,
+     "held": 939.5
+    },
+    "KC": {
+     "entries": 3,
+     "held": 941.3333333333334
+    },
+    "LHN": {
+     "entries": 3,
+     "held": 992.0
+    },
+    "LN": {
+     "entries": 4,
+     "held": 822.75
+    },
+    "MB-FBN": {
+     "entries": 1,
+     "held": 862.0
+    },
+    "MB-FFN": {
+     "entries": 1,
+     "held": 864.0
+    },
+    "MBON": {
+     "entries": 2,
+     "held": 997.5
+    },
+    "PN": {
+     "entries": 3,
+     "held": 789.6666666666666
+    },
+    "PN-somato": {
+     "entries": 2,
+     "held": 547.5
+    },
+    "RGN": {
+     "entries": 2,
+     "held": 0.0
+    },
+    "ascending": {
+     "entries": 1,
+     "held": 964.0
+    },
+    "pre-DN-SEZ": {
+     "entries": 2,
+     "held": 443.0
+    },
+    "pre-DN-VNC": {
+     "entries": 13,
+     "held": 865.0769230769231
+    },
+    "sensory": {
+     "entries": 4,
+     "held": 966.0
+    }
+   }
+  },
+  "fly_larva:shuffled:0.3": {
+   "nodes": 2956,
+   "links": 110140.0,
+   "nodes_on_a_closed_path": 2851.0,
+   "entries": 48,
+   "time_near_a_pattern": 0.8131500505680537,
+   "predicted": 2894.0,
+   "held_before_reset": 1150.7083333333333,
+   "held": 1284.4583333333333,
+   "held_standard_error": 16.947067263424035,
+   "ceiling": 1359.1041666666667,
+   "held_over_ceiling": 0.9450771801278415,
+   "entry_units_after_reset": 0.3611653645833333,
+   "units_inside": 0.35041715933468676,
+   "units_outside": null,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": null,
+   "held_by_kind": {
+    "CN": {
+     "entries": 2,
+     "held": 1261.0
+    },
+    "DN-SEZ": {
+     "entries": 7,
+     "held": 1333.4285714285713
+    },
+    "DN-VNC": {
+     "entries": 2,
+     "held": 1210.0
+    },
+    "KC": {
+     "entries": 5,
+     "held": 1302.4
+    },
+    "LHN": {
+     "entries": 2,
+     "held": 1341.0
+    },
+    "LN": {
+     "entries": 3,
+     "held": 1243.3333333333333
+    },
+    "MB-FBN": {
+     "entries": 2,
+     "held": 1089.0
+    },
+    "MB-FFN": {
+     "entries": 1,
+     "held": 1331.0
+    },
+    "MBIN": {
+     "entries": 1,
+     "held": 1339.0
+    },
+    "MBON": {
+     "entries": 1,
+     "held": 1362.0
+    },
+    "PN": {
+     "entries": 5,
+     "held": 1303.2
+    },
+    "pre-DN-SEZ": {
+     "entries": 2,
+     "held": 1304.0
+    },
+    "pre-DN-VNC": {
+     "entries": 6,
+     "held": 1326.6666666666667
+    },
+    "sensory": {
+     "entries": 6,
+     "held": 1286.1666666666667
+    }
+   }
+  },
+  "fly_larva:shuffled:1.0": {
+   "nodes": 2956,
+   "links": 110140.0,
+   "nodes_on_a_closed_path": 2851.0,
+   "entries": 48,
+   "time_near_a_pattern": 0.6472736198621447,
+   "predicted": 2894.0,
+   "held_before_reset": 755.7708333333334,
+   "held": 722.125,
+   "held_standard_error": 39.35228208166234,
+   "ceiling": 826.0416666666666,
+   "held_over_ceiling": 0.8741992433795713,
+   "entry_units_after_reset": 0.22298177083333334,
+   "units_inside": 0.2317301151088459,
+   "units_outside": null,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": null,
+   "held_by_kind": {
+    "CN": {
+     "entries": 2,
+     "held": 716.0
+    },
+    "DN-SEZ": {
+     "entries": 7,
+     "held": 669.0
+    },
+    "DN-VNC": {
+     "entries": 2,
+     "held": 916.5
+    },
+    "KC": {
+     "entries": 5,
+     "held": 553.4
+    },
+    "LHN": {
+     "entries": 2,
+     "held": 1099.5
+    },
+    "LN": {
+     "entries": 3,
+     "held": 880.0
+    },
+    "MB-FBN": {
+     "entries": 2,
+     "held": 945.5
+    },
+    "MB-FFN": {
+     "entries": 1,
+     "held": 792.0
+    },
+    "MBIN": {
+     "entries": 1,
+     "held": 286.0
+    },
+    "MBON": {
+     "entries": 1,
+     "held": 980.0
+    },
+    "PN": {
+     "entries": 5,
+     "held": 634.2
+    },
+    "pre-DN-SEZ": {
+     "entries": 2,
+     "held": 533.5
+    },
+    "pre-DN-VNC": {
+     "entries": 6,
+     "held": 749.8333333333334
+    },
+    "sensory": {
+     "entries": 6,
+     "held": 848.1666666666666
+    }
+   }
+  },
+  "macaque47:forward:0.3": {
+   "nodes": 47,
+   "links": 289.0,
+   "nodes_on_a_closed_path": 0.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.8203228889627662,
+   "predicted": 0.0,
+   "held_before_reset": 6.135416666666667,
+   "held": 5.208333333333333,
+   "held_standard_error": 0.2742011492584042,
+   "ceiling": 22.505208333333332,
+   "held_over_ceiling": 0.23142791020597084,
+   "entry_units_after_reset": 0.0,
+   "units_inside": null,
+   "units_outside": 0.22564810425173498,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": 0.0,
+   "held_by_kind": {}
+  },
+  "macaque47:forward:1.0": {
+   "nodes": 47,
+   "links": 289.0,
+   "nodes_on_a_closed_path": 0.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.795384183843085,
+   "predicted": 0.0,
+   "held_before_reset": 2.4583333333333335,
+   "held": 0.90625,
+   "held_standard_error": 0.0769552179988917,
+   "ceiling": 21.536458333333332,
+   "held_over_ceiling": 0.042079806529625154,
+   "entry_units_after_reset": 0.0,
+   "units_inside": null,
+   "units_outside": 0.047911194786128396,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": 0.0,
+   "held_by_kind": {}
+  },
+  "macaque47:real:0.3": {
+   "nodes": 47,
+   "links": 505.0,
+   "nodes_on_a_closed_path": 47.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.8158175421099292,
+   "predicted": 47.0,
+   "held_before_reset": 21.8125,
+   "held": 22.255208333333332,
+   "held_standard_error": 0.31537285340736765,
+   "ceiling": 22.520833333333332,
+   "held_over_ceiling": 0.9882053654024052,
+   "entry_units_after_reset": 0.4477132161458333,
+   "units_inside": 0.45016241411790786,
+   "units_outside": null,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": null,
+   "held_by_kind": {}
+  },
+  "macaque47:real:1.0": {
+   "nodes": 47,
+   "links": 505.0,
+   "nodes_on_a_closed_path": 47.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.6512355939716314,
+   "predicted": 47.0,
+   "held_before_reset": 14.15625,
+   "held": 15.348958333333334,
+   "held_standard_error": 0.366794625505862,
+   "ceiling": 15.390625,
+   "held_over_ceiling": 0.9972927241962776,
+   "entry_units_after_reset": 0.445556640625,
+   "units_inside": 0.4452683469082446,
+   "units_outside": null,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": null,
+   "held_by_kind": {}
+  },
+  "macaque47:shuffled:0.3": {
+   "nodes": 47,
+   "links": 505.0,
+   "nodes_on_a_closed_path": 47.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.8135648686835106,
+   "predicted": 47.0,
+   "held_before_reset": 22.0,
+   "held": 23.161458333333332,
+   "held_standard_error": 0.29407463922810195,
+   "ceiling": 23.151041666666668,
+   "held_over_ceiling": 1.0004499437570302,
+   "entry_units_after_reset": 0.4552001953125,
+   "units_inside": 0.4543006842863475,
+   "units_outside": null,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": null,
+   "held_by_kind": {}
+  },
+  "macaque47:shuffled:1.0": {
+   "nodes": 47,
+   "links": 505.0,
+   "nodes_on_a_closed_path": 47.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.655178205341312,
+   "predicted": 47.0,
+   "held_before_reset": 13.421875,
+   "held": 15.390625,
+   "held_standard_error": 0.3518499259078054,
+   "ceiling": 15.291666666666666,
+   "held_over_ceiling": 1.0064713896457766,
+   "entry_units_after_reset": 0.4436442057291667,
+   "units_inside": 0.4510740456006206,
+   "units_outside": null,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": null,
+   "held_by_kind": {}
+  },
+  "macaque71:forward:0.3": {
+   "nodes": 71,
+   "links": 420.0,
+   "nodes_on_a_closed_path": 0.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.8175535963174883,
+   "predicted": 0.0,
+   "held_before_reset": 8.083333333333334,
+   "held": 7.661458333333333,
+   "held_standard_error": 0.4513853936997426,
+   "ceiling": 34.885416666666664,
+   "held_over_ceiling": 0.21961779635712153,
+   "entry_units_after_reset": 0.0,
+   "units_inside": null,
+   "units_outside": 0.21321727896271847,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": 0.0,
+   "held_by_kind": {}
+  },
+  "macaque71:forward:1.0": {
+   "nodes": 71,
+   "links": 420.0,
+   "nodes_on_a_closed_path": 0.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.7804820459213616,
+   "predicted": 0.0,
+   "held_before_reset": 2.796875,
+   "held": 0.953125,
+   "held_standard_error": 0.08847701760521902,
+   "ceiling": 33.395833333333336,
+   "held_over_ceiling": 0.028540237055520896,
+   "entry_units_after_reset": 0.0,
+   "units_inside": null,
+   "units_outside": 0.04273515152169639,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": 0.0,
+   "held_by_kind": {}
+  },
+  "macaque71:real:0.3": {
+   "nodes": 71,
+   "links": 746.0,
+   "nodes_on_a_closed_path": 70.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.8151729386737089,
+   "predicted": 70.0,
+   "held_before_reset": 33.348958333333336,
+   "held": 33.588541666666664,
+   "held_standard_error": 0.3738587521075521,
+   "ceiling": 34.536458333333336,
+   "held_over_ceiling": 0.9725531594028048,
+   "entry_units_after_reset": 0.4441731770833333,
+   "units_inside": 0.4558965773809524,
+   "units_outside": null,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": null,
+   "held_by_kind": {}
+  },
+  "macaque71:real:1.0": {
+   "nodes": 71,
+   "links": 746.0,
+   "nodes_on_a_closed_path": 70.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.6474976159037559,
+   "predicted": 70.0,
+   "held_before_reset": 17.880208333333332,
+   "held": 21.578125,
+   "held_standard_error": 0.4699298844219066,
+   "ceiling": 22.75,
+   "held_over_ceiling": 0.948489010989011,
+   "entry_units_after_reset": 0.4322916666666667,
+   "units_inside": 0.4312186104910714,
+   "units_outside": null,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": null,
+   "held_by_kind": {}
+  },
+  "macaque71:shuffled:0.3": {
+   "nodes": 71,
+   "links": 746.0,
+   "nodes_on_a_closed_path": 70.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.8098144531249999,
+   "predicted": 70.0,
+   "held_before_reset": 32.385416666666664,
+   "held": 33.75,
+   "held_standard_error": 0.3469703947905514,
+   "ceiling": 34.640625,
+   "held_over_ceiling": 0.9742895805142084,
+   "entry_units_after_reset": 0.4793294270833333,
+   "units_inside": 0.46713169642857144,
+   "units_outside": null,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": null,
+   "held_by_kind": {}
+  },
+  "macaque71:shuffled:1.0": {
+   "nodes": 71,
+   "links": 746.0,
+   "nodes_on_a_closed_path": 70.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.6468649134389673,
+   "predicted": 70.0,
+   "held_before_reset": 20.052083333333332,
+   "held": 21.385416666666668,
+   "held_standard_error": 0.5024214144934597,
+   "ceiling": 22.34375,
+   "held_over_ceiling": 0.9571095571095571,
+   "entry_units_after_reset": 0.4401041666666667,
+   "units_inside": 0.44564499627976195,
+   "units_outside": null,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": null,
+   "held_by_kind": {}
+  },
+  "worm:forward:0.3": {
+   "nodes": 453,
+   "links": 3444.0,
+   "nodes_on_a_closed_path": 0.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.8183385359179542,
+   "predicted": 0.0,
+   "held_before_reset": 24.40625,
+   "held": 23.96875,
+   "held_standard_error": 1.6096683633984574,
+   "ceiling": 216.25,
+   "held_over_ceiling": 0.11083815028901733,
+   "entry_units_after_reset": 0.0,
+   "units_inside": null,
+   "units_outside": 0.19098207551705104,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": 0.0,
+   "held_by_kind": {
+    "BODYWALL MUSCLES": {
+     "entries": 40,
+     "held": 49.05
+    },
+    "INTERNEURONS": {
+     "entries": 33,
+     "held": 29.484848484848484
+    },
+    "MOTOR NEURONS": {
+     "entries": 48,
+     "held": 21.166666666666668
+    },
+    "OTHER END ORGANS": {
+     "entries": 7,
+     "held": 23.571428571428573
+    },
+    "PHARYNX": {
+     "entries": 24,
+     "held": 3.6666666666666665
+    },
+    "SENSORY NEURONS": {
+     "entries": 36,
+     "held": 9.694444444444445
+    },
+    "SEX-SPECIFIC CELLS": {
+     "entries": 4,
+     "held": 12.25
+    }
+   }
+  },
+  "worm:forward:1.0": {
+   "nodes": 453,
+   "links": 3444.0,
+   "nodes_on_a_closed_path": 0.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.7994387460333885,
+   "predicted": 0.0,
+   "held_before_reset": 6.057291666666667,
+   "held": 3.8385416666666665,
+   "held_standard_error": 0.29955817760573933,
+   "ceiling": 211.14583333333334,
+   "held_over_ceiling": 0.018179575727676367,
+   "entry_units_after_reset": 0.0,
+   "units_inside": null,
+   "units_outside": 0.036923038181464043,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": 0.0,
+   "held_by_kind": {
+    "BODYWALL MUSCLES": {
+     "entries": 40,
+     "held": 8.025
+    },
+    "INTERNEURONS": {
+     "entries": 33,
+     "held": 4.909090909090909
+    },
+    "MOTOR NEURONS": {
+     "entries": 48,
+     "held": 3.3125
+    },
+    "OTHER END ORGANS": {
+     "entries": 7,
+     "held": 2.7142857142857144
+    },
+    "PHARYNX": {
+     "entries": 24,
+     "held": 0.4583333333333333
+    },
+    "SENSORY NEURONS": {
+     "entries": 36,
+     "held": 1.5555555555555556
+    },
+    "SEX-SPECIFIC CELLS": {
+     "entries": 4,
+     "held": 2.25
+    }
+   }
+  },
+  "worm:real:0.3": {
+   "nodes": 453,
+   "links": 4841.0,
+   "nodes_on_a_closed_path": 293.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.8180442737076896,
+   "predicted": 260.0,
+   "held_before_reset": 112.59375,
+   "held": 111.86458333333333,
+   "held_standard_error": 2.9999659971971067,
+   "ceiling": 219.21875,
+   "held_over_ceiling": 0.5102874792112141,
+   "entry_units_after_reset": 0.19502766927083334,
+   "units_inside": 0.3296265044626758,
+   "units_outside": 0.06463068181818182,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": 0.0,
+   "held_by_kind": {
+    "BODYWALL MUSCLES": {
+     "entries": 43,
+     "held": 128.02325581395348
+    },
+    "INTERNEURONS": {
+     "entries": 26,
+     "held": 124.1923076923077
+    },
+    "MOTOR NEURONS": {
+     "entries": 47,
+     "held": 128.06382978723406
+    },
+    "OTHER END ORGANS": {
+     "entries": 10,
+     "held": 113.5
+    },
+    "PHARYNX": {
+     "entries": 25,
+     "held": 28.52
+    },
+    "SENSORY NEURONS": {
+     "entries": 35,
+     "held": 120.91428571428571
+    },
+    "SEX-SPECIFIC CELLS": {
+     "entries": 6,
+     "held": 107.5
+    }
+   }
+  },
+  "worm:real:1.0": {
+   "nodes": 453,
+   "links": 4841.0,
+   "nodes_on_a_closed_path": 293.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.7821467991169978,
+   "predicted": 260.0,
+   "held_before_reset": 51.302083333333336,
+   "held": 48.947916666666664,
+   "held_standard_error": 1.7449819483203348,
+   "ceiling": 207.796875,
+   "held_over_ceiling": 0.23555655813720328,
+   "entry_units_after_reset": 0.09041341145833333,
+   "units_inside": 0.14589695056747606,
+   "units_outside": 0.0,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": 0.0,
+   "held_by_kind": {
+    "BODYWALL MUSCLES": {
+     "entries": 43,
+     "held": 57.72093023255814
+    },
+    "INTERNEURONS": {
+     "entries": 26,
+     "held": 57.26923076923077
+    },
+    "MOTOR NEURONS": {
+     "entries": 47,
+     "held": 53.276595744680854
+    },
+    "OTHER END ORGANS": {
+     "entries": 10,
+     "held": 57.0
+    },
+    "PHARYNX": {
+     "entries": 25,
+     "held": 9.8
+    },
+    "SENSORY NEURONS": {
+     "entries": 35,
+     "held": 53.142857142857146
+    },
+    "SEX-SPECIFIC CELLS": {
+     "entries": 6,
+     "held": 41.333333333333336
+    }
+   }
+  },
+  "worm:shuffled:0.3": {
+   "nodes": 453,
+   "links": 4841.0,
+   "nodes_on_a_closed_path": 298.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.8175540163378403,
+   "predicted": 293.75,
+   "held_before_reset": 130.0,
+   "held": 131.11979166666666,
+   "held_standard_error": 1.6273374347411957,
+   "ceiling": 217.046875,
+   "held_over_ceiling": 0.6041081755573152,
+   "entry_units_after_reset": 0.23701985677083334,
+   "units_inside": 0.35806086546985816,
+   "units_outside": null,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": 0.0,
+   "held_by_kind": {
+    "BODYWALL MUSCLES": {
+     "entries": 46,
+     "held": 134.58695652173913
+    },
+    "INTERNEURONS": {
+     "entries": 31,
+     "held": 133.58064516129033
+    },
+    "MOTOR NEURONS": {
+     "entries": 44,
+     "held": 132.72727272727272
+    },
+    "OTHER END ORGANS": {
+     "entries": 9,
+     "held": 99.77777777777777
+    },
+    "PHARYNX": {
+     "entries": 26,
+     "held": 137.34615384615384
+    },
+    "SENSORY NEURONS": {
+     "entries": 33,
+     "held": 128.84848484848484
+    },
+    "SEX-SPECIFIC CELLS": {
+     "entries": 3,
+     "held": 94.0
+    }
+   }
+  },
+  "worm:shuffled:1.0": {
+   "nodes": 453,
+   "links": 4841.0,
+   "nodes_on_a_closed_path": 298.0,
+   "entries": 192,
+   "time_near_a_pattern": 0.786798944536424,
+   "predicted": 293.75,
+   "held_before_reset": 69.15104166666667,
+   "held": 80.5625,
+   "held_standard_error": 2.4064712312621483,
+   "ceiling": 210.03125,
+   "held_over_ceiling": 0.38357387293557504,
+   "entry_units_after_reset": 0.14306640625,
+   "units_inside": 0.22470412234042555,
+   "units_outside": null,
+   "largest_unreachable": 0.0,
+   "held_when_entry_drives_nothing": 0.0,
+   "held_by_kind": {
+    "BODYWALL MUSCLES": {
+     "entries": 46,
+     "held": 79.41304347826087
+    },
+    "INTERNEURONS": {
+     "entries": 31,
+     "held": 84.74193548387096
+    },
+    "MOTOR NEURONS": {
+     "entries": 44,
+     "held": 81.36363636363636
+    },
+    "OTHER END ORGANS": {
+     "entries": 9,
+     "held": 63.44444444444444
+    },
+    "PHARYNX": {
+     "entries": 26,
+     "held": 75.88461538461539
+    },
+    "SENSORY NEURONS": {
+     "entries": 33,
+     "held": 86.18181818181819
+    },
+    "SEX-SPECIFIC CELLS": {
+     "entries": 3,
+     "held": 73.33333333333333
+    }
+   }
+  }
+ },
+ "checks": {
+  "largest_unreachable": 0.0,
+  "held_when_entry_drives_nothing": 0.0,
+  "inside_over_outside": 9.37737106070028,
+  "entries_with_an_outside_set": 26,
+  "forward_over_real": {
+   "worm:0.3": 0.21426576031287833,
+   "worm:1.0": 0.07842094062566504,
+   "ciona:0.3": 0.15968586387434555,
+   "ciona:1.0": 0.034896551724137935,
+   "fly_larva:0.3": 0.2483117049774627,
+   "fly_larva:1.0": 0.1126616406210994,
+   "macaque47:0.3": 0.23402761525860052,
+   "macaque47:1.0": 0.05904309467254835,
+   "macaque71:0.3": 0.22809737943867264,
+   "macaque71:1.0": 0.044170890658942794
+  },
+  "real_over_shuffled": {
+   "worm:0.3": 0.8531479642502483,
+   "worm:1.0": 0.6075769330230152,
+   "ciona:0.3": 1.0052112894071514,
+   "ciona:1.0": 0.8980552458813328,
+   "fly_larva:0.3": 1.011142829337918,
+   "fly_larva:1.0": 1.155674802377243,
+   "macaque47:0.3": 0.9608724983134698,
+   "macaque47:1.0": 0.9972927241962776,
+   "macaque71:0.3": 0.995216049382716,
+   "macaque71:1.0": 1.0090112031173892
+  },
+  "held_over_ceiling": {
+   "worm": 0.5102874792112141,
+   "ciona": 0.9796841999396559,
+   "fly_larva": 0.9251740053129127,
+   "macaque47": 0.9882053654024052,
+   "macaque71": 0.9725531594028048
+  },
+  "order": [
+   "macaque47",
+   "ciona",
+   "fly_larva",
+   "worm"
+  ],
+  "sensory_over_inter": 0.9736052736362429,
+  "forecast_met": {
+   "zero": true,
+   "inside": true,
+   "forward": false,
+   "order": false,
+   "layered": false,
+   "cortex": true,
+   "sensory": true
+  }
+ },
+ "forecast": {
+  "inside_over_outside": 5.0,
+  "forward_share": 0.05,
+  "order": [
+   "macaque47",
+   "fly_larva",
+   "worm",
+   "ciona"
+  ],
+  "layered_below": 0.8,
+  "cortex_between": [
+   0.8,
+   1.25
+  ],
+  "sensory_over_inter": 0.5
+ },
+ "most_often_held": {
+  "worm": [
+   {
+    "node": 76,
+    "kind": "SENSORY NEURONS",
+    "held": 0.54165
+   },
+   {
+    "node": 167,
+    "kind": "INTERNEURONS",
+    "held": 0.510425
+   },
+   {
+    "node": 52,
+    "kind": "SENSORY NEURONS",
+    "held": 0.510425
+   },
+   {
+    "node": 198,
+    "kind": "INTERNEURONS",
+    "held": 0.5104
+   },
+   {
+    "node": 64,
+    "kind": "SENSORY NEURONS",
+    "held": 0.505225
+   },
+   {
+    "node": 151,
+    "kind": "INTERNEURONS",
+    "held": 0.5052
+   },
+   {
+    "node": 161,
+    "kind": "INTERNEURONS",
+    "held": 0.5052
+   },
+   {
+    "node": 165,
+    "kind": "INTERNEURONS",
+    "held": 0.5052
+   },
+   {
+    "node": 139,
+    "kind": "INTERNEURONS",
+    "held": 0.5052
+   },
+   {
+    "node": 176,
+    "kind": "INTERNEURONS",
+    "held": 0.5052
+   },
+   {
+    "node": 72,
+    "kind": "SENSORY NEURONS",
+    "held": 0.5
+   },
+   {
+    "node": 8,
+    "kind": "PHARYNX",
+    "held": 0.5
+   },
+   {
+    "node": 183,
+    "kind": "INTERNEURONS",
+    "held": 0.5
+   },
+   {
+    "node": 70,
+    "kind": "SENSORY NEURONS",
+    "held": 0.4896
+   },
+   {
+    "node": 58,
+    "kind": "SENSORY NEURONS",
+    "held": 0.4896
+   },
+   {
+    "node": 135,
+    "kind": "INTERNEURONS",
+    "held": 0.489575
+   },
+   {
+    "node": 102,
+    "kind": "SENSORY NEURONS",
+    "held": 0.489575
+   },
+   {
+    "node": 59,
+    "kind": "SENSORY NEURONS",
+    "held": 0.489575
+   },
+   {
+    "node": 65,
+    "kind": "SENSORY NEURONS",
+    "held": 0.489575
+   },
+   {
+    "node": 69,
+    "kind": "SENSORY NEURONS",
+    "held": 0.4844
+   }
+  ],
+  "ciona": [
+   {
+    "node": 28,
+    "kind": "",
+    "held": 0.619775
+   },
+   {
+    "node": 110,
+    "kind": "",
+    "held": 0.614575
+   },
+   {
+    "node": 86,
+    "kind": "",
+    "held": 0.604175
+   },
+   {
+    "node": 182,
+    "kind": "",
+    "held": 0.59375
+   },
+   {
+    "node": 38,
+    "kind": "",
+    "held": 0.58855
+   },
+   {
+    "node": 134,
+    "kind": "",
+    "held": 0.58335
+   },
+   {
+    "node": 199,
+    "kind": "",
+    "held": 0.583325
+   },
+   {
+    "node": 25,
+    "kind": "",
+    "held": 0.572925
+   },
+   {
+    "node": 54,
+    "kind": "",
+    "held": 0.5729
+   },
+   {
+    "node": 24,
+    "kind": "",
+    "held": 0.567725
+   },
+   {
+    "node": 187,
+    "kind": "",
+    "held": 0.5677
+   },
+   {
+    "node": 2,
+    "kind": "",
+    "held": 0.5677
+   },
+   {
+    "node": 19,
+    "kind": "",
+    "held": 0.5677
+   },
+   {
+    "node": 23,
+    "kind": "",
+    "held": 0.5625
+   },
+   {
+    "node": 96,
+    "kind": "",
+    "held": 0.5625
+   },
+   {
+    "node": 167,
+    "kind": "",
+    "held": 0.5625
+   },
+   {
+    "node": 144,
+    "kind": "",
+    "held": 0.5573
+   },
+   {
+    "node": 125,
+    "kind": "",
+    "held": 0.5572750000000001
+   },
+   {
+    "node": 138,
+    "kind": "",
+    "held": 0.557275
+   },
+   {
+    "node": 97,
+    "kind": "",
+    "held": 0.5521
+   }
+  ],
+  "fly_larva": [
+   {
+    "node": 2341,
+    "kind": "pre-DN-VNC",
+    "held": 0.708325
+   },
+   {
+    "node": 842,
+    "kind": "LHN",
+    "held": 0.6875
+   },
+   {
+    "node": 1604,
+    "kind": "DN-SEZ",
+    "held": 0.666675
+   },
+   {
+    "node": 2718,
+    "kind": "pre-DN-VNC",
+    "held": 0.666675
+   },
+   {
+    "node": 1441,
+    "kind": "",
+    "held": 0.666675
+   },
+   {
+    "node": 1637,
+    "kind": "",
+    "held": 0.666675
+   },
+   {
+    "node": 47,
+    "kind": "ascending",
+    "held": 0.666675
+   },
+   {
+    "node": 1121,
+    "kind": "PN",
+    "held": 0.6666500000000001
+   },
+   {
+    "node": 1970,
+    "kind": "DN-SEZ",
+    "held": 0.66665
+   },
+   {
+    "node": 489,
+    "kind": "PN",
+    "held": 0.64585
+   },
+   {
+    "node": 1111,
+    "kind": "LHN",
+    "held": 0.64585
+   },
+   {
+    "node": 345,
+    "kind": "PN",
+    "held": 0.64585
+   },
+   {
+    "node": 1980,
+    "kind": "RGN",
+    "held": 0.64585
+   },
+   {
+    "node": 509,
+    "kind": "MB-FFN",
+    "held": 0.64585
+   },
+   {
+    "node": 845,
+    "kind": "LN",
+    "held": 0.64585
+   },
+   {
+    "node": 1662,
+    "kind": "pre-DN-VNC",
+    "held": 0.64585
+   },
+   {
+    "node": 2726,
+    "kind": "",
+    "held": 0.645825
+   },
+   {
+    "node": 41,
+    "kind": "sensory",
+    "held": 0.645825
+   },
+   {
+    "node": 2231,
+    "kind": "DN-VNC",
+    "held": 0.645825
+   },
+   {
+    "node": 1960,
+    "kind": "",
+    "held": 0.645825
+   }
+  ],
+  "macaque47": [
+   {
+    "node": 29,
+    "kind": "",
+    "held": 0.6146
+   },
+   {
+    "node": 9,
+    "kind": "",
+    "held": 0.5677
+   },
+   {
+    "node": 15,
+    "kind": "",
+    "held": 0.5625
+   },
+   {
+    "node": 38,
+    "kind": "",
+    "held": 0.552075
+   },
+   {
+    "node": 17,
+    "kind": "",
+    "held": 0.54165
+   },
+   {
+    "node": 33,
+    "kind": "",
+    "held": 0.536475
+   },
+   {
+    "node": 6,
+    "kind": "",
+    "held": 0.52605
+   },
+   {
+    "node": 14,
+    "kind": "",
+    "held": 0.526025
+   },
+   {
+    "node": 35,
+    "kind": "",
+    "held": 0.52085
+   },
+   {
+    "node": 31,
+    "kind": "",
+    "held": 0.520825
+   },
+   {
+    "node": 44,
+    "kind": "",
+    "held": 0.5104
+   },
+   {
+    "node": 30,
+    "kind": "",
+    "held": 0.5104
+   },
+   {
+    "node": 5,
+    "kind": "",
+    "held": 0.5
+   },
+   {
+    "node": 13,
+    "kind": "",
+    "held": 0.5
+   },
+   {
+    "node": 27,
+    "kind": "",
+    "held": 0.499975
+   },
+   {
+    "node": 8,
+    "kind": "",
+    "held": 0.4948
+   },
+   {
+    "node": 25,
+    "kind": "",
+    "held": 0.49477499999999996
+   },
+   {
+    "node": 34,
+    "kind": "",
+    "held": 0.489575
+   },
+   {
+    "node": 37,
+    "kind": "",
+    "held": 0.489575
+   },
+   {
+    "node": 2,
+    "kind": "",
+    "held": 0.48440000000000005
+   }
+  ],
+  "macaque71": [
+   {
+    "node": 39,
+    "kind": "",
+    "held": 0.58335
+   },
+   {
+    "node": 6,
+    "kind": "",
+    "held": 0.572925
+   },
+   {
+    "node": 40,
+    "kind": "",
+    "held": 0.567725
+   },
+   {
+    "node": 41,
+    "kind": "",
+    "held": 0.5625
+   },
+   {
+    "node": 0,
+    "kind": "",
+    "held": 0.552075
+   },
+   {
+    "node": 56,
+    "kind": "",
+    "held": 0.552075
+   },
+   {
+    "node": 54,
+    "kind": "",
+    "held": 0.552075
+   },
+   {
+    "node": 45,
+    "kind": "",
+    "held": 0.546875
+   },
+   {
+    "node": 12,
+    "kind": "",
+    "held": 0.54165
+   },
+   {
+    "node": 22,
+    "kind": "",
+    "held": 0.53125
+   },
+   {
+    "node": 50,
+    "kind": "",
+    "held": 0.531225
+   },
+   {
+    "node": 61,
+    "kind": "",
+    "held": 0.5260250000000001
+   },
+   {
+    "node": 37,
+    "kind": "",
+    "held": 0.52085
+   },
+   {
+    "node": 49,
+    "kind": "",
+    "held": 0.52085
+   },
+   {
+    "node": 33,
+    "kind": "",
+    "held": 0.52085
+   },
+   {
+    "node": 26,
+    "kind": "",
+    "held": 0.520825
+   },
+   {
+    "node": 19,
+    "kind": "",
+    "held": 0.515625
+   },
+   {
+    "node": 53,
+    "kind": "",
+    "held": 0.515625
+   },
+   {
+    "node": 18,
+    "kind": "",
+    "held": 0.510425
+   },
+   {
+    "node": 32,
+    "kind": "",
+    "held": 0.510425
+   }
+  ]
+ },
+ "scope": "Every node of a published wiring diagram is one self-tuned module of 128 units and eight patterns, noise 1. Worm: Cook 2019 hermaphrodite chemical synapses, 453 cells including muscles. Tadpole: Ciona intestinalis larva, Ryan 2016, 205 cells. Larval fly: Winding 2023, 2,956 neurons. Macaque: 47 and 71 cortical areas (CoCoMac, Young 1993), unweighted. Held: nodes holding a different pattern 3,584 steps after the entry node was reset. Ceiling: nodes differing under unrelated noise everywhere. The reading is a property of the wiring under one fixed node model; it does not use what a neuron or an area actually computes."
+}

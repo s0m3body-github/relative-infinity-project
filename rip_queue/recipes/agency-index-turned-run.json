@@ -1,0 +1,46 @@
+{
+ "title": "The worm with links in the published direction",
+ "description": "Kept content on the worm diagram after the catalogue copy proved to be transposed",
+ "memory_class": "medium",
+ "parameters": {
+  "part": {
+   "type": "choice",
+   "choices": [
+    "worm_turned:real:0.3:1",
+    "worm_turned:real:0.3:2",
+    "worm_turned:real:0.3:3",
+    "worm_turned:real:0.3:4",
+    "worm_turned:real:1.0:1",
+    "worm_turned:real:1.0:2",
+    "worm_turned:real:1.0:3",
+    "worm_turned:real:1.0:4",
+    "worm_turned:shuffled:0.3:1",
+    "worm_turned:shuffled:0.3:2",
+    "worm_turned:shuffled:0.3:3",
+    "worm_turned:shuffled:0.3:4",
+    "worm_turned:shuffled:1.0:1",
+    "worm_turned:shuffled:1.0:2",
+    "worm_turned:shuffled:1.0:3",
+    "worm_turned:shuffled:1.0:4",
+    "worm_turned:forward:0.3:1",
+    "worm_turned:forward:0.3:2",
+    "worm_turned:forward:0.3:3",
+    "worm_turned:forward:0.3:4",
+    "worm_turned:forward:1.0:1",
+    "worm_turned:forward:1.0:2",
+    "worm_turned:forward:1.0:3",
+    "worm_turned:forward:1.0:4"
+   ],
+   "default": "worm_turned:real:0.3:1"
+  }
+ },
+ "steps": [
+  {
+   "name": "Networks",
+   "module": "foundations.agency.aspect.index.turned",
+   "args": [
+    "{part}"
+   ]
+  }
+ ]
+}

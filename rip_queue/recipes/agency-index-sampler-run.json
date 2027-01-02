@@ -1,0 +1,50 @@
+{
+ "title": "A text sampler with open random numbers",
+ "description": "How long one sampled character stays decided, against the length of the context",
+ "memory_class": "light",
+ "parameters": {
+  "part": {
+   "type": "choice",
+   "choices": [
+    "1:1.0:1",
+    "1:1.0:2",
+    "1:0.7:1",
+    "1:0.7:2",
+    "2:1.0:1",
+    "2:1.0:2",
+    "2:0.7:1",
+    "2:0.7:2",
+    "3:1.0:1",
+    "3:1.0:2",
+    "3:0.7:1",
+    "3:0.7:2",
+    "4:1.0:1",
+    "4:1.0:2",
+    "4:0.7:1",
+    "4:0.7:2",
+    "6:1.0:1",
+    "6:1.0:2",
+    "6:0.7:1",
+    "6:0.7:2",
+    "8:1.0:1",
+    "8:1.0:2",
+    "8:0.7:1",
+    "8:0.7:2",
+    "12:1.0:1",
+    "12:1.0:2",
+    "12:0.7:1",
+    "12:0.7:2"
+   ],
+   "default": "1:1.0:1"
+  }
+ },
+ "steps": [
+  {
+   "name": "Run",
+   "module": "foundations.agency.aspect.index.sampler",
+   "args": [
+    "{part}"
+   ]
+  }
+ ]
+}

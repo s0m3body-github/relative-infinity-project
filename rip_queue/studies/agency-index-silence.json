@@ -1,0 +1,91 @@
+{
+ "title": "Can pulse complexity and the content kept after a reset disagree?",
+ "stages": [
+  {
+   "name": "checks",
+   "recipe": "agency-index-engine-test"
+  },
+  {
+   "name": "networks",
+   "recipe": "agency-index-silence-run",
+   "grid": {
+    "part": [
+     "ring:awake:1",
+     "ring:awake:2",
+     "ring:awake:3",
+     "ring:awake:4",
+     "ring:sedated:1",
+     "ring:sedated:2",
+     "ring:sedated:3",
+     "ring:sedated:4",
+     "chain:awake:1",
+     "chain:awake:2",
+     "chain:awake:3",
+     "chain:awake:4",
+     "chain:sedated:1",
+     "chain:sedated:2",
+     "chain:sedated:3",
+     "chain:sedated:4",
+     "pairs:awake:1",
+     "pairs:awake:2",
+     "pairs:awake:3",
+     "pairs:awake:4",
+     "pairs:sedated:1",
+     "pairs:sedated:2",
+     "pairs:sedated:3",
+     "pairs:sedated:4",
+     "all:awake:1",
+     "all:awake:2",
+     "all:awake:3",
+     "all:awake:4",
+     "all:sedated:1",
+     "all:sedated:2",
+     "all:sedated:3",
+     "all:sedated:4",
+     "lasso:awake:1",
+     "lasso:awake:2",
+     "lasso:awake:3",
+     "lasso:awake:4",
+     "lasso:sedated:1",
+     "lasso:sedated:2",
+     "lasso:sedated:3",
+     "lasso:sedated:4",
+     "random:awake:1",
+     "random:awake:2",
+     "random:awake:3",
+     "random:awake:4",
+     "random:sedated:1",
+     "random:sedated:2",
+     "random:sedated:3",
+     "random:sedated:4",
+     "layers:awake:1",
+     "layers:awake:2",
+     "layers:awake:3",
+     "layers:awake:4",
+     "layers:sedated:1",
+     "layers:sedated:2",
+     "layers:sedated:3",
+     "layers:sedated:4",
+     "fan:awake:1",
+     "fan:awake:2",
+     "fan:awake:3",
+     "fan:awake:4",
+     "fan:sedated:1",
+     "fan:sedated:2",
+     "fan:sedated:3",
+     "fan:sedated:4"
+    ]
+   },
+   "after": [
+    "checks"
+   ]
+  },
+  {
+   "name": "table",
+   "recipe": "agency-index-silence-score",
+   "after": [
+    "networks"
+   ]
+  }
+ ]
+}

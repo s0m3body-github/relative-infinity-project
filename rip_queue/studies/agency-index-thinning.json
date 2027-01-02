@@ -1,0 +1,67 @@
+{
+ "title": "What share of synapses must survive for the closed paths of a nervous system to survive?",
+ "stages": [
+  {
+   "name": "checks",
+   "recipe": "agency-index-diagram-test"
+  },
+  {
+   "name": "networks",
+   "recipe": "agency-index-thinning-run",
+   "grid": {
+    "part": [
+     "worm_turned:real:1",
+     "worm_turned:real:2",
+     "worm_turned:real:3",
+     "worm_turned:real:4",
+     "worm_turned:shuffled:1",
+     "worm_turned:shuffled:2",
+     "worm_turned:shuffled:3",
+     "worm_turned:shuffled:4",
+     "ciona:real:1",
+     "ciona:real:2",
+     "ciona:real:3",
+     "ciona:real:4",
+     "ciona:shuffled:1",
+     "ciona:shuffled:2",
+     "ciona:shuffled:3",
+     "ciona:shuffled:4",
+     "fly_larva:real:1",
+     "fly_larva:real:2",
+     "fly_larva:real:3",
+     "fly_larva:real:4",
+     "fly_larva:shuffled:1",
+     "fly_larva:shuffled:2",
+     "fly_larva:shuffled:3",
+     "fly_larva:shuffled:4",
+     "macaque47:real:1",
+     "macaque47:real:2",
+     "macaque47:real:3",
+     "macaque47:real:4",
+     "macaque47:shuffled:1",
+     "macaque47:shuffled:2",
+     "macaque47:shuffled:3",
+     "macaque47:shuffled:4",
+     "macaque71:real:1",
+     "macaque71:real:2",
+     "macaque71:real:3",
+     "macaque71:real:4",
+     "macaque71:shuffled:1",
+     "macaque71:shuffled:2",
+     "macaque71:shuffled:3",
+     "macaque71:shuffled:4"
+    ]
+   },
+   "after": [
+    "checks"
+   ]
+  },
+  {
+   "name": "table",
+   "recipe": "agency-index-thinning-score",
+   "after": [
+    "networks"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,761 @@
+{
+ "sources": {
+  "margin.py": "86beea20192590bd3d0d0f76ff03dd5890d26cb642c59d53ba844f0a6b269520",
+  "engine.py": "2c53b52e679beb350b08fded369e745282e02f6740a79cebf556e805bec05e6c"
+ },
+ "inputs": {
+  "03e4b9862bfe4a818102d0ff366531ff": "8f0e9af597afef367cf278a15fde920efb1a0219bf564d0c7d6e359f37f27ba6",
+  "088ee0a82f1949e6a2d4bda3eea5fb5c": "58277d03d1daa00eef0d37da8fed1023931ea8c476b787387120ace6a660237d",
+  "19702ff772564fa4961457dac015daa2": "eff39d918764cad8460d5c0d5ef53a61aada656ae46c3f2f9ae8591b897c6401",
+  "1f3b9ac604d14a03b21dea91e0052c03": "17078d664257249f854e68e44a86c3a5e4715b8a513c8ed50bceed536fe558c9",
+  "26cf5a429aa74ff988b035c8b7d8fccf": "dd6291c594818d221a64a9089616775c5b069ed9d08fa71d68ead530d646e242",
+  "29bf3c4fa24b4203b29b86e3d4f0672e": "7016d36e69a1dbe730a87bbd1e3e39d2b5701a68064f6962589abe0a49c54bc5",
+  "3347ad5d1b6847f28e7950cb4e555488": "24b8397897a3722646db854fc60ee1dd336fdca6e39dacc31dcf9caf9cb18283",
+  "35ce1f5105224a55b62d7fda76fae40e": "ffc203ec45e6c2c5855b85a61d28e19ec3e1311f7514d04f1c1ab622299beb62",
+  "35d2de84065d4cb7bf3ff50c292c93e4": "e7b9c3b476154ab12d92934d3b697ae1204276512896b02953f01fb8c225a20d",
+  "3689baa815cb40a1a445f8370dc15842": "8a469327774bd4559b17e7c4221988eb1c5681e784ce386ea5d794036a16c8d4",
+  "3b8326e091504e8797398cdc8b600bfc": "186a6bc73f7cb493d2eb4b518e196d11ce423c3155a42085c7b00edb01e1098d",
+  "3e76f6d500ee4e3c8702294fe05240c1": "4e15e163d61232752bb24a0394bdf76c3899954b9412dc29dbc878ec983f07f2",
+  "48fc04468e774365954f3bfde4fabd66": "7b872ed8eba08a780f0a0ed30ffcd7389c139f2863fb43bb6d16b2ef603cd4a7",
+  "52712cae967c42229be95fe1653e06d6": "a9ad4ad39f1343a53eed519c884297b087a5830615a882c238d74e8a4bf09f13",
+  "53d4d378d0f745618c5e5cd6e446f85c": "c239ac1e98a0cdab390810a2bfa1ca911fcb321d22783838ce2f84f74712f7ea",
+  "544631683f1f425e93f236aeb1bfb511": "50eb18ec818f99637137d50b583b22c69add0389a1245a3f757f69011143890a",
+  "5674f1f38c644a8fb71123feee3282a9": "851586d54e65f9727257c76ad50b31612efa03491dd513b7191a0e5c3df70b25",
+  "600d3fbd3f1c4582baf4c5e4ef39aca5": "b84b29edd19662ef11315a09f8705e87254f770b7ef0d6ac1e3799acfde76f3c",
+  "619e9c2bb7b042c485edacf65ade25e2": "8f7c68f50e8ebabc22d18bec30f26a406f26970a16b057cec0d898dda862dd4a",
+  "6408fd76f10c48ccb3cbe332b441836e": "66cc7d486fe48691f817e16b99c179f0c55c14f0fda6513947a958ab86fccb2c",
+  "6770b48805eb41208cbb9de52d378703": "3360b761ee387beb03452b5c3746d5945b2c2aa168a228f9e47347df36b86644",
+  "6b81cb8ea17b408cbeb4c34f07043fde": "4e6fc8122ac22c05d10eefa2675b07cdd70ba18b641c0b587d3d06c00bdb7e13",
+  "70064697a459409dabdf19681936101f": "2396d8e8844e1adf39f4ed56efebaafe9cce0a6a21a2b801aefcc75d3947eddd",
+  "726aeccb5f2e4d448e7ed959daa24738": "d7d8b462b958640b6eff368eef29bda05ff2b8f3edc12e0a99dfb493fa5789d2",
+  "80648ae86f9c41aeba99eca7ce368dc0": "15f160c23bfbc8789925b00eebd2f115299f6a3e9cd7ad3826e97b097f4cf744",
+  "8746b56dc1da46dbb6cc195d14f6400c": "269c047d9370b76c71c95a312c8c566bbce58a4c71da3909e13cc117708370d3",
+  "8838b8fb44494150bfc56047121c4920": "d8c137564bb104c487736f120b15b3a28ec852c7737b533fc1071e890f3fdd03",
+  "8ed513342baa420cbf99cddc40130794": "7d37349e66b9aeb78fd628567d160cac2bf2d52245a207b5467c373e72e92129",
+  "9003eef37e044927ae2110114ed3d200": "b33ae309befc6c6daa2554056661607b9359d3636b2cde5a50b03e31abbeb412",
+  "909328a66bfc4f9f8a67b4ff6f647327": "6e8f55b856a8d9238dd17aecbeaec2fd8ea915489dbd3a156ea55f91aa144ee5",
+  "a22ab483e9f941d0bd0ec7788cc6a80f": "772ab5228528006c88dee3da704ddfa04379a1bcfa53f5e26818db7bebfcb9ad",
+  "a456154b4beb4a5aa4d54dd3af89eb4b": "a70063f945174e785d4930295b5d8d7c023574fbbe117db42e66a4e6aa0c68e2",
+  "ab496a41400a4ef3853b370f509965e2": "8679bc4addf473dba5e76b9a2c88f9a1ad4472b3868936a2fef40c5e8c11cba8",
+  "adb8c3633ca9446cab166458334d459f": "89ffe100c94b9484507c5074b2072e79af86b2e30a6af00afd28e5d24a450fc7",
+  "af6f953aea0b45eb859788f98f00feb0": "cd448048f1127b3581a0f220ad8b3fe0eb5676ccc558ca3fed0bb6c8f587b081",
+  "b1636a4062454210a06cdc2a263f50ed": "f29fe506ddfd191ad636de21e305c9e9dc9b0a745596556f35828a096faf21a3",
+  "b54b8dbdb7634efba3b4151626f9acf5": "602730c38e1a74dddd32b7ea0d5641b613662fb9da9e13344f1a0aae5c915b3e",
+  "b6cad88d8f854a97ae42c1624f4045c0": "92d97b1fef7aa436409401383e9ac95ba9b240682ee24f01bb7498d7fdb9c8b0",
+  "ba1cf0af4e6b4d7094771e3726d92f43": "385e185dd565f12d847e4aa85a345bf138ed4e0c54e7aea5aec38e98844ab69e",
+  "c48fe57da4e6414295a56652395d468e": "bbfc18b8527f265445a3ab3e40afb58bf1313a423388e2884a0e4f4f85219faa",
+  "c49f8aa56011482ba9c6dfa9d6d1dbc5": "8d6eddd5dc0ac5ac7b0aa02d587c9a190dfe3dbd98168ce3b2cece224a809fc4",
+  "c767d96505d448a8b4019e2d1ebb1474": "3f2de73c6548aeb382f66edf2f522ca0b855bf41c066eae4364f009c61d66a00",
+  "c7d446fc70c34b69a70f3111e33704a3": "ac5a1f7eb06fcd6ec2cbaa83717e2830c327aca48e7b08c4c24cf43e5a5b0bc1",
+  "cd1612affd2b46c2b85149b3f9b0a7f7": "ba5e6ad7f19cc9aceb0cc35c41c94d2c8fccc786ed1ffec1581c1dbbbb16cade",
+  "d4cf5deed0c54a279b4caa5465eb2df3": "fc1b239ee6ba6d3613c9f7cfbe36a1c28f51d6fb2d6dd9af11c3b2e15cdae9ec",
+  "de5361c2408b4c70afc4156784691851": "3a98d071f54c979d1aa9ea11058499094206350fdb2a6ba20efb18a9583f03ab",
+  "e1679ab4f8494b73aaf7fc1fbc3aad34": "6ee9252d6ecef9e0689dc98dd892435bad135e629754163f36b0c61674b10ee4",
+  "e1d0251297694b9698f0977c73b33de3": "27103937336fc752ebf7da4d4296fc8be66ad2ab4258cc2e336638a7028e9aea",
+  "e8b3d6fea15d4d0faad69e660fb24c03": "655f0e605aabae47530c19184cbb4b23052c4b1dbdf3f20cfaeb371deaaba022",
+  "ee41482bdd9a45079cc5d54955cc49cd": "5f1b310b075fa714ad651086603c85a5d0cb584e23cff19187d52e05f6a7a7a7",
+  "eee0ae73979d424cbab092963df75acb": "523199016efdf9d77fa5837c169ced54804da3725e1132a07d0f336e5eaa916b",
+  "f5764042249f480b8276674fbf9f6606": "30b1fd6d7397b662847da70a49ca338dbabda33e5ab62bd1e3f7cc228a63e9af",
+  "fd2060ab9ade45d6b0ac6e915ccb0620": "f4490726a9badcd0169c5b84901a85021c29e20064f85b931adad92c814f7ba7",
+  "fe317450c1124a249088a9782d8a3dad": "503afcafc2d2852864146e9e9391c6a849c8e29853509fc3bdd4b31581540db7",
+  "fe6fe8b8c05249229e364b1e39d0de09": "68bbe8d81873199be7815a850f66a2210adaf2e6a62b212b0c5617f39d3f2642",
+  "ff0d784ae95845ae9edf037c5807dba6": "b7b601e12175645518bbe413f8b071551b2fd0b9bb1d2cea05080e3b73c3e239"
+ },
+ "key": "margin on every tuned gain : fatigue",
+ "table": {
+  "1.0:0.0": {
+   "networks": 4,
+   "readings": [
+    "last silent step",
+    "16 steps after",
+    "64 steps after",
+    "256 steps after",
+    "1024 steps after"
+   ],
+   "first_side_after_silencing_it": [
+    0.0,
+    0.09176265859208424,
+    0.16979251915789823,
+    0.1630072861701958,
+    0.1978644074747447
+   ],
+   "second_side_while_first_is_silenced": [
+    0.0,
+    0.10078285091356479,
+    0.17000953909722394,
+    0.16200684125508638,
+    0.19899037412739964
+   ],
+   "first_side_after_silencing_both": [
+    0.0,
+    0.07729439776033506,
+    0.15734421326405065,
+    0.17343249657396143,
+    0.19984655448170272
+   ],
+   "first_side_under_unrelated_noise": [
+    0.9836334916359998,
+    0.9777022315105443,
+    0.9593345277720927,
+    0.9060558791733307,
+    0.832110439763236
+   ],
+   "counterparts_same": 1.0,
+   "time_near_a_pattern": 0.9973958333333334,
+   "flip_rate": 0.15215862567248895,
+   "kept_first_ring": 0.34375
+  },
+  "1.0:1.0": {
+   "networks": 4,
+   "readings": [
+    "last silent step",
+    "16 steps after",
+    "64 steps after",
+    "256 steps after",
+    "1024 steps after"
+   ],
+   "first_side_after_silencing_it": [
+    0.0,
+    0.11669165702600026,
+    0.1464303036221004,
+    0.11931867926392584,
+    0.11538530498699755
+   ],
+   "second_side_while_first_is_silenced": [
+    0.002241120467520465,
+    0.11668373326174744,
+    0.14978129870485388,
+    0.1184764965371867,
+    0.1213585440395174
+   ],
+   "first_side_after_silencing_both": [
+    0.0,
+    0.10173242346627258,
+    0.11324778281983672,
+    0.14138376406070666,
+    0.14157929289550938
+   ],
+   "first_side_under_unrelated_noise": [
+    0.6294958297102553,
+    0.5849596694136284,
+    0.44334199781654493,
+    0.19987465693772702,
+    0.13743952704310222
+   ],
+   "counterparts_same": 0.9721010439823929,
+   "time_near_a_pattern": 0.8841145833333334,
+   "flip_rate": 0.15196717387498027,
+   "kept_first_ring": 5.229166666666666
+  },
+  "1.5:0.0": {
+   "networks": 4,
+   "readings": [
+    "last silent step",
+    "16 steps after",
+    "64 steps after",
+    "256 steps after",
+    "1024 steps after"
+   ],
+   "first_side_after_silencing_it": [
+    0.0,
+    0.154296875,
+    0.16015625,
+    0.16015625,
+    0.16015625
+   ],
+   "second_side_while_first_is_silenced": [
+    0.07291666666666666,
+    0.15104166666666666,
+    0.16015625,
+    0.16015625,
+    0.16015625
+   ],
+   "first_side_after_silencing_both": [
+    0.0,
+    0.11914062499999999,
+    0.12760416666666666,
+    0.12760416666666666,
+    0.126953125
+   ],
+   "first_side_under_unrelated_noise": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "counterparts_same": 1.0,
+   "time_near_a_pattern": 1.0,
+   "flip_rate": 0.03148354074077063,
+   "kept_first_ring": 0.0
+  },
+  "1.5:1.0": {
+   "networks": 4,
+   "readings": [
+    "last silent step",
+    "16 steps after",
+    "64 steps after",
+    "256 steps after",
+    "1024 steps after"
+   ],
+   "first_side_after_silencing_it": [
+    0.0,
+    0.15783820062916082,
+    0.15591219309472384,
+    0.1579350207498895,
+    0.1648019337467363
+   ],
+   "second_side_while_first_is_silenced": [
+    0.12705001631853785,
+    0.1578316474954524,
+    0.15642383835078535,
+    0.15705783704188483,
+    0.16415089208006964
+   ],
+   "first_side_after_silencing_both": [
+    0.0,
+    0.1552441885500253,
+    0.14738229506992195,
+    0.1586167753714817,
+    0.16870308420365535
+   ],
+   "first_side_under_unrelated_noise": [
+    0.9471857321583986,
+    0.9340182135387476,
+    0.9144818105973097,
+    0.8354779804399682,
+    0.7458676702567449
+   ],
+   "counterparts_same": 0.9993455497382199,
+   "time_near_a_pattern": 0.9986979166666666,
+   "flip_rate": 0.03157739140113853,
+   "kept_first_ring": 0.7916666666666666
+  },
+  "10.0:0.0": {
+   "networks": 4,
+   "readings": [
+    "last silent step",
+    "16 steps after",
+    "64 steps after",
+    "256 steps after",
+    "1024 steps after"
+   ],
+   "first_side_after_silencing_it": [
+    0.936904105814274,
+    0.9467170880862242,
+    0.9480120198547176,
+    0.9467980442235296,
+    0.9455081863993584
+   ],
+   "second_side_while_first_is_silenced": [
+    0.9494362540170588,
+    0.9493952170987613,
+    0.9474659871589962,
+    0.9481273536358744,
+    0.9494848039899919
+   ],
+   "first_side_after_silencing_both": [
+    0.9329670708184072,
+    0.933578124329736,
+    0.9335433796644008,
+    0.9336537448525741,
+    0.933042549355056
+   ],
+   "first_side_under_unrelated_noise": [
+    0.9953981813171673,
+    0.9967104990508154,
+    0.9980228440494376,
+    0.9960629921259843,
+    0.9953981540521931
+   ],
+   "counterparts_same": 0.9275602260330568,
+   "time_near_a_pattern": 0.9915364583333334,
+   "flip_rate": 0.0002448330386757011,
+   "kept_first_ring": 0.0
+  },
+  "10.0:1.0": {
+   "networks": 4,
+   "readings": [
+    "last silent step",
+    "16 steps after",
+    "64 steps after",
+    "256 steps after",
+    "1024 steps after"
+   ],
+   "first_side_after_silencing_it": [
+    0.9679453031599126,
+    0.9712445175438597,
+    0.9705887801271903,
+    0.9712311340434772,
+    0.9731876587388644
+   ],
+   "second_side_while_first_is_silenced": [
+    0.975740003730383,
+    0.9751012035637395,
+    0.9764169930374239,
+    0.9763791464631942,
+    0.975740003730383
+   ],
+   "first_side_after_silencing_both": [
+    0.949611973047299,
+    0.9503083881578946,
+    0.9490019591882363,
+    0.9502866670208099,
+    0.9509342822228342
+   ],
+   "first_side_under_unrelated_noise": [
+    0.9954205122060985,
+    0.9967310855263158,
+    0.9960698450552689,
+    0.9967311393466074,
+    0.9960800976799408
+   ],
+   "counterparts_same": 0.9415812514006168,
+   "time_near_a_pattern": 0.9944661458333334,
+   "flip_rate": 0.00017693329558009043,
+   "kept_first_ring": 0.0
+  },
+  "2.0:0.0": {
+   "networks": 4,
+   "readings": [
+    "last silent step",
+    "16 steps after",
+    "64 steps after",
+    "256 steps after",
+    "1024 steps after"
+   ],
+   "first_side_after_silencing_it": [
+    0.0,
+    0.13932291666666666,
+    0.13932291666666666,
+    0.13932291666666666,
+    0.13932291666666666
+   ],
+   "second_side_while_first_is_silenced": [
+    0.12760416666666666,
+    0.13932291666666666,
+    0.13932291666666666,
+    0.13932291666666666,
+    0.13932291666666666
+   ],
+   "first_side_after_silencing_both": [
+    0.0,
+    0.12044270833333334,
+    0.11979166666666667,
+    0.11979166666666667,
+    0.11979166666666667
+   ],
+   "first_side_under_unrelated_noise": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "counterparts_same": 1.0,
+   "time_near_a_pattern": 1.0,
+   "flip_rate": 0.006169301930063538,
+   "kept_first_ring": 0.0
+  },
+  "2.0:1.0": {
+   "networks": 4,
+   "readings": [
+    "last silent step",
+    "16 steps after",
+    "64 steps after",
+    "256 steps after",
+    "1024 steps after"
+   ],
+   "first_side_after_silencing_it": [
+    0.01953125,
+    0.1328125,
+    0.134765625,
+    0.13346354166666666,
+    0.13411458333333334
+   ],
+   "second_side_while_first_is_silenced": [
+    0.12109375000000001,
+    0.13411458333333334,
+    0.134765625,
+    0.13346354166666666,
+    0.13411458333333334
+   ],
+   "first_side_after_silencing_both": [
+    0.0,
+    0.15299479166666669,
+    0.15690104166666669,
+    0.15690104166666669,
+    0.15690104166666669
+   ],
+   "first_side_under_unrelated_noise": [
+    0.9986979166666667,
+    0.9986979166666667,
+    0.9986979166666667,
+    0.9986979166666667,
+    0.9986979166666666
+   ],
+   "counterparts_same": 1.0,
+   "time_near_a_pattern": 1.0,
+   "flip_rate": 0.0071787663399352185,
+   "kept_first_ring": 0.0
+  },
+  "3.0:0.0": {
+   "networks": 4,
+   "readings": [
+    "last silent step",
+    "16 steps after",
+    "64 steps after",
+    "256 steps after",
+    "1024 steps after"
+   ],
+   "first_side_after_silencing_it": [
+    0.027357348781549173,
+    0.1986730988903394,
+    0.19802205722367275,
+    0.1986730988903394,
+    0.1993241405570061
+   ],
+   "second_side_while_first_is_silenced": [
+    0.19606553252828546,
+    0.19997518222367275,
+    0.20062622389033943,
+    0.1999768820713664,
+    0.20052083333333334
+   ],
+   "first_side_after_silencing_both": [
+    0.0,
+    0.12768405950826806,
+    0.12573263435596171,
+    0.12638367602262837,
+    0.12573263435596171
+   ],
+   "first_side_under_unrelated_noise": [
+    0.998696216818973,
+    0.9986979166666667,
+    0.9973941334856397,
+    0.998046875,
+    0.998696216818973
+   ],
+   "counterparts_same": 0.9947882669712794,
+   "time_near_a_pattern": 0.9996744791666666,
+   "flip_rate": 0.0005660569372255941,
+   "kept_first_ring": 0.0
+  },
+  "3.0:1.0": {
+   "networks": 4,
+   "readings": [
+    "last silent step",
+    "16 steps after",
+    "64 steps after",
+    "256 steps after",
+    "1024 steps after"
+   ],
+   "first_side_after_silencing_it": [
+    0.28841145833333337,
+    0.2903645833333333,
+    0.2903645833333333,
+    0.2903645833333333,
+    0.2903645833333333
+   ],
+   "second_side_while_first_is_silenced": [
+    0.2955729166666667,
+    0.2903645833333333,
+    0.2903645833333333,
+    0.2903645833333333,
+    0.2903645833333333
+   ],
+   "first_side_after_silencing_both": [
+    0.06901041666666666,
+    0.13671875000000003,
+    0.13411458333333334,
+    0.13216145833333334,
+    0.13216145833333334
+   ],
+   "first_side_under_unrelated_noise": [
+    0.9993489583333334,
+    0.9993489583333334,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "counterparts_same": 0.9986979166666667,
+   "time_near_a_pattern": 1.0,
+   "flip_rate": 0.0002581547041496882,
+   "kept_first_ring": 0.0
+  },
+  "4.0:0.0": {
+   "networks": 4,
+   "readings": [
+    "last silent step",
+    "16 steps after",
+    "64 steps after",
+    "256 steps after",
+    "1024 steps after"
+   ],
+   "first_side_after_silencing_it": [
+    0.775900579308094,
+    0.7915323786988686,
+    0.792834462032202,
+    0.7908813370322019,
+    0.7907300505874674
+   ],
+   "second_side_while_first_is_silenced": [
+    0.8097717444516972,
+    0.8019524450609226,
+    0.8018242801047121,
+    0.8010440500133282,
+    0.7980461950609226
+   ],
+   "first_side_after_silencing_both": [
+    0.0996603704308094,
+    0.18954321692776327,
+    0.1908453002610966,
+    0.19215078328981722,
+    0.19096768929503918
+   ],
+   "first_side_under_unrelated_noise": [
+    0.998046875,
+    0.9973958333333333,
+    0.9967447916666666,
+    0.9967447916666666,
+    0.9973958333333333
+   ],
+   "counterparts_same": 0.9830627175805048,
+   "time_near_a_pattern": 0.9993489583333334,
+   "flip_rate": 0.0003858425582918436,
+   "kept_first_ring": 0.0
+  },
+  "4.0:1.0": {
+   "networks": 4,
+   "readings": [
+    "last silent step",
+    "16 steps after",
+    "64 steps after",
+    "256 steps after",
+    "1024 steps after"
+   ],
+   "first_side_after_silencing_it": [
+    0.9609375,
+    0.9622395833333334,
+    0.962890625,
+    0.962890625,
+    0.962890625
+   ],
+   "second_side_while_first_is_silenced": [
+    0.9635416666666666,
+    0.9641927083333333,
+    0.9635416666666666,
+    0.9635416666666666,
+    0.962890625
+   ],
+   "first_side_after_silencing_both": [
+    0.31380208333333337,
+    0.3098958333333333,
+    0.3111979166666667,
+    0.3118489583333333,
+    0.3111979166666667
+   ],
+   "first_side_under_unrelated_noise": [
+    1.0,
+    1.0,
+    0.9993489583333334,
+    0.9993489583333334,
+    0.9993489583333334
+   ],
+   "counterparts_same": 0.9947916666666667,
+   "time_near_a_pattern": 1.0,
+   "flip_rate": 8.771935478422955e-05,
+   "kept_first_ring": 0.0
+  },
+  "6.0:0.0": {
+   "networks": 4,
+   "readings": [
+    "last silent step",
+    "16 steps after",
+    "64 steps after",
+    "256 steps after",
+    "1024 steps after"
+   ],
+   "first_side_after_silencing_it": [
+    0.9530364477248598,
+    0.9602013057535804,
+    0.9595502640869138,
+    0.9595553725297209,
+    0.9602013057535804
+   ],
+   "second_side_while_first_is_silenced": [
+    0.9680257847849713,
+    0.9666946705449537,
+    0.9666997159889119,
+    0.9641025007091302,
+    0.9667185930088309
+   ],
+   "first_side_after_silencing_both": [
+    0.9210468359836006,
+    0.9210383278454062,
+    0.9216893695120729,
+    0.9216927692074601,
+    0.9223438197738529
+   ],
+   "first_side_under_unrelated_noise": [
+    0.9967396832238595,
+    0.9947797410336328,
+    0.9960869328097731,
+    0.9934827750428327,
+    0.9947780411859389
+   ],
+   "counterparts_same": 0.9587848597479851,
+   "time_near_a_pattern": 0.9973958333333334,
+   "flip_rate": 0.00033778461214596233,
+   "kept_first_ring": 0.0
+  },
+  "6.0:1.0": {
+   "networks": 4,
+   "readings": [
+    "last silent step",
+    "16 steps after",
+    "64 steps after",
+    "256 steps after",
+    "1024 steps after"
+   ],
+   "first_side_after_silencing_it": [
+    0.9602133648825065,
+    0.9627937336814621,
+    0.9608644065491732,
+    0.9614882506527416,
+    0.9608831048738034
+   ],
+   "second_side_while_first_is_silenced": [
+    0.9627918469395195,
+    0.9640872554782441,
+    0.9634445884538797,
+    0.9667031338341345,
+    0.9647636965428685
+   ],
+   "first_side_after_silencing_both": [
+    0.9576057985204526,
+    0.9601827676240209,
+    0.956954756853786,
+    0.9588772845953002,
+    0.9582755385117493
+   ],
+   "first_side_under_unrelated_noise": [
+    0.9960869506092254,
+    0.9954308093994778,
+    0.9960886504569191,
+    0.9947780678851175,
+    0.9954359089425587
+   ],
+   "counterparts_same": 0.9673509630500458,
+   "time_near_a_pattern": 0.9973958333333334,
+   "flip_rate": 0.00023739280268654804,
+   "kept_first_ring": 0.0
+  }
+ },
+ "checks": {
+  "summary": {
+   "1.0:0.0": {
+    "second_side_at_last_silent_step": 0.0,
+    "restored": 0.1630072861701958,
+    "after_both": 0.17343249657396143,
+    "kept": 0.34375
+   },
+   "1.0:1.0": {
+    "second_side_at_last_silent_step": 0.002241120467520465,
+    "restored": 0.11931867926392584,
+    "after_both": 0.14138376406070666,
+    "kept": 5.229166666666666
+   },
+   "1.5:0.0": {
+    "second_side_at_last_silent_step": 0.07291666666666666,
+    "restored": 0.16015625,
+    "after_both": 0.12760416666666666,
+    "kept": 0.0
+   },
+   "1.5:1.0": {
+    "second_side_at_last_silent_step": 0.12705001631853785,
+    "restored": 0.1579350207498895,
+    "after_both": 0.1586167753714817,
+    "kept": 0.7916666666666666
+   },
+   "2.0:0.0": {
+    "second_side_at_last_silent_step": 0.12760416666666666,
+    "restored": 0.13932291666666666,
+    "after_both": 0.11979166666666667,
+    "kept": 0.0
+   },
+   "2.0:1.0": {
+    "second_side_at_last_silent_step": 0.12109375000000001,
+    "restored": 0.13346354166666666,
+    "after_both": 0.15690104166666669,
+    "kept": 0.0
+   },
+   "3.0:0.0": {
+    "second_side_at_last_silent_step": 0.19606553252828546,
+    "restored": 0.1986730988903394,
+    "after_both": 0.12638367602262837,
+    "kept": 0.0
+   },
+   "3.0:1.0": {
+    "second_side_at_last_silent_step": 0.2955729166666667,
+    "restored": 0.2903645833333333,
+    "after_both": 0.13216145833333334,
+    "kept": 0.0
+   },
+   "4.0:0.0": {
+    "second_side_at_last_silent_step": 0.8097717444516972,
+    "restored": 0.7908813370322019,
+    "after_both": 0.19215078328981722,
+    "kept": 0.0
+   },
+   "4.0:1.0": {
+    "second_side_at_last_silent_step": 0.9635416666666666,
+    "restored": 0.962890625,
+    "after_both": 0.3118489583333333,
+    "kept": 0.0
+   },
+   "6.0:0.0": {
+    "second_side_at_last_silent_step": 0.9680257847849713,
+    "restored": 0.9595553725297209,
+    "after_both": 0.9216927692074601,
+    "kept": 0.0
+   },
+   "6.0:1.0": {
+    "second_side_at_last_silent_step": 0.9627918469395195,
+    "restored": 0.9614882506527416,
+    "after_both": 0.9588772845953002,
+    "kept": 0.0
+   },
+   "10.0:0.0": {
+    "second_side_at_last_silent_step": 0.9494362540170588,
+    "restored": 0.9467980442235296,
+    "after_both": 0.9336537448525741,
+    "kept": 0.0
+   },
+   "10.0:1.0": {
+    "second_side_at_last_silent_step": 0.975740003730383,
+    "restored": 0.9712311340434772,
+    "after_both": 0.9502866670208099,
+    "kept": 0.0
+   }
+  },
+  "cells_with_both": [],
+  "forecast_met": {
+   "lost_without_margin": true,
+   "restored_with_margin": false,
+   "chance_decides_nothing": true,
+   "restored_with_wide_margin": false,
+   "never_both": true
+  }
+ },
+ "forecast": {
+  "lag": 256,
+  "lost": 0.5,
+  "held": 0.8,
+  "restored": 0.5,
+  "both_sides": 0.25,
+  "decided_below": 0.5,
+  "kept": 1.0
+ },
+ "scope": "Two rings of eight self-tuned modules of 256 units and eight patterns, noise 1, ring links 0.3, counterparts linked like with like at strength 1. Gains are tuned with both sides present and then multiplied by the margin. Agreement is with a copy under the same noise that was never silenced. Four networks of 48 trials per cell; the same four networks at every margin."
+}

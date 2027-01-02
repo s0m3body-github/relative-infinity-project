@@ -1,0 +1,59 @@
+{
+ "title": "Do copies of a report count, and when do two loops become one?",
+ "stages": [
+  {
+   "name": "checks",
+   "recipe": "agency-index-engine-test"
+  },
+  {
+   "name": "networks",
+   "recipe": "agency-index-subjects-run",
+   "grid": {
+    "part": [
+     "copies_0:1",
+     "copies_0:2",
+     "copies_0:3",
+     "copies_0:4",
+     "copies_8:1",
+     "copies_8:2",
+     "copies_8:3",
+     "copies_8:4",
+     "copies_32:1",
+     "copies_32:2",
+     "copies_32:3",
+     "copies_32:4",
+     "two_0.0:1",
+     "two_0.0:2",
+     "two_0.0:3",
+     "two_0.0:4",
+     "two_0.03:1",
+     "two_0.03:2",
+     "two_0.03:3",
+     "two_0.03:4",
+     "two_0.1:1",
+     "two_0.1:2",
+     "two_0.1:3",
+     "two_0.1:4",
+     "two_0.3:1",
+     "two_0.3:2",
+     "two_0.3:3",
+     "two_0.3:4",
+     "two_1.0:1",
+     "two_1.0:2",
+     "two_1.0:3",
+     "two_1.0:4"
+    ]
+   },
+   "after": [
+    "checks"
+   ]
+  },
+  {
+   "name": "table",
+   "recipe": "agency-index-subjects-score",
+   "after": [
+    "networks"
+   ]
+  }
+ ]
+}

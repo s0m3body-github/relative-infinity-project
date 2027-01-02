@@ -1,0 +1,59 @@
+{
+ "title": "Why does a silenced side not come back from its counterpart?",
+ "stages": [
+  {
+   "name": "checks",
+   "recipe": "agency-index-restore-test"
+  },
+  {
+   "name": "networks",
+   "recipe": "agency-index-restore-run",
+   "grid": {
+    "part": [
+     "together:1.0:1",
+     "together:1.0:2",
+     "together:1.0:3",
+     "together:1.0:4",
+     "together:2.0:1",
+     "together:2.0:2",
+     "together:2.0:3",
+     "together:2.0:4",
+     "together:4.0:1",
+     "together:4.0:2",
+     "together:4.0:3",
+     "together:4.0:4",
+     "together:8.0:1",
+     "together:8.0:2",
+     "together:8.0:3",
+     "together:8.0:4",
+     "apart:1.0:1",
+     "apart:1.0:2",
+     "apart:1.0:3",
+     "apart:1.0:4",
+     "apart:2.0:1",
+     "apart:2.0:2",
+     "apart:2.0:3",
+     "apart:2.0:4",
+     "apart:4.0:1",
+     "apart:4.0:2",
+     "apart:4.0:3",
+     "apart:4.0:4",
+     "apart:8.0:1",
+     "apart:8.0:2",
+     "apart:8.0:3",
+     "apart:8.0:4"
+    ]
+   },
+   "after": [
+    "checks"
+   ]
+  },
+  {
+   "name": "table",
+   "recipe": "agency-index-restore-score",
+   "after": [
+    "networks"
+   ]
+  }
+ ]
+}

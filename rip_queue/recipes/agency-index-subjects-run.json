@@ -1,0 +1,54 @@
+{
+ "title": "What must be reset together",
+ "description": "A ring with duplicated readouts and two rings coupled at five strengths, with four resets on identical noise",
+ "memory_class": "light",
+ "parameters": {
+  "part": {
+   "type": "choice",
+   "choices": [
+    "copies_0:1",
+    "copies_0:2",
+    "copies_0:3",
+    "copies_0:4",
+    "copies_8:1",
+    "copies_8:2",
+    "copies_8:3",
+    "copies_8:4",
+    "copies_32:1",
+    "copies_32:2",
+    "copies_32:3",
+    "copies_32:4",
+    "two_0.0:1",
+    "two_0.0:2",
+    "two_0.0:3",
+    "two_0.0:4",
+    "two_0.03:1",
+    "two_0.03:2",
+    "two_0.03:3",
+    "two_0.03:4",
+    "two_0.1:1",
+    "two_0.1:2",
+    "two_0.1:3",
+    "two_0.1:4",
+    "two_0.3:1",
+    "two_0.3:2",
+    "two_0.3:3",
+    "two_0.3:4",
+    "two_1.0:1",
+    "two_1.0:2",
+    "two_1.0:3",
+    "two_1.0:4"
+   ],
+   "default": "copies_0:1"
+  }
+ },
+ "steps": [
+  {
+   "name": "Networks",
+   "module": "foundations.agency.aspect.index.subjects",
+   "args": [
+    "{part}"
+   ]
+  }
+ ]
+}

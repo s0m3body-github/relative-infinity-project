@@ -1,0 +1,54 @@
+{
+ "title": "Both sides during a neutral silence",
+ "description": "What the free side holds while the other is silenced, and whether the silenced side follows it, with gains tuned together or apart",
+ "memory_class": "light",
+ "parameters": {
+  "part": {
+   "type": "choice",
+   "choices": [
+    "together:1.0:1",
+    "together:1.0:2",
+    "together:1.0:3",
+    "together:1.0:4",
+    "together:2.0:1",
+    "together:2.0:2",
+    "together:2.0:3",
+    "together:2.0:4",
+    "together:4.0:1",
+    "together:4.0:2",
+    "together:4.0:3",
+    "together:4.0:4",
+    "together:8.0:1",
+    "together:8.0:2",
+    "together:8.0:3",
+    "together:8.0:4",
+    "apart:1.0:1",
+    "apart:1.0:2",
+    "apart:1.0:3",
+    "apart:1.0:4",
+    "apart:2.0:1",
+    "apart:2.0:2",
+    "apart:2.0:3",
+    "apart:2.0:4",
+    "apart:4.0:1",
+    "apart:4.0:2",
+    "apart:4.0:3",
+    "apart:4.0:4",
+    "apart:8.0:1",
+    "apart:8.0:2",
+    "apart:8.0:3",
+    "apart:8.0:4"
+   ],
+   "default": "together:1.0:1"
+  }
+ },
+ "steps": [
+  {
+   "name": "Networks",
+   "module": "foundations.agency.aspect.index.restore",
+   "args": [
+    "{part}"
+   ]
+  }
+ ]
+}
