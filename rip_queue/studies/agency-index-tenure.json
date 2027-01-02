@@ -1,0 +1,99 @@
+{
+ "title": "On published wiring, how long does content decided by one chance difference stay held, as the link strength grows?",
+ "stages": [
+  {
+   "name": "checks",
+   "recipe": "agency-index-tenure-test"
+  },
+  {
+   "name": "networks",
+   "recipe": "agency-index-tenure-run",
+   "grid": {
+    "part": [
+     "worm_turned:0.3:1",
+     "worm_turned:0.3:2",
+     "worm_turned:0.3:3",
+     "worm_turned:0.3:4",
+     "worm_turned:0.6:1",
+     "worm_turned:0.6:2",
+     "worm_turned:0.6:3",
+     "worm_turned:0.6:4",
+     "worm_turned:0.9:1",
+     "worm_turned:0.9:2",
+     "worm_turned:0.9:3",
+     "worm_turned:0.9:4",
+     "worm_turned:1.2:1",
+     "worm_turned:1.2:2",
+     "worm_turned:1.2:3",
+     "worm_turned:1.2:4",
+     "worm_turned:1.8:1",
+     "worm_turned:1.8:2",
+     "worm_turned:1.8:3",
+     "worm_turned:1.8:4",
+     "worm_turned:2.4:1",
+     "worm_turned:2.4:2",
+     "worm_turned:2.4:3",
+     "worm_turned:2.4:4",
+     "ciona:0.3:1",
+     "ciona:0.3:2",
+     "ciona:0.3:3",
+     "ciona:0.3:4",
+     "ciona:0.6:1",
+     "ciona:0.6:2",
+     "ciona:0.6:3",
+     "ciona:0.6:4",
+     "ciona:0.9:1",
+     "ciona:0.9:2",
+     "ciona:0.9:3",
+     "ciona:0.9:4",
+     "ciona:1.2:1",
+     "ciona:1.2:2",
+     "ciona:1.2:3",
+     "ciona:1.2:4",
+     "ciona:1.8:1",
+     "ciona:1.8:2",
+     "ciona:1.8:3",
+     "ciona:1.8:4",
+     "ciona:2.4:1",
+     "ciona:2.4:2",
+     "ciona:2.4:3",
+     "ciona:2.4:4",
+     "macaque71:0.3:1",
+     "macaque71:0.3:2",
+     "macaque71:0.3:3",
+     "macaque71:0.3:4",
+     "macaque71:0.6:1",
+     "macaque71:0.6:2",
+     "macaque71:0.6:3",
+     "macaque71:0.6:4",
+     "macaque71:0.9:1",
+     "macaque71:0.9:2",
+     "macaque71:0.9:3",
+     "macaque71:0.9:4",
+     "macaque71:1.2:1",
+     "macaque71:1.2:2",
+     "macaque71:1.2:3",
+     "macaque71:1.2:4",
+     "macaque71:1.8:1",
+     "macaque71:1.8:2",
+     "macaque71:1.8:3",
+     "macaque71:1.8:4",
+     "macaque71:2.4:1",
+     "macaque71:2.4:2",
+     "macaque71:2.4:3",
+     "macaque71:2.4:4"
+    ]
+   },
+   "after": [
+    "checks"
+   ]
+  },
+  {
+   "name": "table",
+   "recipe": "agency-index-tenure-score",
+   "after": [
+    "networks"
+   ]
+  }
+ ]
+}

@@ -103,6 +103,8 @@ Kept event by event, the split is real: at strengths 0.5 and above at most 0.026
 
 The smallest difference tried, the noise of one unit at one step, decides anything in 0.0007 to 0.0017 of 6,912 cases at strength 0.3, in 0.006 to 0.009 at 0.6 and in 0.011 to 0.015 at 0.9, and when it does it reaches 0.88 to 1.02 of what unrelated histories reach. All three forecasts of this study were met. [Study](spark.py) · [Results](spark_results.json)
 
+**States and loops on measured wiring.** With gains tuned awake and frozen, halving every link between nodes leaves 0.37 to 0.40 of what an 8-step event decides. Removing every link that runs against a random order of the nodes, so that no closed path between nodes is left, leaves 0.002 to 0.025. Scaling the gains down does the opposite: the state becomes noisier, patterns change up to five times as often, and chance decides more than awake (1.3 to 1.6 times at a factor of 0.7). What one open bit decides therefore needs loops, and by itself ranks a noisy state above waking. It is one factor of an index and not the index. [Study](depth.py) · [Results](depth_results.json)
+
 **A text sampler.** A character sampler built from project prose and fed the same random numbers in two copies, except for one draw, becomes the same again after 3, 21, 96, 304 and 2,472 steps with 1, 2, 3, 4 and 6 characters of context, and mostly never with 8. The time one open draw stays decided grows several-fold with every character of context. Such a sampler holds and decides at once because the record that holds and the draw that decides are separate parts. This is the smallest sampler of the kind and no reading of a large language model. [Study](sampler.py) · [Results](sampler_results.json)
 
 ## Limits
