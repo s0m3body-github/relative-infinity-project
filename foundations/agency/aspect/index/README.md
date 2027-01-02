@@ -101,6 +101,8 @@ Resetting the entry point of the event does see the loop. After the reset a line
 
 Kept event by event, the split is real: at strengths 0.5 and above at most 0.026 of 8-step events end between one node and half of what unrelated histories reach. After 64 steps the outcomes are still spread out; by 512 steps each has gone to nothing or to the whole. At strength 0.3 the network parts slowly and was not read to its end in 2,048 steps. [Study](ignite.py) · [Results](ignite_results.json)
 
+The smallest difference tried, the noise of one unit at one step, decides anything in 0.0007 to 0.0017 of 6,912 cases at strength 0.3, in 0.006 to 0.009 at 0.6 and in 0.011 to 0.015 at 0.9, and when it does it reaches 0.88 to 1.02 of what unrelated histories reach. All three forecasts of this study were met. [Study](spark.py) · [Results](spark_results.json)
+
 **A text sampler.** A character sampler built from project prose and fed the same random numbers in two copies, except for one draw, becomes the same again after 3, 21, 96, 304 and 2,472 steps with 1, 2, 3, 4 and 6 characters of context, and mostly never with 8. The time one open draw stays decided grows several-fold with every character of context. Such a sampler holds and decides at once because the record that holds and the draw that decides are separate parts. This is the smallest sampler of the kind and no reading of a large language model. [Study](sampler.py) · [Results](sampler_results.json)
 
 ## Limits
