@@ -1,0 +1,99 @@
+{
+ "title": "On published wiring, how small a chance difference decides a large part of the network, and at which link strength?",
+ "stages": [
+  {
+   "name": "checks",
+   "recipe": "agency-index-grain-test"
+  },
+  {
+   "name": "networks",
+   "recipe": "agency-index-grain-run",
+   "grid": {
+    "part": [
+     "worm_turned:0.15:1",
+     "worm_turned:0.15:2",
+     "worm_turned:0.15:3",
+     "worm_turned:0.15:4",
+     "worm_turned:0.15:5",
+     "worm_turned:0.15:6",
+     "worm_turned:0.3:1",
+     "worm_turned:0.3:2",
+     "worm_turned:0.3:3",
+     "worm_turned:0.3:4",
+     "worm_turned:0.3:5",
+     "worm_turned:0.3:6",
+     "worm_turned:0.6:1",
+     "worm_turned:0.6:2",
+     "worm_turned:0.6:3",
+     "worm_turned:0.6:4",
+     "worm_turned:0.6:5",
+     "worm_turned:0.6:6",
+     "worm_turned:1.2:1",
+     "worm_turned:1.2:2",
+     "worm_turned:1.2:3",
+     "worm_turned:1.2:4",
+     "worm_turned:1.2:5",
+     "worm_turned:1.2:6",
+     "ciona:0.15:1",
+     "ciona:0.15:2",
+     "ciona:0.15:3",
+     "ciona:0.15:4",
+     "ciona:0.15:5",
+     "ciona:0.15:6",
+     "ciona:0.3:1",
+     "ciona:0.3:2",
+     "ciona:0.3:3",
+     "ciona:0.3:4",
+     "ciona:0.3:5",
+     "ciona:0.3:6",
+     "ciona:0.6:1",
+     "ciona:0.6:2",
+     "ciona:0.6:3",
+     "ciona:0.6:4",
+     "ciona:0.6:5",
+     "ciona:0.6:6",
+     "ciona:1.2:1",
+     "ciona:1.2:2",
+     "ciona:1.2:3",
+     "ciona:1.2:4",
+     "ciona:1.2:5",
+     "ciona:1.2:6",
+     "macaque71:0.15:1",
+     "macaque71:0.15:2",
+     "macaque71:0.15:3",
+     "macaque71:0.15:4",
+     "macaque71:0.15:5",
+     "macaque71:0.15:6",
+     "macaque71:0.3:1",
+     "macaque71:0.3:2",
+     "macaque71:0.3:3",
+     "macaque71:0.3:4",
+     "macaque71:0.3:5",
+     "macaque71:0.3:6",
+     "macaque71:0.6:1",
+     "macaque71:0.6:2",
+     "macaque71:0.6:3",
+     "macaque71:0.6:4",
+     "macaque71:0.6:5",
+     "macaque71:0.6:6",
+     "macaque71:1.2:1",
+     "macaque71:1.2:2",
+     "macaque71:1.2:3",
+     "macaque71:1.2:4",
+     "macaque71:1.2:5",
+     "macaque71:1.2:6"
+    ]
+   },
+   "after": [
+    "checks"
+   ]
+  },
+  {
+   "name": "table",
+   "recipe": "agency-index-grain-score",
+   "after": [
+    "networks"
+   ]
+  }
+ ]
+}
